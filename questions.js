@@ -41117,6 +41117,1648 @@ const masterQuestions = [
   "correction": "contain → contains",
   "explanation": "The subject is \"Each,\" which is singular, so the verb must be \"contains\"; the plural phrase \"of the twelve months\" does not change the subject.",
   "detail": "Subject-verb agreement"
+ },
+ {
+  "id": "P26-S01",
+  "part": "Part A: Structure",
+  "topic": "Missing Main Verb",
+  "question": "The Library of Congress, which was established in 1800 to serve the members of the national legislature, _______ one of the largest collections of books, maps, and manuscripts in the world.",
+  "options": [
+   "holding now",
+   "that now holds",
+   "now holds",
+   "now holding"
+  ],
+  "answer": 2,
+  "explanation": "The subject \"The Library of Congress\" is followed by a nonrestrictive clause, so the sentence still needs a main verb; \"now holds\" supplies it. \"now holding\" and \"holding now\" are participles, not finite verbs, and \"that now holds\" creates another relative clause, leaving the sentence without a main verb.",
+  "detail": "Missing main verb"
+ },
+ {
+  "id": "P26-S02",
+  "part": "Part A: Structure",
+  "topic": "Connectors: Conjunction vs. Preposition",
+  "question": "_______ many early museums admitted only scholars and wealthy patrons, most public institutions today welcome visitors from every background, often at little or no cost.",
+  "options": [
+   "Whereas",
+   "In contrast to",
+   "Despite",
+   "Because of"
+  ],
+  "answer": 0,
+  "explanation": "A full clause (subject \"many early museums\" + verb \"admitted\") must be introduced by a conjunction, and \"Whereas\" shows the needed contrast. \"In contrast to\", \"Despite\", and \"Because of\" are prepositions, which take a noun phrase, not a clause.",
+  "detail": "Adverb clause connector vs. preposition"
+ },
+ {
+  "id": "P26-S03",
+  "part": "Part A: Structure",
+  "topic": "Inversion",
+  "question": "Not until the late nineteenth century _______ to arrange their collections according to scientific classification rather than mere curiosity.",
+  "options": [
+   "many museums began systematically",
+   "began many museums systematically",
+   "systematically many museums began",
+   "did many museums systematically begin"
+  ],
+  "answer": 3,
+  "explanation": "A sentence that opens with \"Not until\" requires question-style inversion with an auxiliary: \"did many museums systematically begin\". \"many museums began systematically\" keeps normal word order, and \"began many museums systematically\" inverts the main verb without the auxiliary \"did\".",
+  "detail": "Inversion after a limiting expression"
+ },
+ {
+  "id": "P26-S04",
+  "part": "Part A: Structure",
+  "topic": "Adjective (Relative) Clauses",
+  "question": "The Rosetta Stone, _______ by French soldiers in Egypt in 1799, has been displayed at the British Museum since the early nineteenth century.",
+  "options": [
+   "was discovered",
+   "which discovered",
+   "it was discovered",
+   "discovered"
+  ],
+  "answer": 3,
+  "explanation": "The phrase between the commas is a reduced adjective clause (\"which was discovered\" shortened to \"discovered\"). \"was discovered\" would add a second main verb, and \"which discovered\" is active, wrongly making the stone the discoverer.",
+  "detail": "Reduced adjective clause (past participle)"
+ },
+ {
+  "id": "P26-S05",
+  "part": "Part A: Structure",
+  "topic": "Noun Clauses",
+  "question": "_______ a private collection should remain intact after its owner's death is a question that archivists and heirs frequently debate.",
+  "options": [
+   "If",
+   "That if",
+   "Whether",
+   "It is whether"
+  ],
+  "answer": 2,
+  "explanation": "The subject of \"is\" is a noun clause, and \"Whether\" correctly introduces a yes/no noun clause in subject position. \"If\" cannot begin a noun clause used as a subject in formal English, and \"It is whether\" adds an extra subject and verb.",
+  "detail": "Noun clause as subject"
+ },
+ {
+  "id": "P26-S06",
+  "part": "Part A: Structure",
+  "topic": "Passive Voice",
+  "question": "Over the past several decades, thousands of fragile manuscripts _______ by libraries around the world so that scholars can examine them without handling the originals.",
+  "options": [
+   "digitized",
+   "have been digitized",
+   "have digitized",
+   "were digitizing"
+  ],
+  "answer": 1,
+  "explanation": "The manuscripts receive the action and \"by libraries\" names the agent, so a passive verb is needed, and \"Over the past several decades\" calls for the present perfect: \"have been digitized\". \"have digitized\" and \"were digitizing\" are active, which would mean the manuscripts did the digitizing. \"digitized\" alone would read as an active past verb, again meaning the manuscripts did the digitizing.",
+  "detail": "Passive voice with present perfect"
+ },
+ {
+  "id": "P26-S07",
+  "part": "Part A: Structure",
+  "topic": "Inversion",
+  "question": "_______ ancient librarians stored duplicate copies of their scrolls in separate buildings, far fewer classical texts might have been lost to fire and neglect.",
+  "options": [
+   "Had",
+   "If had",
+   "Were",
+   "Should"
+  ],
+  "answer": 0,
+  "explanation": "A past unreal condition can drop \"if\" and invert \"had\": \"Had ancient librarians stored\" means \"If ancient librarians had stored\". \"Were\" and \"Should\" cannot be followed by the past form \"stored\", and \"If had\" combines \"if\" with inversion incorrectly.",
+  "detail": "Conditional inversion without \"if\""
+ },
+ {
+  "id": "P26-S08",
+  "part": "Part A: Structure",
+  "topic": "Double Comparatives (The more..., the more...)",
+  "question": "The more carefully a museum controls the temperature and humidity of its storage rooms, _______ its textiles and paper artifacts are likely to deteriorate.",
+  "options": [
+   "less quickly",
+   "the less quickly",
+   "less quickly than",
+   "the lesser quickly"
+  ],
+  "answer": 1,
+  "explanation": "The structure \"The more ..., the less ...\" requires \"the\" before both comparatives, so \"the less quickly\" is correct. \"less quickly\" omits \"the\", breaking the parallel pattern, and \"the lesser quickly\" uses an adjective form where an adverb comparative is needed.",
+  "detail": "Double comparative (the more ... the less)"
+ },
+ {
+  "id": "P26-S09",
+  "part": "Part A: Structure",
+  "topic": "Appositives",
+  "question": "Melvil Dewey, _______ and educator, published a decimal classification system in 1876 that many public and school libraries still use to organize their nonfiction shelves.",
+  "options": [
+   "was an American librarian",
+   "an American librarian",
+   "who an American librarian",
+   "he an American librarian"
+  ],
+  "answer": 1,
+  "explanation": "The phrase between the commas is an appositive, a noun phrase that renames \"Melvil Dewey\": \"an American librarian and educator\". \"was an American librarian\" adds a second verb before the main verb \"published\", and \"who an American librarian\" is a relative clause with no verb.",
+  "detail": "Appositive"
+ },
+ {
+  "id": "P26-S10",
+  "part": "Part A: Structure",
+  "topic": "Subjunctive",
+  "question": "Most rare book reading rooms require that a researcher _______ only pencils, never ink pens, when taking notes near original documents.",
+  "options": [
+   "uses",
+   "will use",
+   "to use",
+   "use"
+  ],
+  "answer": 3,
+  "explanation": "After verbs of demand such as \"require that\", standard written English uses the base-form subjunctive: \"a researcher use\". \"uses\" is the ordinary third-person form, which is incorrect in a subjunctive clause, and \"to use\" leaves the clause without a finite verb.",
+  "detail": "Subjunctive after \"require that\""
+ },
+ {
+  "id": "P26-S11",
+  "part": "Part A: Structure",
+  "topic": "Inversion",
+  "question": "Inside the glass case at the center of the gallery _______, its pages opened to a richly illuminated scene of peasants harvesting wheat.",
+  "options": [
+   "a medieval book of hours lying",
+   "does a medieval book of hours lie",
+   "lies a medieval book of hours",
+   "a medieval book of hours it lies"
+  ],
+  "answer": 2,
+  "explanation": "When a sentence begins with a place expression, the verb may come before the subject: \"lies a medieval book of hours\". \"a medieval book of hours lying\" has no finite verb, and \"does ... lie\" uses auxiliary inversion, which applies to negative expressions, not to place expressions.",
+  "detail": "Inversion after a place expression"
+ },
+ {
+  "id": "P26-S12",
+  "part": "Part A: Structure",
+  "topic": "So/Such ... That",
+  "question": "Public interest in the traveling exhibition of ancient Egyptian artifacts was _______ the museum extended its opening hours into the evening for several weeks.",
+  "options": [
+   "so great that",
+   "such great that",
+   "so great as",
+   "too great that"
+  ],
+  "answer": 0,
+  "explanation": "An adjective followed by a result clause takes the pattern \"so + adjective + that\": \"so great that the museum extended\". \"such\" must be followed by a noun phrase, and \"too great that\" is not a standard result structure.",
+  "detail": "So ... that"
+ },
+ {
+  "id": "P26-S13",
+  "part": "Part A: Structure",
+  "topic": "Cleft Sentences (It is/was ... that)",
+  "question": "_______ the bequest of the British scientist James Smithson that provided the initial funds for the Smithsonian Institution, which Congress formally established in 1846.",
+  "options": [
+   "Being",
+   "Because of",
+   "It was",
+   "What was"
+  ],
+  "answer": 2,
+  "explanation": "This is a cleft sentence that emphasizes the bequest: \"It was ... that provided\". \"Because of\" leaves the clause \"that provided\" without a main subject and verb, and \"What was\" turns the statement into an incomplete question. \"Being\" is a participle, so it gives the sentence no subject or finite verb.",
+  "detail": "Cleft sentence (it was ... that)"
+ },
+ {
+  "id": "P26-S14",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clauses",
+  "question": "Once _______ by the conservation staff and placed in an acid-free folder, the torn eighteenth-century land survey was returned to the county archive's public reading room.",
+  "options": [
+   "it repaired",
+   "repairing",
+   "was repaired",
+   "repaired"
+  ],
+  "answer": 3,
+  "explanation": "\"Once repaired\" is a reduced form of \"Once it had been repaired\"; the past participle is needed because the survey received the action, and it parallels \"placed\". \"repairing\" is active and would mean the survey did the repairing, while \"was repaired\" lacks a subject after \"Once\".",
+  "detail": "Reduced adverb clause (once + past participle)"
+ },
+ {
+  "id": "P26-S15",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions",
+  "question": "The British Library not only preserves millions of printed books _______ sound recordings, patents, and postage stamps gathered from around the world.",
+  "options": [
+   "but also collects",
+   "but collecting also",
+   "and also it collects",
+   "but also collection of"
+  ],
+  "answer": 0,
+  "explanation": "The correlative \"not only ... but also\" must join parallel elements; \"preserves\" is matched by \"but also collects\". \"and also it collects\" breaks the correlative pair, and \"but also collection of\" pairs a verb with a noun.",
+  "detail": "Not only ... but also (parallel verbs)"
+ },
+ {
+  "id": "P26-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement",
+  "sentenceParts": [
+   {
+    "text": "The archive of handwritten letters, diaries, and account books left by the town's founders ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " kept in a ",
+    "underline": false
+   },
+   {
+    "text": "fireproof",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " vault that ",
+    "underline": false
+   },
+   {
+    "text": "is located",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " beneath the ",
+    "underline": false
+   },
+   {
+    "text": "main reading room",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "fireproof",
+   "is located",
+   "main reading room"
+  ],
+  "answer": 0,
+  "correction": "are → is",
+  "explanation": "The subject is the singular noun \"archive\"; the plural nouns in the intervening \"of\" phrase do not change it. The verb must be \"is\", not \"are\".",
+  "detail": "Subject-verb agreement"
+ },
+ {
+  "id": "P26-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Agreement",
+  "sentenceParts": [
+   {
+    "text": "When a museum ",
+    "underline": false
+   },
+   {
+    "text": "acquires",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " an object of ",
+    "underline": false
+   },
+   {
+    "text": "uncertain",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " origin, curators ",
+    "underline": false
+   },
+   {
+    "text": "are expected",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to trace the item's history of ownership before placing ",
+    "underline": false
+   },
+   {
+    "text": "them",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " on public display.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "acquires",
+   "uncertain",
+   "are expected",
+   "them"
+  ],
+  "answer": 3,
+  "correction": "them → it",
+  "explanation": "The pronoun refers to the singular noun \"item\" (\"object\"), so it must be the singular \"it\", not the plural \"them\".",
+  "detail": "Pronoun-antecedent agreement"
+ },
+ {
+  "id": "P26-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "newly renovated",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " reading room of the city library is ",
+    "underline": false
+   },
+   {
+    "text": "especially",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " popular with students, who find its tall windows and ",
+    "underline": false
+   },
+   {
+    "text": "careful arranged",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " desks ",
+    "underline": false
+   },
+   {
+    "text": "ideal for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " long hours of study.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "newly renovated",
+   "especially",
+   "careful arranged",
+   "ideal for"
+  ],
+  "answer": 2,
+  "correction": "careful arranged → carefully arranged",
+  "explanation": "A participle used as an adjective (\"arranged\") must be modified by an adverb, so \"careful\" should be \"carefully\".",
+  "detail": "Adjective vs. adverb"
+ },
+ {
+  "id": "P26-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Singular & Plural Nouns",
+  "sentenceParts": [
+   {
+    "text": "Several ",
+    "underline": false
+   },
+   {
+    "text": "museum",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in Europe have ",
+    "underline": false
+   },
+   {
+    "text": "returned",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " looted artworks to the families of their original owners after ",
+    "underline": false
+   },
+   {
+    "text": "lengthy",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " investigations into ",
+    "underline": false
+   },
+   {
+    "text": "forced sales",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " during the Second World War.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "museum",
+   "returned",
+   "lengthy",
+   "forced sales"
+  ],
+  "answer": 0,
+  "correction": "museum → museums",
+  "explanation": "The quantifier \"Several\" requires a plural count noun, and the plural verb \"have\" confirms it, so \"museum\" must be \"museums\".",
+  "detail": "Plural noun after quantifier"
+ },
+ {
+  "id": "P26-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Countable & Uncountable Nouns",
+  "sentenceParts": [
+   {
+    "text": "Because the historical society receives ",
+    "underline": false
+   },
+   {
+    "text": "very little",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " funding from the state, ",
+    "underline": false
+   },
+   {
+    "text": "fewer",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " than a dozen staff members must care for a ",
+    "underline": false
+   },
+   {
+    "text": "large amount of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " diaries, maps, and letters ",
+    "underline": false
+   },
+   {
+    "text": "donated by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " local families.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "very little",
+   "fewer",
+   "large amount of",
+   "donated by"
+  ],
+  "answer": 2,
+  "correction": "large amount of → large number of",
+  "explanation": "\"Diaries, maps, and letters\" are countable plural nouns, so they take \"a large number of\"; \"amount\" is used with uncountable nouns such as \"funding\".",
+  "detail": "Countable vs. uncountable (amount/number)"
+ },
+ {
+  "id": "P26-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Forms",
+  "sentenceParts": [
+   {
+    "text": "Visitors to the archive ",
+    "underline": false
+   },
+   {
+    "text": "must register",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " at the front desk, ",
+    "underline": false
+   },
+   {
+    "text": "present",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a valid form of identification, and ",
+    "underline": false
+   },
+   {
+    "text": "agree to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the rules of the reading room before they can ",
+    "underline": false
+   },
+   {
+    "text": "to request",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " boxes of original documents.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must register",
+   "present",
+   "agree to",
+   "to request"
+  ],
+  "answer": 3,
+  "correction": "to request → request",
+  "explanation": "A modal such as \"can\" is followed by the base form of the verb without \"to\", so \"can to request\" should be \"can request\".",
+  "detail": "Verb form after a modal"
+ },
+ {
+  "id": "P26-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Forms",
+  "sentenceParts": [
+   {
+    "text": "By the time the museum ",
+    "underline": false
+   },
+   {
+    "text": "opened",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " its new wing, donors had ",
+    "underline": false
+   },
+   {
+    "text": "gave",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " more than two thousand objects, ",
+    "underline": false
+   },
+   {
+    "text": "most of which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " had never been ",
+    "underline": false
+   },
+   {
+    "text": "exhibited",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " publicly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "opened",
+   "gave",
+   "most of which",
+   "exhibited"
+  ],
+  "answer": 1,
+  "correction": "gave → given",
+  "explanation": "The past perfect is formed with \"had\" plus the past participle; the past participle of \"give\" is \"given\", not the simple past \"gave\".",
+  "detail": "Irregular past participle"
+ },
+ {
+  "id": "P26-W08",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "sentenceParts": [
+   {
+    "text": "Researchers ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " study the diaries of early settlers are often ",
+    "underline": false
+   },
+   {
+    "text": "surprising",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " by how ",
+    "underline": false
+   },
+   {
+    "text": "frankly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the writers described ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " daily hardships.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who",
+   "surprising",
+   "frankly",
+   "their"
+  ],
+  "answer": 1,
+  "correction": "surprising → surprised",
+  "explanation": "The researchers experience the feeling, and \"by\" introduces its cause, so the past participle \"surprised\" is required; \"surprising\" would describe something that causes surprise.",
+  "detail": "Present vs. past participle adjective"
+ },
+ {
+  "id": "P26-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Gerunds & Infinitives",
+  "sentenceParts": [
+   {
+    "text": "The library's director ",
+    "underline": false
+   },
+   {
+    "text": "has proposed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "extending",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " weekend hours and ",
+    "underline": false
+   },
+   {
+    "text": "has considered",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to hire",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " additional staff for the evening shifts.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has proposed",
+   "extending",
+   "has considered",
+   "to hire"
+  ],
+  "answer": 3,
+  "correction": "to hire → hiring",
+  "explanation": "The verb \"consider\" is followed by a gerund, not an infinitive, so \"considered to hire\" should be \"considered hiring\".",
+  "detail": "Gerund vs. infinitive"
+ },
+ {
+  "id": "P26-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "sentenceParts": [
+   {
+    "text": "An effective museum docent must be able to speak ",
+    "underline": false
+   },
+   {
+    "text": "clearly",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", answer ",
+    "underline": false
+   },
+   {
+    "text": "unexpected",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " questions ",
+    "underline": false
+   },
+   {
+    "text": "from visitors",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", and ",
+    "underline": false
+   },
+   {
+    "text": "adapting",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " each tour to the interests of the group.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "clearly",
+   "unexpected",
+   "from visitors",
+   "adapting"
+  ],
+  "answer": 3,
+  "correction": "adapting → adapt",
+  "explanation": "The items in the series after \"be able to\" are base-form verbs (\"speak\", \"answer\"), so the last item must also be the base form \"adapt\", not \"adapting\".",
+  "detail": "Parallel structure"
+ },
+ {
+  "id": "P26-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Comparatives & Superlatives",
+  "sentenceParts": [
+   {
+    "text": "The Louvre in Paris, a former royal palace, is one of the ",
+    "underline": false
+   },
+   {
+    "text": "most largest",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " art museums in the world, and ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " collection ",
+    "underline": false
+   },
+   {
+    "text": "includes",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " objects ",
+    "underline": false
+   },
+   {
+    "text": "ranging",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " from Mesopotamian sculptures to nineteenth-century paintings.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "most largest",
+   "its",
+   "includes",
+   "ranging"
+  ],
+  "answer": 0,
+  "correction": "most largest → largest",
+  "explanation": "\"Largest\" is already a superlative, so adding \"most\" is a double superlative; the correct form is \"one of the largest\".",
+  "detail": "Superlative form"
+ },
+ {
+  "id": "P26-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Articles",
+  "sentenceParts": [
+   {
+    "text": "The Vatican Library, ",
+    "underline": false
+   },
+   {
+    "text": "one of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the oldest libraries ",
+    "underline": false
+   },
+   {
+    "text": "in a world",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", holds ",
+    "underline": false
+   },
+   {
+    "text": "thousands of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " medieval and Renaissance manuscripts ",
+    "underline": false
+   },
+   {
+    "text": "that scholars",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " may consult by application.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "one of",
+   "in a world",
+   "thousands of",
+   "that scholars"
+  ],
+  "answer": 1,
+  "correction": "in a world → in the world",
+  "explanation": "\"World\" refers to the one unique world and follows a superlative, so it takes the definite article: \"the oldest libraries in the world\".",
+  "detail": "Article misuse"
+ },
+ {
+  "id": "P26-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions",
+  "sentenceParts": [
+   {
+    "text": "Coin collectors ",
+    "underline": false
+   },
+   {
+    "text": "who specialize",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in ancient currency are often ",
+    "underline": false
+   },
+   {
+    "text": "highly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " knowledgeable, but even experts are not ",
+    "underline": false
+   },
+   {
+    "text": "immune of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " mistakes ",
+    "underline": false
+   },
+   {
+    "text": "when identifying",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " skillful forgeries.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who specialize",
+   "highly",
+   "immune of",
+   "when identifying"
+  ],
+  "answer": 2,
+  "correction": "immune of → immune to",
+  "explanation": "The adjective \"immune\" takes the preposition \"to\" in the sense of being protected from something, so \"immune of\" should be \"immune to\".",
+  "detail": "Preposition in a fixed expression"
+ },
+ {
+  "id": "P26-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Word Choice",
+  "sentenceParts": [
+   {
+    "text": "To ",
+    "underline": false
+   },
+   {
+    "text": "fund",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " its renovation, the museum ",
+    "underline": false
+   },
+   {
+    "text": "launched",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a campaign that ",
+    "underline": false
+   },
+   {
+    "text": "rose",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " more than ten million dollars from ",
+    "underline": false
+   },
+   {
+    "text": "private",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " donors and local businesses.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "fund",
+   "launched",
+   "rose",
+   "private"
+  ],
+  "answer": 2,
+  "correction": "rose → raised",
+  "explanation": "\"Rise\" is intransitive and cannot take an object; to collect money, the transitive verb \"raise\" is needed: \"raised more than ten million dollars\".",
+  "detail": "Word choice (rise/raise)"
+ },
+ {
+  "id": "P26-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "sentenceParts": [
+   {
+    "text": "After the exhibition ",
+    "underline": false
+   },
+   {
+    "text": "closed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the borrowed paintings were ",
+    "underline": false
+   },
+   {
+    "text": "carefully",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " packed in ",
+    "underline": false
+   },
+   {
+    "text": "padded crates",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " and ",
+    "underline": false
+   },
+   {
+    "text": "returned back",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to the lending museums.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "closed",
+   "carefully",
+   "padded crates",
+   "returned back"
+  ],
+  "answer": 3,
+  "correction": "returned back → returned",
+  "explanation": "\"Return\" already means \"go or send back\", so \"returned back\" is redundant; \"returned\" alone is correct.",
+  "detail": "Redundancy"
+ },
+ {
+  "id": "P26-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negatives",
+  "sentenceParts": [
+   {
+    "text": "The archive's oldest maps are so fragile that researchers ",
+    "underline": false
+   },
+   {
+    "text": "are permitted",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to study them ",
+    "underline": false
+   },
+   {
+    "text": "mainly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " through digital copies and ",
+    "underline": false
+   },
+   {
+    "text": "can't hardly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ever handle the ",
+    "underline": false
+   },
+   {
+    "text": "original sheets",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are permitted",
+   "mainly",
+   "can't hardly",
+   "original sheets"
+  ],
+  "answer": 2,
+  "correction": "can't hardly → can hardly",
+  "explanation": "\"Hardly\" is already negative in meaning, so combining it with \"can't\" creates a double negative; the correct form is \"can hardly\".",
+  "detail": "Double negative"
+ },
+ {
+  "id": "P26-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Tense",
+  "sentenceParts": [
+   {
+    "text": "Since its founding in 1753, the British Museum ",
+    "underline": false
+   },
+   {
+    "text": "grew",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " from a handful of private collections into ",
+    "underline": false
+   },
+   {
+    "text": "an institution",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " that ",
+    "underline": false
+   },
+   {
+    "text": "attracts",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " millions of visitors ",
+    "underline": false
+   },
+   {
+    "text": "each year",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "grew",
+   "an institution",
+   "attracts",
+   "each year"
+  ],
+  "answer": 0,
+  "correction": "grew → has grown",
+  "explanation": "\"Since\" + a starting point describes a period continuing to the present, which requires the present perfect \"has grown\", not the simple past \"grew\".",
+  "detail": "Tense with a time marker (since)"
+ },
+ {
+  "id": "P26-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective (Relative) Clauses",
+  "sentenceParts": [
+   {
+    "text": "The collector ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " bequeathed the jade carvings to the museum ",
+    "underline": false
+   },
+   {
+    "text": "had spent",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " nearly forty years ",
+    "underline": false
+   },
+   {
+    "text": "acquiring",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " them from dealers ",
+    "underline": false
+   },
+   {
+    "text": "throughout",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Asia.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which",
+   "had spent",
+   "acquiring",
+   "throughout"
+  ],
+  "answer": 0,
+  "correction": "which → who",
+  "explanation": "The antecedent \"collector\" is a person, so the relative pronoun must be \"who\"; \"which\" is used for things.",
+  "detail": "Relative pronoun (who/which)"
+ },
+ {
+  "id": "P26-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Singular & Plural Nouns",
+  "sentenceParts": [
+   {
+    "text": "Before ",
+    "underline": false
+   },
+   {
+    "text": "accepting",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a donation, the acquisitions committee applies several ",
+    "underline": false
+   },
+   {
+    "text": "criterias",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", including ",
+    "underline": false
+   },
+   {
+    "text": "the object's",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " condition, its authenticity, and ",
+    "underline": false
+   },
+   {
+    "text": "its relevance",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to the existing collection.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "accepting",
+   "criterias",
+   "the object's",
+   "its relevance"
+  ],
+  "answer": 1,
+  "correction": "criterias → criteria",
+  "explanation": "\"Criteria\" is already the plural of \"criterion\", so adding -s is incorrect; the correct form is \"several criteria\".",
+  "detail": "Irregular plural (criteria)"
+ },
+ {
+  "id": "P26-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Word Forms",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "careful",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "preserve",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of ancient palm-leaf manuscripts requires ",
+    "underline": false
+   },
+   {
+    "text": "stable",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " humidity, protection ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " pests, and regular inspection by trained conservators.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "careful",
+   "preserve",
+   "stable",
+   "from"
+  ],
+  "answer": 1,
+  "correction": "preserve → preservation",
+  "explanation": "After the article \"The\" and the adjective \"careful\", the subject position requires a noun, so the verb \"preserve\" should be the noun \"preservation\".",
+  "detail": "Word form (noun vs. verb)"
+ },
+ {
+  "id": "P26-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Word Choice",
+  "sentenceParts": [
+   {
+    "text": "Alike",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the British Library, the Bodleian Library at Oxford ",
+    "underline": false
+   },
+   {
+    "text": "is entitled",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to request a free copy of ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " book ",
+    "underline": false
+   },
+   {
+    "text": "published",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " in the United Kingdom.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Alike",
+   "is entitled",
+   "every",
+   "published"
+  ],
+  "answer": 0,
+  "correction": "Alike → Like",
+  "explanation": "Before a noun phrase, the preposition \"like\" is required to show similarity; \"alike\" is used after the things compared (\"The two libraries are alike\").",
+  "detail": "Word choice (like/alike)"
+ },
+ {
+  "id": "P26-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Tense",
+  "sentenceParts": [
+   {
+    "text": "The town's records, which ",
+    "underline": false
+   },
+   {
+    "text": "were hidden",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " inside a sealed wall, ",
+    "underline": false
+   },
+   {
+    "text": "have been found",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " by workers nearly fifty years ago and ",
+    "underline": false
+   },
+   {
+    "text": "were later",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " transferred to ",
+    "underline": false
+   },
+   {
+    "text": "the state",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " archives.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were hidden",
+   "have been found",
+   "were later",
+   "the state"
+  ],
+  "answer": 1,
+  "correction": "have been found → were found",
+  "explanation": "The time marker \"ago\" refers to a finished past time, so the simple past passive \"were found\" is needed, not the present perfect \"have been found\".",
+  "detail": "Tense with a time marker (ago)"
+ },
+ {
+  "id": "P26-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Forms",
+  "sentenceParts": [
+   {
+    "text": "Without proper climate control, the ink on old letters ",
+    "underline": false
+   },
+   {
+    "text": "would",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " gradually ",
+    "underline": false
+   },
+   {
+    "text": "fade",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", and the brittle paper ",
+    "underline": false
+   },
+   {
+    "text": "might eventually",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "crumbling",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " into fragments.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "would",
+   "fade",
+   "might eventually",
+   "crumbling"
+  ],
+  "answer": 3,
+  "correction": "crumbling → crumble",
+  "explanation": "A modal such as \"might\" must be followed by the base form of the verb, so \"might eventually crumbling\" should be \"might eventually crumble\".",
+  "detail": "Verb form after a modal"
+ },
+ {
+  "id": "P26-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Forms",
+  "sentenceParts": [
+   {
+    "text": "According to the novelist's niece, the manuscripts ",
+    "underline": false
+   },
+   {
+    "text": "were divided",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " equally between the university library and ",
+    "underline": false
+   },
+   {
+    "text": "she",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", exactly as the will ",
+    "underline": false
+   },
+   {
+    "text": "had directed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", while the letters ",
+    "underline": false
+   },
+   {
+    "text": "were sold",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " at auction.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were divided",
+   "she",
+   "had directed",
+   "were sold"
+  ],
+  "answer": 1,
+  "correction": "she → her",
+  "explanation": "The pronoun is the object of the preposition \"between\", so the object form \"her\" is required, not the subject form \"she\".",
+  "detail": "Pronoun case"
+ },
+ {
+  "id": "P26-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement",
+  "sentenceParts": [
+   {
+    "text": "Each year",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the number of visitors to the presidential libraries ",
+    "underline": false
+   },
+   {
+    "text": "managed by",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the National Archives ",
+    "underline": false
+   },
+   {
+    "text": "increase",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the summer months.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Each year",
+   "managed by",
+   "increase",
+   "during"
+  ],
+  "answer": 2,
+  "correction": "increase → increases",
+  "explanation": "The subject \"the number\" is singular (unlike \"a number of\"), so the verb must be \"increases\"; the plural nouns in the intervening phrases do not change the subject.",
+  "detail": "Subject-verb agreement"
  }
 ];
 
@@ -42269,6 +43911,52 @@ const testPackages = [
    "P25-W23",
    "P25-W24",
    "P25-W25"
+  ]
+ },
+ {
+  "id": 26,
+  "name": "Test 26 — Museums, Libraries & Archives",
+  "questionIds": [
+   "P26-S01",
+   "P26-S02",
+   "P26-S03",
+   "P26-S04",
+   "P26-S05",
+   "P26-S06",
+   "P26-S07",
+   "P26-S08",
+   "P26-S09",
+   "P26-S10",
+   "P26-S11",
+   "P26-S12",
+   "P26-S13",
+   "P26-S14",
+   "P26-S15",
+   "P26-W01",
+   "P26-W02",
+   "P26-W03",
+   "P26-W04",
+   "P26-W05",
+   "P26-W06",
+   "P26-W07",
+   "P26-W08",
+   "P26-W09",
+   "P26-W10",
+   "P26-W11",
+   "P26-W12",
+   "P26-W13",
+   "P26-W14",
+   "P26-W15",
+   "P26-W16",
+   "P26-W17",
+   "P26-W18",
+   "P26-W19",
+   "P26-W20",
+   "P26-W21",
+   "P26-W22",
+   "P26-W23",
+   "P26-W24",
+   "P26-W25"
   ]
  }
 ];

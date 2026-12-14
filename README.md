@@ -1,11 +1,11 @@
 # TOEFL ITP Structure & Written Expression Practice
 
 A free, static web app for practicing **TOEFL ITP Section 2 (Structure and Written Expression)**.
-It currently has **25 tests x 40 questions = 1000 unique questions**, with an English explanation for every question.
+It currently has **26 tests x 40 questions = 1040 unique questions**, with an English explanation for every question.
 
 ## Features
 
-- **25 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
+- **26 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
 - **Slightly harder than the real test.** Sentences are longer and more academic, and the distractors are plausible. Every question still has exactly one correct answer.
 - **Balanced answer keys.** Correct answers are spread evenly across A–D in each part.
 - **Explanations.** Every question names the grammar point it tests. Written Expression questions also show the correction.
@@ -16,6 +16,7 @@ It currently has **25 tests x 40 questions = 1000 unique questions**, with an En
 - **Topic filter.** Practice one grammar point at a time, across 34 grammar categories.
 - **Random order.** Questions can be shuffled within each part, and Part A always comes before Part B.
 - **Saved progress.** Progress is kept in your browser's localStorage.
+- **Works on any screen.** The layout adapts to desktop, tablet and phone browsers, with large tap targets on touch screens.
 - **No setup.** There is no build step, backend or dependencies, and the app works offline.
 
 ## Tests
@@ -34,7 +35,7 @@ It currently has **25 tests x 40 questions = 1000 unique questions**, with an En
 | 10 | Psychology, Education & Food | 23 | Rivers, Lakes & Water |
 | 11 | Sports & Games | 24 | Festivals & Traditions |
 | 12 | Journalism & Broadcasting | 25 | Clocks, Calendars & Measurement |
-| 13 | Energy & Environment | | |
+| 13 | Energy & Environment | 26 | Museums, Libraries & Archives |
 
 ## Run it locally
 
