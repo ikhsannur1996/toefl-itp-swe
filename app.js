@@ -147,6 +147,7 @@ function startSession(overridePackageId = null) {
   startScreen.style.display = "none";
   resultScreen.style.display = "none";
   quizScreen.style.display = "grid";
+  scrollPageTop();
 
   qPkgBadge.textContent = activeLabel;
   document.getElementById("sidebar-title").textContent = `Navigator (${activeLabel})`;
@@ -192,6 +193,7 @@ function buildNavigator() {
     btn.addEventListener("click", () => {
       currentIndex = idx;
       renderQuestion();
+      keepCardInView(document.querySelector(".quiz-main"));
     });
     navigatorGrid.appendChild(btn);
   });
@@ -203,6 +205,18 @@ function updateNavigator() {
     item.classList.toggle("current", idx === currentIndex);
     item.classList.toggle("answered", userAnswers[idx] !== undefined);
   });
+}
+
+// Keep the top of the current screen in view (matters on phones, where the page is long)
+function scrollPageTop() {
+  if (typeof window.scrollTo === "function") window.scrollTo(0, 0);
+}
+function keepCardInView(el) {
+  if (!el || typeof el.getBoundingClientRect !== "function" || typeof window.scrollTo !== "function") return;
+  const header = document.querySelector(".app-header");
+  const offset = (header && header.offsetHeight ? header.offsetHeight : 0) + 20;
+  const top = el.getBoundingClientRect().top;
+  if (top < offset) window.scrollTo(0, Math.max(0, top + window.scrollY - offset));
 }
 
 function renderQuestion() {
@@ -288,6 +302,7 @@ prevBtn.addEventListener("click", () => {
   if (currentIndex > 0) {
     currentIndex--;
     renderQuestion();
+    keepCardInView(document.querySelector(".quiz-main"));
   }
 });
 
@@ -295,6 +310,7 @@ nextBtn.addEventListener("click", () => {
   if (currentIndex < activeQuestions.length - 1) {
     currentIndex++;
     renderQuestion();
+    keepCardInView(document.querySelector(".quiz-main"));
   }
 });
 
@@ -304,6 +320,7 @@ quitBtn.addEventListener("click", () => {
   quizScreen.style.display = "none";
   renderPackageDropdown();
   startScreen.style.display = "block";
+  scrollPageTop();
 });
 
 finishBtn.addEventListener("click", confirmAndSubmit);
@@ -324,6 +341,7 @@ function submitQuiz() {
   timerBox.style.display = "none";
   quizScreen.style.display = "none";
   resultScreen.style.display = "block";
+  scrollPageTop();
 
   const elapsedSeconds = Math.floor((Date.now() - startTime) / 1000);
   const mins = Math.floor(elapsedSeconds / 60);
@@ -419,6 +437,7 @@ document.getElementById("restart-btn").addEventListener("click", () => {
   resultScreen.style.display = "none";
   renderPackageDropdown();
   startScreen.style.display = "block";
+  scrollPageTop();
 });
 
 renderPackageDropdown();
