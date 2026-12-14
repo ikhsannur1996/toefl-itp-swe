@@ -209,10 +209,10 @@ function updateNavigator() {
 
 // Keep the top of the current screen in view (matters on phones, where the page is long)
 function scrollPageTop() {
-  if (typeof window.scrollTo === "function") window.scrollTo(0, 0);
+  if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo(0, 0);
 }
 function keepCardInView(el) {
-  if (!el || typeof el.getBoundingClientRect !== "function" || typeof window.scrollTo !== "function") return;
+  if (!el || typeof window === "undefined" || typeof el.getBoundingClientRect !== "function" || typeof window.scrollTo !== "function") return;
   const header = document.querySelector(".app-header");
   const offset = (header && header.offsetHeight ? header.offsetHeight : 0) + 20;
   const top = el.getBoundingClientRect().top;
