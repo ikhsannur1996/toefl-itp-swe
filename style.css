@@ -380,3 +380,7 @@ button, select, input { font-family: inherit; }
   .option-btn:hover:not(:disabled) { border-color: var(--border); background: #fff; }
   .option-btn.selected:hover { border-color: var(--primary); background: var(--primary-light); }
 }
+
+/* Navigator legend: keep each dot beside its label */
+.legend { flex-wrap: wrap; gap: 6px 12px; }
+.legend span { display: inline-flex; align-items: center; white-space: nowrap; }
