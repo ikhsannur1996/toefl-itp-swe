@@ -108704,7 +108704,72 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "A \"since\" phrase that runs up to the present calls for the present perfect, so \"has preserved\" is correct. The simple past \"preserved\" and the present progressive \"is preserving\" do not connect a past starting point to now, and \"had been preserving\" needs a later past reference point.",
-  "full": "Since it began saving copies of public websites in 1996, the nonprofit Internet Archive has preserved hundreds of billions of web pages that would otherwise have vanished from the historical record."
+  "full": "Since it began saving copies of public websites in 1996, the nonprofit Internet Archive has preserved hundreds of billions of web pages that would otherwise have vanished from the historical record.",
+  "ex": {
+   "hint": "'Since' + past start → action reaches now → present perfect 'has preserved'",
+   "parse": [
+    [
+     "Since",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "began",
+     "V"
+    ],
+    [
+     "saving copies of public websites in 1996,",
+     "O"
+    ],
+    [
+     "the nonprofit Internet Archive",
+     "S"
+    ],
+    [
+     "has preserved",
+     "T"
+    ],
+    [
+     "hundreds of billions of web pages",
+     "O"
+    ],
+    [
+     "that would otherwise have vanished from the historical record.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the nonprofit Internet Archive: singular subject"
+    ],
+    [
+     "T",
+     "has preserved: present perfect links 1996 to now"
+    ],
+    [
+     "O",
+     "hundreds of billions of web pages: object of the verb"
+    ]
+   ],
+   "check": "Look for a time marker such as 'since'",
+   "rule": "A 'since' + starting-point phrase describes a period up to now, so the main verb takes the present perfect (has lived here since 2010).",
+   "why": "'Since 1996' runs up to the present, so the present perfect 'has preserved' is needed",
+   "trap": {
+    "bad": "preserved",
+    "badNote": "a normal past verb, but it cuts the action off in the past instead of linking it to now",
+    "good": "has preserved",
+    "goodNote": "present perfect: started in 1996 and still true today"
+   },
+   "others": {
+    "0": "preserved = simple past; it does not connect the 1996 start to the present",
+    "1": "is preserving = present progressive; it does not show the period since 1996",
+    "3": "had been preserving = past perfect; it needs a later past reference point"
+   }
+  }
  },
  {
   "id": "P26-S02",
@@ -108720,7 +108785,80 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "A full clause (subject \"many early museums\" + verb \"admitted\") must be introduced by a conjunction, and \"Whereas\" shows the needed contrast. \"In contrast to\", \"Despite\", and \"Because of\" are prepositions, which take a noun phrase, not a clause.",
   "full": "Whereas many early museums admitted only scholars and wealthy patrons, most public institutions today welcome visitors from every background, often at little or no cost.",
-  "qtype": "S04"
+  "qtype": "S04",
+  "ex": {
+   "hint": "Blank + full clause (subject + verb) → needs conjunction → 'Whereas'",
+   "parse": [
+    [
+     "Whereas",
+     "T"
+    ],
+    [
+     "many early museums",
+     "S"
+    ],
+    [
+     "admitted",
+     "V"
+    ],
+    [
+     "only scholars and wealthy patrons,",
+     "O"
+    ],
+    [
+     "most public institutions",
+     "S"
+    ],
+    [
+     "today",
+     ""
+    ],
+    [
+     "welcome",
+     "V"
+    ],
+    [
+     "visitors",
+     "O"
+    ],
+    [
+     "from every background,",
+     "X"
+    ],
+    [
+     "often at little or no cost.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whereas: conjunction showing contrast"
+    ],
+    [
+     "S",
+     "many early museums: subject of the first clause"
+    ],
+    [
+     "V",
+     "admitted: verb of the first clause"
+    ]
+   ],
+   "check": "Check whether a noun or a full clause follows the blank",
+   "rule": "A conjunction (whereas, although, because) introduces a clause; a preposition (despite, because of, in contrast to) takes only a noun phrase (despite the rain).",
+   "why": "a clause follows ('many early museums admitted'), and 'Whereas' is a contrast conjunction",
+   "trap": {
+    "bad": "Despite",
+    "badNote": "shows contrast, which fits the meaning, but it is a preposition and cannot take a clause",
+    "good": "Whereas",
+    "goodNote": "a conjunction that joins two contrasting clauses"
+   },
+   "others": {
+    "1": "In contrast to = a preposition; it needs a noun phrase, not a clause",
+    "2": "Despite = a preposition; it cannot introduce a subject + verb",
+    "3": "Because of = a preposition, and it shows cause, not contrast"
+   }
+  }
  },
  {
   "id": "P26-S03",
@@ -108736,7 +108874,60 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "A sentence that opens with \"Not until\" requires question-style inversion with an auxiliary: \"did many museums systematically begin\". \"many museums began systematically\" keeps normal word order, and \"began many museums systematically\" inverts the main verb without the auxiliary \"did\".",
   "full": "Not until the late nineteenth century did many museums systematically begin to arrange their collections according to scientific classification rather than mere curiosity.",
-  "qtype": "S11"
+  "qtype": "S11",
+  "ex": {
+   "hint": "Starts with 'Not until' → inversion → auxiliary 'did' + subject + base verb",
+   "parse": [
+    [
+     "Not until the late nineteenth century",
+     ""
+    ],
+    [
+     "did many museums systematically begin",
+     "T"
+    ],
+    [
+     "to arrange their collections",
+     "O"
+    ],
+    [
+     "according to scientific classification",
+     "X"
+    ],
+    [
+     "rather than mere curiosity.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "did many museums systematically begin: auxiliary + subject + base verb"
+    ],
+    [
+     "S",
+     "many museums: subject placed after 'did'"
+    ],
+    [
+     "V",
+     "did ... begin: past auxiliary with the base form"
+    ]
+   ],
+   "check": "Check the opening words for a negative expression",
+   "rule": "After a negative or limiting opener (not until, never, rarely), use question word order: auxiliary + subject + verb (Never have I seen it; Not until noon did he call).",
+   "why": "'Not until' at the start forces inversion with the auxiliary 'did'",
+   "trap": {
+    "bad": "many museums began systematically",
+    "badNote": "normal word order looks safe, but 'Not until' at the start requires inversion",
+    "good": "did many museums systematically begin",
+    "goodNote": "question-style order: 'did' + subject + base verb 'begin'"
+   },
+   "others": {
+    "0": "many museums began systematically = normal order; 'Not until' needs inversion",
+    "1": "began many museums systematically = inverts the main verb itself without 'did'",
+    "2": "systematically many museums began = no inversion and no auxiliary"
+   }
+  }
  },
  {
   "id": "P26-S04",
@@ -108752,7 +108943,64 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "The verb \"allow\" takes an object followed by a to-infinitive, so \"patrons to borrow\" is correct. \"patrons borrow\" uses a bare infinitive, which follows \"let\" but not \"allow,\" and \"patrons borrowing\" is not a pattern \"allow\" accepts.",
-  "full": "Interlibrary loan agreements, which link thousands of institutions through shared electronic catalogs, allow patrons to borrow rare or out-of-print books that their local branches do not own."
+  "full": "Interlibrary loan agreements, which link thousands of institutions through shared electronic catalogs, allow patrons to borrow rare or out-of-print books that their local branches do not own.",
+  "ex": {
+   "hint": "Verb 'allow' → object + to-infinitive → 'patrons to borrow'",
+   "parse": [
+    [
+     "Interlibrary loan agreements,",
+     "S"
+    ],
+    [
+     "which link thousands of institutions through shared electronic catalogs,",
+     "X"
+    ],
+    [
+     "allow",
+     "V"
+    ],
+    [
+     "patrons to borrow",
+     "T"
+    ],
+    [
+     "rare or out-of-print books",
+     "O"
+    ],
+    [
+     "that their local branches do not own.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "allow: takes object + to-infinitive"
+    ],
+    [
+     "T",
+     "patrons to borrow: object + to-infinitive"
+    ],
+    [
+     "S",
+     "Interlibrary loan agreements: plural subject of 'allow'"
+    ]
+   ],
+   "check": "Find the main verb and recall its pattern",
+   "rule": "Verbs such as allow, enable, require and permit take object + to-infinitive (allow students to leave); only let and make take a bare infinitive (let them leave).",
+   "why": "'allow' needs an object followed by a to-infinitive",
+   "trap": {
+    "bad": "patrons borrow",
+    "badNote": "works after 'let', so it sounds natural, but 'allow' needs 'to'",
+    "good": "patrons to borrow",
+    "goodNote": "object 'patrons' + to-infinitive 'to borrow'"
+   },
+   "others": {
+    "0": "patrons borrowing = '-ing' is not a pattern 'allow' accepts here",
+    "1": "patrons borrowed = a past verb; it adds a second clause with no connector",
+    "2": "patrons borrow = bare infinitive, used after 'let', not 'allow'"
+   }
+  }
  },
  {
   "id": "P26-S05",
@@ -108768,7 +109016,76 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Comparing one skeleton with dozens of others requires the superlative, so \"the most complete\" is correct. \"the more complete\" is a comparative used only for two items, and \"more complete a\" lacks the \"than\" a comparative needs.",
-  "full": "Of the dozens of Tyrannosaurus rex skeletons excavated so far, the one known as Sue, now displayed at Chicago's Field Museum, is the most complete specimen of the species, with about ninety percent of its bones intact."
+  "full": "Of the dozens of Tyrannosaurus rex skeletons excavated so far, the one known as Sue, now displayed at Chicago's Field Museum, is the most complete specimen of the species, with about ninety percent of its bones intact.",
+  "ex": {
+   "hint": "One compared with dozens → superlative → 'the most complete'",
+   "parse": [
+    [
+     "Of the dozens of Tyrannosaurus rex skeletons excavated so far,",
+     "X"
+    ],
+    [
+     "the one",
+     "S"
+    ],
+    [
+     "known as Sue,",
+     "X"
+    ],
+    [
+     "now displayed at Chicago's Field Museum,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the most complete",
+     "T"
+    ],
+    [
+     "specimen",
+     "O"
+    ],
+    [
+     "of the species,",
+     "X"
+    ],
+    [
+     "with about ninety percent of its bones intact.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the one: one skeleton out of dozens"
+    ],
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "the most complete: superlative for three or more"
+    ]
+   ],
+   "check": "Count how many things are compared",
+   "rule": "Use the comparative for two things (the more complete of the two) and 'the' + superlative for three or more (the most complete of all).",
+   "why": "Sue is compared with dozens of skeletons, so the superlative is needed",
+   "trap": {
+    "bad": "the more complete",
+    "badNote": "has 'the' like a superlative, but 'more' compares only two items",
+    "good": "the most complete",
+    "goodNote": "superlative: the best of dozens"
+   },
+   "others": {
+    "0": "more complete a = comparative with no 'than' and wrong word order",
+    "1": "the more complete = comparative for two things, not dozens",
+    "3": "most completely the = an adverb in the wrong order; a noun needs an adjective"
+   }
+  }
  },
  {
   "id": "P26-S06",
@@ -108784,7 +109101,60 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "The verb \"accumulated\" needs a subject, and \"hundreds of thousands of manuscript fragments\" supplies it, completing the main clause. \"because ...\" and \"which ...\" turn the clause into a dependent one so the sentence has no main clause, and \"there\" cannot precede a subject this way.",
-  "full": "In the sealed storeroom of a medieval synagogue in Cairo, hundreds of thousands of manuscript fragments accumulated over nearly a thousand years, revealing details of trade, family life, and law that no official chronicle recorded."
+  "full": "In the sealed storeroom of a medieval synagogue in Cairo, hundreds of thousands of manuscript fragments accumulated over nearly a thousand years, revealing details of trade, family life, and law that no official chronicle recorded.",
+  "ex": {
+   "hint": "Verb 'accumulated' has no subject → add noun phrase → no connector",
+   "parse": [
+    [
+     "In the sealed storeroom of a medieval synagogue in Cairo,",
+     "X"
+    ],
+    [
+     "hundreds of thousands of manuscript fragments",
+     "T"
+    ],
+    [
+     "accumulated",
+     "V"
+    ],
+    [
+     "over nearly a thousand years,",
+     "X"
+    ],
+    [
+     "revealing details of trade, family life, and law",
+     "X"
+    ],
+    [
+     "that no official chronicle recorded.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "hundreds of thousands of manuscript fragments: the subject"
+    ],
+    [
+     "V",
+     "accumulated: main verb that needs a subject"
+    ]
+   ],
+   "check": "Find the main verb, then look for its subject",
+   "rule": "Every main clause needs its own subject and verb; an opening prepositional phrase (In the room, ...) is never the subject.",
+   "why": "the noun phrase gives 'accumulated' a subject and makes a complete main clause",
+   "trap": {
+    "bad": "which hundreds of thousands of manuscript fragments",
+    "badNote": "'which' looks like it links to 'Cairo', but it turns the only clause into a dependent one",
+    "good": "hundreds of thousands of manuscript fragments",
+    "goodNote": "a plain noun phrase: the subject of 'accumulated'"
+   },
+   "others": {
+    "0": "because hundreds of thousands of manuscript fragments = makes the clause dependent; no main clause remains",
+    "2": "there hundreds of thousands of manuscript fragments = 'there' cannot stand before a subject this way",
+    "3": "which hundreds of thousands of manuscript fragments = a relative clause; the sentence loses its main clause"
+   }
+  }
  },
  {
   "id": "P26-S07",
@@ -108800,7 +109170,72 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "A past unreal condition can drop \"if\" and invert \"had\": \"Had ancient librarians stored\" means \"If ancient librarians had stored\". \"Were\" and \"Should\" cannot be followed by the past form \"stored\", and \"If had\" combines \"if\" with inversion incorrectly.",
   "full": "Had ancient librarians stored duplicate copies of their scrolls in separate buildings, far fewer classical texts might have been lost to fire and neglect.",
-  "qtype": "S12"
+  "qtype": "S12",
+  "ex": {
+   "hint": "No 'if' + past result 'might have been' → inverted 'Had' + subject",
+   "parse": [
+    [
+     "Had",
+     "T"
+    ],
+    [
+     "ancient librarians",
+     "S"
+    ],
+    [
+     "stored",
+     "V"
+    ],
+    [
+     "duplicate copies of their scrolls",
+     "O"
+    ],
+    [
+     "in separate buildings,",
+     "X"
+    ],
+    [
+     "far fewer classical texts",
+     "S"
+    ],
+    [
+     "might have been lost",
+     "V"
+    ],
+    [
+     "to fire and neglect.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had: replaces 'if ... had'"
+    ],
+    [
+     "V",
+     "stored: past participle after 'had'"
+    ],
+    [
+     "V",
+     "might have been lost: past unreal result"
+    ]
+   ],
+   "check": "Check the result clause's verb form",
+   "rule": "In a past unreal condition, 'if' can be dropped and 'had' moved before the subject (Had I known = If I had known).",
+   "why": "'Had ancient librarians stored' = 'If ancient librarians had stored', matching 'might have been lost'",
+   "trap": {
+    "bad": "If had",
+    "badNote": "combines the familiar 'if' with 'had', but you cannot use 'if' and inversion together",
+    "good": "Had",
+    "goodNote": "inverted past condition: 'Had' + subject + past participle"
+   },
+   "others": {
+    "1": "If had = uses 'if' and inversion together; it should be 'If ... had' or 'Had' alone",
+    "2": "Were = cannot be followed by the past form 'stored'",
+    "3": "Should = takes a base verb ('should ... store') and is for future conditions"
+   }
+  }
  },
  {
   "id": "P26-S08",
@@ -108816,7 +109251,72 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "The structure \"The more ..., the less ...\" requires \"the\" before both comparatives, so \"the less quickly\" is correct. \"less quickly\" omits \"the\", breaking the parallel pattern, and \"the lesser quickly\" uses an adjective form where an adverb comparative is needed.",
   "full": "The more carefully a museum controls the temperature and humidity of its storage rooms, the less quickly its textiles and paper artifacts are likely to deteriorate.",
-  "qtype": "S16"
+  "qtype": "S16",
+  "ex": {
+   "hint": "'The more ..., ' → second half needs 'the' + comparative → 'the less quickly'",
+   "parse": [
+    [
+     "The more carefully",
+     ""
+    ],
+    [
+     "a museum",
+     "S"
+    ],
+    [
+     "controls",
+     "V"
+    ],
+    [
+     "the temperature and humidity",
+     "O"
+    ],
+    [
+     "of its storage rooms,",
+     "X"
+    ],
+    [
+     "the less quickly",
+     "T"
+    ],
+    [
+     "its textiles and paper artifacts",
+     "S"
+    ],
+    [
+     "are likely to deteriorate.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the less quickly: 'the' + comparative adverb"
+    ],
+    [
+     "S",
+     "its textiles and paper artifacts: subject of the second clause"
+    ],
+    [
+     "V",
+     "are likely to deteriorate: verb modified by an adverb"
+    ]
+   ],
+   "check": "Look for 'The more' at the start of the sentence",
+   "rule": "The double comparative uses 'the' + comparative in both halves (The sooner we leave, the earlier we arrive).",
+   "why": "the pattern 'The more ..., the less ...' needs 'the' before both comparatives",
+   "trap": {
+    "bad": "less quickly",
+    "badNote": "has the right comparative, but it drops the 'the' the pattern needs",
+    "good": "the less quickly",
+    "goodNote": "matches 'The more carefully': 'the' + comparative adverb"
+   },
+   "others": {
+    "0": "less quickly = missing 'the', so it breaks the parallel pattern",
+    "2": "less quickly than = adds 'than', which this pattern does not use",
+    "3": "the lesser quickly = 'lesser' is an adjective; an adverb comparative is needed"
+   }
+  }
  },
  {
   "id": "P26-S09",
@@ -108832,7 +109332,64 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "The phrase between the commas is an appositive, a noun phrase that renames \"Melvil Dewey\": \"an American librarian and educator\". \"was an American librarian\" adds a second verb before the main verb \"published\", and \"who an American librarian\" is a relative clause with no verb.",
   "full": "Melvil Dewey, an American librarian and educator, published a decimal classification system in 1876 that many public and school libraries still use to organize their nonfiction shelves.",
-  "qtype": "S08"
+  "qtype": "S08",
+  "ex": {
+   "hint": "Commas after a name + main verb 'published' → appositive noun phrase",
+   "parse": [
+    [
+     "Melvil Dewey,",
+     "S"
+    ],
+    [
+     "an American librarian and educator,",
+     "T"
+    ],
+    [
+     "published",
+     "V"
+    ],
+    [
+     "a decimal classification system",
+     "O"
+    ],
+    [
+     "in 1876",
+     "X"
+    ],
+    [
+     "that many public and school libraries still use to organize their nonfiction shelves.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Melvil Dewey: subject"
+    ],
+    [
+     "V",
+     "published: the main verb"
+    ],
+    [
+     "T",
+     "an American librarian and educator: appositive renaming the subject"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "An appositive is a noun phrase between commas that renames a noun and has no verb (Paris, the capital of France, is large).",
+   "why": "the noun phrase renames 'Melvil Dewey' without adding a second verb",
+   "trap": {
+    "bad": "was an American librarian",
+    "badNote": "gives true information, but 'was' is a second main verb before 'published'",
+    "good": "an American librarian",
+    "goodNote": "a noun phrase that renames 'Melvil Dewey'"
+   },
+   "others": {
+    "0": "was an American librarian = a second verb; the sentence already has 'published'",
+    "2": "who an American librarian = a relative clause with no verb",
+    "3": "he an American librarian = an extra subject with no verb"
+   }
+  }
  },
  {
   "id": "P26-S10",
@@ -108848,7 +109405,68 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "\"Information\" is an uncountable noun, so it takes \"a great deal of.\" \"a great many,\" \"many,\" and \"a large number of\" are used only with plural countable nouns.",
-  "full": "Oral history projects, in which trained interviewers record the recollections of ordinary people, have preserved a great deal of information about rural life that never appeared in newspapers or government reports."
+  "full": "Oral history projects, in which trained interviewers record the recollections of ordinary people, have preserved a great deal of information about rural life that never appeared in newspapers or government reports.",
+  "ex": {
+   "hint": "'information' is uncountable → 'a great deal of'",
+   "parse": [
+    [
+     "Oral history projects,",
+     "S"
+    ],
+    [
+     "in which trained interviewers record the recollections of ordinary people,",
+     "X"
+    ],
+    [
+     "have preserved",
+     "V"
+    ],
+    [
+     "a great deal of",
+     "T"
+    ],
+    [
+     "information",
+     "O"
+    ],
+    [
+     "about rural life",
+     "X"
+    ],
+    [
+     "that never appeared in newspapers or government reports.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "information: uncountable noun"
+    ],
+    [
+     "T",
+     "a great deal of: quantifier for uncountable nouns"
+    ],
+    [
+     "V",
+     "have preserved: plural verb for 'projects'"
+    ]
+   ],
+   "check": "Check whether the noun after the blank is countable",
+   "rule": "Use a great deal of / much with uncountable nouns (a great deal of time) and many / a great many / a large number of with plural count nouns (many books).",
+   "why": "'information' is uncountable, so it takes 'a great deal of'",
+   "trap": {
+    "bad": "a large number of",
+    "badNote": "sounds like 'a lot', but 'number' is only for countable plurals",
+    "good": "a great deal of",
+    "goodNote": "the quantifier for uncountable nouns like 'information'"
+   },
+   "others": {
+    "0": "a great many = used only with plural countable nouns",
+    "1": "many = used only with plural countable nouns",
+    "2": "a large number of = used only with plural countable nouns"
+   }
+  }
  },
  {
   "id": "P26-S11",
@@ -108864,7 +109482,64 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "When a sentence begins with a place expression, the verb may come before the subject: \"lies a medieval book of hours\". \"a medieval book of hours lying\" has no finite verb, and \"does ... lie\" uses auxiliary inversion, which applies to negative expressions, not to place expressions.",
   "full": "Inside the glass case at the center of the gallery lies a medieval book of hours, its pages opened to a richly illuminated scene of peasants harvesting wheat.",
-  "qtype": "S13"
+  "qtype": "S13",
+  "ex": {
+   "hint": "Opening place phrase → verb before subject → 'lies a medieval book of hours'",
+   "parse": [
+    [
+     "Inside the glass case",
+     ""
+    ],
+    [
+     "at the center of the gallery",
+     "X"
+    ],
+    [
+     "lies a medieval book of hours,",
+     "T"
+    ],
+    [
+     "its pages opened",
+     "X"
+    ],
+    [
+     "to a richly illuminated scene",
+     "X"
+    ],
+    [
+     "of peasants harvesting wheat.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "lies a medieval book of hours: verb + subject after a place phrase"
+    ],
+    [
+     "V",
+     "lies: the finite main verb"
+    ],
+    [
+     "S",
+     "a medieval book of hours: singular subject after the verb"
+    ]
+   ],
+   "check": "Check whether the sentence has a finite verb",
+   "rule": "After an opening place expression, the main verb can come before the subject with no auxiliary (On the hill stands a castle).",
+   "why": "after the place phrase, the verb 'lies' comes before the subject and gives the sentence its finite verb",
+   "trap": {
+    "bad": "does a medieval book of hours lie",
+    "badNote": "is an inversion, but 'does' inversion is for negative openers, not place phrases",
+    "good": "lies a medieval book of hours",
+    "goodNote": "place-phrase inversion: main verb + subject"
+   },
+   "others": {
+    "0": "a medieval book of hours lying = no finite verb, so no complete clause",
+    "1": "does a medieval book of hours lie = auxiliary inversion belongs after negative expressions",
+    "3": "a medieval book of hours it lies = 'it' repeats the subject"
+   }
+  }
  },
  {
   "id": "P26-S12",
@@ -108880,7 +109555,72 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "An adjective followed by a result clause takes the pattern \"so + adjective + that\": \"so great that the museum extended\". \"such\" must be followed by a noun phrase, and \"too great that\" is not a standard result structure.",
   "full": "Public interest in the traveling exhibition of ancient Egyptian artifacts was so great that the museum extended its opening hours into the evening for several weeks.",
-  "qtype": "S19"
+  "qtype": "S19",
+  "ex": {
+   "hint": "Adjective 'great' + result clause → 'so + adjective + that'",
+   "parse": [
+    [
+     "Public interest",
+     "S"
+    ],
+    [
+     "in the traveling exhibition of ancient Egyptian artifacts",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "so great that",
+     "T"
+    ],
+    [
+     "the museum",
+     "S"
+    ],
+    [
+     "extended",
+     "V"
+    ],
+    [
+     "its opening hours",
+     "O"
+    ],
+    [
+     "into the evening for several weeks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "so great that: so + adjective + that"
+    ],
+    [
+     "S",
+     "the museum: subject of the result clause"
+    ],
+    [
+     "V",
+     "extended: verb of the result clause"
+    ]
+   ],
+   "check": "Check whether an adjective or a noun comes after the blank word",
+   "rule": "Use so + adjective/adverb + that (so cold that we stayed in) and such + noun phrase + that (such a cold day that ...).",
+   "why": "'great' is an adjective with a result clause, so 'so great that' is right",
+   "trap": {
+    "bad": "such great that",
+    "badNote": "also shows result, but 'such' needs a noun ('such great interest that')",
+    "good": "so great that",
+    "goodNote": "so + adjective + that + result clause"
+   },
+   "others": {
+    "1": "such great that = 'such' must be followed by a noun phrase",
+    "2": "so great as = 'so ... as' does not introduce a result clause",
+    "3": "too great that = 'too' is followed by 'to', not a 'that' clause"
+   }
+  }
  },
  {
   "id": "P26-S13",
@@ -108896,7 +109636,72 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "This is a cleft sentence that emphasizes the bequest: \"It was ... that provided\". \"Because of\" leaves the clause \"that provided\" without a main subject and verb, and \"What was\" turns the statement into an incomplete question. \"Being\" is a participle, so it gives the sentence no subject or finite verb.",
   "full": "It was the bequest of the British scientist James Smithson that provided the initial funds for the Smithsonian Institution, which Congress formally established in 1846.",
-  "qtype": "S21"
+  "qtype": "S21",
+  "ex": {
+   "hint": "'... that provided' → cleft sentence → 'It was' + focus + that",
+   "parse": [
+    [
+     "It was",
+     "T"
+    ],
+    [
+     "the bequest",
+     "O"
+    ],
+    [
+     "of the British scientist James Smithson",
+     "X"
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "provided",
+     "V"
+    ],
+    [
+     "the initial funds",
+     "O"
+    ],
+    [
+     "for the Smithsonian Institution,",
+     "X"
+    ],
+    [
+     "which Congress formally established in 1846.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It was: subject + verb of the cleft"
+    ],
+    [
+     "O",
+     "the bequest: the emphasized part"
+    ],
+    [
+     "V",
+     "provided: verb of the 'that' clause"
+    ]
+   ],
+   "check": "Look for 'that' after the noun phrase",
+   "rule": "A cleft sentence uses It is/was + focus + that/who to emphasize one part (It was Mary who called).",
+   "why": "'It was ... that provided' gives the sentence a subject and verb and emphasizes the bequest",
+   "trap": {
+    "bad": "Because of",
+    "badNote": "fits before a noun phrase, but then 'that provided' has no main clause",
+    "good": "It was",
+    "goodNote": "the 'It was ... that' cleft frame"
+   },
+   "others": {
+    "0": "Being = a participle; it gives no subject or finite verb",
+    "1": "Because of = a preposition; the sentence is left with no main subject and verb",
+    "3": "What was = makes an incomplete question"
+   }
+  }
  },
  {
   "id": "P26-S14",
@@ -108912,7 +109717,88 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "Adjectives before a noun normally follow the order size, age, then material, so \"large old oak\" is correct. The other choices place the material word \"oak\" or the age word \"old\" out of that natural sequence.",
-  "full": "Before digital databases replaced them, readers searched for titles by flipping through the index cards stored in the library's large old oak cabinets, some of which held more than sixty drawers."
+  "full": "Before digital databases replaced them, readers searched for titles by flipping through the index cards stored in the library's large old oak cabinets, some of which held more than sixty drawers.",
+  "ex": {
+   "hint": "Several adjectives before a noun → order size, age, material",
+   "parse": [
+    [
+     "Before",
+     ""
+    ],
+    [
+     "digital databases",
+     "S"
+    ],
+    [
+     "replaced",
+     "V"
+    ],
+    [
+     "them,",
+     "O"
+    ],
+    [
+     "readers",
+     "S"
+    ],
+    [
+     "searched",
+     "V"
+    ],
+    [
+     "for titles",
+     "X"
+    ],
+    [
+     "by flipping through the index cards",
+     "X"
+    ],
+    [
+     "stored in the library's",
+     ""
+    ],
+    [
+     "large old oak",
+     "T"
+    ],
+    [
+     "cabinets,",
+     ""
+    ],
+    [
+     "some of which held more than sixty drawers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "large old oak: size, then age, then material"
+    ],
+    [
+     "S",
+     "readers: subject of the main clause"
+    ],
+    [
+     "V",
+     "searched: main verb"
+    ]
+   ],
+   "check": "Sort the adjectives by type",
+   "rule": "Adjectives before a noun follow a fixed order: opinion, size, age, shape, color, origin, material, purpose (a big old wooden box).",
+   "why": "size 'large' comes before age 'old', and material 'oak' comes last",
+   "trap": {
+    "bad": "old oak large",
+    "badNote": "uses the same three words, but puts size last",
+    "good": "large old oak",
+    "goodNote": "natural order: size, age, material"
+   },
+   "others": {
+    "0": "oak large old = the material 'oak' comes first, but it should be last",
+    "1": "old oak large = the size 'large' should come first",
+    "2": "oak old large = material and size are both out of order"
+   }
+  }
  },
  {
   "id": "P26-S15",
@@ -108928,7 +109814,68 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "The correlative \"not only ... but also\" must join parallel elements; \"preserves\" is matched by \"but also collects\". \"and also it collects\" breaks the correlative pair, and \"but also collection of\" pairs a verb with a noun.",
   "full": "The British Library not only preserves millions of printed books but also collects sound recordings, patents, and postage stamps gathered from around the world.",
-  "qtype": "S22"
+  "qtype": "S22",
+  "ex": {
+   "hint": "'not only' + verb → 'but also' + verb → 'but also collects'",
+   "parse": [
+    [
+     "The British Library",
+     "S"
+    ],
+    [
+     "not only",
+     ""
+    ],
+    [
+     "preserves",
+     "V"
+    ],
+    [
+     "millions of printed books",
+     "O"
+    ],
+    [
+     "but also collects",
+     "T"
+    ],
+    [
+     "sound recordings, patents, and postage stamps",
+     "O"
+    ],
+    [
+     "gathered from around the world.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "preserves: verb after 'not only'"
+    ],
+    [
+     "T",
+     "but also collects: matching verb after 'but also'"
+    ],
+    [
+     "S",
+     "The British Library: singular subject of both verbs"
+    ]
+   ],
+   "check": "Find what follows 'not only'",
+   "rule": "'Not only ... but also' must join the same kind of word (not only sings but also dances).",
+   "why": "'preserves' after 'not only' is matched by the verb 'collects' after 'but also'",
+   "trap": {
+    "bad": "and also it collects",
+    "badNote": "sounds natural, but 'not only' must pair with 'but also'",
+    "good": "but also collects",
+    "goodNote": "completes the pair and matches the verb 'preserves'"
+   },
+   "others": {
+    "1": "but collecting also = '-ing' does not match 'preserves', and 'also' is misplaced",
+    "2": "and also it collects = breaks the 'not only ... but also' pair and adds a subject",
+    "3": "but also collection of = pairs the verb 'preserves' with a noun"
+   }
+  }
  },
  {
   "id": "P26-W01",
@@ -108986,7 +109933,72 @@ const masterQuestions = [
   "answer": 0,
   "correction": "and also → but also",
   "explanation": "The paired conjunction \"not only\" must be completed by \"but also,\" so \"and also\" should be \"but also.\" \"helps\" is correct because its subject is \"that,\" which refers to the singular \"a practice.\"",
-  "full": "Many neighborhood libraries now lend not only books but also cake pans, sewing machines, and garden tools, a practice that supporters say helps households avoid buying items they rarely use."
+  "full": "Many neighborhood libraries now lend not only books but also cake pans, sewing machines, and garden tools, a practice that supporters say helps households avoid buying items they rarely use.",
+  "ex": {
+   "hint": "'not only' appears → must pair with 'but also'",
+   "parse": [
+    [
+     "Many neighborhood libraries",
+     "S"
+    ],
+    [
+     "now",
+     ""
+    ],
+    [
+     "lend",
+     "V"
+    ],
+    [
+     "not only books",
+     "O"
+    ],
+    [
+     "but also",
+     "T"
+    ],
+    [
+     "cake pans, sewing machines, and garden tools,",
+     "O"
+    ],
+    [
+     "a practice that supporters say",
+     "X"
+    ],
+    [
+     "helps households avoid buying items they rarely use.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "lend: main verb"
+    ],
+    [
+     "O",
+     "not only books: first half of the pair"
+    ],
+    [
+     "T",
+     "but also: the required second half"
+    ]
+   ],
+   "check": "Look for the first half of a paired conjunction",
+   "rule": "Paired conjunctions have fixed partners: not only ... but also, either ... or, neither ... nor, both ... and (not only cheap but also fast).",
+   "why": "'not only' must be completed by 'but also', not 'and also'",
+   "trap": {
+    "bad": "and also",
+    "badNote": "means 'in addition', so it seems fine, but 'not only' takes 'but also'",
+    "good": "but also",
+    "goodNote": "the fixed partner of 'not only'"
+   },
+   "others": {
+    "1": "a practice: correct noun phrase that renames the lending of these items",
+    "2": "supporters: correct plural subject of 'say'",
+    "3": "helps: correct singular verb; its subject 'that' refers to 'a practice'"
+   }
+  }
  },
  {
   "id": "P26-W02",
@@ -109044,7 +110056,84 @@ const masterQuestions = [
   "correction": "them → it",
   "explanation": "The pronoun refers to the singular noun \"item\" (\"object\"), so it must be the singular \"it\", not the plural \"them\".",
   "full": "When a museum acquires an object of uncertain origin, curators are expected to trace the item's history of ownership before placing it on public display.",
-  "qtype": "W03"
+  "qtype": "W03",
+  "ex": {
+   "hint": "Pronoun refers to 'the item' (one object) → singular 'it'",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "a museum",
+     "S"
+    ],
+    [
+     "acquires",
+     "V"
+    ],
+    [
+     "an object",
+     "O"
+    ],
+    [
+     "of uncertain origin,",
+     "X"
+    ],
+    [
+     "curators",
+     "S"
+    ],
+    [
+     "are expected",
+     "V"
+    ],
+    [
+     "to trace the item's history of ownership",
+     "O"
+    ],
+    [
+     "before placing",
+     ""
+    ],
+    [
+     "it",
+     "T"
+    ],
+    [
+     "on public display.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "an object: singular noun, the antecedent"
+    ],
+    [
+     "S",
+     "curators: plural, but not the antecedent"
+    ],
+    [
+     "T",
+     "it: singular pronoun for the object"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun must agree in number with the noun it replaces: one thing takes it (the box and its lid), more than one takes them.",
+   "why": "'them' refers to the single object ('the item'), so it must be 'it'",
+   "trap": {
+    "bad": "them",
+    "badNote": "sounds natural near the plural 'curators', but it is the one object that is displayed",
+    "good": "it",
+    "goodNote": "singular, like 'an object' / 'the item'"
+   },
+   "others": {
+    "0": "acquires: correct singular verb for 'a museum'",
+    "1": "uncertain: correct adjective modifying 'origin'",
+    "2": "are expected: correct plural passive verb for 'curators'"
+   }
+  }
  },
  {
   "id": "P26-W03",
@@ -109102,7 +110191,88 @@ const masterQuestions = [
   "correction": "careful arranged → carefully arranged",
   "explanation": "A participle used as an adjective (\"arranged\") must be modified by an adverb, so \"careful\" should be \"carefully\".",
   "full": "The newly renovated reading room of the city library is especially popular with students, who find its tall windows and carefully arranged desks ideal for long hours of study.",
-  "qtype": "W06"
+  "qtype": "W06",
+  "ex": {
+   "hint": "Word before participle 'arranged' → must be an adverb → 'carefully'",
+   "parse": [
+    [
+     "The newly renovated reading room",
+     "S"
+    ],
+    [
+     "of the city library",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "especially popular",
+     "O"
+    ],
+    [
+     "with students,",
+     "X"
+    ],
+    [
+     "who",
+     "S"
+    ],
+    [
+     "find",
+     "V"
+    ],
+    [
+     "its tall windows and",
+     "O"
+    ],
+    [
+     "carefully arranged",
+     "T"
+    ],
+    [
+     "desks",
+     "O"
+    ],
+    [
+     "ideal",
+     "O"
+    ],
+    [
+     "for long hours of study.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "carefully arranged: adverb + participle"
+    ],
+    [
+     "O",
+     "desks: noun described by 'arranged'"
+    ],
+    [
+     "V",
+     "find: verb of the 'who' clause"
+    ]
+   ],
+   "check": "Ask what word the underlined word modifies",
+   "rule": "Adjectives describe nouns (a careful worker); adverbs describe verbs, adjectives and participles (carefully arranged, very tall).",
+   "why": "'careful' modifies the participle 'arranged', so it must be the adverb 'carefully'",
+   "trap": {
+    "bad": "careful arranged",
+    "badNote": "'careful' seems to describe the desks, but it actually modifies 'arranged'",
+    "good": "carefully arranged",
+    "goodNote": "an adverb modifying the participle 'arranged'"
+   },
+   "others": {
+    "0": "newly renovated: correct adverb 'newly' modifying the participle 'renovated'",
+    "1": "especially: correct adverb modifying the adjective 'popular'",
+    "3": "ideal for: correct adjective complement after 'find ... desks' with 'for'"
+   }
+  }
  },
  {
   "id": "P26-W04",
@@ -109160,7 +110330,68 @@ const masterQuestions = [
   "correction": "museum → museums",
   "explanation": "The quantifier \"Several\" requires a plural count noun, and the plural verb \"have\" confirms it, so \"museum\" must be \"museums\".",
   "full": "Several museums in Europe have returned looted artworks to the families of their original owners after lengthy investigations into forced sales during the Second World War.",
-  "qtype": "W08"
+  "qtype": "W08",
+  "ex": {
+   "hint": "'Several' + plural verb 'have' → plural noun 'museums'",
+   "parse": [
+    [
+     "Several museums",
+     "T"
+    ],
+    [
+     "in Europe",
+     "X"
+    ],
+    [
+     "have returned",
+     "V"
+    ],
+    [
+     "looted artworks",
+     "O"
+    ],
+    [
+     "to the families of their original owners",
+     "X"
+    ],
+    [
+     "after lengthy investigations",
+     "X"
+    ],
+    [
+     "into forced sales",
+     "X"
+    ],
+    [
+     "during the Second World War.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "museums: plural noun after 'Several'"
+    ],
+    [
+     "V",
+     "have returned: plural verb confirms a plural subject"
+    ]
+   ],
+   "check": "Check the noun after the quantifier",
+   "rule": "Quantifiers like several, many, a few and both take plural count nouns (several books, many cities).",
+   "why": "'Several' needs a plural noun, and 'have' confirms it, so 'museum' must be 'museums'",
+   "trap": {
+    "bad": "museum",
+    "badNote": "looks like a normal noun, but 'Several' cannot take a singular",
+    "good": "museums",
+    "goodNote": "plural, matching 'Several' and 'have'"
+   },
+   "others": {
+    "1": "returned: correct past participle after 'have'",
+    "2": "lengthy: correct adjective modifying 'investigations'",
+    "3": "forced sales: correct noun phrase after 'into'"
+   }
+  }
  },
  {
   "id": "P26-W05",
@@ -109218,7 +110449,80 @@ const masterQuestions = [
   "correction": "large amount of → large number of",
   "explanation": "\"Diaries, maps, and letters\" are countable plural nouns, so they take \"a large number of\"; \"amount\" is used with uncountable nouns such as \"funding\".",
   "full": "Because the historical society receives very little funding from the state, fewer than a dozen staff members must care for a large number of diaries, maps, and letters donated by local families.",
-  "qtype": "W10"
+  "qtype": "W10",
+  "ex": {
+   "hint": "'diaries, maps, and letters' are countable → 'number', not 'amount'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "the historical society",
+     "S"
+    ],
+    [
+     "receives",
+     "V"
+    ],
+    [
+     "very little funding",
+     "O"
+    ],
+    [
+     "from the state,",
+     "X"
+    ],
+    [
+     "fewer than a dozen staff members",
+     "S"
+    ],
+    [
+     "must care for",
+     "V"
+    ],
+    [
+     "a large number of",
+     "T"
+    ],
+    [
+     "diaries, maps, and letters",
+     "O"
+    ],
+    [
+     "donated by local families.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "diaries, maps, and letters: plural countable nouns"
+    ],
+    [
+     "T",
+     "a large number of: for countable nouns"
+    ],
+    [
+     "O",
+     "very little funding: uncountable, so 'little' is right there"
+    ]
+   ],
+   "check": "Check whether the noun after the quantifier is countable",
+   "rule": "Use amount / little / much with uncountable nouns (a large amount of money) and number / few / many with countable nouns (a large number of coins).",
+   "why": "'diaries, maps, and letters' can be counted, so 'amount of' must be 'number of'",
+   "trap": {
+    "bad": "large amount of",
+    "badNote": "sounds like 'a lot of', but 'amount' is for uncountable nouns",
+    "good": "large number of",
+    "goodNote": "the right quantity word for countable plurals"
+   },
+   "others": {
+    "0": "very little: correct with the uncountable noun 'funding'",
+    "1": "fewer: correct with the countable 'staff members'",
+    "3": "donated by: correct past participle phrase with passive meaning"
+   }
+  }
  },
  {
   "id": "P26-W06",
@@ -109276,7 +110580,92 @@ const masterQuestions = [
   "correction": "to request → request",
   "explanation": "A modal such as \"can\" is followed by the base form of the verb without \"to\", so \"can to request\" should be \"can request\".",
   "full": "Visitors to the archive must register at the front desk, present a valid form of identification, and agree to the rules of the reading room before they can request boxes of original documents.",
-  "qtype": "W11"
+  "qtype": "W11",
+  "ex": {
+   "hint": "Modal 'can' → base verb, no 'to' → 'can request'",
+   "parse": [
+    [
+     "Visitors",
+     "S"
+    ],
+    [
+     "to the archive",
+     "X"
+    ],
+    [
+     "must register",
+     "V"
+    ],
+    [
+     "at the front desk,",
+     "X"
+    ],
+    [
+     "present",
+     "V"
+    ],
+    [
+     "a valid form of identification,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "agree to",
+     "V"
+    ],
+    [
+     "the rules of the reading room",
+     "O"
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "can request",
+     "T"
+    ],
+    [
+     "boxes of original documents.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: subject of the 'before' clause"
+    ],
+    [
+     "T",
+     "can request: modal + base verb"
+    ],
+    [
+     "V",
+     "must register: same modal + base pattern"
+    ]
+   ],
+   "check": "Look at the word right after a modal",
+   "rule": "Modals (can, must, should, will) are followed by the base form without 'to' (can swim, not can to swim).",
+   "why": "'can' is a modal, so it takes the base form 'request' without 'to'",
+   "trap": {
+    "bad": "to request",
+    "badNote": "looks like a normal infinitive, but a modal never takes 'to'",
+    "good": "request",
+    "goodNote": "base form after the modal 'can'"
+   },
+   "others": {
+    "0": "must register: correct modal + base form",
+    "1": "present: correct base form, parallel with 'register'",
+    "2": "agree to: correct base form, parallel; 'agree to' + noun"
+   }
+  }
  },
  {
   "id": "P26-W07",
@@ -109334,7 +110723,68 @@ const masterQuestions = [
   "correction": "gave → given",
   "explanation": "The past perfect is formed with \"had\" plus the past participle; the past participle of \"give\" is \"given\", not the simple past \"gave\".",
   "full": "By the time the museum opened its new wing, donors had given more than two thousand objects, most of which had never been exhibited publicly.",
-  "qtype": "W12"
+  "qtype": "W12",
+  "ex": {
+   "hint": "'had' + past participle → 'given', not past 'gave'",
+   "parse": [
+    [
+     "By the time",
+     ""
+    ],
+    [
+     "the museum",
+     "S"
+    ],
+    [
+     "opened",
+     "V"
+    ],
+    [
+     "its new wing,",
+     "O"
+    ],
+    [
+     "donors",
+     "S"
+    ],
+    [
+     "had given",
+     "T"
+    ],
+    [
+     "more than two thousand objects,",
+     "O"
+    ],
+    [
+     "most of which had never been exhibited publicly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "donors: subject of the main clause"
+    ],
+    [
+     "T",
+     "had given: past perfect = had + past participle"
+    ]
+   ],
+   "check": "Check the verb form after 'had'",
+   "rule": "Perfect tenses use have/has/had + past participle; irregular verbs have special forms (give-gave-given, write-wrote-written).",
+   "why": "after 'had', the past participle 'given' is needed, not the simple past 'gave'",
+   "trap": {
+    "bad": "gave",
+    "badNote": "is a real past form of 'give', but 'had' needs the participle",
+    "good": "given",
+    "goodNote": "the past participle of 'give'"
+   },
+   "others": {
+    "0": "opened: correct simple past in the time clause",
+    "2": "most of which: correct relative phrase referring to 'objects'",
+    "3": "exhibited: correct past participle in the passive 'had never been exhibited'"
+   }
+  }
  },
  {
   "id": "P26-W08",
@@ -109392,7 +110842,56 @@ const masterQuestions = [
   "correction": "surprising → surprised",
   "explanation": "The researchers experience the feeling, and \"by\" introduces its cause, so the past participle \"surprised\" is required; \"surprising\" would describe something that causes surprise.",
   "full": "Researchers who study the diaries of early settlers are often surprised by how frankly the writers described their daily hardships.",
-  "qtype": "W13"
+  "qtype": "W13",
+  "ex": {
+   "hint": "People feel the emotion + 'by' → '-ed' adjective 'surprised'",
+   "parse": [
+    [
+     "Researchers",
+     "S"
+    ],
+    [
+     "who study the diaries of early settlers",
+     "X"
+    ],
+    [
+     "are often",
+     "V"
+    ],
+    [
+     "surprised",
+     "T"
+    ],
+    [
+     "by how frankly the writers described their daily hardships.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Researchers: the people who feel surprise"
+    ],
+    [
+     "T",
+     "surprised: -ed adjective for the person's feeling"
+    ]
+   ],
+   "check": "Ask who feels the emotion",
+   "rule": "Use -ed for the person who feels it (I am bored) and -ing for the thing that causes it (a boring film).",
+   "why": "the researchers feel the surprise and 'by' gives the cause, so 'surprised' is needed",
+   "trap": {
+    "bad": "surprising",
+    "badNote": "looks fine after 'are', but it would mean the researchers cause surprise",
+    "good": "surprised",
+    "goodNote": "the researchers feel the surprise"
+   },
+   "others": {
+    "0": "who: correct relative pronoun for people ('Researchers')",
+    "2": "frankly: correct adverb modifying 'described'",
+    "3": "their: correct plural possessive referring to 'the writers'"
+   }
+  }
  },
  {
   "id": "P26-W09",
@@ -109450,7 +110949,88 @@ const masterQuestions = [
   "answer": 3,
   "correction": "theirs → their",
   "explanation": "Before a noun phrase such as \"children's sections,\" the possessive determiner \"their\" is required; \"theirs\" is an independent possessive pronoun that stands without a noun. \"knowing\" correctly introduces a participial phrase whose subject is \"Librarians.\"",
-  "full": "Librarians who plan story hours for toddlers often choose picture books with repetitive rhymes, knowing that such texts build early vocabulary, and many branches have expanded their children's sections accordingly."
+  "full": "Librarians who plan story hours for toddlers often choose picture books with repetitive rhymes, knowing that such texts build early vocabulary, and many branches have expanded their children's sections accordingly.",
+  "ex": {
+   "hint": "Possessive before a noun 'children's sections' → determiner 'their'",
+   "parse": [
+    [
+     "Librarians",
+     "S"
+    ],
+    [
+     "who plan story hours for toddlers",
+     "X"
+    ],
+    [
+     "often choose",
+     "V"
+    ],
+    [
+     "picture books",
+     "O"
+    ],
+    [
+     "with repetitive rhymes,",
+     "X"
+    ],
+    [
+     "knowing that such texts build early vocabulary,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "many branches",
+     "S"
+    ],
+    [
+     "have expanded",
+     "V"
+    ],
+    [
+     "their",
+     "T"
+    ],
+    [
+     "children's sections",
+     "O"
+    ],
+    [
+     "accordingly.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many branches: subject of the second clause"
+    ],
+    [
+     "V",
+     "have expanded: verb needing an object"
+    ],
+    [
+     "T",
+     "their: possessive placed before a noun"
+    ]
+   ],
+   "check": "Check whether a noun follows the possessive",
+   "rule": "Use my/your/their before a noun (their house) and mine/yours/theirs alone with no noun (the house is theirs).",
+   "why": "a noun follows, so the independent 'theirs' must be the determiner 'their'",
+   "trap": {
+    "bad": "theirs",
+    "badNote": "is a real possessive, but it stands alone and cannot come before a noun",
+    "good": "their",
+    "goodNote": "the possessive form used before 'children's sections'"
+   },
+   "others": {
+    "0": "plan: correct plural verb; 'who' refers to 'Librarians'",
+    "1": "choose: correct plural main verb for 'Librarians'",
+    "2": "knowing: correct participle phrase whose subject is 'Librarians'"
+   }
+  }
  },
  {
   "id": "P26-W10",
@@ -109508,7 +111088,76 @@ const masterQuestions = [
   "correction": "adapting → adapt",
   "explanation": "The items in the series after \"be able to\" are base-form verbs (\"speak\", \"answer\"), so the last item must also be the base form \"adapt\", not \"adapting\".",
   "full": "An effective museum docent must be able to speak clearly, answer unexpected questions from visitors, and adapt each tour to the interests of the group.",
-  "qtype": "W15"
+  "qtype": "W15",
+  "ex": {
+   "hint": "Series after 'be able to': speak, answer → base 'adapt'",
+   "parse": [
+    [
+     "An effective museum docent",
+     "S"
+    ],
+    [
+     "must be able",
+     "V"
+    ],
+    [
+     "to speak clearly,",
+     "O"
+    ],
+    [
+     "answer unexpected questions",
+     "O"
+    ],
+    [
+     "from visitors,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "adapt",
+     "T"
+    ],
+    [
+     "each tour",
+     "O"
+    ],
+    [
+     "to the interests of the group.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "must be able: followed by 'to' + base verbs"
+    ],
+    [
+     "O",
+     "to speak clearly, answer: base-form items in the series"
+    ],
+    [
+     "T",
+     "adapt: base form to match"
+    ]
+   ],
+   "check": "Line up all the items in the series",
+   "rule": "Items joined by and/or must share the same form (to read, write, and count; not to read, write, and counting).",
+   "why": "'speak' and 'answer' are base forms, so 'adapting' must be 'adapt'",
+   "trap": {
+    "bad": "adapting",
+    "badNote": "-ing sounds natural after 'and', but it breaks the base-verb series",
+    "good": "adapt",
+    "goodNote": "base form, parallel with 'speak' and 'answer'"
+   },
+   "others": {
+    "0": "clearly: correct adverb modifying 'speak'",
+    "1": "unexpected: correct adjective modifying 'questions'",
+    "2": "from visitors: correct prepositional phrase saying whose questions"
+   }
+  }
  },
  {
   "id": "P26-W11",
@@ -109566,7 +111215,88 @@ const masterQuestions = [
   "correction": "most largest → largest",
   "explanation": "\"Largest\" is already a superlative, so adding \"most\" is a double superlative; the correct form is \"one of the largest\".",
   "full": "The Louvre in Paris, a former royal palace, is one of the largest art museums in the world, and its collection includes objects ranging from Mesopotamian sculptures to nineteenth-century paintings.",
-  "qtype": "W16"
+  "qtype": "W16",
+  "ex": {
+   "hint": "'largest' is already superlative → drop 'most'",
+   "parse": [
+    [
+     "The Louvre",
+     "S"
+    ],
+    [
+     "in Paris,",
+     "X"
+    ],
+    [
+     "a former royal palace,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one of the",
+     "O"
+    ],
+    [
+     "largest",
+     "T"
+    ],
+    [
+     "art museums in the world,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "its collection",
+     "S"
+    ],
+    [
+     "includes",
+     "V"
+    ],
+    [
+     "objects",
+     "O"
+    ],
+    [
+     "ranging from Mesopotamian sculptures to nineteenth-century paintings.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Louvre: singular subject"
+    ],
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "largest: superlative with -est, no 'most'"
+    ]
+   ],
+   "check": "Check for a double comparative or superlative",
+   "rule": "Use either -est (largest) or most (most beautiful), never both (most largest).",
+   "why": "'largest' is already a superlative, so 'most' must be removed",
+   "trap": {
+    "bad": "most largest",
+    "badNote": "sounds extra strong, but it marks the superlative twice",
+    "good": "largest",
+    "goodNote": "one superlative form: 'one of the largest'"
+   },
+   "others": {
+    "1": "its: correct singular possessive for 'The Louvre'",
+    "2": "includes: correct singular verb for 'its collection'",
+    "3": "ranging: correct participle = 'that range'"
+   }
+  }
  },
  {
   "id": "P26-W12",
@@ -109624,7 +111354,68 @@ const masterQuestions = [
   "correction": "in a world → in the world",
   "explanation": "\"World\" refers to the one unique world and follows a superlative, so it takes the definite article: \"the oldest libraries in the world\".",
   "full": "The Vatican Library, one of the oldest libraries in the world, holds thousands of medieval and Renaissance manuscripts that scholars may consult by application.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "Superlative + unique 'world' → 'in the world'",
+   "parse": [
+    [
+     "The Vatican Library,",
+     "S"
+    ],
+    [
+     "one of the oldest libraries",
+     "X"
+    ],
+    [
+     "in the world,",
+     "T"
+    ],
+    [
+     "holds",
+     "V"
+    ],
+    [
+     "thousands of medieval and Renaissance manuscripts",
+     "O"
+    ],
+    [
+     "that scholars may consult",
+     "X"
+    ],
+    [
+     "by application.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Vatican Library: subject"
+    ],
+    [
+     "V",
+     "holds: main verb"
+    ],
+    [
+     "T",
+     "in the world: unique noun needs 'the'"
+    ]
+   ],
+   "check": "Check the article before a one-of-a-kind noun",
+   "rule": "Unique things take 'the' (the sun, the world), and so does the phrase after a superlative (the tallest building in the city).",
+   "why": "there is only one world, and it follows a superlative, so 'a' must be 'the'",
+   "trap": {
+    "bad": "in a world",
+    "badNote": "'a' is a normal article, but 'world' here is the one unique world",
+    "good": "in the world",
+    "goodNote": "'the' for a unique noun after a superlative"
+   },
+   "others": {
+    "0": "one of: correct before the plural 'the oldest libraries'",
+    "2": "thousands of: correct quantity phrase before a plural noun",
+    "3": "that scholars: correct start of a relative clause; 'that' refers to 'manuscripts'"
+   }
+  }
  },
  {
   "id": "P26-W13",
@@ -109682,7 +111473,80 @@ const masterQuestions = [
   "correction": "immune of → immune to",
   "explanation": "The adjective \"immune\" takes the preposition \"to\" in the sense of being protected from something, so \"immune of\" should be \"immune to\".",
   "full": "Coin collectors who specialize in ancient currency are often highly knowledgeable, but even experts are not immune to mistakes when identifying skillful forgeries.",
-  "qtype": "W19"
+  "qtype": "W19",
+  "ex": {
+   "hint": "Adjective 'immune' takes fixed preposition 'to'",
+   "parse": [
+    [
+     "Coin collectors",
+     "S"
+    ],
+    [
+     "who specialize in ancient currency",
+     "X"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "often highly knowledgeable,",
+     "O"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "even experts",
+     "S"
+    ],
+    [
+     "are not",
+     "V"
+    ],
+    [
+     "immune to",
+     "T"
+    ],
+    [
+     "mistakes",
+     "O"
+    ],
+    [
+     "when identifying skillful forgeries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "even experts: subject of the second clause"
+    ],
+    [
+     "V",
+     "are not: linking verb"
+    ],
+    [
+     "T",
+     "immune to: fixed adjective + preposition"
+    ]
+   ],
+   "check": "Check which preposition the adjective takes",
+   "rule": "Some adjectives take fixed prepositions: immune to, capable of, similar to, responsible for (immune to the disease).",
+   "why": "the fixed pair is 'immune to', not 'immune of'",
+   "trap": {
+    "bad": "immune of",
+    "badNote": "'of' is very common after adjectives, but 'immune' takes 'to'",
+    "good": "immune to",
+    "goodNote": "the fixed pair meaning 'protected from'"
+   },
+   "others": {
+    "0": "who specialize: correct 'who' for people with plural verb; 'specialize in' is fixed",
+    "1": "highly: correct adverb modifying 'knowledgeable'",
+    "3": "when identifying: correct reduced clause = 'when they identify'"
+   }
+  }
  },
  {
   "id": "P26-W14",
@@ -109740,7 +111604,68 @@ const masterQuestions = [
   "correction": "rose → raised",
   "explanation": "\"Rise\" is intransitive and cannot take an object; to collect money, the transitive verb \"raise\" is needed: \"raised more than ten million dollars\".",
   "full": "To fund its renovation, the museum launched a campaign that raised more than ten million dollars from private donors and local businesses.",
-  "qtype": "W20"
+  "qtype": "W20",
+  "ex": {
+   "hint": "Has an object 'ten million dollars' → transitive 'raise' → 'raised'",
+   "parse": [
+    [
+     "To fund its renovation,",
+     "X"
+    ],
+    [
+     "the museum",
+     "S"
+    ],
+    [
+     "launched",
+     "V"
+    ],
+    [
+     "a campaign",
+     "O"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "raised",
+     "T"
+    ],
+    [
+     "more than ten million dollars",
+     "O"
+    ],
+    [
+     "from private donors and local businesses.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "raised: transitive verb that takes an object"
+    ],
+    [
+     "O",
+     "more than ten million dollars: the object"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "Rise (rose, risen) has no object (prices rose); raise (raised, raised) takes an object (they raised money).",
+   "why": "the verb has an object, money, so intransitive 'rose' must be transitive 'raised'",
+   "trap": {
+    "bad": "rose",
+    "badNote": "is a real past verb about going up, but 'rise' cannot take an object",
+    "good": "raised",
+    "goodNote": "past of 'raise', which takes the object 'dollars'"
+   },
+   "others": {
+    "0": "fund: correct base form after 'To' showing purpose",
+    "1": "launched: correct past main verb for 'the museum'",
+    "3": "private: correct adjective modifying 'donors'"
+   }
+  }
  },
  {
   "id": "P26-W15",
@@ -109798,7 +111723,76 @@ const masterQuestions = [
   "correction": "returned back → returned",
   "explanation": "\"Return\" already means \"go or send back\", so \"returned back\" is redundant; \"returned\" alone is correct.",
   "full": "After the exhibition closed, the borrowed paintings were carefully packed in padded crates and returned to the lending museums.",
-  "qtype": "W22"
+  "qtype": "W22",
+  "ex": {
+   "hint": "'return' already means 'go back' → drop 'back'",
+   "parse": [
+    [
+     "After",
+     ""
+    ],
+    [
+     "the exhibition",
+     "S"
+    ],
+    [
+     "closed,",
+     "V"
+    ],
+    [
+     "the borrowed paintings",
+     "S"
+    ],
+    [
+     "were carefully packed",
+     "V"
+    ],
+    [
+     "in padded crates",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "returned",
+     "T"
+    ],
+    [
+     "to the lending museums.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the borrowed paintings: subject of both verbs"
+    ],
+    [
+     "V",
+     "were carefully packed: first passive verb"
+    ],
+    [
+     "T",
+     "returned: needs no 'back'"
+    ]
+   ],
+   "check": "Look for words that repeat the same meaning",
+   "rule": "Avoid redundancy: do not add a word whose meaning is already in another (return, not return back; repeat, not repeat again).",
+   "why": "'return' already includes 'back', so 'returned back' must be 'returned'",
+   "trap": {
+    "bad": "returned back",
+    "badNote": "common in speech, but 'back' repeats the meaning of 'return'",
+    "good": "returned",
+    "goodNote": "the verb alone already means 'sent back'"
+   },
+   "others": {
+    "0": "closed: correct intransitive past verb for 'the exhibition'",
+    "1": "carefully: correct adverb modifying 'packed'",
+    "2": "padded crates: correct noun phrase after 'in'"
+   }
+  }
  },
  {
   "id": "P26-W16",
@@ -109856,7 +111850,80 @@ const masterQuestions = [
   "answer": 2,
   "correction": "because of → because",
   "explanation": "\"Because of\" is a preposition and must be followed by a noun phrase, but here a full clause follows (\"the dome had been fitted\"), so the conjunction \"because\" is needed. \"capable of\" is correct before the gerund \"showing.\"",
-  "full": "Attendance at the natural history museum's planetarium rose sharply last year, largely because the dome had been fitted with a digital projector capable of showing the night sky as it appeared thousands of years ago."
+  "full": "Attendance at the natural history museum's planetarium rose sharply last year, largely because the dome had been fitted with a digital projector capable of showing the night sky as it appeared thousands of years ago.",
+  "ex": {
+   "hint": "Full clause follows ('the dome had been fitted') → conjunction 'because'",
+   "parse": [
+    [
+     "Attendance",
+     "S"
+    ],
+    [
+     "at the natural history museum's planetarium",
+     "X"
+    ],
+    [
+     "rose",
+     "V"
+    ],
+    [
+     "sharply last year,",
+     ""
+    ],
+    [
+     "largely",
+     ""
+    ],
+    [
+     "because",
+     "T"
+    ],
+    [
+     "the dome",
+     "S"
+    ],
+    [
+     "had been fitted",
+     "V"
+    ],
+    [
+     "with a digital projector",
+     "X"
+    ],
+    [
+     "capable of showing the night sky as it appeared thousands of years ago.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the dome: subject of the reason clause"
+    ],
+    [
+     "V",
+     "had been fitted: verb of the reason clause"
+    ],
+    [
+     "T",
+     "because: conjunction before a clause"
+    ]
+   ],
+   "check": "Check whether a noun or a clause follows",
+   "rule": "Because + clause (because it rained); because of + noun phrase (because of the rain).",
+   "why": "a full clause follows, so the preposition 'because of' must be the conjunction 'because'",
+   "trap": {
+    "bad": "because of",
+    "badNote": "gives a reason, but it is a preposition and cannot take a subject + verb",
+    "good": "because",
+    "goodNote": "a conjunction that introduces the clause"
+   },
+   "others": {
+    "0": "rose: correct intransitive past verb; 'attendance rose'",
+    "1": "largely: correct adverb meaning 'mainly' before 'because'",
+    "3": "capable of: correct adjective + 'of' before the gerund 'showing'"
+   }
+  }
  },
  {
   "id": "P26-W17",
@@ -109914,7 +111981,64 @@ const masterQuestions = [
   "correction": "grew → has grown",
   "explanation": "\"Since\" + a starting point describes a period continuing to the present, which requires the present perfect \"has grown\", not the simple past \"grew\".",
   "full": "Since its founding in 1753, the British Museum has grown from a handful of private collections into an institution that attracts millions of visitors each year.",
-  "qtype": "W24"
+  "qtype": "W24",
+  "ex": {
+   "hint": "'Since 1753' → period up to now → present perfect 'has grown'",
+   "parse": [
+    [
+     "Since its founding in 1753,",
+     ""
+    ],
+    [
+     "the British Museum",
+     "S"
+    ],
+    [
+     "has grown",
+     "T"
+    ],
+    [
+     "from a handful of private collections",
+     "X"
+    ],
+    [
+     "into an institution",
+     "O"
+    ],
+    [
+     "that attracts millions of visitors",
+     "X"
+    ],
+    [
+     "each year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the British Museum: singular subject"
+    ],
+    [
+     "T",
+     "has grown: present perfect with 'since'"
+    ]
+   ],
+   "check": "Look for a time marker such as 'since'",
+   "rule": "'Since' + a starting point describes a period up to now and takes the present perfect (She has worked here since 2015).",
+   "why": "'Since 1753' runs to the present, so simple past 'grew' must be 'has grown'",
+   "trap": {
+    "bad": "grew",
+    "badNote": "1753 is in the past, so past tense seems right, but 'since' links it to now",
+    "good": "has grown",
+    "goodNote": "present perfect: from 1753 up to today"
+   },
+   "others": {
+    "1": "an institution: correct singular noun with 'an' before a vowel sound",
+    "2": "attracts: correct present tense for a current habit; singular for 'institution'",
+    "3": "each year: correct time phrase for a regular, repeated fact"
+   }
+  }
  },
  {
   "id": "P26-W18",
@@ -109972,7 +112096,68 @@ const masterQuestions = [
   "correction": "which → who",
   "explanation": "The antecedent \"collector\" is a person, so the relative pronoun must be \"who\"; \"which\" is used for things.",
   "full": "The collector who bequeathed the jade carvings to the museum had spent nearly forty years acquiring them from dealers throughout Asia.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "Antecedent 'collector' is a person → 'who', not 'which'",
+   "parse": [
+    [
+     "The collector",
+     "S"
+    ],
+    [
+     "who",
+     "T"
+    ],
+    [
+     "bequeathed the jade carvings to the museum",
+     "X"
+    ],
+    [
+     "had spent",
+     "V"
+    ],
+    [
+     "nearly forty years",
+     "O"
+    ],
+    [
+     "acquiring them",
+     "O"
+    ],
+    [
+     "from dealers throughout Asia.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The collector: a person, the antecedent"
+    ],
+    [
+     "T",
+     "who: relative pronoun for people"
+    ],
+    [
+     "V",
+     "had spent: main verb after the relative clause"
+    ]
+   ],
+   "check": "Find the noun the relative pronoun refers to",
+   "rule": "Use who for people (the woman who wrote it) and which or that for things (the book which she wrote).",
+   "why": "'which' refers to 'collector', a person, so it must be 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "the clause is near 'jade carvings', but it describes the person 'collector'",
+    "good": "who",
+    "goodNote": "the relative pronoun for people"
+   },
+   "others": {
+    "1": "had spent: correct past perfect for time before the bequest",
+    "2": "acquiring: correct -ing after 'spend time'",
+    "3": "throughout: correct preposition meaning 'all over' Asia"
+   }
+  }
  },
  {
   "id": "P26-W19",
@@ -110030,7 +112215,68 @@ const masterQuestions = [
   "correction": "criterias → criteria",
   "explanation": "\"Criteria\" is already the plural of \"criterion\", so adding -s is incorrect; the correct form is \"several criteria\".",
   "full": "Before accepting a donation, the acquisitions committee applies several criteria, including the object's condition, its authenticity, and its relevance to the existing collection.",
-  "qtype": "W09"
+  "qtype": "W09",
+  "ex": {
+   "hint": "'criteria' is already plural → no extra -s",
+   "parse": [
+    [
+     "Before accepting a donation,",
+     "X"
+    ],
+    [
+     "the acquisitions committee",
+     "S"
+    ],
+    [
+     "applies",
+     "V"
+    ],
+    [
+     "several",
+     "O"
+    ],
+    [
+     "criteria,",
+     "T"
+    ],
+    [
+     "including the object's condition,",
+     "X"
+    ],
+    [
+     "its authenticity,",
+     "X"
+    ],
+    [
+     "and its relevance to the existing collection.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "applies: singular verb for 'committee'"
+    ],
+    [
+     "T",
+     "criteria: irregular plural of 'criterion'"
+    ]
+   ],
+   "check": "Check for irregular plurals",
+   "rule": "Some nouns have Greek or Latin plurals: criterion-criteria, phenomenon-phenomena, datum-data; never add -s to them (two criteria).",
+   "why": "'criteria' is already the plural of 'criterion', so 'criterias' must be 'criteria'",
+   "trap": {
+    "bad": "criterias",
+    "badNote": "adds the usual plural -s after 'several', but 'criteria' is already plural",
+    "good": "criteria",
+    "goodNote": "the irregular plural of 'criterion'"
+   },
+   "others": {
+    "0": "accepting: correct gerund after the preposition 'Before'",
+    "2": "the object's: correct possessive before 'condition'",
+    "3": "its relevance: correct singular possessive for 'the object', parallel with 'its authenticity'"
+   }
+  }
  },
  {
   "id": "P26-W20",
@@ -110088,7 +112334,64 @@ const masterQuestions = [
   "correction": "preserve → preservation",
   "explanation": "After the article \"The\" and the adjective \"careful\", the subject position requires a noun, so the verb \"preserve\" should be the noun \"preservation\".",
   "full": "The careful preservation of ancient palm-leaf manuscripts requires stable humidity, protection from pests, and regular inspection by trained conservators.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "After 'The careful' + before 'of' → subject noun 'preservation'",
+   "parse": [
+    [
+     "The careful preservation",
+     "T"
+    ],
+    [
+     "of ancient palm-leaf manuscripts",
+     "X"
+    ],
+    [
+     "requires",
+     "V"
+    ],
+    [
+     "stable humidity,",
+     "O"
+    ],
+    [
+     "protection from pests,",
+     "O"
+    ],
+    [
+     "and regular inspection",
+     "O"
+    ],
+    [
+     "by trained conservators.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The careful preservation: noun subject after article + adjective"
+    ],
+    [
+     "V",
+     "requires: singular verb that needs a noun subject"
+    ]
+   ],
+   "check": "Check the word form needed in the subject position",
+   "rule": "After an article and an adjective, use a noun (the careful preservation), not a verb (preserve).",
+   "why": "the subject after 'The careful' needs a noun, so 'preserve' must be 'preservation'",
+   "trap": {
+    "bad": "preserve",
+    "badNote": "the meaning fits, but it is a verb in a noun position",
+    "good": "preservation",
+    "goodNote": "the noun form, subject of 'requires'"
+   },
+   "others": {
+    "0": "careful: correct adjective modifying the noun 'preservation'",
+    "2": "stable: correct adjective modifying 'humidity'",
+    "3": "from: correct preposition in 'protection from'"
+   }
+  }
  },
  {
   "id": "P26-W21",
@@ -110142,7 +112445,72 @@ const masterQuestions = [
   "correction": "Alike → Like",
   "explanation": "Before a noun phrase, the preposition \"like\" is required to show similarity; \"alike\" is used after the things compared (\"The two libraries are alike\").",
   "full": "Like the British Library, the Bodleian Library at Oxford is entitled to request a free copy of every book published in the United Kingdom.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "Before a noun phrase to show similarity → preposition 'Like'",
+   "parse": [
+    [
+     "Like",
+     "T"
+    ],
+    [
+     "the British Library,",
+     "X"
+    ],
+    [
+     "the Bodleian Library",
+     "S"
+    ],
+    [
+     "at Oxford",
+     "X"
+    ],
+    [
+     "is entitled",
+     "V"
+    ],
+    [
+     "to request a free copy",
+     "O"
+    ],
+    [
+     "of every book",
+     "X"
+    ],
+    [
+     "published in the United Kingdom.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Like: preposition before a noun phrase"
+    ],
+    [
+     "S",
+     "the Bodleian Library: subject compared with the British Library"
+    ],
+    [
+     "V",
+     "is entitled: main verb"
+    ]
+   ],
+   "check": "Check what follows the word: a noun or nothing",
+   "rule": "'Like' is a preposition followed by a noun (like her sister); 'alike' comes after the things compared (the sisters are alike).",
+   "why": "a noun phrase follows, so 'Alike' must be the preposition 'Like'",
+   "trap": {
+    "bad": "Alike",
+    "badNote": "means 'similar', but it cannot come before a noun phrase",
+    "good": "Like",
+    "goodNote": "the preposition that shows similarity before a noun"
+   },
+   "others": {
+    "1": "is entitled: correct singular passive; 'be entitled to' + verb",
+    "2": "every: correct with the singular noun 'book'",
+    "3": "published: correct past participle = 'that is published'"
+   }
+  }
  },
  {
   "id": "P26-W22",
@@ -110200,7 +112568,84 @@ const masterQuestions = [
   "answer": 1,
   "correction": "will have → would have",
   "explanation": "A past unreal conditional pairs \"had not\" + past participle with \"would have\" + past participle, so \"will have\" must be \"would have.\" \"might never\" is correct because \"might never have emerged\" is also a valid past unreal result.",
-  "full": "If thousands of volunteers had not waded into the flooded basement of Florence's National Central Library in 1966, far more rare volumes would have perished in the mud, and the methods of mass conservation developed afterward might never have emerged."
+  "full": "If thousands of volunteers had not waded into the flooded basement of Florence's National Central Library in 1966, far more rare volumes would have perished in the mud, and the methods of mass conservation developed afterward might never have emerged.",
+  "ex": {
+   "hint": "'If ... had not waded' → past unreal → result 'would have'",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "thousands of volunteers",
+     "S"
+    ],
+    [
+     "had not waded",
+     "V"
+    ],
+    [
+     "into the flooded basement of Florence's National Central Library in 1966,",
+     "X"
+    ],
+    [
+     "far more rare volumes",
+     "S"
+    ],
+    [
+     "would have perished",
+     "T"
+    ],
+    [
+     "in the mud,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "the methods",
+     "S"
+    ],
+    [
+     "of mass conservation developed afterward",
+     "X"
+    ],
+    [
+     "might never have emerged.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had not waded: past perfect in the if-clause"
+    ],
+    [
+     "T",
+     "would have perished: past unreal result"
+    ],
+    [
+     "S",
+     "far more rare volumes: subject of the result"
+    ]
+   ],
+   "check": "Match the result clause to the if-clause",
+   "rule": "A past unreal conditional uses if + had + past participle, then would/could/might have + past participle (If I had left, I would have arrived).",
+   "why": "'had not waded' is a past unreal condition, so 'will have' must be 'would have'",
+   "trap": {
+    "bad": "will have",
+    "badNote": "is a real future perfect, but a past unreal result needs 'would'",
+    "good": "would have",
+    "goodNote": "the past unreal result form"
+   },
+   "others": {
+    "0": "had not: correct past perfect in the if-clause",
+    "2": "mass: correct noun used as an adjective in 'mass conservation'",
+    "3": "might never: correct; 'might never have emerged' is also a past unreal result"
+   }
+  }
  },
  {
   "id": "P26-W23",
@@ -110258,7 +112703,88 @@ const masterQuestions = [
   "answer": 3,
   "correction": "three-years → three-year",
   "explanation": "When a number and a unit form a compound modifier before a noun, the unit stays singular, so \"three-years project\" should be \"three-year project.\" \"could install\" is correct after \"so that\" in a past-tense sentence.",
-  "full": "The art museum closed its east galleries in 2021 so that workers could install new climate controls during a three-year project that also replaced the aging skylights."
+  "full": "The art museum closed its east galleries in 2021 so that workers could install new climate controls during a three-year project that also replaced the aging skylights.",
+  "ex": {
+   "hint": "Number + unit before a noun → unit singular → 'three-year project'",
+   "parse": [
+    [
+     "The art museum",
+     "S"
+    ],
+    [
+     "closed",
+     "V"
+    ],
+    [
+     "its east galleries",
+     "O"
+    ],
+    [
+     "in 2021",
+     "X"
+    ],
+    [
+     "so that",
+     ""
+    ],
+    [
+     "workers",
+     "S"
+    ],
+    [
+     "could install",
+     "V"
+    ],
+    [
+     "new climate controls",
+     "O"
+    ],
+    [
+     "during a",
+     ""
+    ],
+    [
+     "three-year",
+     "T"
+    ],
+    [
+     "project",
+     ""
+    ],
+    [
+     "that also replaced the aging skylights.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "three-year: compound modifier with a singular unit"
+    ],
+    [
+     "S",
+     "workers: subject of the 'so that' clause"
+    ],
+    [
+     "V",
+     "could install: past modal after 'so that'"
+    ]
+   ],
+   "check": "Check whether the number phrase comes before a noun",
+   "rule": "When a number + unit modifies a noun, use a hyphen and a singular unit (a five-year plan, a ten-dollar bill).",
+   "why": "'three-years' modifies 'project', so the unit must be singular: 'three-year'",
+   "trap": {
+    "bad": "three-years",
+    "badNote": "three is more than one, so plural seems logical, but a modifier stays singular",
+    "good": "three-year",
+    "goodNote": "a hyphenated modifier with a singular unit"
+   },
+   "others": {
+    "0": "closed: correct past verb with the object 'its east galleries'",
+    "1": "in: correct preposition before a year",
+    "2": "could install: correct past modal after 'so that' in a past sentence"
+   }
+  }
  },
  {
   "id": "P26-W24",
@@ -110316,7 +112842,80 @@ const masterQuestions = [
   "correction": "she → her",
   "explanation": "The pronoun is the object of the preposition \"between\", so the object form \"her\" is required, not the subject form \"she\".",
   "full": "According to the novelist's niece, the manuscripts were divided equally between the university library and her, exactly as the will had directed, while the letters were sold at auction.",
-  "qtype": "W04"
+  "qtype": "W04",
+  "ex": {
+   "hint": "Pronoun after preposition 'between' → object form 'her'",
+   "parse": [
+    [
+     "According to the novelist's niece,",
+     "X"
+    ],
+    [
+     "the manuscripts",
+     "S"
+    ],
+    [
+     "were divided",
+     "V"
+    ],
+    [
+     "equally",
+     ""
+    ],
+    [
+     "between the university library and",
+     ""
+    ],
+    [
+     "her,",
+     "T"
+    ],
+    [
+     "exactly as the will had directed,",
+     "X"
+    ],
+    [
+     "while",
+     ""
+    ],
+    [
+     "the letters",
+     "S"
+    ],
+    [
+     "were sold",
+     "V"
+    ],
+    [
+     "at auction.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the manuscripts: subject of 'were divided'"
+    ],
+    [
+     "T",
+     "her: object pronoun after 'between'"
+    ]
+   ],
+   "check": "Check whether the pronoun is a subject or an object",
+   "rule": "After a preposition, use the object form (between you and me, with him and her), even in a pair joined by 'and'.",
+   "why": "'she' is the object of 'between', so it must be 'her'",
+   "trap": {
+    "bad": "she",
+    "badNote": "sounds formal after 'and', but it is the object of 'between'",
+    "good": "her",
+    "goodNote": "the object pronoun after a preposition"
+   },
+   "others": {
+    "0": "were divided: correct plural passive verb for 'the manuscripts'",
+    "2": "had directed: correct past perfect; the will gave its directions earlier",
+    "3": "were sold: correct plural passive verb for 'the letters'"
+   }
+  }
  },
  {
   "id": "P26-W25",
@@ -110374,7 +112973,80 @@ const masterQuestions = [
   "answer": 2,
   "correction": "as fragile than → more fragile than",
   "explanation": "\"As\" cannot be paired with \"than\"; a comparison of inequality needs \"more fragile than\" (or an equality comparison \"as fragile as\"). \"of\" is correct in \"documents of the same age.\"",
-  "full": "Archivists handling early photographic prints must wear cotton or nitrile gloves, since these images are often more fragile than paper documents of the same age."
+  "full": "Archivists handling early photographic prints must wear cotton or nitrile gloves, since these images are often more fragile than paper documents of the same age.",
+  "ex": {
+   "hint": "'than' shows inequality → 'more fragile than', not 'as ... than'",
+   "parse": [
+    [
+     "Archivists",
+     "S"
+    ],
+    [
+     "handling early photographic prints",
+     "X"
+    ],
+    [
+     "must wear",
+     "V"
+    ],
+    [
+     "cotton or nitrile gloves,",
+     "O"
+    ],
+    [
+     "since",
+     ""
+    ],
+    [
+     "these images",
+     "S"
+    ],
+    [
+     "are often",
+     "V"
+    ],
+    [
+     "more fragile than",
+     "T"
+    ],
+    [
+     "paper documents",
+     "O"
+    ],
+    [
+     "of the same age.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "these images: subject of the 'since' clause"
+    ],
+    [
+     "V",
+     "are often: linking verb"
+    ],
+    [
+     "T",
+     "more fragile than: comparative + than"
+    ]
+   ],
+   "check": "Check that the comparison words match",
+   "rule": "Use as + adjective + as for equality (as old as) and more/-er + than for difference (older than); never mix 'as' with 'than'.",
+   "why": "'as' cannot pair with 'than', so 'as fragile than' must be 'more fragile than'",
+   "trap": {
+    "bad": "as fragile than",
+    "badNote": "mixes two real patterns, but 'as' needs 'as', not 'than'",
+    "good": "more fragile than",
+    "goodNote": "a comparison of difference: more + adjective + than"
+   },
+   "others": {
+    "0": "handling: correct participle = 'who handle'",
+    "1": "must wear: correct modal + base form",
+    "3": "of: correct preposition in 'documents of the same age'"
+   }
+  }
  },
  {
   "id": "P27-S01",

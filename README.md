@@ -8,7 +8,7 @@ It currently has **27 tests x 40 questions = 1080 unique questions**, with an En
 - **27 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
 - **Slightly harder than the real test.** Sentences are longer and more academic, and the distractors are plausible. Every question still has exactly one correct answer.
 - **Balanced answer keys.** Correct answers are spread evenly across A–D in each part.
-- **Step-by-step explanations.** Every question names the grammar point it tests. The full breakdown marks the subject, verb, object and tested part of the sentence, crosses out the extra words, then gives the rule, the trap, the corrected sentence and why each other option is wrong (being added in batches of 5 tests).
+- **Step-by-step explanations.** Every question names the grammar point it tests. The full breakdown marks the subject, verb, object and tested part of the sentence, crosses out the extra words, then gives the rule, the trap, the corrected sentence and why each other option is wrong.
 - **Two modes.**
   - Practice Mode gives instant feedback after each question.
   - Timed Test Mode runs for 25 minutes, like the real section.
