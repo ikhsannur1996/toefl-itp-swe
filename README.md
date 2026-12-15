@@ -14,7 +14,7 @@ It currently has **27 tests x 40 questions = 1080 unique questions**, with an En
   - Timed Test Mode runs for 25 minutes, like the real section.
 - **Score estimate.** Your Section 2 score is shown on the ITP scale (31–68).
 - **Wide variety of question types.** The bank uses 34 Structure types and 36 Written Expression types. Inside each test every question tests a different type, and each test has its own mix, so no two tests feel the same.
-- **Topic filter.** Practice one grammar point at a time, across all 70 question types.
+- **Topic filter.** Practice one grammar point at a time, across 63 grammar topics (matching Structure and Written Expression types share one topic).
 - **Random order.** Questions can be shuffled within each part, and Part A always comes before Part B.
 - **Saved progress.** Progress is kept in your browser's localStorage.
 - **Works on any screen.** The layout adapts to desktop, tablet and phone browsers, with large tap targets on touch screens.

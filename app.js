@@ -466,7 +466,7 @@ function renderExplain(q) {
   const tested = (ex.tested || []).map(([r, note]) =>
     `<li><span class="ex-role-pill role-${escHtml(r)}">${escHtml(ROLE_TAGS[r] || r)}</span> ${escHtml(note)}</li>`).join("");
   const others = Object.keys(ex.others || {}).sort().map(i =>
-    `<li><strong>${L[i]}</strong> ${escHtml(q.options[i])} <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
+    `<li><strong>${L[i]}</strong> <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
   const trap = ex.trap ? `
     <div class="ex-sec ex-trap"><div class="ex-h">🪤 The trap</div>
       <div class="ex-trap-line bad">❌ <strong>${escHtml(ex.trap.bad)}</strong>: ${escHtml(ex.trap.badNote)}</div>
