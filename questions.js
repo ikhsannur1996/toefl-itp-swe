@@ -21840,7 +21840,88 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "A deduction about the past uses a modal plus \"have\" plus a past participle, so \"must have followed\" is correct. \"must follow\" refers to the present or to obligation, which clashes with \"long before such practices became common\", and \"must had followed\" is not a possible verb form.",
-  "full": "Because the earliest Lydian coins, struck in the seventh century B.C., are remarkably uniform in weight, historians conclude that the kingdom's mints must have followed careful standards long before such practices became common elsewhere."
+  "full": "Because the earliest Lydian coins, struck in the seventh century B.C., are remarkably uniform in weight, historians conclude that the kingdom's mints must have followed careful standards long before such practices became common elsewhere.",
+  "ex": {
+   "hint": "Past evidence → deduction about the past → modal + have + V3",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "the earliest Lydian coins,",
+     "S"
+    ],
+    [
+     "struck in the seventh century B.C.,",
+     "X"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "remarkably uniform in weight,",
+     "O"
+    ],
+    [
+     "historians",
+     "S"
+    ],
+    [
+     "conclude",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the kingdom's mints",
+     "S"
+    ],
+    [
+     "must have followed",
+     "T"
+    ],
+    [
+     "careful standards",
+     "O"
+    ],
+    [
+     "long before such practices became common elsewhere.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the kingdom's mints: subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "must have followed: modal + have + past participle for a past deduction"
+    ],
+    [
+     "O",
+     "careful standards: object of 'followed'"
+    ]
+   ],
+   "check": "Check the time: is the guess about the past?",
+   "rule": "To make a logical guess about the past, use modal + have + past participle (she must have left; they could have known). Modal + base verb is for the present (she must be tired).",
+   "why": "the mints acted long ago, so a past deduction 'must have followed' is needed",
+   "trap": {
+    "bad": "must follow",
+    "badNote": "looks like a simple modal verb, but it means present duty and clashes with 'long before'",
+    "good": "must have followed",
+    "goodNote": "= 'surely followed' in the past; modal + have + past participle"
+   },
+   "others": {
+    "1": "must follow = present or obligation meaning; does not fit 'long before'",
+    "2": "must have follow = after 'have' the verb must be a past participle, not the base form",
+    "3": "must had followed = a modal is always followed by 'have', never 'had'"
+   }
+  }
  },
  {
   "id": "P06-S02",
@@ -21856,7 +21937,80 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "A noun clause used as the object of \"investigating\" keeps statement word order, so \"why consumers often prefer smaller immediate rewards\" is correct. \"why do consumers often prefer\" wrongly keeps the inverted word order of a direct question.",
-  "full": "Behavioral economists have spent decades investigating why consumers often prefer smaller immediate rewards over larger delayed ones, even when people fully understand the long-term costs of their choices."
+  "full": "Behavioral economists have spent decades investigating why consumers often prefer smaller immediate rewards over larger delayed ones, even when people fully understand the long-term costs of their choices.",
+  "ex": {
+   "hint": "Question word inside a sentence → noun clause → statement order",
+   "parse": [
+    [
+     "Behavioral economists",
+     "S"
+    ],
+    [
+     "have spent",
+     "V"
+    ],
+    [
+     "decades",
+     "O"
+    ],
+    [
+     "investigating",
+     ""
+    ],
+    [
+     "why consumers often prefer smaller immediate rewards",
+     "T"
+    ],
+    [
+     "over larger delayed ones,",
+     "X"
+    ],
+    [
+     "even when",
+     ""
+    ],
+    [
+     "people",
+     "S"
+    ],
+    [
+     "fully understand",
+     "V"
+    ],
+    [
+     "the long-term costs of their choices.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have spent: main verb; the blank is not a question"
+    ],
+    [
+     "T",
+     "why consumers often prefer: noun clause object of 'investigating'"
+    ],
+    [
+     "S",
+     "consumers: subject inside the noun clause, before its verb"
+    ]
+   ],
+   "check": "Is the blank a real question or part of a statement?",
+   "rule": "A question word used inside a sentence starts a noun clause with statement order: wh-word + subject + verb (I know why he left, not why did he leave).",
+   "why": "noun clause object = 'why' + subject 'consumers' + verb 'prefer', with no 'do'",
+   "trap": {
+    "bad": "why do consumers often prefer smaller immediate rewards",
+    "badNote": "sounds like a natural question, but question order is wrong inside a sentence",
+    "good": "why consumers often prefer smaller immediate rewards",
+    "goodNote": "wh-word + subject + verb = statement order of a noun clause"
+   },
+   "others": {
+    "0": "why do consumers often prefer smaller immediate rewards = direct-question order with 'do'; not used inside a sentence",
+    "1": "consumers why often prefer smaller immediate rewards = 'why' must come first to start the clause",
+    "2": "why often consumers do prefer smaller immediate rewards = scrambled order; the subject must follow 'why' directly"
+   }
+  }
  },
  {
   "id": "P06-S03",
@@ -21872,7 +22026,80 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "The pattern \"It took + time + for someone/something + to do\" uses anticipatory \"it\" as the subject, so \"It took\" is correct. \"Taking\" leaves the sentence without a subject and main verb, and \"It was taken\" wrongly makes the time expression passive.",
-  "full": "It took several months for a letter of credit to travel by sailing ship between London and Calcutta in the early nineteenth century, a delay that forced merchants to rely heavily on trusted local agents."
+  "full": "It took several months for a letter of credit to travel by sailing ship between London and Calcutta in the early nineteenth century, a delay that forced merchants to rely heavily on trusted local agents.",
+  "ex": {
+   "hint": "No subject or verb → 'It took + time + for + to'",
+   "parse": [
+    [
+     "It took",
+     "T"
+    ],
+    [
+     "several months",
+     "O"
+    ],
+    [
+     "for a letter of credit to travel",
+     ""
+    ],
+    [
+     "by sailing ship between London and Calcutta",
+     "X"
+    ],
+    [
+     "in the early nineteenth century,",
+     "X"
+    ],
+    [
+     "a delay",
+     ""
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "forced",
+     "V"
+    ],
+    [
+     "merchants",
+     "O"
+    ],
+    [
+     "to rely heavily on trusted local agents.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It took: subject 'It' + main verb 'took'; the sentence needs both"
+    ],
+    [
+     "O",
+     "several months: the amount of time"
+    ],
+    [
+     "S",
+     "that: subject of the relative clause about 'a delay'"
+    ]
+   ],
+   "check": "Check whether the sentence has a subject and main verb",
+   "rule": "Use anticipatory 'it' with 'take' for time: It takes/took + time + for someone + to do (It took two hours for the bus to arrive).",
+   "why": "the sentence lacks a subject and verb; 'It took' supplies both in the fixed pattern",
+   "trap": {
+    "bad": "Taking",
+    "badNote": "looks like a sentence opener, but it leaves no subject or main verb",
+    "good": "It took",
+    "goodNote": "anticipatory 'it' + main verb 'took' + time + for + to-infinitive"
+   },
+   "others": {
+    "1": "There took = 'there' goes with 'be', not with 'take'",
+    "2": "It was taken = passive; the time pattern with 'take' is active",
+    "3": "Taking = an -ing form; the sentence would have no subject or main verb"
+   }
+  }
  },
  {
   "id": "P06-S04",
@@ -21888,7 +22115,76 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "A reduced adjective clause is needed (= \"that connected\"); the active form \"connecting\" is correct because it is followed by the object \"China\". \"connected\" has a passive meaning, so it cannot take an object, while \"it connected\" and \"were connecting\" form clauses with no connector.",
   "full": "The Silk Road, a network of trade routes connecting China with the Mediterranean world, carried not only goods such as silk and spices but also ideas and technologies.",
-  "qtype": "S07"
+  "qtype": "S07",
+  "ex": {
+   "hint": "Main verb is 'carried' → blank modifies 'routes' → active -ing + object",
+   "parse": [
+    [
+     "The Silk Road,",
+     "S"
+    ],
+    [
+     "a network of trade routes",
+     "X"
+    ],
+    [
+     "connecting",
+     "T"
+    ],
+    [
+     "China",
+     "O"
+    ],
+    [
+     "with the Mediterranean world,",
+     "X"
+    ],
+    [
+     "carried",
+     "V"
+    ],
+    [
+     "not only goods",
+     "O"
+    ],
+    [
+     "such as silk and spices",
+     "X"
+    ],
+    [
+     "but also ideas and technologies.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Silk Road: subject"
+    ],
+    [
+     "V",
+     "carried: the only main verb"
+    ],
+    [
+     "T",
+     "connecting: active participle = 'that connected'; it takes the object 'China'"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "A relative clause can be shortened to a participle: -ing for active meaning with an object (roads linking towns), past participle for passive meaning (goods made in China).",
+   "why": "routes connect China, so the active reduced clause 'connecting China' is right",
+   "trap": {
+    "bad": "connected",
+    "badNote": "looks like a past verb, but as a participle it is passive and cannot take the object 'China'",
+    "good": "connecting",
+    "goodNote": "= 'that connected'; active, so it can be followed by 'China'"
+   },
+   "others": {
+    "0": "connected = passive participle; it cannot be followed by the object 'China'",
+    "1": "it connected = an extra subject and verb with no connector",
+    "2": "were connecting = a finite verb with no subject or connector; 'carried' is already the main verb"
+   }
+  }
  },
  {
   "id": "P06-S05",
@@ -21904,7 +22200,80 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "A relative clause showing possession (the book belongs to Adam Smith) uses \"whose\" + noun (\"whose book\"). \"who\" and \"whom\" cannot be followed directly by the noun \"book\", and \"which his\" is wrong because \"which\" is used for things, not people, and \"his\" becomes an extra pronoun.",
   "full": "Adam Smith, whose book The Wealth of Nations appeared in 1776, argued that the division of labor greatly increases the productivity of workers.",
-  "qtype": "S06"
+  "qtype": "S06",
+  "ex": {
+   "hint": "Noun 'book' after blank → belongs to Adam Smith → 'whose'",
+   "parse": [
+    [
+     "Adam Smith,",
+     "S"
+    ],
+    [
+     "whose",
+     "T"
+    ],
+    [
+     "book The Wealth of Nations",
+     "S"
+    ],
+    [
+     "appeared",
+     "V"
+    ],
+    [
+     "in 1776,",
+     "X"
+    ],
+    [
+     "argued",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the division of labor",
+     "S"
+    ],
+    [
+     "greatly increases",
+     "V"
+    ],
+    [
+     "the productivity of workers.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Adam Smith: a person, the antecedent"
+    ],
+    [
+     "T",
+     "whose: possessive relative pronoun before the noun 'book'"
+    ],
+    [
+     "V",
+     "argued: main verb of 'Adam Smith'"
+    ]
+   ],
+   "check": "Look at the word right after the blank",
+   "rule": "Use 'whose' + noun to show possession in a relative clause, for people or things (the man whose car was stolen). 'who' and 'which' are not followed directly by a noun.",
+   "why": "the book belongs to Smith, so the possessive 'whose book' is needed",
+   "trap": {
+    "bad": "who",
+    "badNote": "fits a person, but 'who' cannot be followed directly by a noun like 'book'",
+    "good": "whose",
+    "goodNote": "= 'his'; joins the clause and shows possession"
+   },
+   "others": {
+    "0": "who = subject pronoun; cannot be followed directly by the noun 'book'",
+    "2": "whom = object pronoun; cannot show possession before 'book'",
+    "3": "which his = 'which' is for things, and 'his' is an extra pronoun"
+   }
+  }
  },
  {
   "id": "P06-S06",
@@ -21920,7 +22289,64 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "A length of time used as an introductory adverbial needs the preposition \"for\": \"For more than three centuries\". \"More than three centuries\" lacks the preposition, and \"It was for more than three centuries\" creates a second clause joined to the main clause with only a comma.",
-  "full": "For more than three centuries, the Hanseatic League dominated trade in the Baltic and North Seas, controlling much of the region's commerce in timber, furs, grain, and salted fish."
+  "full": "For more than three centuries, the Hanseatic League dominated trade in the Baltic and North Seas, controlling much of the region's commerce in timber, furs, grain, and salted fish.",
+  "ex": {
+   "hint": "Length of time before main clause → needs preposition 'for'",
+   "parse": [
+    [
+     "For more than three centuries,",
+     "T"
+    ],
+    [
+     "the Hanseatic League",
+     "S"
+    ],
+    [
+     "dominated",
+     "V"
+    ],
+    [
+     "trade",
+     "O"
+    ],
+    [
+     "in the Baltic and North Seas,",
+     "X"
+    ],
+    [
+     "controlling much of the region's commerce in timber, furs, grain, and salted fish.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "For more than three centuries: prepositional phrase of duration"
+    ],
+    [
+     "S",
+     "the Hanseatic League: subject of the main clause"
+    ],
+    [
+     "V",
+     "dominated: main verb"
+    ]
+   ],
+   "check": "Check whether the main clause is already complete",
+   "rule": "When the main clause is complete, an introductory time phrase must be an adverbial, usually preposition + noun; use 'for' for length of time (for ten years).",
+   "why": "'for' + a period shows how long the League dominated trade",
+   "trap": {
+    "bad": "It was for more than three centuries",
+    "badNote": "looks like a full clause, but it joins a second clause with only a comma",
+    "good": "For more than three centuries",
+    "goodNote": "a prepositional phrase of duration before the complete main clause"
+   },
+   "others": {
+    "1": "More than three centuries = no preposition to link the time phrase to the clause",
+    "2": "It was for more than three centuries = a second clause joined with only a comma",
+    "3": "During more than three centuries that = 'that' starts an unfinished clause; 'for' is used for duration"
+   }
+  }
  },
  {
   "id": "P06-S07",
@@ -21936,7 +22362,76 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "The subject of the sentence is a noun clause that is already complete (\"the Dutch East India Company issued shares\"), so the connector is \"That\". \"What\" is used only when the clause is missing an element (a subject or object), but here the clause is complete; \"Because\" leaves \"is\" without a subject.",
   "full": "That the Dutch East India Company issued shares to the public in the early seventeenth century is often cited as a milestone in the history of modern stock markets.",
-  "qtype": "S09"
+  "qtype": "S09",
+  "ex": {
+   "hint": "Blank + complete clause + 'is' → noun clause subject → 'That'",
+   "parse": [
+    [
+     "That",
+     "T"
+    ],
+    [
+     "the Dutch East India Company",
+     "S"
+    ],
+    [
+     "issued",
+     "V"
+    ],
+    [
+     "shares",
+     "O"
+    ],
+    [
+     "to the public",
+     "X"
+    ],
+    [
+     "in the early seventeenth century",
+     "X"
+    ],
+    [
+     "is often cited",
+     "V"
+    ],
+    [
+     "as a milestone",
+     "O"
+    ],
+    [
+     "in the history of modern stock markets.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "That: begins a noun clause used as the subject"
+    ],
+    [
+     "V",
+     "is often cited: main verb; needs the whole clause as its subject"
+    ],
+    [
+     "S",
+     "the Dutch East India Company: subject inside the noun clause"
+    ]
+   ],
+   "check": "Find the main verb and its subject",
+   "rule": "A complete clause can be the subject of a sentence when it begins with 'That' (That he lied is clear). Use 'What' only if the clause is missing a subject or object (What he said is clear).",
+   "why": "'That' turns the complete clause into a noun subject for 'is often cited'",
+   "trap": {
+    "bad": "What",
+    "badNote": "also starts subject clauses, but only when the clause is missing something; this one is complete",
+    "good": "That",
+    "goodNote": "introduces a complete clause used as a noun subject"
+   },
+   "others": {
+    "0": "Because = makes an adverb clause, so 'is often cited' has no subject",
+    "1": "What = needs a clause missing a subject or object; this clause is complete",
+    "3": "It was = leaves 'issued' and 'is' with no connector between the clauses"
+   }
+  }
  },
  {
   "id": "P06-S08",
@@ -21952,7 +22447,68 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "The phrase \"By the end of the nineteenth century\" calls for the past perfect, and the agent \"by an extensive network\" shows the passive, so the answer is \"had been connected\". \"have been connected\" is present perfect, which does not fit a past time frame, and \"having been connected\" is not a main verb.",
   "full": "By the end of the nineteenth century, most of the major cities of Europe and North America had been connected to one another by an extensive network of telegraph lines.",
-  "qtype": "S18"
+  "qtype": "S18",
+  "ex": {
+   "hint": "'By the end of' past time + agent 'by' → past perfect passive",
+   "parse": [
+    [
+     "By the end of the nineteenth century,",
+     ""
+    ],
+    [
+     "most of the major cities",
+     "S"
+    ],
+    [
+     "of Europe and North America",
+     "X"
+    ],
+    [
+     "had been connected",
+     "T"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "to one another",
+     "X"
+    ],
+    [
+     "by an extensive network of telegraph lines.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "most of the major cities: plural subject"
+    ],
+    [
+     "T",
+     "had been connected: past perfect passive, also the main verb"
+    ],
+    [
+     "O",
+     "by an extensive network: agent shows passive"
+    ]
+   ],
+   "check": "Check the time phrase and look for 'by + agent'",
+   "rule": "Use the past perfect for an action completed before a past point (By 1900, they had built it). Make it passive with had been + past participle (it had been built).",
+   "why": "completed before a past time and done by the network, so 'had been connected'",
+   "trap": {
+    "bad": "have been connected",
+    "badNote": "looks right as a passive, but present perfect does not fit a nineteenth-century time point",
+    "good": "had been connected",
+    "goodNote": "past perfect passive: finished before a past point, done by the network"
+   },
+   "others": {
+    "1": "having been connected = an -ing form, not a main verb",
+    "2": "have been connected = present perfect; a past time point needs past perfect",
+    "3": "had connecting = 'had' needs a past participle, and the agent 'by' needs passive"
+   }
+  }
  },
  {
   "id": "P06-S09",
@@ -21968,7 +22524,60 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "An introductory participial phrase must be followed by the noun it describes; only a bank can be \"founded\", so the main clause must begin with \"the Bank of Amsterdam\". \"merchants could settle debts reliably at the Bank of Amsterdam\" makes the merchants the ones who were founded, a dangling modifier.",
-  "full": "Founded in Amsterdam in 1609 to cope with the flood of worn and foreign coins circulating in the city, the Bank of Amsterdam allowed merchants to settle their debts reliably."
+  "full": "Founded in Amsterdam in 1609 to cope with the flood of worn and foreign coins circulating in the city, the Bank of Amsterdam allowed merchants to settle their debts reliably.",
+  "ex": {
+   "hint": "Opening '-ed' phrase → the noun after the comma did it → the bank",
+   "parse": [
+    [
+     "Founded in Amsterdam in 1609",
+     "X"
+    ],
+    [
+     "to cope with the flood of worn and foreign coins circulating in the city,",
+     "X"
+    ],
+    [
+     "",
+     "S"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "the Bank of Amsterdam allowed merchants to settle their debts reliably.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the Bank of Amsterdam: the subject that was founded"
+    ],
+    [
+     "V",
+     "allowed: main verb of the bank"
+    ],
+    [
+     "O",
+     "merchants to settle their debts: allow + person + to-verb"
+    ]
+   ],
+   "check": "Ask who or what was 'founded'",
+   "rule": "An introductory participial phrase describes the subject that follows the comma, so that subject must be the doer (Built in 1900, the house is old). Otherwise the modifier dangles.",
+   "why": "only the bank could be founded, so 'the Bank of Amsterdam' must be the subject",
+   "trap": {
+    "bad": "merchants could settle debts reliably at the Bank of Amsterdam",
+    "badNote": "has a correct meaning, but makes the merchants the ones founded in 1609",
+    "good": "the Bank of Amsterdam allowed merchants to settle their debts reliably",
+    "goodNote": "the bank directly follows the phrase that describes it"
+   },
+   "others": {
+    "0": "merchants could settle debts reliably at the Bank of Amsterdam = merchants were not founded; dangling modifier",
+    "1": "the settling of merchants' debts became reliable through the Bank of Amsterdam = 'the settling' was not founded",
+    "3": "it was the Bank of Amsterdam that merchants settled debts reliably = subject is 'it', and the 'that' clause is ungrammatical"
+   }
+  }
  },
  {
   "id": "P06-S10",
@@ -21984,7 +22593,68 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "The double comparative structure \"The more ..., the + comparative ...\" requires \"the lower\". \"lower\" is missing \"the\", \"the lower than\" adds an unnecessary \"than\", and \"the most low\" is an incorrect superlative form.",
   "full": "The more widely a new technology is adopted, the lower its unit cost tends to become, a pattern that economists often associate with economies of scale and learning by doing.",
-  "qtype": "S16"
+  "qtype": "S16",
+  "ex": {
+   "hint": "'The more ...' first half → second half 'the + comparative'",
+   "parse": [
+    [
+     "The more widely",
+     ""
+    ],
+    [
+     "a new technology",
+     "S"
+    ],
+    [
+     "is adopted,",
+     "V"
+    ],
+    [
+     "the lower",
+     "T"
+    ],
+    [
+     "its unit cost",
+     "S"
+    ],
+    [
+     "tends to become,",
+     "V"
+    ],
+    [
+     "a pattern that economists often associate with economies of scale and learning by doing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the lower: 'the' + comparative to match 'The more'"
+    ],
+    [
+     "S",
+     "its unit cost: subject of the second half"
+    ],
+    [
+     "V",
+     "tends to become: verb of the second half"
+    ]
+   ],
+   "check": "Look for 'The more' at the start",
+   "rule": "A double comparative uses 'the + comparative' in both halves (The harder you work, the better you do).",
+   "why": "'The more ..., the lower ...' completes the double comparative",
+   "trap": {
+    "bad": "lower",
+    "badNote": "is the right comparative, but the pattern also needs 'the'",
+    "good": "the lower",
+    "goodNote": "'the' + comparative, parallel with 'The more widely'"
+   },
+   "others": {
+    "0": "the lower than = no 'than' in a double comparative",
+    "1": "lower = missing 'the' that the pattern needs",
+    "2": "the most low = a wrong superlative; 'low' becomes 'lower', not 'most low'"
+   }
+  }
  },
  {
   "id": "P06-S11",
@@ -22000,7 +22670,76 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "The verb \"avoid\" is always followed by a gerund, so \"avoided raising\" is correct. \"to raise\" is an infinitive, which \"avoid\" does not take.",
-  "full": "Convinced that rapid growth mattered far more than short-term profits, many early internet retailers avoided raising prices even as their losses mounted during the late 1990s."
+  "full": "Convinced that rapid growth mattered far more than short-term profits, many early internet retailers avoided raising prices even as their losses mounted during the late 1990s.",
+  "ex": {
+   "hint": "Verb 'avoided' → always takes gerund → 'raising'",
+   "parse": [
+    [
+     "Convinced that rapid growth mattered far more than short-term profits,",
+     "X"
+    ],
+    [
+     "many early internet retailers",
+     "S"
+    ],
+    [
+     "avoided",
+     "V"
+    ],
+    [
+     "raising",
+     "T"
+    ],
+    [
+     "prices",
+     "O"
+    ],
+    [
+     "even as",
+     ""
+    ],
+    [
+     "their losses",
+     "S"
+    ],
+    [
+     "mounted",
+     "V"
+    ],
+    [
+     "during the late 1990s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "avoided: a verb followed by a gerund"
+    ],
+    [
+     "T",
+     "raising: gerund object of 'avoided'"
+    ],
+    [
+     "O",
+     "prices: object of 'raising'"
+    ]
+   ],
+   "check": "Look at the verb before the blank",
+   "rule": "Some verbs take only a gerund as object: avoid, enjoy, finish, consider, deny (avoid eating late, not avoid to eat).",
+   "why": "'avoid' + -ing, so 'avoided raising prices'",
+   "trap": {
+    "bad": "to raise",
+    "badNote": "infinitives follow many verbs, but 'avoid' never takes one",
+    "good": "raising",
+    "goodNote": "gerund, the form 'avoid' requires"
+   },
+   "others": {
+    "0": "to raise = infinitive; 'avoid' takes a gerund",
+    "1": "raise = base form; cannot follow 'avoided' directly",
+    "3": "to raising = 'to' + -ing is not used after 'avoid'"
+   }
+  }
  },
  {
   "id": "P06-S12",
@@ -22016,7 +22755,84 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "In the causative \"have someone do something\", the verb after the person is the base form, so \"have customers confirm\" is correct. \"to confirm\" would be right after \"get\" or \"require\", but not after causative \"have\".",
-  "full": "To reduce the risk of fraud, many banks now have customers confirm their identity with a fingerprint scan or a one-time code before a large transfer is approved."
+  "full": "To reduce the risk of fraud, many banks now have customers confirm their identity with a fingerprint scan or a one-time code before a large transfer is approved.",
+  "ex": {
+   "hint": "Causative 'have' + person → base verb",
+   "parse": [
+    [
+     "To reduce the risk of fraud,",
+     "X"
+    ],
+    [
+     "many banks",
+     "S"
+    ],
+    [
+     "now",
+     ""
+    ],
+    [
+     "have",
+     "V"
+    ],
+    [
+     "customers",
+     "O"
+    ],
+    [
+     "confirm",
+     "T"
+    ],
+    [
+     "their identity",
+     "O"
+    ],
+    [
+     "with a fingerprint scan or a one-time code",
+     "X"
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "a large transfer",
+     "S"
+    ],
+    [
+     "is approved.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have: causative verb"
+    ],
+    [
+     "O",
+     "customers: the person who does the action"
+    ],
+    [
+     "T",
+     "confirm: base form after 'have + person'"
+    ]
+   ],
+   "check": "Spot the causative verb: have, make, let, get",
+   "rule": "Causative have/make/let + person + base verb (have him call); get + person + to-verb (get him to call).",
+   "why": "'have customers confirm' = make customers do it; base form after 'have'",
+   "trap": {
+    "bad": "to confirm",
+    "badNote": "would be right after 'get' or 'require', so it sounds natural",
+    "good": "confirm",
+    "goodNote": "base form required by causative 'have + person'"
+   },
+   "others": {
+    "0": "to confirm = infinitive; causative 'have' takes the base form",
+    "2": "confirmation of = a noun phrase; the pattern needs a verb",
+    "3": "for confirming = preposition + gerund does not fit 'have + person'"
+   }
+  }
  },
  {
   "id": "P06-S13",
@@ -22032,7 +22848,68 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "This is a cleft sentence, \"It was + X + that ...\", which emphasizes \"the introduction of the container ship\". \"Because it was\" leaves only a dependent clause, \"It being\" has no finite verb, and \"What was\" is not a correct pattern.",
   "full": "It was the introduction of the container ship in the 1950s that dramatically lowered the cost of transporting manufactured goods across oceans.",
-  "qtype": "S21"
+  "qtype": "S21",
+  "ex": {
+   "hint": "'... that dramatically lowered' → cleft 'It was X that'",
+   "parse": [
+    [
+     "It was",
+     "T"
+    ],
+    [
+     "the introduction of the container ship",
+     "O"
+    ],
+    [
+     "in the 1950s",
+     "X"
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "dramatically lowered",
+     "V"
+    ],
+    [
+     "the cost",
+     "O"
+    ],
+    [
+     "of transporting manufactured goods across oceans.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It was: subject + verb of the cleft sentence"
+    ],
+    [
+     "O",
+     "the introduction of the container ship: the part being emphasized"
+    ],
+    [
+     "V",
+     "dramatically lowered: verb inside the 'that' clause"
+    ]
+   ],
+   "check": "See the 'that' later in the sentence",
+   "rule": "A cleft sentence emphasizes one part with It is/was + focus + that/who (It was Tom who called).",
+   "why": "'It was ... that' frames and emphasizes 'the introduction of the container ship'",
+   "trap": {
+    "bad": "What was",
+    "badNote": "also begins emphatic sentences, but 'What was ... that ...' is not a correct pattern",
+    "good": "It was",
+    "goodNote": "the fixed opening of the cleft 'It was + focus + that'"
+   },
+   "others": {
+    "0": "Because it was = makes only a dependent clause; no main clause",
+    "1": "What was = not a correct pattern with a following 'that' clause",
+    "2": "It being = an -ing form with no finite verb"
+   }
+  }
  },
  {
   "id": "P06-S14",
@@ -22048,7 +22925,72 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "This is a reduced adverb clause with a passive meaning (the network is \"adopted by\" users), so the answer is \"Once adopted\". \"Once adopting\" has an active meaning, which conflicts with the agent \"by enough users\", and the other two options are ungrammatical.",
   "full": "Once adopted by enough users, a communication network such as the telephone system becomes more valuable to each member, a phenomenon known as the network effect.",
-  "qtype": "S05"
+  "qtype": "S05",
+  "ex": {
+   "hint": "'by enough users' → passive meaning → 'Once adopted'",
+   "parse": [
+    [
+     "Once adopted",
+     "T"
+    ],
+    [
+     "by enough users,",
+     "X"
+    ],
+    [
+     "a communication network",
+     "S"
+    ],
+    [
+     "such as the telephone system",
+     "X"
+    ],
+    [
+     "becomes",
+     "V"
+    ],
+    [
+     "more valuable",
+     "O"
+    ],
+    [
+     "to each member,",
+     "X"
+    ],
+    [
+     "a phenomenon known as the network effect.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a communication network: the thing that is adopted"
+    ],
+    [
+     "T",
+     "Once adopted: reduced passive adverb clause"
+    ],
+    [
+     "V",
+     "becomes: main verb"
+    ]
+   ],
+   "check": "Ask if the subject does the action or receives it",
+   "rule": "An adverb clause can drop its subject and 'be' when the subject is the same: once/when + past participle for passive (Once opened, eat it soon), + -ing for active (When leaving, lock the door).",
+   "why": "the network is adopted by users, so the passive 'Once adopted'",
+   "trap": {
+    "bad": "Once adopting",
+    "badNote": "looks like a normal reduced clause, but -ing is active and the network does not adopt",
+    "good": "Once adopted",
+    "goodNote": "= 'once it is adopted'; passive, matching 'by enough users'"
+   },
+   "others": {
+    "0": "Once it adopting = a subject with an -ing form and no verb 'is'",
+    "1": "Once adopting = active meaning; the network does not adopt users",
+    "3": "Once was adopted = a verb with no subject"
+   }
+  }
  },
  {
   "id": "P06-S15",
@@ -22064,7 +23006,76 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "\"Since\" plus a past starting point requires the present perfect for an action that continues to the present, so \"has fallen\" is correct. \"had fallen\" is past perfect, which would need a later past reference point rather than the present result \"making solar energy competitive\".",
-  "full": "Since the first commercial solar cells were sold in the 1950s, the cost of photovoltaic power has fallen by more than ninety-nine percent, making solar energy competitive with coal in many regions."
+  "full": "Since the first commercial solar cells were sold in the 1950s, the cost of photovoltaic power has fallen by more than ninety-nine percent, making solar energy competitive with coal in many regions.",
+  "ex": {
+   "hint": "'Since' + past point → until now → present perfect",
+   "parse": [
+    [
+     "Since",
+     ""
+    ],
+    [
+     "the first commercial solar cells",
+     "S"
+    ],
+    [
+     "were sold",
+     "V"
+    ],
+    [
+     "in the 1950s,",
+     "X"
+    ],
+    [
+     "the cost",
+     "S"
+    ],
+    [
+     "of photovoltaic power",
+     "X"
+    ],
+    [
+     "has fallen",
+     "T"
+    ],
+    [
+     "by more than ninety-nine percent,",
+     "X"
+    ],
+    [
+     "making solar energy competitive with coal in many regions.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the cost: singular subject"
+    ],
+    [
+     "T",
+     "has fallen: present perfect, singular 'has'"
+    ],
+    [
+     "V",
+     "were sold: past verb after 'Since' gives the start point"
+    ]
+   ],
+   "check": "Look for 'since' or 'for' with a time point",
+   "rule": "Use the present perfect for something that started in the past and continues to now, often with 'since' (Prices have risen since 2020).",
+   "why": "the fall started in the 1950s and continues to now, so 'has fallen'",
+   "trap": {
+    "bad": "had fallen",
+    "badNote": "looks like a perfect tense too, but past perfect needs a later past point, not the present",
+    "good": "has fallen",
+    "goodNote": "present perfect from the 1950s up to now, singular for 'the cost'"
+   },
+   "others": {
+    "0": "falls = simple present; does not show a change from the 1950s until now",
+    "2": "had fallen = past perfect; there is no later past point",
+    "3": "was falling = past progressive; does not connect the past to now"
+   }
+  }
  },
  {
   "id": "P06-W01",
@@ -22122,7 +23133,80 @@ const masterQuestions = [
   "correction": "were → was",
   "explanation": "The subject is \"The rapid growth\" (singular); the phrase \"together with the expansion of the telegraph\" does not make the subject plural. Therefore \"were\" must be replaced with \"was\".",
   "full": "The rapid growth of railroads in the United States during the nineteenth century, together with the expansion of the telegraph, was largely responsible for creating a national market for manufactured goods.",
-  "qtype": "W01"
+  "qtype": "W01",
+  "ex": {
+   "hint": "Subject 'The rapid growth' → 'together with' adds nothing → 'was'",
+   "parse": [
+    [
+     "The rapid growth",
+     "S"
+    ],
+    [
+     "of railroads in the United States",
+     "X"
+    ],
+    [
+     "during the nineteenth century,",
+     "X"
+    ],
+    [
+     "together with the expansion of the telegraph,",
+     "X"
+    ],
+    [
+     "was",
+     "T"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "largely responsible",
+     "O"
+    ],
+    [
+     "for creating",
+     ""
+    ],
+    [
+     "a national market",
+     "O"
+    ],
+    [
+     "for manufactured goods.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The rapid growth: singular subject"
+    ],
+    [
+     "T",
+     "was: singular verb to match 'growth'"
+    ],
+    [
+     "O",
+     "largely responsible: complement after 'was'"
+    ]
+   ],
+   "check": "Cross out phrases between the subject and verb",
+   "rule": "The verb agrees with the main subject; phrases like together with, along with, as well as do not make it plural (The teacher, along with her students, is here).",
+   "why": "'were' must agree with 'The rapid growth', which is singular, so 'was'",
+   "trap": {
+    "bad": "were",
+    "badNote": "sounds right after 'the telegraph' and 'together with', which seems to add a second subject",
+    "good": "was",
+    "goodNote": "singular verb for 'The rapid growth'"
+   },
+   "others": {
+    "0": "rapid growth: correct adjective + noun; the singular subject",
+    "2": "for creating: correct preposition + gerund after 'responsible'",
+    "3": "national market: correct adjective + noun object of 'creating'"
+   }
+  }
  },
  {
   "id": "P06-W02",
@@ -22176,7 +23260,80 @@ const masterQuestions = [
   "answer": 2,
   "correction": "belong → belongs",
   "explanation": "The subject \"every one of which\" is singular, so the verb must be \"belongs\", not \"belong\". \"there are\" is correct because its subject is the plural \"millions of cooperatives\", and \"its\" agrees with the singular \"every one\".",
-  "full": "Founded in 1844 by a group of weavers, the Rochdale Pioneers' store inspired a worldwide movement, and today there are millions of cooperatives, every one of which belongs to its members."
+  "full": "Founded in 1844 by a group of weavers, the Rochdale Pioneers' store inspired a worldwide movement, and today there are millions of cooperatives, every one of which belongs to its members.",
+  "ex": {
+   "hint": "'every one of which' → singular subject → 'belongs'",
+   "parse": [
+    [
+     "Founded in 1844 by a group of weavers,",
+     "X"
+    ],
+    [
+     "the Rochdale Pioneers' store",
+     "S"
+    ],
+    [
+     "inspired",
+     "V"
+    ],
+    [
+     "a worldwide movement,",
+     "O"
+    ],
+    [
+     "and today",
+     ""
+    ],
+    [
+     "there are",
+     "V"
+    ],
+    [
+     "millions of cooperatives,",
+     "S"
+    ],
+    [
+     "every one of which",
+     "S"
+    ],
+    [
+     "belongs",
+     "T"
+    ],
+    [
+     "to its members.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every one of which: singular subject of the relative clause"
+    ],
+    [
+     "T",
+     "belongs: singular verb with -s"
+    ],
+    [
+     "S",
+     "millions of cooperatives: plural subject after 'there are'"
+    ]
+   ],
+   "check": "Find the real subject of each verb",
+   "rule": "'each', 'every one' and 'one of' are singular, even with a plural noun after 'of' (Every one of the boys is here).",
+   "why": "'belong' has the singular subject 'every one of which', so 'belongs'",
+   "trap": {
+    "bad": "belong",
+    "badNote": "sounds right after the plural 'cooperatives' and 'which'",
+    "good": "belongs",
+    "goodNote": "singular verb for 'every one'"
+   },
+   "others": {
+    "0": "Founded: correct past participle; the store was founded",
+    "1": "are: correct plural verb for 'millions of cooperatives'",
+    "3": "its: correct singular possessive for 'every one'"
+   }
+  }
  },
  {
   "id": "P06-W03",
@@ -22234,7 +23391,72 @@ const masterQuestions = [
   "correction": "remarkable fast → remarkably fast",
   "explanation": "A word that modifies the adjective \"fast\" must be an adverb. So \"remarkable fast\" must be changed to \"remarkably fast\".",
   "full": "The remarkably fast spread of the personal computer during the 1980s was made possible by the steady decline in the price of microprocessors and memory chips.",
-  "qtype": "W06"
+  "qtype": "W06",
+  "ex": {
+   "hint": "Word before adjective 'fast' → needs adverb → 'remarkably'",
+   "parse": [
+    [
+     "The remarkably fast",
+     "T"
+    ],
+    [
+     "spread",
+     "S"
+    ],
+    [
+     "of the personal computer",
+     "X"
+    ],
+    [
+     "during the 1980s",
+     "X"
+    ],
+    [
+     "was made",
+     "V"
+    ],
+    [
+     "possible",
+     "O"
+    ],
+    [
+     "by the steady decline",
+     "X"
+    ],
+    [
+     "in the price of microprocessors and memory chips.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "spread: singular noun, the subject"
+    ],
+    [
+     "T",
+     "remarkably fast: adverb modifying the adjective 'fast'"
+    ],
+    [
+     "V",
+     "was made: singular passive verb"
+    ]
+   ],
+   "check": "Ask what word the modifier describes",
+   "rule": "An adjective describes a noun; an adverb describes an adjective, verb or other adverb (a really big house, not a real big house).",
+   "why": "'remarkable' describes the adjective 'fast', so it must be the adverb 'remarkably'",
+   "trap": {
+    "bad": "remarkable fast",
+    "badNote": "looks like two adjectives before the noun 'spread'",
+    "good": "remarkably fast",
+    "goodNote": "adverb + adjective: 'remarkably' tells how fast"
+   },
+   "others": {
+    "1": "was made: correct singular passive verb for 'spread'",
+    "2": "price of: correct noun + preposition",
+    "3": "memory chips: correct plural noun parallel to 'microprocessors'"
+   }
+  }
  },
  {
   "id": "P06-W04",
@@ -22292,7 +23514,72 @@ const masterQuestions = [
   "correction": "influential invention → influential inventions",
   "explanation": "After \"one of the most ...\", the noun must be plural because it picks one out of many. So \"influential invention\" must become \"influential inventions\".",
   "full": "One of the most influential inventions of the Industrial Revolution, the spinning jenny allowed a single worker to operate several spindles at once.",
-  "qtype": "W08"
+  "qtype": "W08",
+  "ex": {
+   "hint": "'One of the most' → choose from many → plural noun",
+   "parse": [
+    [
+     "One of the most",
+     ""
+    ],
+    [
+     "influential inventions",
+     "T"
+    ],
+    [
+     "of the Industrial Revolution,",
+     "X"
+    ],
+    [
+     "the spinning jenny",
+     "S"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "a single worker",
+     "O"
+    ],
+    [
+     "to operate several spindles",
+     ""
+    ],
+    [
+     "at once.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "influential inventions: plural after 'one of the most'"
+    ],
+    [
+     "S",
+     "the spinning jenny: subject of the main clause"
+    ],
+    [
+     "V",
+     "allowed: main verb"
+    ]
+   ],
+   "check": "After 'one of', check for a plural noun",
+   "rule": "'one of the' + plural noun picks one from a group (one of the best players, not one of the best player).",
+   "why": "'invention' follows 'one of the most', so it must be plural 'inventions'",
+   "trap": {
+    "bad": "influential invention",
+    "badNote": "sounds fine because it describes one machine",
+    "good": "influential inventions",
+    "goodNote": "plural, since the jenny is one of many inventions"
+   },
+   "others": {
+    "1": "allowed: correct past verb of 'the spinning jenny'",
+    "2": "to operate: correct infinitive after 'allow + person'",
+    "3": "at once: correct fixed phrase meaning 'at the same time'"
+   }
+  }
  },
  {
   "id": "P06-W05",
@@ -22350,7 +23637,84 @@ const masterQuestions = [
   "correction": "less → fewer",
   "explanation": "\"branches\" is a plural countable noun, so it must take \"fewer\", not \"less\", which is used with uncountable nouns.",
   "full": "Because online banking requires far fewer employees and fewer branches than traditional banking, it allows financial institutions to reduce their operating costs considerably.",
-  "qtype": "W10"
+  "qtype": "W10",
+  "ex": {
+   "hint": "'branches' is countable plural → 'fewer', not 'less'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "online banking",
+     "S"
+    ],
+    [
+     "requires",
+     "V"
+    ],
+    [
+     "far fewer employees and",
+     "O"
+    ],
+    [
+     "fewer",
+     "T"
+    ],
+    [
+     "branches",
+     "O"
+    ],
+    [
+     "than traditional banking,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "allows",
+     "V"
+    ],
+    [
+     "financial institutions",
+     "O"
+    ],
+    [
+     "to reduce their operating costs considerably.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "fewer: used with plural countable nouns"
+    ],
+    [
+     "O",
+     "branches: plural countable noun"
+    ],
+    [
+     "S",
+     "online banking: subject of the 'Because' clause"
+    ]
+   ],
+   "check": "Is the noun countable or uncountable?",
+   "rule": "Use 'fewer' and 'many' with plural countable nouns (fewer cars), and 'less' and 'much' with uncountable nouns (less traffic).",
+   "why": "'less' is for uncountable nouns; 'branches' is countable, so 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "is a common comparison word and matches 'than'",
+    "good": "fewer",
+    "goodNote": "the correct quantifier for countable 'branches'"
+   },
+   "others": {
+    "0": "far fewer: correct with plural countable 'employees'",
+    "2": "to reduce: correct infinitive after 'allow + person'",
+    "3": "considerably: correct adverb modifying 'reduce'"
+   }
+  }
  },
  {
   "id": "P06-W06",
@@ -22408,7 +23772,84 @@ const masterQuestions = [
   "correction": "encouraging → encourage",
   "explanation": "After the modal \"can\", the base form of the verb must be used. So \"encouraging\" must be replaced with \"encourage\".",
   "full": "Economists have long argued that a country with abundant natural resources does not necessarily grow faster than one without them, since such wealth can encourage corruption and neglect of other industries.",
-  "qtype": "W11"
+  "qtype": "W11",
+  "ex": {
+   "hint": "Modal 'can' → base verb → 'encourage'",
+   "parse": [
+    [
+     "Economists",
+     "S"
+    ],
+    [
+     "have long argued",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "a country",
+     "S"
+    ],
+    [
+     "with abundant natural resources",
+     "X"
+    ],
+    [
+     "does not necessarily grow",
+     "V"
+    ],
+    [
+     "faster than one without them,",
+     "X"
+    ],
+    [
+     "since",
+     ""
+    ],
+    [
+     "such wealth",
+     "S"
+    ],
+    [
+     "can encourage",
+     "T"
+    ],
+    [
+     "corruption and neglect of other industries.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "such wealth: subject of the 'since' clause"
+    ],
+    [
+     "T",
+     "can encourage: modal + base form"
+    ],
+    [
+     "O",
+     "corruption and neglect: object of 'encourage'"
+    ]
+   ],
+   "check": "Look at the word after a modal",
+   "rule": "After a modal (can, will, must, should, may) use the base form of the verb (can swim, not can swimming).",
+   "why": "'encouraging' follows the modal 'can', so it must be the base form 'encourage'",
+   "trap": {
+    "bad": "encouraging",
+    "badNote": "-ing looks like an ongoing action",
+    "good": "encourage",
+    "goodNote": "base form required after 'can'"
+   },
+   "others": {
+    "0": "with abundant: correct preposition + adjective describing 'a country'",
+    "1": "does not: correct singular auxiliary for 'a country' + base 'grow'",
+    "2": "such wealth: correct 'such' + uncountable noun"
+   }
+  }
  },
  {
   "id": "P06-W07",
@@ -22466,7 +23907,72 @@ const masterQuestions = [
   "answer": 2,
   "correction": "purchased → was purchased",
   "explanation": "The gum did not purchase anything; it was bought by a shopper, so the passive \"was purchased\" is required. \"was\" is correct as the main verb linking \"The first product\" with \"a pack of chewing gum\".",
-  "full": "The first product ever scanned with a Universal Product Code was a pack of chewing gum, which was purchased at a supermarket in Troy, Ohio, in 1974."
+  "full": "The first product ever scanned with a Universal Product Code was a pack of chewing gum, which was purchased at a supermarket in Troy, Ohio, in 1974.",
+  "ex": {
+   "hint": "Gum did not buy anything → passive → 'was purchased'",
+   "parse": [
+    [
+     "The first product",
+     "S"
+    ],
+    [
+     "ever scanned with a Universal Product Code",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "a pack of chewing gum,",
+     "O"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "was purchased",
+     "T"
+    ],
+    [
+     "at a supermarket in Troy, Ohio,",
+     "X"
+    ],
+    [
+     "in 1974.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "which: refers to the gum, subject of the relative clause"
+    ],
+    [
+     "T",
+     "was purchased: passive; the gum receives the action"
+    ],
+    [
+     "V",
+     "was: main verb linking subject and complement"
+    ]
+   ],
+   "check": "Ask if the subject does the action or receives it",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The car was sold), and the active when the subject acts (He sold the car).",
+   "why": "'which purchased' says the gum bought something; it was bought, so 'was purchased'",
+   "trap": {
+    "bad": "purchased",
+    "badNote": "looks like a normal past verb after 'which'",
+    "good": "was purchased",
+    "goodNote": "passive: the gum was bought by a shopper"
+   },
+   "others": {
+    "0": "ever: correct adverb meaning 'at any time' before 'scanned'",
+    "1": "was: correct main verb linking 'The first product' and 'a pack of chewing gum'",
+    "3": "in: correct preposition before a year"
+   }
+  }
  },
  {
   "id": "P06-W08",
@@ -22524,7 +24030,84 @@ const masterQuestions = [
   "correction": "shocking → shocked",
   "explanation": "The investors are the ones who feel the shock (they are affected \"by the sudden collapse\"), so the -ed adjective \"shocked\" is used, not \"shocking\", which means causing shock.",
   "full": "Many investors were deeply shocked by the sudden collapse of the stock market in October 1929, which wiped out fortunes almost overnight.",
-  "qtype": "W13"
+  "qtype": "W13",
+  "ex": {
+   "hint": "Investors feel the shock → -ed adjective → 'shocked'",
+   "parse": [
+    [
+     "Many investors",
+     "S"
+    ],
+    [
+     "were",
+     "V"
+    ],
+    [
+     "deeply",
+     ""
+    ],
+    [
+     "shocked",
+     "T"
+    ],
+    [
+     "by the sudden collapse",
+     "X"
+    ],
+    [
+     "of the stock market",
+     "X"
+    ],
+    [
+     "in October 1929,",
+     "X"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "wiped out",
+     "V"
+    ],
+    [
+     "fortunes",
+     "O"
+    ],
+    [
+     "almost overnight.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many investors: the people who feel the emotion"
+    ],
+    [
+     "V",
+     "were: linking verb"
+    ],
+    [
+     "T",
+     "shocked: -ed adjective for the person affected"
+    ]
+   ],
+   "check": "Ask who feels the feeling",
+   "rule": "-ed adjectives describe the person who feels something (I am bored); -ing adjectives describe the cause (The film is boring).",
+   "why": "the investors felt the shock, so 'shocking' must become 'shocked'",
+   "trap": {
+    "bad": "shocking",
+    "badNote": "sounds strong after 'deeply', but it means the investors caused shock",
+    "good": "shocked",
+    "goodNote": "-ed: the investors were affected by the collapse"
+   },
+   "others": {
+    "0": "deeply: correct adverb modifying 'shocked'",
+    "2": "sudden collapse: correct adjective + noun after 'the'",
+    "3": "almost overnight: correct adverb phrase modifying 'wiped out'"
+   }
+  }
  },
  {
   "id": "P06-W09",
@@ -22582,7 +24165,84 @@ const masterQuestions = [
   "answer": 2,
   "correction": "thirteen-years → thirteen-year",
   "explanation": "When a number and a noun form a compound modifier before another noun, the noun stays singular: \"a thirteen-year effort\", not \"a thirteen-years effort\". \"eventually\" is correct as an adverb modifying \"took\".",
-  "full": "The Federal-Aid Highway Act of 1956 authorized construction of a national network of interstate highways, a project originally planned as a thirteen-year effort that eventually took more than three decades to complete."
+  "full": "The Federal-Aid Highway Act of 1956 authorized construction of a national network of interstate highways, a project originally planned as a thirteen-year effort that eventually took more than three decades to complete.",
+  "ex": {
+   "hint": "Number + noun before a noun → compound adjective → singular 'year'",
+   "parse": [
+    [
+     "The Federal-Aid Highway Act",
+     "S"
+    ],
+    [
+     "of 1956",
+     "X"
+    ],
+    [
+     "authorized",
+     "V"
+    ],
+    [
+     "construction",
+     "O"
+    ],
+    [
+     "of a national network of interstate highways,",
+     "X"
+    ],
+    [
+     "a project originally planned as a",
+     ""
+    ],
+    [
+     "thirteen-year",
+     "T"
+    ],
+    [
+     "effort",
+     ""
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "eventually took",
+     "V"
+    ],
+    [
+     "more than three decades to complete.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "thirteen-year: compound adjective, so 'year' stays singular"
+    ],
+    [
+     "S",
+     "The Federal-Aid Highway Act: subject"
+    ],
+    [
+     "V",
+     "authorized: main verb"
+    ]
+   ],
+   "check": "Is the number phrase before another noun?",
+   "rule": "When number + noun is used as an adjective before a noun, the noun is singular and hyphenated (a ten-dollar bill, a five-year plan).",
+   "why": "'thirteen-years' modifies 'effort', so the noun stays singular: 'thirteen-year'",
+   "trap": {
+    "bad": "thirteen-years",
+    "badNote": "looks right because thirteen is more than one",
+    "good": "thirteen-year",
+    "goodNote": "a compound adjective never takes plural -s"
+   },
+   "others": {
+    "0": "authorized: correct past main verb of 'The Federal-Aid Highway Act'",
+    "1": "national: correct adjective before 'network'",
+    "3": "eventually: correct adverb modifying 'took'"
+   }
+  }
  },
  {
   "id": "P06-W10",
@@ -22640,7 +24300,72 @@ const masterQuestions = [
   "correction": "tracking → track",
   "explanation": "The series after \"to\" must be parallel in the base form: \"record ..., track ..., and calculate ...\". The form \"tracking\" breaks the parallelism and must become \"track\".",
   "full": "Double-entry bookkeeping, which spread widely in Renaissance Italy, allowed merchants to record transactions, track debts, and calculate profits with greater accuracy.",
-  "qtype": "W15"
+  "qtype": "W15",
+  "ex": {
+   "hint": "List after 'to' → record, track, calculate → same base form",
+   "parse": [
+    [
+     "Double-entry bookkeeping,",
+     "S"
+    ],
+    [
+     "which spread widely in Renaissance Italy,",
+     "X"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "merchants",
+     "O"
+    ],
+    [
+     "to record transactions,",
+     ""
+    ],
+    [
+     "track",
+     "T"
+    ],
+    [
+     "debts, and calculate profits",
+     ""
+    ],
+    [
+     "with greater accuracy.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "allowed: main verb, followed by person + to-verb"
+    ],
+    [
+     "T",
+     "track: base form parallel with 'record' and 'calculate'"
+    ],
+    [
+     "O",
+     "merchants: object of 'allowed'"
+    ]
+   ],
+   "check": "Line up the items in the list",
+   "rule": "Items joined by 'and' or 'or' must have the same form (to read, write, and speak; not to read, writing, and speak).",
+   "why": "'tracking' breaks the list of base verbs, so it must be 'track'",
+   "trap": {
+    "bad": "tracking",
+    "badNote": "-ing seems to fit after a comma",
+    "good": "track",
+    "goodNote": "base form, matching 'record' and 'calculate'"
+   },
+   "others": {
+    "0": "which spread: correct relative clause; 'spread' is past tense",
+    "2": "calculate: correct base form, parallel with 'record'",
+    "3": "with greater: correct preposition + comparative before 'accuracy'"
+   }
+  }
  },
  {
   "id": "P06-W11",
@@ -22698,7 +24423,80 @@ const masterQuestions = [
   "answer": 3,
   "correction": "because of → because",
   "explanation": "\"Because of\" is a preposition and cannot introduce a clause with its own verb (\"stringing telephone wires ... had always been too costly\"); the conjunction \"because\" is needed. \"spread\" is correct as the simple past of \"spread\".",
-  "full": "Mobile phone networks spread rapidly across much of sub-Saharan Africa during the 2000s, partly because stringing telephone wires over long distances had always been too costly."
+  "full": "Mobile phone networks spread rapidly across much of sub-Saharan Africa during the 2000s, partly because stringing telephone wires over long distances had always been too costly.",
+  "ex": {
+   "hint": "Clause with verb 'had been' follows → conjunction 'because'",
+   "parse": [
+    [
+     "Mobile phone networks",
+     "S"
+    ],
+    [
+     "spread",
+     "V"
+    ],
+    [
+     "rapidly",
+     ""
+    ],
+    [
+     "across much of sub-Saharan Africa",
+     "X"
+    ],
+    [
+     "during the 2000s,",
+     "X"
+    ],
+    [
+     "partly because",
+     "T"
+    ],
+    [
+     "stringing telephone wires",
+     "S"
+    ],
+    [
+     "over long distances",
+     "X"
+    ],
+    [
+     "had always been",
+     "V"
+    ],
+    [
+     "too costly.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "because: conjunction, introduces a clause"
+    ],
+    [
+     "S",
+     "stringing telephone wires: gerund subject of the clause"
+    ],
+    [
+     "V",
+     "had always been: verb of the clause"
+    ]
+   ],
+   "check": "Is a noun or a full clause after the connector?",
+   "rule": "'because of', 'despite' and 'due to' are prepositions + noun (because of the rain); 'because' and 'although' are conjunctions + clause (because it rained).",
+   "why": "'because of' cannot take a clause with the verb 'had been', so use 'because'",
+   "trap": {
+    "bad": "because of",
+    "badNote": "looks fine because 'stringing' can be a noun",
+    "good": "because",
+    "goodNote": "a conjunction for a full clause with its own verb"
+   },
+   "others": {
+    "0": "spread: correct simple past (spread, spread, spread)",
+    "1": "across: correct preposition of area",
+    "2": "partly: correct adverb modifying 'because'"
+   }
+  }
  },
  {
   "id": "P06-W12",
@@ -22756,7 +24554,76 @@ const masterQuestions = [
   "correction": "a ordinary → an ordinary",
   "explanation": "The article \"a\" changes to \"an\" before a word that begins with a vowel sound. Because \"ordinary\" begins with a vowel sound, it must be \"an ordinary\".",
   "full": "The transistor, developed at Bell Laboratories in 1947, gradually replaced the bulky vacuum tube and eventually turned the portable radio into an ordinary household item.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "'ordinary' starts with a vowel sound → 'an'",
+   "parse": [
+    [
+     "The transistor,",
+     "S"
+    ],
+    [
+     "developed at Bell Laboratories in 1947,",
+     "X"
+    ],
+    [
+     "gradually replaced",
+     "V"
+    ],
+    [
+     "the bulky vacuum tube",
+     "O"
+    ],
+    [
+     "and eventually turned",
+     "V"
+    ],
+    [
+     "the portable radio",
+     "O"
+    ],
+    [
+     "into",
+     ""
+    ],
+    [
+     "an ordinary",
+     "T"
+    ],
+    [
+     "household item.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "an ordinary: 'an' before a vowel sound"
+    ],
+    [
+     "S",
+     "The transistor: subject"
+    ],
+    [
+     "V",
+     "gradually replaced: first main verb"
+    ]
+   ],
+   "check": "Check the sound of the word after 'a' or 'an'",
+   "rule": "Use 'a' before a consonant sound (a car, a university) and 'an' before a vowel sound (an apple, an hour).",
+   "why": "'ordinary' begins with a vowel sound, so 'a ordinary' must be 'an ordinary'",
+   "trap": {
+    "bad": "a ordinary",
+    "badNote": "'a' is the usual article and is easy to miss",
+    "good": "an ordinary",
+    "goodNote": "'an' before the vowel sound of 'ordinary'"
+   },
+   "others": {
+    "0": "developed: correct past participle; the transistor was developed",
+    "1": "replaced: correct past verb of 'The transistor'",
+    "2": "eventually turned: correct adverb + past verb parallel with 'replaced'"
+   }
+  }
  },
  {
   "id": "P06-W13",
@@ -22814,7 +24681,64 @@ const masterQuestions = [
   "correction": "of → on",
   "explanation": "The standard expression is \"depend on\", not \"depend of\". So the preposition \"of\" must be replaced with \"on\".",
   "full": "Many small businesses in developing countries depend on microloans to purchase equipment and expand their operations.",
-  "qtype": "W19"
+  "qtype": "W19",
+  "ex": {
+   "hint": "Fixed verb + preposition → 'depend on'",
+   "parse": [
+    [
+     "Many small businesses",
+     "S"
+    ],
+    [
+     "in developing countries",
+     "X"
+    ],
+    [
+     "depend",
+     "V"
+    ],
+    [
+     "on",
+     "T"
+    ],
+    [
+     "microloans",
+     "O"
+    ],
+    [
+     "to purchase equipment and expand their operations.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "depend: verb with a fixed preposition"
+    ],
+    [
+     "T",
+     "on: the preposition used with 'depend'"
+    ],
+    [
+     "S",
+     "Many small businesses: plural subject"
+    ]
+   ],
+   "check": "Check the preposition after the verb",
+   "rule": "Some verbs take a fixed preposition: depend on, rely on, consist of, result in (It depends on the weather).",
+   "why": "the fixed expression is 'depend on', so 'of' must be 'on'",
+   "trap": {
+    "bad": "of",
+    "badNote": "is a very common preposition and sounds close",
+    "good": "on",
+    "goodNote": "the only preposition used with 'depend'"
+   },
+   "others": {
+    "0": "in developing: correct preposition + participle adjective before 'countries'",
+    "2": "to purchase: correct infinitive of purpose",
+    "3": "expand: correct base form parallel with 'purchase'"
+   }
+  }
  },
  {
   "id": "P06-W14",
@@ -22872,7 +24796,68 @@ const masterQuestions = [
   "answer": 1,
   "correction": "whether → either",
   "explanation": "The paired conjunction for two alternatives after \"had\" is \"either ... or\", so \"whether\" must be \"either\". \"or\" is correct as the second half of the pair, and \"its\" agrees with \"a nation\".",
-  "full": "Under the gold standard, a nation that imported more than it exported usually had either to ship gold abroad or to raise its interest rates."
+  "full": "Under the gold standard, a nation that imported more than it exported usually had either to ship gold abroad or to raise its interest rates.",
+  "ex": {
+   "hint": "'... or ...' choice of two → pair 'either ... or'",
+   "parse": [
+    [
+     "Under the gold standard,",
+     "X"
+    ],
+    [
+     "a nation",
+     "S"
+    ],
+    [
+     "that imported more than it exported",
+     "X"
+    ],
+    [
+     "usually had",
+     "V"
+    ],
+    [
+     "either",
+     "T"
+    ],
+    [
+     "to ship gold abroad",
+     "O"
+    ],
+    [
+     "or to raise its interest rates.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "either: first half of the pair 'either ... or'"
+    ],
+    [
+     "S",
+     "a nation: singular subject"
+    ],
+    [
+     "V",
+     "usually had: main verb, 'had to' = must"
+    ]
+   ],
+   "check": "Find the partner word: or, nor, but also, and",
+   "rule": "Paired conjunctions go together: either ... or, neither ... nor, both ... and, not only ... but also (either tea or coffee).",
+   "why": "'or' needs the partner 'either'; 'whether' does not fit after 'had'",
+   "trap": {
+    "bad": "whether",
+    "badNote": "is often paired with 'or', so it looks right",
+    "good": "either",
+    "goodNote": "the partner of 'or' for two choices"
+   },
+   "others": {
+    "0": "imported: correct past verb in the 'that' clause, matching 'exported'",
+    "2": "or: correct partner of 'either'",
+    "3": "its: correct singular possessive for 'a nation'"
+   }
+  }
  },
  {
   "id": "P06-W15",
@@ -22930,7 +24915,88 @@ const masterQuestions = [
   "answer": 0,
   "correction": "must have notice → must have noticed",
   "explanation": "A modal of past deduction takes \"must have\" plus a past participle, so \"must have notice\" should be \"must have noticed\". \"was driving\" is correct as a past progressive describing an ongoing process.",
-  "full": "Spanish officials must have noticed that the flood of silver from the Americas was driving up prices in the sixteenth century, yet the crown continued to spend heavily on foreign wars."
+  "full": "Spanish officials must have noticed that the flood of silver from the Americas was driving up prices in the sixteenth century, yet the crown continued to spend heavily on foreign wars.",
+  "ex": {
+   "hint": "Past deduction → must have + past participle → 'noticed'",
+   "parse": [
+    [
+     "Spanish officials",
+     "S"
+    ],
+    [
+     "must have noticed",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the flood",
+     "S"
+    ],
+    [
+     "of silver from the Americas",
+     "X"
+    ],
+    [
+     "was driving up",
+     "V"
+    ],
+    [
+     "prices",
+     "O"
+    ],
+    [
+     "in the sixteenth century,",
+     "X"
+    ],
+    [
+     "yet",
+     ""
+    ],
+    [
+     "the crown",
+     "S"
+    ],
+    [
+     "continued",
+     "V"
+    ],
+    [
+     "to spend heavily on foreign wars.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Spanish officials: subject"
+    ],
+    [
+     "T",
+     "must have noticed: modal + have + past participle"
+    ],
+    [
+     "V",
+     "was driving up: verb of the 'that' clause"
+    ]
+   ],
+   "check": "Check the verb form after 'have'",
+   "rule": "For a past deduction use modal + have + past participle (He must have seen it, not must have see it).",
+   "why": "after 'must have' the verb must be the past participle, so 'noticed'",
+   "trap": {
+    "bad": "must have notice",
+    "badNote": "'must have' is correct, so the error is easy to miss",
+    "good": "must have noticed",
+    "goodNote": "'have' is followed by the past participle"
+   },
+   "others": {
+    "1": "was driving: correct past progressive for an ongoing process",
+    "2": "continued: correct past verb of 'the crown'",
+    "3": "heavily: correct adverb modifying 'spend'"
+   }
+  }
  },
  {
   "id": "P06-W16",
@@ -22988,7 +25054,80 @@ const masterQuestions = [
   "correction": "hardly no → hardly any",
   "explanation": "\"hardly\" already has a negative meaning, so it cannot be combined with \"no\" (a double negative). The correct form is \"hardly any\".",
   "full": "Before the introduction of standardized time zones in 1883, there was hardly any agreement among railroad companies about what time it was in different towns, which caused considerable confusion for travelers.",
-  "qtype": "W23"
+  "qtype": "W23",
+  "ex": {
+   "hint": "'hardly' is already negative → no 'no' → 'hardly any'",
+   "parse": [
+    [
+     "Before the introduction of standardized time zones in 1883,",
+     "X"
+    ],
+    [
+     "there was",
+     "V"
+    ],
+    [
+     "hardly any",
+     "T"
+    ],
+    [
+     "agreement",
+     "S"
+    ],
+    [
+     "among railroad companies",
+     "X"
+    ],
+    [
+     "about what time it was in different towns,",
+     "X"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "caused",
+     "V"
+    ],
+    [
+     "considerable confusion",
+     "O"
+    ],
+    [
+     "for travelers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "hardly any: negative word + 'any'"
+    ],
+    [
+     "S",
+     "agreement: subject after 'there was'"
+    ],
+    [
+     "V",
+     "caused: verb of the 'which' clause"
+    ]
+   ],
+   "check": "Count the negative words",
+   "rule": "Words like hardly, scarcely, barely are negative, so use 'any' or 'ever' after them, not 'no' or 'never' (hardly any money).",
+   "why": "'hardly no' is a double negative; it must be 'hardly any'",
+   "trap": {
+    "bad": "hardly no",
+    "badNote": "sounds strongly negative, which seems to fit the meaning",
+    "good": "hardly any",
+    "goodNote": "one negative word, 'hardly', plus 'any'"
+   },
+   "others": {
+    "1": "about: correct preposition after 'agreement'",
+    "2": "caused: correct past verb; 'which' refers to the lack of agreement",
+    "3": "travelers: correct plural noun after 'for'"
+   }
+  }
  },
  {
   "id": "P06-W17",
@@ -23046,7 +25185,88 @@ const masterQuestions = [
   "correction": "are used → have been used",
   "explanation": "The phrase \"ever since\" describes a situation from the past up to now, so it requires the present perfect. So \"are used\" must become \"have been used\".",
   "full": "Although the euro was introduced as an accounting currency in 1999, its banknotes and coins did not enter circulation until 2002, and they have been used by millions of people ever since.",
-  "qtype": "W24"
+  "qtype": "W24",
+  "ex": {
+   "hint": "'ever since' → past up to now → present perfect",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "the euro",
+     "S"
+    ],
+    [
+     "was introduced",
+     "V"
+    ],
+    [
+     "as an accounting currency in 1999,",
+     "X"
+    ],
+    [
+     "its banknotes and coins",
+     "S"
+    ],
+    [
+     "did not enter",
+     "V"
+    ],
+    [
+     "circulation until 2002,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "have been used",
+     "T"
+    ],
+    [
+     "by millions of people",
+     "X"
+    ],
+    [
+     "ever since.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: refers to the banknotes and coins"
+    ],
+    [
+     "T",
+     "have been used: present perfect passive"
+    ],
+    [
+     "V",
+     "did not enter: simple past for 2002"
+    ]
+   ],
+   "check": "Find the time marker at the end",
+   "rule": "With 'since' or 'ever since', use the present perfect for an action from the past up to now (We have lived here since 2010).",
+   "why": "'ever since' needs the present perfect, so 'are used' must be 'have been used'",
+   "trap": {
+    "bad": "are used",
+    "badNote": "the present passive looks fine because people still use euros",
+    "good": "have been used",
+    "goodNote": "present perfect passive: from 2002 up to now"
+   },
+   "others": {
+    "0": "was introduced: correct simple past passive with 'in 1999'",
+    "1": "did not enter: correct simple past for a finished event",
+    "2": "until: correct with 'not' to show when something finally happened"
+   }
+  }
  },
  {
   "id": "P06-W18",
@@ -23104,7 +25324,84 @@ const masterQuestions = [
   "correction": "which → who",
   "explanation": "The antecedent is a person (Thomas Edison), so the correct relative pronoun is \"who\", not \"which\", which is used for things.",
   "full": "Thomas Edison, who established one of the first industrial research laboratories in Menlo Park, New Jersey, is often credited with inventing the light bulb, although he actually improved on designs developed by earlier inventors.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "Antecedent is a person → 'who', not 'which'",
+   "parse": [
+    [
+     "Thomas Edison,",
+     "S"
+    ],
+    [
+     "who",
+     "T"
+    ],
+    [
+     "established",
+     "V"
+    ],
+    [
+     "one of the first industrial research laboratories in Menlo Park, New Jersey,",
+     "X"
+    ],
+    [
+     "is often credited",
+     "V"
+    ],
+    [
+     "with inventing the light bulb,",
+     "O"
+    ],
+    [
+     "although",
+     ""
+    ],
+    [
+     "he",
+     "S"
+    ],
+    [
+     "actually improved on",
+     "V"
+    ],
+    [
+     "designs",
+     "O"
+    ],
+    [
+     "developed by earlier inventors.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Thomas Edison: a person, the antecedent"
+    ],
+    [
+     "T",
+     "who: relative pronoun for people"
+    ],
+    [
+     "V",
+     "is often credited: main verb"
+    ]
+   ],
+   "check": "Is the antecedent a person or a thing?",
+   "rule": "Use 'who' for people (the man who called) and 'which' for things (the book which I read).",
+   "why": "'which' refers to Thomas Edison, a person, so it must be 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "a relative pronoun is needed here, so it seems fine",
+    "good": "who",
+    "goodNote": "the relative pronoun for a person"
+   },
+   "others": {
+    "1": "is often: correct singular verb for 'Thomas Edison' + adverb",
+    "2": "improved on: correct phrasal verb meaning 'made better'",
+    "3": "developed by: correct past participle + agent describing 'designs'"
+   }
+  }
  },
  {
   "id": "P06-W19",
@@ -23162,7 +25459,64 @@ const masterQuestions = [
   "correction": "criterion → criteria",
   "explanation": "\"several\" requires a plural noun; the plural of \"criterion\" is \"criteria\" (an irregular plural).",
   "full": "When choosing among competing investment projects, corporate managers usually evaluate each proposal according to several financial criteria.",
-  "qtype": "W09"
+  "qtype": "W09",
+  "ex": {
+   "hint": "'several' needs a plural → plural of 'criterion' is 'criteria'",
+   "parse": [
+    [
+     "When choosing among competing investment projects,",
+     "X"
+    ],
+    [
+     "corporate managers",
+     "S"
+    ],
+    [
+     "usually evaluate",
+     "V"
+    ],
+    [
+     "each proposal",
+     "O"
+    ],
+    [
+     "according to several financial",
+     ""
+    ],
+    [
+     "criteria.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "criteria: irregular plural of 'criterion'"
+    ],
+    [
+     "S",
+     "corporate managers: subject"
+    ],
+    [
+     "V",
+     "usually evaluate: main verb"
+    ]
+   ],
+   "check": "Check the noun after a quantifier like 'several'",
+   "rule": "Some nouns from Greek or Latin have irregular plurals: criterion → criteria, phenomenon → phenomena, datum → data (several criteria).",
+   "why": "'several' needs a plural noun, and the plural of 'criterion' is 'criteria'",
+   "trap": {
+    "bad": "criterion",
+    "badNote": "looks like a normal noun with no -s problem",
+    "good": "criteria",
+    "goodNote": "the irregular plural that 'several' needs"
+   },
+   "others": {
+    "0": "choosing among: correct -ing after 'When'; 'among' for many projects",
+    "1": "usually: correct adverb before the verb 'evaluate'",
+    "2": "according to: correct fixed phrase"
+   }
+  }
  },
  {
   "id": "P06-W20",
@@ -23220,7 +25574,68 @@ const masterQuestions = [
   "correction": "increasing → increase",
   "explanation": "After the article \"a\" and the adjective \"significant\", a noun is needed, which is \"increase\", not the -ing form \"increasing\".",
   "full": "The widespread adoption of electricity in American factories in the 1920s led to a significant increase in labor productivity.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "'a significant ___' → needs a noun → 'increase'",
+   "parse": [
+    [
+     "The widespread adoption",
+     "S"
+    ],
+    [
+     "of electricity",
+     "X"
+    ],
+    [
+     "in American factories in the 1920s",
+     "X"
+    ],
+    [
+     "led to",
+     "V"
+    ],
+    [
+     "a significant",
+     "O"
+    ],
+    [
+     "increase",
+     "T"
+    ],
+    [
+     "in labor productivity.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "increase: noun after article + adjective"
+    ],
+    [
+     "S",
+     "The widespread adoption: subject"
+    ],
+    [
+     "V",
+     "led to: main verb"
+    ]
+   ],
+   "check": "Look at the words before the underlined part",
+   "rule": "After an article and adjective, use a noun (a big change, a sharp rise), not a verb or -ing form.",
+   "why": "after 'a significant' a noun is needed, so 'increasing' must be 'increase'",
+   "trap": {
+    "bad": "increasing",
+    "badNote": "-ing forms can act as nouns, so it seems fine",
+    "good": "increase",
+    "goodNote": "the true noun form after 'a significant'"
+   },
+   "others": {
+    "0": "widespread: correct adjective before 'adoption'",
+    "1": "led to: correct past verb of 'The widespread adoption'",
+    "3": "productivity: correct noun after 'labor'"
+   }
+  }
  },
  {
   "id": "P06-W21",
@@ -23278,7 +25693,80 @@ const masterQuestions = [
   "correction": "he → him",
   "explanation": "The pronoun after the verb \"allowed\" functions as an object, so the object form \"him\" must be used, not the subject form \"he\".",
   "full": "Matthew Boulton, a manufacturer from Birmingham, provided the capital that allowed James Watt and him to produce improved steam engines on a commercial scale.",
-  "qtype": "W04"
+  "qtype": "W04",
+  "ex": {
+   "hint": "Pronoun after verb 'allowed' → object → 'him'",
+   "parse": [
+    [
+     "Matthew Boulton,",
+     "S"
+    ],
+    [
+     "a manufacturer from Birmingham,",
+     "X"
+    ],
+    [
+     "provided",
+     "V"
+    ],
+    [
+     "the capital",
+     "O"
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "James Watt and",
+     "O"
+    ],
+    [
+     "him",
+     "T"
+    ],
+    [
+     "to produce improved steam engines",
+     ""
+    ],
+    [
+     "on a commercial scale.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "allowed: needs an object after it"
+    ],
+    [
+     "T",
+     "him: object form of the pronoun"
+    ],
+    [
+     "O",
+     "James Watt and him: the people allowed"
+    ]
+   ],
+   "check": "Cover the other name and read the pronoun alone",
+   "rule": "After a verb or preposition, use object pronouns: me, him, her, us, them (They invited Ann and me; test it: invited me).",
+   "why": "'he' is an object of 'allowed', so it must be 'him' (allowed him to produce)",
+   "trap": {
+    "bad": "he",
+    "badNote": "after 'James Watt and' it sounds like a subject",
+    "good": "him",
+    "goodNote": "object pronoun after the verb 'allowed'"
+   },
+   "others": {
+    "0": "a manufacturer: correct appositive with article for 'Matthew Boulton'",
+    "2": "improved: correct past participle adjective before 'steam engines'",
+    "3": "on a: correct in the phrase 'on a commercial scale'"
+   }
+  }
  },
  {
   "id": "P06-W22",
@@ -23336,7 +25824,68 @@ const masterQuestions = [
   "correction": "another → other",
   "explanation": "\"another\" is followed only by a singular noun, but \"kinds\" is plural. So it must be \"other kinds\".",
   "full": "Unlike earlier calculating machines, the first stored-program computers could be instructed to perform other kinds of tasks without any rewiring of their circuits.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "'kinds' is plural → 'other', not 'another'",
+   "parse": [
+    [
+     "Unlike earlier calculating machines,",
+     "X"
+    ],
+    [
+     "the first stored-program computers",
+     "S"
+    ],
+    [
+     "could be instructed",
+     "V"
+    ],
+    [
+     "to perform",
+     ""
+    ],
+    [
+     "other",
+     "T"
+    ],
+    [
+     "kinds of tasks",
+     "O"
+    ],
+    [
+     "without any rewiring of their circuits.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "other: used before plural nouns"
+    ],
+    [
+     "O",
+     "kinds of tasks: plural noun"
+    ],
+    [
+     "V",
+     "could be instructed: modal passive"
+    ]
+   ],
+   "check": "Check if the noun after it is singular or plural",
+   "rule": "'another' = an + other, so it goes with a singular noun (another book); use 'other' with plural nouns (other books).",
+   "why": "'another' cannot come before the plural 'kinds', so it must be 'other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "sounds like 'different', which fits the meaning",
+    "good": "other",
+    "goodNote": "the form used with the plural 'kinds'"
+   },
+   "others": {
+    "0": "earlier: correct comparative adjective before 'calculating machines'",
+    "1": "be instructed: correct base passive after 'could'",
+    "3": "without: correct preposition before the noun 'rewiring'"
+   }
+  }
  },
  {
   "id": "P06-W23",
@@ -23394,7 +25943,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "did not open → had not opened",
   "explanation": "In a past unreal conditional, the result clause \"would have remained\" must be paired with the past perfect in the \"if\" clause, so \"did not open\" should be \"had not opened\". \"would have\" is correct in the result clause.",
-  "full": "The cost of shipping grain from the Great Lakes to New York City would have remained far higher for several more decades if the Erie Canal had not opened in 1825."
+  "full": "The cost of shipping grain from the Great Lakes to New York City would have remained far higher for several more decades if the Erie Canal had not opened in 1825.",
+  "ex": {
+   "hint": "'would have remained' → past unreal → if + had + V3",
+   "parse": [
+    [
+     "The cost",
+     "S"
+    ],
+    [
+     "of shipping grain from the Great Lakes to New York City",
+     "X"
+    ],
+    [
+     "would have remained",
+     "V"
+    ],
+    [
+     "far higher",
+     "O"
+    ],
+    [
+     "for several more decades",
+     "X"
+    ],
+    [
+     "if",
+     ""
+    ],
+    [
+     "the Erie Canal",
+     "S"
+    ],
+    [
+     "had not opened",
+     "T"
+    ],
+    [
+     "in 1825.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "would have remained: past unreal result"
+    ],
+    [
+     "T",
+     "had not opened: past perfect in the 'if' clause"
+    ],
+    [
+     "S",
+     "the Erie Canal: subject of the 'if' clause"
+    ]
+   ],
+   "check": "Match the 'if' clause to the result clause",
+   "rule": "Past unreal conditional: if + past perfect, would have + past participle (If I had known, I would have come).",
+   "why": "'would have remained' needs past perfect in the 'if' clause, so 'had not opened'",
+   "trap": {
+    "bad": "did not open",
+    "badNote": "simple past seems right for 1825",
+    "good": "had not opened",
+    "goodNote": "past perfect, the form that pairs with 'would have'"
+   },
+   "others": {
+    "0": "shipping: correct gerund after the preposition 'of'",
+    "1": "would have: correct in a past unreal result clause",
+    "2": "for: correct preposition for a length of time"
+   }
+  }
  },
  {
   "id": "P06-W24",
@@ -23452,7 +26070,80 @@ const masterQuestions = [
   "answer": 0,
   "correction": "as much than → as much as",
   "explanation": "An equal comparison is formed with \"as ... as\", so \"as much than\" must be \"as much as\". \"week's\" is a correct possessive in \"a week's wages\".",
-  "full": "In the early 1970s, a basic electronic calculator could cost as much as a week's wages for an average office worker, but prices fell dramatically within a decade."
+  "full": "In the early 1970s, a basic electronic calculator could cost as much as a week's wages for an average office worker, but prices fell dramatically within a decade.",
+  "ex": {
+   "hint": "'as much' → equal comparison → 'as ... as'",
+   "parse": [
+    [
+     "In the early 1970s,",
+     "X"
+    ],
+    [
+     "a basic electronic calculator",
+     "S"
+    ],
+    [
+     "could cost",
+     "V"
+    ],
+    [
+     "as much as",
+     "T"
+    ],
+    [
+     "a week's wages",
+     "O"
+    ],
+    [
+     "for an average office worker,",
+     "X"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "prices",
+     "S"
+    ],
+    [
+     "fell",
+     "V"
+    ],
+    [
+     "dramatically within a decade.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "as much as: equal comparison pattern"
+    ],
+    [
+     "V",
+     "could cost: modal + base verb"
+    ],
+    [
+     "O",
+     "a week's wages: the amount compared"
+    ]
+   ],
+   "check": "Check that the comparison words match",
+   "rule": "Equal comparisons use as + adjective/adverb + as (as tall as); 'than' goes only with comparatives (taller than, more than).",
+   "why": "'as much than' mixes two patterns; an equal comparison needs 'as much as'",
+   "trap": {
+    "bad": "as much than",
+    "badNote": "'than' is a normal comparison word, so it sounds close",
+    "good": "as much as",
+    "goodNote": "'as' must be matched by a second 'as'"
+   },
+   "others": {
+    "1": "week's: correct possessive in 'a week's wages'",
+    "2": "average: correct adjective before 'office worker'",
+    "3": "fell: correct simple past of 'fall'"
+   }
+  }
  },
  {
   "id": "P06-W25",
@@ -23510,7 +26201,84 @@ const masterQuestions = [
   "answer": 2,
   "correction": "affect → effect",
   "explanation": "\"Effect\" is the noun meaning \"result\", while \"affect\" is normally a verb; after \"a devastating\" a noun is needed, so \"affect\" must be \"effect\". \"which\" is correct because it introduces a clause about the Swiss watch industry, a thing.",
-  "full": "The sudden arrival of inexpensive Japanese quartz watches during the 1970s had a devastating effect on the Swiss watch industry, which lost roughly two-thirds of its jobs by the mid-1980s."
+  "full": "The sudden arrival of inexpensive Japanese quartz watches during the 1970s had a devastating effect on the Swiss watch industry, which lost roughly two-thirds of its jobs by the mid-1980s.",
+  "ex": {
+   "hint": "'a devastating ___' → needs a noun → 'effect'",
+   "parse": [
+    [
+     "The sudden arrival",
+     "S"
+    ],
+    [
+     "of inexpensive Japanese quartz watches",
+     "X"
+    ],
+    [
+     "during the 1970s",
+     "X"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "a devastating",
+     "O"
+    ],
+    [
+     "effect",
+     "T"
+    ],
+    [
+     "on the Swiss watch industry,",
+     "X"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "lost",
+     "V"
+    ],
+    [
+     "roughly two-thirds of its jobs",
+     "O"
+    ],
+    [
+     "by the mid-1980s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "effect: noun meaning 'result'"
+    ],
+    [
+     "V",
+     "had: main verb, 'have an effect on'"
+    ],
+    [
+     "S",
+     "The sudden arrival: subject"
+    ]
+   ],
+   "check": "Ask if the slot needs a noun or a verb",
+   "rule": "'effect' is usually a noun (a good effect); 'affect' is usually a verb (It affects us).",
+   "why": "after 'a devastating' a noun is needed, so the verb 'affect' must be 'effect'",
+   "trap": {
+    "bad": "affect",
+    "badNote": "sounds the same and is related in meaning",
+    "good": "effect",
+    "goodNote": "the noun used in 'have an effect on'"
+   },
+   "others": {
+    "0": "sudden: correct adjective before 'arrival'",
+    "1": "during: correct preposition before a time period",
+    "3": "which: correct relative pronoun for 'the Swiss watch industry'"
+   }
+  }
  },
  {
   "id": "P07-S01",
@@ -23526,7 +26294,72 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "The sentence needs a main verb for the subject \"The Rosetta Stone\"; the phrase between the commas is only an appositive. So \"provided\" is correct, while \"which provided\" turns that part into an adjective clause, leaving the sentence still without a main verb.",
   "full": "The Rosetta Stone, a granodiorite stele inscribed with the same decree in hieroglyphic, Demotic, and Greek scripts, provided scholars with the key to deciphering Egyptian hieroglyphs.",
-  "qtype": "S02"
+  "qtype": "S02",
+  "ex": {
+   "hint": "Appositive between commas → no main verb yet → 'provided'",
+   "parse": [
+    [
+     "The Rosetta Stone,",
+     "S"
+    ],
+    [
+     "a granodiorite stele",
+     "X"
+    ],
+    [
+     "inscribed",
+     "V"
+    ],
+    [
+     "with the same decree in hieroglyphic, Demotic, and Greek scripts,",
+     "X"
+    ],
+    [
+     "provided",
+     "T"
+    ],
+    [
+     "scholars",
+     "O"
+    ],
+    [
+     "with the key",
+     "X"
+    ],
+    [
+     "to deciphering Egyptian hieroglyphs.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Rosetta Stone: singular subject that still needs a verb"
+    ],
+    [
+     "V",
+     "inscribed: only a past participle inside the appositive, not a main verb"
+    ],
+    [
+     "T",
+     "provided: the finite past-tense main verb the sentence lacks"
+    ]
+   ],
+   "check": "Cross out the appositive, then look for the main verb",
+   "rule": "Every sentence needs a finite main verb. A phrase between commas that renames the subject (an appositive) is not a verb (Paris, the capital of France, attracts millions).",
+   "why": "'provided' is the finite past verb that 'The Rosetta Stone' is missing",
+   "trap": {
+    "bad": "which provided",
+    "badNote": "looks like a full verb, but 'which' makes it an adjective clause, so the main verb is still missing",
+    "good": "provided",
+    "goodNote": "a finite past verb: 'The Rosetta Stone provided scholars with the key'"
+   },
+   "others": {
+    "0": "providing = an -ing participle; it cannot be a main verb alone",
+    "1": "which provided = an adjective clause; the sentence still has no main verb",
+    "2": "having provided = a participle phrase, not a finite verb"
+   }
+  }
  },
  {
   "id": "P07-S02",
@@ -23542,7 +26375,76 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "The gap is followed by a complete clause (subject \"the Indus Valley script\" + verb \"appears\"), so the conjunction \"Although\" is needed. \"Despite\" and \"In spite of\" are prepositions, which can be followed only by a noun phrase, not a clause.",
   "full": "Although the Indus Valley script appears on thousands of seals and tablets, linguists have still not reached agreement on the language it represents.",
-  "qtype": "S04"
+  "qtype": "S04",
+  "ex": {
+   "hint": "Gap + subject + verb → full clause → conjunction 'Although'",
+   "parse": [
+    [
+     "Although",
+     "T"
+    ],
+    [
+     "the Indus Valley script",
+     "S"
+    ],
+    [
+     "appears",
+     "V"
+    ],
+    [
+     "on thousands of seals and tablets,",
+     "X"
+    ],
+    [
+     "linguists",
+     "S"
+    ],
+    [
+     "have still not reached",
+     "V"
+    ],
+    [
+     "agreement",
+     "O"
+    ],
+    [
+     "on the language",
+     "X"
+    ],
+    [
+     "it represents.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Although: a conjunction, so it can introduce a clause"
+    ],
+    [
+     "S",
+     "the Indus Valley script: subject of the first clause"
+    ],
+    [
+     "V",
+     "appears: verb of the first clause, so a full clause follows the gap"
+    ]
+   ],
+   "check": "Look at what follows the gap: a clause or a noun phrase?",
+   "rule": "Conjunctions (although, because) are followed by a subject + verb; prepositions (despite, in spite of, because of) are followed only by a noun phrase (Although it rained, ... / Despite the rain, ...).",
+   "why": "a full clause follows the gap, so only the conjunction 'Although' fits",
+   "trap": {
+    "bad": "Despite",
+    "badNote": "has the same contrast meaning, but it is a preposition and cannot take a clause",
+    "good": "Although",
+    "goodNote": "a conjunction; it joins 'the script appears ...' to the main clause"
+   },
+   "others": {
+    "1": "Despite = a preposition; it needs a noun phrase, not a subject + verb",
+    "2": "In spite of = also a preposition; it cannot introduce a clause",
+    "3": "Regardless = an adverb (regardless of + noun); it cannot join two clauses"
+   }
+  }
  },
  {
   "id": "P07-S03",
@@ -23558,7 +26460,76 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "This is a third conditional about an unreal past: the result clause \"would have found\" requires the past perfect in the if-clause, so \"had been plundered\" is correct. \"was plundered\" belongs to the second conditional and does not match \"would have found\", and \"would\" cannot appear in the if-clause.",
-  "full": "If the tomb of Tutankhamun had been plundered by robbers in antiquity as thoroughly as most other royal burials in the Valley of the Kings, Howard Carter would have found little of value in 1922."
+  "full": "If the tomb of Tutankhamun had been plundered by robbers in antiquity as thoroughly as most other royal burials in the Valley of the Kings, Howard Carter would have found little of value in 1922.",
+  "ex": {
+   "hint": "Result 'would have found' → unreal past → if-clause 'had been' + V3",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "the tomb of Tutankhamun",
+     "S"
+    ],
+    [
+     "had been plundered",
+     "T"
+    ],
+    [
+     "by robbers in antiquity",
+     "X"
+    ],
+    [
+     "as thoroughly as most other royal burials in the Valley of the Kings,",
+     "X"
+    ],
+    [
+     "Howard Carter",
+     "S"
+    ],
+    [
+     "would have found",
+     "V"
+    ],
+    [
+     "little of value",
+     "O"
+    ],
+    [
+     "in 1922.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "would have found: third-conditional result clause"
+    ],
+    [
+     "T",
+     "had been plundered: past perfect passive to match it"
+    ],
+    [
+     "S",
+     "the tomb of Tutankhamun: receives the action, so passive"
+    ]
+   ],
+   "check": "Look at the verb in the result clause first",
+   "rule": "A third conditional talks about an unreal past: If + had + past participle, ... would have + past participle (If I had known, I would have come).",
+   "why": "'would have found' needs the past perfect 'had been plundered' in the if-clause",
+   "trap": {
+    "bad": "was plundered",
+    "badNote": "is past and passive, but it belongs to the second conditional with 'would find', not 'would have found'",
+    "good": "had been plundered",
+    "goodNote": "past perfect passive for an unreal past event before 1922"
+   },
+   "others": {
+    "1": "was plundered = second-conditional form; it does not match 'would have found'",
+    "2": "would have been plundered = 'would' does not go in the if-clause",
+    "3": "has been plundered = present perfect; it cannot describe an unreal past"
+   }
+  }
  },
  {
   "id": "P07-S04",
@@ -23574,7 +26545,64 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "This is a reduced adjective clause: \"discovered\" (= which were discovered) describes \"clay tablets\", and the main verb is \"record\". \"were discovered\" creates two main verbs, and \"which discovered\" has an active meaning (tablets that discovered something), so it is wrong.",
   "full": "Many of the clay tablets discovered in the ancient library at Nineveh record omens, medical recipes, and literary works such as the Epic of Gilgamesh.",
-  "qtype": "S07"
+  "qtype": "S07",
+  "ex": {
+   "hint": "Main verb is 'record' → gap describes 'tablets' → passive participle",
+   "parse": [
+    [
+     "Many of the clay tablets",
+     "S"
+    ],
+    [
+     "discovered",
+     "T"
+    ],
+    [
+     "in the ancient library at Nineveh",
+     "X"
+    ],
+    [
+     "record",
+     "V"
+    ],
+    [
+     "omens, medical recipes, and literary works",
+     "O"
+    ],
+    [
+     "such as the Epic of Gilgamesh.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many of the clay tablets: plural subject"
+    ],
+    [
+     "V",
+     "record: the main verb, already present"
+    ],
+    [
+     "T",
+     "discovered: past participle = 'which were discovered'"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "An adjective clause can be shortened by dropping which/that + be. Use the past participle for passive meaning (tablets found here) and -ing for active meaning (people living here).",
+   "why": "the tablets were discovered, so the passive participle 'discovered' describes them",
+   "trap": {
+    "bad": "were discovered",
+    "badNote": "looks like a correct passive, but 'record' is already the main verb",
+    "good": "discovered",
+    "goodNote": "= 'which were discovered'; it describes 'tablets' and is not a second verb"
+   },
+   "others": {
+    "0": "were discovered = a second main verb; the sentence already has 'record'",
+    "1": "which discovered = active; the tablets did not discover anything",
+    "3": "they were discovered = a new subject + verb with no connector"
+   }
+  }
  },
  {
   "id": "P07-S05",
@@ -23590,7 +26618,68 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "The subject of the sentence is a noun clause expressing a choice (\"... or ...\"), so it must begin with \"Whether\". \"If\" cannot begin a noun clause that functions as a subject, and \"What\" is wrong because the clause after it is already complete, with nothing missing.",
   "full": "Whether the first Americans arrived by a coastal route or through an ice-free inland corridor remains one of the most debated questions in North American archaeology.",
-  "qtype": "S09"
+  "qtype": "S09",
+  "ex": {
+   "hint": "Clause is the subject → choice with 'or' → 'Whether'",
+   "parse": [
+    [
+     "Whether",
+     "T"
+    ],
+    [
+     "the first Americans",
+     "S"
+    ],
+    [
+     "arrived",
+     "V"
+    ],
+    [
+     "by a coastal route or through an ice-free inland corridor",
+     "X"
+    ],
+    [
+     "remains",
+     "V"
+    ],
+    [
+     "one of the most debated questions",
+     "O"
+    ],
+    [
+     "in North American archaeology.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whether: begins a noun clause that is the subject"
+    ],
+    [
+     "V",
+     "remains: singular main verb for the whole clause"
+    ],
+    [
+     "S",
+     "the first Americans: subject inside the noun clause"
+    ]
+   ],
+   "check": "Find the main verb, then ask what its subject is",
+   "rule": "A noun clause can be the subject of a sentence. A yes/no or either-or idea used as subject begins with 'whether', not 'if' (Whether he comes is unclear).",
+   "why": "the subject clause states a choice ('... or ...'), so it begins with 'Whether'",
+   "trap": {
+    "bad": "If",
+    "badNote": "works in 'I wonder if ...', but 'if' cannot begin a subject clause",
+    "good": "Whether",
+    "goodNote": "starts a noun clause used as subject and pairs with 'or'"
+   },
+   "others": {
+    "0": "If = cannot begin a noun clause that is the subject",
+    "1": "What = needs a missing part in its clause, but this clause is already complete",
+    "3": "Because = an adverb clause; it cannot be the subject of 'remains'"
+   }
+  }
  },
  {
   "id": "P07-S06",
@@ -23606,7 +26695,72 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "The verb \"record\" needs a subject, and the opening phrase and the \"most of which\" clause cannot supply one, so the noun phrase \"groups of short strokes\" is required. \"where groups of short strokes\" turns the rest into a relative clause and leaves the sentence with no main clause, while \"with\" and \"consisting of\" leave \"record\" without a subject.",
-  "full": "In the oldest surviving Ogham inscriptions, most of which were carved on standing stones in Ireland, groups of short strokes arranged along a vertical stem line record personal names and family lineages."
+  "full": "In the oldest surviving Ogham inscriptions, most of which were carved on standing stones in Ireland, groups of short strokes arranged along a vertical stem line record personal names and family lineages.",
+  "ex": {
+   "hint": "'record' has no subject → need a plain noun phrase",
+   "parse": [
+    [
+     "In the oldest surviving Ogham inscriptions,",
+     "X"
+    ],
+    [
+     "most of which",
+     "S"
+    ],
+    [
+     "were carved",
+     "V"
+    ],
+    [
+     "on standing stones in Ireland,",
+     "X"
+    ],
+    [
+     "groups of short strokes",
+     "T"
+    ],
+    [
+     "arranged along a vertical stem line",
+     "X"
+    ],
+    [
+     "record",
+     "V"
+    ],
+    [
+     "personal names and family lineages.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "record: main verb with no subject yet"
+    ],
+    [
+     "T",
+     "groups of short strokes: the plural noun subject of 'record'"
+    ],
+    [
+     "S",
+     "most of which: subject of the relative clause only"
+    ]
+   ],
+   "check": "Find the main verb, then look for its subject",
+   "rule": "Every clause needs a subject. A prepositional phrase (in the inscriptions, with groups) can never be the subject (The box holds books, not With the box holds books).",
+   "why": "only the bare noun phrase 'groups of short strokes' can be the subject of 'record'",
+   "trap": {
+    "bad": "with groups of short strokes",
+    "badNote": "contains the right noun, but 'with' makes it a prepositional phrase, which cannot be a subject",
+    "good": "groups of short strokes",
+    "goodNote": "a plain plural noun phrase; it is the subject of 'record'"
+   },
+   "others": {
+    "0": "consisting of groups of short strokes = a participle phrase; 'record' still has no subject",
+    "2": "with groups of short strokes = a prepositional phrase; it cannot be a subject",
+    "3": "where groups of short strokes = makes a relative clause, so no main clause is left"
+   }
+  }
  },
  {
   "id": "P07-S07",
@@ -23622,7 +26776,72 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "A logical conclusion about the past is expressed with \"must have\" + past participle, so \"must have traded it widely\" is correct. \"must have been traded it widely\" is passive yet still has the object \"it\", and \"must traded\" and \"must having traded\" are not possible verb forms after a modal.",
-  "full": "Because obsidian from a single volcanic source in central Anatolia turns up at Neolithic sites hundreds of kilometers away, the communities that once lived near that source must have traded it widely."
+  "full": "Because obsidian from a single volcanic source in central Anatolia turns up at Neolithic sites hundreds of kilometers away, the communities that once lived near that source must have traded it widely.",
+  "ex": {
+   "hint": "Conclusion about the past → must have + V3 → active with object 'it'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "obsidian",
+     "S"
+    ],
+    [
+     "from a single volcanic source in central Anatolia",
+     "X"
+    ],
+    [
+     "turns up",
+     "V"
+    ],
+    [
+     "at Neolithic sites hundreds of kilometers away,",
+     "X"
+    ],
+    [
+     "the communities",
+     "S"
+    ],
+    [
+     "that once lived near that source",
+     "X"
+    ],
+    [
+     "must have traded it widely.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the communities: they did the trading, so active"
+    ],
+    [
+     "T",
+     "must have traded: modal + have + past participle for a past conclusion"
+    ],
+    [
+     "O",
+     "it: the object (the obsidian), so the verb cannot be passive"
+    ]
+   ],
+   "check": "Ask: is this a guess about the past?",
+   "rule": "Modal + have + past participle makes a guess or conclusion about the past (He must have left early). After a modal use the base form 'have', never 'having' or a past form.",
+   "why": "'must have traded' gives a logical conclusion about past trade, with 'it' as object",
+   "trap": {
+    "bad": "must have been traded it widely",
+    "badNote": "has the 'must have' pattern, but a passive verb cannot keep the object 'it'",
+    "good": "must have traded it widely",
+    "goodNote": "active: the communities traded the obsidian"
+   },
+   "others": {
+    "0": "must traded it widely = a modal needs a base verb, not 'traded'",
+    "1": "must have been traded it widely = passive cannot keep the object 'it'",
+    "3": "must having traded it widely = 'having' cannot follow a modal"
+   }
+  }
  },
  {
   "id": "P07-S08",
@@ -23638,7 +26857,68 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "The time marker \"Since ...\" requires the present perfect, and the oracle bones receive the action (they were dug up), so the passive \"have been unearthed\" is needed. \"have unearthed\" is active, meaning the bones did the digging, and \"being unearthed\" is not a main verb.",
   "full": "Since the late nineteenth century, thousands of oracle bones inscribed with early Chinese characters have been unearthed at Anyang, the site of a late Shang dynasty capital.",
-  "qtype": "S18"
+  "qtype": "S18",
+  "ex": {
+   "hint": "'Since' → present perfect → bones receive action → passive",
+   "parse": [
+    [
+     "Since the late nineteenth century,",
+     "X"
+    ],
+    [
+     "thousands of oracle bones",
+     "S"
+    ],
+    [
+     "inscribed",
+     "V"
+    ],
+    [
+     "with early Chinese characters",
+     "X"
+    ],
+    [
+     "have been unearthed",
+     "T"
+    ],
+    [
+     "at Anyang,",
+     "X"
+    ],
+    [
+     "the site of a late Shang dynasty capital.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "thousands of oracle bones: plural; people dig them up"
+    ],
+    [
+     "V",
+     "inscribed: only a participle describing the bones, not the main verb"
+    ],
+    [
+     "T",
+     "have been unearthed: present perfect passive, the real main verb"
+    ]
+   ],
+   "check": "Check the time marker, then ask who does the action",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The letter was sent). 'Since + point in time' calls for the present perfect (have/has been + V3).",
+   "why": "'Since' needs present perfect, and the bones are unearthed by people, so passive",
+   "trap": {
+    "bad": "have unearthed",
+    "badNote": "has the right present perfect tense, but it is active, as if the bones did the digging",
+    "good": "have been unearthed",
+    "goodNote": "present perfect + passive: people have dug up the bones since then"
+   },
+   "others": {
+    "0": "have unearthed = active; the bones did not dig anything",
+    "2": "were unearthing = active past progressive; wrong voice and does not fit 'Since'",
+    "3": "being unearthed = an -ing form, not a main verb"
+   }
+  }
  },
  {
   "id": "P07-S09",
@@ -23654,7 +26934,72 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "An action continuing up to a point in the past, marked by \"for ... by the time\" + a past-tense clause, requires the past perfect, so \"Potatoes had been cultivated\" is correct. \"Potatoes have been cultivated\" is present perfect and cannot lead up to a past moment, and \"were being cultivated\" does not express duration up to that moment.",
-  "full": "Potatoes had been cultivated in the Andean highlands for at least seven thousand years by the time Spanish explorers carried the tuber back to Europe in the late sixteenth century."
+  "full": "Potatoes had been cultivated in the Andean highlands for at least seven thousand years by the time Spanish explorers carried the tuber back to Europe in the late sixteenth century.",
+  "ex": {
+   "hint": "'by the time' + past verb → earlier, longer action → past perfect",
+   "parse": [
+    [
+     "Potatoes had been cultivated",
+     "T"
+    ],
+    [
+     "in the Andean highlands",
+     "X"
+    ],
+    [
+     "for at least seven thousand years",
+     "X"
+    ],
+    [
+     "by the time",
+     ""
+    ],
+    [
+     "Spanish explorers",
+     "S"
+    ],
+    [
+     "carried",
+     "V"
+    ],
+    [
+     "the tuber",
+     "O"
+    ],
+    [
+     "back to Europe in the late sixteenth century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Potatoes had been cultivated: past perfect passive for the earlier, longer action"
+    ],
+    [
+     "V",
+     "carried: simple past, the later past moment"
+    ],
+    [
+     "S",
+     "Spanish explorers: subject of the 'by the time' clause"
+    ]
+   ],
+   "check": "Look for 'by the time' and the tense after it",
+   "rule": "Use the past perfect (had + V3) for an action that continued up to an earlier past moment (By the time we arrived, the film had started).",
+   "why": "cultivation lasted up to a past moment ('carried'), so past perfect 'had been cultivated'",
+   "trap": {
+    "bad": "Potatoes have been cultivated",
+    "badNote": "fits 'for ... years', but present perfect leads up to now, not to a past event",
+    "good": "Potatoes had been cultivated",
+    "goodNote": "past perfect: the cultivation lasted up to the sixteenth-century voyage"
+   },
+   "others": {
+    "1": "Potatoes have been cultivated = present perfect; cannot lead up to the past 'carried'",
+    "2": "Potatoes were being cultivated = past progressive; does not show duration up to that moment",
+    "3": "Potatoes are being cultivated = present tense; wrong time"
+   }
+  }
  },
  {
   "id": "P07-S10",
@@ -23670,7 +27015,76 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "The pattern \"so + adjective + that + clause\" expresses a result, so \"that\" is correct. \"so that\" repeats \"so\" and expresses purpose, while \"which\" and \"as\" do not form this result pattern.",
   "full": "The handwriting on many Linear B tablets is so consistent that scholars have been able to identify individual scribes who worked at the palace of Knossos.",
-  "qtype": "S19"
+  "qtype": "S19",
+  "ex": {
+   "hint": "'so + adjective' → result clause → 'that'",
+   "parse": [
+    [
+     "The handwriting",
+     "S"
+    ],
+    [
+     "on many Linear B tablets",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "so consistent",
+     "O"
+    ],
+    [
+     "that",
+     "T"
+    ],
+    [
+     "scholars",
+     "S"
+    ],
+    [
+     "have been able to identify",
+     "V"
+    ],
+    [
+     "individual scribes",
+     "O"
+    ],
+    [
+     "who worked at the palace of Knossos.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "so consistent: 'so' + adjective starts the result pattern"
+    ],
+    [
+     "T",
+     "that: introduces the result clause"
+    ],
+    [
+     "S",
+     "scholars: subject of the result clause"
+    ]
+   ],
+   "check": "Look for 'so' or 'such' earlier in the sentence",
+   "rule": "'so + adjective/adverb + that + clause' shows a result (It was so cold that the lake froze). 'such + a + noun + that' works the same way.",
+   "why": "'so consistent' must be completed by 'that' + the result clause",
+   "trap": {
+    "bad": "so that",
+    "badNote": "looks like a familiar phrase, but it repeats 'so' and means purpose, not result",
+    "good": "that",
+    "goodNote": "completes 'so consistent that ...': the result is that scholars identified scribes"
+   },
+   "others": {
+    "1": "so that = repeats 'so' and shows purpose, not result",
+    "2": "which = a relative pronoun; it does not complete 'so ... that'",
+    "3": "as = forms 'so ... as' comparisons, not a result clause"
+   }
+  }
  },
  {
   "id": "P07-S11",
@@ -23686,7 +27100,76 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "After the expression \"essential that\", the subjunctive is used, which is the base form of the verb with no -s and no auxiliary, so \"be\" is correct. \"will be\" and \"is being\" are not subjunctive forms, and \"to be\" cannot be the main verb of the clause.",
   "full": "Field linguists documenting an endangered language consider it essential that every recording be accompanied by detailed notes on the speaker, the setting, and the date.",
-  "qtype": "S20"
+  "qtype": "S20",
+  "ex": {
+   "hint": "'essential that' → subjunctive → base form 'be'",
+   "parse": [
+    [
+     "Field linguists",
+     "S"
+    ],
+    [
+     "documenting an endangered language",
+     "X"
+    ],
+    [
+     "consider",
+     "V"
+    ],
+    [
+     "it essential",
+     "O"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every recording",
+     "S"
+    ],
+    [
+     "be accompanied",
+     "T"
+    ],
+    [
+     "by detailed notes",
+     "X"
+    ],
+    [
+     "on the speaker, the setting, and the date.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "it essential: 'essential that' triggers the subjunctive"
+    ],
+    [
+     "S",
+     "every recording: singular, but still no -s and no 'is'"
+    ],
+    [
+     "T",
+     "be: base form (subjunctive) in the passive 'be accompanied'"
+    ]
+   ],
+   "check": "Look for words like essential, demand, require before 'that'",
+   "rule": "After 'it is essential/important that' and verbs like demand, insist, require + that, use the base form for every subject (It is vital that he be on time).",
+   "why": "'essential that' takes the subjunctive, so the base form 'be' is used",
+   "trap": {
+    "bad": "is being",
+    "badNote": "agrees with singular 'every recording', but 'essential that' needs the base form",
+    "good": "be",
+    "goodNote": "subjunctive base form: 'that every recording be accompanied'"
+   },
+   "others": {
+    "0": "is being = an ordinary present progressive, not subjunctive",
+    "2": "will be = future with 'will', not the subjunctive",
+    "3": "to be = an infinitive; the clause needs a finite verb"
+   }
+  }
  },
  {
   "id": "P07-S12",
@@ -23702,7 +27185,64 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "After an expression of place at the start of a sentence, an intransitive verb can come before the subject: \"lay the remains of people\". \"the remains of people lying\" has no main verb, and \"did lie\" is wrong because inversion after a place expression does not use do-support.",
   "full": "Beneath the floors of many houses at Çatalhöyük, one of the largest Neolithic settlements in Anatolia, lay the remains of people who had once lived in those dwellings.",
-  "qtype": "S13"
+  "qtype": "S13",
+  "ex": {
+   "hint": "Place phrase first → verb before subject → 'lay the remains'",
+   "parse": [
+    [
+     "Beneath the floors of many houses at Çatalhöyük,",
+     "X"
+    ],
+    [
+     "one of the largest Neolithic settlements in Anatolia,",
+     "X"
+    ],
+    [
+     "lay the remains of people",
+     "T"
+    ],
+    [
+     "who",
+     "S"
+    ],
+    [
+     "had once lived",
+     "V"
+    ],
+    [
+     "in those dwellings.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "lay the remains of people: verb 'lay' + subject after a place phrase"
+    ],
+    [
+     "S",
+     "who: subject of the relative clause about the people"
+    ],
+    [
+     "V",
+     "had once lived: verb of that relative clause, not the main verb"
+    ]
+   ],
+   "check": "Does the sentence start with a place phrase? Then the verb can come first",
+   "rule": "When a place phrase starts a sentence, an intransitive verb (lie, stand, sit, come) can come before the subject, with no do-support (On the hill stands a castle).",
+   "why": "after the place phrase, verb 'lay' + subject 'the remains of people' is correct inversion",
+   "trap": {
+    "bad": "the remains of people lying",
+    "badNote": "has normal word order, but 'lying' is only a participle, so there is no main verb",
+    "good": "lay the remains of people",
+    "goodNote": "inverted: 'lay' (past of 'lie') comes before the subject 'the remains'"
+   },
+   "others": {
+    "0": "the remains of people lying = no finite main verb",
+    "1": "did lie the remains of people = place inversion does not use 'did'",
+    "2": "lying the remains of people = 'lying' is not a finite verb"
+   }
+  }
  },
  {
   "id": "P07-S13",
@@ -23718,7 +27258,64 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "This is a cleft sentence that emphasizes time: \"It was + adverbial + that + clause\". \"There was\" is not used in the cleft pattern, while \"When it was\" and \"Since it was\" turn the whole sentence into a dependent clause with no main clause (a fragment).",
   "full": "It was in the early nineteenth century that the regular consonant shifts distinguishing the Germanic languages from other Indo-European branches were first systematically described.",
-  "qtype": "S21"
+  "qtype": "S21",
+  "ex": {
+   "hint": "'that' after a time phrase → cleft pattern → 'It was ... that'",
+   "parse": [
+    [
+     "It was",
+     "T"
+    ],
+    [
+     "in the early nineteenth century",
+     ""
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the regular consonant shifts",
+     "S"
+    ],
+    [
+     "distinguishing the Germanic languages from other Indo-European branches",
+     "X"
+    ],
+    [
+     "were first systematically described.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It was: opens the cleft and gives the main clause"
+    ],
+    [
+     "S",
+     "the regular consonant shifts: subject of the 'that' clause"
+    ],
+    [
+     "V",
+     "were first systematically described: passive verb of that clause"
+    ]
+   ],
+   "check": "Spot 'that' after a time phrase: think 'It was ... that'",
+   "rule": "A cleft sentence stresses one part with It + be + focus + that + rest (It was in 1990 that she moved). 'There was' cannot form this pattern.",
+   "why": "'It was + time phrase + that ...' is the cleft pattern that emphasizes when",
+   "trap": {
+    "bad": "There was",
+    "badNote": "also starts with an empty subject, but 'there' introduces a noun, not a cleft with 'that'",
+    "good": "It was",
+    "goodNote": "cleft opener: it puts focus on 'in the early nineteenth century'"
+   },
+   "others": {
+    "0": "There was = not used in the cleft 'It was ... that' pattern",
+    "2": "When it was = makes a dependent clause; no main clause is left",
+    "3": "Since it was = also a dependent clause, leaving a fragment"
+   }
+  }
  },
  {
   "id": "P07-S14",
@@ -23734,7 +27331,76 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "A reduced adverb clause uses the past participle because the subject of the main clause, \"pollen grains\", is what gets extracted (passive meaning): \"Once extracted\" (= once they are extracted). \"Once extracting\" and \"Once they extracted\" have an active meaning, as if the pollen grains did the extracting, and \"Once extract\" is not a correct form after \"once\".",
   "full": "Once extracted from layers of undisturbed sediment, pollen grains can reveal how the vegetation surrounding an ancient settlement changed over several thousand years.",
-  "qtype": "S05"
+  "qtype": "S05",
+  "ex": {
+   "hint": "Subject 'pollen grains' is extracted → passive → 'Once extracted'",
+   "parse": [
+    [
+     "Once extracted",
+     "T"
+    ],
+    [
+     "from layers of undisturbed sediment,",
+     "X"
+    ],
+    [
+     "pollen grains",
+     "S"
+    ],
+    [
+     "can reveal",
+     "V"
+    ],
+    [
+     "how",
+     ""
+    ],
+    [
+     "the vegetation",
+     "S"
+    ],
+    [
+     "surrounding an ancient settlement",
+     "X"
+    ],
+    [
+     "changed",
+     "V"
+    ],
+    [
+     "over several thousand years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "pollen grains: also the hidden subject of 'Once extracted'"
+    ],
+    [
+     "T",
+     "Once extracted: past participle, because the grains are extracted by people"
+    ],
+    [
+     "V",
+     "can reveal: the main verb"
+    ]
+   ],
+   "check": "Ask who does the action of the reduced clause",
+   "rule": "An adverb clause (when, once, after) can drop its subject + be if it shares the main subject. Use -ing for active meaning (Once finished, ... / After eating, ...) and the past participle for passive meaning (Once cooked, the rice ...).",
+   "why": "the pollen grains are extracted, so the passive participle 'extracted' is needed",
+   "trap": {
+    "bad": "Once they extracted",
+    "badNote": "looks like a full clause, but it means the pollen grains did the extracting",
+    "good": "Once extracted",
+    "goodNote": "= 'once they are extracted'; passive and shares the subject 'pollen grains'"
+   },
+   "others": {
+    "0": "Once extracting = active; the grains do not extract anything",
+    "1": "Once they extracted = active and past; wrong meaning",
+    "2": "Once extract = a base verb cannot follow 'once' without a subject"
+   }
+  }
  },
  {
   "id": "P07-S15",
@@ -23750,7 +27416,76 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "Items in a series must be parallel: \"live ..., learn ..., and take part ...\" are all base-form verbs after the subject \"Ethnographers\". \"participating\" and \"to participate\" are not parallel, and \"they participated\" adds a subject and changes the tense.",
   "full": "Ethnographers conducting participant observation typically live within the community they study, learn the local language, and take part in everyday activities over an extended period.",
-  "qtype": "S23"
+  "qtype": "S23",
+  "ex": {
+   "hint": "Series 'live, learn, and ___' → base-form verb → 'take part'",
+   "parse": [
+    [
+     "Ethnographers",
+     "S"
+    ],
+    [
+     "conducting participant observation",
+     "X"
+    ],
+    [
+     "typically live",
+     "V"
+    ],
+    [
+     "within the community they study,",
+     "X"
+    ],
+    [
+     "learn",
+     "V"
+    ],
+    [
+     "the local language,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "take part",
+     "T"
+    ],
+    [
+     "in everyday activities over an extended period.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Ethnographers: plural subject of all three verbs"
+    ],
+    [
+     "V",
+     "live, learn: base-form present verbs in the series"
+    ],
+    [
+     "T",
+     "take part: base form, parallel with 'live' and 'learn'"
+    ]
+   ],
+   "check": "List the items in the series and match their form",
+   "rule": "Items joined by and/or in a series must have the same grammatical form (She cooks, cleans, and shops).",
+   "why": "'take part' matches the base-form verbs 'live' and 'learn'",
+   "trap": {
+    "bad": "participating",
+    "badNote": "sounds smooth after 'and', but an -ing form does not match 'live' and 'learn'",
+    "good": "take part",
+    "goodNote": "a present base-form verb like the other two in the series"
+   },
+   "others": {
+    "0": "participating = -ing form; not parallel with 'live' and 'learn'",
+    "1": "to participate = an infinitive; not parallel",
+    "2": "they participated = adds a subject and changes to past tense"
+   }
+  }
  },
  {
   "id": "P07-W01",
@@ -23804,7 +27539,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "affect → effect",
   "explanation": "After the article \"a\" and the adjective \"profound\", a noun is needed, so the verb \"affect\" must be the noun \"effect\". The other parts are correct; \"into close\" correctly forms \"into close contact with\".",
-  "full": "Centuries of trade along the East African coast brought Swahili speakers into close contact with Arabic, a relationship that had a profound effect on the vocabulary of the language."
+  "full": "Centuries of trade along the East African coast brought Swahili speakers into close contact with Arabic, a relationship that had a profound effect on the vocabulary of the language.",
+  "ex": {
+   "hint": "'a profound ___' → needs a noun → 'effect'",
+   "parse": [
+    [
+     "Centuries",
+     "S"
+    ],
+    [
+     "of trade along the East African coast",
+     "X"
+    ],
+    [
+     "brought",
+     "V"
+    ],
+    [
+     "Swahili speakers",
+     "O"
+    ],
+    [
+     "into close contact with Arabic,",
+     ""
+    ],
+    [
+     "a relationship",
+     ""
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "a profound effect",
+     "T"
+    ],
+    [
+     "on the vocabulary of the language.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: needs a noun object"
+    ],
+    [
+     "T",
+     "effect: noun after 'a profound'"
+    ]
+   ],
+   "check": "Look at the word before: article + adjective means a noun",
+   "rule": "'Affect' is usually a verb (Noise affects sleep); 'effect' is usually a noun (Noise has an effect on sleep). After a/an/the + adjective, use the noun.",
+   "why": "after 'a profound' a noun is needed, so the verb 'affect' must be 'effect'",
+   "trap": {
+    "bad": "affect",
+    "badNote": "sounds almost the same as 'effect', but it is a verb",
+    "good": "effect",
+    "goodNote": "a noun: 'a profound effect on' the vocabulary"
+   },
+   "others": {
+    "0": "Centuries: correct plural subject of 'brought'",
+    "1": "into close: correct part of 'into close contact with'",
+    "2": "that had: correct relative clause about 'a relationship'"
+   }
+  }
  },
  {
   "id": "P07-W02",
@@ -23862,7 +27666,76 @@ const masterQuestions = [
   "correction": "their → its",
   "explanation": "The antecedent is \"every Bantu language\" (singular), so the possessive pronoun must be \"its\", not \"their\".",
   "full": "Virtually every Bantu language spoken across central and southern Africa groups its nouns into classes that are marked by distinctive prefixes, a feature inherited from a common ancestor.",
-  "qtype": "W03"
+  "qtype": "W03",
+  "ex": {
+   "hint": "'every Bantu language' → singular → 'its'",
+   "parse": [
+    [
+     "Virtually",
+     ""
+    ],
+    [
+     "every Bantu language",
+     "S"
+    ],
+    [
+     "spoken across central and southern Africa",
+     "X"
+    ],
+    [
+     "groups",
+     "V"
+    ],
+    [
+     "its",
+     "T"
+    ],
+    [
+     "nouns",
+     "O"
+    ],
+    [
+     "into classes",
+     ""
+    ],
+    [
+     "that are marked by distinctive prefixes,",
+     "X"
+    ],
+    [
+     "a feature inherited from a common ancestor.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every Bantu language: singular antecedent"
+    ],
+    [
+     "V",
+     "groups: singular verb, confirms the singular subject"
+    ],
+    [
+     "T",
+     "its: singular possessive to match 'every ... language'"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun must agree in number with its antecedent; 'every' + singular noun takes it/its (Every city has its own flag).",
+   "why": "'their' refers to 'every Bantu language', which is singular, so it must be 'its'",
+   "trap": {
+    "bad": "their",
+    "badNote": "'every' feels like many, but 'every language' is grammatically singular",
+    "good": "its",
+    "goodNote": "singular possessive for 'every Bantu language'"
+   },
+   "others": {
+    "0": "groups: correct singular verb for 'every Bantu language'",
+    "2": "marked: correct past participle in the passive 'are marked'",
+    "3": "a feature: correct appositive summing up the noun classes"
+   }
+  }
  },
  {
   "id": "P07-W03",
@@ -23920,7 +27793,76 @@ const masterQuestions = [
   "correction": "phonetic → phonetically",
   "explanation": "A word that modifies the verb \"are read\" must be an adverb, so \"phonetic\" (an adjective) must be changed to \"phonetically\".",
   "full": "Although the Maya script was long assumed to be purely ideographic, scholars now recognize that it combines logograms with syllabic signs that are read phonetically, allowing scribes to spell words by sound.",
-  "qtype": "W06"
+  "qtype": "W06",
+  "ex": {
+   "hint": "Word modifies verb 'are read' → adverb → 'phonetically'",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "the Maya script",
+     "S"
+    ],
+    [
+     "was long assumed",
+     "V"
+    ],
+    [
+     "to be purely ideographic,",
+     "O"
+    ],
+    [
+     "scholars",
+     "S"
+    ],
+    [
+     "now recognize",
+     "V"
+    ],
+    [
+     "that it combines logograms",
+     "O"
+    ],
+    [
+     "with syllabic signs",
+     ""
+    ],
+    [
+     "that are read phonetically,",
+     "T"
+    ],
+    [
+     "allowing scribes to spell words by sound.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are read: a verb, so it needs an adverb"
+    ],
+    [
+     "T",
+     "phonetically: adverb telling how the signs are read"
+    ]
+   ],
+   "check": "Ask what the word describes: a noun or a verb?",
+   "rule": "Adjectives describe nouns (a phonetic sign); adverbs describe verbs, adjectives or other adverbs (read phonetically). Most adverbs add -ly.",
+   "why": "'phonetic' modifies the verb 'are read', so it must be the adverb 'phonetically'",
+   "trap": {
+    "bad": "phonetic",
+    "badNote": "seems to describe 'signs', but it follows the verb 'are read' and tells how",
+    "good": "phonetically",
+    "goodNote": "adverb of manner for 'are read'"
+   },
+   "others": {
+    "0": "assumed: correct past participle in the passive 'was long assumed'",
+    "1": "combines: correct singular verb for 'it'",
+    "3": "allowing: correct participle phrase showing the result"
+   }
+  }
  },
  {
   "id": "P07-W04",
@@ -23978,7 +27920,84 @@ const masterQuestions = [
   "answer": 1,
   "correction": "is reported → be reported",
   "explanation": "After \"require that\", the verb in the noun clause must be in the subjunctive (base form), so \"is reported\" should be \"be reported\". \"resumes\" is correct because the clause after \"before\" is an ordinary time clause, not part of the requirement.",
-  "full": "Many national heritage laws require that any artifact unearthed during construction be reported to officials before building work on the site resumes."
+  "full": "Many national heritage laws require that any artifact unearthed during construction be reported to officials before building work on the site resumes.",
+  "ex": {
+   "hint": "'require that' → subjunctive → base form 'be reported'",
+   "parse": [
+    [
+     "Many national heritage laws",
+     "S"
+    ],
+    [
+     "require",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "any artifact",
+     "S"
+    ],
+    [
+     "unearthed during construction",
+     "X"
+    ],
+    [
+     "be reported",
+     "T"
+    ],
+    [
+     "to officials",
+     ""
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "building work",
+     "S"
+    ],
+    [
+     "on the site",
+     "X"
+    ],
+    [
+     "resumes.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "require: a verb that triggers the subjunctive"
+    ],
+    [
+     "S",
+     "any artifact: singular, but the subjunctive ignores that"
+    ],
+    [
+     "T",
+     "be reported: base form 'be' + past participle"
+    ]
+   ],
+   "check": "Look for require, demand, insist + that",
+   "rule": "After verbs like require, demand, insist, recommend + that, use the base form for every subject (They require that he be present).",
+   "why": "'require that' needs the subjunctive, so 'is reported' must be 'be reported'",
+   "trap": {
+    "bad": "is reported",
+    "badNote": "agrees with singular 'any artifact', but the subjunctive uses the base form",
+    "good": "be reported",
+    "goodNote": "subjunctive passive after 'require that'"
+   },
+   "others": {
+    "0": "national heritage: correct noun modifiers before 'laws'",
+    "2": "before: correct time conjunction",
+    "3": "resumes: correct; the 'before' clause is an ordinary time clause, not part of the requirement"
+   }
+  }
  },
  {
   "id": "P07-W05",
@@ -24036,7 +28055,72 @@ const masterQuestions = [
   "correction": "amount → number",
   "explanation": "\"Languages\" is a countable (plural) noun, so \"number\" must be used, not \"amount\", which is only for uncountable nouns.",
   "full": "The number of distinct languages spoken in Papua New Guinea, estimated at more than eight hundred, makes the country one of the most linguistically diverse places on Earth.",
-  "qtype": "W10"
+  "qtype": "W10",
+  "ex": {
+   "hint": "'languages' is countable → 'number', not 'amount'",
+   "parse": [
+    [
+     "The number of",
+     "T"
+    ],
+    [
+     "distinct languages",
+     "S"
+    ],
+    [
+     "spoken in Papua New Guinea,",
+     "X"
+    ],
+    [
+     "estimated at more than eight hundred,",
+     "X"
+    ],
+    [
+     "makes",
+     "V"
+    ],
+    [
+     "the country",
+     "O"
+    ],
+    [
+     "one of the most linguistically diverse places",
+     "O"
+    ],
+    [
+     "on Earth.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The number of: used with countable plural nouns"
+    ],
+    [
+     "S",
+     "distinct languages: the plural countable noun being counted"
+    ],
+    [
+     "V",
+     "makes: singular, agrees with 'The number'"
+    ]
+   ],
+   "check": "Ask: can the noun after 'of' be counted?",
+   "rule": "Use 'number' (and fewer, many) with countable plural nouns (a number of books); use 'amount' (and less, much) with uncountable nouns (an amount of water).",
+   "why": "'languages' can be counted, so 'amount' must be 'number'",
+   "trap": {
+    "bad": "amount",
+    "badNote": "means a quantity, but only for uncountable nouns like water or money",
+    "good": "number",
+    "goodNote": "for countable plurals like 'languages'"
+   },
+   "others": {
+    "1": "estimated: correct participle describing the number",
+    "2": "one of: correct before the plural 'places'",
+    "3": "diverse: correct adjective after the adverb 'linguistically'"
+   }
+  }
  },
  {
   "id": "P07-W06",
@@ -24094,7 +28178,76 @@ const masterQuestions = [
   "correction": "relied → rely",
   "explanation": "After the modal \"must\" (even with \"often\" in between), the verb must be in the base form, so \"relied\" should be \"rely\".",
   "full": "Because organic materials such as wood and textiles decay quickly in most soils, archaeologists working in humid regions must often rely on pottery and stone tools to reconstruct past ways of life.",
-  "qtype": "W11"
+  "qtype": "W11",
+  "ex": {
+   "hint": "'must' + verb → base form → 'rely'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "organic materials",
+     "S"
+    ],
+    [
+     "such as wood and textiles",
+     "X"
+    ],
+    [
+     "decay",
+     "V"
+    ],
+    [
+     "quickly in most soils,",
+     "X"
+    ],
+    [
+     "archaeologists",
+     "S"
+    ],
+    [
+     "working in humid regions",
+     "X"
+    ],
+    [
+     "must often rely",
+     "T"
+    ],
+    [
+     "on pottery and stone tools",
+     "O"
+    ],
+    [
+     "to reconstruct past ways of life.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "archaeologists: subject of the main clause"
+    ],
+    [
+     "T",
+     "must often rely: modal + base verb; 'often' does not change that"
+    ]
+   ],
+   "check": "After a modal, check for the base form",
+   "rule": "A modal (must, can, should, will) is always followed by the base form, even with an adverb in between (You must always lock the door).",
+   "why": "'relied' follows the modal 'must', so it must be the base form 'rely'",
+   "trap": {
+    "bad": "relied",
+    "badNote": "the adverb 'often' hides the modal, so a past form seems fine",
+    "good": "rely",
+    "goodNote": "base form after 'must often'"
+   },
+   "others": {
+    "0": "decay: correct plural present verb for 'organic materials'",
+    "1": "must often: correct modal + adverb",
+    "3": "to reconstruct: correct infinitive of purpose"
+   }
+  }
  },
  {
   "id": "P07-W07",
@@ -24152,7 +28305,68 @@ const masterQuestions = [
   "correction": "drew → drawn",
   "explanation": "The present perfect requires a past participle; the past participle of \"draw\" is \"drawn\", not \"drew\" (the simple past).",
   "full": "The Dead Sea Scrolls, which had been stored in clay jars in caves near Qumran, were found by Bedouin shepherds in the late 1940s and have since drawn intense scholarly interest.",
-  "qtype": "W12"
+  "qtype": "W12",
+  "ex": {
+   "hint": "'have since' + verb → past participle → 'drawn'",
+   "parse": [
+    [
+     "The Dead Sea Scrolls,",
+     "S"
+    ],
+    [
+     "which had been stored in clay jars in caves near Qumran,",
+     "X"
+    ],
+    [
+     "were found",
+     "V"
+    ],
+    [
+     "by Bedouin shepherds in the late 1940s",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "have since drawn",
+     "T"
+    ],
+    [
+     "intense scholarly interest.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Dead Sea Scrolls: subject of both verbs"
+    ],
+    [
+     "V",
+     "were found: first main verb, simple past passive"
+    ],
+    [
+     "T",
+     "have since drawn: present perfect needs the participle 'drawn'"
+    ]
+   ],
+   "check": "After have/has/had, check for the past participle",
+   "rule": "Perfect tenses use have/has/had + past participle. Irregular verbs have special participles (draw-drew-drawn, take-took-taken).",
+   "why": "'have since' needs the past participle; 'drew' is simple past, so it must be 'drawn'",
+   "trap": {
+    "bad": "drew",
+    "badNote": "is a real past form of 'draw', but only the simple past",
+    "good": "drawn",
+    "goodNote": "the past participle used after 'have'"
+   },
+   "others": {
+    "0": "had been: correct past perfect passive for the earlier storage",
+    "1": "were found: correct simple past passive with 'in the late 1940s'",
+    "2": "in the late: correct time phrase before '1940s'"
+   }
+  }
  },
  {
   "id": "P07-W08",
@@ -24210,7 +28424,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "than → as",
   "explanation": "An equality comparison uses \"as ... as\", so \"as extensive than\" must be \"as extensive as\". \"medieval\" correctly modifies \"Khmer capital\", and \"have revealed\" is a correct present perfect.",
-  "full": "Lidar surveys of the forest surrounding Angkor have revealed that the urban sprawl of the medieval Khmer capital was nearly as extensive as that of some modern cities."
+  "full": "Lidar surveys of the forest surrounding Angkor have revealed that the urban sprawl of the medieval Khmer capital was nearly as extensive as that of some modern cities.",
+  "ex": {
+   "hint": "'as extensive ___' → equality → 'as ... as'",
+   "parse": [
+    [
+     "Lidar surveys",
+     "S"
+    ],
+    [
+     "of the forest surrounding Angkor",
+     "X"
+    ],
+    [
+     "have revealed",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the urban sprawl",
+     "S"
+    ],
+    [
+     "of the medieval Khmer capital",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "nearly as extensive as",
+     "T"
+    ],
+    [
+     "that of some modern cities.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: links the sprawl to the comparison"
+    ],
+    [
+     "T",
+     "as extensive as: an equality comparison uses 'as ... as'"
+    ],
+    [
+     "O",
+     "that of some modern cities: the thing compared"
+    ]
+   ],
+   "check": "See 'as' before an adjective? Look for a second 'as'",
+   "rule": "Equality comparisons use as + adjective + as (as tall as); 'than' goes only with comparatives (taller than, more extensive than).",
+   "why": "'as extensive' must be completed by 'as', not 'than'",
+   "trap": {
+    "bad": "than",
+    "badNote": "is the usual comparison word, but it only follows -er or 'more'",
+    "good": "as",
+    "goodNote": "completes 'as extensive as'"
+   },
+   "others": {
+    "0": "surrounding: correct active participle describing 'the forest'",
+    "1": "have revealed: correct present perfect",
+    "2": "medieval: correct adjective before 'Khmer capital'"
+   }
+  }
  },
  {
   "id": "P07-W09",
@@ -24268,7 +28551,72 @@ const masterQuestions = [
   "correction": "to contaminate → contaminating",
   "explanation": "The verb \"avoid\" is always followed by a gerund, so \"to contaminate\" must be changed to \"contaminating\".",
   "full": "Geneticists working with ancient bones must avoid contaminating the samples with modern DNA, which can easily overwhelm the faint traces of genetic material that survive.",
-  "qtype": "W14"
+  "qtype": "W14",
+  "ex": {
+   "hint": "'avoid' + verb → gerund → 'contaminating'",
+   "parse": [
+    [
+     "Geneticists",
+     "S"
+    ],
+    [
+     "working with ancient bones",
+     "X"
+    ],
+    [
+     "must avoid",
+     "V"
+    ],
+    [
+     "contaminating",
+     "T"
+    ],
+    [
+     "the samples",
+     "O"
+    ],
+    [
+     "with modern DNA,",
+     "X"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "can easily overwhelm",
+     "V"
+    ],
+    [
+     "the faint traces of genetic material that survive.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "must avoid: 'avoid' always takes a gerund"
+    ],
+    [
+     "T",
+     "contaminating: the gerund object of 'avoid'"
+    ]
+   ],
+   "check": "Check the verb before: does it take -ing or to?",
+   "rule": "Some verbs take only a gerund (avoid, enjoy, finish, consider: avoid eating); others take an infinitive (want, decide: decide to go).",
+   "why": "'avoid' is followed by a gerund, so 'to contaminate' must be 'contaminating'",
+   "trap": {
+    "bad": "to contaminate",
+    "badNote": "infinitives often follow verbs, but never 'avoid'",
+    "good": "contaminating",
+    "goodNote": "gerund after 'avoid'"
+   },
+   "others": {
+    "1": "which: correct relative pronoun for 'modern DNA'",
+    "2": "overwhelm: correct base form after 'can easily'",
+    "3": "faint: correct adjective before 'traces'"
+   }
+  }
  },
  {
   "id": "P07-W10",
@@ -24326,7 +28674,80 @@ const masterQuestions = [
   "correction": "surveying → surveyed",
   "explanation": "The three verbs in the series must be parallel in the past tense (\"recorded\", \"collected\"), so \"surveying\" must become \"surveyed\"; otherwise the sentence also lacks its first main verb.",
   "full": "During the first season, the team surveyed the site, recorded each artifact's position, and collected soil samples for radiocarbon dating.",
-  "qtype": "W15"
+  "qtype": "W15",
+  "ex": {
+   "hint": "Series 'recorded, collected' → past verbs → 'surveyed'",
+   "parse": [
+    [
+     "During the first season,",
+     "X"
+    ],
+    [
+     "the team",
+     "S"
+    ],
+    [
+     "surveyed",
+     "T"
+    ],
+    [
+     "the site,",
+     "O"
+    ],
+    [
+     "recorded",
+     "V"
+    ],
+    [
+     "each artifact's position,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "collected",
+     "V"
+    ],
+    [
+     "soil samples",
+     "O"
+    ],
+    [
+     "for radiocarbon dating.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the team: subject of all three verbs"
+    ],
+    [
+     "V",
+     "recorded, collected: simple past verbs in the series"
+    ],
+    [
+     "T",
+     "surveyed: past tense, parallel and the first main verb"
+    ]
+   ],
+   "check": "List the verbs in the series and match their form",
+   "rule": "Verbs in a series must share the same form and tense (She opened the door, looked around, and left).",
+   "why": "'surveying' must match 'recorded' and 'collected', so it becomes 'surveyed'",
+   "trap": {
+    "bad": "surveying",
+    "badNote": "an -ing form can describe 'the team', but then the sentence has no first main verb",
+    "good": "surveyed",
+    "goodNote": "simple past, parallel with 'recorded' and 'collected'"
+   },
+   "others": {
+    "1": "recorded: correct past verb in the series",
+    "2": "collected: correct past verb in the series",
+    "3": "for: correct preposition of purpose in 'for radiocarbon dating'"
+   }
+  }
  },
  {
   "id": "P07-W11",
@@ -24384,7 +28805,76 @@ const masterQuestions = [
   "correction": "more simpler → simpler",
   "explanation": "The comparative form of \"simple\" is \"simpler\"; adding \"more\" before an -er form is an incorrect double comparative.",
   "full": "Because it required only about two dozen signs, the Phoenician alphabet was far simpler to learn than the cuneiform and hieroglyphic systems that preceded it.",
-  "qtype": "W16"
+  "qtype": "W16",
+  "ex": {
+   "hint": "'simpler' already comparative → no 'more'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "required",
+     "V"
+    ],
+    [
+     "only about two dozen signs,",
+     "O"
+    ],
+    [
+     "the Phoenician alphabet",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "far simpler",
+     "T"
+    ],
+    [
+     "to learn",
+     ""
+    ],
+    [
+     "than the cuneiform and hieroglyphic systems",
+     "X"
+    ],
+    [
+     "that preceded it.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Phoenician alphabet: the thing being compared"
+    ],
+    [
+     "T",
+     "far simpler: 'far' + one comparative form only"
+    ]
+   ],
+   "check": "Look for 'more' + an -er word",
+   "rule": "Short adjectives take -er (simpler); long ones take 'more' (more complex). Never use both (more simpler).",
+   "why": "'more simpler' is a double comparative; 'simpler' alone is correct",
+   "trap": {
+    "bad": "more simpler",
+    "badNote": "'more' seems to add emphasis, but 'simpler' is already comparative",
+    "good": "simpler",
+    "goodNote": "one comparative form, strengthened by 'far'"
+   },
+   "others": {
+    "0": "required: correct past verb for 'it'",
+    "1": "far: correct adverb that intensifies a comparative",
+    "3": "that: correct relative pronoun for 'systems'"
+   }
+  }
  },
  {
   "id": "P07-W12",
@@ -24442,7 +28932,68 @@ const masterQuestions = [
   "correction": "an unique → a unique",
   "explanation": "The choice of article depends on sound: \"unique\" begins with the consonant sound /j/ (\"you\"), so the article is \"a\", not \"an\".",
   "full": "The Basque language, spoken in a region straddling the border between Spain and France, is widely regarded as a unique case because no relationship to any other living language has been demonstrated.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "'unique' starts with a 'you' sound → article 'a'",
+   "parse": [
+    [
+     "The Basque language,",
+     "S"
+    ],
+    [
+     "spoken in a region straddling the border between Spain and France,",
+     "X"
+    ],
+    [
+     "is widely regarded",
+     "V"
+    ],
+    [
+     "as a unique case",
+     "T"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "no relationship",
+     "S"
+    ],
+    [
+     "to any other living language",
+     "X"
+    ],
+    [
+     "has been demonstrated.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "a unique: 'unique' begins with the consonant sound /j/"
+    ],
+    [
+     "S",
+     "The Basque language: the subject described as 'a unique case'"
+    ]
+   ],
+   "check": "Say the next word aloud: vowel sound or consonant sound?",
+   "rule": "Use 'a' before a consonant sound and 'an' before a vowel sound, whatever the letter (a university, a one-time offer, an hour).",
+   "why": "'unique' sounds like 'you-nique', a consonant sound, so 'an' must be 'a'",
+   "trap": {
+    "bad": "an unique",
+    "badNote": "'u' is a vowel letter, but the sound is /j/ like 'you'",
+    "good": "a unique",
+    "goodNote": "'a' before the consonant sound of 'unique'"
+   },
+   "others": {
+    "0": "a region: correct; 'region' starts with a consonant sound",
+    "1": "widely: correct adverb modifying 'regarded'",
+    "3": "relationship: correct noun after 'no'"
+   }
+  }
  },
  {
   "id": "P07-W13",
@@ -24500,7 +29051,56 @@ const masterQuestions = [
   "correction": "in → on",
   "explanation": "The fixed expression is \"insist on\", so the preposition \"in\" is wrong and must be changed to \"on\".",
   "full": "Contemporary anthropologists increasingly insist on the importance of collaborating with the communities they study, rather than treating those communities merely as sources of data.",
-  "qtype": "W19"
+  "qtype": "W19",
+  "ex": {
+   "hint": "Fixed phrase 'insist ___' → 'insist on'",
+   "parse": [
+    [
+     "Contemporary anthropologists",
+     "S"
+    ],
+    [
+     "increasingly insist",
+     "V"
+    ],
+    [
+     "on the importance",
+     "T"
+    ],
+    [
+     "of collaborating with the communities they study,",
+     "X"
+    ],
+    [
+     "rather than treating those communities merely as sources of data.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "insist: this verb takes the preposition 'on'"
+    ],
+    [
+     "T",
+     "on: the fixed preposition in 'insist on'"
+    ]
+   ],
+   "check": "Check the preposition that the verb always takes",
+   "rule": "Some verbs take fixed prepositions that must be learned (insist on, depend on, consist of, rely on).",
+   "why": "the fixed expression is 'insist on', so 'in' must be 'on'",
+   "trap": {
+    "bad": "in",
+    "badNote": "'insist' sounds like it goes with 'in', but the fixed pairing is 'insist on'",
+    "good": "on",
+    "goodNote": "the correct preposition after 'insist'"
+   },
+   "others": {
+    "0": "increasingly: correct adverb modifying 'insist'",
+    "2": "collaborating: correct gerund after 'of'",
+    "3": "rather than: correct; pairs with the gerund 'treating'"
+   }
+  }
  },
  {
   "id": "P07-W14",
@@ -24554,7 +29154,76 @@ const masterQuestions = [
   "correction": "Alike → Like",
   "explanation": "To make a comparison before a noun phrase at the start of a sentence, the preposition \"Like\" is used; \"alike\" is an adjective/adverb that usually comes after a verb (for example, \"they are alike\").",
   "full": "Like the Romance languages, which developed from spoken Latin, the Indo-Aryan languages of northern India trace their origins to a common ancestral tongue.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "Before a noun phrase → preposition 'Like', not 'Alike'",
+   "parse": [
+    [
+     "Like the Romance languages,",
+     "T"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "developed",
+     "V"
+    ],
+    [
+     "from spoken Latin,",
+     "X"
+    ],
+    [
+     "the Indo-Aryan languages",
+     "S"
+    ],
+    [
+     "of northern India",
+     "X"
+    ],
+    [
+     "trace",
+     "V"
+    ],
+    [
+     "their origins",
+     "O"
+    ],
+    [
+     "to a common ancestral tongue.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Like: preposition; it takes the noun phrase 'the Romance languages'"
+    ],
+    [
+     "S",
+     "the Indo-Aryan languages: the main subject being compared"
+    ],
+    [
+     "V",
+     "trace: plural main verb"
+    ]
+   ],
+   "check": "Is the next word a noun? Then use a preposition",
+   "rule": "'Like' is a preposition meaning 'similar to' and is followed by a noun (Like her sister, she sings). 'Alike' comes after a verb or the nouns it describes (The twins look alike).",
+   "why": "'Alike' cannot take a noun after it; the preposition 'Like' is needed",
+   "trap": {
+    "bad": "Alike",
+    "badNote": "has the same idea of similarity, but it is not used before a noun",
+    "good": "Like",
+    "goodNote": "a preposition: 'Like the Romance languages, ...'"
+   },
+   "others": {
+    "1": "developed: correct past verb of the 'which' clause",
+    "2": "trace: correct plural verb for 'the Indo-Aryan languages'",
+    "3": "a common: correct article + adjective before 'ancestral tongue'"
+   }
+  }
  },
  {
   "id": "P07-W15",
@@ -24612,7 +29281,72 @@ const masterQuestions = [
   "answer": 1,
   "correction": "or → nor",
   "explanation": "The paired conjunction \"neither\" must be followed by \"nor\", so \"or\" should be \"nor\". \"typically arises\" agrees with the singular subject \"A pidgin\", and \"a simplified\" correctly introduces \"means of communication\".",
-  "full": "A pidgin typically arises when groups that share neither a native language nor a common writing system develop a simplified means of communication for trade."
+  "full": "A pidgin typically arises when groups that share neither a native language nor a common writing system develop a simplified means of communication for trade.",
+  "ex": {
+   "hint": "'neither' → paired with 'nor', not 'or'",
+   "parse": [
+    [
+     "A pidgin",
+     "S"
+    ],
+    [
+     "typically arises",
+     "V"
+    ],
+    [
+     "when",
+     ""
+    ],
+    [
+     "groups",
+     "S"
+    ],
+    [
+     "that share neither a native language",
+     "X"
+    ],
+    [
+     "nor a common writing system",
+     "T"
+    ],
+    [
+     "develop",
+     "V"
+    ],
+    [
+     "a simplified means of communication",
+     "O"
+    ],
+    [
+     "for trade.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "groups: subject of 'develop'"
+    ],
+    [
+     "T",
+     "nor: the partner of 'neither'"
+    ]
+   ],
+   "check": "Find the first half of the pair, then check the second",
+   "rule": "Paired conjunctions stay fixed: neither ... nor, either ... or, both ... and, not only ... but also (neither tea nor coffee).",
+   "why": "'neither' must be followed by 'nor', so 'or' must be 'nor'",
+   "trap": {
+    "bad": "or",
+    "badNote": "'or' is right with 'either', but 'neither' demands 'nor'",
+    "good": "nor",
+    "goodNote": "completes 'neither ... nor'"
+   },
+   "others": {
+    "0": "typically arises: correct singular verb for 'A pidgin'",
+    "2": "a simplified: correct; 'means' is singular here",
+    "3": "for trade: correct prepositional phrase of purpose"
+   }
+  }
  },
  {
   "id": "P07-W16",
@@ -24670,7 +29404,68 @@ const masterQuestions = [
   "correction": "not hardly → hardly",
   "explanation": "\"Hardly\" already has a negative meaning, so \"not hardly\" is a double negative; \"hardly\" alone is enough.",
   "full": "Despite more than a century of effort, linguists and codebreakers have hardly made any convincing progress toward deciphering the Voynich manuscript.",
-  "qtype": "W23"
+  "qtype": "W23",
+  "ex": {
+   "hint": "'hardly' is already negative → drop 'not'",
+   "parse": [
+    [
+     "Despite more than a century of effort,",
+     "X"
+    ],
+    [
+     "linguists and codebreakers",
+     "S"
+    ],
+    [
+     "have",
+     "V"
+    ],
+    [
+     "hardly",
+     "T"
+    ],
+    [
+     "made",
+     "V"
+    ],
+    [
+     "any convincing progress",
+     "O"
+    ],
+    [
+     "toward deciphering the Voynich manuscript.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have ... made: present perfect with 'hardly' in the middle"
+    ],
+    [
+     "T",
+     "hardly: already negative, so no 'not'"
+    ],
+    [
+     "O",
+     "any convincing progress: 'any' fits a negative word"
+    ]
+   ],
+   "check": "Count the negative words in the clause",
+   "rule": "Use only one negative word per clause. 'Hardly', 'scarcely' and 'barely' are already negative (I can hardly hear, not I can't hardly hear).",
+   "why": "'not hardly' is a double negative; 'hardly' alone gives the meaning",
+   "trap": {
+    "bad": "not hardly",
+    "badNote": "seems to make the meaning stronger, but two negatives clash",
+    "good": "hardly",
+    "goodNote": "one negative word: 'have hardly made'"
+   },
+   "others": {
+    "0": "effort: correct uncountable noun after 'of'",
+    "2": "any: correct with the negative 'hardly'",
+    "3": "deciphering: correct gerund after the preposition 'toward'"
+   }
+  }
  },
  {
   "id": "P07-W17",
@@ -24728,7 +29523,72 @@ const masterQuestions = [
   "correction": "have been discovered → were discovered",
   "explanation": "The specific past time marker \"in 1940\" requires the simple past, so the present perfect \"have been discovered\" must become \"were discovered\".",
   "full": "The cave paintings at Lascaux, which depict horses, bulls, and deer, were created roughly seventeen thousand years ago and were discovered by a group of teenagers in 1940.",
-  "qtype": "W24"
+  "qtype": "W24",
+  "ex": {
+   "hint": "'in 1940' → finished past time → simple past 'were discovered'",
+   "parse": [
+    [
+     "The cave paintings",
+     "S"
+    ],
+    [
+     "at Lascaux,",
+     "X"
+    ],
+    [
+     "which depict horses, bulls, and deer,",
+     "X"
+    ],
+    [
+     "were created",
+     "V"
+    ],
+    [
+     "roughly seventeen thousand years ago",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "were discovered",
+     "T"
+    ],
+    [
+     "by a group of teenagers",
+     "X"
+    ],
+    [
+     "in 1940.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "were created: simple past with 'ago'"
+    ],
+    [
+     "T",
+     "were discovered: simple past passive to fit 'in 1940'"
+    ]
+   ],
+   "check": "Look for a finished past time marker",
+   "rule": "A specific past time (in 1940, ago, yesterday) takes the simple past, not the present perfect (She moved in 2010, not has moved in 2010).",
+   "why": "'in 1940' is a finished past time, so 'have been discovered' must be 'were discovered'",
+   "trap": {
+    "bad": "have been discovered",
+    "badNote": "is a correct passive, but present perfect cannot go with 'in 1940'",
+    "good": "were discovered",
+    "goodNote": "simple past passive, matching 'were created'"
+   },
+   "others": {
+    "0": "depict: correct present verb; the paintings still show these animals",
+    "1": "were created: correct simple past passive with 'ago'",
+    "3": "in: correct preposition before a year"
+   }
+  }
  },
  {
   "id": "P07-W18",
@@ -24786,7 +29646,64 @@ const masterQuestions = [
   "correction": "compare → comparison",
   "explanation": "After the article \"the\" and the adjective \"careful\", a noun is needed, so the verb \"compare\" must be changed to \"comparison\".",
   "full": "The systematic study of how languages change over time, known as historical linguistics, relies heavily on the careful side-by-side comparison of related words across languages.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "'the careful side-by-side ___' → needs a noun → 'comparison'",
+   "parse": [
+    [
+     "The systematic study",
+     "S"
+    ],
+    [
+     "of how languages change over time,",
+     "X"
+    ],
+    [
+     "known as historical linguistics,",
+     "X"
+    ],
+    [
+     "relies heavily",
+     "V"
+    ],
+    [
+     "on the careful side-by-side comparison",
+     "T"
+    ],
+    [
+     "of related words across languages.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The systematic study: singular subject"
+    ],
+    [
+     "V",
+     "relies: needs 'on' + a noun phrase"
+    ],
+    [
+     "T",
+     "comparison: noun after 'the careful side-by-side'"
+    ]
+   ],
+   "check": "Look before the word: article + adjectives means a noun",
+   "rule": "After an article and adjectives, use a noun, not a verb (the careful comparison, not the careful compare).",
+   "why": "'compare' is a verb; the noun 'comparison' is needed after 'the careful side-by-side'",
+   "trap": {
+    "bad": "compare",
+    "badNote": "has the right meaning, but it is a verb",
+    "good": "comparison",
+    "goodNote": "the noun form, object of 'on'"
+   },
+   "others": {
+    "0": "systematic: correct adjective before 'study'",
+    "1": "known as: correct participle phrase naming the field",
+    "2": "careful: correct adjective before the noun"
+   }
+  }
  },
  {
   "id": "P07-W19",
@@ -24844,7 +29761,72 @@ const masterQuestions = [
   "correction": "which → who",
   "explanation": "\"The Hadza\" refers to a group of people, so the relative pronoun must be \"who\", not \"which\", which is used for things or animals.",
   "full": "The Hadza of Tanzania, who still obtain much of their food by foraging, have been studied extensively by researchers interested in human diet and sleep patterns.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "'The Hadza' are people → relative pronoun 'who'",
+   "parse": [
+    [
+     "The Hadza",
+     "S"
+    ],
+    [
+     "of Tanzania,",
+     "X"
+    ],
+    [
+     "who still obtain",
+     "T"
+    ],
+    [
+     "much of their food",
+     "O"
+    ],
+    [
+     "by foraging,",
+     "X"
+    ],
+    [
+     "have been studied",
+     "V"
+    ],
+    [
+     "extensively",
+     ""
+    ],
+    [
+     "by researchers interested in human diet and sleep patterns.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Hadza: a group of people"
+    ],
+    [
+     "T",
+     "who: the relative pronoun for people"
+    ],
+    [
+     "V",
+     "have been studied: the main verb after the clause"
+    ]
+   ],
+   "check": "Ask whether the noun is a person or a thing",
+   "rule": "Use 'who' for people (the man who called) and 'which' for things or animals (the book which I read).",
+   "why": "'The Hadza' are people, so 'which' must be 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "can look right after a name like 'The Hadza of Tanzania', but the Hadza are people",
+    "good": "who",
+    "goodNote": "relative pronoun for people"
+   },
+   "others": {
+    "1": "have been: correct plural present perfect passive for 'The Hadza'",
+    "2": "extensively: correct adverb modifying 'studied'",
+    "3": "interested in: correct participle + preposition describing 'researchers'"
+   }
+  }
  },
  {
   "id": "P07-W20",
@@ -24902,7 +29884,80 @@ const masterQuestions = [
   "correction": "their → them",
   "explanation": "After the verb \"interpreting\", an object pronoun is needed, not a possessive; \"their\" must be changed to \"them\" (referring to \"the cords\").",
   "full": "Inca administrators recorded census data on knotted cords called khipu, and specialists known as khipukamayuq were responsible for knotting the cords and interpreting them for imperial officials.",
-  "qtype": "W04"
+  "qtype": "W04",
+  "ex": {
+   "hint": "'interpreting' needs an object → object pronoun 'them'",
+   "parse": [
+    [
+     "Inca administrators",
+     "S"
+    ],
+    [
+     "recorded",
+     "V"
+    ],
+    [
+     "census data",
+     "O"
+    ],
+    [
+     "on knotted cords called khipu,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "specialists",
+     "S"
+    ],
+    [
+     "known as khipukamayuq",
+     "X"
+    ],
+    [
+     "were responsible",
+     "V"
+    ],
+    [
+     "for knotting the cords",
+     ""
+    ],
+    [
+     "and interpreting them",
+     "T"
+    ],
+    [
+     "for imperial officials.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "interpreting: an -ing verb that needs an object"
+    ],
+    [
+     "T",
+     "them: object pronoun for 'the cords'"
+    ]
+   ],
+   "check": "After a verb, check that the pronoun is an object form",
+   "rule": "After a verb or preposition use an object pronoun (me, him, them); a possessive (my, their) must come before a noun (their cords).",
+   "why": "'their' has no noun after it; the object of 'interpreting' must be 'them'",
+   "trap": {
+    "bad": "their",
+    "badNote": "refers to the cords, but a possessive needs a noun after it",
+    "good": "them",
+    "goodNote": "object pronoun = the cords"
+   },
+   "others": {
+    "0": "and: correct conjunction joining two full clauses",
+    "1": "were responsible: correct plural verb for 'specialists'",
+    "2": "knotting: correct gerund after the preposition 'for'"
+   }
+  }
  },
  {
   "id": "P07-W21",
@@ -24960,7 +30015,80 @@ const masterQuestions = [
   "correction": "rise → raise",
   "explanation": "The verb that takes an object (\"the massive sarsens\") is \"raise\" (transitive); \"rise\" is intransitive, so it cannot be followed by an object.",
   "full": "How the builders of Stonehenge managed to transport the bluestones from Wales and raise the massive sarsens into position remains a subject of debate.",
-  "qtype": "W20"
+  "qtype": "W20",
+  "ex": {
+   "hint": "Verb has object 'the massive sarsens' → transitive → 'raise'",
+   "parse": [
+    [
+     "How",
+     ""
+    ],
+    [
+     "the builders",
+     "S"
+    ],
+    [
+     "of Stonehenge",
+     "X"
+    ],
+    [
+     "managed",
+     "V"
+    ],
+    [
+     "to transport the bluestones from Wales",
+     ""
+    ],
+    [
+     "and raise",
+     "T"
+    ],
+    [
+     "the massive sarsens",
+     "O"
+    ],
+    [
+     "into position",
+     "X"
+    ],
+    [
+     "remains",
+     "V"
+    ],
+    [
+     "a subject of debate.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "raise: transitive, takes an object"
+    ],
+    [
+     "O",
+     "the massive sarsens: the object being lifted"
+    ],
+    [
+     "V",
+     "remains: singular main verb for the 'How' clause"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "'Raise' is transitive and needs an object (raise a flag); 'rise' is intransitive and has no object (The sun rises).",
+   "why": "'rise' cannot take the object 'the massive sarsens'; the transitive 'raise' is needed",
+   "trap": {
+    "bad": "rise",
+    "badNote": "means going up, but it cannot take an object",
+    "good": "raise",
+    "goodNote": "transitive: lift something, here the sarsens"
+   },
+   "others": {
+    "0": "managed: correct past verb followed by 'to' + base verbs",
+    "1": "transport: correct base form after 'to'",
+    "3": "remains: correct singular verb; a noun clause subject is singular"
+   }
+  }
  },
  {
   "id": "P07-W22",
@@ -25018,7 +30146,72 @@ const masterQuestions = [
   "correction": "criterion → criteria",
   "explanation": "\"Several\" requires a plural form; the plural of \"criterion\" is \"criteria\".",
   "full": "Linguists use several different criteria to decide whether two speech varieties should be treated as separate languages or as dialects of a single language.",
-  "qtype": "W09"
+  "qtype": "W09",
+  "ex": {
+   "hint": "'several' → plural noun → 'criteria'",
+   "parse": [
+    [
+     "Linguists",
+     "S"
+    ],
+    [
+     "use",
+     "V"
+    ],
+    [
+     "several different criteria",
+     "T"
+    ],
+    [
+     "to decide",
+     ""
+    ],
+    [
+     "whether",
+     ""
+    ],
+    [
+     "two speech varieties",
+     "S"
+    ],
+    [
+     "should be treated",
+     "V"
+    ],
+    [
+     "as separate languages or as dialects",
+     "O"
+    ],
+    [
+     "of a single language.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "criteria: plural of 'criterion', needed after 'several'"
+    ],
+    [
+     "V",
+     "use: takes 'criteria' as its object"
+    ]
+   ],
+   "check": "Check the quantity word before the noun",
+   "rule": "Some nouns from Greek or Latin have irregular plurals (criterion-criteria, phenomenon-phenomena). Words like several, many and few need a plural noun.",
+   "why": "'several' needs a plural, and the plural of 'criterion' is 'criteria'",
+   "trap": {
+    "bad": "criterion",
+    "badNote": "looks like a normal noun, but it is singular",
+    "good": "criteria",
+    "goodNote": "the irregular plural form"
+   },
+   "others": {
+    "0": "different: correct adjective before the noun",
+    "2": "should be: correct modal passive with 'treated'",
+    "3": "of a: correct preposition + article before 'single language'"
+   }
+  }
  },
  {
   "id": "P07-W23",
@@ -25076,7 +30269,72 @@ const masterQuestions = [
   "answer": 0,
   "correction": "is → are",
   "explanation": "In a \"there\" sentence the verb agrees with the noun that follows it; \"several hundred rock shelters\" is plural, so \"is\" should be \"are\". \"contain\" is correct because \"many of which\" refers to the plural \"rock shelters\".",
-  "full": "There are several hundred rock shelters at Bhimbetka in central India, many of which contain paintings produced over thousands of years."
+  "full": "There are several hundred rock shelters at Bhimbetka in central India, many of which contain paintings produced over thousands of years.",
+  "ex": {
+   "hint": "'There ___' + plural noun → plural verb 'are'",
+   "parse": [
+    [
+     "There",
+     ""
+    ],
+    [
+     "are",
+     "T"
+    ],
+    [
+     "several hundred rock shelters",
+     "S"
+    ],
+    [
+     "at Bhimbetka in central India,",
+     "X"
+    ],
+    [
+     "many of which",
+     "S"
+    ],
+    [
+     "contain",
+     "V"
+    ],
+    [
+     "paintings",
+     "O"
+    ],
+    [
+     "produced over thousands of years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "several hundred rock shelters: plural, the real subject"
+    ],
+    [
+     "T",
+     "are: plural verb to match it"
+    ],
+    [
+     "V",
+     "contain: plural for 'many of which'"
+    ]
+   ],
+   "check": "In a 'there' sentence, look at the noun after the verb",
+   "rule": "In 'there is/are' sentences, the verb agrees with the noun that follows (There is a book; there are two books).",
+   "why": "'several hundred rock shelters' is plural, so 'is' must be 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "'There is' is a common chunk, but here the noun after it is plural",
+    "good": "are",
+    "goodNote": "plural verb for 'rock shelters'"
+   },
+   "others": {
+    "1": "many of which: correct relative phrase for 'rock shelters'",
+    "2": "contain: correct plural verb",
+    "3": "produced: correct passive participle describing 'paintings'"
+   }
+  }
  },
  {
   "id": "P07-W24",
@@ -25134,7 +30392,68 @@ const masterQuestions = [
   "answer": 2,
   "correction": "for revitalize → to revitalize",
   "explanation": "Purpose is expressed with an infinitive, so \"for revitalize\" should be \"to revitalize\"; \"for\" cannot be followed by the base form of a verb. \"entirely\" is a correct adverb modifying \"taught\", and \"have founded\" is a correct present perfect.",
-  "full": "Some Indigenous communities in North America have founded immersion schools, where children are taught entirely in the ancestral language, to revitalize speech forms that few young people still use."
+  "full": "Some Indigenous communities in North America have founded immersion schools, where children are taught entirely in the ancestral language, to revitalize speech forms that few young people still use.",
+  "ex": {
+   "hint": "Purpose → 'to' + base verb, never 'for' + base verb",
+   "parse": [
+    [
+     "Some Indigenous communities",
+     "S"
+    ],
+    [
+     "in North America",
+     "X"
+    ],
+    [
+     "have founded",
+     "V"
+    ],
+    [
+     "immersion schools,",
+     "O"
+    ],
+    [
+     "where children are taught entirely in the ancestral language,",
+     "X"
+    ],
+    [
+     "to revitalize",
+     "T"
+    ],
+    [
+     "speech forms",
+     "O"
+    ],
+    [
+     "that few young people still use.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have founded: main verb; the purpose comes after"
+    ],
+    [
+     "T",
+     "to revitalize: infinitive of purpose"
+    ]
+   ],
+   "check": "Look for 'for' directly before a base verb",
+   "rule": "Purpose is shown with to + base verb (She studies to pass the exam). 'For' takes a noun or -ing (for fun, for cleaning), never a base verb.",
+   "why": "'for revitalize' is impossible; purpose needs 'to revitalize'",
+   "trap": {
+    "bad": "for revitalize",
+    "badNote": "'for' often shows purpose, but only before a noun",
+    "good": "to revitalize",
+    "goodNote": "infinitive of purpose: why they founded the schools"
+   },
+   "others": {
+    "0": "have founded: correct present perfect",
+    "1": "entirely: correct adverb modifying 'taught'",
+    "3": "still use: correct plural verb for 'few young people'"
+   }
+  }
  },
  {
   "id": "P07-W25",
@@ -25192,7 +30511,72 @@ const masterQuestions = [
   "answer": 3,
   "correction": "have since restored → have since been restored",
   "explanation": "The figures do not restore anything themselves; they receive the action, so the active \"have since restored\" must be the passive \"have since been restored\". \"were discovered\" is correctly passive, and \"were digging\" is correctly active because the farmers performed the action.",
-  "full": "The terracotta warriors buried near the tomb of China's first emperor were discovered in 1974 by farmers who were digging a well, and more than two thousand figures have since been restored."
+  "full": "The terracotta warriors buried near the tomb of China's first emperor were discovered in 1974 by farmers who were digging a well, and more than two thousand figures have since been restored.",
+  "ex": {
+   "hint": "Figures receive the action → passive → 'have since been restored'",
+   "parse": [
+    [
+     "The terracotta warriors",
+     "S"
+    ],
+    [
+     "buried near the tomb of China's first emperor",
+     "X"
+    ],
+    [
+     "were discovered",
+     "V"
+    ],
+    [
+     "in 1974",
+     "X"
+    ],
+    [
+     "by farmers who were digging a well,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "more than two thousand figures",
+     "S"
+    ],
+    [
+     "have since been restored.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "more than two thousand figures: they are restored by people"
+    ],
+    [
+     "T",
+     "have since been restored: present perfect passive"
+    ],
+    [
+     "V",
+     "were discovered: passive, like the second clause"
+    ]
+   ],
+   "check": "Ask: does the subject do the action or receive it?",
+   "rule": "Use the passive (be + past participle) when the subject receives the action. Present perfect passive is have/has been + V3 (The house has been painted).",
+   "why": "the figures do not restore anything, so the active form must be passive 'have since been restored'",
+   "trap": {
+    "bad": "have since restored",
+    "badNote": "is a correct tense, but the active voice would mean the figures restored something",
+    "good": "have since been restored",
+    "goodNote": "passive: experts restored the figures"
+   },
+   "others": {
+    "0": "buried: correct passive participle describing the warriors",
+    "1": "were discovered: correct passive; the warriors were found",
+    "2": "were digging: correct active; the farmers did the digging"
+   }
+  }
  },
  {
   "id": "P08-S01",
@@ -25208,7 +30592,72 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "The sentence is missing a subject for the verb \"demonstrated\", so \"Hans Christian Oersted\" is correct. \"Hans Christian Oersted, who\" turns the subject into a relative clause, leaving the sentence without a main verb, while \"it was Hans Christian Oersted\" would need \"who/that\" before \"demonstrated\".",
   "full": "In the early nineteenth century, Hans Christian Oersted demonstrated that an electric current flowing through a wire produces a magnetic field around it, a discovery that linked electricity and magnetism.",
-  "qtype": "S01"
+  "qtype": "S01",
+  "ex": {
+   "hint": "Blank before 'demonstrated' → verb needs a subject → plain noun",
+   "parse": [
+    [
+     "In the early nineteenth century,",
+     "X"
+    ],
+    [
+     "Hans Christian Oersted",
+     "T"
+    ],
+    [
+     "demonstrated",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "an electric current",
+     "S"
+    ],
+    [
+     "flowing through a wire",
+     "X"
+    ],
+    [
+     "produces",
+     "V"
+    ],
+    [
+     "a magnetic field around it,",
+     "O"
+    ],
+    [
+     "a discovery that linked electricity and magnetism.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "demonstrated: main verb with no subject yet"
+    ],
+    [
+     "T",
+     "Hans Christian Oersted: the missing subject"
+    ]
+   ],
+   "check": "Find the main verb, then look for its subject",
+   "rule": "Every clause needs a subject before its verb (Oersted demonstrated). Adding 'when' or 'who' turns the subject into a dependent clause (when Oersted demonstrated ...).",
+   "why": "'demonstrated' has no subject, and a plain noun fills that slot",
+   "trap": {
+    "bad": "Hans Christian Oersted, who",
+    "badNote": "looks complete, but 'who' makes 'demonstrated' part of a relative clause, so there is no main verb",
+    "good": "Hans Christian Oersted",
+    "goodNote": "a simple subject for the main verb 'demonstrated'"
+   },
+   "others": {
+    "0": "when Hans Christian Oersted = makes an adverb clause; the sentence has no main clause",
+    "1": "it was Hans Christian Oersted = would need 'who' or 'that' before 'demonstrated'",
+    "3": "Hans Christian Oersted, who = turns 'demonstrated' into a relative clause verb; no main verb is left"
+   }
+  }
  },
  {
   "id": "P08-S02",
@@ -25224,7 +30673,72 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "The time marker \"Ever since\" + a past event requires the present perfect in the main clause, so \"have rejected\" is correct. \"rejected\" is simple past and does not connect the past event to the present, and \"had rejected\" needs a later past reference point that the sentence does not have.",
-  "full": "Ever since Antoine Lavoisier demonstrated in the late eighteenth century that combustion involves a reaction with oxygen, chemists have rejected the older theory that burning materials give off a substance called phlogiston."
+  "full": "Ever since Antoine Lavoisier demonstrated in the late eighteenth century that combustion involves a reaction with oxygen, chemists have rejected the older theory that burning materials give off a substance called phlogiston.",
+  "ex": {
+   "hint": "'Ever since' + past event → action continues to now → present perfect",
+   "parse": [
+    [
+     "Ever since",
+     ""
+    ],
+    [
+     "Antoine Lavoisier",
+     "S"
+    ],
+    [
+     "demonstrated",
+     "V"
+    ],
+    [
+     "in the late eighteenth century",
+     "X"
+    ],
+    [
+     "that combustion involves a reaction with oxygen,",
+     "O"
+    ],
+    [
+     "chemists",
+     "S"
+    ],
+    [
+     "have rejected",
+     "T"
+    ],
+    [
+     "the older theory",
+     "O"
+    ],
+    [
+     "that burning materials give off a substance called phlogiston.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "chemists: plural subject of the main clause"
+    ],
+    [
+     "T",
+     "have rejected: present perfect, required by 'Ever since'"
+    ]
+   ],
+   "check": "Look for a time marker like 'since' or 'ever since'",
+   "rule": "'Since' or 'ever since' + a past point needs the present perfect in the main clause, because the action continues up to now (Ever since 2010, she has lived here).",
+   "why": "'Ever since' links a past event to the present, so the main verb is 'have rejected'",
+   "trap": {
+    "bad": "rejected",
+    "badNote": "a normal past verb looks fine after a past event, but it does not connect to the present",
+    "good": "have rejected",
+    "goodNote": "present perfect: started in the past and still true now"
+   },
+   "others": {
+    "0": "rejected = simple past; it does not reach the present as 'Ever since' requires",
+    "1": "had rejected = past perfect needs a later past point, and the sentence has none",
+    "2": "are rejecting = present progressive does not show an action continuing from a past starting point"
+   }
+  }
  },
  {
   "id": "P08-S03",
@@ -25240,7 +30754,84 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "This is a present unreal (second) conditional: the result \"would feel\" requires a past-form verb in the if-clause, so \"were not in constant free fall\" is correct. \"is not\" belongs to a real conditional, which would need \"will\" in the result, and \"would\" cannot appear in the if-clause.",
-  "full": "Because gravity at the altitude of the International Space Station is about ninety percent as strong as at the surface, astronauts would feel almost their full weight if the station were not in constant free fall."
+  "full": "Because gravity at the altitude of the International Space Station is about ninety percent as strong as at the surface, astronauts would feel almost their full weight if the station were not in constant free fall.",
+  "ex": {
+   "hint": "Result 'would feel' → unreal present → if-clause uses 'were'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "gravity",
+     "S"
+    ],
+    [
+     "at the altitude of the International Space Station",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "about ninety percent as strong as at the surface,",
+     "O"
+    ],
+    [
+     "astronauts",
+     "S"
+    ],
+    [
+     "would feel",
+     "V"
+    ],
+    [
+     "almost their full weight",
+     "O"
+    ],
+    [
+     "if",
+     ""
+    ],
+    [
+     "the station",
+     "S"
+    ],
+    [
+     "were not in constant free fall.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "would feel: result of an unreal present condition"
+    ],
+    [
+     "S",
+     "the station: subject of the if-clause"
+    ],
+    [
+     "T",
+     "were not: past form (subjunctive) for an unreal present condition"
+    ]
+   ],
+   "check": "Match the if-clause to the verb in the result clause",
+   "rule": "In a present unreal (second) conditional, the if-clause uses a past form and the result uses would + base verb (If I were rich, I would travel). 'Were' is used for all subjects.",
+   "why": "'would feel' signals an unreal present condition, so the if-clause needs 'were not'",
+   "trap": {
+    "bad": "is not in constant free fall",
+    "badNote": "describes the station's real state, but a real conditional would need 'will feel', not 'would feel'",
+    "good": "were not in constant free fall",
+    "goodNote": "past subjunctive form that matches 'would feel'"
+   },
+   "others": {
+    "1": "is not in constant free fall = real conditional form; it does not match 'would feel'",
+    "2": "would not be in constant free fall = 'would' belongs in the result clause, not the if-clause",
+    "3": "not being in constant free fall = no finite verb; the if-clause needs one for 'the station'"
+   }
+  }
  },
  {
   "id": "P08-S04",
@@ -25256,7 +30847,76 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "This is a reduced adjective clause (participial phrase): \"used in nuclear medicine\" = \"which are used in nuclear medicine\". \"are used\" creates two main verbs in one clause, and \"that used\" has an active meaning, although the tracers are the ones being used (passive).",
   "full": "Radioactive tracers used in nuclear medicine allow physicians to observe how organs such as the thyroid and the heart are functioning without performing invasive surgery.",
-  "qtype": "S07"
+  "qtype": "S07",
+  "ex": {
+   "hint": "Main verb is 'allow' → blank describes 'tracers' → passive participle",
+   "parse": [
+    [
+     "Radioactive tracers",
+     "S"
+    ],
+    [
+     "used",
+     "T"
+    ],
+    [
+     "in nuclear medicine",
+     "X"
+    ],
+    [
+     "allow",
+     "V"
+    ],
+    [
+     "physicians",
+     "O"
+    ],
+    [
+     "to observe how organs",
+     ""
+    ],
+    [
+     "such as the thyroid and the heart",
+     "X"
+    ],
+    [
+     "are functioning",
+     ""
+    ],
+    [
+     "without performing invasive surgery.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Radioactive tracers: plural subject"
+    ],
+    [
+     "V",
+     "allow: the main verb"
+    ],
+    [
+     "T",
+     "used: past participle, because the tracers are used by someone"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "A relative clause can be shortened by removing which/that + be. Use the past participle for passive meaning (tracers used in medicine = tracers which are used) and -ing for active meaning.",
+   "why": "'used in nuclear medicine' = 'which are used in nuclear medicine'; 'allow' is the main verb",
+   "trap": {
+    "bad": "are used",
+    "badNote": "looks like a normal passive verb, but the sentence already has 'allow'",
+    "good": "used",
+    "goodNote": "a reduced passive clause describing 'tracers'"
+   },
+   "others": {
+    "1": "are used = a second main verb; the sentence already has 'allow'",
+    "2": "that used = active meaning, but the tracers do not use anything; they are used",
+    "3": "they are used = an extra subject and verb with no connector"
+   }
+  }
  },
  {
   "id": "P08-S05",
@@ -25272,7 +30932,76 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "An adjective clause that shows possession (the research belongs to Marie Curie) requires \"whose\". \"who\" is wrong because it cannot be followed directly by a noun to show possession, and \"her\" does not connect the clause to the sentence.",
   "full": "Marie Curie, whose research on radioactivity earned her Nobel Prizes in both physics and chemistry, was the first person to receive the award in two different sciences.",
-  "qtype": "S06"
+  "qtype": "S06",
+  "ex": {
+   "hint": "Noun 'research' belongs to Curie → possessive relative → 'whose'",
+   "parse": [
+    [
+     "Marie Curie,",
+     "S"
+    ],
+    [
+     "whose",
+     "T"
+    ],
+    [
+     "research",
+     "S"
+    ],
+    [
+     "on radioactivity",
+     "X"
+    ],
+    [
+     "earned",
+     "V"
+    ],
+    [
+     "her Nobel Prizes in both physics and chemistry,",
+     "O"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "the first person",
+     "O"
+    ],
+    [
+     "to receive the award in two different sciences.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Marie Curie: subject of the main verb 'was'"
+    ],
+    [
+     "S",
+     "research: subject of 'earned' inside the clause"
+    ],
+    [
+     "T",
+     "whose: shows the research belongs to Marie Curie"
+    ]
+   ],
+   "check": "Check whether a noun follows the blank",
+   "rule": "Use 'whose' + noun to show possession in a relative clause (the man whose car was stolen). 'Who' replaces a person and cannot sit directly before that person's possession.",
+   "why": "the research belongs to Marie Curie, and 'whose' connects the clause while showing possession",
+   "trap": {
+    "bad": "who",
+    "badNote": "'who' is used for people like Curie, but it cannot be followed directly by her possession 'research'",
+    "good": "whose",
+    "goodNote": "= Marie Curie's; it links the clause and shows possession"
+   },
+   "others": {
+    "0": "who = cannot show possession before the noun 'research'",
+    "2": "her = only a possessive; it does not connect the clause to the sentence",
+    "3": "that her = 'that' cannot start a clause set off by commas, and 'her' leaves no link to Curie"
+   }
+  }
  },
  {
   "id": "P08-S06",
@@ -25288,7 +31017,64 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "The verb \"enable\" follows the pattern verb + object + infinitive, so \"enabled researchers to image\" is correct. \"enabled researchers imaging\" uses a gerund instead of the infinitive, and \"enabled that researchers image\" wrongly uses a that-clause.",
-  "full": "Invented in the early 1980s, the scanning tunneling microscope enabled researchers to image individual atoms on a conducting surface for the first time."
+  "full": "Invented in the early 1980s, the scanning tunneling microscope enabled researchers to image individual atoms on a conducting surface for the first time.",
+  "ex": {
+   "hint": "'enable' → verb + object + infinitive → 'enabled researchers to image'",
+   "parse": [
+    [
+     "Invented",
+     "V"
+    ],
+    [
+     "in the early 1980s,",
+     "X"
+    ],
+    [
+     "the scanning tunneling microscope",
+     "S"
+    ],
+    [
+     "enabled researchers to image",
+     "T"
+    ],
+    [
+     "individual atoms",
+     "O"
+    ],
+    [
+     "on a conducting surface",
+     "X"
+    ],
+    [
+     "for the first time.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the scanning tunneling microscope: singular subject"
+    ],
+    [
+     "T",
+     "enabled researchers to image: main verb + object + infinitive"
+    ]
+   ],
+   "check": "Check the pattern the main verb takes",
+   "rule": "Verbs like enable, allow, require, and encourage take an object and then a to-infinitive (The app enables users to pay; the rule requires students to sign).",
+   "why": "'enable' needs object + to-infinitive: 'enabled researchers to image'",
+   "trap": {
+    "bad": "enabled researchers imaging",
+    "badNote": "has the object in the right place, but 'enable' does not take an -ing form",
+    "good": "enabled researchers to image",
+    "goodNote": "object 'researchers' + infinitive 'to image', the pattern 'enable' requires"
+   },
+   "others": {
+    "0": "enabled to image researchers = the object must come before the infinitive",
+    "1": "enabled researchers imaging = 'enable' takes an infinitive, not a gerund",
+    "3": "enabled that researchers image = 'enable' is not followed by a that-clause"
+   }
+  }
  },
  {
   "id": "P08-S07",
@@ -25304,7 +31090,80 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "The subject of the sentence is the noun clause \"That certain elements emit light ... when heated\", followed by the main verb \"allowed\". \"Because\" creates an adverb clause, leaving \"allowed\" without a subject, and \"What\" is wrong because the clause is already complete (it already has the object \"light\").",
   "full": "That certain elements emit light of characteristic colors when heated allowed nineteenth-century chemists to identify substances by examining their spectra.",
-  "qtype": "S09"
+  "qtype": "S09",
+  "ex": {
+   "hint": "Clause before 'allowed' acts as subject → complete clause → 'That'",
+   "parse": [
+    [
+     "That",
+     "T"
+    ],
+    [
+     "certain elements",
+     "S"
+    ],
+    [
+     "emit",
+     "V"
+    ],
+    [
+     "light",
+     "O"
+    ],
+    [
+     "of characteristic colors",
+     "X"
+    ],
+    [
+     "when heated",
+     "X"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "nineteenth-century chemists",
+     "O"
+    ],
+    [
+     "to identify substances",
+     "O"
+    ],
+    [
+     "by examining their spectra.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "That: turns a full clause into a noun subject"
+    ],
+    [
+     "V",
+     "allowed: the main verb, which needs that subject"
+    ],
+    [
+     "O",
+     "light: object of 'emit', so the clause is already complete"
+    ]
+   ],
+   "check": "Find the main verb and ask what its subject is",
+   "rule": "A complete clause can be the subject when it starts with 'that' (That he lied surprised us). Use 'what' only when the clause is missing a subject or object (What he said surprised us).",
+   "why": "'That' makes the complete clause the subject of 'allowed'",
+   "trap": {
+    "bad": "Because",
+    "badNote": "'Because' fits the cause-and-effect meaning, but it creates an adverb clause and leaves 'allowed' without a subject",
+    "good": "That",
+    "goodNote": "makes the whole clause a noun that can be the subject of 'allowed'"
+   },
+   "others": {
+    "1": "What = needs a missing subject or object, but the clause already has 'light'",
+    "2": "It is that = adds a second main verb 'is'",
+    "3": "Because = forms an adverb clause, so 'allowed' has no subject"
+   }
+  }
  },
  {
   "id": "P08-S08",
@@ -25320,7 +31179,72 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "When the negative expression \"Not until ...\" begins a sentence, the main clause must be inverted with an auxiliary: \"did doctors fully understand\". \"doctors fully understood\" and \"doctors did fully understand\" do not invert the subject and the auxiliary.",
   "full": "Not until the germ theory of disease gained wide acceptance in the late nineteenth century did doctors fully understand the importance of sterilizing surgical instruments.",
-  "qtype": "S11"
+  "qtype": "S11",
+  "ex": {
+   "hint": "'Not until' starts sentence → invert main clause → 'did' + subject + verb",
+   "parse": [
+    [
+     "Not until",
+     ""
+    ],
+    [
+     "the germ theory",
+     "S"
+    ],
+    [
+     "of disease",
+     "X"
+    ],
+    [
+     "gained",
+     "V"
+    ],
+    [
+     "wide acceptance",
+     "O"
+    ],
+    [
+     "in the late nineteenth century",
+     "X"
+    ],
+    [
+     "did doctors fully understand",
+     "T"
+    ],
+    [
+     "the importance",
+     "O"
+    ],
+    [
+     "of sterilizing surgical instruments.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "gained: verb of the 'Not until' part, which is not inverted"
+    ],
+    [
+     "T",
+     "did doctors fully understand: auxiliary before the subject in the main clause"
+    ]
+   ],
+   "check": "Check whether the sentence starts with a negative word",
+   "rule": "When a negative or limiting phrase begins the sentence (Not until, Never, Only then), the main clause uses question order: auxiliary + subject + verb (Not until noon did he wake up).",
+   "why": "'Not until ...' at the start forces inversion: 'did doctors fully understand'",
+   "trap": {
+    "bad": "doctors fully understood",
+    "badNote": "normal word order sounds natural, but 'Not until' at the start requires inversion",
+    "good": "did doctors fully understand",
+    "goodNote": "question order: 'did' + subject + base verb"
+   },
+   "others": {
+    "0": "doctors fully understood = normal order; no inversion after 'Not until'",
+    "1": "fully understood doctors = verb moved before the subject without the auxiliary 'did'",
+    "3": "doctors did fully understand = has 'did', but the subject still comes first"
+   }
+  }
  },
  {
   "id": "P08-S09",
@@ -25336,7 +31260,72 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "An absolute phrase takes the form \"with + noun + participle\", and since the magnets receive the cooling (\"by liquid helium\"), the past participle is needed: \"With its magnets cooled\". \"With its magnets cooling\" has an active meaning that clashes with \"by liquid helium\", and \"Its magnets are cooled\" creates a second independent clause joined only by a comma.",
-  "full": "With its magnets cooled to below two kelvins by liquid helium, the Large Hadron Collider can steer beams of protons around a ring nearly twenty-seven kilometers in circumference."
+  "full": "With its magnets cooled to below two kelvins by liquid helium, the Large Hadron Collider can steer beams of protons around a ring nearly twenty-seven kilometers in circumference.",
+  "ex": {
+   "hint": "Magnets are cooled 'by liquid helium' → passive → with + noun + past participle",
+   "parse": [
+    [
+     "With its magnets cooled",
+     "T"
+    ],
+    [
+     "to below two kelvins",
+     "X"
+    ],
+    [
+     "by liquid helium,",
+     "X"
+    ],
+    [
+     "the Large Hadron Collider",
+     "S"
+    ],
+    [
+     "can steer",
+     "V"
+    ],
+    [
+     "beams of protons",
+     "O"
+    ],
+    [
+     "around a ring",
+     "X"
+    ],
+    [
+     "nearly twenty-seven kilometers in circumference.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "With its magnets cooled: absolute phrase with a passive participle"
+    ],
+    [
+     "S",
+     "the Large Hadron Collider: subject of the main clause"
+    ],
+    [
+     "V",
+     "can steer: the main verb"
+    ]
+   ],
+   "check": "Ask whether the noun does the action or receives it",
+   "rule": "An absolute phrase can be with + noun + participle. Use the past participle when the noun receives the action (with the door locked) and -ing when it does the action (with the wind blowing).",
+   "why": "the magnets receive the cooling ('by liquid helium'), so 'cooled' is needed",
+   "trap": {
+    "bad": "With its magnets cooling",
+    "badNote": "has the right 'with + noun + participle' shape, but '-ing' is active and clashes with 'by liquid helium'",
+    "good": "With its magnets cooled",
+    "goodNote": "passive: the magnets are cooled by the helium"
+   },
+   "others": {
+    "1": "With its magnets cooling = active meaning; the magnets are cooled, they do not cool something",
+    "2": "Its magnets are cooled = a full clause; two clauses joined only by a comma",
+    "3": "With cooled its magnets = wrong order; the noun comes before the participle"
+   }
+  }
  },
  {
   "id": "P08-S10",
@@ -25352,7 +31341,84 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "The double comparative \"the + comparative ..., the + comparative ...\" requires \"the more frequently\" to parallel \"The higher\". \"more frequently\" without \"the\" breaks the pattern, and \"the frequently more\" has the wrong word order.",
   "full": "The higher the temperature of a gas in a sealed container, the more frequently the molecules strike the walls, and therefore the greater the pressure becomes.",
-  "qtype": "S16"
+  "qtype": "S16",
+  "ex": {
+   "hint": "'The higher ...,' → double comparative → 'the more frequently'",
+   "parse": [
+    [
+     "The higher",
+     ""
+    ],
+    [
+     "the temperature",
+     "S"
+    ],
+    [
+     "of a gas in a sealed container,",
+     "X"
+    ],
+    [
+     "the more frequently",
+     "T"
+    ],
+    [
+     "the molecules",
+     "S"
+    ],
+    [
+     "strike",
+     "V"
+    ],
+    [
+     "the walls,",
+     "O"
+    ],
+    [
+     "and therefore",
+     ""
+    ],
+    [
+     "the greater",
+     ""
+    ],
+    [
+     "the pressure",
+     "S"
+    ],
+    [
+     "becomes.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the molecules: subject of 'strike'"
+    ],
+    [
+     "V",
+     "strike: verb of the second part"
+    ],
+    [
+     "T",
+     "the more frequently: 'the' + comparative to match 'The higher'"
+    ]
+   ],
+   "check": "Look for 'The + comparative' at the start",
+   "rule": "The double comparative uses 'the + comparative' in both parts to show that one change causes another (The more you practice, the better you get).",
+   "why": "'The higher' must be matched by 'the' + comparative: 'the more frequently'",
+   "trap": {
+    "bad": "more frequently",
+    "badNote": "has the comparative, but without 'the' it breaks the 'the ..., the ...' pattern",
+    "good": "the more frequently",
+    "goodNote": "'the' + comparative, parallel with 'The higher'"
+   },
+   "others": {
+    "0": "more frequently = missing 'the', so it does not match 'The higher'",
+    "1": "the frequently more = wrong word order; 'more' comes before the adverb",
+    "3": "more frequently than = a normal comparison with 'than'; it breaks the double comparative and has nothing to compare"
+   }
+  }
  },
  {
   "id": "P08-S11",
@@ -25368,7 +31434,84 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "An equality comparison uses \"as + adverb + as\", so \"as quickly as\" is correct. \"as quickly than\" mixes two comparison patterns, and \"so quickly that\" would need a full clause after it rather than a noun phrase.",
-  "full": "On the Moon in 1971, Apollo 15 astronaut David Scott dropped a hammer and a falcon feather together, showing that without air resistance the feather falls as quickly as the far heavier hammer."
+  "full": "On the Moon in 1971, Apollo 15 astronaut David Scott dropped a hammer and a falcon feather together, showing that without air resistance the feather falls as quickly as the far heavier hammer.",
+  "ex": {
+   "hint": "Feather = hammer in speed → equality → 'as + adverb + as'",
+   "parse": [
+    [
+     "On the Moon in 1971,",
+     "X"
+    ],
+    [
+     "Apollo 15 astronaut David Scott",
+     "S"
+    ],
+    [
+     "dropped",
+     "V"
+    ],
+    [
+     "a hammer and a falcon feather",
+     "O"
+    ],
+    [
+     "together,",
+     ""
+    ],
+    [
+     "showing that",
+     ""
+    ],
+    [
+     "without air resistance",
+     "X"
+    ],
+    [
+     "the feather",
+     "S"
+    ],
+    [
+     "falls",
+     "V"
+    ],
+    [
+     "as quickly as",
+     "T"
+    ],
+    [
+     "the far heavier hammer.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "falls: action being compared"
+    ],
+    [
+     "T",
+     "as quickly as: equality pattern as + adverb + as"
+    ],
+    [
+     "O",
+     "the far heavier hammer: the noun phrase compared with 'the feather'"
+    ]
+   ],
+   "check": "Check that both halves of the comparison match",
+   "rule": "Equality is shown with as + adjective/adverb + as (She runs as fast as her brother). Do not mix it with -er/more ... than.",
+   "why": "the feather and the hammer fall at the same speed, so 'as quickly as' is used",
+   "trap": {
+    "bad": "as quickly than",
+    "badNote": "starts like an equality comparison, but 'than' belongs only with -er or 'more'",
+    "good": "as quickly as",
+    "goodNote": "the complete equality pattern 'as ... as'"
+   },
+   "others": {
+    "0": "as quickly than = mixes 'as ... as' with '... than'",
+    "2": "so quickly that = a result pattern; it needs a full clause after 'that', not a noun phrase",
+    "3": "the same quickly as = 'the same' needs a noun (the same speed as)"
+   }
+  }
  },
  {
   "id": "P08-S12",
@@ -25384,7 +31527,80 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "The pattern \"so + adjective + that\" expresses a result: \"so dense that\". \"such dense\" is wrong because \"such\" must be followed by a noun phrase, \"so dense matter\" is wrong because \"so + adjective + noun\" is ungrammatical, and \"very\" cannot be paired with \"that\" to express a result.",
   "full": "The core of a neutron star is so dense that a single teaspoon of its material would weigh roughly a billion tons on the surface of the Earth.",
-  "qtype": "S19"
+  "qtype": "S19",
+  "ex": {
+   "hint": "'... that' + result clause → 'so' + adjective → 'so dense'",
+   "parse": [
+    [
+     "The core",
+     "S"
+    ],
+    [
+     "of a neutron star",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "so dense",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "a single teaspoon",
+     "S"
+    ],
+    [
+     "of its material",
+     "X"
+    ],
+    [
+     "would weigh",
+     "V"
+    ],
+    [
+     "roughly a billion tons",
+     "O"
+    ],
+    [
+     "on the surface of the Earth.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb, so an adjective follows"
+    ],
+    [
+     "T",
+     "so dense: 'so' + adjective before the result clause"
+    ],
+    [
+     "S",
+     "a single teaspoon: subject of the result clause"
+    ]
+   ],
+   "check": "Check what comes after the blank: a noun or 'that'",
+   "rule": "Use so + adjective/adverb + that (so cold that ...) and such + (a) adjective + noun + that (such a cold day that ...). 'Very' cannot introduce a that-result clause.",
+   "why": "an adjective alone is followed by the result clause, so 'so dense' is right",
+   "trap": {
+    "bad": "very dense",
+    "badNote": "means 'extremely dense', but 'very' cannot be paired with 'that' to show a result",
+    "good": "so dense",
+    "goodNote": "'so' + adjective sets up the result clause 'that a single teaspoon ...'"
+   },
+   "others": {
+    "0": "such dense = 'such' must be followed by a noun phrase (such dense matter)",
+    "1": "so dense matter = 'so' + adjective + noun is ungrammatical",
+    "2": "very dense = 'very' cannot introduce a 'that' result clause"
+   }
+  }
  },
  {
   "id": "P08-S13",
@@ -25400,7 +31616,72 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "After \"It is essential that\", standard American English uses the subjunctive, which is the base form of the verb: \"complete\". \"completes\" uses the ordinary indicative (-s) form, so it is wrong in this structure, and \"will complete\" is not used either.",
   "full": "It is essential that a patient complete the full course of antibiotics prescribed, even after the symptoms disappear, to reduce the risk of bacterial resistance.",
-  "qtype": "S20"
+  "qtype": "S20",
+  "ex": {
+   "hint": "'It is essential that' → subjunctive → base verb 'complete'",
+   "parse": [
+    [
+     "It",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "essential",
+     "O"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "a patient",
+     "S"
+    ],
+    [
+     "complete",
+     "T"
+    ],
+    [
+     "the full course of antibiotics prescribed,",
+     "O"
+    ],
+    [
+     "even after the symptoms disappear,",
+     "X"
+    ],
+    [
+     "to reduce the risk of bacterial resistance.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a patient: singular subject, but the subjunctive ignores this"
+    ],
+    [
+     "T",
+     "complete: base form after 'essential that'"
+    ]
+   ],
+   "check": "Look for words like essential, important, demand, recommend + that",
+   "rule": "After 'It is essential/important/necessary that' and verbs like demand or insist, the verb is in the base form for every subject (It is vital that he be on time; I suggest that she leave).",
+   "why": "'essential that' needs the subjunctive, which is the base form 'complete'",
+   "trap": {
+    "bad": "completes",
+    "badNote": "agrees with a singular subject in normal sentences, but the subjunctive drops the -s",
+    "good": "complete",
+    "goodNote": "base-form subjunctive used after 'essential that'"
+   },
+   "others": {
+    "0": "completes = ordinary -s form; the subjunctive uses the base form",
+    "2": "will complete = no modal is used in the subjunctive",
+    "3": "completing = not a finite verb; 'a patient' needs a verb"
+   }
+  }
  },
  {
   "id": "P08-S14",
@@ -25416,7 +31697,72 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "The cleft sentence \"It was + person + who/that + verb\" emphasizes the doer, so \"who\" is needed as the subject of the relative clause. \"who he\" creates a double subject, \"whom\" is an object form when a subject is needed for \"arranged\", and \"he who\" breaks the cleft pattern.",
   "full": "It was the Russian chemist Dmitri Mendeleev who arranged the known elements by atomic weight and left gaps for elements that had not yet been discovered.",
-  "qtype": "S21"
+  "qtype": "S21",
+  "ex": {
+   "hint": "'It was + person ...' → cleft sentence → 'who' as subject of 'arranged'",
+   "parse": [
+    [
+     "It",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "the Russian chemist Dmitri Mendeleev",
+     "O"
+    ],
+    [
+     "who",
+     "T"
+    ],
+    [
+     "arranged",
+     "V"
+    ],
+    [
+     "the known elements",
+     "O"
+    ],
+    [
+     "by atomic weight",
+     "X"
+    ],
+    [
+     "and left gaps",
+     ""
+    ],
+    [
+     "for elements that had not yet been discovered.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "arranged: needs a subject inside the relative clause"
+    ],
+    [
+     "T",
+     "who: subject pronoun for a person"
+    ]
+   ],
+   "check": "Check whether the verb after the blank needs a subject",
+   "rule": "A cleft sentence uses It is/was + emphasized part + who/that + rest of the clause (It was Ana who called). Use 'who' when the pronoun is the subject of the next verb.",
+   "why": "'who' is the subject of 'arranged' and completes the 'It was ... who' pattern",
+   "trap": {
+    "bad": "who he",
+    "badNote": "has 'who', but 'he' adds a second subject for 'arranged'",
+    "good": "who",
+    "goodNote": "the single subject of 'arranged', referring to Mendeleev"
+   },
+   "others": {
+    "0": "who he = double subject; 'who' already is the subject of 'arranged'",
+    "1": "he who = breaks the cleft pattern; 'he' cannot follow the noun here",
+    "2": "whom = object form, but 'arranged' needs a subject"
+   }
+  }
  },
  {
   "id": "P08-S15",
@@ -25432,7 +31778,76 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "The paired conjunction \"not only ... but also\" must be complete and parallel: \"not only relieves ... but also lowers\". \"and also lowers\" is wrong because the partner of \"not only\" is \"but also\", not \"and also\", and \"but lowering also\" is not parallel in verb form.",
   "full": "Aspirin not only relieves pain and reduces fever but also lowers the risk of dangerous blood clots in certain patients who have a history of heart disease.",
-  "qtype": "S22"
+  "qtype": "S22",
+  "ex": {
+   "hint": "'not only' + verb → partner is 'but also' + verb → 'but also lowers'",
+   "parse": [
+    [
+     "Aspirin",
+     "S"
+    ],
+    [
+     "not only",
+     ""
+    ],
+    [
+     "relieves",
+     "V"
+    ],
+    [
+     "pain",
+     "O"
+    ],
+    [
+     "and reduces fever",
+     ""
+    ],
+    [
+     "but also lowers",
+     "T"
+    ],
+    [
+     "the risk",
+     "O"
+    ],
+    [
+     "of dangerous blood clots",
+     "X"
+    ],
+    [
+     "in certain patients who have a history of heart disease.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Aspirin: singular subject, so verbs end in -s"
+    ],
+    [
+     "V",
+     "relieves: verb after 'not only'"
+    ],
+    [
+     "T",
+     "but also lowers: the partner of 'not only', with a parallel -s verb"
+    ]
+   ],
+   "check": "When you see 'not only', look for 'but also'",
+   "rule": "Paired conjunctions must be complete and parallel: not only ... but also, both ... and, either ... or (She not only sings but also dances).",
+   "why": "'not only relieves' must be matched by 'but also lowers'",
+   "trap": {
+    "bad": "and also lowers",
+    "badNote": "the verb is parallel, but the partner of 'not only' is 'but also', not 'and also'",
+    "good": "but also lowers",
+    "goodNote": "completes 'not only ... but also' with a matching -s verb"
+   },
+   "others": {
+    "0": "and also lowers = wrong partner; 'not only' pairs with 'but also'",
+    "2": "but lowering also = '-ing' is not parallel with 'relieves', and 'also' is misplaced",
+    "3": "as well lowers = 'as well' is not the partner of 'not only' and cannot come before the verb"
+   }
+  }
  },
  {
   "id": "P08-W01",
@@ -25490,7 +31905,68 @@ const masterQuestions = [
   "correction": "are → is",
   "explanation": "Subject-verb agreement: the subject is \"The half-life\" (singular), not \"isotopes\", which is inside a prepositional phrase. So \"are\" must be changed to \"is\".",
   "full": "The half-life of radioactive isotopes such as carbon-14 is measured with great precision, which allows archaeologists to estimate the age of ancient organic remains.",
-  "qtype": "W01"
+  "qtype": "W01",
+  "ex": {
+   "hint": "Real subject is 'The half-life' → singular → 'is'",
+   "parse": [
+    [
+     "The half-life",
+     "S"
+    ],
+    [
+     "of radioactive isotopes such as carbon-14",
+     "X"
+    ],
+    [
+     "is measured",
+     "T"
+    ],
+    [
+     "with great precision,",
+     "X"
+    ],
+    [
+     "which",
+     ""
+    ],
+    [
+     "allows",
+     "V"
+    ],
+    [
+     "archaeologists",
+     "O"
+    ],
+    [
+     "to estimate the age of ancient organic remains.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The half-life: singular subject"
+    ],
+    [
+     "T",
+     "is measured: singular passive verb to match 'The half-life'"
+    ]
+   ],
+   "check": "Cross out the prepositional phrase after the subject",
+   "rule": "The verb agrees with the head noun of the subject, not with a noun inside a phrase after it (The box of books is heavy).",
+   "why": "the subject is 'The half-life' (singular), not 'isotopes', so 'are' must be 'is'",
+   "trap": {
+    "bad": "are",
+    "badNote": "sits right after the plural 'isotopes' and 'carbon-14', so plural sounds natural",
+    "good": "is",
+    "goodNote": "agrees with the singular head noun 'The half-life'"
+   },
+   "others": {
+    "1": "allows: correct singular verb; 'which' refers to the whole idea before it",
+    "2": "to estimate: correct; 'allow' takes object + to-infinitive",
+    "3": "ancient organic: correct adjectives before the noun 'remains'"
+   }
+  }
  },
  {
   "id": "P08-W02",
@@ -25548,7 +32024,72 @@ const masterQuestions = [
   "answer": 1,
   "correction": "would die → would have died",
   "explanation": "In a third conditional about an unreal past, the if-clause \"had not identified\" must be matched by \"would have\" + past participle, so \"would die\" should be \"would have died\". \"had not identified\" is the correct past perfect for the if-clause.",
-  "full": "If Karl Landsteiner had not identified the ABO blood groups in 1901, many more patients would have died from incompatible transfusions in the decades that followed."
+  "full": "If Karl Landsteiner had not identified the ABO blood groups in 1901, many more patients would have died from incompatible transfusions in the decades that followed.",
+  "ex": {
+   "hint": "'had not identified' = unreal past → result 'would have' + past participle",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "Karl Landsteiner",
+     "S"
+    ],
+    [
+     "had not identified",
+     "V"
+    ],
+    [
+     "the ABO blood groups",
+     "O"
+    ],
+    [
+     "in 1901,",
+     "X"
+    ],
+    [
+     "many more patients",
+     "S"
+    ],
+    [
+     "would have died",
+     "T"
+    ],
+    [
+     "from incompatible transfusions",
+     "X"
+    ],
+    [
+     "in the decades that followed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had not identified: past perfect, an unreal past condition"
+    ],
+    [
+     "T",
+     "would have died: the matching result form"
+    ]
+   ],
+   "check": "Match the result verb to the if-clause verb",
+   "rule": "A third conditional about the unreal past uses had + past participle in the if-clause and would have + past participle in the result (If I had studied, I would have passed).",
+   "why": "the if-clause is past perfect, so 'would die' must be 'would have died'",
+   "trap": {
+    "bad": "would die",
+    "badNote": "'would' looks right for a conditional, but 'would + base' is for the present, not 1901",
+    "good": "would have died",
+    "goodNote": "matches the past perfect 'had not identified'"
+   },
+   "others": {
+    "0": "had not identified: correct past perfect for an unreal past if-clause",
+    "2": "incompatible: correct adjective before 'transfusions'",
+    "3": "that followed: correct relative clause in the simple past describing 'the decades'"
+   }
+  }
  },
  {
   "id": "P08-W03",
@@ -25606,7 +32147,68 @@ const masterQuestions = [
   "answer": 1,
   "correction": "has widely adopted → has been widely adopted",
   "explanation": "Ultrasound does not adopt anything; doctors adopt it, so the verb must be passive: \"has widely adopted\" should be \"has been widely adopted\". \"uses\" is correctly active because ultrasound itself does the using.",
-  "full": "Because it uses no ionizing radiation, ultrasound has been widely adopted for monitoring the development of a fetus during pregnancy."
+  "full": "Because it uses no ionizing radiation, ultrasound has been widely adopted for monitoring the development of a fetus during pregnancy.",
+  "ex": {
+   "hint": "Ultrasound is adopted by doctors → receiver of action → passive",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "uses",
+     "V"
+    ],
+    [
+     "no ionizing radiation,",
+     "O"
+    ],
+    [
+     "ultrasound",
+     "S"
+    ],
+    [
+     "has been widely adopted",
+     "T"
+    ],
+    [
+     "for monitoring the development of a fetus",
+     "X"
+    ],
+    [
+     "during pregnancy.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "ultrasound: receives the action, it does not adopt anything"
+    ],
+    [
+     "T",
+     "has been widely adopted: present perfect passive"
+    ]
+   ],
+   "check": "Ask who does the action of the verb",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The bridge has been repaired). In the present perfect passive, the form is has/have been + past participle.",
+   "why": "ultrasound does not adopt anything; it is adopted, so 'has been widely adopted'",
+   "trap": {
+    "bad": "has widely adopted",
+    "badNote": "the present perfect looks fine, but it is active and makes ultrasound the one adopting",
+    "good": "has been widely adopted",
+    "goodNote": "passive: others have adopted ultrasound"
+   },
+   "others": {
+    "0": "uses: correct active verb; ultrasound itself uses no radiation",
+    "2": "monitoring: correct gerund after the preposition 'for'",
+    "3": "during: correct preposition before the noun 'pregnancy'"
+   }
+  }
  },
  {
   "id": "P08-W04",
@@ -25664,7 +32266,72 @@ const masterQuestions = [
   "correction": "discovery → discoveries",
   "explanation": "After \"one of the + superlative\", the noun must be plural, so \"discovery\" must be changed to \"discoveries\". The verb \"was\" is already correct because the subject is \"One\".",
   "full": "One of the most important discoveries in modern medicine was the realization that many diseases are caused by microorganisms rather than by bad air.",
-  "qtype": "W08"
+  "qtype": "W08",
+  "ex": {
+   "hint": "'One of the most important' → plural noun → 'discoveries'",
+   "parse": [
+    [
+     "One",
+     "S"
+    ],
+    [
+     "of the most important discoveries",
+     "T"
+    ],
+    [
+     "in modern medicine",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "the realization",
+     "O"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "many diseases",
+     "S"
+    ],
+    [
+     "are caused",
+     "V"
+    ],
+    [
+     "by microorganisms rather than by bad air.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "One: singular subject, so the verb is 'was'"
+    ],
+    [
+     "T",
+     "discoveries: plural noun after 'one of the'"
+    ]
+   ],
+   "check": "After 'one of the', check that the noun is plural",
+   "rule": "'One of the' + plural noun picks one item from a group (one of the best students), and the verb stays singular to agree with 'one'.",
+   "why": "after 'one of the most important', the noun must be plural: 'discoveries'",
+   "trap": {
+    "bad": "discovery",
+    "badNote": "seems to match the singular 'One', but 'one of' needs a group",
+    "good": "discoveries",
+    "goodNote": "the plural group from which one is chosen"
+   },
+   "others": {
+    "1": "was: correct singular verb for the subject 'One'",
+    "2": "are caused: correct plural passive for 'many diseases'",
+    "3": "rather than: correct and parallel ('by microorganisms rather than by bad air')"
+   }
+  }
  },
  {
   "id": "P08-W05",
@@ -25722,7 +32389,68 @@ const masterQuestions = [
   "answer": 0,
   "correction": "it conducts → conducts",
   "explanation": "The subject \"Graphene\" is already stated, and the phrase between the commas is only an appositive, so the extra pronoun \"it\" must be removed: \"it conducts\" should be \"conducts\". \"stronger than\" is a correct comparative form.",
-  "full": "Graphene, a single layer of carbon atoms arranged in a honeycomb lattice, conducts heat far better than copper and is roughly two hundred times stronger than steel."
+  "full": "Graphene, a single layer of carbon atoms arranged in a honeycomb lattice, conducts heat far better than copper and is roughly two hundred times stronger than steel.",
+  "ex": {
+   "hint": "Subject 'Graphene' + appositive → no extra 'it' before the verb",
+   "parse": [
+    [
+     "Graphene,",
+     "S"
+    ],
+    [
+     "a single layer of carbon atoms arranged in a honeycomb lattice,",
+     "X"
+    ],
+    [
+     "conducts",
+     "T"
+    ],
+    [
+     "heat",
+     "O"
+    ],
+    [
+     "far better than copper",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "roughly two hundred times stronger than steel.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Graphene: the subject, already stated"
+    ],
+    [
+     "T",
+     "conducts: main verb with no extra pronoun"
+    ]
+   ],
+   "check": "Cross out the phrase between the commas",
+   "rule": "A clause has only one subject. After an appositive set off by commas, the verb follows directly without repeating the subject as a pronoun (My brother, a doctor, works nights).",
+   "why": "'Graphene' is already the subject, so 'it' is extra: 'it conducts' must be 'conducts'",
+   "trap": {
+    "bad": "it conducts",
+    "badNote": "the long appositive makes a new subject feel needed",
+    "good": "conducts",
+    "goodNote": "the verb goes straight back to the subject 'Graphene'"
+   },
+   "others": {
+    "1": "far better: correct; 'far' strengthens the comparative 'better'",
+    "2": "roughly: correct adverb meaning 'about' before a number",
+    "3": "stronger than: correct comparative form with 'than'"
+   }
+  }
  },
  {
   "id": "P08-W06",
@@ -25780,7 +32508,72 @@ const masterQuestions = [
   "correction": "counteracting → counteract",
   "explanation": "After the modal \"can\", the base form of the verb must be used, so \"counteracting\" must be changed to \"counteract\".",
   "full": "Patients who suffer from severe allergies to insect stings are often advised to carry an injection of epinephrine, which in many cases can counteract a life-threatening reaction within minutes.",
-  "qtype": "W11"
+  "qtype": "W11",
+  "ex": {
+   "hint": "After modal 'can' → base verb → 'counteract'",
+   "parse": [
+    [
+     "Patients",
+     "S"
+    ],
+    [
+     "who suffer from severe allergies to insect stings",
+     "X"
+    ],
+    [
+     "are often advised",
+     "V"
+    ],
+    [
+     "to carry an injection of epinephrine,",
+     "O"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "in many cases",
+     "X"
+    ],
+    [
+     "can counteract",
+     "T"
+    ],
+    [
+     "a life-threatening reaction",
+     "O"
+    ],
+    [
+     "within minutes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "which: refers to the injection of epinephrine"
+    ],
+    [
+     "T",
+     "can counteract: modal + base form"
+    ]
+   ],
+   "check": "Look at the word right before the verb",
+   "rule": "A modal (can, could, must, may, should, will) is always followed by the base form of the verb (She can swim; it may rain).",
+   "why": "after the modal 'can', the verb must be the base form 'counteract'",
+   "trap": {
+    "bad": "counteracting",
+    "badNote": "'in many cases' separates it from 'can', so the -ing form can slip by",
+    "good": "counteract",
+    "goodNote": "base form, as every modal requires"
+   },
+   "others": {
+    "0": "who suffer: correct plural verb in a relative clause for 'Patients'",
+    "1": "to carry: correct; 'be advised' takes a to-infinitive",
+    "2": "in many cases: correct prepositional phrase"
+   }
+  }
  },
  {
   "id": "P08-W07",
@@ -25834,7 +32627,68 @@ const masterQuestions = [
   "correction": "rose → risen",
   "explanation": "After \"had\" (past perfect), a past participle is needed. The past participle of the irregular verb \"rise\" is \"risen\", not \"rose\" (the simple past).",
   "full": "By the time the two reagents had been fully stirred, the temperature of the solution in the flask had risen by more than twenty degrees, indicating that the reaction released heat.",
-  "qtype": "W12"
+  "qtype": "W12",
+  "ex": {
+   "hint": "After 'had' → past participle → 'risen', not 'rose'",
+   "parse": [
+    [
+     "By the time",
+     ""
+    ],
+    [
+     "the two reagents",
+     "S"
+    ],
+    [
+     "had been fully stirred,",
+     "V"
+    ],
+    [
+     "the temperature",
+     "S"
+    ],
+    [
+     "of the solution in the flask",
+     "X"
+    ],
+    [
+     "had risen",
+     "T"
+    ],
+    [
+     "by more than twenty degrees,",
+     "X"
+    ],
+    [
+     "indicating that the reaction released heat.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the temperature: subject of the main clause"
+    ],
+    [
+     "T",
+     "had risen: past perfect needs the past participle"
+    ]
+   ],
+   "check": "Check the verb form after have/has/had",
+   "rule": "Perfect tenses use have/has/had + past participle. Irregular verbs have special forms: rise - rose - risen, go - went - gone (The sun has risen).",
+   "why": "after 'had', the past participle 'risen' is needed, not the simple past 'rose'",
+   "trap": {
+    "bad": "rose",
+    "badNote": "it is a real past form of 'rise', so it sounds like a past verb",
+    "good": "risen",
+    "goodNote": "the past participle used after 'had'"
+   },
+   "others": {
+    "0": "By the time: correct; it introduces an earlier past point with the past perfect",
+    "1": "in the flask: correct prepositional phrase",
+    "3": "indicating: correct participle phrase showing the result"
+   }
+  }
  },
  {
   "id": "P08-W08",
@@ -25892,7 +32746,72 @@ const masterQuestions = [
   "correction": "confusing → confused",
   "explanation": "-ing vs. -ed participial adjectives: the physicists feel the confusion (they are made confused by the data), so it must be \"confused\"; \"confusing\" means causing confusion in others.",
   "full": "The results of the experiment were so unexpected that the physicists who conducted it were confused by data that appeared to contradict established theory.",
-  "qtype": "W13"
+  "qtype": "W13",
+  "ex": {
+   "hint": "Physicists feel the confusion → -ed adjective → 'confused'",
+   "parse": [
+    [
+     "The results",
+     "S"
+    ],
+    [
+     "of the experiment",
+     "X"
+    ],
+    [
+     "were",
+     "V"
+    ],
+    [
+     "so unexpected",
+     "O"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the physicists",
+     "S"
+    ],
+    [
+     "who conducted it",
+     "X"
+    ],
+    [
+     "were confused",
+     "T"
+    ],
+    [
+     "by data that appeared to contradict established theory.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the physicists: people who feel the emotion"
+    ],
+    [
+     "T",
+     "confused: -ed adjective for the person who feels it"
+    ]
+   ],
+   "check": "Ask who feels the feeling and who causes it",
+   "rule": "An -ed adjective describes the person who feels something (I am bored), and an -ing adjective describes what causes the feeling (The film is boring).",
+   "why": "the physicists feel the confusion (they are confused by the data), so 'confusing' must be 'confused'",
+   "trap": {
+    "bad": "confusing",
+    "badNote": "the situation is confusing, so it seems natural, but here it describes the physicists",
+    "good": "confused",
+    "goodNote": "the physicists feel confusion caused by the data"
+   },
+   "others": {
+    "0": "unexpected: correct adjective describing 'The results'",
+    "1": "who conducted: correct relative clause for people, in the past tense",
+    "3": "appeared: correct past verb for 'data that'"
+   }
+  }
  },
  {
   "id": "P08-W09",
@@ -25950,7 +32869,84 @@ const masterQuestions = [
   "correction": "to eat → eating",
   "explanation": "The verb \"avoid\" must be followed by a gerund, not an infinitive, so \"to eat\" must be changed to \"eating\".",
   "full": "Doctors recommend that people avoid eating large amounts of processed food, since diets high in sodium are linked to elevated blood pressure.",
-  "qtype": "W14"
+  "qtype": "W14",
+  "ex": {
+   "hint": "'avoid' → always takes a gerund → 'eating'",
+   "parse": [
+    [
+     "Doctors",
+     "S"
+    ],
+    [
+     "recommend",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "people",
+     "S"
+    ],
+    [
+     "avoid",
+     "V"
+    ],
+    [
+     "eating",
+     "T"
+    ],
+    [
+     "large amounts of processed food,",
+     "O"
+    ],
+    [
+     "since",
+     ""
+    ],
+    [
+     "diets",
+     "S"
+    ],
+    [
+     "high in sodium",
+     "X"
+    ],
+    [
+     "are linked",
+     "V"
+    ],
+    [
+     "to elevated blood pressure.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "avoid: a verb that is followed by a gerund"
+    ],
+    [
+     "T",
+     "eating: gerund object of 'avoid'"
+    ]
+   ],
+   "check": "Check which form the verb before it takes",
+   "rule": "Some verbs are followed only by a gerund (avoid, enjoy, finish, consider: avoid smoking), while others take an infinitive (want, decide, plan: decide to go).",
+   "why": "'avoid' takes a gerund, so 'to eat' must be 'eating'",
+   "trap": {
+    "bad": "to eat",
+    "badNote": "infinitives often follow verbs, so it sounds acceptable",
+    "good": "eating",
+    "goodNote": "the gerund form that 'avoid' requires"
+   },
+   "others": {
+    "0": "that: correct; it introduces the clause after 'recommend'",
+    "2": "high in: correct fixed phrase ('high in sodium')",
+    "3": "are linked: correct plural passive for 'diets'"
+   }
+  }
  },
  {
   "id": "P08-W10",
@@ -26008,7 +33004,68 @@ const masterQuestions = [
   "correction": "the evaluation of → evaluate",
   "explanation": "Parallel structure: the items in the list after \"to\" are base-form verbs (\"detect\", \"monitor\"), so the noun phrase \"the evaluation of\" must be changed to the verb \"evaluate\".",
   "full": "Modern imaging techniques allow physicians to detect tumors, monitor the progress of a disease, and evaluate the effectiveness of a treatment.",
-  "qtype": "W15"
+  "qtype": "W15",
+  "ex": {
+   "hint": "List after 'to': detect, monitor, ... → base verb → 'evaluate'",
+   "parse": [
+    [
+     "Modern imaging techniques",
+     "S"
+    ],
+    [
+     "allow",
+     "V"
+    ],
+    [
+     "physicians",
+     "O"
+    ],
+    [
+     "to detect tumors,",
+     ""
+    ],
+    [
+     "monitor the progress of a disease,",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "evaluate",
+     "T"
+    ],
+    [
+     "the effectiveness of a treatment.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "allow: takes object + to-infinitive"
+    ],
+    [
+     "T",
+     "evaluate: base verb, parallel with 'detect' and 'monitor'"
+    ]
+   ],
+   "check": "Check that every item in the list has the same form",
+   "rule": "Items joined by and/or in a list must have the same grammatical form (to read, write, and speak; not to read, write, and speaking).",
+   "why": "the list uses base verbs after 'to', so 'the evaluation of' must be the verb 'evaluate'",
+   "trap": {
+    "bad": "the evaluation of",
+    "badNote": "a noun phrase sounds formal and scientific, but it breaks the list of verbs",
+    "good": "evaluate",
+    "goodNote": "a base verb like 'detect' and 'monitor'"
+   },
+   "others": {
+    "0": "detect: correct base verb after 'to'",
+    "1": "monitor: correct base verb, parallel with 'detect'",
+    "3": "a treatment: correct; 'a' before a singular countable noun"
+   }
+  }
  },
  {
   "id": "P08-W11",
@@ -26066,7 +33123,72 @@ const masterQuestions = [
   "correction": "most strongest → strongest",
   "explanation": "Double superlative: \"strongest\" is already a superlative, so \"most\" is redundant. The correct form is \"the strongest\".",
   "full": "Of all the elements in the periodic table, fluorine is the one that has the strongest tendency to attract electrons in a chemical bond.",
-  "qtype": "W16"
+  "qtype": "W16",
+  "ex": {
+   "hint": "'strongest' is already superlative → no 'most' → 'strongest'",
+   "parse": [
+    [
+     "Of all the elements in the periodic table,",
+     "X"
+    ],
+    [
+     "fluorine",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the one",
+     "O"
+    ],
+    [
+     "that has",
+     ""
+    ],
+    [
+     "the strongest",
+     "T"
+    ],
+    [
+     "tendency",
+     "O"
+    ],
+    [
+     "to attract electrons",
+     "X"
+    ],
+    [
+     "in a chemical bond.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "fluorine: singular subject of 'is'"
+    ],
+    [
+     "T",
+     "strongest: an -est superlative, which needs no 'most'"
+    ]
+   ],
+   "check": "Check for 'more' or 'most' next to -er or -est",
+   "rule": "Short adjectives form the superlative with -est (strongest), and long ones use most (most important). Never use both (not 'most strongest').",
+   "why": "'strongest' is already a superlative, so 'most' is extra: 'most strongest' must be 'strongest'",
+   "trap": {
+    "bad": "most strongest",
+    "badNote": "'most' seems to add emphasis",
+    "good": "strongest",
+    "goodNote": "one superlative marker only: the -est ending"
+   },
+   "others": {
+    "0": "is: correct singular verb for 'fluorine'",
+    "1": "that: correct relative pronoun for 'the one' (a thing)",
+    "3": "attract: correct base verb after 'to'"
+   }
+  }
  },
  {
   "id": "P08-W12",
@@ -26124,7 +33246,72 @@ const masterQuestions = [
   "correction": "a → an",
   "explanation": "Article use: \"infectious\" begins with a vowel sound, so the correct article is \"an\", not \"a\".",
   "full": "Before the microscope was invented, scientists had no means of observing the tiny organisms that cause cholera, an infectious disease that spreads through contaminated water.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "'infectious' starts with a vowel sound → 'an'",
+   "parse": [
+    [
+     "Before",
+     ""
+    ],
+    [
+     "the microscope",
+     "S"
+    ],
+    [
+     "was invented,",
+     "V"
+    ],
+    [
+     "scientists",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "no means of observing",
+     "O"
+    ],
+    [
+     "the tiny organisms that cause cholera,",
+     "X"
+    ],
+    [
+     "an",
+     "T"
+    ],
+    [
+     "infectious disease that spreads through contaminated water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "scientists: subject of the main clause"
+    ],
+    [
+     "T",
+     "an: article before the vowel sound in 'infectious'"
+    ]
+   ],
+   "check": "Say the next word aloud: vowel sound or consonant sound?",
+   "rule": "Use 'an' before a vowel sound (an apple, an hour) and 'a' before a consonant sound (a car, a university).",
+   "why": "'infectious' begins with a vowel sound, so 'a' must be 'an'",
+   "trap": {
+    "bad": "a",
+    "badNote": "'disease' starts with a consonant, so 'a' can seem right, but the next word is 'infectious'",
+    "good": "an",
+    "goodNote": "matches the vowel sound at the start of 'infectious'"
+   },
+   "others": {
+    "0": "had: correct simple past main verb",
+    "1": "of observing: correct; 'means of' + gerund",
+    "2": "that: correct relative pronoun for 'organisms'"
+   }
+  }
  },
  {
   "id": "P08-W13",
@@ -26182,7 +33369,72 @@ const masterQuestions = [
   "correction": "of → in",
   "explanation": "Preposition in a fixed expression: the correct form is \"deficient in\", not \"deficient of\".",
   "full": "Vitamin C is essential for the formation of collagen, and a diet that is deficient in this vitamin can eventually lead to scurvy.",
-  "qtype": "W19"
+  "qtype": "W19",
+  "ex": {
+   "hint": "'deficient' → fixed preposition → 'deficient in'",
+   "parse": [
+    [
+     "Vitamin C",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "essential for the formation of collagen,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "a diet",
+     "S"
+    ],
+    [
+     "that is deficient",
+     ""
+    ],
+    [
+     "in this vitamin",
+     "T"
+    ],
+    [
+     "can eventually lead",
+     "V"
+    ],
+    [
+     "to scurvy.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a diet: subject of 'can eventually lead'"
+    ],
+    [
+     "T",
+     "in: the preposition that goes with 'deficient'"
+    ]
+   ],
+   "check": "Check the preposition that goes with the adjective",
+   "rule": "Some adjectives take a fixed preposition: deficient in, rich in, essential for, capable of (a diet rich in fiber; capable of change).",
+   "why": "the fixed expression is 'deficient in', so 'of' must be 'in'",
+   "trap": {
+    "bad": "of",
+    "badNote": "'of' is common after nouns of amount, so 'deficient of' can sound natural",
+    "good": "in",
+    "goodNote": "the preposition used with 'deficient'"
+   },
+   "others": {
+    "0": "essential for: correct fixed expression",
+    "2": "eventually: correct adverb between the modal and the verb",
+    "3": "to: correct; 'lead to' + result"
+   }
+  }
  },
  {
   "id": "P08-W14",
@@ -26240,7 +33492,76 @@ const masterQuestions = [
   "correction": "rises → raises",
   "explanation": "Word choice rise/raise: \"rise\" is intransitive (it takes no object), but here there is an object, \"the boiling point\", so it must be \"raises\".",
   "full": "When salt is dissolved in water, it raises the boiling point of the solution slightly and lowers its freezing point.",
-  "qtype": "W20"
+  "qtype": "W20",
+  "ex": {
+   "hint": "Object 'the boiling point' follows → transitive → 'raises'",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "salt",
+     "S"
+    ],
+    [
+     "is dissolved",
+     "V"
+    ],
+    [
+     "in water,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "raises",
+     "T"
+    ],
+    [
+     "the boiling point",
+     "O"
+    ],
+    [
+     "of the solution",
+     "X"
+    ],
+    [
+     "slightly",
+     ""
+    ],
+    [
+     "and lowers its freezing point.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "raises: transitive verb that takes an object"
+    ],
+    [
+     "O",
+     "the boiling point: the object of the verb"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "'Raise' takes an object (raise your hand), but 'rise' does not (the sun rises). Similar pairs: lay/lie, set/sit.",
+   "why": "the verb has an object, 'the boiling point', so 'rises' must be 'raises'",
+   "trap": {
+    "bad": "rises",
+    "badNote": "the boiling point does go up, so 'rise' fits the meaning",
+    "good": "raises",
+    "goodNote": "transitive: salt raises the boiling point"
+   },
+   "others": {
+    "0": "dissolved: correct past participle in the passive 'is dissolved'",
+    "2": "slightly: correct adverb describing how much it raises",
+    "3": "its: correct singular possessive referring to 'the solution'"
+   }
+  }
  },
  {
   "id": "P08-W15",
@@ -26298,7 +33619,76 @@ const masterQuestions = [
   "correction": "return back → return",
   "explanation": "Redundancy: \"return\" already means to come back, so \"back\" is redundant. \"return\" alone is enough.",
   "full": "After the patient's fever had subsided, the doctors decided to continue the medication for several more days so that the infection would not return.",
-  "qtype": "W22"
+  "qtype": "W22",
+  "ex": {
+   "hint": "'return' already means 'come back' → drop 'back'",
+   "parse": [
+    [
+     "After",
+     ""
+    ],
+    [
+     "the patient's fever",
+     "S"
+    ],
+    [
+     "had subsided,",
+     "V"
+    ],
+    [
+     "the doctors",
+     "S"
+    ],
+    [
+     "decided",
+     "V"
+    ],
+    [
+     "to continue the medication",
+     "O"
+    ],
+    [
+     "for several more days",
+     "X"
+    ],
+    [
+     "so that",
+     ""
+    ],
+    [
+     "the infection",
+     "S"
+    ],
+    [
+     "would not return.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the infection: subject of 'would not return'"
+    ],
+    [
+     "T",
+     "return: already means 'come back'"
+    ]
+   ],
+   "check": "Look for words that repeat the same meaning",
+   "rule": "Avoid redundancy: do not add a word that repeats a meaning already in another word (return, not return back; repeat, not repeat again).",
+   "why": "'return' already means 'come back', so 'return back' must be 'return'",
+   "trap": {
+    "bad": "return back",
+    "badNote": "'come back' is normal, so 'return back' sounds natural",
+    "good": "return",
+    "goodNote": "alone it already includes the meaning 'back'"
+   },
+   "others": {
+    "0": "had subsided: correct past perfect for the earlier event",
+    "1": "decided: correct past verb, followed by a to-infinitive",
+    "2": "several more days: correct; 'several' + plural noun"
+   }
+  }
  },
  {
   "id": "P08-W16",
@@ -26356,7 +33746,68 @@ const masterQuestions = [
   "correction": "which → who",
   "explanation": "Relative pronoun form: the antecedent is \"Researchers\" (people), so it must be \"who\", not \"which\", which is used for things.",
   "full": "Researchers who study the chemistry of the upper atmosphere have shown that certain man-made compounds can destroy ozone molecules.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "Antecedent 'Researchers' = people → 'who', not 'which'",
+   "parse": [
+    [
+     "Researchers",
+     "S"
+    ],
+    [
+     "who",
+     "T"
+    ],
+    [
+     "study the chemistry of the upper atmosphere",
+     "X"
+    ],
+    [
+     "have shown",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "certain man-made compounds",
+     "S"
+    ],
+    [
+     "can destroy",
+     "V"
+    ],
+    [
+     "ozone molecules.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Researchers: people, the antecedent"
+    ],
+    [
+     "T",
+     "who: relative pronoun for people"
+    ]
+   ],
+   "check": "Find the noun the relative pronoun refers to",
+   "rule": "Use 'who' for people (the girl who sings) and 'which' for things or animals (the book which I read).",
+   "why": "'Researchers' are people, so 'which' must be 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "it correctly starts a relative clause, but it is only for things",
+    "good": "who",
+    "goodNote": "the relative pronoun for people like 'Researchers'"
+   },
+   "others": {
+    "1": "have shown: correct plural present perfect for 'Researchers'",
+    "2": "man-made: correct hyphenated adjective before 'compounds'",
+    "3": "destroy: correct base verb after 'can'"
+   }
+  }
  },
  {
   "id": "P08-W17",
@@ -26414,7 +33865,72 @@ const masterQuestions = [
   "correction": "never → ever",
   "explanation": "Double negative: \"hardly\" already has a negative meaning, so it cannot be followed by \"never\". The correct form is \"hardly ever\".",
   "full": "Because the noble gases have completely filled outer electron shells, they seldom react with other elements and are hardly ever found in naturally occurring compounds.",
-  "qtype": "W23"
+  "qtype": "W23",
+  "ex": {
+   "hint": "'hardly' is already negative → no 'never' → 'hardly ever'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "the noble gases",
+     "S"
+    ],
+    [
+     "have",
+     "V"
+    ],
+    [
+     "completely filled outer electron shells,",
+     "O"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "seldom react",
+     "V"
+    ],
+    [
+     "with other elements",
+     "X"
+    ],
+    [
+     "and are hardly ever found",
+     "T"
+    ],
+    [
+     "in naturally occurring compounds.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "seldom react: already a negative-meaning adverb, used alone"
+    ],
+    [
+     "T",
+     "hardly ever: 'hardly' + positive 'ever'"
+    ]
+   ],
+   "check": "Count the negative words in each clause",
+   "rule": "Words like hardly, scarcely, seldom, and barely are already negative, so they take positive words (hardly ever, hardly any), not never or no.",
+   "why": "'hardly' is already negative, so 'never' must be 'ever'",
+   "trap": {
+    "bad": "never",
+    "badNote": "it stresses 'not at all', but with 'hardly' it makes a double negative",
+    "good": "ever",
+    "goodNote": "'hardly ever' = almost never, one negative only"
+   },
+   "others": {
+    "0": "completely: correct adverb describing 'filled'",
+    "1": "seldom react: correct plural verb for 'they' with one negative adverb",
+    "2": "other elements: correct; 'other' + plural noun"
+   }
+  }
  },
  {
   "id": "P08-W18",
@@ -26472,7 +33988,64 @@ const masterQuestions = [
   "answer": 2,
   "correction": "for reduce → to reduce",
   "explanation": "Purpose is expressed with an infinitive, so \"for reduce\" should be \"to reduce\"; \"for\" cannot be followed by a base-form verb. \"the most common\" is a correct superlative after \"one of\".",
-  "full": "Many cities add small amounts of fluoride to their public water supplies to reduce the incidence of tooth decay, which remains one of the most common chronic diseases of childhood."
+  "full": "Many cities add small amounts of fluoride to their public water supplies to reduce the incidence of tooth decay, which remains one of the most common chronic diseases of childhood.",
+  "ex": {
+   "hint": "Purpose of adding fluoride → infinitive → 'to reduce'",
+   "parse": [
+    [
+     "Many cities",
+     "S"
+    ],
+    [
+     "add",
+     "V"
+    ],
+    [
+     "small amounts of fluoride",
+     "O"
+    ],
+    [
+     "to their public water supplies",
+     "X"
+    ],
+    [
+     "to reduce",
+     "T"
+    ],
+    [
+     "the incidence of tooth decay,",
+     "O"
+    ],
+    [
+     "which remains one of the most common chronic diseases of childhood.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "add: the main action"
+    ],
+    [
+     "T",
+     "to reduce: infinitive showing the purpose"
+    ]
+   ],
+   "check": "Check how purpose is expressed",
+   "rule": "Purpose is shown with a to-infinitive (She works to save money). 'For' takes a noun or gerund (for saving money), never a base verb.",
+   "why": "'for' cannot be followed by a base verb, so 'for reduce' must be 'to reduce'",
+   "trap": {
+    "bad": "for reduce",
+    "badNote": "'for' often means 'for the purpose of', so it seems to fit",
+    "good": "to reduce",
+    "goodNote": "the infinitive of purpose"
+   },
+   "others": {
+    "0": "add: correct plural verb for 'Many cities'",
+    "1": "public water: correct words describing 'supplies'",
+    "3": "the most common: correct superlative after 'one of'"
+   }
+  }
  },
  {
   "id": "P08-W19",
@@ -26530,7 +34103,76 @@ const masterQuestions = [
   "correction": "phenomenons → phenomena",
   "explanation": "Irregular plural noun: the plural of \"phenomenon\" is \"phenomena\", not \"phenomenons\".",
   "full": "Physicists have proposed several theories to account for the strange behavior of particles at very low temperatures, but none of these theories fully explains all of the observed phenomena.",
-  "qtype": "W09"
+  "qtype": "W09",
+  "ex": {
+   "hint": "'phenomenon' is Greek → irregular plural → 'phenomena'",
+   "parse": [
+    [
+     "Physicists",
+     "S"
+    ],
+    [
+     "have proposed",
+     "V"
+    ],
+    [
+     "several theories",
+     "O"
+    ],
+    [
+     "to account for the strange behavior of particles",
+     "X"
+    ],
+    [
+     "at very low temperatures,",
+     "X"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "none",
+     "S"
+    ],
+    [
+     "of these theories",
+     "X"
+    ],
+    [
+     "fully explains",
+     "V"
+    ],
+    [
+     "all of the observed phenomena.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "none: subject of 'fully explains'"
+    ],
+    [
+     "T",
+     "phenomena: the irregular plural of 'phenomenon'"
+    ]
+   ],
+   "check": "Check nouns from Latin or Greek for irregular plurals",
+   "rule": "Some borrowed nouns have irregular plurals: phenomenon - phenomena, criterion - criteria, datum - data (these criteria, many phenomena).",
+   "why": "the plural of 'phenomenon' is 'phenomena', not 'phenomenons'",
+   "trap": {
+    "bad": "phenomenons",
+    "badNote": "adding -s is the regular rule, so it looks correct",
+    "good": "phenomena",
+    "goodNote": "the irregular plural used after 'all of the'"
+   },
+   "others": {
+    "0": "have proposed: correct present perfect for the plural 'Physicists'",
+    "1": "account for: correct phrasal verb meaning 'explain'",
+    "2": "fully: correct adverb describing 'explains'"
+   }
+  }
  },
  {
   "id": "P08-W20",
@@ -26588,7 +34230,72 @@ const masterQuestions = [
   "correction": "alike → like",
   "explanation": "Word choice like/alike: \"like\" is a preposition that takes an object (\"its lighter counterpart\"), while \"alike\" cannot be followed by an object. So it must be \"like\".",
   "full": "Although carbon-14 contains two more neutrons than carbon-12, it behaves in chemical reactions almost exactly like its lighter counterpart.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "Object 'its lighter counterpart' follows → preposition 'like', not 'alike'",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "carbon-14",
+     "S"
+    ],
+    [
+     "contains",
+     "V"
+    ],
+    [
+     "two more neutrons than carbon-12,",
+     "O"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "behaves",
+     "V"
+    ],
+    [
+     "in chemical reactions",
+     "X"
+    ],
+    [
+     "almost exactly",
+     ""
+    ],
+    [
+     "like its lighter counterpart.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "behaves: the verb being compared"
+    ],
+    [
+     "T",
+     "like: a preposition that takes the object 'its lighter counterpart'"
+    ]
+   ],
+   "check": "Check whether a noun follows the word",
+   "rule": "'Like' is a preposition followed by an object (She sings like her mother). 'Alike' comes after the things compared, with no object (The twins look alike).",
+   "why": "a noun phrase follows, so 'alike' must be the preposition 'like'",
+   "trap": {
+    "bad": "alike",
+    "badNote": "it also means 'similar', so it seems to fit",
+    "good": "like",
+    "goodNote": "takes the object 'its lighter counterpart'"
+   },
+   "others": {
+    "0": "contains: correct singular verb for 'carbon-14'",
+    "1": "it: correct pronoun referring to 'carbon-14'",
+    "2": "chemical: correct adjective before 'reactions'"
+   }
+  }
  },
  {
   "id": "P08-W21",
@@ -26646,7 +34353,68 @@ const masterQuestions = [
   "correction": "importance → important",
   "explanation": "Word form: after \"is\", an adjective is needed as the complement, so the noun \"importance\" must be changed to \"important\".",
   "full": "Chemists classify substances as acids or bases according to their ability to donate or accept protons, a distinction that is important for predicting how they will react.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "After linking verb 'is' → adjective needed → 'important'",
+   "parse": [
+    [
+     "Chemists",
+     "S"
+    ],
+    [
+     "classify",
+     "V"
+    ],
+    [
+     "substances",
+     "O"
+    ],
+    [
+     "as acids or bases",
+     ""
+    ],
+    [
+     "according to their ability to donate or accept protons,",
+     "X"
+    ],
+    [
+     "a distinction that is",
+     ""
+    ],
+    [
+     "important",
+     "T"
+    ],
+    [
+     "for predicting how they will react.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "classify: main verb of the sentence"
+    ],
+    [
+     "T",
+     "important: adjective complement after 'is'"
+    ]
+   ],
+   "check": "Check the word form after a linking verb",
+   "rule": "After a linking verb (be, seem, become), use an adjective to describe the subject (The test is difficult), not a noun like 'difficulty'.",
+   "why": "after 'is', an adjective is needed, so 'importance' must be 'important'",
+   "trap": {
+    "bad": "importance",
+    "badNote": "the noun has the right meaning, but a noun cannot describe 'distinction' here",
+    "good": "important",
+    "goodNote": "the adjective form after the linking verb 'is'"
+   },
+   "others": {
+    "0": "their: correct plural possessive referring to 'substances'",
+    "1": "distinction: correct noun in the phrase that sums up the classification",
+    "3": "predicting: correct gerund after the preposition 'for'"
+   }
+  }
  },
  {
   "id": "P08-W22",
@@ -26704,7 +34472,80 @@ const masterQuestions = [
   "answer": 0,
   "correction": "must had come → must have come",
   "explanation": "A modal is always followed by the base form, so a past deduction is \"must have\" + past participle: \"must had come\" should be \"must have come\". \"contained\" is a correct simple past verb for \"none of the starting materials\".",
-  "full": "The chemists reasoned that the yellow impurity in the final product must have come from a contaminated batch of solvent, since none of the starting materials contained sulfur."
+  "full": "The chemists reasoned that the yellow impurity in the final product must have come from a contaminated batch of solvent, since none of the starting materials contained sulfur.",
+  "ex": {
+   "hint": "Past deduction → modal + have + past participle → 'must have come'",
+   "parse": [
+    [
+     "The chemists",
+     "S"
+    ],
+    [
+     "reasoned",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the yellow impurity",
+     "S"
+    ],
+    [
+     "in the final product",
+     "X"
+    ],
+    [
+     "must have come",
+     "T"
+    ],
+    [
+     "from a contaminated batch of solvent,",
+     "X"
+    ],
+    [
+     "since",
+     ""
+    ],
+    [
+     "none of the starting materials",
+     "S"
+    ],
+    [
+     "contained",
+     "V"
+    ],
+    [
+     "sulfur.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the yellow impurity: subject of the deduction"
+    ],
+    [
+     "T",
+     "must have come: modal + have + past participle"
+    ]
+   ],
+   "check": "After a modal, check for the base form 'have'",
+   "rule": "A modal is always followed by a base form. For a guess about the past, use modal + have + past participle (He must have left early).",
+   "why": "after 'must', the base form 'have' is needed, so 'must had come' must be 'must have come'",
+   "trap": {
+    "bad": "must had come",
+    "badNote": "'had' looks like a past marker for a past event",
+    "good": "must have come",
+    "goodNote": "modal + base 'have' + past participle"
+   },
+   "others": {
+    "1": "contaminated: correct -ed adjective; the batch was contaminated",
+    "2": "none of: correct; 'none of' + 'the starting materials'",
+    "3": "contained: correct simple past verb"
+   }
+  }
  },
  {
   "id": "P08-W23",
@@ -26762,7 +34603,72 @@ const masterQuestions = [
   "answer": 1,
   "correction": "them → they",
   "explanation": "The pronoun is the subject of the verb \"did not acknowledge\", so the object form \"them\" must be the subject form \"they\". \"their first\" is correct because a possessive form is needed before the noun \"paper\".",
-  "full": "Although Watson and Crick relied heavily on X-ray images of DNA produced by Rosalind Franklin, they did not fully acknowledge her contribution in their first paper."
+  "full": "Although Watson and Crick relied heavily on X-ray images of DNA produced by Rosalind Franklin, they did not fully acknowledge her contribution in their first paper.",
+  "ex": {
+   "hint": "Pronoun before 'did not acknowledge' = subject → 'they'",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "Watson and Crick",
+     "S"
+    ],
+    [
+     "relied heavily",
+     "V"
+    ],
+    [
+     "on X-ray images of DNA",
+     "O"
+    ],
+    [
+     "produced by Rosalind Franklin,",
+     "X"
+    ],
+    [
+     "they",
+     "T"
+    ],
+    [
+     "did not fully acknowledge",
+     "V"
+    ],
+    [
+     "her contribution",
+     "O"
+    ],
+    [
+     "in their first paper.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "they: subject pronoun of the main clause"
+    ],
+    [
+     "V",
+     "did not fully acknowledge: verb that needs a subject"
+    ]
+   ],
+   "check": "Ask whether the pronoun is a subject or an object",
+   "rule": "Use subject pronouns (I, he, she, we, they) before a verb and object pronouns (me, him, her, us, them) after a verb or preposition (They saw us).",
+   "why": "the pronoun is the subject of 'did not acknowledge', so 'them' must be 'they'",
+   "trap": {
+    "bad": "them",
+    "badNote": "it refers correctly to Watson and Crick, but it is an object form",
+    "good": "they",
+    "goodNote": "the subject form before the verb"
+   },
+   "others": {
+    "0": "relied heavily: correct; 'rely on' with an adverb",
+    "2": "fully acknowledge: correct base verb after 'did not'",
+    "3": "their first: correct possessive before the noun 'paper'"
+   }
+  }
  },
  {
   "id": "P08-W24",
@@ -26820,7 +34726,72 @@ const masterQuestions = [
   "answer": 3,
   "correction": "wears → wear",
   "explanation": "After \"recommend that\", the verb in the noun clause must be in the subjunctive (base form), so \"wears\" should be \"wear\". \"who enters\" is correct because it is an ordinary relative clause describing \"every worker\", not part of the recommendation.",
-  "full": "Safety guidelines for laboratories handling radioactive isotopes recommend that every worker who enters a controlled area wear a dosimeter to track cumulative exposure."
+  "full": "Safety guidelines for laboratories handling radioactive isotopes recommend that every worker who enters a controlled area wear a dosimeter to track cumulative exposure.",
+  "ex": {
+   "hint": "'recommend that' → subjunctive → base verb 'wear'",
+   "parse": [
+    [
+     "Safety guidelines",
+     "S"
+    ],
+    [
+     "for laboratories handling radioactive isotopes",
+     "X"
+    ],
+    [
+     "recommend",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every worker",
+     "S"
+    ],
+    [
+     "who enters a controlled area",
+     "X"
+    ],
+    [
+     "wear",
+     "T"
+    ],
+    [
+     "a dosimeter",
+     "O"
+    ],
+    [
+     "to track cumulative exposure.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every worker: singular, but the subjunctive ignores this"
+    ],
+    [
+     "T",
+     "wear: base form after 'recommend that'"
+    ]
+   ],
+   "check": "Look for recommend, suggest, insist, demand + that",
+   "rule": "After verbs like recommend, suggest, insist, and demand + that, the verb is in the base form for every subject (They insisted that he leave).",
+   "why": "'recommend that' needs the subjunctive, so 'wears' must be 'wear'",
+   "trap": {
+    "bad": "wears",
+    "badNote": "agrees with the singular 'every worker', so it looks correct",
+    "good": "wear",
+    "goodNote": "the base-form subjunctive after 'recommend that'"
+   },
+   "others": {
+    "0": "handling: correct active participle; the laboratories handle the isotopes",
+    "1": "recommend: correct plural verb for 'Safety guidelines'",
+    "2": "who enters: correct; an ordinary relative clause describing 'every worker', not part of the recommendation"
+   }
+  }
  },
  {
   "id": "P08-W25",
@@ -26878,7 +34849,72 @@ const masterQuestions = [
   "answer": 0,
   "correction": "it → its",
   "explanation": "Possessive pronoun form: a possessive determiner is needed before \"atomic number\", so the pronoun \"it\" must be \"its\". \"each of\" correctly introduces \"its atoms\", where \"its\" is already the correct possessive form.",
-  "full": "Every chemical element is defined by its atomic number, which is equal to the number of protons found in the nucleus of each of its atoms."
+  "full": "Every chemical element is defined by its atomic number, which is equal to the number of protons found in the nucleus of each of its atoms.",
+  "ex": {
+   "hint": "Before the noun 'atomic number' → possessive → 'its'",
+   "parse": [
+    [
+     "Every chemical element",
+     "S"
+    ],
+    [
+     "is defined",
+     "V"
+    ],
+    [
+     "by",
+     ""
+    ],
+    [
+     "its",
+     "T"
+    ],
+    [
+     "atomic number,",
+     "O"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "is equal",
+     "V"
+    ],
+    [
+     "to the number of protons",
+     "O"
+    ],
+    [
+     "found in the nucleus of each of its atoms.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Every chemical element: singular antecedent"
+    ],
+    [
+     "T",
+     "its: possessive before the noun 'atomic number'"
+    ]
+   ],
+   "check": "Check what kind of word comes right before a noun",
+   "rule": "Before a noun, use a possessive determiner (its, their, his), not a subject or object pronoun (The dog wagged its tail).",
+   "why": "a possessive is needed before 'atomic number', so 'it' must be 'its'",
+   "trap": {
+    "bad": "it",
+    "badNote": "it refers correctly to the element, but it is not a possessive",
+    "good": "its",
+    "goodNote": "shows the atomic number belongs to the element"
+   },
+   "others": {
+    "1": "is equal: correct singular verb for 'which', followed by 'to'",
+    "2": "found in: correct past participle phrase (= which are found in)",
+    "3": "each of: correct; 'each of' + plural 'its atoms'"
+   }
+  }
  },
  {
   "id": "P09-S01",
@@ -26894,7 +34930,64 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Reduced adjective clause (participial phrase): \"completed\" (past participle, passive meaning) modifies \"The Brooklyn Bridge\" because the bridge was completed; it did not complete anything. \"which completed\" is wrong because it has an active meaning (the bridge completed something), and \"was completed\" would give the sentence two main verbs.",
   "full": "The Brooklyn Bridge, completed in 1883 after more than a decade of construction, was among the first suspension bridges to use cables spun from steel wire.",
-  "qtype": "S07"
+  "qtype": "S07",
+  "ex": {
+   "hint": "Commas around a phrase → main verb is 'was' → bridge was completed → past participle",
+   "parse": [
+    [
+     "The Brooklyn Bridge,",
+     "S"
+    ],
+    [
+     "completed",
+     "T"
+    ],
+    [
+     "in 1883 after more than a decade of construction,",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "among the first suspension bridges",
+     "O"
+    ],
+    [
+     "to use cables spun from steel wire.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Brooklyn Bridge: singular subject"
+    ],
+    [
+     "V",
+     "was: the only main verb"
+    ],
+    [
+     "T",
+     "completed: past participle with passive meaning (the bridge was completed)"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "A relative clause can be shortened by dropping which/that + be. Use the past participle for passive meaning (a bridge completed in 1883) and -ing for active meaning (workers building it).",
+   "why": "'completed' = 'which was completed'; it describes the bridge without adding a second verb",
+   "trap": {
+    "bad": "was completed",
+    "badNote": "looks like a normal passive verb, but the sentence already has the main verb 'was'",
+    "good": "completed",
+    "goodNote": "a reduced clause (= which was completed) that only describes the bridge"
+   },
+   "others": {
+    "0": "which completed = active meaning; the bridge did not complete anything",
+    "2": "was completed = a second main verb next to 'was' with no connector",
+    "3": "it was completed = a full clause stuck inside the sentence with no connector"
+   }
+  }
  },
  {
   "id": "P09-S02",
@@ -26910,7 +35003,60 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Prepositional phrase: the adjective \"renowned\" must be followed by the preposition \"for\" plus a noun phrase, so \"for its ornate stations\" is correct. \"its ornate stations\" leaves \"renowned\" without its preposition, and \"because its ornate stations\" and \"that its ornate stations\" begin clauses that never get a verb.",
-  "full": "The Moscow Metro, which opened in 1935, is renowned for its ornate stations, many of which are decorated with marble columns, mosaics, and chandeliers in the manner of underground palaces."
+  "full": "The Moscow Metro, which opened in 1935, is renowned for its ornate stations, many of which are decorated with marble columns, mosaics, and chandeliers in the manner of underground palaces.",
+  "ex": {
+   "hint": "'renowned' needs a preposition → renowned for + noun phrase",
+   "parse": [
+    [
+     "The Moscow Metro,",
+     "S"
+    ],
+    [
+     "which opened in 1935,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "renowned",
+     "O"
+    ],
+    [
+     "for its ornate stations,",
+     "T"
+    ],
+    [
+     "many of which are decorated with marble columns, mosaics, and chandeliers in the manner of underground palaces.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is renowned: be + adjective"
+    ],
+    [
+     "T",
+     "for its ornate stations: 'renowned' always takes 'for' + noun"
+    ]
+   ],
+   "check": "Check which preposition the adjective needs",
+   "rule": "Some adjectives need a fixed preposition before a noun: renowned for (famous for its food), interested in, capable of.",
+   "why": "'renowned for' + the noun phrase 'its ornate stations' completes the adjective",
+   "trap": {
+    "bad": "its ornate stations",
+    "badNote": "a noun phrase fits after 'is renowned' at first glance, but 'renowned' cannot take a noun without 'for'",
+    "good": "for its ornate stations",
+    "goodNote": "'renowned for' is the fixed pattern: famous for something"
+   },
+   "others": {
+    "0": "its ornate stations = missing the preposition 'for' after 'renowned'",
+    "1": "that its ornate stations = starts a clause that never gets a verb",
+    "3": "because its ornate stations = 'because' needs a full clause with a verb"
+   }
+  }
  },
  {
   "id": "P09-S03",
@@ -26926,7 +35072,76 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "Inversion after \"Not until\": the main clause must be inverted (auxiliary before subject), and because the clause is passive (\"considered\"), the correct form is \"were passenger elevators\". \"passenger elevators were\" is not inverted, and \"did passenger elevators\" cannot be followed by the past participle \"considered\".",
   "full": "Not until Elisha Otis publicly demonstrated his safety brake in the 1850s were passenger elevators considered safe enough for widespread use in tall commercial buildings.",
-  "qtype": "S11"
+  "qtype": "S11",
+  "ex": {
+   "hint": "'Not until' clause first → main clause inverted → were + subject + considered",
+   "parse": [
+    [
+     "Not until",
+     ""
+    ],
+    [
+     "Elisha Otis",
+     "S"
+    ],
+    [
+     "publicly demonstrated",
+     "V"
+    ],
+    [
+     "his safety brake",
+     "O"
+    ],
+    [
+     "in the 1850s",
+     "X"
+    ],
+    [
+     "were passenger elevators",
+     "T"
+    ],
+    [
+     "considered",
+     "V"
+    ],
+    [
+     "safe enough",
+     "O"
+    ],
+    [
+     "for widespread use in tall commercial buildings.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Elisha Otis: subject of the 'Not until' clause"
+    ],
+    [
+     "T",
+     "were passenger elevators: auxiliary 'were' before the subject (inversion)"
+    ],
+    [
+     "V",
+     "considered: past participle, so the auxiliary must be 'be' (passive)"
+    ]
+   ],
+   "check": "Look for a negative word at the start of the sentence",
+   "rule": "When a sentence starts with a negative or limiting expression (Not until, Never, Only then), the main clause uses question word order: auxiliary + subject (Not until noon did he eat; Never have I seen it).",
+   "why": "inversion after 'Not until', and the passive 'considered' needs 'were' as the auxiliary",
+   "trap": {
+    "bad": "did passenger elevators",
+    "badNote": "it is inverted, so it looks right, but 'did' must be followed by a base verb, not 'considered'",
+    "good": "were passenger elevators",
+    "goodNote": "inverted passive: were + subject + considered"
+   },
+   "others": {
+    "1": "passenger elevators were = normal word order; 'Not until' requires inversion",
+    "2": "passenger elevators being = no finite verb, so the main clause has no verb",
+    "3": "did passenger elevators = 'did' cannot go with the past participle 'considered'"
+   }
+  }
  },
  {
   "id": "P09-S04",
@@ -26942,7 +35157,72 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "Conditional inversion without \"if\" (third conditional): \"Had + subject + not + past participle\" replaces \"If Haussmann had not carried out\". \"If\" is wrong because without \"had\" the clause becomes \"If Haussmann not carried out\", which is ungrammatical; \"Were\" and \"Should\" do not fit with the past participle \"carried out\".",
   "full": "Had Baron Haussmann not carried out his sweeping renovation of Paris in the mid-1800s, many of the wide, tree-lined boulevards admired by visitors today would not exist.",
-  "qtype": "S12"
+  "qtype": "S12",
+  "ex": {
+   "hint": "'not' + past participle + 'would not exist' → third conditional → Had + subject",
+   "parse": [
+    [
+     "Had",
+     "T"
+    ],
+    [
+     "Baron Haussmann",
+     "S"
+    ],
+    [
+     "not carried out",
+     "V"
+    ],
+    [
+     "his sweeping renovation of Paris",
+     "O"
+    ],
+    [
+     "in the mid-1800s,",
+     "X"
+    ],
+    [
+     "many of the wide, tree-lined boulevards",
+     "S"
+    ],
+    [
+     "admired by visitors today",
+     "X"
+    ],
+    [
+     "would not exist.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had: replaces 'If ... had' in an inverted conditional"
+    ],
+    [
+     "V",
+     "not carried out: past participle, which needs 'had'"
+    ],
+    [
+     "V",
+     "would not exist: result clause of an unreal condition"
+    ]
+   ],
+   "check": "Look at the verb form after the subject",
+   "rule": "In formal English 'if' can be dropped and the auxiliary moved before the subject: Had he known = If he had known; Were I you = If I were you; Should it rain = If it should rain.",
+   "why": "'Had + subject + not + past participle' = 'If Haussmann had not carried out'",
+   "trap": {
+    "bad": "If",
+    "badNote": "it is the usual conditional word, but 'If Haussmann not carried out' has no auxiliary 'had'",
+    "good": "Had",
+    "goodNote": "inverted third conditional: Had + subject + past participle"
+   },
+   "others": {
+    "1": "If = leaves 'not carried out' without 'had'; it would need 'If Haussmann had not'",
+    "2": "Were = goes with an adjective, noun or -ing/to-verb, not with 'carried out'",
+    "3": "Should = must be followed by a base verb (Should he carry out), not a past participle"
+   }
+  }
  },
  {
   "id": "P09-S05",
@@ -26958,7 +35238,76 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "Noun clause as subject: \"What makes the Gothic cathedral so remarkable\" is the subject of \"is\", and \"what\" is also the subject of \"makes\". \"That\" cannot serve as the subject of \"makes\" in this noun clause, and \"It\" creates two main verbs (\"makes\" and \"is\") with no connector.",
   "full": "What makes the Gothic cathedral so remarkable is its use of flying buttresses, which allowed builders to raise thin walls filled with enormous windows of stained glass.",
-  "qtype": "S09"
+  "qtype": "S09",
+  "ex": {
+   "hint": "Blank + 'makes' + ... + 'is' → noun clause subject → 'What' = the thing that",
+   "parse": [
+    [
+     "What",
+     "T"
+    ],
+    [
+     "makes",
+     "V"
+    ],
+    [
+     "the Gothic cathedral so remarkable",
+     "O"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "its use of flying buttresses,",
+     "O"
+    ],
+    [
+     "which",
+     "S"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "builders",
+     "O"
+    ],
+    [
+     "to raise thin walls filled with enormous windows of stained glass.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "What: subject of 'makes' and starts the noun clause"
+    ],
+    [
+     "V",
+     "is: main verb; its subject is the whole clause 'What makes ... remarkable'"
+    ],
+    [
+     "O",
+     "its use of flying buttresses: what the subject is equal to"
+    ]
+   ],
+   "check": "Count the verbs: two verbs need a connector",
+   "rule": "A noun clause can be the subject of a sentence. 'What' means 'the thing that' and can be the subject inside its own clause (What happened is a mystery; What she said was true).",
+   "why": "'What' fills the subject slot of 'makes' and turns the clause into the subject of 'is'",
+   "trap": {
+    "bad": "That",
+    "badNote": "'That' also starts noun clauses, but it cannot be the subject of 'makes'; the clause would have no subject",
+    "good": "What",
+    "goodNote": "= the thing that; it is both the subject of 'makes' and the start of the subject clause"
+   },
+   "others": {
+    "0": "That = cannot act as the subject of 'makes', so the clause lacks a subject",
+    "1": "It = gives 'makes' and 'is' two verbs with no connector",
+    "2": "Which = needs a noun before it or a choice; it does not mean 'the thing that' here"
+   }
+  }
  },
  {
   "id": "P09-S06",
@@ -26974,7 +35323,80 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "Third conditional: an if-clause with the past perfect (\"had preserved\") describing an unreal past situation requires \"would have\" + past participle in the result clause, so \"would have grown\" is correct. \"had grown\" repeats the past perfect without a modal, and \"will have grown\" and \"has grown\" do not express an unreal past result.",
-  "full": "If Los Angeles had preserved its extensive network of electric interurban railways after World War II, the region would have grown far less dependent on freeways in the decades that followed."
+  "full": "If Los Angeles had preserved its extensive network of electric interurban railways after World War II, the region would have grown far less dependent on freeways in the decades that followed.",
+  "ex": {
+   "hint": "'If ... had preserved' → unreal past → would have + past participle",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "Los Angeles",
+     "S"
+    ],
+    [
+     "had preserved",
+     "V"
+    ],
+    [
+     "its extensive network of electric interurban railways",
+     "O"
+    ],
+    [
+     "after World War II,",
+     "X"
+    ],
+    [
+     "the region",
+     "S"
+    ],
+    [
+     "would have grown",
+     "T"
+    ],
+    [
+     "far less dependent",
+     "O"
+    ],
+    [
+     "on freeways",
+     "X"
+    ],
+    [
+     "in the decades that followed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had preserved: past perfect in the if-clause"
+    ],
+    [
+     "S",
+     "the region: subject of the result clause"
+    ],
+    [
+     "T",
+     "would have grown: the result of an unreal past condition"
+    ]
+   ],
+   "check": "Check the verb tense in the if-clause",
+   "rule": "Third conditional: If + past perfect, would have + past participle, for things that did not happen (If I had studied, I would have passed).",
+   "why": "the if-clause uses 'had preserved', so the result must be 'would have grown'",
+   "trap": {
+    "bad": "had grown",
+    "badNote": "it matches the past perfect in the if-clause, but the result clause needs the modal 'would'",
+    "good": "would have grown",
+    "goodNote": "would have + past participle = an imagined past result"
+   },
+   "others": {
+    "1": "will have grown = future perfect; it does not show an unreal past result",
+    "2": "has grown = present perfect; it states a real fact, not an unreal result",
+    "3": "had grown = repeats the if-clause tense with no modal"
+   }
+  }
  },
  {
   "id": "P09-S07",
@@ -26990,7 +35412,64 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Absolute phrase: \"with\" + noun phrase + present participle (\"with the top of its tallest mast rising\") adds a descriptive detail to the main clause. \"with ... rises\" wrongly uses a finite verb after \"with\", and \"and the top of its tallest mast rising\" joins a second clause that has no finite verb.",
-  "full": "The Millau Viaduct carries a highway nearly two and a half kilometers across the Tarn valley in southern France, with the top of its tallest mast rising more than 340 meters above the valley floor."
+  "full": "The Millau Viaduct carries a highway nearly two and a half kilometers across the Tarn valley in southern France, with the top of its tallest mast rising more than 340 meters above the valley floor.",
+  "ex": {
+   "hint": "Main clause is complete → comma + 'with' + noun + -ing → absolute phrase",
+   "parse": [
+    [
+     "The Millau Viaduct",
+     "S"
+    ],
+    [
+     "carries",
+     "V"
+    ],
+    [
+     "a highway",
+     "O"
+    ],
+    [
+     "nearly two and a half kilometers across the Tarn valley in southern France,",
+     "X"
+    ],
+    [
+     "with the top of its tallest mast rising",
+     "T"
+    ],
+    [
+     "more than 340 meters above the valley floor.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Millau Viaduct: subject"
+    ],
+    [
+     "V",
+     "carries: the only main verb"
+    ],
+    [
+     "T",
+     "with the top of its tallest mast rising: 'with' + noun + -ing adds a detail"
+    ]
+   ],
+   "check": "Check whether the main clause is already complete",
+   "rule": "An absolute phrase adds a detail to a full clause: (with) + noun + participle, no finite verb (She stood there, with her hands shaking).",
+   "why": "'with' + noun phrase + 'rising' adds a descriptive detail without a second verb",
+   "trap": {
+    "bad": "with the top of its tallest mast rises",
+    "badNote": "it reads like a clause, but 'with' is a preposition and cannot be followed by a finite verb like 'rises'",
+    "good": "with the top of its tallest mast rising",
+    "goodNote": "preposition + noun + -ing participle = correct absolute phrase"
+   },
+   "others": {
+    "0": "with the top of its tallest mast rises = a finite verb 'rises' after the preposition 'with'",
+    "1": "the top of its tallest mast to rise = an infinitive here suggests purpose or future, not a description",
+    "3": "and the top of its tallest mast rising = 'and' joins a second clause, which needs a finite verb"
+   }
+  }
  },
  {
   "id": "P09-S08",
@@ -27006,7 +35485,84 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "Subjunctive after \"demand that\": the verb in the \"that\" clause takes the base form without -s, \"include\". \"includes\" is wrong in standard American English for this structure, and \"including\" and \"to include\" are not finite verbs.",
   "full": "Modern accessibility standards demand that every new subway station include elevators, tactile paving, and audible announcements so that riders with limited mobility or vision can travel independently.",
-  "qtype": "S20"
+  "qtype": "S20",
+  "ex": {
+   "hint": "'demand that' → subjunctive → base form, no -s",
+   "parse": [
+    [
+     "Modern accessibility standards",
+     "S"
+    ],
+    [
+     "demand",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every new subway station",
+     "S"
+    ],
+    [
+     "include",
+     "T"
+    ],
+    [
+     "elevators, tactile paving, and audible announcements",
+     "O"
+    ],
+    [
+     "so that",
+     ""
+    ],
+    [
+     "riders",
+     "S"
+    ],
+    [
+     "with limited mobility or vision",
+     "X"
+    ],
+    [
+     "can travel",
+     "V"
+    ],
+    [
+     "independently.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "demand: a verb of demand that triggers the subjunctive"
+    ],
+    [
+     "S",
+     "every new subway station: singular, but the verb still stays base form"
+    ],
+    [
+     "T",
+     "include: base form (subjunctive)"
+    ]
+   ],
+   "check": "Look for demand / insist / require + that",
+   "rule": "After verbs and adjectives of demand or necessity (demand, insist, require, essential) + that, use the base form for every subject (They insist that he be on time; It is vital that she sign it).",
+   "why": "after 'demand that', the verb is the base form 'include', even with a singular subject",
+   "trap": {
+    "bad": "includes",
+    "badNote": "matches the singular subject 'station', but the subjunctive after 'demand that' drops the -s",
+    "good": "include",
+    "goodNote": "base form required by 'demand that'"
+   },
+   "others": {
+    "0": "includes = normal present -s form; 'demand that' needs the base form",
+    "1": "including = not a finite verb; the 'that' clause needs one",
+    "2": "to include = an infinitive is not a finite verb for the 'that' clause"
+   }
+  }
  },
  {
   "id": "P09-S09",
@@ -27022,7 +35578,68 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "Passive with the present perfect: the time marker \"Since the 1990s\" calls for the present perfect, and the highways were demolished (passive), so the answer is \"have been demolished\". \"were demolished\" (simple past) does not fit with \"since\", and \"have demolished\" is active and would need an object.",
   "full": "Since the 1990s, several of the elevated highways that once divided American downtowns have been demolished, replaced by parks, boulevards, and new housing.",
-  "qtype": "S18"
+  "qtype": "S18",
+  "ex": {
+   "hint": "'Since the 1990s' → present perfect → highways were demolished → passive",
+   "parse": [
+    [
+     "Since the 1990s,",
+     ""
+    ],
+    [
+     "several of the elevated highways",
+     "S"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "once divided",
+     "V"
+    ],
+    [
+     "American downtowns",
+     "O"
+    ],
+    [
+     "have been demolished,",
+     "T"
+    ],
+    [
+     "replaced by parks, boulevards, and new housing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "several of the elevated highways: plural subject"
+    ],
+    [
+     "V",
+     "once divided: verb of the 'that' clause, not the main verb"
+    ],
+    [
+     "T",
+     "have been demolished: present perfect passive"
+    ]
+   ],
+   "check": "Look for a time marker like 'since'",
+   "rule": "'Since' + a past point calls for the present perfect. If the subject receives the action, use have/has been + past participle (Many bridges have been rebuilt since 2000).",
+   "why": "'since' needs the present perfect, and highways are demolished by someone, so it is passive",
+   "trap": {
+    "bad": "were demolished",
+    "badNote": "it is passive, but simple past does not fit with 'Since the 1990s'",
+    "good": "have been demolished",
+    "goodNote": "present perfect (have) + passive (been demolished)"
+   },
+   "others": {
+    "0": "have demolished = active; highways did not demolish anything, and it has no object",
+    "1": "were demolished = simple past, which does not match 'since'",
+    "3": "had been demolished = past perfect needs a later past point, not 'since the 1990s' up to now"
+   }
+  }
  },
  {
   "id": "P09-S10",
@@ -27038,7 +35655,64 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Appositive: the noun phrase \"one of the most photographed landmarks\", set off by commas, describes \"The Golden Gate Bridge\". \"is one of...\" adds a second verb with no connector, \"it is among...\" adds an unnecessary subject, and \"which one of...\" is a clause with no verb.",
   "full": "The Golden Gate Bridge, one of the most photographed landmarks in the United States, is painted a distinctive reddish-orange color that keeps it visible to ships in the frequent San Francisco fog.",
-  "qtype": "S08"
+  "qtype": "S08",
+  "ex": {
+   "hint": "Subject + comma ... comma + 'is painted' → blank is an appositive noun phrase",
+   "parse": [
+    [
+     "The Golden Gate Bridge,",
+     "S"
+    ],
+    [
+     "one of the most photographed landmarks",
+     "T"
+    ],
+    [
+     "in the United States,",
+     "X"
+    ],
+    [
+     "is painted",
+     "V"
+    ],
+    [
+     "a distinctive reddish-orange color",
+     "O"
+    ],
+    [
+     "that keeps it visible to ships in the frequent San Francisco fog.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Golden Gate Bridge: subject"
+    ],
+    [
+     "V",
+     "is painted: the main verb"
+    ],
+    [
+     "T",
+     "one of the most photographed landmarks: a noun phrase renaming the bridge"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "An appositive is a noun phrase set off by commas that renames the noun before it; it has no verb (My uncle, a doctor, lives in Bandung).",
+   "why": "the main verb is 'is painted', so the blank must be a verbless noun phrase that renames the bridge",
+   "trap": {
+    "bad": "is one of the most photographed landmarks",
+    "badNote": "it is a complete statement, but it adds a second main verb with no connector",
+    "good": "one of the most photographed landmarks",
+    "goodNote": "appositive: a noun phrase that renames 'The Golden Gate Bridge'"
+   },
+   "others": {
+    "0": "it is among the most photographed landmarks = a full clause with an extra subject 'it' and no connector",
+    "2": "is one of the most photographed landmarks = a second main verb next to 'is painted'",
+    "3": "which one of the most photographed landmarks = a 'which' clause with no verb"
+   }
+  }
  },
  {
   "id": "P09-S11",
@@ -27054,7 +35728,76 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "The pattern \"such + (adjective) + noun + that\": because \"punctuality\" is an uncountable noun, the correct form is \"such great punctuality\". \"so great punctuality\" is wrong because \"so\" is followed by an adjective or adverb alone, not by a noun, and \"such great a punctuality\" has the article in the wrong place.",
   "full": "Japan's high-speed Shinkansen trains operate with such great punctuality that their average delay per train is typically less than a minute.",
-  "qtype": "S19"
+  "qtype": "S19",
+  "ex": {
+   "hint": "Blank + 'that' result clause, noun 'punctuality' → such + adj + noun",
+   "parse": [
+    [
+     "Japan's high-speed Shinkansen trains",
+     "S"
+    ],
+    [
+     "operate",
+     "V"
+    ],
+    [
+     "with",
+     ""
+    ],
+    [
+     "such great punctuality",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "their average delay",
+     "S"
+    ],
+    [
+     "per train",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "typically less than a minute.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "such great punctuality: 'such' + adjective + noun"
+    ],
+    [
+     "O",
+     "punctuality: an uncountable noun, so no 'a'"
+    ],
+    [
+     "S",
+     "their average delay: subject of the 'that' clause"
+    ]
+   ],
+   "check": "Check whether a noun follows the blank",
+   "rule": "Use so + adjective/adverb + that (so fast that) and such + (a) + adjective + noun + that (such a fast train that; such great skill that). Uncountable nouns take no 'a'.",
+   "why": "'punctuality' is a noun, so the pattern is 'such great punctuality that'",
+   "trap": {
+    "bad": "so great punctuality",
+    "badNote": "'so great' sounds right, but 'so' cannot be followed by a noun",
+    "good": "such great punctuality",
+    "goodNote": "such + adjective + uncountable noun + that"
+   },
+   "others": {
+    "0": "so great punctuality = 'so' cannot be followed by a noun",
+    "1": "such great a punctuality = wrong article place, and an uncountable noun takes no 'a'",
+    "2": "so punctuality great = wrong word order; the adjective must come before the noun"
+   }
+  }
  },
  {
   "id": "P09-S12",
@@ -27070,7 +35813,72 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Cleft sentence \"It was ... that ...\": \"It was the introduction of steel-frame construction ... that made ... possible\" emphasizes the cause. \"Because of\" and \"Owing to\" are prepositions, which leave the sentence without a main verb, and \"It being\" does not form a main clause either.",
   "full": "It was the introduction of steel-frame construction in the late nineteenth century that made the first skyscrapers of Chicago possible.",
-  "qtype": "S21"
+  "qtype": "S21",
+  "ex": {
+   "hint": "Blank + noun + 'that made' → cleft sentence → It was ... that",
+   "parse": [
+    [
+     "It was",
+     "T"
+    ],
+    [
+     "the introduction",
+     "O"
+    ],
+    [
+     "of steel-frame construction",
+     "X"
+    ],
+    [
+     "in the late nineteenth century",
+     "X"
+    ],
+    [
+     "that",
+     "S"
+    ],
+    [
+     "made",
+     "V"
+    ],
+    [
+     "the first skyscrapers of Chicago",
+     "O"
+    ],
+    [
+     "possible.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It was: opens the cleft and gives the sentence its main verb"
+    ],
+    [
+     "S",
+     "that: subject of 'made' in the cleft"
+    ],
+    [
+     "V",
+     "made: verb of the 'that' part"
+    ]
+   ],
+   "check": "Look for '... that' later in the sentence",
+   "rule": "A cleft sentence stresses one part: It is/was + focus + that/who + rest (It was Ana who called; It was the rain that stopped us).",
+   "why": "'It was ... that made ... possible' emphasizes the cause and supplies a main clause",
+   "trap": {
+    "bad": "Because of",
+    "badNote": "it shows cause, but it is a preposition; with it the sentence has no main verb",
+    "good": "It was",
+    "goodNote": "starts the cleft 'It was X that ...', giving the sentence a main verb"
+   },
+   "others": {
+    "0": "Because of = a preposition; the sentence would have no main clause",
+    "2": "It being = '-ing' is not a finite verb, so there is still no main clause",
+    "3": "Owing to = a preposition like 'because of'; no main verb"
+   }
+  }
  },
  {
   "id": "P09-S13",
@@ -27086,7 +35894,80 @@ const masterQuestions = [
   ],
   "answer": 1,
   "explanation": "Quantifiers: \"most\" directly before a plural noun with no article (\"Most residents\") means the majority of them. \"Most of residents\" is wrong because \"most of\" requires a determiner such as \"the\" (\"most of the residents\"), and \"Almost\" is an adverb that cannot modify a noun; \"The most residents\" is a superlative that makes no sense here.",
-  "full": "Most residents in Hong Kong live in high-rise apartment towers, many of them more than forty stories tall, because flat land is extremely scarce on the territory's hilly islands."
+  "full": "Most residents in Hong Kong live in high-rise apartment towers, many of them more than forty stories tall, because flat land is extremely scarce on the territory's hilly islands.",
+  "ex": {
+   "hint": "Plural noun with no article → 'Most + noun' (or 'most of the')",
+   "parse": [
+    [
+     "Most residents",
+     "T"
+    ],
+    [
+     "in Hong Kong",
+     "X"
+    ],
+    [
+     "live",
+     "V"
+    ],
+    [
+     "in high-rise apartment towers,",
+     "O"
+    ],
+    [
+     "many of them more than forty stories tall,",
+     "X"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "flat land",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "extremely scarce",
+     "O"
+    ],
+    [
+     "on the territory's hilly islands.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Most residents: 'most' + plural noun = the majority"
+    ],
+    [
+     "V",
+     "live: plural verb matching 'residents'"
+    ],
+    [
+     "S",
+     "flat land: subject of the 'because' clause"
+    ]
+   ],
+   "check": "Check what must follow 'most' or 'most of'",
+   "rule": "Use most + noun (most people) or most of + the/my/these + noun (most of the people). 'Almost' is an adverb and needs 'all' (almost all people).",
+   "why": "'Most residents' = the majority of residents; no article needed",
+   "trap": {
+    "bad": "Most of residents",
+    "badNote": "'most of' is common, but it needs a determiner: 'most of the residents'",
+    "good": "Most residents",
+    "goodNote": "most + plural noun = the majority of them"
+   },
+   "others": {
+    "0": "The most residents = a superlative meaning 'the largest number', which makes no sense here",
+    "2": "Most of residents = 'most of' must be followed by 'the' or another determiner",
+    "3": "Almost residents = 'almost' is an adverb and cannot modify a noun alone"
+   }
+  }
  },
  {
   "id": "P09-S14",
@@ -27102,7 +35983,76 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "Correlative conjunction: \"but also\" must be paired with \"not only\". \"both\" pairs with \"and\" and \"either\" with \"or\", while \"as well as\" cannot be followed by \"but also\".",
   "full": "The Erie Canal, completed in 1825, not only lowered the cost of shipping goods from the Great Lakes to New York City but also helped make that city the leading port in the nation.",
-  "qtype": "S22"
+  "qtype": "S22",
+  "ex": {
+   "hint": "'but also' later in the sentence → pair it with 'not only'",
+   "parse": [
+    [
+     "The Erie Canal,",
+     "S"
+    ],
+    [
+     "completed in 1825,",
+     "X"
+    ],
+    [
+     "not only",
+     "T"
+    ],
+    [
+     "lowered",
+     "V"
+    ],
+    [
+     "the cost of shipping goods",
+     "O"
+    ],
+    [
+     "from the Great Lakes to New York City",
+     "X"
+    ],
+    [
+     "but also",
+     ""
+    ],
+    [
+     "helped make",
+     "V"
+    ],
+    [
+     "that city the leading port in the nation.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Erie Canal: subject of both verbs"
+    ],
+    [
+     "T",
+     "not only: the partner of 'but also'"
+    ],
+    [
+     "V",
+     "lowered / helped make: the two parallel verbs"
+    ]
+   ],
+   "check": "Look ahead for the second half of a pair",
+   "rule": "Paired conjunctions must match: not only ... but also, both ... and, either ... or, neither ... nor (She not only sings but also dances).",
+   "why": "the sentence has 'but also', which only pairs with 'not only'",
+   "trap": {
+    "bad": "both",
+    "badNote": "it joins two things, but 'both' needs 'and', not 'but also'",
+    "good": "not only",
+    "goodNote": "the correct partner of 'but also'"
+   },
+   "others": {
+    "0": "both = pairs with 'and', not 'but also'",
+    "1": "either = pairs with 'or'",
+    "3": "as well as = cannot be followed by 'but also'"
+   }
+  }
  },
  {
   "id": "P09-S15",
@@ -27118,7 +36068,72 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "An introductory participial phrase must be followed by its logical subject: what was \"designed to withstand powerful earthquakes\" is the buildings, so \"many towers in Tokyo now rest\" is correct. \"engineers have placed...\" is wrong because the engineers were not designed to withstand earthquakes (a dangling modifier), and the same problem affects \"it is common...\" and \"the placement...\".",
   "full": "Designed to withstand powerful earthquakes, many towers in Tokyo now rest on base-isolation systems that absorb much of the energy of ground motion before it reaches the upper floors.",
-  "qtype": "S25"
+  "qtype": "S25",
+  "ex": {
+   "hint": "Opening participle phrase → its subject must follow the comma → the towers were designed",
+   "parse": [
+    [
+     "Designed to withstand powerful earthquakes,",
+     "X"
+    ],
+    [
+     "many towers in Tokyo now rest",
+     "T"
+    ],
+    [
+     "on base-isolation systems",
+     "X"
+    ],
+    [
+     "that absorb much of the energy of ground motion",
+     "X"
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "reaches",
+     "V"
+    ],
+    [
+     "the upper floors.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "many towers in Tokyo now rest: 'towers' is the subject and 'rest' the main verb"
+    ],
+    [
+     "S",
+     "many towers: the thing that was designed"
+    ],
+    [
+     "V",
+     "rest: fits 'on base-isolation systems' after the blank"
+    ]
+   ],
+   "check": "Ask who or what does the opening participle",
+   "rule": "An introductory participial phrase describes the subject right after the comma. If that subject cannot do or receive the action, the modifier dangles (Built in 1900, the house needs repairs).",
+   "why": "the towers were designed to withstand earthquakes, so 'towers' must be the subject after the comma",
+   "trap": {
+    "bad": "engineers have placed many Tokyo towers",
+    "badNote": "it is a complete clause, but it makes the engineers the ones 'designed to withstand earthquakes'",
+    "good": "many towers in Tokyo now rest",
+    "goodNote": "puts the towers, the thing designed, right after the comma"
+   },
+   "others": {
+    "0": "engineers have placed many Tokyo towers = dangling modifier; engineers were not designed to withstand earthquakes",
+    "1": "the placement of many Tokyo towers is = 'the placement' was not designed; dangling modifier",
+    "2": "it is common for many Tokyo towers to rest = 'it' becomes the subject; dangling modifier"
+   }
+  }
  },
  {
   "id": "P09-W01",
@@ -27176,7 +36191,72 @@ const masterQuestions = [
   "correction": "were → was",
   "explanation": "Subject-verb agreement: the main subject is \"The network\" (singular), not \"railways\" or \"avenues\" in the intervening phrase, so \"were\" must be changed to \"was\".",
   "full": "The network of elevated railways that once ran above the avenues of Manhattan was gradually dismantled after new subway lines opened beneath the streets.",
-  "qtype": "W01"
+  "qtype": "W01",
+  "ex": {
+   "hint": "Head noun is 'The network' → singular → was",
+   "parse": [
+    [
+     "The network",
+     "S"
+    ],
+    [
+     "of elevated railways",
+     "X"
+    ],
+    [
+     "that once ran above the avenues of Manhattan",
+     "X"
+    ],
+    [
+     "was gradually dismantled",
+     "T"
+    ],
+    [
+     "after",
+     ""
+    ],
+    [
+     "new subway lines",
+     "S"
+    ],
+    [
+     "opened",
+     "V"
+    ],
+    [
+     "beneath the streets.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The network: singular head noun"
+    ],
+    [
+     "T",
+     "was gradually dismantled: singular passive verb"
+    ],
+    [
+     "V",
+     "opened: verb of the 'after' clause"
+    ]
+   ],
+   "check": "Cross out the phrases between subject and verb",
+   "rule": "The verb agrees with the head noun, not with nouns in phrases after it (The box of apples is heavy; The list of names was long).",
+   "why": "'were' agrees with 'railways', but the subject is 'The network', so it must be 'was'",
+   "trap": {
+    "bad": "were",
+    "badNote": "it sits right after the plural nouns 'railways' and 'Manhattan', so plural sounds natural",
+    "good": "was",
+    "goodNote": "singular to match 'The network'"
+   },
+   "others": {
+    "0": "ran: correct past verb in the 'that' clause; its subject is 'railways'",
+    "2": "gradually: correct adverb modifying 'dismantled'",
+    "3": "beneath: correct preposition meaning 'under'"
+   }
+  }
  },
  {
   "id": "P09-W02",
@@ -27234,7 +36314,80 @@ const masterQuestions = [
   "correction": "it was → they were",
   "explanation": "Pronoun-antecedent agreement: what was completed is \"the structures\" (plural), so \"it was\" must become \"they were\".",
   "full": "Roman engineers designed their aqueducts with such a gentle and steady slope that several of the structures still carried water to Rome centuries after they were completed.",
-  "qtype": "W03"
+  "qtype": "W03",
+  "ex": {
+   "hint": "What was completed? → 'the structures' → plural → they were",
+   "parse": [
+    [
+     "Roman engineers",
+     "S"
+    ],
+    [
+     "designed",
+     "V"
+    ],
+    [
+     "their aqueducts",
+     "O"
+    ],
+    [
+     "with such a gentle and steady slope",
+     "X"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "several of the structures",
+     "S"
+    ],
+    [
+     "still carried",
+     "V"
+    ],
+    [
+     "water",
+     "O"
+    ],
+    [
+     "to Rome",
+     "X"
+    ],
+    [
+     "centuries after",
+     ""
+    ],
+    [
+     "they were completed.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "several of the structures: plural, the antecedent"
+    ],
+    [
+     "T",
+     "they were: plural pronoun and verb to match 'the structures'"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun must agree in number with its antecedent: plural nouns take they/them/their (The bridges were old, so they were repaired).",
+   "why": "'it was' refers to 'the structures', which is plural, so it must be 'they were'",
+   "trap": {
+    "bad": "it was",
+    "badNote": "'slope' or 'water' is singular nearby, so 'it' seems to fit",
+    "good": "they were",
+    "goodNote": "plural, matching 'the structures' that were completed"
+   },
+   "others": {
+    "0": "designed: correct past verb for 'Roman engineers'",
+    "1": "such a: correct 'such a + adjective + noun + that' pattern",
+    "2": "several of: correct; 'several of' + 'the' + plural noun"
+   }
+  }
  },
  {
   "id": "P09-W03",
@@ -27292,7 +36445,84 @@ const masterQuestions = [
   "correction": "dramatic → dramatically",
   "explanation": "Word form: the word modifies the verb \"reduce\", so the adverb \"dramatically\" is needed, not the adjective \"dramatic\".",
   "full": "Studies show that modern roundabouts reduce serious collisions dramatically, largely because their curved design prevents the high-speed, right-angle crashes common at signalized intersections.",
-  "qtype": "W06"
+  "qtype": "W06",
+  "ex": {
+   "hint": "Word describes how they 'reduce' → modifies a verb → adverb",
+   "parse": [
+    [
+     "Studies",
+     "S"
+    ],
+    [
+     "show",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "modern roundabouts",
+     "S"
+    ],
+    [
+     "reduce",
+     "V"
+    ],
+    [
+     "serious collisions",
+     "O"
+    ],
+    [
+     "dramatically,",
+     "T"
+    ],
+    [
+     "largely because",
+     ""
+    ],
+    [
+     "their curved design",
+     "S"
+    ],
+    [
+     "prevents",
+     "V"
+    ],
+    [
+     "the high-speed, right-angle crashes",
+     "O"
+    ],
+    [
+     "common at signalized intersections.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "reduce: the verb being described"
+    ],
+    [
+     "T",
+     "dramatically: adverb telling how they reduce"
+    ]
+   ],
+   "check": "Ask what word the underlined part describes",
+   "rule": "Adjectives describe nouns (a dramatic change); adverbs describe verbs, adjectives or other adverbs (it changed dramatically).",
+   "why": "'dramatic' describes the verb 'reduce', so it must be the adverb 'dramatically'",
+   "trap": {
+    "bad": "dramatic",
+    "badNote": "it comes right after the noun 'collisions', so it looks like it describes them",
+    "good": "dramatically",
+    "goodNote": "adverb that tells how the roundabouts reduce collisions"
+   },
+   "others": {
+    "0": "roundabouts: correct plural noun, subject of 'reduce'",
+    "2": "their: correct plural possessive referring to 'roundabouts'",
+    "3": "common: correct adjective after the noun (= crashes that are common)"
+   }
+  }
  },
  {
   "id": "P09-W04",
@@ -27350,7 +36580,64 @@ const masterQuestions = [
   "correction": "several city → several cities",
   "explanation": "The quantifier \"several\" must be followed by a plural noun, so \"several city\" must become \"several cities\".",
   "full": "Bicycle-sharing programs, which first appeared in European cities, have since spread to hundreds of urban areas, including several cities in South America and Asia.",
-  "qtype": "W08"
+  "qtype": "W08",
+  "ex": {
+   "hint": "'several' → needs a plural noun → several cities",
+   "parse": [
+    [
+     "Bicycle-sharing programs,",
+     "S"
+    ],
+    [
+     "which first appeared in European cities,",
+     "X"
+    ],
+    [
+     "have since spread",
+     "V"
+    ],
+    [
+     "to hundreds of urban areas,",
+     "O"
+    ],
+    [
+     "including",
+     ""
+    ],
+    [
+     "several cities",
+     "T"
+    ],
+    [
+     "in South America and Asia.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Bicycle-sharing programs: plural subject"
+    ],
+    [
+     "T",
+     "several cities: 'several' + plural noun"
+    ]
+   ],
+   "check": "Check the noun after a quantifier",
+   "rule": "Quantifiers like several, many, few and both go with plural countable nouns (several books, many cities).",
+   "why": "'several' cannot go with the singular 'city'; it must be 'several cities'",
+   "trap": {
+    "bad": "several city",
+    "badNote": "'city' looks like a normal noun, but 'several' means more than two",
+    "good": "several cities",
+    "goodNote": "plural noun after 'several'"
+   },
+   "others": {
+    "0": "first appeared: correct past verb in the 'which' clause",
+    "1": "have since: correct present perfect with 'since' (from then until now)",
+    "2": "hundreds of: correct; plural 'hundreds of' with no number before it"
+   }
+  }
  },
  {
   "id": "P09-W05",
@@ -27408,7 +36695,76 @@ const masterQuestions = [
   "answer": 1,
   "correction": "than → as",
   "explanation": "Comparison structure: an equality comparison must be completed as \"as ... as\", so \"as convenient than\" must become \"as convenient as\". \"than\" belongs only after a comparative form such as \"more convenient\"; the other underlined parts are correct.",
-  "full": "For many travelers, the high-speed train linking Madrid and Barcelona has become as convenient as flying, because its stations are located in the city centers rather than on the distant outskirts of each city."
+  "full": "For many travelers, the high-speed train linking Madrid and Barcelona has become as convenient as flying, because its stations are located in the city centers rather than on the distant outskirts of each city.",
+  "ex": {
+   "hint": "'as convenient' → equality comparison → as ... as",
+   "parse": [
+    [
+     "For many travelers,",
+     "X"
+    ],
+    [
+     "the high-speed train",
+     "S"
+    ],
+    [
+     "linking Madrid and Barcelona",
+     "X"
+    ],
+    [
+     "has become",
+     "V"
+    ],
+    [
+     "as convenient",
+     "O"
+    ],
+    [
+     "as flying,",
+     "T"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "its stations",
+     "S"
+    ],
+    [
+     "are located",
+     "V"
+    ],
+    [
+     "in the city centers rather than on the distant outskirts of each city.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "as convenient: first half of 'as ... as'"
+    ],
+    [
+     "T",
+     "as flying: second 'as' completes the equal comparison"
+    ]
+   ],
+   "check": "Check that comparison words match",
+   "rule": "Equal comparison uses as + adjective + as (as tall as); 'than' follows only a comparative (taller than, more convenient than).",
+   "why": "'as convenient than' mixes two patterns; with 'as convenient' the second word must be 'as'",
+   "trap": {
+    "bad": "than",
+    "badNote": "'than' is a comparison word, but it only follows forms like 'more convenient'",
+    "good": "as",
+    "goodNote": "completes 'as convenient as'"
+   },
+   "others": {
+    "0": "has become: correct singular present perfect matching 'the high-speed train'",
+    "2": "are located: correct plural passive matching 'stations'",
+    "3": "the distant: correct article + adjective before 'outskirts'"
+   }
+  }
  },
  {
   "id": "P09-W06",
@@ -27466,7 +36822,76 @@ const masterQuestions = [
   "correction": "collapsed → collapse",
   "explanation": "Verb form after a modal: the modal \"could\" must be followed by the base form of the verb, so \"collapsed\" must become \"collapse\".",
   "full": "Engineers warned that the aging bridge could collapse under heavy loads unless its corroded steel cables were replaced as soon as possible.",
-  "qtype": "W11"
+  "qtype": "W11",
+  "ex": {
+   "hint": "Modal 'could' → base form → could collapse",
+   "parse": [
+    [
+     "Engineers",
+     "S"
+    ],
+    [
+     "warned",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the aging bridge",
+     "S"
+    ],
+    [
+     "could collapse",
+     "T"
+    ],
+    [
+     "under heavy loads",
+     "X"
+    ],
+    [
+     "unless",
+     ""
+    ],
+    [
+     "its corroded steel cables",
+     "S"
+    ],
+    [
+     "were replaced",
+     "V"
+    ],
+    [
+     "as soon as possible.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the aging bridge: subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "could collapse: modal + base form"
+    ]
+   ],
+   "check": "Look at the verb right after a modal",
+   "rule": "Modals (can, could, will, must, should) are followed by the base form of the verb (could fall, must go), never a past form.",
+   "why": "after 'could' the verb must be the base form 'collapse', not 'collapsed'",
+   "trap": {
+    "bad": "collapsed",
+    "badNote": "the sentence is in the past ('warned'), so a past form seems right",
+    "good": "collapse",
+    "goodNote": "base form after the modal 'could'"
+   },
+   "others": {
+    "1": "corroded: correct -ed adjective; the cables were damaged by corrosion",
+    "2": "were replaced: correct plural passive matching 'cables'",
+    "3": "as soon as: correct fixed phrase 'as soon as possible'"
+   }
+  }
  },
  {
   "id": "P09-W07",
@@ -27524,7 +36949,72 @@ const masterQuestions = [
   "correction": "tore → torn",
   "explanation": "Irregular past participle: the passive \"was ... down\" requires the past participle of \"tear\", which is \"torn\", not the past tense \"tore\".",
   "full": "The original Pennsylvania Station in New York, a grand Beaux-Arts building that was torn down in the 1960s, is often cited as the loss that inspired the city's landmark preservation law.",
-  "qtype": "W12"
+  "qtype": "W12",
+  "ex": {
+   "hint": "'was ... down' → passive → be + past participle → torn",
+   "parse": [
+    [
+     "The original Pennsylvania Station",
+     "S"
+    ],
+    [
+     "in New York,",
+     "X"
+    ],
+    [
+     "a grand Beaux-Arts building",
+     "X"
+    ],
+    [
+     "that was torn down",
+     "T"
+    ],
+    [
+     "in the 1960s,",
+     "X"
+    ],
+    [
+     "is often cited",
+     "V"
+    ],
+    [
+     "as the loss",
+     "O"
+    ],
+    [
+     "that inspired the city's landmark preservation law.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The original Pennsylvania Station: subject"
+    ],
+    [
+     "V",
+     "is often cited: main verb"
+    ],
+    [
+     "T",
+     "was torn: passive needs the past participle of 'tear'"
+    ]
+   ],
+   "check": "After 'be' or 'have', check for a past participle",
+   "rule": "Passive voice = be + past participle. Irregular verbs have a separate participle (tear-tore-torn, break-broke-broken).",
+   "why": "'tore' is simple past; after 'was' the passive needs the participle 'torn'",
+   "trap": {
+    "bad": "tore",
+    "badNote": "it is a real past form of 'tear', so it sounds correct for the 1960s",
+    "good": "torn",
+    "goodNote": "past participle used after 'was' in the passive"
+   },
+   "others": {
+    "1": "often cited: correct passive 'is cited' with the adverb 'often'",
+    "2": "inspired: correct past verb in the 'that' clause",
+    "3": "landmark preservation: correct nouns used as adjectives before 'law'"
+   }
+  }
  },
  {
   "id": "P09-W08",
@@ -27582,7 +37072,64 @@ const masterQuestions = [
   "correction": "amazing → amazed",
   "explanation": "Participial adjectives: the visitors feel the amazement (they are affected by the columns), so it must be \"amazed\" (-ed), not \"amazing\", which means causing amazement.",
   "full": "Visitors entering the Sagrada Família in Barcelona are often amazed by the tree-like columns that branch out to support the vaulted ceiling high above the nave.",
-  "qtype": "W13"
+  "qtype": "W13",
+  "ex": {
+   "hint": "Visitors feel the amazement → affected person → -ed adjective",
+   "parse": [
+    [
+     "Visitors",
+     "S"
+    ],
+    [
+     "entering the Sagrada Família in Barcelona",
+     "X"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "often amazed",
+     "T"
+    ],
+    [
+     "by the tree-like columns",
+     "X"
+    ],
+    [
+     "that branch out to support the vaulted ceiling high above the nave.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Visitors: the people who feel the emotion"
+    ],
+    [
+     "T",
+     "amazed: -ed adjective for the person affected"
+    ],
+    [
+     "V",
+     "are: linking verb before the adjective"
+    ]
+   ],
+   "check": "Ask who feels the emotion",
+   "rule": "-ed adjectives describe how someone feels (I am bored); -ing adjectives describe what causes the feeling (the film is boring).",
+   "why": "visitors are affected by the columns, so they are 'amazed', not 'amazing'",
+   "trap": {
+    "bad": "amazing",
+    "badNote": "it is a real adjective, but it means the visitors cause amazement",
+    "good": "amazed",
+    "goodNote": "the visitors feel amazement because of the columns ('by the columns')"
+   },
+   "others": {
+    "0": "entering: correct active participle (= visitors who enter)",
+    "2": "branch: correct plural verb matching 'columns'",
+    "3": "to support: correct infinitive showing purpose"
+   }
+  }
  },
  {
   "id": "P09-W09",
@@ -27640,7 +37187,60 @@ const masterQuestions = [
   "correction": "to charge → charging",
   "explanation": "Gerund vs. infinitive: the verb \"consider\" is followed by a gerund, so \"to charge\" must become \"charging\".",
   "full": "Many city governments have considered charging drivers a fee for entering congested downtown districts, a policy that London adopted in 2003 and Stockholm made permanent in 2007.",
-  "qtype": "W14"
+  "qtype": "W14",
+  "ex": {
+   "hint": "Verb 'consider' → always followed by a gerund → considered charging",
+   "parse": [
+    [
+     "Many city governments",
+     "S"
+    ],
+    [
+     "have considered",
+     "V"
+    ],
+    [
+     "charging",
+     "T"
+    ],
+    [
+     "drivers a fee",
+     "O"
+    ],
+    [
+     "for entering congested downtown districts,",
+     "X"
+    ],
+    [
+     "a policy that London adopted in 2003 and Stockholm made permanent in 2007.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have considered: verb that takes a gerund"
+    ],
+    [
+     "T",
+     "charging: gerund object of 'considered'"
+    ]
+   ],
+   "check": "Check what form the verb needs after it",
+   "rule": "Some verbs take a gerund, not an infinitive: consider, avoid, enjoy, finish, suggest (They considered moving; She avoided paying).",
+   "why": "'consider' is followed by a gerund, so 'to charge' must be 'charging'",
+   "trap": {
+    "bad": "to charge",
+    "badNote": "'to' + verb is common after many verbs (decide to, plan to)",
+    "good": "charging",
+    "goodNote": "gerund, the only form 'consider' takes"
+   },
+   "others": {
+    "1": "entering: correct gerund after the preposition 'for'",
+    "2": "adopted: correct past verb with 'in 2003'",
+    "3": "made permanent: correct 'make + object + adjective' in the past with 'in 2007'"
+   }
+  }
  },
  {
   "id": "P09-W10",
@@ -27698,7 +37298,80 @@ const masterQuestions = [
   "answer": 2,
   "correction": "three millions → three million",
   "explanation": "Number words: when \"million\" follows a specific number and comes before a noun, it takes no -s, so \"three millions\" must become \"three million\". The plural \"millions\" is used only without a number, as in \"millions of\"; \"the largest\" is correct because the dam is compared with every other structure.",
-  "full": "When it was completed in 1936, the Hoover Dam was the largest concrete structure in the world, containing more than three million cubic yards of concrete poured in huge interlocking blocks."
+  "full": "When it was completed in 1936, the Hoover Dam was the largest concrete structure in the world, containing more than three million cubic yards of concrete poured in huge interlocking blocks.",
+  "ex": {
+   "hint": "Number + 'million' + noun → no -s → three million",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "was completed",
+     "V"
+    ],
+    [
+     "in 1936,",
+     "X"
+    ],
+    [
+     "the Hoover Dam",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "the largest concrete structure in the world,",
+     "O"
+    ],
+    [
+     "containing more than",
+     ""
+    ],
+    [
+     "three million",
+     "T"
+    ],
+    [
+     "cubic yards of concrete",
+     "O"
+    ],
+    [
+     "poured in huge interlocking blocks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Hoover Dam: main subject"
+    ],
+    [
+     "T",
+     "three million: after a number, 'million' stays singular"
+    ]
+   ],
+   "check": "Check number words after a specific number",
+   "rule": "After a specific number, hundred/thousand/million take no -s (two hundred people, three million yards). Use the plural only without a number (millions of people).",
+   "why": "'millions' with -s is used only without a number; after 'three' it must be 'million'",
+   "trap": {
+    "bad": "three millions",
+    "badNote": "'three' is plural, so adding -s seems logical",
+    "good": "three million",
+    "goodNote": "number + 'million' + noun, no -s"
+   },
+   "others": {
+    "0": "was completed: correct passive; the dam was built by workers",
+    "1": "the largest: correct superlative comparing the dam with all structures 'in the world'",
+    "3": "poured: correct past participle (= concrete that was poured)"
+   }
+  }
  },
  {
   "id": "P09-W11",
@@ -27756,7 +37429,64 @@ const masterQuestions = [
   "correction": "more longer → longer",
   "explanation": "Comparative form: the short adjective \"long\" simply adds -er, so \"more longer\" (a double comparative) must become \"longer\".",
   "full": "The main span of Japan's Akashi Kaikyō Bridge is longer than that of any other suspension bridge completed during the twentieth century, stretching nearly two kilometers across the strait.",
-  "qtype": "W16"
+  "qtype": "W16",
+  "ex": {
+   "hint": "'long' is a short adjective → add -er only → no 'more'",
+   "parse": [
+    [
+     "The main span",
+     "S"
+    ],
+    [
+     "of Japan's Akashi Kaikyō Bridge",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "longer",
+     "T"
+    ],
+    [
+     "than that of any other suspension bridge",
+     "O"
+    ],
+    [
+     "completed during the twentieth century,",
+     "X"
+    ],
+    [
+     "stretching nearly two kilometers across the strait.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The main span: subject"
+    ],
+    [
+     "T",
+     "longer: comparative of a one-syllable adjective"
+    ]
+   ],
+   "check": "Look for double comparatives",
+   "rule": "One-syllable adjectives add -er (long → longer); longer adjectives use more (more expensive). Never use both (more longer).",
+   "why": "'more longer' is a double comparative; 'long' only needs -er: 'longer'",
+   "trap": {
+    "bad": "more longer",
+    "badNote": "'more' signals comparison, so it seems to strengthen it",
+    "good": "longer",
+    "goodNote": "one-syllable adjective + -er"
+   },
+   "others": {
+    "1": "any other: correct 'comparative + than any other + singular noun'",
+    "2": "during: correct preposition before a time period",
+    "3": "stretching: correct participle phrase describing the span"
+   }
+  }
  },
  {
   "id": "P09-W12",
@@ -27814,7 +37544,68 @@ const masterQuestions = [
   "correction": "an automobile → automobile",
   "explanation": "Article use: \"traffic\" is an uncountable noun, so it cannot take the article \"an\"; \"an automobile traffic\" must become \"automobile traffic\".",
   "full": "Venice, built on more than one hundred small islands in a shallow lagoon, relies mainly on boats and footbridges because automobile traffic is not permitted in the historic center.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "'traffic' is uncountable → no 'an' → automobile traffic",
+   "parse": [
+    [
+     "Venice,",
+     "S"
+    ],
+    [
+     "built on more than one hundred small islands in a shallow lagoon,",
+     "X"
+    ],
+    [
+     "relies",
+     "V"
+    ],
+    [
+     "mainly on boats and footbridges",
+     "O"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "automobile traffic",
+     "T"
+    ],
+    [
+     "is not permitted",
+     "V"
+    ],
+    [
+     "in the historic center.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "automobile traffic: 'traffic' is the head noun and is uncountable"
+    ],
+    [
+     "V",
+     "is not permitted: verb of the 'because' clause"
+    ]
+   ],
+   "check": "Find the head noun of the phrase",
+   "rule": "'A/an' goes only with singular countable nouns. Uncountable nouns (traffic, information, water) take no 'a/an' (heavy traffic, not a heavy traffic).",
+   "why": "'an' attaches to 'traffic', which is uncountable, so the article must be removed",
+   "trap": {
+    "bad": "an automobile",
+    "badNote": "'an automobile' is fine alone, but here 'automobile' describes the noun 'traffic'",
+    "good": "automobile",
+    "goodNote": "no article before the uncountable phrase 'automobile traffic'"
+   },
+   "others": {
+    "0": "a shallow: correct 'a' before the singular countable noun 'lagoon'",
+    "1": "mainly: correct adverb modifying 'relies on'",
+    "3": "permitted: correct past participle in the passive 'is not permitted'"
+   }
+  }
  },
  {
   "id": "P09-W13",
@@ -27872,7 +37663,64 @@ const masterQuestions = [
   "answer": 0,
   "correction": "two-lanes road → two-lane road",
   "explanation": "Compound modifier: a number + noun phrase used as an adjective before a noun stays singular, so \"two-lanes road\" must become \"two-lane road\". The other parts, such as \"a divided\" and \"by nearly\", are correct.",
-  "full": "In the 1950s, the state replaced the winding two-lane road through the mountain pass with a divided highway, a project that shortened the trip between the two cities by nearly an hour."
+  "full": "In the 1950s, the state replaced the winding two-lane road through the mountain pass with a divided highway, a project that shortened the trip between the two cities by nearly an hour.",
+  "ex": {
+   "hint": "Number + noun before a noun = adjective → stays singular → two-lane road",
+   "parse": [
+    [
+     "In the 1950s,",
+     "X"
+    ],
+    [
+     "the state",
+     "S"
+    ],
+    [
+     "replaced",
+     "V"
+    ],
+    [
+     "the winding two-lane road",
+     "T"
+    ],
+    [
+     "through the mountain pass",
+     "X"
+    ],
+    [
+     "with a divided highway,",
+     ""
+    ],
+    [
+     "a project that shortened the trip between the two cities by nearly an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "replaced: main verb"
+    ],
+    [
+     "T",
+     "two-lane road: compound adjective with a singular noun"
+    ]
+   ],
+   "check": "Check hyphenated number modifiers",
+   "rule": "A number + noun used as an adjective before a noun is singular and usually hyphenated (a five-year plan, a ten-dollar bill, a two-lane road).",
+   "why": "in a compound adjective the noun stays singular, so 'two-lanes' must be 'two-lane'",
+   "trap": {
+    "bad": "two-lanes road",
+    "badNote": "the road has two lanes, so a plural seems logical",
+    "good": "two-lane road",
+    "goodNote": "compound modifier: number + singular noun"
+   },
+   "others": {
+    "1": "a divided: correct 'a' + -ed adjective before the singular noun 'highway'",
+    "2": "shortened: correct past verb in the 'that' clause",
+    "3": "by nearly: correct; 'by' shows the amount of difference"
+   }
+  }
  },
  {
   "id": "P09-W14",
@@ -27930,7 +37778,88 @@ const masterQuestions = [
   "correction": "rise → raise",
   "explanation": "Word choice (rise/raise): this sentence needs a transitive verb because it has the object \"the two massive bascules\", so \"rise\" (intransitive) must be replaced with \"raise\".",
   "full": "Whenever a tall ship travels up the Thames toward the city, operators raise the two massive bascules of Tower Bridge so that the vessel can pass safely underneath.",
-  "qtype": "W20"
+  "qtype": "W20",
+  "ex": {
+   "hint": "Verb has an object ('the bascules') → transitive → raise",
+   "parse": [
+    [
+     "Whenever",
+     ""
+    ],
+    [
+     "a tall ship",
+     "S"
+    ],
+    [
+     "travels",
+     "V"
+    ],
+    [
+     "up the Thames toward the city,",
+     "X"
+    ],
+    [
+     "operators",
+     "S"
+    ],
+    [
+     "raise",
+     "T"
+    ],
+    [
+     "the two massive bascules",
+     "O"
+    ],
+    [
+     "of Tower Bridge",
+     "X"
+    ],
+    [
+     "so that",
+     ""
+    ],
+    [
+     "the vessel",
+     "S"
+    ],
+    [
+     "can pass",
+     "V"
+    ],
+    [
+     "safely underneath.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "operators: the people doing the action"
+    ],
+    [
+     "T",
+     "raise: transitive, takes an object"
+    ],
+    [
+     "O",
+     "the two massive bascules: the object"
+    ]
+   ],
+   "check": "Check if the verb has an object",
+   "rule": "'Raise' is transitive and takes an object (raise the flag); 'rise' is intransitive and has none (the sun rises). Same with lay/lie and set/sit.",
+   "why": "'rise' cannot take the object 'the two massive bascules'; the transitive verb 'raise' is needed",
+   "trap": {
+    "bad": "rise",
+    "badNote": "the bascules do go up, so 'rise' seems to fit",
+    "good": "raise",
+    "goodNote": "operators lift something, so the transitive 'raise' takes the object"
+   },
+   "others": {
+    "0": "travels: correct singular present verb for 'a tall ship'",
+    "1": "up: correct preposition in 'up the Thames' (along the river)",
+    "3": "can pass: correct modal + base form"
+   }
+  }
  },
  {
   "id": "P09-W15",
@@ -27988,7 +37917,84 @@ const masterQuestions = [
   "correction": "return back → return",
   "explanation": "Redundancy: \"return\" already means to go back, so \"back\" is unnecessary; \"return back\" should be just \"return\".",
   "full": "After the morning rush hour, many commuter trains return to the rail yard, where crews clean the cars and inspect them before the evening service begins.",
-  "qtype": "W22"
+  "qtype": "W22",
+  "ex": {
+   "hint": "'return' already means go back → 'back' is redundant",
+   "parse": [
+    [
+     "After the morning rush hour,",
+     "X"
+    ],
+    [
+     "many commuter trains",
+     "S"
+    ],
+    [
+     "return",
+     "T"
+    ],
+    [
+     "to the rail yard,",
+     "X"
+    ],
+    [
+     "where",
+     ""
+    ],
+    [
+     "crews",
+     "S"
+    ],
+    [
+     "clean",
+     "V"
+    ],
+    [
+     "the cars",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "inspect",
+     "V"
+    ],
+    [
+     "them",
+     "O"
+    ],
+    [
+     "before the evening service begins.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many commuter trains: plural subject"
+    ],
+    [
+     "T",
+     "return: already contains the meaning 'go back'"
+    ]
+   ],
+   "check": "Look for words that repeat the same meaning",
+   "rule": "Avoid redundancy: do not add a word that repeats a meaning already in another word (return back, repeat again, advance forward).",
+   "why": "'return back' says 'back' twice; 'return' alone is correct",
+   "trap": {
+    "bad": "return back",
+    "badNote": "it is common in speech, but 'back' repeats the meaning of 'return'",
+    "good": "return",
+    "goodNote": "already means 'go back'"
+   },
+   "others": {
+    "1": "clean: correct plural present verb for 'crews'",
+    "2": "inspect: correct; parallel with 'clean'",
+    "3": "before: correct conjunction before the clause 'the evening service begins'"
+   }
+  }
  },
  {
   "id": "P09-W16",
@@ -28046,7 +38052,68 @@ const masterQuestions = [
   "correction": "can't hardly → can hardly",
   "explanation": "Double negative: \"hardly\" already has a negative meaning, so it cannot be combined with \"can't\"; \"can't hardly\" must become \"can hardly\".",
   "full": "Because the medieval town was laid out long before the invention of the automobile, its narrow lanes can hardly accommodate the delivery trucks that serve its shops.",
-  "qtype": "W23"
+  "qtype": "W23",
+  "ex": {
+   "hint": "'hardly' is already negative → no 'not' → can hardly",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "the medieval town",
+     "S"
+    ],
+    [
+     "was laid out",
+     "V"
+    ],
+    [
+     "long before the invention of the automobile,",
+     "X"
+    ],
+    [
+     "its narrow lanes",
+     "S"
+    ],
+    [
+     "can hardly accommodate",
+     "T"
+    ],
+    [
+     "the delivery trucks",
+     "O"
+    ],
+    [
+     "that serve its shops.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its narrow lanes: subject of the main clause"
+    ],
+    [
+     "T",
+     "can hardly accommodate: one negative word only"
+    ]
+   ],
+   "check": "Look for two negative words together",
+   "rule": "Hardly, scarcely, barely and never are already negative, so do not add not/n't (I can hardly see, not I can't hardly see).",
+   "why": "'can't hardly' is a double negative; drop the 'not' to get 'can hardly'",
+   "trap": {
+    "bad": "can't hardly",
+    "badNote": "it sounds like strong emphasis in casual speech",
+    "good": "can hardly",
+    "goodNote": "one negative word expresses 'almost cannot'"
+   },
+   "others": {
+    "0": "was laid out: correct past passive; the town was planned by people",
+    "1": "long before: correct; 'long' strengthens 'before'",
+    "3": "serve: correct plural verb matching 'trucks'"
+   }
+  }
  },
  {
   "id": "P09-W17",
@@ -28104,7 +38171,76 @@ const masterQuestions = [
   "correction": "spreads → has spread",
   "explanation": "Tense with a time marker: \"since that time\" requires the present perfect, so \"spreads\" must become \"has spread\".",
   "full": "In 1888, Richmond, Virginia, became one of the first cities to operate a large electric streetcar system successfully, and since that time electric rail transit has spread to cities around the world.",
-  "qtype": "W24"
+  "qtype": "W24",
+  "ex": {
+   "hint": "'since that time' → from then until now → present perfect",
+   "parse": [
+    [
+     "In 1888,",
+     "X"
+    ],
+    [
+     "Richmond, Virginia,",
+     "S"
+    ],
+    [
+     "became",
+     "V"
+    ],
+    [
+     "one of the first cities",
+     "O"
+    ],
+    [
+     "to operate a large electric streetcar system successfully,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "since that time",
+     ""
+    ],
+    [
+     "electric rail transit",
+     "S"
+    ],
+    [
+     "has spread",
+     "T"
+    ],
+    [
+     "to cities around the world.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "electric rail transit: singular subject"
+    ],
+    [
+     "T",
+     "has spread: present perfect required by 'since that time'"
+    ]
+   ],
+   "check": "Look for a time marker",
+   "rule": "'Since' + a past point means from then until now, so use the present perfect (Since 2010, prices have risen).",
+   "why": "'spreads' is simple present; 'since that time' needs the present perfect 'has spread'",
+   "trap": {
+    "bad": "spreads",
+    "badNote": "it agrees with the singular subject, so it looks correct",
+    "good": "has spread",
+    "goodNote": "present perfect matching 'since that time'"
+   },
+   "others": {
+    "0": "became: correct simple past with 'In 1888'",
+    "1": "operate: correct base form after 'to' (the first ... to operate)",
+    "2": "since that time: correct time marker; it is what calls for the present perfect"
+   }
+  }
  },
  {
   "id": "P09-W18",
@@ -28162,7 +38298,76 @@ const masterQuestions = [
   "correction": "which → who",
   "explanation": "Relative pronoun: the antecedent is a person (\"a journalist and activist\"), so \"who\" must be used, not \"which\", which is for things.",
   "full": "Jane Jacobs was a journalist and activist who argued that busy sidewalks, short blocks, and mixed land uses help to keep city neighborhoods safe and lively.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "Antecedent is a person ('a journalist and activist') → who",
+   "parse": [
+    [
+     "Jane Jacobs",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "a journalist and activist",
+     "O"
+    ],
+    [
+     "who",
+     "T"
+    ],
+    [
+     "argued",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "busy sidewalks, short blocks, and mixed land uses",
+     "S"
+    ],
+    [
+     "help to keep",
+     "V"
+    ],
+    [
+     "city neighborhoods",
+     "O"
+    ],
+    [
+     "safe and lively.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "a journalist and activist: a person, the antecedent"
+    ],
+    [
+     "T",
+     "who: relative pronoun for people"
+    ]
+   ],
+   "check": "Check the noun before the relative pronoun",
+   "rule": "Use 'who' for people (the writer who argued) and 'which' for things (the book which she wrote).",
+   "why": "'which' is for things, but it refers to a person, so it must be 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "it starts a relative clause like 'who', so it can seem interchangeable",
+    "good": "who",
+    "goodNote": "relative pronoun for a person"
+   },
+   "others": {
+    "0": "and activist: correct; two nouns joined by 'and'",
+    "2": "help to: correct 'help (to) + verb', plural to match the list",
+    "3": "safe: correct adjective after 'keep + object'"
+   }
+  }
  },
  {
   "id": "P09-W19",
@@ -28220,7 +38425,64 @@ const masterQuestions = [
   "correction": "criterion → criteria",
   "explanation": "Irregular plural: after \"several\" the plural of \"criterion\" is needed, which is \"criteria\".",
   "full": "The judges evaluated every entry in the design competition according to several criteria, including cost, energy efficiency, and harmony with the surrounding streets.",
-  "qtype": "W09"
+  "qtype": "W09",
+  "ex": {
+   "hint": "'several' → plural needed → criterion → criteria",
+   "parse": [
+    [
+     "The judges",
+     "S"
+    ],
+    [
+     "evaluated",
+     "V"
+    ],
+    [
+     "every entry",
+     "O"
+    ],
+    [
+     "in the design competition",
+     "X"
+    ],
+    [
+     "according to",
+     ""
+    ],
+    [
+     "several criteria,",
+     "T"
+    ],
+    [
+     "including cost, energy efficiency, and harmony with the surrounding streets.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The judges: plural subject"
+    ],
+    [
+     "T",
+     "several criteria: plural form of 'criterion'"
+    ]
+   ],
+   "check": "Check the noun after a quantifier",
+   "rule": "Some nouns from Greek or Latin have irregular plurals (criterion → criteria, phenomenon → phenomena, analysis → analyses).",
+   "why": "'criterion' is singular; after 'several' the plural 'criteria' is needed",
+   "trap": {
+    "bad": "criterion",
+    "badNote": "it looks like a normal noun with no plural marker missing",
+    "good": "criteria",
+    "goodNote": "the irregular plural of 'criterion'"
+   },
+   "others": {
+    "0": "evaluated: correct past verb for 'The judges'",
+    "1": "design competition: correct noun used as adjective",
+    "3": "including: correct word introducing examples"
+   }
+  }
  },
  {
   "id": "P09-W20",
@@ -28278,7 +38540,68 @@ const masterQuestions = [
   "correction": "expand → expansion",
   "explanation": "Word form: after the article \"the\" and before \"of\", a noun is needed, so the verb \"expand\" must be replaced with the noun \"expansion\".",
   "full": "The rapid growth of American suburbs after World War II was made possible largely by the expansion of highway networks and the widespread availability of affordable cars.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "'the ... of' → noun slot → expand → expansion",
+   "parse": [
+    [
+     "The rapid growth",
+     "S"
+    ],
+    [
+     "of American suburbs after World War II",
+     "X"
+    ],
+    [
+     "was made",
+     "V"
+    ],
+    [
+     "possible",
+     "O"
+    ],
+    [
+     "largely by",
+     ""
+    ],
+    [
+     "the expansion",
+     "T"
+    ],
+    [
+     "of highway networks",
+     "X"
+    ],
+    [
+     "and the widespread availability of affordable cars.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The rapid growth: singular subject"
+    ],
+    [
+     "T",
+     "the expansion: a noun after 'the' and before 'of'"
+    ]
+   ],
+   "check": "Check the words around it: 'the ___ of' needs a noun",
+   "rule": "Use the right word form for the slot: after an article and before 'of', use a noun (the expansion of, the growth of), not a verb (expand).",
+   "why": "'expand' is a verb; after 'the' and before 'of' the noun 'expansion' is needed",
+   "trap": {
+    "bad": "expand",
+    "badNote": "it has the right meaning, but it is a verb in a noun position",
+    "good": "expansion",
+    "goodNote": "the noun form, matching 'the availability' in the parallel phrase"
+   },
+   "others": {
+    "0": "rapid: correct adjective before the noun 'growth'",
+    "1": "was made: correct singular passive matching 'growth'",
+    "3": "widespread: correct adjective before 'availability'"
+   }
+  }
  },
  {
   "id": "P09-W21",
@@ -28336,7 +38659,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "they spend → spend",
   "explanation": "Unneeded pronoun: the subject of the second clause is already \"travelers who ride its full length\", so the extra pronoun \"they\" must be removed: \"they spend\" becomes \"spend\". The relative clause \"who ride\" is correct because it modifies \"travelers\".",
-  "full": "The Trans-Siberian Railway, which connects Moscow with Vladivostok on the Pacific coast, is the longest railway line in the world, and travelers who ride its full length spend about a week on the train."
+  "full": "The Trans-Siberian Railway, which connects Moscow with Vladivostok on the Pacific coast, is the longest railway line in the world, and travelers who ride its full length spend about a week on the train.",
+  "ex": {
+   "hint": "Subject is already 'travelers who ride ...' → no extra 'they'",
+   "parse": [
+    [
+     "The Trans-Siberian Railway,",
+     "S"
+    ],
+    [
+     "which connects Moscow with Vladivostok on the Pacific coast,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the longest railway line in the world,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "travelers",
+     "S"
+    ],
+    [
+     "who ride its full length",
+     "X"
+    ],
+    [
+     "spend",
+     "T"
+    ],
+    [
+     "about a week",
+     "O"
+    ],
+    [
+     "on the train.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "travelers: subject of the second clause"
+    ],
+    [
+     "T",
+     "spend: the verb, with no extra subject"
+    ]
+   ],
+   "check": "Cross out the relative clause and look at the subject",
+   "rule": "A clause has only one subject. After a relative clause, do not repeat the subject with a pronoun (People who live here enjoy it, not People who live here they enjoy it).",
+   "why": "'they' repeats the subject 'travelers'; remove it: 'spend'",
+   "trap": {
+    "bad": "they spend",
+    "badNote": "the long relative clause makes it feel like the subject needs repeating",
+    "good": "spend",
+    "goodNote": "the verb follows the subject 'travelers who ride its full length'"
+   },
+   "others": {
+    "0": "which connects: correct singular verb in the clause about the railway",
+    "1": "the longest: correct superlative with 'in the world'",
+    "2": "who ride: correct 'who' for people, plural verb for 'travelers'"
+   }
+  }
  },
  {
   "id": "P09-W22",
@@ -28394,7 +38786,80 @@ const masterQuestions = [
   "correction": "such weightless → so weightless",
   "explanation": "Word choice (so/such): before an adjective with no noun (\"weightless\"), use \"so\", not \"such\"; \"such weightless\" becomes \"so weightless\".",
   "full": "When the Hagia Sophia was completed in Constantinople in 537, its central dome seemed so weightless that observers said it appeared to hang from heaven on a golden chain.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "Adjective alone ('weightless'), no noun → so ... that",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "the Hagia Sophia",
+     "S"
+    ],
+    [
+     "was completed",
+     "V"
+    ],
+    [
+     "in Constantinople in 537,",
+     "X"
+    ],
+    [
+     "its central dome",
+     "S"
+    ],
+    [
+     "seemed",
+     "V"
+    ],
+    [
+     "so weightless",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "observers",
+     "S"
+    ],
+    [
+     "said",
+     "V"
+    ],
+    [
+     "it appeared to hang from heaven on a golden chain.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "seemed: linking verb followed by an adjective"
+    ],
+    [
+     "T",
+     "so weightless: 'so' + adjective with no noun"
+    ]
+   ],
+   "check": "Check whether a noun follows the adjective",
+   "rule": "Use so + adjective + that (so light that) and such + (a) + adjective + noun + that (such a light dome that).",
+   "why": "no noun follows 'weightless', so 'such' must be 'so'",
+   "trap": {
+    "bad": "such weightless",
+    "badNote": "'such ... that' is a real pattern, but it needs a noun",
+    "good": "so weightless",
+    "goodNote": "so + adjective + that"
+   },
+   "others": {
+    "0": "was completed: correct passive; the building was completed by builders",
+    "1": "its: correct singular possessive referring to the Hagia Sophia",
+    "2": "seemed: correct past linking verb before an adjective"
+   }
+  }
  },
  {
   "id": "P09-W23",
@@ -28452,7 +38917,76 @@ const masterQuestions = [
   "correction": "have → has",
   "explanation": "Subject-verb agreement: the subject \"the number of residents\" is singular (its head is \"the number\"), so \"have\" must become \"has\"; \"commute\" is correct because it agrees with \"residents\".",
   "full": "In Copenhagen, the number of residents who commute by bicycle has grown steadily since the city began building separated cycle tracks along its major streets.",
-  "qtype": "W02"
+  "qtype": "W02",
+  "ex": {
+   "hint": "Subject is 'the number' (singular) → has",
+   "parse": [
+    [
+     "In Copenhagen,",
+     "X"
+    ],
+    [
+     "the number",
+     "S"
+    ],
+    [
+     "of residents who commute by bicycle",
+     "X"
+    ],
+    [
+     "has grown",
+     "T"
+    ],
+    [
+     "steadily",
+     ""
+    ],
+    [
+     "since",
+     ""
+    ],
+    [
+     "the city",
+     "S"
+    ],
+    [
+     "began",
+     "V"
+    ],
+    [
+     "building separated cycle tracks",
+     "O"
+    ],
+    [
+     "along its major streets.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the number: singular head noun"
+    ],
+    [
+     "T",
+     "has grown: singular verb for 'the number'"
+    ]
+   ],
+   "check": "Cross out the phrase after the head noun",
+   "rule": "'The number of + plural noun' is singular (The number of cars is rising); 'A number of + plural noun' is plural (A number of cars are parked).",
+   "why": "the subject is 'the number', not 'residents', so 'have' must be 'has'",
+   "trap": {
+    "bad": "have",
+    "badNote": "the plural noun 'residents' comes just before it, so plural sounds right",
+    "good": "has",
+    "goodNote": "singular to match 'the number'"
+   },
+   "others": {
+    "0": "commute: correct plural verb agreeing with 'residents'",
+    "2": "since: correct conjunction with a past clause and the present perfect",
+    "3": "building: correct gerund after 'began'"
+   }
+  }
  },
  {
   "id": "P09-W24",
@@ -28510,7 +39044,84 @@ const masterQuestions = [
   "answer": 0,
   "correction": "completed → was completed",
   "explanation": "Active vs. passive voice: the building did not complete anything; it was completed by its builders, so the passive \"was completed\" is required instead of \"completed\". \"was surpassed\" is correctly passive because the Empire State Building did the surpassing.",
-  "full": "The Chrysler Building in Manhattan, which was completed in 1930, held the title of the world's tallest building for less than a year before it was surpassed by the Empire State Building."
+  "full": "The Chrysler Building in Manhattan, which was completed in 1930, held the title of the world's tallest building for less than a year before it was surpassed by the Empire State Building.",
+  "ex": {
+   "hint": "The building did not complete anything → passive → was completed",
+   "parse": [
+    [
+     "The Chrysler Building",
+     "S"
+    ],
+    [
+     "in Manhattan,",
+     "X"
+    ],
+    [
+     "which was completed",
+     "T"
+    ],
+    [
+     "in 1930,",
+     "X"
+    ],
+    [
+     "held",
+     "V"
+    ],
+    [
+     "the title of the world's tallest building",
+     "O"
+    ],
+    [
+     "for less than a year",
+     "X"
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "was surpassed",
+     "V"
+    ],
+    [
+     "by the Empire State Building.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Chrysler Building: the thing that receives 'complete'"
+    ],
+    [
+     "T",
+     "which was completed: passive"
+    ],
+    [
+     "V",
+     "held: main verb, active"
+    ]
+   ],
+   "check": "Ask: does the subject do the action or receive it?",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The bridge was built in 1932); use active when it does the action.",
+   "why": "'which completed' means the building completed something; it must be passive 'was completed'",
+   "trap": {
+    "bad": "completed",
+    "badNote": "'which completed in 1930' sounds like a date fact, but it has an active meaning",
+    "good": "was completed",
+    "goodNote": "passive: builders completed the building"
+   },
+   "others": {
+    "1": "held: correct active past; the building held the title",
+    "2": "less than: correct before an amount of time",
+    "3": "was surpassed: correct passive; the Empire State Building did the surpassing"
+   }
+  }
  },
  {
   "id": "P09-W25",
@@ -28568,7 +39179,80 @@ const masterQuestions = [
   "answer": 3,
   "correction": "because of → because",
   "explanation": "Connector misuse: \"because of\" is a preposition and must be followed by a noun phrase, but here it introduces a full clause (\"the soft, waterlogged soil cannot easily support...\"), so \"because of\" must become the conjunction \"because\". \"to protect\" correctly expresses the first purpose.",
-  "full": "Amsterdam has long restricted the height of new buildings in its canal district, partly to protect the historic skyline and partly because the soft, waterlogged soil cannot easily support heavy structures."
+  "full": "Amsterdam has long restricted the height of new buildings in its canal district, partly to protect the historic skyline and partly because the soft, waterlogged soil cannot easily support heavy structures.",
+  "ex": {
+   "hint": "Followed by a full clause with a verb → conjunction 'because'",
+   "parse": [
+    [
+     "Amsterdam",
+     "S"
+    ],
+    [
+     "has long restricted",
+     "V"
+    ],
+    [
+     "the height",
+     "O"
+    ],
+    [
+     "of new buildings in its canal district,",
+     "X"
+    ],
+    [
+     "partly to protect the historic skyline",
+     "X"
+    ],
+    [
+     "and partly",
+     ""
+    ],
+    [
+     "because",
+     "T"
+    ],
+    [
+     "the soft, waterlogged soil",
+     "S"
+    ],
+    [
+     "cannot easily support",
+     "V"
+    ],
+    [
+     "heavy structures.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "because: a conjunction that introduces a clause"
+    ],
+    [
+     "S",
+     "the soft, waterlogged soil: subject of that clause"
+    ],
+    [
+     "V",
+     "cannot easily support: verb of that clause"
+    ]
+   ],
+   "check": "Check whether a noun or a clause follows the connector",
+   "rule": "'Because of' and 'despite' are prepositions + noun (because of the rain); 'because' and 'although' are conjunctions + clause (because it rained).",
+   "why": "'because of' needs a noun, but a full clause follows, so it must be 'because'",
+   "trap": {
+    "bad": "because of",
+    "badNote": "'of' seems to link to the noun 'the soil', but the soil has its own verb 'cannot support'",
+    "good": "because",
+    "goodNote": "conjunction that introduces the clause 'the soil cannot ... support'"
+   },
+   "others": {
+    "0": "has long: correct present perfect with 'long' for an ongoing action",
+    "1": "the height: correct 'the' + noun specified by 'of new buildings'",
+    "2": "to protect: correct infinitive of purpose"
+   }
+  }
  },
  {
   "id": "P10-S01",
@@ -28584,7 +39268,68 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Equality comparison: the pattern is \"as + adverb + as\", so \"as highly as\" is correct. \"as highly than\" wrongly mixes the equality pattern with \"than\", which follows only comparative forms, and \"highly as\" is missing the first \"as\".",
-  "full": "In several blind taste tests, ordinary consumers rated inexpensive sparkling wines as highly as bottles costing many times more, suggesting that price strongly shapes how quality is perceived."
+  "full": "In several blind taste tests, ordinary consumers rated inexpensive sparkling wines as highly as bottles costing many times more, suggesting that price strongly shapes how quality is perceived.",
+  "ex": {
+   "hint": "Equality comparison → as + adverb + as → 'as highly as'",
+   "parse": [
+    [
+     "In several blind taste tests,",
+     "X"
+    ],
+    [
+     "ordinary consumers",
+     "S"
+    ],
+    [
+     "rated",
+     "V"
+    ],
+    [
+     "inexpensive sparkling wines",
+     "O"
+    ],
+    [
+     "as highly as",
+     "T"
+    ],
+    [
+     "bottles",
+     "O"
+    ],
+    [
+     "costing many times more,",
+     "X"
+    ],
+    [
+     "suggesting that price strongly shapes how quality is perceived.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "rated: main verb, modified by the adverb 'highly'"
+    ],
+    [
+     "T",
+     "as highly as: equality comparison needs 'as' on both sides"
+    ]
+   ],
+   "check": "Look for the first 'as' and match it with a second 'as'",
+   "rule": "An equality comparison uses as + adjective/adverb + as (as tall as, as quickly as). 'Than' goes only with comparatives (taller than).",
+   "why": "'as ... as' is the equality pattern, so 'as highly as' is complete",
+   "trap": {
+    "bad": "as highly than",
+    "badNote": "looks like a comparison, but 'than' only follows comparatives like 'more highly'",
+    "good": "as highly as",
+    "goodNote": "both halves of the 'as ... as' pattern are present"
+   },
+   "others": {
+    "0": "as highly than = mixes 'as' with 'than'; the two patterns cannot be combined",
+    "1": "as highly that = 'that' cannot complete an 'as ... as' comparison",
+    "3": "highly as = missing the first 'as' of the pattern"
+   }
+  }
  },
  {
   "id": "P10-S02",
@@ -28600,7 +39345,64 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "Inversion after a negative expression: when \"Not until ...\" begins a sentence, the main clause must be inverted as auxiliary + subject + base verb: \"did psychologists understand\". \"psychologists understood\" is not inverted, and \"understood psychologists\" inverts the main verb instead of an auxiliary.",
   "full": "Not until researchers began tracking children over several decades did psychologists understand how strongly early self-control predicts adult health and income.",
-  "qtype": "S11"
+  "qtype": "S11",
+  "ex": {
+   "hint": "'Not until' starts sentence → inversion → did + subject + base verb",
+   "parse": [
+    [
+     "Not until",
+     ""
+    ],
+    [
+     "researchers",
+     "S"
+    ],
+    [
+     "began",
+     "V"
+    ],
+    [
+     "tracking children",
+     "O"
+    ],
+    [
+     "over several decades",
+     "X"
+    ],
+    [
+     "did psychologists understand",
+     "T"
+    ],
+    [
+     "how strongly early self-control predicts adult health and income.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "researchers ... began: subject and verb of the 'Not until' clause"
+    ],
+    [
+     "T",
+     "did psychologists understand: auxiliary + subject + base verb after a negative opener"
+    ]
+   ],
+   "check": "Check if the sentence begins with a negative word",
+   "rule": "When a negative or limiting expression starts a sentence (Not until, Never, Only then), the main clause uses question order: auxiliary + subject + verb (Never have I seen; Not until noon did he leave).",
+   "why": "'Not until ...' forces inversion, so the auxiliary 'did' comes before 'psychologists'",
+   "trap": {
+    "bad": "psychologists understood",
+    "badNote": "a normal, complete clause, but after 'Not until' normal word order is wrong",
+    "good": "did psychologists understand",
+    "goodNote": "inverted order: 'did' + subject + base verb 'understand'"
+   },
+   "others": {
+    "0": "psychologists did understand = normal order with emphatic 'did'; not inverted",
+    "1": "psychologists understood = normal subject-verb order; inversion is required",
+    "2": "understood psychologists = inverts the main verb; English inverts with an auxiliary like 'did'"
+   }
+  }
  },
  {
   "id": "P10-S03",
@@ -28616,7 +39418,76 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "Quantifiers: \"vitamin C\" is an uncountable noun, so it takes \"much of\", which also agrees with the singular verb \"is\". \"many\" and \"a few\" are used only with plural countable nouns, and \"each\" refers to separate individual items.",
-  "full": "In freshly harvested spinach, much of the vitamin C is lost within a few days when the leaves are stored at room temperature rather than in a refrigerator."
+  "full": "In freshly harvested spinach, much of the vitamin C is lost within a few days when the leaves are stored at room temperature rather than in a refrigerator.",
+  "ex": {
+   "hint": "'vitamin C' is uncountable → singular 'is' → 'much of'",
+   "parse": [
+    [
+     "In freshly harvested spinach,",
+     "X"
+    ],
+    [
+     "much",
+     "T"
+    ],
+    [
+     "of the vitamin C",
+     "S"
+    ],
+    [
+     "is lost",
+     "V"
+    ],
+    [
+     "within a few days",
+     "X"
+    ],
+    [
+     "when",
+     ""
+    ],
+    [
+     "the leaves",
+     "S"
+    ],
+    [
+     "are stored",
+     "V"
+    ],
+    [
+     "at room temperature rather than in a refrigerator.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "of the vitamin C: an uncountable noun"
+    ],
+    [
+     "V",
+     "is lost: singular verb, fits an uncountable amount"
+    ],
+    [
+     "T",
+     "much: the quantifier for uncountable nouns"
+    ]
+   ],
+   "check": "Decide if the noun after 'of' is countable or uncountable",
+   "rule": "Use much/little with uncountable nouns (much water) and many/few/a few with plural countable nouns (many apples). 'Each' is for separate single items (each leaf).",
+   "why": "'vitamin C' cannot be counted, so 'much of' is correct and agrees with 'is'",
+   "trap": {
+    "bad": "many",
+    "badNote": "sounds natural for 'a lot', but it needs a plural countable noun",
+    "good": "much",
+    "goodNote": "the quantifier for an uncountable amount like vitamin C"
+   },
+   "others": {
+    "1": "many = only for plural countable nouns; 'vitamin C' is uncountable",
+    "2": "a few = only for plural countable nouns, and it would need 'are'",
+    "3": "each = refers to separate individual items, not an amount of a substance"
+   }
+  }
  },
  {
   "id": "P10-S04",
@@ -28632,7 +39503,88 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Modal + perfect: a confident conclusion about the past is expressed with \"must have\" + past participle, so \"must have brewed\" is correct. \"must brew\" refers to the present or to obligation, and \"must had brewed\" is wrong because a modal is always followed by the base form \"have\".",
-  "full": "Because storage jars unearthed at the ancient village contain chemical residues of fermented barley, archaeologists conclude that its inhabitants must have brewed a form of beer more than five thousand years ago."
+  "full": "Because storage jars unearthed at the ancient village contain chemical residues of fermented barley, archaeologists conclude that its inhabitants must have brewed a form of beer more than five thousand years ago.",
+  "ex": {
+   "hint": "Conclusion about the past → must have + past participle",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "storage jars",
+     "S"
+    ],
+    [
+     "unearthed at the ancient village",
+     "X"
+    ],
+    [
+     "contain",
+     "V"
+    ],
+    [
+     "chemical residues of fermented barley,",
+     "O"
+    ],
+    [
+     "archaeologists",
+     "S"
+    ],
+    [
+     "conclude",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "its inhabitants",
+     "S"
+    ],
+    [
+     "must have brewed",
+     "T"
+    ],
+    [
+     "a form of beer",
+     "O"
+    ],
+    [
+     "more than five thousand years ago.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its inhabitants: subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "must have brewed: modal + have + past participle for a past conclusion"
+    ],
+    [
+     "O",
+     "a form of beer: object of 'brewed'"
+    ]
+   ],
+   "check": "Look for a past time phrase like 'years ago'",
+   "rule": "Modal + have + past participle talks about the past: 'must have' = a confident conclusion (She must have left early). A modal is always followed by a base form (must have, not must had).",
+   "why": "'five thousand years ago' is past and the evidence leads to a conclusion, so 'must have brewed'",
+   "trap": {
+    "bad": "must brew",
+    "badNote": "'must' fits a conclusion, but 'must brew' is present or an obligation",
+    "good": "must have brewed",
+    "goodNote": "a confident guess about a finished past action"
+   },
+   "others": {
+    "0": "must brew = present tense or obligation; the action is in the past",
+    "1": "must have brewing = 'have' must be followed by a past participle, not -ing",
+    "3": "must had brewed = a modal takes the base form 'have', never 'had'"
+   }
+  }
  },
  {
   "id": "P10-S05",
@@ -28648,7 +39600,68 @@ const masterQuestions = [
   "answer": 3,
   "explanation": "Noun clause as subject: the subject of the sentence is a noun clause, and the correct marker is \"Whether\". \"If\" cannot introduce a noun clause in subject position, and \"Because\" forms an adverb clause, leaving the verb \"affects\" without a subject.",
   "full": "Whether students space their study sessions over several days rather than cramming them into one night strongly affects how much they remember weeks later.",
-  "qtype": "S09"
+  "qtype": "S09",
+  "ex": {
+   "hint": "Verb 'affects' needs a subject → noun clause → 'Whether'",
+   "parse": [
+    [
+     "Whether",
+     "T"
+    ],
+    [
+     "students",
+     "S"
+    ],
+    [
+     "space",
+     "V"
+    ],
+    [
+     "their study sessions",
+     "O"
+    ],
+    [
+     "over several days rather than cramming them into one night",
+     "X"
+    ],
+    [
+     "strongly",
+     ""
+    ],
+    [
+     "affects",
+     "V"
+    ],
+    [
+     "how much they remember weeks later.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whether: starts a noun clause that is the subject of the sentence"
+    ],
+    [
+     "V",
+     "affects: the main verb; its subject is the whole 'Whether' clause"
+    ]
+   ],
+   "check": "Find the main verb and ask what its subject is",
+   "rule": "A noun clause can be the subject of a sentence (Whether he comes is unclear; What she said surprised me). 'If' cannot begin a subject noun clause, and 'because' makes an adverb clause.",
+   "why": "'Whether ... night' is a noun clause that serves as the subject of 'affects'",
+   "trap": {
+    "bad": "If",
+    "badNote": "'if' can mean 'whether' after a verb, but it cannot start a subject clause",
+    "good": "Whether",
+    "goodNote": "introduces a noun clause that works as the subject of 'affects'"
+   },
+   "others": {
+    "0": "If = cannot introduce a noun clause in subject position",
+    "1": "That whether = two clause markers together; only one is needed",
+    "2": "Because = makes an adverb clause, so 'affects' is left with no subject"
+   }
+  }
  },
  {
   "id": "P10-S06",
@@ -28664,7 +39677,80 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Third conditional with inversion and no \"if\": \"Had + subject + past participle\" (= If farmers had adopted). \"If had\" is wrong because \"if\" cannot be used together with inversion, and \"Were\" cannot be followed by the active past participle \"adopted\".",
   "full": "Had farmers in the region adopted drought-resistant maize varieties earlier, the losses from the prolonged dry season would have been far smaller.",
-  "qtype": "S12"
+  "qtype": "S12",
+  "ex": {
+   "hint": "No 'if' + 'would have been' → inverted third conditional → 'Had'",
+   "parse": [
+    [
+     "Had",
+     "T"
+    ],
+    [
+     "farmers",
+     "S"
+    ],
+    [
+     "in the region",
+     "X"
+    ],
+    [
+     "adopted",
+     "V"
+    ],
+    [
+     "drought-resistant maize varieties",
+     "O"
+    ],
+    [
+     "earlier,",
+     ""
+    ],
+    [
+     "the losses",
+     "S"
+    ],
+    [
+     "from the prolonged dry season",
+     "X"
+    ],
+    [
+     "would have been",
+     "V"
+    ],
+    [
+     "far smaller.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had: replaces 'if' in a past unreal condition"
+    ],
+    [
+     "V",
+     "adopted: past participle after 'Had'"
+    ],
+    [
+     "V",
+     "would have been: third conditional result"
+    ]
+   ],
+   "check": "Look at the result clause verb: 'would have been'",
+   "rule": "In a third conditional, 'if' can be dropped by putting 'had' before the subject (Had I known = If I had known). Do not use 'if' and inversion together.",
+   "why": "'Had farmers ... adopted' = 'If farmers had adopted', matching 'would have been'",
+   "trap": {
+    "bad": "If had",
+    "badNote": "'if' signals a condition, but it cannot be combined with inversion",
+    "good": "Had",
+    "goodNote": "inverted 'had' + subject + past participle = a past unreal condition"
+   },
+   "others": {
+    "0": "If had = 'if' and inversion cannot be used together",
+    "2": "Have = present form; a past unreal condition needs 'had'",
+    "3": "Were = used for 'be' conditions; it cannot go with the active participle 'adopted'"
+   }
+  }
  },
  {
   "id": "P10-S07",
@@ -28680,7 +39766,72 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Appositive: between the two commas a noun phrase that describes \"Jean Piaget\" is needed. \"was a Swiss psychologist...\" adds a verb, giving the sentence two main verbs, and \"he was...\" adds an unnecessary subject and verb.",
   "full": "Jean Piaget, a Swiss psychologist who studied cognitive development, proposed that children pass through a series of distinct stages as their capacity for logical thought develops.",
-  "qtype": "S08"
+  "qtype": "S08",
+  "ex": {
+   "hint": "Between commas after a name → noun phrase appositive → no verb",
+   "parse": [
+    [
+     "Jean Piaget,",
+     "S"
+    ],
+    [
+     "a Swiss psychologist who studied cognitive development,",
+     "T"
+    ],
+    [
+     "proposed",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "children",
+     "S"
+    ],
+    [
+     "pass",
+     "V"
+    ],
+    [
+     "through a series of distinct stages",
+     "X"
+    ],
+    [
+     "as their capacity for logical thought develops.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Jean Piaget: subject of the sentence"
+    ],
+    [
+     "V",
+     "proposed: the main verb"
+    ],
+    [
+     "T",
+     "a Swiss psychologist ...: noun phrase that renames 'Jean Piaget'"
+    ]
+   ],
+   "check": "Find the main verb; the part between commas cannot add another",
+   "rule": "An appositive is a noun phrase that renames the noun before it, set off by commas (My neighbor, a retired teacher, loves gardening). It has no main verb of its own.",
+   "why": "the noun phrase renames Piaget, and 'proposed' stays the only main verb",
+   "trap": {
+    "bad": "was a Swiss psychologist who studied cognitive development",
+    "badNote": "reads like a fact about Piaget, but 'was' adds a second main verb",
+    "good": "a Swiss psychologist who studied cognitive development",
+    "goodNote": "a noun phrase that describes Piaget, with no extra main verb"
+   },
+   "others": {
+    "0": "was a Swiss psychologist ... = adds a main verb; the sentence already has 'proposed'",
+    "2": "he was a Swiss psychologist ... = adds a new subject and verb, making a run-on",
+    "3": "who a Swiss psychologist studied ... = scrambled order; it does not form a correct clause"
+   }
+  }
  },
  {
   "id": "P10-S08",
@@ -28696,7 +39847,80 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "Double comparative: the structure is \"The more ..., the more ...\", so the second half must also begin with \"the\": \"the more likely they are\". \"more likely\" is missing \"the\", and \"they are more likely\" creates a duplicate subject and verb.",
   "full": "The more frequently children encounter a particular food in early childhood, the more likely they are to accept it as part of their regular diet later in life.",
-  "qtype": "S16"
+  "qtype": "S16",
+  "ex": {
+   "hint": "'The more ...,' → second half also starts with 'the' + comparative",
+   "parse": [
+    [
+     "The more frequently",
+     ""
+    ],
+    [
+     "children",
+     "S"
+    ],
+    [
+     "encounter",
+     "V"
+    ],
+    [
+     "a particular food",
+     "O"
+    ],
+    [
+     "in early childhood,",
+     "X"
+    ],
+    [
+     "the more likely",
+     "T"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "to accept it",
+     "O"
+    ],
+    [
+     "as part of their regular diet later in life.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "children ... encounter: subject and verb of the first half"
+    ],
+    [
+     "T",
+     "the more likely: 'the' + comparative, matching 'The more frequently'"
+    ],
+    [
+     "S",
+     "they are: subject and verb of the second half"
+    ]
+   ],
+   "check": "If a sentence starts with 'The more', look for a second 'the'",
+   "rule": "A double comparative uses the + comparative in both halves: The more you practice, the better you get (The sooner, the better).",
+   "why": "the first half begins 'The more frequently', so the second must begin 'the more likely'",
+   "trap": {
+    "bad": "more likely",
+    "badNote": "has the comparative, but it drops 'the' needed in the second half",
+    "good": "the more likely",
+    "goodNote": "completes the pattern 'The more ..., the more ...'"
+   },
+   "others": {
+    "1": "more likely = missing 'the'; both halves need it",
+    "2": "the likelier than = 'than' does not belong in this pattern",
+    "3": "they are more likely = repeats 'they are', which already follows the blank"
+   }
+  }
  },
  {
   "id": "P10-S09",
@@ -28712,7 +39936,60 @@ const masterQuestions = [
   "answer": 1,
   "explanation": "Passive with the present perfect: the cultivars were developed by someone (\"by plant breeders\"), so the passive is needed, and \"Since\" calls for the present perfect: \"have been developed\". \"have developed\" is active, so it does not fit with the agent \"by plant breeders\".",
   "full": "Since the early twentieth century, thousands of new wheat cultivars have been developed by plant breeders seeking higher yields and greater resistance to disease.",
-  "qtype": "S18"
+  "qtype": "S18",
+  "ex": {
+   "hint": "Cultivars receive the action + 'Since' → present perfect passive",
+   "parse": [
+    [
+     "Since the early twentieth century,",
+     "X"
+    ],
+    [
+     "thousands of new wheat cultivars",
+     "S"
+    ],
+    [
+     "have been developed",
+     "T"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "by plant breeders",
+     ""
+    ],
+    [
+     "seeking higher yields and greater resistance to disease.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "thousands of new wheat cultivars: plural, and they receive the action"
+    ],
+    [
+     "T",
+     "have been developed: present perfect passive (have been + past participle)"
+    ]
+   ],
+   "check": "Ask who does the action: here 'by plant breeders'",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The bridge was built by engineers). 'Since + time' calls for the present perfect (have been built).",
+   "why": "breeders develop cultivars, so the passive is needed, and 'Since' needs 'have been'",
+   "trap": {
+    "bad": "have developed",
+    "badNote": "right tense for 'Since', but active voice says the cultivars did the developing",
+    "good": "have been developed",
+    "goodNote": "present perfect passive; the cultivars were developed by breeders"
+   },
+   "others": {
+    "0": "have developed = active; it does not fit the agent 'by plant breeders'",
+    "2": "were developing = active and past progressive; wrong voice and wrong tense with 'Since'",
+    "3": "had been developing = active past perfect progressive; wrong voice and tense"
+   }
+  }
  },
  {
   "id": "P10-S10",
@@ -28728,7 +40005,64 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "Word order of modifiers: a quantity word comes first, then size, then material, so \"several low wooden shelves\" is correct. \"several wooden low shelves\" puts the material before the size, and the other options move \"several\" out of its required first position.",
-  "full": "To encourage children to work independently, Montessori classrooms, which emphasize practical skills such as pouring, sorting, and buttoning, are typically furnished with several low wooden shelves."
+  "full": "To encourage children to work independently, Montessori classrooms, which emphasize practical skills such as pouring, sorting, and buttoning, are typically furnished with several low wooden shelves.",
+  "ex": {
+   "hint": "Adjective order → quantity → size → material → noun",
+   "parse": [
+    [
+     "To encourage children to work independently,",
+     "X"
+    ],
+    [
+     "Montessori classrooms,",
+     "S"
+    ],
+    [
+     "which emphasize practical skills such as pouring, sorting, and buttoning,",
+     "X"
+    ],
+    [
+     "are typically furnished",
+     "V"
+    ],
+    [
+     "with",
+     ""
+    ],
+    [
+     "several low wooden shelves.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Montessori classrooms: plural subject"
+    ],
+    [
+     "V",
+     "are typically furnished: passive main verb"
+    ],
+    [
+     "T",
+     "several low wooden shelves: quantity + size + material + noun"
+    ]
+   ],
+   "check": "Put the quantity word first, then order the adjectives",
+   "rule": "Modifiers before a noun follow a fixed order: quantity, opinion, size, age, shape, color, origin, material (two small red boxes; several old wooden chairs).",
+   "why": "'several' (quantity) + 'low' (size) + 'wooden' (material) is the natural order",
+   "trap": {
+    "bad": "several wooden low shelves",
+    "badNote": "'several' is correctly first, but material comes before size",
+    "good": "several low wooden shelves",
+    "goodNote": "size 'low' comes before material 'wooden'"
+   },
+   "others": {
+    "0": "wooden several low shelves = 'several' must come first, before the adjectives",
+    "1": "low several wooden shelves = 'several' cannot come after an adjective",
+    "2": "several wooden low shelves = material 'wooden' should follow size 'low'"
+   }
+  }
  },
  {
   "id": "P10-S11",
@@ -28744,7 +40078,72 @@ const masterQuestions = [
   ],
   "answer": 0,
   "explanation": "Missing subject and verb: the sentence needs a main clause, and \"Several studies have found\" supplies both the subject and the finite verb that takes the \"that\" clause as its object. \"Several studies finding\" has no finite verb, and \"That several studies have found\" turns the words into a noun clause that is left without a main verb.",
-  "full": "Several studies have found that students who take lecture notes by hand answer conceptual questions more accurately than classmates who type their notes on laptops."
+  "full": "Several studies have found that students who take lecture notes by hand answer conceptual questions more accurately than classmates who type their notes on laptops.",
+  "ex": {
+   "hint": "No main clause before 'that' → need subject + finite verb",
+   "parse": [
+    [
+     "Several studies have found",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "students",
+     "S"
+    ],
+    [
+     "who take lecture notes by hand",
+     "X"
+    ],
+    [
+     "answer",
+     "V"
+    ],
+    [
+     "conceptual questions",
+     "O"
+    ],
+    [
+     "more accurately",
+     ""
+    ],
+    [
+     "than classmates who type their notes on laptops.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Several studies have found: subject + finite verb of the main clause"
+    ],
+    [
+     "S",
+     "students ... answer: subject and verb of the 'that' clause"
+    ],
+    [
+     "O",
+     "that ...: the noun clause is the object of 'have found'"
+    ]
+   ],
+   "check": "Check whether the sentence has a main subject and verb",
+   "rule": "Every sentence needs a main clause with a subject and a finite verb. A 'that' clause can be the object of that verb (Experts believe that it works).",
+   "why": "'Several studies have found' gives the subject and verb, and the 'that' clause is its object",
+   "trap": {
+    "bad": "That several studies have found",
+    "badNote": "contains a verb, but 'That' turns it into a noun clause with no main verb",
+    "good": "Several studies have found",
+    "goodNote": "a real main clause: subject 'studies' + finite verb 'have found'"
+   },
+   "others": {
+    "1": "Several studies finding = '-ing' alone is not a finite verb, so there is no main verb",
+    "2": "That several studies have found = becomes a noun clause, and the sentence has no main verb",
+    "3": "Having found several studies = a participle phrase with no main subject or verb; meaning is wrong too"
+   }
+  }
  },
  {
   "id": "P10-S12",
@@ -28760,7 +40159,80 @@ const masterQuestions = [
   ],
   "answer": 3,
   "explanation": "Prepositional phrase: the preposition \"For\" + the noun phrase \"much of the early nineteenth century\" correctly states the time span. \"While\" and \"When\" are conjunctions that need a subject and verb after them, and \"It was during much\" would require \"that\" to form a cleft sentence.",
-  "full": "For much of the early nineteenth century, most European children received little or no formal schooling, but by 1900 compulsory primary education had become common across the continent."
+  "full": "For much of the early nineteenth century, most European children received little or no formal schooling, but by 1900 compulsory primary education had become common across the continent.",
+  "ex": {
+   "hint": "Blank + noun phrase, no verb → preposition 'For' + time span",
+   "parse": [
+    [
+     "For much",
+     "T"
+    ],
+    [
+     "of the early nineteenth century,",
+     "X"
+    ],
+    [
+     "most European children",
+     "S"
+    ],
+    [
+     "received",
+     "V"
+    ],
+    [
+     "little or no formal schooling,",
+     "O"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "by 1900",
+     "X"
+    ],
+    [
+     "compulsory primary education",
+     "S"
+    ],
+    [
+     "had become",
+     "V"
+    ],
+    [
+     "common across the continent.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "For much: preposition + noun phrase showing a length of time"
+    ],
+    [
+     "S",
+     "most European children: subject of the first main clause"
+    ],
+    [
+     "V",
+     "received: verb of the first main clause"
+    ]
+   ],
+   "check": "Check if a verb follows the blank; no verb means a preposition",
+   "rule": "A preposition is followed by a noun phrase (for much of the year, during the war). A conjunction like while/when needs a subject and verb (while he slept).",
+   "why": "'For' + 'much of the early nineteenth century' states a time span without needing a verb",
+   "trap": {
+    "bad": "While much",
+    "badNote": "'while' talks about time, but it is a conjunction and needs a subject + verb",
+    "good": "For much",
+    "goodNote": "a preposition, so a noun phrase can follow it"
+   },
+   "others": {
+    "0": "While much = a conjunction; no subject and verb follow it",
+    "1": "When much = a conjunction; it needs a clause, not just a noun phrase",
+    "2": "It was during much = a cleft opener that would need 'that' and a different sentence"
+   }
+  }
  },
  {
   "id": "P10-S13",
@@ -28776,7 +40248,64 @@ const masterQuestions = [
   "answer": 0,
   "explanation": "Reduced adverb clause with passive meaning: \"Once (they are) harvested\", because the fruits and vegetables are harvested; they do not harvest anything. \"Once harvesting\" has an active meaning, so its implied subject is wrong, and \"Once were harvested\" is missing a subject.",
   "full": "Once harvested from the field, many fruits and vegetables continue to respire, which is why rapid cooling is essential for preserving their quality during transport.",
-  "qtype": "S05"
+  "qtype": "S05",
+  "ex": {
+   "hint": "Fruits are harvested (passive) → Once + past participle",
+   "parse": [
+    [
+     "Once harvested",
+     "T"
+    ],
+    [
+     "from the field,",
+     "X"
+    ],
+    [
+     "many fruits and vegetables",
+     "S"
+    ],
+    [
+     "continue",
+     "V"
+    ],
+    [
+     "to respire,",
+     "O"
+    ],
+    [
+     "which is why rapid cooling is essential for preserving their quality during transport.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many fruits and vegetables: the hidden subject of 'harvested'"
+    ],
+    [
+     "V",
+     "continue: main verb"
+    ],
+    [
+     "T",
+     "Once harvested: reduced clause with passive meaning"
+    ]
+   ],
+   "check": "Ask: does the subject do the action or receive it?",
+   "rule": "An adverb clause can be shortened to once/when/after + participle if its subject matches the main subject. Use -ing for active (After eating, we left) and the past participle for passive (Once cooked, the rice is soft).",
+   "why": "fruits are harvested by people, so the passive 'Once (they are) harvested' fits",
+   "trap": {
+    "bad": "Once harvesting",
+    "badNote": "a normal reduced clause, but it says the fruits do the harvesting",
+    "good": "Once harvested",
+    "goodNote": "= once they are harvested; passive meaning"
+   },
+   "others": {
+    "1": "Once harvesting = active meaning; the fruits do not harvest anything",
+    "2": "Once they harvested = active voice; 'they' would be harvesting, not being harvested",
+    "3": "Once were harvested = missing a subject before 'were'"
+   }
+  }
  },
  {
   "id": "P10-S14",
@@ -28792,7 +40321,72 @@ const masterQuestions = [
   "answer": 2,
   "explanation": "Parallel structure: items in a series must match \"better attendance\" and \"higher concentration\", so the third must also be a noun phrase, \"fewer disciplinary problems\". \"students misbehave less often\" is a clause, so it is not parallel with the two noun phrases before it.",
   "full": "Effective school breakfast programs have been linked to better attendance, higher concentration in morning lessons, and fewer disciplinary problems.",
-  "qtype": "S23"
+  "qtype": "S23",
+  "ex": {
+   "hint": "Series after 'linked to' → noun phrases → 'fewer disciplinary problems'",
+   "parse": [
+    [
+     "Effective school breakfast programs",
+     "S"
+    ],
+    [
+     "have been linked",
+     "V"
+    ],
+    [
+     "to",
+     ""
+    ],
+    [
+     "better attendance,",
+     "O"
+    ],
+    [
+     "higher concentration",
+     "O"
+    ],
+    [
+     "in morning lessons,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "fewer disciplinary problems.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have been linked to: followed by noun phrases"
+    ],
+    [
+     "O",
+     "better attendance, higher concentration: adjective + noun phrases"
+    ],
+    [
+     "T",
+     "fewer disciplinary problems: same noun-phrase form"
+    ]
+   ],
+   "check": "Look at the form of the first items in the list",
+   "rule": "Items joined by 'and' must have the same grammatical form (reading, writing, and speaking; cheap, fast, and safe).",
+   "why": "the first two items are adjective + noun phrases, so the third must be one too",
+   "trap": {
+    "bad": "students misbehave less often",
+    "badNote": "the meaning fits, but it is a full clause, not a noun phrase",
+    "good": "fewer disciplinary problems",
+    "goodNote": "adjective + noun, parallel with 'better attendance'"
+   },
+   "others": {
+    "0": "students misbehave less often = a clause; not parallel with the noun phrases",
+    "1": "to reduce misbehavior = an infinitive; the list needs noun phrases",
+    "3": "they lower disciplinary problems = a clause with its own subject and verb"
+   }
+  }
  },
  {
   "id": "P10-S15",
@@ -28808,7 +40402,72 @@ const masterQuestions = [
   ],
   "answer": 2,
   "explanation": "Second conditional: an unreal present condition uses the simple past in the if-clause to match \"would decline\" in the result clause, so \"If people ate\" is correct. \"If people would eat\" wrongly places \"would\" in the if-clause, and \"will eat\" and \"have eaten\" do not match the hypothetical result.",
-  "full": "If people ate more fiber-rich whole grains and fewer refined ones, many nutritionists believe, the incidence of type 2 diabetes would decline considerably in most industrialized countries."
+  "full": "If people ate more fiber-rich whole grains and fewer refined ones, many nutritionists believe, the incidence of type 2 diabetes would decline considerably in most industrialized countries.",
+  "ex": {
+   "hint": "Result 'would decline' → unreal present → if + simple past",
+   "parse": [
+    [
+     "If people ate",
+     "T"
+    ],
+    [
+     "more fiber-rich whole grains and fewer refined ones,",
+     "O"
+    ],
+    [
+     "many nutritionists believe,",
+     "X"
+    ],
+    [
+     "the incidence",
+     "S"
+    ],
+    [
+     "of type 2 diabetes",
+     "X"
+    ],
+    [
+     "would decline",
+     "V"
+    ],
+    [
+     "considerably",
+     ""
+    ],
+    [
+     "in most industrialized countries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "If people ate: simple past in the if-clause"
+    ],
+    [
+     "S",
+     "the incidence: subject of the result clause"
+    ],
+    [
+     "V",
+     "would decline: the result of an unreal condition"
+    ]
+   ],
+   "check": "Look at the verb in the result clause",
+   "rule": "Second conditional: if + simple past, would + base verb (If I had time, I would help). Do not put 'would' in the if-clause.",
+   "why": "'would decline' signals an unreal present, so the if-clause uses the past 'ate'",
+   "trap": {
+    "bad": "If people would eat",
+    "badNote": "echoes 'would' in the result, but 'would' does not go in the if-clause",
+    "good": "If people ate",
+    "goodNote": "simple past for a hypothetical condition"
+   },
+   "others": {
+    "0": "If people would eat = 'would' belongs only in the result clause",
+    "1": "If people will eat = a real future condition; does not match 'would decline'",
+    "3": "If people have eaten = present perfect; does not match the hypothetical result"
+   }
+  }
  },
  {
   "id": "P10-W01",
@@ -28862,7 +40521,72 @@ const masterQuestions = [
   "answer": 0,
   "correction": "Despite → Although",
   "explanation": "Connector misuse: \"Despite\" is a preposition and cannot introduce a full clause with a subject and verb (\"many parents believe\"), so it must be replaced with the conjunction \"Although\". \"even when\" correctly introduces the final clause.",
-  "full": "Although many parents believe that sugar makes children hyperactive, controlled studies have consistently failed to find any such effect, even when the children consumed large amounts."
+  "full": "Although many parents believe that sugar makes children hyperactive, controlled studies have consistently failed to find any such effect, even when the children consumed large amounts.",
+  "ex": {
+   "hint": "Subject + verb follow → need a conjunction → 'Although'",
+   "parse": [
+    [
+     "Although",
+     "T"
+    ],
+    [
+     "many parents",
+     "S"
+    ],
+    [
+     "believe",
+     "V"
+    ],
+    [
+     "that sugar makes children hyperactive,",
+     "O"
+    ],
+    [
+     "controlled studies",
+     "S"
+    ],
+    [
+     "have consistently failed",
+     "V"
+    ],
+    [
+     "to find any such effect,",
+     "O"
+    ],
+    [
+     "even when the children consumed large amounts.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Although: a conjunction that can introduce a clause"
+    ],
+    [
+     "S",
+     "many parents: subject of the contrast clause"
+    ],
+    [
+     "V",
+     "believe: its verb, so a full clause follows"
+    ]
+   ],
+   "check": "Check if a full clause or just a noun follows the connector",
+   "rule": "'Despite' is a preposition and takes a noun or -ing (despite the rain). 'Although' is a conjunction and takes a subject + verb (although it rained).",
+   "why": "'Despite' cannot introduce 'many parents believe', a full clause; use 'Although'",
+   "trap": {
+    "bad": "Despite",
+    "badNote": "the contrast meaning is right, but a preposition cannot take a clause",
+    "good": "Although",
+    "goodNote": "same contrast, and a conjunction can introduce a clause"
+   },
+   "others": {
+    "1": "controlled: correct adjective (past participle) describing 'studies'",
+    "2": "failed: correct past participle in 'have failed', followed by 'to find'",
+    "3": "even when: correct conjunction introducing the final clause"
+   }
+  }
  },
  {
   "id": "P10-W02",
@@ -28920,7 +40644,76 @@ const masterQuestions = [
   "correction": "consistent → consistently",
   "explanation": "Adjective vs. adverb: the word that modifies the verb \"praised\" must be an adverb, so \"consistent\" must be replaced with \"consistently\".",
   "full": "Children who are consistently praised for effort rather than ability are more likely to choose challenging tasks and to recover quickly from setbacks.",
-  "qtype": "W06"
+  "qtype": "W06",
+  "ex": {
+   "hint": "Word before verb 'praised' → modifies a verb → adverb 'consistently'",
+   "parse": [
+    [
+     "Children",
+     "S"
+    ],
+    [
+     "who are",
+     ""
+    ],
+    [
+     "consistently",
+     "T"
+    ],
+    [
+     "praised",
+     ""
+    ],
+    [
+     "for effort rather than ability",
+     "X"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "more likely",
+     "O"
+    ],
+    [
+     "to choose challenging tasks",
+     ""
+    ],
+    [
+     "and to recover quickly from setbacks.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Children: subject of 'are'"
+    ],
+    [
+     "V",
+     "are: main verb"
+    ],
+    [
+     "T",
+     "consistently: an adverb because it modifies the verb 'praised'"
+    ]
+   ],
+   "check": "Ask what the underlined word describes",
+   "rule": "Adjectives describe nouns (a consistent player); adverbs describe verbs, adjectives or other adverbs (praised consistently, consistently praised).",
+   "why": "'consistent' modifies the verb 'praised', so it must be the adverb 'consistently'",
+   "trap": {
+    "bad": "consistent",
+    "badNote": "looks like an adjective after 'are', but it describes 'praised', a verb",
+    "good": "consistently",
+    "goodNote": "the adverb that tells how often they are praised"
+   },
+   "others": {
+    "1": "more likely: correct comparative of 'likely', followed by 'to choose'",
+    "2": "and: correctly joins 'to choose' and 'to recover'",
+    "3": "from: correct preposition in 'recover from'"
+   }
+  }
  },
  {
   "id": "P10-W03",
@@ -28978,7 +40771,72 @@ const masterQuestions = [
   "correction": "less → fewer",
   "explanation": "\"Gallons\" is a plural countable noun, so the comparison word is \"fewer\", not \"less\", which is used with uncountable nouns.",
   "full": "Drip irrigation, which delivers water directly to plant roots, allows farmers to grow crops with considerably fewer gallons of water than flood irrigation requires.",
-  "qtype": "W10"
+  "qtype": "W10",
+  "ex": {
+   "hint": "'gallons' is plural countable → 'fewer', not 'less'",
+   "parse": [
+    [
+     "Drip irrigation,",
+     "S"
+    ],
+    [
+     "which delivers water directly to plant roots,",
+     "X"
+    ],
+    [
+     "allows",
+     "V"
+    ],
+    [
+     "farmers",
+     "O"
+    ],
+    [
+     "to grow crops",
+     ""
+    ],
+    [
+     "with considerably",
+     ""
+    ],
+    [
+     "fewer",
+     "T"
+    ],
+    [
+     "gallons of water than flood irrigation requires.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Drip irrigation: singular subject"
+    ],
+    [
+     "V",
+     "allows: singular verb"
+    ],
+    [
+     "T",
+     "fewer: used with the plural countable noun 'gallons'"
+    ]
+   ],
+   "check": "Look at the noun right after 'less' or 'fewer'",
+   "rule": "Use fewer with plural countable nouns (fewer cars, fewer gallons) and less with uncountable nouns (less water, less time).",
+   "why": "'gallons' can be counted, so 'less' must be 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "sounds natural next to 'water', but the noun it modifies is 'gallons'",
+    "good": "fewer",
+    "goodNote": "the right word for a plural countable noun"
+   },
+   "others": {
+    "0": "which: correct relative pronoun for a thing, in a clause set off by commas",
+    "1": "allows: correct singular verb for 'Drip irrigation' (allow + object + to-verb)",
+    "2": "considerably: correct adverb modifying 'fewer'"
+   }
+  }
  },
  {
   "id": "P10-W04",
@@ -29036,7 +40894,60 @@ const masterQuestions = [
   "correction": "its → their",
   "explanation": "Pronoun-antecedent agreement: the pronoun must agree with the plural antecedent \"farmers\", so \"its\" must be replaced with \"their\".",
   "full": "Many farmers in semi-arid regions have changed their planting schedules in response to increasingly unpredictable rainfall.",
-  "qtype": "W03"
+  "qtype": "W03",
+  "ex": {
+   "hint": "Pronoun points back to 'farmers' → plural → 'their'",
+   "parse": [
+    [
+     "Many farmers",
+     "S"
+    ],
+    [
+     "in semi-arid regions",
+     "X"
+    ],
+    [
+     "have changed",
+     "V"
+    ],
+    [
+     "their",
+     "T"
+    ],
+    [
+     "planting schedules",
+     "O"
+    ],
+    [
+     "in response to increasingly unpredictable rainfall.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many farmers: plural noun, the antecedent"
+    ],
+    [
+     "T",
+     "their: plural possessive to match 'farmers'"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun must agree in number with its antecedent: plural nouns take they/their (the farmers and their crops), singular nouns take it/its.",
+   "why": "'its' refers to 'farmers', which is plural, so it must be 'their'",
+   "trap": {
+    "bad": "its",
+    "badNote": "sounds possible near 'regions' or 'rainfall', but it refers back to the farmers",
+    "good": "their",
+    "goodNote": "= the farmers'; plural like 'farmers'"
+   },
+   "others": {
+    "0": "farmers: correct plural noun after 'Many'",
+    "2": "in response to: correct fixed phrase",
+    "3": "unpredictable: correct adjective describing 'rainfall'"
+   }
+  }
  },
  {
   "id": "P10-W05",
@@ -29094,7 +41005,68 @@ const masterQuestions = [
   "correction": "earliest crop → earliest crops",
   "explanation": "After \"one of the\", a plural noun must be used, so \"earliest crop\" must become \"earliest crops\".",
   "full": "One of the earliest crops domesticated in the Fertile Crescent was einkorn wheat, a hardy grain that is still grown in small quantities today.",
-  "qtype": "W08"
+  "qtype": "W08",
+  "ex": {
+   "hint": "'One of the' → plural noun → 'earliest crops'",
+   "parse": [
+    [
+     "One",
+     "S"
+    ],
+    [
+     "of the",
+     ""
+    ],
+    [
+     "earliest crops",
+     "T"
+    ],
+    [
+     "domesticated in the Fertile Crescent",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "einkorn wheat,",
+     "O"
+    ],
+    [
+     "a hardy grain that is still grown in small quantities today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "One: the singular subject"
+    ],
+    [
+     "T",
+     "earliest crops: plural noun after 'one of the'"
+    ],
+    [
+     "V",
+     "was: singular verb agreeing with 'One'"
+    ]
+   ],
+   "check": "After 'one of the', check that the noun is plural",
+   "rule": "'One of the' + plural noun picks one from a group (one of the best students), and the verb agrees with 'one' (One of the boys is late).",
+   "why": "'one of the' needs a group, so 'earliest crop' must be 'earliest crops'",
+   "trap": {
+    "bad": "earliest crop",
+    "badNote": "looks right because the verb 'was' is singular, but 'one of the' needs a plural noun",
+    "good": "earliest crops",
+    "goodNote": "the group the one item is chosen from"
+   },
+   "others": {
+    "1": "hardy: correct adjective describing 'grain'",
+    "2": "is: correct singular verb for 'a hardy grain', forming passive 'is grown'",
+    "3": "in small quantities: correct prepositional phrase"
+   }
+  }
  },
  {
   "id": "P10-W06",
@@ -29152,7 +41124,88 @@ const masterQuestions = [
   "answer": 2,
   "correction": "like → as",
   "explanation": "Comparison structure: \"the same\" is completed with \"as\", not \"like\", so \"the same age like\" must become \"the same age as\". The other parts, including \"at roughly\" and \"may\", are correct.",
-  "full": "Children who are bilingual from birth reach most language milestones at roughly the same age as monolingual children, although their vocabulary in each language may at first be somewhat smaller."
+  "full": "Children who are bilingual from birth reach most language milestones at roughly the same age as monolingual children, although their vocabulary in each language may at first be somewhat smaller.",
+  "ex": {
+   "hint": "'the same' → completed by 'as', not 'like'",
+   "parse": [
+    [
+     "Children",
+     "S"
+    ],
+    [
+     "who are bilingual from birth",
+     "X"
+    ],
+    [
+     "reach",
+     "V"
+    ],
+    [
+     "most language milestones",
+     "O"
+    ],
+    [
+     "at roughly the same age",
+     ""
+    ],
+    [
+     "as",
+     "T"
+    ],
+    [
+     "monolingual children,",
+     ""
+    ],
+    [
+     "although",
+     ""
+    ],
+    [
+     "their vocabulary",
+     "S"
+    ],
+    [
+     "in each language",
+     "X"
+    ],
+    [
+     "may at first be",
+     "V"
+    ],
+    [
+     "somewhat smaller.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Children: subject of 'reach'"
+    ],
+    [
+     "T",
+     "as: the word that completes 'the same ... as'"
+    ],
+    [
+     "S",
+     "their vocabulary ... may be: subject and verb of the 'although' clause"
+    ]
+   ],
+   "check": "When you see 'the same', look for 'as'",
+   "rule": "'The same' is always followed by 'as' (the same size as mine). 'Like' means 'similar to' and does not follow 'the same' (It looks like a cat).",
+   "why": "'the same age like' is wrong; the fixed pattern is 'the same age as'",
+   "trap": {
+    "bad": "like",
+    "badNote": "sounds like a comparison word, but 'the same' takes only 'as'",
+    "good": "as",
+    "goodNote": "completes the fixed pattern 'the same ... as'"
+   },
+   "others": {
+    "0": "reach: correct plural verb for 'Children'",
+    "1": "at roughly: correct; 'at' + an age, and 'roughly' = about",
+    "3": "may: correct modal, followed by the base verb 'be'"
+   }
+  }
  },
  {
   "id": "P10-W07",
@@ -29210,7 +41263,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "they → their",
   "explanation": "Possessive pronoun form: the noun \"consumption\" needs the possessive determiner \"their\", not the subject pronoun \"they\". \"sharply\" is correct because an adverb is needed to modify the verb \"increased\".",
-  "full": "Researchers who observed mealtimes in dozens of preschools found that when adults chose larger portion sizes, children sharply increased their consumption of vegetables and fruit."
+  "full": "Researchers who observed mealtimes in dozens of preschools found that when adults chose larger portion sizes, children sharply increased their consumption of vegetables and fruit.",
+  "ex": {
+   "hint": "Before noun 'consumption' → possessive determiner → 'their'",
+   "parse": [
+    [
+     "Researchers",
+     "S"
+    ],
+    [
+     "who observed mealtimes in dozens of preschools",
+     "X"
+    ],
+    [
+     "found",
+     "V"
+    ],
+    [
+     "that when adults chose larger portion sizes,",
+     ""
+    ],
+    [
+     "children",
+     "S"
+    ],
+    [
+     "sharply increased",
+     "V"
+    ],
+    [
+     "their",
+     "T"
+    ],
+    [
+     "consumption",
+     "O"
+    ],
+    [
+     "of vegetables and fruit.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "children: subject of 'increased', and the owner of the consumption"
+    ],
+    [
+     "V",
+     "sharply increased: verb that needs an object"
+    ],
+    [
+     "T",
+     "their: possessive form before the noun 'consumption'"
+    ]
+   ],
+   "check": "Check whether a noun comes right after the pronoun",
+   "rule": "Before a noun, use a possessive determiner (their books, his idea), not a subject pronoun (they, he).",
+   "why": "'they' cannot stand before the noun 'consumption'; the possessive 'their' is needed",
+   "trap": {
+    "bad": "they",
+    "badNote": "refers to the right people, but it is the subject form",
+    "good": "their",
+    "goodNote": "possessive form that goes before a noun"
+   },
+   "others": {
+    "0": "observed: correct past verb in the relative clause",
+    "1": "portion sizes: correct plural noun object of 'chose'",
+    "2": "sharply: correct adverb modifying 'increased'"
+   }
+  }
  },
  {
   "id": "P10-W08",
@@ -29268,7 +41390,72 @@ const masterQuestions = [
   "answer": 3,
   "correction": "the eight-weeks → the eight-week",
   "explanation": "Compound modifier: a number + noun used as an adjective before a noun stays singular, so \"the eight-weeks course\" must become \"the eight-week course\". \"those\" correctly refers back to \"participants\".",
-  "full": "Participants who completed the mindfulness program reported lower levels of stress than those on the waiting list, even six months after the eight-week course had ended."
+  "full": "Participants who completed the mindfulness program reported lower levels of stress than those on the waiting list, even six months after the eight-week course had ended.",
+  "ex": {
+   "hint": "Number + noun before a noun → singular → 'eight-week'",
+   "parse": [
+    [
+     "Participants",
+     "S"
+    ],
+    [
+     "who completed the mindfulness program",
+     "X"
+    ],
+    [
+     "reported",
+     "V"
+    ],
+    [
+     "lower levels of stress",
+     "O"
+    ],
+    [
+     "than those on the waiting list,",
+     ""
+    ],
+    [
+     "even six months after",
+     ""
+    ],
+    [
+     "the eight-week",
+     "T"
+    ],
+    [
+     "course",
+     "S"
+    ],
+    [
+     "had ended.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "course: the noun the compound modifies"
+    ],
+    [
+     "T",
+     "the eight-week: a hyphenated adjective, so the noun stays singular"
+    ]
+   ],
+   "check": "Check if a hyphenated number phrase comes before a noun",
+   "rule": "A number + noun used as an adjective before another noun takes the singular (a five-year plan, a ten-dollar bill), but the plural is used after it as a noun (five years).",
+   "why": "'eight-weeks' modifies 'course', so it must be singular: 'the eight-week course'",
+   "trap": {
+    "bad": "the eight-weeks",
+    "badNote": "'eight' suggests plural, but the phrase acts as an adjective",
+    "good": "the eight-week",
+    "goodNote": "compound adjectives do not take plural -s"
+   },
+   "others": {
+    "0": "completed: correct past verb in the relative clause",
+    "1": "reported: correct past main verb for 'Participants'",
+    "2": "those: correct plural pronoun for 'participants'"
+   }
+  }
  },
  {
   "id": "P10-W09",
@@ -29326,7 +41513,76 @@ const masterQuestions = [
   "correction": "to try → trying",
   "explanation": "Gerund vs. infinitive: the verb \"resist\" is followed by a gerund, not an infinitive, so \"to try\" must be replaced with \"trying\".",
   "full": "Although toddlers often resist trying unfamiliar vegetables, repeated exposure over several weeks can greatly increase their acceptance.",
-  "qtype": "W14"
+  "qtype": "W14",
+  "ex": {
+   "hint": "'resist' + gerund → 'resist trying'",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "toddlers",
+     "S"
+    ],
+    [
+     "often resist",
+     "V"
+    ],
+    [
+     "trying",
+     "T"
+    ],
+    [
+     "unfamiliar vegetables,",
+     "O"
+    ],
+    [
+     "repeated exposure",
+     "S"
+    ],
+    [
+     "over several weeks",
+     "X"
+    ],
+    [
+     "can greatly increase",
+     "V"
+    ],
+    [
+     "their acceptance.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "often resist: a verb that takes a gerund object"
+    ],
+    [
+     "T",
+     "trying: gerund after 'resist'"
+    ],
+    [
+     "S",
+     "repeated exposure: subject of 'can increase'"
+    ]
+   ],
+   "check": "Look at the verb before the underlined form",
+   "rule": "Some verbs take a gerund, not an infinitive: resist, avoid, enjoy, finish, consider (avoid eating, enjoy reading).",
+   "why": "'resist' is followed by a gerund, so 'to try' must be 'trying'",
+   "trap": {
+    "bad": "to try",
+    "badNote": "'try to' is common, but 'resist' needs a gerund",
+    "good": "trying",
+    "goodNote": "the gerund that 'resist' requires"
+   },
+   "others": {
+    "0": "often: correct frequency adverb before the main verb",
+    "2": "over: correct preposition for a time span ('over several weeks')",
+    "3": "can: correct modal followed by base verb 'increase'"
+   }
+  }
  },
  {
   "id": "P10-W10",
@@ -29384,7 +41640,68 @@ const masterQuestions = [
   "correction": "to review → reviewing",
   "explanation": "Parallel structure: items in the series must match \"testing\" and \"sleeping\" (gerunds), so \"to review\" must become \"reviewing\".",
   "full": "Effective study habits include reviewing notes daily, testing oneself frequently, and sleeping adequately before exams.",
-  "qtype": "W15"
+  "qtype": "W15",
+  "ex": {
+   "hint": "List of gerunds after 'include' → parallel → 'reviewing'",
+   "parse": [
+    [
+     "Effective study habits",
+     "S"
+    ],
+    [
+     "include",
+     "V"
+    ],
+    [
+     "reviewing",
+     "T"
+    ],
+    [
+     "notes daily,",
+     "O"
+    ],
+    [
+     "testing oneself frequently,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "sleeping adequately",
+     "O"
+    ],
+    [
+     "before exams.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "include: takes a list as its object"
+    ],
+    [
+     "T",
+     "reviewing: gerund, matching 'testing' and 'sleeping'"
+    ]
+   ],
+   "check": "Compare the form of each item in the list",
+   "rule": "Items in a series must share one form (swimming, running, and cycling; to swim, to run, and to cycle).",
+   "why": "the other items are gerunds, so 'to review' must be 'reviewing'",
+   "trap": {
+    "bad": "to review",
+    "badNote": "an infinitive can follow some verbs, but it breaks the gerund list",
+    "good": "reviewing",
+    "goodNote": "-ing form, parallel with 'testing' and 'sleeping'"
+   },
+   "others": {
+    "1": "testing: correct gerund in the list",
+    "2": "sleeping: correct gerund in the list",
+    "3": "adequately: correct adverb modifying 'sleeping'"
+   }
+  }
  },
  {
   "id": "P10-W11",
@@ -29442,7 +41759,68 @@ const masterQuestions = [
   "correction": "more hardier → hardier",
   "explanation": "Comparative form: the short adjective \"hardy\" forms its comparative with -er alone; \"more hardier\" is a double comparative, so just \"hardier\" is correct.",
   "full": "Sorghum is hardier than maize in hot, dry climates, which makes it an important staple across much of Africa.",
-  "qtype": "W16"
+  "qtype": "W16",
+  "ex": {
+   "hint": "Short adjective 'hardy' → add -er only → 'hardier'",
+   "parse": [
+    [
+     "Sorghum",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "hardier",
+     "T"
+    ],
+    [
+     "than maize",
+     ""
+    ],
+    [
+     "in hot, dry climates,",
+     "X"
+    ],
+    [
+     "which makes it an important staple",
+     "X"
+    ],
+    [
+     "across much of Africa.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Sorghum: subject"
+    ],
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "hardier: comparative of 'hardy' with -er"
+    ]
+   ],
+   "check": "Check for 'more' and '-er' used together",
+   "rule": "Short adjectives form the comparative with -er (hardier, taller); longer ones use more (more important). Never use both (more taller).",
+   "why": "'more hardier' is a double comparative; drop 'more' to get 'hardier'",
+   "trap": {
+    "bad": "more hardier",
+    "badNote": "'more' seems to strengthen the comparison, but -er already makes it comparative",
+    "good": "hardier",
+    "goodNote": "one comparative marker only"
+   },
+   "others": {
+    "1": "which: correct relative pronoun referring to the whole previous idea",
+    "2": "an important: correct; 'an' before the vowel sound of 'important'",
+    "3": "across: correct preposition in 'across much of Africa'"
+   }
+  }
  },
  {
   "id": "P10-W12",
@@ -29500,7 +41878,72 @@ const masterQuestions = [
   "correction": "a research → research",
   "explanation": "\"Research\" is an uncountable noun, so it cannot take the article \"a\"; just \"research\" is correct.",
   "full": "Ivan Pavlov, whose experiments with dogs revealed the principles of classical conditioning, was awarded the Nobel Prize in 1904 for research on the digestive system.",
-  "qtype": "W18"
+  "qtype": "W18",
+  "ex": {
+   "hint": "'research' is uncountable → no 'a' → 'research'",
+   "parse": [
+    [
+     "Ivan Pavlov,",
+     "S"
+    ],
+    [
+     "whose experiments with dogs revealed the principles of classical conditioning,",
+     "X"
+    ],
+    [
+     "was awarded",
+     "V"
+    ],
+    [
+     "the Nobel Prize",
+     "O"
+    ],
+    [
+     "in 1904",
+     "X"
+    ],
+    [
+     "for",
+     ""
+    ],
+    [
+     "research",
+     "T"
+    ],
+    [
+     "on the digestive system.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Ivan Pavlov: subject"
+    ],
+    [
+     "V",
+     "was awarded: passive main verb"
+    ],
+    [
+     "T",
+     "research: uncountable noun with no article 'a'"
+    ]
+   ],
+   "check": "Ask if the noun after 'a' can be counted",
+   "rule": "'A/an' goes only with singular countable nouns (a study). Uncountable nouns like research, information and advice take no 'a' (some research, a piece of advice).",
+   "why": "'research' is uncountable, so 'a research' must be just 'research'",
+   "trap": {
+    "bad": "a research",
+    "badNote": "'a study' is fine, so 'a research' sounds similar, but 'research' is uncountable",
+    "good": "research",
+    "goodNote": "uncountable noun with no article"
+   },
+   "others": {
+    "0": "whose: correct possessive relative pronoun (= Pavlov's)",
+    "1": "revealed: correct past verb for 'experiments'",
+    "3": "digestive: correct adjective describing 'system'"
+   }
+  }
  },
  {
   "id": "P10-W13",
@@ -29558,7 +42001,76 @@ const masterQuestions = [
   "correction": "on → to",
   "explanation": "Preposition in a fixed expression: the correct expression is \"sensitive to\", not \"sensitive on\".",
   "full": "Brain imaging studies suggest that adolescents are especially sensitive to peer approval, which may help explain their greater willingness to take risks in groups.",
-  "qtype": "W19"
+  "qtype": "W19",
+  "ex": {
+   "hint": "'sensitive' + fixed preposition → 'sensitive to'",
+   "parse": [
+    [
+     "Brain imaging studies",
+     "S"
+    ],
+    [
+     "suggest",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "adolescents",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "especially sensitive",
+     "O"
+    ],
+    [
+     "to",
+     "T"
+    ],
+    [
+     "peer approval,",
+     "O"
+    ],
+    [
+     "which may help explain their greater willingness to take risks in groups.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "adolescents: subject of the 'that' clause"
+    ],
+    [
+     "O",
+     "especially sensitive: adjective that needs a fixed preposition"
+    ],
+    [
+     "T",
+     "to: the preposition that goes with 'sensitive'"
+    ]
+   ],
+   "check": "Check the preposition that follows the adjective",
+   "rule": "Some adjectives take fixed prepositions: sensitive to, interested in, responsible for, aware of (sensitive to light).",
+   "why": "the fixed expression is 'sensitive to', not 'sensitive on'",
+   "trap": {
+    "bad": "on",
+    "badNote": "'on' follows many words ('depend on'), but not 'sensitive'",
+    "good": "to",
+    "goodNote": "the fixed preposition after 'sensitive'"
+   },
+   "others": {
+    "0": "suggest: correct plural verb for 'studies'",
+    "1": "especially: correct adverb modifying 'sensitive'",
+    "3": "which: correct relative pronoun referring to the whole previous idea"
+   }
+  }
  },
  {
   "id": "P10-W14",
@@ -29616,7 +42128,76 @@ const masterQuestions = [
   "correction": "rise → raise",
   "explanation": "Word choice (rise/raise): a transitive verb is needed because there is an object, \"the price\"; \"rise\" is intransitive, so it must be \"raise\".",
   "full": "Scientists warn that prolonged droughts could raise the price of staple grains significantly, particularly in countries that depend on imports.",
-  "qtype": "W20"
+  "qtype": "W20",
+  "ex": {
+   "hint": "Object 'the price' follows → transitive verb → 'raise'",
+   "parse": [
+    [
+     "Scientists",
+     "S"
+    ],
+    [
+     "warn",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "prolonged droughts",
+     "S"
+    ],
+    [
+     "could raise",
+     "T"
+    ],
+    [
+     "the price",
+     "O"
+    ],
+    [
+     "of staple grains",
+     "X"
+    ],
+    [
+     "significantly,",
+     ""
+    ],
+    [
+     "particularly in countries that depend on imports.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "prolonged droughts: the cause doing the action"
+    ],
+    [
+     "T",
+     "could raise: transitive verb that takes an object"
+    ],
+    [
+     "O",
+     "the price: object of the verb"
+    ]
+   ],
+   "check": "Check if the verb has an object after it",
+   "rule": "'Raise' is transitive and takes an object (raise prices). 'Rise' is intransitive and has no object (Prices rise).",
+   "why": "'the price' is an object, so the transitive 'raise' is needed, not 'rise'",
+   "trap": {
+    "bad": "rise",
+    "badNote": "means 'go up', but it cannot take the object 'the price'",
+    "good": "raise",
+    "goodNote": "= make something go up; takes an object"
+   },
+   "others": {
+    "0": "prolonged: correct adjective (past participle) describing 'droughts'",
+    "2": "significantly: correct adverb modifying 'raise'",
+    "3": "particularly: correct adverb introducing the added phrase"
+   }
+  }
  },
  {
   "id": "P10-W15",
@@ -29674,7 +42255,72 @@ const masterQuestions = [
   "correction": "return back → return",
   "explanation": "Redundancy: \"Return\" already means to go back, so \"back\" is unnecessary; just \"return\" is correct.",
   "full": "After completing their degrees, many graduates return to their home countries, where they apply the agricultural techniques they learned.",
-  "qtype": "W22"
+  "qtype": "W22",
+  "ex": {
+   "hint": "'return' already means 'go back' → drop 'back'",
+   "parse": [
+    [
+     "After completing their degrees,",
+     "X"
+    ],
+    [
+     "many graduates",
+     "S"
+    ],
+    [
+     "return",
+     "T"
+    ],
+    [
+     "to their home countries,",
+     ""
+    ],
+    [
+     "where",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "apply",
+     "V"
+    ],
+    [
+     "the agricultural techniques",
+     "O"
+    ],
+    [
+     "they learned.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many graduates: plural subject"
+    ],
+    [
+     "T",
+     "return: main verb that already includes the idea 'back'"
+    ]
+   ],
+   "check": "Look for two words that mean the same thing",
+   "rule": "Avoid redundancy, using two words with the same meaning (return back, repeat again, advance forward). Keep only one.",
+   "why": "'return' means 'go back', so 'back' is extra; use just 'return'",
+   "trap": {
+    "bad": "return back",
+    "badNote": "common in speech, but 'back' repeats the meaning of 'return'",
+    "good": "return",
+    "goodNote": "says 'go back' by itself"
+   },
+   "others": {
+    "0": "many: correct plural quantifier for 'graduates'",
+    "2": "where: correct relative word for a place ('home countries')",
+    "3": "apply: correct plural verb for 'they'"
+   }
+  }
  },
  {
   "id": "P10-W16",
@@ -29728,7 +42374,80 @@ const masterQuestions = [
   "answer": 0,
   "correction": "There is → There are",
   "explanation": "Subject-verb agreement with \"there\": the real subject follows the verb, and \"many reasons\" is plural, so \"There is\" must become \"There are\". \"have found\" correctly agrees with the plural subject \"researchers\".",
-  "full": "There are many reasons why students postpone difficult assignments, but researchers have found that fear of failure ranks among the most common of them."
+  "full": "There are many reasons why students postpone difficult assignments, but researchers have found that fear of failure ranks among the most common of them.",
+  "ex": {
+   "hint": "After 'There', the real subject 'many reasons' is plural → 'There are'",
+   "parse": [
+    [
+     "There are",
+     "T"
+    ],
+    [
+     "many reasons",
+     "S"
+    ],
+    [
+     "why students postpone difficult assignments,",
+     "X"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "researchers",
+     "S"
+    ],
+    [
+     "have found",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "fear of failure",
+     "S"
+    ],
+    [
+     "ranks",
+     "V"
+    ],
+    [
+     "among the most common of them.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many reasons: plural real subject after the verb"
+    ],
+    [
+     "T",
+     "There are: plural verb to match 'many reasons'"
+    ],
+    [
+     "V",
+     "have found: plural, agrees with 'researchers'"
+    ]
+   ],
+   "check": "After 'There', look at the noun that follows the verb",
+   "rule": "In 'there is/are', the verb agrees with the noun after it (There is a book; There are two books).",
+   "why": "'many reasons' is plural, so 'There is' must be 'There are'",
+   "trap": {
+    "bad": "There is",
+    "badNote": "a very common opening, but the subject 'many reasons' is plural",
+    "good": "There are",
+    "goodNote": "plural verb matching 'many reasons'"
+   },
+   "others": {
+    "1": "why: correct relative word after 'reasons'",
+    "2": "have found: correct plural verb for 'researchers'",
+    "3": "the most: correct superlative form with 'common'"
+   }
+  }
  },
  {
   "id": "P10-W17",
@@ -29786,7 +42505,76 @@ const masterQuestions = [
   "correction": "can't hardly → can hardly",
   "explanation": "\"Hardly\" already has a negative meaning, so \"can't hardly\" is a double negative; the correct form is \"can hardly\".",
   "full": "Some students who experience test anxiety report that they can hardly recall material they knew well the night before.",
-  "qtype": "W23"
+  "qtype": "W23",
+  "ex": {
+   "hint": "'hardly' is already negative → no 'not' → 'can hardly'",
+   "parse": [
+    [
+     "Some students",
+     "S"
+    ],
+    [
+     "who experience test anxiety",
+     "X"
+    ],
+    [
+     "report",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "can hardly",
+     "T"
+    ],
+    [
+     "recall",
+     "V"
+    ],
+    [
+     "material",
+     "O"
+    ],
+    [
+     "they knew well the night before.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "can hardly: one negative word only"
+    ],
+    [
+     "V",
+     "recall: the base verb after 'can'"
+    ]
+   ],
+   "check": "Count the negative words in the clause",
+   "rule": "Words like hardly, scarcely and barely are already negative, so they are not used with not/no (I can hardly hear, not I can't hardly hear).",
+   "why": "'can't hardly' has two negatives; remove 'not' to get 'can hardly'",
+   "trap": {
+    "bad": "can't hardly",
+    "badNote": "heard in casual speech, but it is a double negative",
+    "good": "can hardly",
+    "goodNote": "'hardly' alone gives the negative meaning"
+   },
+   "others": {
+    "0": "who: correct relative pronoun for people ('students')",
+    "1": "report: correct plural verb for 'students'",
+    "3": "knew: correct past tense for 'the night before'"
+   }
+  }
  },
  {
   "id": "P10-W18",
@@ -29844,7 +42632,68 @@ const masterQuestions = [
   "correction": "grew → has grown",
   "explanation": "Tense with a time marker: \"Since the 1990s\" requires the present perfect, so \"grew\" must become \"has grown\".",
   "full": "Since the 1990s, the number of certified organic farms in the United States has grown steadily, reflecting rising consumer demand for food produced without synthetic pesticides.",
-  "qtype": "W24"
+  "qtype": "W24",
+  "ex": {
+   "hint": "'Since the 1990s' → up to now → present perfect 'has grown'",
+   "parse": [
+    [
+     "Since the 1990s,",
+     ""
+    ],
+    [
+     "the number",
+     "S"
+    ],
+    [
+     "of certified organic farms in the United States",
+     "X"
+    ],
+    [
+     "has grown",
+     "T"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "steadily,",
+     ""
+    ],
+    [
+     "reflecting rising consumer demand",
+     "X"
+    ],
+    [
+     "for food produced without synthetic pesticides.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the number: singular subject"
+    ],
+    [
+     "T",
+     "has grown: present perfect, needed with 'Since'"
+    ]
+   ],
+   "check": "Look for a time marker like 'since' or 'for'",
+   "rule": "'Since + a point in time' shows an action from the past up to now, so it takes the present perfect (She has lived here since 2010).",
+   "why": "'Since the 1990s' needs the present perfect, so 'grew' must be 'has grown'",
+   "trap": {
+    "bad": "grew",
+    "badNote": "past tense feels right for the 1990s, but 'Since' links the past to now",
+    "good": "has grown",
+    "goodNote": "present perfect; singular 'has' matches 'the number'"
+   },
+   "others": {
+    "0": "number: correct; 'the number of' takes a singular verb",
+    "2": "steadily: correct adverb modifying 'has grown'",
+    "3": "reflecting: correct participle phrase explaining the growth"
+   }
+  }
  },
  {
   "id": "P10-W19",
@@ -29902,7 +42751,80 @@ const masterQuestions = [
   "correction": "who → that",
   "explanation": "Relative pronoun: the antecedent \"tasks\" refers to things, not people, so the relative pronoun must be \"that\" (or \"which\"), not \"who\".",
   "full": "Lev Vygotsky, whose work emphasized the social nature of learning, introduced the concept of the zone of proximal development, a range of tasks that a learner can complete only with guidance.",
-  "qtype": "W05"
+  "qtype": "W05",
+  "ex": {
+   "hint": "Antecedent 'tasks' is a thing → 'that' or 'which', not 'who'",
+   "parse": [
+    [
+     "Lev Vygotsky,",
+     "S"
+    ],
+    [
+     "whose work emphasized the social nature of learning,",
+     "X"
+    ],
+    [
+     "introduced",
+     "V"
+    ],
+    [
+     "the concept",
+     "O"
+    ],
+    [
+     "of the zone of proximal development,",
+     "X"
+    ],
+    [
+     "a range of tasks",
+     ""
+    ],
+    [
+     "that",
+     "T"
+    ],
+    [
+     "a learner",
+     "S"
+    ],
+    [
+     "can complete",
+     "V"
+    ],
+    [
+     "only with guidance.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Lev Vygotsky ... introduced: main subject and verb"
+    ],
+    [
+     "T",
+     "that: relative pronoun for things ('tasks')"
+    ],
+    [
+     "S",
+     "a learner can complete: subject and verb inside the relative clause"
+    ]
+   ],
+   "check": "Ask whether the antecedent is a person or a thing",
+   "rule": "Use who for people (the teacher who helped) and which/that for things (the book that I read).",
+   "why": "'who' refers to 'tasks', which are things, so it must be 'that'",
+   "trap": {
+    "bad": "who",
+    "badNote": "'a learner' is a person nearby, but the pronoun refers to 'tasks'",
+    "good": "that",
+    "goodNote": "the relative pronoun for things"
+   },
+   "others": {
+    "0": "whose: correct possessive relative pronoun (= Vygotsky's)",
+    "1": "introduced: correct past main verb for 'Lev Vygotsky'",
+    "2": "a range: correct noun phrase that explains the zone"
+   }
+  }
  },
  {
   "id": "P10-W20",
@@ -29960,7 +42882,80 @@ const masterQuestions = [
   "correction": "fertile → fertility",
   "explanation": "Word form: after \"the\" and before \"of\", a noun is needed, so the adjective \"fertile\" must be replaced with \"fertility\".",
   "full": "Composting kitchen waste reduces the amount of material sent to landfills and improves the fertility of garden soil over time.",
-  "qtype": "W07"
+  "qtype": "W07",
+  "ex": {
+   "hint": "'the ___ of' → needs a noun → 'fertility'",
+   "parse": [
+    [
+     "Composting kitchen waste",
+     "S"
+    ],
+    [
+     "reduces",
+     "V"
+    ],
+    [
+     "the amount of material",
+     "O"
+    ],
+    [
+     "sent to landfills",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "improves",
+     "V"
+    ],
+    [
+     "the",
+     ""
+    ],
+    [
+     "fertility",
+     "T"
+    ],
+    [
+     "of garden soil",
+     "X"
+    ],
+    [
+     "over time.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Composting kitchen waste: gerund subject, singular"
+    ],
+    [
+     "V",
+     "improves: verb that needs a noun object"
+    ],
+    [
+     "T",
+     "fertility: noun after 'the' and before 'of'"
+    ]
+   ],
+   "check": "Look at the words around it: 'the ___ of' needs a noun",
+   "rule": "After an article and before 'of', use a noun (the beauty of, the fertility of), not an adjective (beautiful, fertile).",
+   "why": "'fertile' is an adjective; the object of 'improves' must be the noun 'fertility'",
+   "trap": {
+    "bad": "fertile",
+    "badNote": "right meaning, but it is an adjective with no noun to describe",
+    "good": "fertility",
+    "goodNote": "the noun form, object of 'improves'"
+   },
+   "others": {
+    "0": "reduces: correct singular verb for the gerund subject",
+    "1": "improves: correct; parallel with 'reduces'",
+    "3": "over: correct preposition in 'over time'"
+   }
+  }
  },
  {
   "id": "P10-W21",
@@ -30018,7 +43013,80 @@ const masterQuestions = [
   "correction": "they → them",
   "explanation": "Pronoun case: the verb \"compared\" needs an object, so the pronoun must be the object form \"them\", not the subject form \"they\".",
   "full": "For the experiment, the researcher randomly assigned the twins to separate groups and then compared them with their classmates on several reading tests.",
-  "qtype": "W04"
+  "qtype": "W04",
+  "ex": {
+   "hint": "Pronoun after verb 'compared' → object form → 'them'",
+   "parse": [
+    [
+     "For the experiment,",
+     "X"
+    ],
+    [
+     "the researcher",
+     "S"
+    ],
+    [
+     "randomly assigned",
+     "V"
+    ],
+    [
+     "the twins",
+     "O"
+    ],
+    [
+     "to separate groups",
+     ""
+    ],
+    [
+     "and then",
+     ""
+    ],
+    [
+     "compared",
+     "V"
+    ],
+    [
+     "them",
+     "T"
+    ],
+    [
+     "with their classmates",
+     "X"
+    ],
+    [
+     "on several reading tests.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the researcher: subject of both verbs"
+    ],
+    [
+     "V",
+     "compared: verb that needs an object"
+    ],
+    [
+     "T",
+     "them: object pronoun"
+    ]
+   ],
+   "check": "Check if the pronoun is a subject or an object",
+   "rule": "Use subject pronouns before a verb (they compared) and object pronouns after a verb or preposition (compared them, with them).",
+   "why": "'they' is the object of 'compared', so it must be the object form 'them'",
+   "trap": {
+    "bad": "they",
+    "badNote": "refers to the twins correctly, but it is the subject form",
+    "good": "them",
+    "goodNote": "object form after the verb 'compared'"
+   },
+   "others": {
+    "0": "randomly: correct adverb modifying 'assigned'",
+    "1": "compared: correct past verb, parallel with 'assigned'",
+    "3": "their: correct possessive before the noun 'classmates'"
+   }
+  }
  },
  {
   "id": "P10-W22",
@@ -30076,7 +43144,80 @@ const masterQuestions = [
   "correction": "another → other",
   "explanation": "Word choice (other/another): \"Another\" is used only with singular nouns; with the plural noun \"schools\", \"other\" must be used.",
   "full": "Some schools have replaced letter grades with detailed written reports, while other schools have adopted standards-based systems that measure mastery of specific skills.",
-  "qtype": "W21"
+  "qtype": "W21",
+  "ex": {
+   "hint": "'another' + singular only → plural 'schools' → 'other'",
+   "parse": [
+    [
+     "Some schools",
+     "S"
+    ],
+    [
+     "have replaced",
+     "V"
+    ],
+    [
+     "letter grades",
+     "O"
+    ],
+    [
+     "with detailed written reports,",
+     "X"
+    ],
+    [
+     "while",
+     ""
+    ],
+    [
+     "other",
+     "T"
+    ],
+    [
+     "schools",
+     "S"
+    ],
+    [
+     "have adopted",
+     "V"
+    ],
+    [
+     "standards-based systems",
+     "O"
+    ],
+    [
+     "that measure mastery of specific skills.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "other: used before a plural noun"
+    ],
+    [
+     "S",
+     "schools: plural noun after the determiner"
+    ],
+    [
+     "V",
+     "have adopted: plural verb"
+    ]
+   ],
+   "check": "Check if the noun after 'another' is singular or plural",
+   "rule": "'Another' (= an + other) goes with a singular noun (another school); 'other' goes with a plural noun (other schools).",
+   "why": "'schools' is plural, so 'another' must be 'other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means 'a different one', but it cannot go with plural 'schools'",
+    "good": "other",
+    "goodNote": "the right word before a plural noun"
+   },
+   "others": {
+    "0": "detailed: correct adjective describing 'reports'",
+    "2": "have adopted: correct plural verb for 'schools'",
+    "3": "that: correct relative pronoun for things ('systems')"
+   }
+  }
  },
  {
   "id": "P10-W23",
@@ -30134,7 +43275,76 @@ const masterQuestions = [
   "answer": 1,
   "correction": "effects → affects",
   "explanation": "Commonly confused words: the sentence needs a verb meaning \"to influence\", which is \"affect\", so \"effects\" must become \"affects\"; \"effect\" is normally a noun meaning a result. \"to concentrate\" correctly follows \"the ability\".",
-  "full": "Psychologists have long debated whether listening to background music affects the ability of students to concentrate on reading tasks that require sustained attention."
+  "full": "Psychologists have long debated whether listening to background music affects the ability of students to concentrate on reading tasks that require sustained attention.",
+  "ex": {
+   "hint": "Needs a verb meaning 'influence' → 'affects', not 'effects'",
+   "parse": [
+    [
+     "Psychologists",
+     "S"
+    ],
+    [
+     "have long debated",
+     "V"
+    ],
+    [
+     "whether",
+     ""
+    ],
+    [
+     "listening to background music",
+     "S"
+    ],
+    [
+     "affects",
+     "T"
+    ],
+    [
+     "the ability",
+     "O"
+    ],
+    [
+     "of students",
+     "X"
+    ],
+    [
+     "to concentrate on reading tasks",
+     ""
+    ],
+    [
+     "that require sustained attention.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "listening to background music: gerund subject, singular"
+    ],
+    [
+     "T",
+     "affects: verb meaning 'influences'"
+    ],
+    [
+     "O",
+     "the ability: object of the verb"
+    ]
+   ],
+   "check": "Decide if the word is used as a verb or a noun",
+   "rule": "'Affect' is usually a verb meaning to influence (Noise affects sleep). 'Effect' is usually a noun meaning a result (the effect of noise).",
+   "why": "a verb is needed after the subject, so 'effects' must be the verb 'affects'",
+   "trap": {
+    "bad": "effects",
+    "badNote": "looks like a verb with -s, but 'effect' is normally a noun",
+    "good": "affects",
+    "goodNote": "the verb 'to influence', singular for the gerund subject"
+   },
+   "others": {
+    "0": "long debated: correct present perfect 'have long debated'",
+    "2": "to concentrate: correct infinitive after 'the ability'",
+    "3": "require: correct plural verb for 'tasks'"
+   }
+  }
  },
  {
   "id": "P10-W24",
@@ -30192,7 +43402,64 @@ const masterQuestions = [
   "answer": 3,
   "correction": "they scored → scored",
   "explanation": "Unneeded pronoun: the subject \"The students who participated in the district's summer reading program\" already stands before the verb, so the extra pronoun \"they\" must be removed and \"they scored\" becomes \"scored\". \"who participated\" correctly introduces the relative clause.",
-  "full": "The students who participated in the district's summer reading program, according to the final evaluation report, scored noticeably higher on reading tests given in the fall."
+  "full": "The students who participated in the district's summer reading program, according to the final evaluation report, scored noticeably higher on reading tests given in the fall.",
+  "ex": {
+   "hint": "Subject already stated → no extra 'they' → 'scored'",
+   "parse": [
+    [
+     "The students",
+     "S"
+    ],
+    [
+     "who participated in the district's summer reading program,",
+     "X"
+    ],
+    [
+     "according to the final evaluation report,",
+     "X"
+    ],
+    [
+     "scored",
+     "T"
+    ],
+    [
+     "",
+     "V"
+    ],
+    [
+     "noticeably higher",
+     ""
+    ],
+    [
+     "on reading tests given in the fall.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The students: the subject, already stated"
+    ],
+    [
+     "T",
+     "scored: main verb, with no extra pronoun"
+    ]
+   ],
+   "check": "Cross out the phrases and find the subject",
+   "rule": "A clause has only one subject. Do not repeat it with a pronoun (The man who called he was angry → The man who called was angry).",
+   "why": "'they' repeats 'The students', so remove it: 'scored'",
+   "trap": {
+    "bad": "they scored",
+    "badNote": "seems needed after the long phrases, but the subject is already there",
+    "good": "scored",
+    "goodNote": "the main verb for 'The students'"
+   },
+   "others": {
+    "0": "who participated: correct relative clause describing 'The students'",
+    "1": "reading program: correct compound noun",
+    "2": "the final: correct article + adjective before 'evaluation report'"
+   }
+  }
  },
  {
   "id": "P10-W25",
@@ -30250,7 +43517,76 @@ const masterQuestions = [
   "answer": 3,
   "correction": "it transported → it was transported",
   "explanation": "Active vs. passive voice: cinnamon did not transport anything; merchants transported it, so the passive \"it was transported\" is needed instead of the active \"it transported\". \"remained\" is correctly active because it is a linking verb.",
-  "full": "Cinnamon, which was among the most prized spices in medieval Europe, remained extremely costly for centuries, largely because it was transported from Asia through a long chain of merchants."
+  "full": "Cinnamon, which was among the most prized spices in medieval Europe, remained extremely costly for centuries, largely because it was transported from Asia through a long chain of merchants.",
+  "ex": {
+   "hint": "Cinnamon receives the action → passive → 'it was transported'",
+   "parse": [
+    [
+     "Cinnamon,",
+     "S"
+    ],
+    [
+     "which was among the most prized spices in medieval Europe,",
+     "X"
+    ],
+    [
+     "remained",
+     "V"
+    ],
+    [
+     "extremely costly",
+     "O"
+    ],
+    [
+     "for centuries,",
+     "X"
+    ],
+    [
+     "largely because",
+     ""
+    ],
+    [
+     "it was transported",
+     "T"
+    ],
+    [
+     "from Asia",
+     "X"
+    ],
+    [
+     "through a long chain of merchants.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Cinnamon: subject, and 'it' in the 'because' clause"
+    ],
+    [
+     "V",
+     "remained: linking verb, active"
+    ],
+    [
+     "T",
+     "it was transported: passive, because merchants moved it"
+    ]
+   ],
+   "check": "Ask whether 'it' does the action or receives it",
+   "rule": "Use the passive (be + past participle) when the subject receives the action (The goods were shipped by sea).",
+   "why": "cinnamon did not transport anything; it was moved, so the passive 'it was transported' is needed",
+   "trap": {
+    "bad": "it transported",
+    "badNote": "looks like a normal past verb, but it says cinnamon did the transporting",
+    "good": "it was transported",
+    "goodNote": "passive: cinnamon received the action"
+   },
+   "others": {
+    "0": "among: correct preposition for one member of a group",
+    "1": "remained: correct active linking verb",
+    "2": "largely because: correct adverb + conjunction introducing the reason"
+   }
+  }
  },
  {
   "id": "P11-S01",
