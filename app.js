@@ -281,7 +281,7 @@ function renderQuestion() {
     } else {
       feedbackCorrection.style.display = "none";
     }
-    feedbackExplanation.textContent = `Explanation: ${q.explanation}`;
+    feedbackExplanation.innerHTML = renderExplain(q);
   } else {
     feedbackBox.style.display = "none";
   }
@@ -415,6 +415,7 @@ function renderReviewList(filter) {
         ${q.correction ? ` | <strong>Correction:</strong> ${q.correction}` : ""}
       </div>
       <p style="font-size: 0.92rem; color: #334155;"><strong>Explanation:</strong> ${q.explanation}</p>
+      ${q.ex ? `<details class="ex-details"><summary>Show full breakdown</summary>${renderExplain(q)}</details>` : ""}
     `;
     reviewList.appendChild(item);
   });
@@ -442,3 +443,49 @@ document.getElementById("restart-btn").addEventListener("click", () => {
 
 renderPackageDropdown();
 initTopicDropdown();
+
+// ---- Detailed explanation (step-by-step breakdown) ----
+function escHtml(s) {
+  return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+const ROLE_NAMES = { S: "Subject", V: "Verb", O: "Object", T: "Tested", X: "Extra (cross out)" };
+const ROLE_TAGS = { S: "S", V: "V", O: "O", T: "🎯", X: "" };
+function renderExplain(q) {
+  const ex = q.ex;
+  if (!ex) return `<p class="ex-plain"><strong>Explanation:</strong> ${escHtml(q.explanation)}</p>`;
+  const L = ["A", "B", "C", "D"];
+  const isWE = !!q.sentenceParts;
+  const key = L[q.answer];
+  const parse = (ex.parse || []).map(([t, r]) => {
+    const role = r || "";
+    return `<span class="ex-chunk role-${role || "none"}"><span class="ex-chunk-text">${escHtml(t)}</span>${ROLE_TAGS[role] ? `<span class="ex-chunk-tag">${ROLE_TAGS[role]}</span>` : ""}</span>`;
+  }).join(" ");
+  const used = new Set((ex.parse || []).map(p => p[1]).filter(Boolean));
+  const legend = ["S", "V", "O", "T", "X"].filter(r => used.has(r))
+    .map(r => `<span class="ex-legend-item role-${r}">${r === "X" ? "grey = cross out" : `${ROLE_TAGS[r]} ${ROLE_NAMES[r]}`}</span>`).join("");
+  const tested = (ex.tested || []).map(([r, note]) =>
+    `<li><span class="ex-role-pill role-${escHtml(r)}">${escHtml(ROLE_TAGS[r] || r)}</span> ${escHtml(note)}</li>`).join("");
+  const others = Object.keys(ex.others || {}).sort().map(i =>
+    `<li><strong>${L[i]}</strong> ${escHtml(q.options[i])} <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
+  const trap = ex.trap ? `
+    <div class="ex-sec ex-trap"><div class="ex-h">🪤 The trap</div>
+      <div class="ex-trap-line bad">❌ <strong>${escHtml(ex.trap.bad)}</strong>: ${escHtml(ex.trap.badNote)}</div>
+      <div class="ex-trap-line good">✅ <strong>${escHtml(ex.trap.good)}</strong>: ${escHtml(ex.trap.goodNote)}</div>
+    </div>` : "";
+  return `
+  <div class="ex">
+    <div class="ex-top"><span class="ex-section">${escHtml(q.topic)}</span><span class="ex-correct">✅ Correct: ${key}${isWE && q.correction ? ` (${escHtml(q.correction)})` : ""}</span></div>
+    <div class="ex-sec"><div class="ex-h">🧭 Identification</div>
+      ${ex.hint ? `<div class="ex-hint">💡 ${escHtml(ex.hint)}</div>` : ""}
+      <div class="ex-parse">${parse}</div>
+      ${legend ? `<div class="ex-legend">${legend}</div>` : ""}
+    </div>
+    ${tested ? `<div class="ex-sec"><div class="ex-h">🎯 Tested</div><ul class="ex-list">${tested}</ul></div>` : ""}
+    ${ex.check ? `<div class="ex-check">✅ Check first: ${escHtml(ex.check)}</div>` : ""}
+    ${ex.rule ? `<div class="ex-sec"><div class="ex-h">📘 Rule</div><p>${escHtml(ex.rule)}</p></div>` : ""}
+    ${ex.why ? `<div class="ex-sec"><div class="ex-h">💬 Why ${key}</div><p>${escHtml(ex.why)}</p></div>` : ""}
+    <div class="ex-sec"><div class="ex-h">✅ Corrected sentence</div><p class="ex-full">${escHtml(q.full || "")}</p></div>
+    ${trap}
+    ${others ? `<div class="ex-sec"><div class="ex-h">🔎 ${isWE ? "Why the other underlined parts are correct" : "Why the other options are wrong"}</div><ul class="ex-list">${others}</ul></div>` : ""}
+  </div>`;
+}
