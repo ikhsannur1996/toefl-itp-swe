@@ -425,8 +425,16 @@ function choose(idx) {
   renderQuestion();
   persist();
   if (S.mode === "practice") {
+    // Bring the start of the explanation into view if it opened below the fold
     const fb = $("feedback-box");
-    if (fb && typeof fb.scrollIntoView === "function") fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
+    if (fb && typeof fb.getBoundingClientRect === "function" && typeof window.scrollTo === "function" && window.innerHeight) {
+      const top = fb.getBoundingClientRect().top;
+      if (top > window.innerHeight * 0.6) {
+        const header = document.querySelector(".app-header");
+        const offset = (header && header.offsetHeight ? header.offsetHeight : 0) + 16;
+        window.scrollTo({ top: Math.max(0, top + window.scrollY - offset - 120), behavior: "smooth" });
+      }
+    }
   }
 }
 
