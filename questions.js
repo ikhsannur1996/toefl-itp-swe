@@ -117409,6 +117409,4528 @@ const masterQuestions = [
     "3": "its: correct singular possessive for the Vasa"
    }
   }
+ },
+ {
+  "id": "P28-S01",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "Because telegraph companies charged by the word, _______ elaborate code books in which a single invented word could stand for an entire commercial phrase.",
+  "options": [
+   "it became common for merchants to compile",
+   "it became common merchants compiling",
+   "became common for merchants to compile",
+   "merchants it became common to compile"
+  ],
+  "answer": 0,
+  "explanation": "The anticipatory \"it\" fills the subject position, and the real subject follows as \"for merchants to compile,\" so \"it became common for merchants to compile\" is correct. \"became common for merchants to compile\" leaves the main clause with no subject, and \"it became common merchants compiling\" lacks the \"for ... to\" infinitive the pattern requires.",
+  "full": "Because telegraph companies charged by the word, it became common for merchants to compile elaborate code books in which a single invented word could stand for an entire commercial phrase.",
+  "ex": {
+   "hint": "Main clause needs subject → anticipatory 'it' → real subject 'for ... to compile'",
+   "parse": [
+    [
+     "Because",
+     ""
+    ],
+    [
+     "telegraph companies",
+     "S"
+    ],
+    [
+     "charged",
+     "V"
+    ],
+    [
+     "by the word,",
+     "X"
+    ],
+    [
+     "it became common for merchants to compile",
+     "T"
+    ],
+    [
+     "elaborate code books",
+     "O"
+    ],
+    [
+     "in which a single invented word could stand for an entire commercial phrase.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "telegraph companies: subject of the 'Because' clause only"
+    ],
+    [
+     "T",
+     "it became common for merchants to compile: 'it' fills the subject slot; 'for merchants to compile' is the real subject"
+    ],
+    [
+     "O",
+     "elaborate code books: object of 'compile'"
+    ]
+   ],
+   "check": "Check whether the main clause has a subject",
+   "rule": "With anticipatory 'it', the pattern is it + be/become + adjective + (for + person) + to-infinitive (It is easy for children to learn; It became common to travel).",
+   "why": "'it' supplies the subject and 'for merchants to compile' completes the pattern correctly",
+   "trap": {
+    "bad": "became common for merchants to compile",
+    "badNote": "looks complete, but the main clause after the comma has no subject",
+    "good": "it became common for merchants to compile",
+    "goodNote": "'it' is the placeholder subject; the real subject is the infinitive phrase"
+   },
+   "others": {
+    "1": "it became common merchants compiling = drops 'for ... to'; the pattern needs an infinitive",
+    "2": "became common for merchants to compile = no subject for 'became' in the main clause",
+    "3": "merchants it became common to compile = wrong word order; 'merchants' and 'it' both try to be subjects"
+   }
+  }
+ },
+ {
+  "id": "P28-S02",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject",
+  "qtype": "S01",
+  "question": "Carried by relay runners known as chasquis, _______ along the roads of the Inca Empire, passing from one runner to the next at posts spaced only a few kilometers apart.",
+  "options": [
+   "official messages traveled",
+   "having traveled official messages",
+   "official messages that traveled",
+   "it was official messages traveled"
+  ],
+  "answer": 0,
+  "explanation": "The main clause needs a subject that the opening participle \"Carried by relay runners\" can describe, and \"official messages traveled\" supplies both that subject and its verb. \"official messages that traveled\" turns the verb into a relative clause, leaving the sentence with no main verb, and \"it was official messages traveled\" joins two verbs without a relative pronoun.",
+  "full": "Carried by relay runners known as chasquis, official messages traveled along the roads of the Inca Empire, passing from one runner to the next at posts spaced only a few kilometers apart.",
+  "ex": {
+   "hint": "Opening participle → needs subject it describes → 'official messages traveled'",
+   "parse": [
+    [
+     "Carried by relay runners",
+     "X"
+    ],
+    [
+     "known as chasquis,",
+     "X"
+    ],
+    [
+     "official messages traveled",
+     "T"
+    ],
+    [
+     "along the roads of the Inca Empire,",
+     "X"
+    ],
+    [
+     "passing from one runner to the next",
+     "X"
+    ],
+    [
+     "at posts spaced only a few kilometers apart.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "official messages: the subject that 'Carried by relay runners' describes"
+    ],
+    [
+     "T",
+     "traveled: the main verb the sentence was missing"
+    ],
+    [
+     "S",
+     "Carried ...: an opening participle phrase, not a clause"
+    ]
+   ],
+   "check": "Cross out the phrases and look for a subject + verb",
+   "rule": "An opening participle phrase must be followed by a main clause whose subject is the thing it describes (Written in 1850, the letter arrived late).",
+   "why": "it gives the main clause both a subject and a verb, and messages are what is carried",
+   "trap": {
+    "bad": "official messages that traveled",
+    "badNote": "sounds full, but 'that' turns the verb into a relative clause",
+    "good": "official messages traveled",
+    "goodNote": "a real subject + main verb; 'Carried by ...' describes 'messages'"
+   },
+   "others": {
+    "1": "having traveled official messages = another participle phrase; still no main verb",
+    "2": "official messages that traveled = only a noun + relative clause; no main verb",
+    "3": "it was official messages traveled = two verbs with no relative pronoun to join them"
+   }
+  }
+ },
+ {
+  "id": "P28-S03",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "Samuel Morse learned of his wife's death in 1825 only after she had been buried, an experience said to have made him want to _______ across great distances almost instantly.",
+  "options": [
+   "let people to send news",
+   "let people sending news",
+   "let people send news",
+   "let news sent by people"
+  ],
+  "answer": 2,
+  "explanation": "The causative \"let\" is followed by an object and the base form of the verb, so \"let people send news\" is correct. \"let people to send news\" wrongly inserts \"to,\" which \"let\" never takes, and \"let people sending news\" uses a participle instead of the base form.",
+  "full": "Samuel Morse learned of his wife's death in 1825 only after she had been buried, an experience said to have made him want to let people send news across great distances almost instantly.",
+  "ex": {
+   "hint": "'let' + object → base verb, no 'to' → 'let people send'",
+   "parse": [
+    [
+     "Samuel Morse",
+     "S"
+    ],
+    [
+     "learned",
+     "V"
+    ],
+    [
+     "of his wife's death in 1825",
+     "O"
+    ],
+    [
+     "only after she had been buried,",
+     "X"
+    ],
+    [
+     "an experience said to have made him want to",
+     "X"
+    ],
+    [
+     "let people send news",
+     "T"
+    ],
+    [
+     "across great distances almost instantly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Samuel Morse: subject of the main clause"
+    ],
+    [
+     "V",
+     "learned: the main verb"
+    ],
+    [
+     "T",
+     "let people send news: causative 'let' + object + base form"
+    ]
+   ],
+   "check": "Look at the causative verb and the form after its object",
+   "rule": "Causative 'let' and 'make' take object + base verb with no 'to' (let him go, make her laugh); 'get' takes 'to' (get him to go).",
+   "why": "'let' is followed by the object 'people' and the base form 'send'",
+   "trap": {
+    "bad": "let people to send news",
+    "badNote": "'to' feels natural after an object, but 'let' never takes 'to'",
+    "good": "let people send news",
+    "goodNote": "object + base form, the only pattern for 'let'"
+   },
+   "others": {
+    "0": "let people to send news = 'let' cannot be followed by 'to'",
+    "1": "let people sending news = an -ing form where the base form is needed",
+    "3": "let news sent by people = missing 'be' (let news be sent) and awkward meaning"
+   }
+  }
+ },
+ {
+  "id": "P28-S04",
+  "part": "Part A: Structure",
+  "topic": "Word Order (adjectives, enough, such a)",
+  "qtype": "S31",
+  "question": "Printed in 1840, the Penny Black, the world's first adhesive postage stamp, proved to be _______ that tens of millions of copies were produced before it was replaced the following year.",
+  "options": [
+   "such a popular stamp",
+   "a such popular stamp",
+   "so a popular stamp",
+   "such popular a stamp"
+  ],
+  "answer": 0,
+  "explanation": "Before a singular countable noun phrase, the correct order is \"such a\" + adjective + noun, giving \"such a popular stamp.\" \"so a popular stamp\" would have to be \"so popular a stamp,\" and \"a such popular stamp\" places the article before \"such\" instead of after it.",
+  "full": "Printed in 1840, the Penny Black, the world's first adhesive postage stamp, proved to be such a popular stamp that tens of millions of copies were produced before it was replaced the following year.",
+  "ex": {
+   "hint": "Singular noun phrase → 'such a' + adjective + noun → 'such a popular stamp'",
+   "parse": [
+    [
+     "Printed in 1840,",
+     "X"
+    ],
+    [
+     "the Penny Black,",
+     "S"
+    ],
+    [
+     "the world's first adhesive postage stamp,",
+     "X"
+    ],
+    [
+     "proved to be",
+     "V"
+    ],
+    [
+     "such a popular stamp",
+     "T"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "tens of millions of copies",
+     "S"
+    ],
+    [
+     "were produced",
+     "V"
+    ],
+    [
+     "before it was replaced the following year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Penny Black: singular subject"
+    ],
+    [
+     "V",
+     "proved to be: linking verb that needs a complement"
+    ],
+    [
+     "T",
+     "such a popular stamp: 'such a' + adjective + singular noun, followed by 'that'"
+    ]
+   ],
+   "check": "Check the order of such/so, the article and the adjective",
+   "rule": "Use such + a + adjective + singular noun (such a long day) or so + adjective + a + noun (so long a day); both can be followed by 'that'.",
+   "why": "'such a' comes before the adjective and noun, the standard order",
+   "trap": {
+    "bad": "so a popular stamp",
+    "badNote": "'so ... that' is familiar, but 'so' must come right before the adjective",
+    "good": "such a popular stamp",
+    "goodNote": "correct order: such + a + adjective + noun"
+   },
+   "others": {
+    "1": "a such popular stamp = the article must come after 'such', not before it",
+    "2": "so a popular stamp = would need 'so popular a stamp'",
+    "3": "such popular a stamp = the article belongs before the adjective with 'such'"
+   }
+  }
+ },
+ {
+  "id": "P28-S05",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject + Verb",
+  "qtype": "S03",
+  "question": "In 1874, _______ in Bern, creating a single postal territory for the reciprocal exchange of letters among the member countries.",
+  "options": [
+   "a treaty signed by delegates of more than twenty countries",
+   "signing a treaty, delegates of more than twenty countries",
+   "delegates of more than twenty countries who signed a treaty",
+   "delegates of more than twenty countries signed a treaty"
+  ],
+  "answer": 3,
+  "explanation": "The sentence has no subject or main verb, and \"delegates of more than twenty countries signed a treaty\" provides both before the participial phrase \"creating ....\" \"a treaty signed by delegates of more than twenty countries\" is only a noun phrase with a participle, and \"delegates ... who signed a treaty\" puts the only verb inside a relative clause.",
+  "full": "In 1874, delegates of more than twenty countries signed a treaty in Bern, creating a single postal territory for the reciprocal exchange of letters among the member countries.",
+  "ex": {
+   "hint": "No subject or verb after 'In 1874,' → need full clause → 'delegates ... signed'",
+   "parse": [
+    [
+     "In 1874,",
+     "X"
+    ],
+    [
+     "delegates of more than twenty countries signed a treaty",
+     "T"
+    ],
+    [
+     "in Bern,",
+     "X"
+    ],
+    [
+     "creating a single postal territory",
+     "X"
+    ],
+    [
+     "for the reciprocal exchange of letters among the member countries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "delegates: the plural subject the sentence lacks"
+    ],
+    [
+     "T",
+     "signed: the main verb the sentence lacks"
+    ],
+    [
+     "O",
+     "a treaty: object of 'signed'"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "Every sentence needs one main subject and verb; participle phrases (creating ...) and relative clauses (who signed ...) cannot be the main verb.",
+   "why": "it is the only option with a subject and a finite main verb",
+   "trap": {
+    "bad": "delegates of more than twenty countries who signed a treaty",
+    "badNote": "has a verb, but 'signed' sits inside a 'who' clause, not the main clause",
+    "good": "delegates of more than twenty countries signed a treaty",
+    "goodNote": "subject 'delegates' + main verb 'signed'"
+   },
+   "others": {
+    "0": "a treaty signed by delegates of more than twenty countries = a noun + participle; no main verb",
+    "1": "signing a treaty, delegates of more than twenty countries = a participle phrase + noun; no main verb",
+    "2": "delegates of more than twenty countries who signed a treaty = the verb is inside a relative clause"
+   }
+  }
+ },
+ {
+  "id": "P28-S06",
+  "part": "Part A: Structure",
+  "topic": "Conditional Sentence (if-clause tense)",
+  "qtype": "S14",
+  "question": "If the transcontinental telegraph had not been completed in October 1861, the Pony Express _______ for several more months, despite the heavy financial losses that its owners had already suffered.",
+  "options": [
+   "may continue running",
+   "would continue running",
+   "might have continued running",
+   "will have continued running"
+  ],
+  "answer": 2,
+  "explanation": "A past unreal condition (\"had not been completed\") requires a result clause with a modal + \"have\" + past participle, so \"might have continued running\" is correct. \"would continue running\" expresses a present or future result, which does not fit a hypothetical about 1861, and \"may continue running\" is not a conditional form at all.",
+  "full": "If the transcontinental telegraph had not been completed in October 1861, the Pony Express might have continued running for several more months, despite the heavy financial losses that its owners had already suffered.",
+  "ex": {
+   "hint": "'had not been completed' → past unreal → modal + have + past participle",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "the transcontinental telegraph",
+     "S"
+    ],
+    [
+     "had not been completed",
+     "V"
+    ],
+    [
+     "in October 1861,",
+     "X"
+    ],
+    [
+     "the Pony Express",
+     "S"
+    ],
+    [
+     "might have continued running",
+     "T"
+    ],
+    [
+     "for several more months,",
+     "X"
+    ],
+    [
+     "despite the heavy financial losses that its owners had already suffered.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had not been completed: past perfect = past unreal condition"
+    ],
+    [
+     "S",
+     "the Pony Express: subject of the result clause"
+    ],
+    [
+     "T",
+     "might have continued running: modal + have + past participle for a past result"
+    ]
+   ],
+   "check": "Check the tense of the if-clause",
+   "rule": "Past unreal conditional: If + past perfect, would/might/could + have + past participle (If I had known, I would have come).",
+   "why": "the past perfect if-clause requires 'might have' + past participle in the result",
+   "trap": {
+    "bad": "would continue running",
+    "badNote": "'would' is a conditional word, but without 'have' it is a present/future result",
+    "good": "might have continued running",
+    "goodNote": "modal + have + past participle matches the past unreal condition"
+   },
+   "others": {
+    "0": "may continue running = not a conditional form; refers to the present or future",
+    "1": "would continue running = second-conditional result; does not match 'had not been completed'",
+    "3": "will have continued running = future perfect; not used in an unreal result clause"
+   }
+  }
+ },
+ {
+  "id": "P28-S07",
+  "part": "Part A: Structure",
+  "topic": "Verb + Object + Infinitive (enable / allow / require ... to)",
+  "qtype": "S27",
+  "question": "Launched experimentally in West Virginia in 1896, the Rural Free Delivery program eventually _______ their mail at home rather than traveling to a distant post office to collect it.",
+  "options": [
+   "allowed farm families receiving",
+   "allowed farm families to receive",
+   "allowed farm families receive",
+   "allowed to farm families receiving"
+  ],
+  "answer": 1,
+  "explanation": "The verb \"allow\" takes an object followed by a \"to\" infinitive, so \"allowed farm families to receive\" is correct. \"allowed farm families receive\" omits the required \"to,\" and \"allowed farm families receiving\" uses a participle where the infinitive is needed.",
+  "full": "Launched experimentally in West Virginia in 1896, the Rural Free Delivery program eventually allowed farm families to receive their mail at home rather than traveling to a distant post office to collect it.",
+  "ex": {
+   "hint": "'allow' + object → to-infinitive → 'allowed farm families to receive'",
+   "parse": [
+    [
+     "Launched experimentally in West Virginia in 1896,",
+     "X"
+    ],
+    [
+     "the Rural Free Delivery program",
+     "S"
+    ],
+    [
+     "eventually",
+     ""
+    ],
+    [
+     "allowed farm families to receive",
+     "T"
+    ],
+    [
+     "their mail",
+     "O"
+    ],
+    [
+     "at home",
+     "X"
+    ],
+    [
+     "rather than traveling to a distant post office to collect it.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Rural Free Delivery program: singular subject"
+    ],
+    [
+     "T",
+     "allowed farm families to receive: allow + object + to-infinitive"
+    ],
+    [
+     "O",
+     "their mail: object of 'receive'"
+    ]
+   ],
+   "check": "Check the form that follows the verb's object",
+   "rule": "Verbs like allow, enable, require and permit take object + to-infinitive (allow students to leave), unlike 'let' (let students leave).",
+   "why": "'allow' needs the object 'farm families' followed by 'to receive'",
+   "trap": {
+    "bad": "allowed farm families receive",
+    "badNote": "looks like 'let people receive', but 'allow' is not a causative like 'let'",
+    "good": "allowed farm families to receive",
+    "goodNote": "object + to-infinitive, the pattern for 'allow'"
+   },
+   "others": {
+    "0": "allowed farm families receiving = -ing form where 'to receive' is needed",
+    "2": "allowed farm families receive = missing the required 'to'",
+    "3": "allowed to farm families receiving = 'to' is in the wrong place and the verb is an -ing form"
+   }
+  }
+ },
+ {
+  "id": "P28-S08",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "After several transatlantic cables snapped in sequence following the 1929 Grand Banks earthquake, scientists used the times of the breaks to estimate _______ down the continental slope.",
+  "options": [
+   "how fast did an underwater avalanche of sediment move",
+   "how fast moved an underwater avalanche of sediment",
+   "how fast an underwater avalanche of sediment moved",
+   "an underwater avalanche of sediment how fast moved"
+  ],
+  "answer": 2,
+  "explanation": "A question word used as the object of a verb such as \"estimate\" introduces a noun clause with statement word order (subject before verb), so \"how fast an underwater avalanche of sediment moved\" is correct. \"how fast did an underwater avalanche of sediment move\" keeps the inverted word order of a direct question, which is not allowed in an embedded clause.",
+  "full": "After several transatlantic cables snapped in sequence following the 1929 Grand Banks earthquake, scientists used the times of the breaks to estimate how fast an underwater avalanche of sediment moved down the continental slope.",
+  "ex": {
+   "hint": "Question word after 'estimate' → noun clause → subject before verb",
+   "parse": [
+    [
+     "After",
+     ""
+    ],
+    [
+     "several transatlantic cables",
+     "S"
+    ],
+    [
+     "snapped",
+     "V"
+    ],
+    [
+     "in sequence following the 1929 Grand Banks earthquake,",
+     "X"
+    ],
+    [
+     "scientists",
+     "S"
+    ],
+    [
+     "used",
+     "V"
+    ],
+    [
+     "the times of the breaks",
+     "O"
+    ],
+    [
+     "to estimate",
+     ""
+    ],
+    [
+     "how fast an underwater avalanche of sediment moved",
+     "T"
+    ],
+    [
+     "down the continental slope.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "scientists: subject of the main clause"
+    ],
+    [
+     "V",
+     "used: main verb"
+    ],
+    [
+     "T",
+     "how fast an underwater avalanche of sediment moved: embedded question with statement order"
+    ]
+   ],
+   "check": "Check word order after the question word",
+   "rule": "An embedded question uses statement order, subject + verb, with no 'do/did' (I know where he lives, not where does he live).",
+   "why": "after 'how fast' the subject 'an underwater avalanche' comes before the verb 'moved'",
+   "trap": {
+    "bad": "how fast did an underwater avalanche of sediment move",
+    "badNote": "reads like a normal question, but inside a sentence no 'did' inversion is allowed",
+    "good": "how fast an underwater avalanche of sediment moved",
+    "goodNote": "statement word order: subject then verb"
+   },
+   "others": {
+    "0": "how fast did an underwater avalanche of sediment move = direct-question inversion inside a noun clause",
+    "1": "how fast moved an underwater avalanche of sediment = verb before subject; inverted order",
+    "3": "an underwater avalanche of sediment how fast moved = question word out of place and verb before subject inside the clause"
+   }
+  }
+ },
+ {
+  "id": "P28-S09",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "_______ of Paris in 1870 and 1871, pigeons that had been carried out of the city by balloon flew back in with messages photographically reduced onto thin film.",
+  "options": [
+   "While the siege",
+   "During the siege",
+   "It was during the siege",
+   "The siege"
+  ],
+  "answer": 1,
+  "explanation": "The preposition \"during\" correctly introduces the noun phrase \"the siege of Paris\" as a time expression before the main clause. \"While the siege\" uses a conjunction that would need a full clause with a verb, and \"It was during the siege\" creates a second independent clause joined to the main clause by only a comma.",
+  "full": "During the siege of Paris in 1870 and 1871, pigeons that had been carried out of the city by balloon flew back in with messages photographically reduced onto thin film.",
+  "ex": {
+   "hint": "Noun phrase follows, no verb → need preposition → 'During'",
+   "parse": [
+    [
+     "During the siege",
+     "T"
+    ],
+    [
+     "of Paris in 1870 and 1871,",
+     "X"
+    ],
+    [
+     "pigeons",
+     "S"
+    ],
+    [
+     "that had been carried out of the city by balloon",
+     "X"
+    ],
+    [
+     "flew",
+     "V"
+    ],
+    [
+     "back in",
+     ""
+    ],
+    [
+     "with messages photographically reduced onto thin film.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "During the siege: preposition + noun phrase as a time expression"
+    ],
+    [
+     "S",
+     "pigeons: subject of the main clause"
+    ],
+    [
+     "V",
+     "flew: main verb"
+    ]
+   ],
+   "check": "Check if a verb follows the blank before the comma",
+   "rule": "A preposition (during, despite, because of) is followed by a noun phrase; a conjunction (while, although, because) is followed by a full clause (during the war / while the war lasted).",
+   "why": "'during' correctly introduces the noun phrase 'the siege of Paris'",
+   "trap": {
+    "bad": "While the siege",
+    "badNote": "'while' means 'during', but it is a conjunction and needs a subject + verb",
+    "good": "During the siege",
+    "goodNote": "a preposition that takes a noun phrase with no verb"
+   },
+   "others": {
+    "0": "While the siege = a conjunction; there is no verb in 'the siege of Paris ...'",
+    "2": "It was during the siege = an extra clause joined to the main clause by only a comma",
+    "3": "The siege = a bare noun phrase with no link to the main clause"
+   }
+  }
+ },
+ {
+  "id": "P28-S10",
+  "part": "Part A: Structure",
+  "topic": "Absolute Phrase (with + noun + participle)",
+  "qtype": "S34",
+  "question": "Early telephone switchboard operators worked in long rows at tall wooden panels, _______, connecting each caller by inserting a plug into the proper jack.",
+  "options": [
+   "their headsets were strapped over their ears",
+   "with headsets strapping over their ears",
+   "headsets with which strapped over their ears",
+   "with their headsets strapped over their ears"
+  ],
+  "answer": 3,
+  "explanation": "An absolute phrase of the form \"with\" + noun + past participle describes the operators' situation, and the headsets are acted upon, so \"with their headsets strapped over their ears\" is correct. \"their headsets were strapped over their ears\" is a complete clause that creates a comma splice, and \"with headsets strapping over their ears\" wrongly makes the headsets perform the action.",
+  "full": "Early telephone switchboard operators worked in long rows at tall wooden panels, with their headsets strapped over their ears, connecting each caller by inserting a plug into the proper jack.",
+  "ex": {
+   "hint": "After full clause + comma → absolute phrase → 'with' + noun + past participle",
+   "parse": [
+    [
+     "Early telephone switchboard operators",
+     "S"
+    ],
+    [
+     "worked",
+     "V"
+    ],
+    [
+     "in long rows at tall wooden panels,",
+     "X"
+    ],
+    [
+     "with their headsets strapped over their ears,",
+     "T"
+    ],
+    [
+     "connecting each caller",
+     "X"
+    ],
+    [
+     "by inserting a plug into the proper jack.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Early telephone switchboard operators: plural subject"
+    ],
+    [
+     "V",
+     "worked: the only main verb"
+    ],
+    [
+     "T",
+     "with their headsets strapped over their ears: 'with' + noun + past participle (headsets are acted on)"
+    ]
+   ],
+   "check": "Check whether the headsets do the action or receive it",
+   "rule": "An absolute phrase 'with + noun + participle' adds detail; use -ed when the noun is acted on (with his arms folded) and -ing when it acts (with the engine running).",
+   "why": "headsets are strapped by someone, so 'with' + noun + past participle is correct",
+   "trap": {
+    "bad": "with headsets strapping over their ears",
+    "badNote": "has the 'with' pattern, but -ing makes the headsets do the strapping",
+    "good": "with their headsets strapped over their ears",
+    "goodNote": "past participle shows the headsets were strapped on"
+   },
+   "others": {
+    "0": "their headsets were strapped over their ears = a full clause; creates a comma splice",
+    "1": "with headsets strapping over their ears = active -ing; headsets cannot strap anything",
+    "2": "headsets with which strapped over their ears = broken relative clause with no subject"
+   }
+  }
+ },
+ {
+  "id": "P28-S11",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "Many nineteenth-century telegraphers eventually gave up _______ paper tapes printed with dots and dashes, having learned to interpret the clicks of the sounder entirely by ear.",
+  "options": [
+   "to rely on",
+   "relying on",
+   "rely on",
+   "relied on"
+  ],
+  "answer": 1,
+  "explanation": "The phrasal verb \"give up\" must be followed by a gerund, so \"relying on\" is correct. \"to rely on\" is an infinitive, which \"give up\" does not take, and \"rely on\" and \"relied on\" are verb forms that cannot serve as its object.",
+  "full": "Many nineteenth-century telegraphers eventually gave up relying on paper tapes printed with dots and dashes, having learned to interpret the clicks of the sounder entirely by ear.",
+  "ex": {
+   "hint": "'give up' → always followed by gerund → 'relying on'",
+   "parse": [
+    [
+     "Many nineteenth-century telegraphers",
+     "S"
+    ],
+    [
+     "eventually",
+     ""
+    ],
+    [
+     "gave up",
+     "V"
+    ],
+    [
+     "relying on",
+     "T"
+    ],
+    [
+     "paper tapes",
+     "O"
+    ],
+    [
+     "printed with dots and dashes,",
+     "X"
+    ],
+    [
+     "having learned to interpret the clicks of the sounder entirely by ear.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many nineteenth-century telegraphers: plural subject"
+    ],
+    [
+     "V",
+     "gave up: phrasal verb ending in a preposition"
+    ],
+    [
+     "T",
+     "relying on: gerund as the object of 'give up'"
+    ]
+   ],
+   "check": "Check what form the verb before the blank takes",
+   "rule": "Phrasal verbs and verbs like give up, quit, finish and avoid take a gerund, not an infinitive (gave up smoking, finished writing).",
+   "why": "'give up' takes a gerund object, so 'relying on' is correct",
+   "trap": {
+    "bad": "to rely on",
+    "badNote": "an infinitive often follows verbs, but 'give up' never takes one",
+    "good": "relying on",
+    "goodNote": "a gerund works as the object of 'gave up'"
+   },
+   "others": {
+    "0": "to rely on = infinitive; 'give up' needs a gerund",
+    "2": "rely on = base verb; cannot be the object of 'gave up'",
+    "3": "relied on = past verb; makes a second main verb"
+   }
+  }
+ },
+ {
+  "id": "P28-S12",
+  "part": "Part A: Structure",
+  "topic": "Equality Comparison (as ... as, the same ... as)",
+  "qtype": "S17",
+  "question": "Issued in 1847, the first stamps of the British colony of Mauritius showed _______ youthful profile of Queen Victoria as British stamps of the period, but they were engraved on the island itself.",
+  "options": [
+   "the same",
+   "a same",
+   "the similar",
+   "as same"
+  ],
+  "answer": 0,
+  "explanation": "The comparison of equality \"the same ... as\" is completed by the later \"as British stamps,\" so \"the same\" is correct. \"the similar\" cannot pair with \"as\" (it would require \"similar to\"), and \"a same\" is never used because \"same\" always takes \"the.\"",
+  "full": "Issued in 1847, the first stamps of the British colony of Mauritius showed the same youthful profile of Queen Victoria as British stamps of the period, but they were engraved on the island itself.",
+  "ex": {
+   "hint": "Later 'as British stamps' → pair 'the same ... as' → 'the same'",
+   "parse": [
+    [
+     "Issued in 1847,",
+     "X"
+    ],
+    [
+     "the first stamps",
+     "S"
+    ],
+    [
+     "of the British colony of Mauritius",
+     "X"
+    ],
+    [
+     "showed",
+     "V"
+    ],
+    [
+     "the same",
+     "T"
+    ],
+    [
+     "youthful profile of Queen Victoria",
+     "O"
+    ],
+    [
+     "as British stamps of the period,",
+     ""
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "were engraved",
+     "V"
+    ],
+    [
+     "on the island itself.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the first stamps: plural subject"
+    ],
+    [
+     "V",
+     "showed: main verb"
+    ],
+    [
+     "T",
+     "the same: pairs with the later 'as'"
+    ],
+    [
+     "O",
+     "youthful profile of Queen Victoria: the noun between 'the same' and 'as'"
+    ]
+   ],
+   "check": "Look for the word later in the sentence that completes the comparison",
+   "rule": "Equality comparisons use 'the same + noun + as' or 'as + adjective + as' (the same age as me; as tall as me); 'same' always takes 'the'.",
+   "why": "'the same ... as' matches the later 'as British stamps'",
+   "trap": {
+    "bad": "the similar",
+    "badNote": "close in meaning, but 'similar' pairs with 'to', not 'as'",
+    "good": "the same",
+    "goodNote": "'the same' + noun + 'as' is the fixed comparison"
+   },
+   "others": {
+    "1": "a same = 'same' always takes 'the', never 'a'",
+    "2": "the similar = 'similar' needs 'to' and normally no 'the'",
+    "3": "as same = not a correct pattern; needs 'the same ... as'"
+   }
+  }
+ },
+ {
+  "id": "P28-S13",
+  "part": "Part A: Structure",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "S33",
+  "question": "Engineers concluded that the 1858 transatlantic telegraph cable, which failed after only about three weeks of service, _______.",
+  "options": [
+   "must be damaged by excessive voltage",
+   "must had been damaged by excessive voltage",
+   "should have damaged by excessive voltage",
+   "must have been damaged by excessive voltage"
+  ],
+  "answer": 3,
+  "explanation": "A confident conclusion about a past event is expressed with \"must have\" + past participle, and because the cable received the damage, the passive \"must have been damaged by excessive voltage\" is correct. \"must be damaged\" refers to the present, and \"should have damaged by\" is an active form that leaves the cable doing the damaging.",
+  "full": "Engineers concluded that the 1858 transatlantic telegraph cable, which failed after only about three weeks of service, must have been damaged by excessive voltage.",
+  "ex": {
+   "hint": "Conclusion about the past + cable receives action → 'must have been' + past participle",
+   "parse": [
+    [
+     "Engineers",
+     "S"
+    ],
+    [
+     "concluded",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "the 1858 transatlantic telegraph cable,",
+     "S"
+    ],
+    [
+     "which failed after only about three weeks of service,",
+     "X"
+    ],
+    [
+     "must have been damaged by excessive voltage.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the 1858 transatlantic telegraph cable: singular subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "must have been damaged: modal perfect passive for a past conclusion"
+    ],
+    [
+     "V",
+     "concluded: main verb of the sentence"
+    ]
+   ],
+   "check": "Check the time (past) and whether the subject acts or receives",
+   "rule": "Use must have + past participle for a confident guess about the past (He must have left); for passive meaning use must have been + past participle (It must have been stolen).",
+   "why": "the cable was damaged in the past, so passive 'must have been damaged' is needed",
+   "trap": {
+    "bad": "must be damaged by excessive voltage",
+    "badNote": "passive and uses 'must', but refers to the present, not 1858",
+    "good": "must have been damaged by excessive voltage",
+    "goodNote": "past deduction (must have) + passive (been damaged)"
+   },
+   "others": {
+    "0": "must be damaged by excessive voltage = present time; the failure was in the past",
+    "1": "must had been damaged by excessive voltage = a modal needs the base form 'have', not 'had'",
+    "2": "should have damaged by excessive voltage = active and means 'ought to'; the cable did not damage anything"
+   }
+  }
+ },
+ {
+  "id": "P28-S14",
+  "part": "Part A: Structure",
+  "topic": "Comparative or Superlative",
+  "qtype": "S15",
+  "question": "When the Bell System introduced area codes in 1947, the most densely populated regions, such as New York City, received codes like 212, which took _______ on rotary telephones than codes containing high digits such as 9 and 0.",
+  "options": [
+   "the least time to dial",
+   "far lesser time to dial",
+   "far less time to dial",
+   "less far time to dial"
+  ],
+  "answer": 2,
+  "explanation": "The comparative 'than' later in the sentence requires a comparative form, so 'far less time to dial' is correct ('far' intensifies 'less'). 'the least time to dial' is a superlative and cannot be followed by 'than'; 'far lesser time' is wrong because 'lesser' describes size or importance (a lesser danger), not an amount of an uncountable noun like 'time'; 'less far time' puts the intensifier after the word it modifies.",
+  "full": "When the Bell System introduced area codes in 1947, the most densely populated regions, such as New York City, received codes like 212, which took far less time to dial on rotary telephones than codes containing high digits such as 9 and 0.",
+  "ex": {
+   "hint": "'than' later → comparative needed → 'far less' with uncountable 'time'",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "the Bell System",
+     "S"
+    ],
+    [
+     "introduced",
+     "V"
+    ],
+    [
+     "area codes",
+     "O"
+    ],
+    [
+     "in 1947,",
+     "X"
+    ],
+    [
+     "the most densely populated regions,",
+     "S"
+    ],
+    [
+     "such as New York City,",
+     "X"
+    ],
+    [
+     "received",
+     "V"
+    ],
+    [
+     "codes like 212,",
+     "O"
+    ],
+    [
+     "which took",
+     ""
+    ],
+    [
+     "far less time to dial",
+     "T"
+    ],
+    [
+     "on rotary telephones",
+     "X"
+    ],
+    [
+     "than codes containing high digits such as 9 and 0.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the most densely populated regions: subject of the main clause"
+    ],
+    [
+     "V",
+     "received: main verb"
+    ],
+    [
+     "T",
+     "far less time: comparative 'less' for uncountable 'time', intensified by 'far'"
+    ]
+   ],
+   "check": "Look for 'than' later in the sentence",
+   "rule": "A comparison with 'than' needs a comparative form (more, less, -er), and 'far' or 'much' can strengthen it (far less time, much bigger).",
+   "why": "'than' requires the comparative 'less', and 'far' correctly comes before it",
+   "trap": {
+    "bad": "the least time to dial",
+    "badNote": "'least' looks right because the codes were fastest, but a superlative cannot be followed by 'than'",
+    "good": "far less time to dial",
+    "goodNote": "comparative + 'than'; 'far' intensifies 'less'"
+   },
+   "others": {
+    "0": "the least time to dial = superlative; cannot go with 'than'",
+    "1": "far lesser time to dial = 'lesser' means smaller in importance, not a smaller amount",
+    "3": "less far time to dial = the intensifier 'far' must come before 'less'"
+   }
+  }
+ },
+ {
+  "id": "P28-S15",
+  "part": "Part A: Structure",
+  "topic": "Quantifiers and Articles",
+  "qtype": "S30",
+  "question": "Shortly after the United States Post Office launched its parcel post service on January 1, 1913, _______ mail-order firms reported that orders from rural customers had increased dramatically.",
+  "options": [
+   "much",
+   "many",
+   "many of",
+   "a great many of"
+  ],
+  "answer": 1,
+  "explanation": "The plural countable noun 'firms' takes 'many'. 'much' is used only with uncountable nouns, and 'many of' and 'a great many of' need a determiner such as 'the' before the noun ('many of the mail-order firms').",
+  "full": "Shortly after the United States Post Office launched its parcel post service on January 1, 1913, many mail-order firms reported that orders from rural customers had increased dramatically.",
+  "ex": {
+   "hint": "Plural countable noun 'firms' → no 'the' → 'many'",
+   "parse": [
+    [
+     "Shortly after",
+     ""
+    ],
+    [
+     "the United States Post Office",
+     "S"
+    ],
+    [
+     "launched",
+     "V"
+    ],
+    [
+     "its parcel post service",
+     "O"
+    ],
+    [
+     "on January 1, 1913,",
+     "X"
+    ],
+    [
+     "many",
+     "T"
+    ],
+    [
+     "mail-order firms",
+     "S"
+    ],
+    [
+     "reported",
+     "V"
+    ],
+    [
+     "that orders from rural customers had increased dramatically.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "many: quantifier for a plural countable noun"
+    ],
+    [
+     "S",
+     "mail-order firms: plural countable subject"
+    ],
+    [
+     "V",
+     "reported: main verb"
+    ]
+   ],
+   "check": "Check if the noun is countable and whether 'the' follows",
+   "rule": "Use 'many' with plural countable nouns and 'much' with uncountable ones (many letters, much mail); 'many of' needs a determiner (many of the letters).",
+   "why": "'firms' is plural countable and has no 'the', so plain 'many' is right",
+   "trap": {
+    "bad": "many of",
+    "badNote": "sounds natural, but 'of' must be followed by 'the', 'these' or a pronoun",
+    "good": "many",
+    "goodNote": "quantifier directly before a plural countable noun"
+   },
+   "others": {
+    "0": "much = only for uncountable nouns; 'firms' is countable",
+    "2": "many of = needs a determiner such as 'the' before 'mail-order firms'",
+    "3": "a great many of = also needs 'the' before the noun"
+   }
+  }
+ },
+ {
+  "id": "P28-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "On March 10, 1876, Alexander Graham Bell ",
+    "underline": false
+   },
+   {
+    "text": "spoke",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the first intelligible sentence ",
+    "underline": false
+   },
+   {
+    "text": "ever transmitted",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " by telephone, and his assistant Thomas Watson, ",
+    "underline": false
+   },
+   {
+    "text": "listening",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in another room, could ",
+    "underline": false
+   },
+   {
+    "text": "hear he",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " distinctly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "spoke",
+   "ever transmitted",
+   "listening",
+   "hear he"
+  ],
+  "answer": 3,
+  "correction": "hear he → hear him",
+  "explanation": "The object of the verb \"hear\" must be in the objective case, so \"hear he\" should be \"hear him.\" \"listening\" is correct because it begins a participial phrase describing Watson.",
+  "full": "On March 10, 1876, Alexander Graham Bell spoke the first intelligible sentence ever transmitted by telephone, and his assistant Thomas Watson, listening in another room, could hear him distinctly.",
+  "ex": {
+   "hint": "Object of 'hear' → objective case → 'him'",
+   "parse": [
+    [
+     "On March 10, 1876,",
+     "X"
+    ],
+    [
+     "Alexander Graham Bell",
+     "S"
+    ],
+    [
+     "spoke",
+     "V"
+    ],
+    [
+     "the first intelligible sentence",
+     "O"
+    ],
+    [
+     "ever transmitted by telephone,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "his assistant Thomas Watson,",
+     "S"
+    ],
+    [
+     "listening in another room,",
+     "X"
+    ],
+    [
+     "could",
+     "V"
+    ],
+    [
+     "hear him",
+     "T"
+    ],
+    [
+     "distinctly.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "his assistant Thomas Watson: subject of the second clause"
+    ],
+    [
+     "V",
+     "could hear: modal + verb that takes an object"
+    ],
+    [
+     "T",
+     "him: object pronoun after the verb 'hear'"
+    ]
+   ],
+   "check": "Check if the pronoun is a subject or an object",
+   "rule": "Use subject pronouns (he, she, they) before a verb and object pronouns (him, her, them) after a verb or preposition (I saw him; give it to her).",
+   "why": "'he' is a subject pronoun, but it is the object of 'hear', so it must be 'him'",
+   "trap": {
+    "bad": "hear he",
+    "badNote": "'he' refers correctly to Bell, but the case is wrong after a verb",
+    "good": "hear him",
+    "goodNote": "object case for the object of 'hear'"
+   },
+   "others": {
+    "0": "spoke: correct past-tense main verb with object 'sentence'",
+    "1": "ever transmitted: correct reduced passive clause describing 'sentence'",
+    "2": "listening: correct participle phrase describing Watson"
+   }
+  }
+ },
+ {
+  "id": "P28-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "In an 1837 pamphlet, Rowland Hill ",
+    "underline": false
+   },
+   {
+    "text": "argued that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a uniform, ",
+    "underline": false
+   },
+   {
+    "text": "prepaid rate",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of one penny would simplify the work of post offices, ",
+    "underline": false
+   },
+   {
+    "text": "reduce",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " handling costs, and ",
+    "underline": false
+   },
+   {
+    "text": "encouraging",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " ordinary people to write more letters.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "argued that",
+   "prepaid rate",
+   "reduce",
+   "encouraging"
+  ],
+  "answer": 3,
+  "correction": "encouraging → encourage",
+  "explanation": "The three actions after \"would\" must be parallel base forms, so \"encouraging\" should be \"encourage\" to match \"simplify\" and \"reduce.\" \"reduce\" is correct because it already follows the base-form pattern.",
+  "full": "In an 1837 pamphlet, Rowland Hill argued that a uniform, prepaid rate of one penny would simplify the work of post offices, reduce handling costs, and encourage ordinary people to write more letters.",
+  "ex": {
+   "hint": "List after 'would' → simplify, reduce, ... → base form 'encourage'",
+   "parse": [
+    [
+     "In an 1837 pamphlet,",
+     "X"
+    ],
+    [
+     "Rowland Hill",
+     "S"
+    ],
+    [
+     "argued",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "a uniform, prepaid rate",
+     "S"
+    ],
+    [
+     "of one penny",
+     "X"
+    ],
+    [
+     "would simplify",
+     "V"
+    ],
+    [
+     "the work of post offices,",
+     "O"
+    ],
+    [
+     "reduce handling costs,",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "encourage",
+     "T"
+    ],
+    [
+     "ordinary people to write more letters.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "would simplify: modal + base form starts the list"
+    ],
+    [
+     "T",
+     "encourage: base form parallel to 'simplify' and 'reduce'"
+    ],
+    [
+     "S",
+     "a uniform, prepaid rate: subject of the 'that' clause"
+    ]
+   ],
+   "check": "Find the list joined by 'and' and match the forms",
+   "rule": "Items joined by 'and' or 'or' must have the same form (to swim, run, and jump; reading, writing, and drawing).",
+   "why": "'encouraging' breaks the list of base forms after 'would'; it must be 'encourage'",
+   "trap": {
+    "bad": "encouraging",
+    "badNote": "an -ing word sounds fine before 'ordinary people', but the list after 'would' uses base forms",
+    "good": "encourage",
+    "goodNote": "parallel with 'simplify' and 'reduce'"
+   },
+   "others": {
+    "0": "argued that: correct verb + 'that' introducing the claim",
+    "1": "prepaid rate: correct adjective + noun",
+    "2": "reduce: correct base form in the list after 'would'"
+   }
+  }
+ },
+ {
+  "id": "P28-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Both the railroad ",
+    "underline": false
+   },
+   {
+    "text": "or",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the electric telegraph expanded ",
+    "underline": false
+   },
+   {
+    "text": "rapidly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in Britain during the 1840s, and the two technologies often ",
+    "underline": false
+   },
+   {
+    "text": "developed together",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", since telegraph wires were ",
+    "underline": false
+   },
+   {
+    "text": "commonly strung",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " alongside the tracks.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "or",
+   "rapidly",
+   "developed together",
+   "commonly strung"
+  ],
+  "answer": 0,
+  "correction": "or → and",
+  "explanation": "The paired conjunction \"both\" must be completed by \"and,\" so \"or\" should be \"and.\" \"rapidly\" is correct because an adverb is needed to modify the verb \"expanded.\"",
+  "full": "Both the railroad and the electric telegraph expanded rapidly in Britain during the 1840s, and the two technologies often developed together, since telegraph wires were commonly strung alongside the tracks.",
+  "ex": {
+   "hint": "'Both' → must pair with 'and' → 'or' becomes 'and'",
+   "parse": [
+    [
+     "Both",
+     ""
+    ],
+    [
+     "the railroad",
+     "S"
+    ],
+    [
+     "and",
+     "T"
+    ],
+    [
+     "the electric telegraph",
+     "S"
+    ],
+    [
+     "expanded",
+     "V"
+    ],
+    [
+     "rapidly",
+     ""
+    ],
+    [
+     "in Britain during the 1840s,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "the two technologies",
+     "S"
+    ],
+    [
+     "often developed",
+     "V"
+    ],
+    [
+     "together,",
+     ""
+    ],
+    [
+     "since telegraph wires were commonly strung alongside the tracks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the railroad and the electric telegraph: compound subject"
+    ],
+    [
+     "T",
+     "and: the partner of 'both'"
+    ],
+    [
+     "V",
+     "expanded: verb for the compound subject"
+    ]
+   ],
+   "check": "Look for the first half of a paired conjunction",
+   "rule": "Paired conjunctions have fixed partners: both ... and, either ... or, neither ... nor, not only ... but also (both tea and coffee).",
+   "why": "'both' is always followed by 'and', never 'or'",
+   "trap": {
+    "bad": "or",
+    "badNote": "'or' joins two nouns too, but it partners with 'either', not 'both'",
+    "good": "and",
+    "goodNote": "'both ... and' is the correct pair"
+   },
+   "others": {
+    "1": "rapidly: correct adverb modifying 'expanded'",
+    "2": "developed together: correct verb + adverb",
+    "3": "commonly strung: correct adverb + past participle in the passive 'were strung'"
+   }
+  }
+ },
+ {
+  "id": "P28-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "Before the ",
+    "underline": false
+   },
+   {
+    "text": "electric",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " telegraph, there was ",
+    "underline": false
+   },
+   {
+    "text": "scarcely no",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " way for news to travel ",
+    "underline": false
+   },
+   {
+    "text": "overland",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " faster than a relay of riders could carry it, except along the ",
+    "underline": false
+   },
+   {
+    "text": "few routes",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " served by optical semaphore towers.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "electric",
+   "scarcely no",
+   "overland",
+   "few routes"
+  ],
+  "answer": 1,
+  "correction": "scarcely no → scarcely any",
+  "explanation": "\"Scarcely\" is already negative, so combining it with \"no\" creates a double negative; \"scarcely no\" should be \"scarcely any.\" \"few routes\" is correct because \"few\" properly modifies the plural countable noun \"routes.\"",
+  "full": "Before the electric telegraph, there was scarcely any way for news to travel overland faster than a relay of riders could carry it, except along the few routes served by optical semaphore towers.",
+  "ex": {
+   "hint": "'scarcely' is already negative → no second negative → 'scarcely any'",
+   "parse": [
+    [
+     "Before the electric telegraph,",
+     "X"
+    ],
+    [
+     "there",
+     ""
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "scarcely any",
+     "T"
+    ],
+    [
+     "way",
+     "S"
+    ],
+    [
+     "for news to travel overland faster than a relay of riders could carry it,",
+     "X"
+    ],
+    [
+     "except along the few routes served by optical semaphore towers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: verb of the 'there' sentence"
+    ],
+    [
+     "S",
+     "way: the real subject after 'there was'"
+    ],
+    [
+     "T",
+     "scarcely any: negative adverb + 'any', not 'no'"
+    ]
+   ],
+   "check": "Count the negative words",
+   "rule": "Words like hardly, scarcely and barely are already negative, so use 'any' or 'ever' after them, not 'no' or 'never' (hardly any time, scarcely ever).",
+   "why": "'scarcely no' is a double negative; it should be 'scarcely any'",
+   "trap": {
+    "bad": "scarcely no",
+    "badNote": "'no way' sounds natural, but 'scarcely' already makes it negative",
+    "good": "scarcely any",
+    "goodNote": "one negative word plus 'any'"
+   },
+   "others": {
+    "0": "electric: correct adjective modifying 'telegraph'",
+    "2": "overland: correct adverb meaning 'by land'",
+    "3": "few routes: correct; 'few' goes with the plural countable 'routes'"
+   }
+  }
+ },
+ {
+  "id": "P28-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "Almon Strowger, an undertaker ",
+    "underline": false
+   },
+   {
+    "text": "who suspected",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " an operator of ",
+    "underline": false
+   },
+   {
+    "text": "diverting",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " his calls to a rival, ",
+    "underline": false
+   },
+   {
+    "text": "patented",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " an automatic switch in 1891, believing that a machine could connect calls as fairly ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " any human.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who suspected",
+   "diverting",
+   "patented",
+   "than"
+  ],
+  "answer": 3,
+  "correction": "than → as",
+  "explanation": "A comparison of equality is formed with \"as ... as,\" so \"than\" should be \"as\" after \"as fairly.\" \"diverting\" is correct because the phrase \"suspect someone of\" is followed by a gerund.",
+  "full": "Almon Strowger, an undertaker who suspected an operator of diverting his calls to a rival, patented an automatic switch in 1891, believing that a machine could connect calls as fairly as any human.",
+  "ex": {
+   "hint": "'as fairly' starts equality → finish with 'as', not 'than'",
+   "parse": [
+    [
+     "Almon Strowger,",
+     "S"
+    ],
+    [
+     "an undertaker who suspected an operator of diverting his calls to a rival,",
+     "X"
+    ],
+    [
+     "patented",
+     "V"
+    ],
+    [
+     "an automatic switch",
+     "O"
+    ],
+    [
+     "in 1891,",
+     "X"
+    ],
+    [
+     "believing that a machine could connect calls",
+     ""
+    ],
+    [
+     "as fairly",
+     ""
+    ],
+    [
+     "as",
+     "T"
+    ],
+    [
+     "any human.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Almon Strowger: subject"
+    ],
+    [
+     "V",
+     "patented: main verb"
+    ],
+    [
+     "T",
+     "as: second half of 'as fairly as'"
+    ]
+   ],
+   "check": "Look back for the first 'as' or a comparative",
+   "rule": "Equality comparisons use as + adjective/adverb + as (as fast as); 'than' goes only with comparatives (faster than, more fairly than).",
+   "why": "'as fairly' begins an equality comparison, so 'than' must be 'as'",
+   "trap": {
+    "bad": "than",
+    "badNote": "'than' is normal in comparisons, but only after a comparative form",
+    "good": "as",
+    "goodNote": "completes 'as fairly as'"
+   },
+   "others": {
+    "0": "who suspected: correct relative clause describing 'an undertaker'",
+    "1": "diverting: correct gerund after 'suspect someone of'",
+    "2": "patented: correct past-tense main verb"
+   }
+  }
+ },
+ {
+  "id": "P28-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "The first commercial telephone exchange ",
+    "underline": false
+   },
+   {
+    "text": "opened",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in New Haven, Connecticut, in 1878, and its ",
+    "underline": false
+   },
+   {
+    "text": "earliest",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " switchboard, which was assembled partly from carriage bolts and wire, ",
+    "underline": false
+   },
+   {
+    "text": "was connected",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " only twenty-one ",
+    "underline": false
+   },
+   {
+    "text": "subscribers",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "opened",
+   "earliest",
+   "was connected",
+   "subscribers"
+  ],
+  "answer": 2,
+  "correction": "was connected → connected",
+  "explanation": "The switchboard performed the action of connecting the subscribers, so the active verb is required; \"was connected\" should be \"connected.\" \"opened\" is correct because an exchange can open intransitively in the active voice.",
+  "full": "The first commercial telephone exchange opened in New Haven, Connecticut, in 1878, and its earliest switchboard, which was assembled partly from carriage bolts and wire, connected only twenty-one subscribers.",
+  "ex": {
+   "hint": "Switchboard did the connecting + has object → active 'connected'",
+   "parse": [
+    [
+     "The first commercial telephone exchange",
+     "S"
+    ],
+    [
+     "opened",
+     "V"
+    ],
+    [
+     "in New Haven, Connecticut, in 1878,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "its earliest switchboard,",
+     "S"
+    ],
+    [
+     "which was assembled partly from carriage bolts and wire,",
+     "X"
+    ],
+    [
+     "connected",
+     "T"
+    ],
+    [
+     "only twenty-one subscribers.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its earliest switchboard: the doer of the action"
+    ],
+    [
+     "T",
+     "connected: active verb"
+    ],
+    [
+     "O",
+     "only twenty-one subscribers: object, which shows the verb is active"
+    ]
+   ],
+   "check": "Check if the verb has an object after it",
+   "rule": "Use active voice when the subject does the action and an object follows (The machine connected the lines); use passive when the subject receives it (The lines were connected).",
+   "why": "the switchboard did the connecting and 'subscribers' is the object, so 'was connected' must be 'connected'",
+   "trap": {
+    "bad": "was connected",
+    "badNote": "the nearby 'was assembled' is passive, but this verb has an object",
+    "good": "connected",
+    "goodNote": "active verb with the object 'subscribers'"
+   },
+   "others": {
+    "0": "opened: correct intransitive active verb",
+    "1": "earliest: correct superlative adjective",
+    "3": "subscribers: correct plural noun after 'twenty-one'"
+   }
+  }
+ },
+ {
+  "id": "P28-W07",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "At the 1876 Centennial Exhibition in Philadelphia, Emperor Pedro II of Brazil ",
+    "underline": false
+   },
+   {
+    "text": "listened",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " through Bell's receiver to a ",
+    "underline": false
+   },
+   {
+    "text": "recitation",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " from Hamlet and was ",
+    "underline": false
+   },
+   {
+    "text": "reportedly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " so ",
+    "underline": false
+   },
+   {
+    "text": "astonishing",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " that he cried out.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "listened",
+   "recitation",
+   "reportedly",
+   "astonishing"
+  ],
+  "answer": 3,
+  "correction": "astonishing → astonished",
+  "explanation": "The emperor experienced the feeling, so the past participle adjective is needed; \"astonishing\" should be \"astonished.\" \"reportedly\" is correct because an adverb properly modifies the verb phrase \"was so astonished.\"",
+  "full": "At the 1876 Centennial Exhibition in Philadelphia, Emperor Pedro II of Brazil listened through Bell's receiver to a recitation from Hamlet and was reportedly so astonished that he cried out.",
+  "ex": {
+   "hint": "Emperor feels the emotion → -ed adjective → 'astonished'",
+   "parse": [
+    [
+     "At the 1876 Centennial Exhibition in Philadelphia,",
+     "X"
+    ],
+    [
+     "Emperor Pedro II",
+     "S"
+    ],
+    [
+     "of Brazil",
+     "X"
+    ],
+    [
+     "listened",
+     "V"
+    ],
+    [
+     "through Bell's receiver to a recitation from Hamlet",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "reportedly so",
+     ""
+    ],
+    [
+     "astonished",
+     "T"
+    ],
+    [
+     "that he cried out.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Emperor Pedro II: a person who has the feeling"
+    ],
+    [
+     "V",
+     "was: linking verb before the adjective"
+    ],
+    [
+     "T",
+     "astonished: -ed adjective for the person who feels it"
+    ]
+   ],
+   "check": "Ask who feels the emotion",
+   "rule": "Use -ed adjectives for the person who feels something (I was bored) and -ing adjectives for the thing that causes it (The film was boring).",
+   "why": "the emperor felt astonishment, so 'astonishing' must be 'astonished'",
+   "trap": {
+    "bad": "astonishing",
+    "badNote": "common word, but it describes what causes the feeling, not the person",
+    "good": "astonished",
+    "goodNote": "describes the person who felt the surprise"
+   },
+   "others": {
+    "0": "listened: correct past-tense main verb",
+    "1": "recitation: correct noun after 'a'",
+    "2": "reportedly: correct adverb modifying the verb phrase"
+   }
+  }
+ },
+ {
+  "id": "P28-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "John Palmer's ",
+    "underline": false
+   },
+   {
+    "text": "new innovation",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " was to send mail in fast coaches protected by ",
+    "underline": false
+   },
+   {
+    "text": "armed guards",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", and in 1784 the first such coach, ",
+    "underline": false
+   },
+   {
+    "text": "traveling",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " from Bristol, reached London ",
+    "underline": false
+   },
+   {
+    "text": "in about",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " sixteen hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "new innovation",
+   "armed guards",
+   "traveling",
+   "in about"
+  ],
+  "answer": 0,
+  "correction": "new innovation → innovation",
+  "explanation": "An innovation is by definition new, so \"new innovation\" is redundant and should be simply \"innovation.\" \"armed guards\" is correct because \"armed\" adds information that \"guards\" alone does not express.",
+  "full": "John Palmer's innovation was to send mail in fast coaches protected by armed guards, and in 1784 the first such coach, traveling from Bristol, reached London in about sixteen hours.",
+  "ex": {
+   "hint": "'innovation' already means new → drop 'new'",
+   "parse": [
+    [
+     "John Palmer's innovation",
+     "T"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "to send mail in fast coaches",
+     "O"
+    ],
+    [
+     "protected by armed guards,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "in 1784",
+     "X"
+    ],
+    [
+     "the first such coach,",
+     "S"
+    ],
+    [
+     "traveling from Bristol,",
+     "X"
+    ],
+    [
+     "reached",
+     "V"
+    ],
+    [
+     "London",
+     "O"
+    ],
+    [
+     "in about sixteen hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "innovation: already means something new"
+    ],
+    [
+     "V",
+     "was: main verb of the first clause"
+    ],
+    [
+     "S",
+     "the first such coach: subject of the second clause"
+    ]
+   ],
+   "check": "Look for two words that mean the same thing",
+   "rule": "Avoid redundancy: do not add a word whose meaning is already included (return back, new innovation, repeat again).",
+   "why": "'new innovation' repeats the idea of 'new'; just 'innovation'",
+   "trap": {
+    "bad": "new innovation",
+    "badNote": "sounds emphatic, but 'innovation' already means new",
+    "good": "innovation",
+    "goodNote": "says the idea once"
+   },
+   "others": {
+    "1": "armed guards: correct; 'armed' adds new information",
+    "2": "traveling: correct participle describing the coach",
+    "3": "in about: correct preposition + approximation for a time"
+   }
+  }
+ },
+ {
+  "id": "P28-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "In developing the code that ",
+    "underline": false
+   },
+   {
+    "text": "bears",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Morse's name, Alfred Vail reportedly ",
+    "underline": false
+   },
+   {
+    "text": "counted",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the type in a printer's shop so that the letters used ",
+    "underline": false
+   },
+   {
+    "text": "most frequent",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in English could receive the ",
+    "underline": false
+   },
+   {
+    "text": "shortest",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " signals.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "bears",
+   "counted",
+   "most frequent",
+   "shortest"
+  ],
+  "answer": 2,
+  "correction": "most frequent → most frequently",
+  "explanation": "The participle \"used\" must be modified by an adverb, so \"most frequent\" should be \"most frequently.\" \"shortest\" is correct because an adjective is needed to modify the noun \"signals.\"",
+  "full": "In developing the code that bears Morse's name, Alfred Vail reportedly counted the type in a printer's shop so that the letters used most frequently in English could receive the shortest signals.",
+  "ex": {
+   "hint": "'used' is a verb form → needs adverb → 'most frequently'",
+   "parse": [
+    [
+     "In developing the code that bears Morse's name,",
+     "X"
+    ],
+    [
+     "Alfred Vail",
+     "S"
+    ],
+    [
+     "reportedly",
+     ""
+    ],
+    [
+     "counted",
+     "V"
+    ],
+    [
+     "the type",
+     "O"
+    ],
+    [
+     "in a printer's shop",
+     "X"
+    ],
+    [
+     "so that",
+     ""
+    ],
+    [
+     "the letters",
+     "S"
+    ],
+    [
+     "used",
+     ""
+    ],
+    [
+     "most frequently",
+     "T"
+    ],
+    [
+     "in English",
+     "X"
+    ],
+    [
+     "could receive",
+     "V"
+    ],
+    [
+     "the shortest signals.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the letters: subject of the 'so that' clause"
+    ],
+    [
+     "T",
+     "most frequently: adverb modifying the participle 'used'"
+    ],
+    [
+     "V",
+     "could receive: verb of the 'so that' clause"
+    ]
+   ],
+   "check": "Find the word being modified: a noun or a verb?",
+   "rule": "Adjectives modify nouns (a quick reply); adverbs modify verbs, participles and adjectives (replied quickly, letters used often).",
+   "why": "'most frequent' modifies the verb form 'used', so it must be the adverb 'most frequently'",
+   "trap": {
+    "bad": "most frequent",
+    "badNote": "looks like it describes 'letters', but it actually tells how they are used",
+    "good": "most frequently",
+    "goodNote": "adverb for the participle 'used'"
+   },
+   "others": {
+    "0": "bears: correct singular verb for 'the code'",
+    "1": "counted: correct past-tense main verb",
+    "3": "shortest: correct adjective modifying 'signals'"
+   }
+  }
+ },
+ {
+  "id": "P28-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "Marconi's claim in December 1901 that he ",
+    "underline": false
+   },
+   {
+    "text": "had received",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a radio signal sent from Cornwall ran ",
+    "underline": false
+   },
+   {
+    "text": "contrary of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the view, ",
+    "underline": false
+   },
+   {
+    "text": "held by",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " many physicists, that such waves could not ",
+    "underline": false
+   },
+   {
+    "text": "follow",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the curvature of the earth.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had received",
+   "contrary of",
+   "held by",
+   "follow"
+  ],
+  "answer": 1,
+  "correction": "contrary of → contrary to",
+  "explanation": "The fixed expression is \"contrary to,\" so \"contrary of\" should be \"contrary to.\" \"held by\" is correct because a view is held by the people who believe it.",
+  "full": "Marconi's claim in December 1901 that he had received a radio signal sent from Cornwall ran contrary to the view, held by many physicists, that such waves could not follow the curvature of the earth.",
+  "ex": {
+   "hint": "Fixed expression 'contrary to' → 'of' is wrong",
+   "parse": [
+    [
+     "Marconi's claim",
+     "S"
+    ],
+    [
+     "in December 1901",
+     "X"
+    ],
+    [
+     "that he had received a radio signal sent from Cornwall",
+     "X"
+    ],
+    [
+     "ran",
+     "V"
+    ],
+    [
+     "contrary to",
+     "T"
+    ],
+    [
+     "the view,",
+     "O"
+    ],
+    [
+     "held by many physicists,",
+     "X"
+    ],
+    [
+     "that such waves could not follow the curvature of the earth.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Marconi's claim: subject"
+    ],
+    [
+     "V",
+     "ran: main verb"
+    ],
+    [
+     "T",
+     "contrary to: the fixed preposition after 'contrary'"
+    ]
+   ],
+   "check": "Check the preposition in fixed phrases",
+   "rule": "Some words always take a set preposition: contrary to, similar to, different from, capable of (contrary to belief).",
+   "why": "the expression is 'contrary to', so 'contrary of' must change",
+   "trap": {
+    "bad": "contrary of",
+    "badNote": "'of' sounds possible, but the fixed phrase uses 'to'",
+    "good": "contrary to",
+    "goodNote": "the standard preposition after 'contrary'"
+   },
+   "others": {
+    "0": "had received: correct past perfect for an earlier event",
+    "2": "held by: correct passive participle; physicists hold the view",
+    "3": "follow: correct base form after 'could not'"
+   }
+  }
+ },
+ {
+  "id": "P28-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "Office fax machines of the early 1970s ",
+    "underline": false
+   },
+   {
+    "text": "were",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " slow ",
+    "underline": false
+   },
+   {
+    "text": "by later",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " standards, and sending a single page over an ",
+    "underline": false
+   },
+   {
+    "text": "ordinary",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " telephone line typically required a ",
+    "underline": false
+   },
+   {
+    "text": "six-minutes",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " transmission.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were",
+   "by later",
+   "ordinary",
+   "six-minutes"
+  ],
+  "answer": 3,
+  "correction": "six-minutes → six-minute",
+  "explanation": "When a number and a unit of measure are used together as a modifier before a noun, the unit stays singular, so \"six-minutes\" should be \"six-minute.\" \"by later\" is correct because \"by ... standards\" is the normal way to state a basis of judgment.",
+  "full": "Office fax machines of the early 1970s were slow by later standards, and sending a single page over an ordinary telephone line typically required a six-minute transmission.",
+  "ex": {
+   "hint": "Number + unit before a noun → unit stays singular → 'six-minute'",
+   "parse": [
+    [
+     "Office fax machines",
+     "S"
+    ],
+    [
+     "of the early 1970s",
+     "X"
+    ],
+    [
+     "were",
+     "V"
+    ],
+    [
+     "slow",
+     "O"
+    ],
+    [
+     "by later standards,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "sending a single page",
+     "S"
+    ],
+    [
+     "over an ordinary telephone line",
+     "X"
+    ],
+    [
+     "typically required",
+     "V"
+    ],
+    [
+     "a six-minute transmission.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "sending a single page: gerund subject of the second clause"
+    ],
+    [
+     "V",
+     "typically required: main verb of the second clause"
+    ],
+    [
+     "T",
+     "six-minute: hyphenated modifier before 'transmission', with a singular unit"
+    ]
+   ],
+   "check": "Check if the number + unit comes before a noun",
+   "rule": "A number + noun used as a hyphenated adjective keeps the noun singular (a ten-dollar bill, a two-week trip), unlike 'two weeks'.",
+   "why": "'six-minutes' is a modifier before 'transmission', so it must be 'six-minute'",
+   "trap": {
+    "bad": "six-minutes",
+    "badNote": "six is plural, but a modifier before a noun never takes -s",
+    "good": "six-minute",
+    "goodNote": "singular unit in a compound adjective"
+   },
+   "others": {
+    "0": "were: correct plural verb for 'machines'",
+    "1": "by later: correct start of 'by later standards'",
+    "2": "ordinary: correct adjective modifying 'telephone line'"
+   }
+  }
+ },
+ {
+  "id": "P28-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "The heliograph, ",
+    "underline": false
+   },
+   {
+    "text": "a device",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that ",
+    "underline": false
+   },
+   {
+    "text": "flashed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " sunlight from a mirror in Morse code, ",
+    "underline": false
+   },
+   {
+    "text": "it allowed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " U.S. Army units in Arizona ",
+    "underline": false
+   },
+   {
+    "text": "to exchange",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " messages over great distances during the 1886 campaign against Geronimo.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a device",
+   "flashed",
+   "it allowed",
+   "to exchange"
+  ],
+  "answer": 2,
+  "correction": "it allowed → allowed",
+  "explanation": "The subject \"The heliograph\" has already been stated, so the pronoun \"it\" is unnecessary; \"it allowed\" should be \"allowed.\" \"a device\" is correct because it is an appositive renaming the subject.",
+  "full": "The heliograph, a device that flashed sunlight from a mirror in Morse code, allowed U.S. Army units in Arizona to exchange messages over great distances during the 1886 campaign against Geronimo.",
+  "ex": {
+   "hint": "Subject 'The heliograph' already stated → no extra 'it'",
+   "parse": [
+    [
+     "The heliograph,",
+     "S"
+    ],
+    [
+     "a device that flashed sunlight from a mirror in Morse code,",
+     "X"
+    ],
+    [
+     "allowed",
+     "T"
+    ],
+    [
+     "U.S. Army units",
+     "O"
+    ],
+    [
+     "in Arizona",
+     "X"
+    ],
+    [
+     "to exchange messages",
+     ""
+    ],
+    [
+     "over great distances",
+     "X"
+    ],
+    [
+     "during the 1886 campaign against Geronimo.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The heliograph: the subject"
+    ],
+    [
+     "T",
+     "allowed: main verb with no extra pronoun"
+    ],
+    [
+     "O",
+     "U.S. Army units: object of 'allowed'"
+    ]
+   ],
+   "check": "Cross out the appositive and see if the subject repeats",
+   "rule": "A clause has only one subject; do not repeat it with a pronoun after a phrase (My brother, a doctor, works here, not ... he works here).",
+   "why": "'it' repeats the subject 'The heliograph'; drop it so the verb is 'allowed'",
+   "trap": {
+    "bad": "it allowed",
+    "badNote": "the long appositive makes a new subject feel needed, but 'The heliograph' is still the subject",
+    "good": "allowed",
+    "goodNote": "the main verb directly after the subject"
+   },
+   "others": {
+    "0": "a device: correct appositive renaming the heliograph",
+    "1": "flashed: correct past verb in the 'that' clause",
+    "3": "to exchange: correct infinitive after 'allow' + object"
+   }
+  }
+ },
+ {
+  "id": "P28-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "Subscribers who shared a rural party line learned to recognize ",
+    "underline": false
+   },
+   {
+    "text": "theirs",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " own pattern of ",
+    "underline": false
+   },
+   {
+    "text": "long and short",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " rings and ",
+    "underline": false
+   },
+   {
+    "text": "were expected",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to ignore calls meant for their neighbors, though many ",
+    "underline": false
+   },
+   {
+    "text": "listened in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " anyway.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "theirs",
+   "long and short",
+   "were expected",
+   "listened in"
+  ],
+  "answer": 0,
+  "correction": "theirs → their",
+  "explanation": "A possessive adjective is needed before the noun phrase \"own pattern,\" so the independent pronoun \"theirs\" should be \"their.\" \"were expected\" is correct because the subscribers received the expectation, which calls for the passive voice.",
+  "full": "Subscribers who shared a rural party line learned to recognize their own pattern of long and short rings and were expected to ignore calls meant for their neighbors, though many listened in anyway.",
+  "ex": {
+   "hint": "Before noun phrase 'own pattern' → possessive adjective 'their'",
+   "parse": [
+    [
+     "Subscribers",
+     "S"
+    ],
+    [
+     "who shared a rural party line",
+     "X"
+    ],
+    [
+     "learned",
+     "V"
+    ],
+    [
+     "to recognize",
+     ""
+    ],
+    [
+     "their",
+     "T"
+    ],
+    [
+     "own pattern of long and short rings",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "were expected",
+     "V"
+    ],
+    [
+     "to ignore calls meant for their neighbors,",
+     ""
+    ],
+    [
+     "though",
+     ""
+    ],
+    [
+     "many",
+     "S"
+    ],
+    [
+     "listened in",
+     "V"
+    ],
+    [
+     "anyway.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Subscribers: plural subject"
+    ],
+    [
+     "T",
+     "their: possessive adjective before a noun"
+    ],
+    [
+     "O",
+     "own pattern: the noun phrase that 'their' modifies"
+    ]
+   ],
+   "check": "Check if a noun follows the possessive",
+   "rule": "Use possessive adjectives before a noun (their book) and possessive pronouns alone (The book is theirs).",
+   "why": "'theirs' cannot come before a noun; it must be 'their own pattern'",
+   "trap": {
+    "bad": "theirs",
+    "badNote": "it shows possession, but it stands alone and cannot be followed by a noun",
+    "good": "their",
+    "goodNote": "possessive adjective before 'own pattern'"
+   },
+   "others": {
+    "1": "long and short: correct paired adjectives modifying 'rings'",
+    "2": "were expected: correct passive; the subscribers received the expectation",
+    "3": "listened in: correct phrasal verb meaning 'secretly listened'"
+   }
+  }
+ },
+ {
+  "id": "P28-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "In Claude Chappe's optical telegraph, ",
+    "underline": false
+   },
+   {
+    "text": "which linked",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Paris and Lille in 1794, every one of the hilltop ",
+    "underline": false
+   },
+   {
+    "text": "station",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "passed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " each message along by moving wooden arms into coded positions that the next tower ",
+    "underline": false
+   },
+   {
+    "text": "could observe",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which linked",
+   "station",
+   "passed",
+   "could observe"
+  ],
+  "answer": 1,
+  "correction": "station → stations",
+  "explanation": "The expression \"one of the\" must be followed by a plural noun, so \"station\" should be \"stations.\" \"passed\" is correct because its subject is the singular \"every one,\" and the past tense matches the historical context.",
+  "full": "In Claude Chappe's optical telegraph, which linked Paris and Lille in 1794, every one of the hilltop stations passed each message along by moving wooden arms into coded positions that the next tower could observe.",
+  "ex": {
+   "hint": "'one of the' → plural noun → 'stations'",
+   "parse": [
+    [
+     "In Claude Chappe's optical telegraph,",
+     "X"
+    ],
+    [
+     "which linked Paris and Lille in 1794,",
+     "X"
+    ],
+    [
+     "every one",
+     "S"
+    ],
+    [
+     "of the hilltop stations",
+     "T"
+    ],
+    [
+     "passed",
+     "V"
+    ],
+    [
+     "each message",
+     "O"
+    ],
+    [
+     "along",
+     ""
+    ],
+    [
+     "by moving wooden arms into coded positions",
+     "X"
+    ],
+    [
+     "that the next tower could observe.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every one: singular subject"
+    ],
+    [
+     "T",
+     "stations: plural noun after 'one of the'"
+    ],
+    [
+     "V",
+     "passed: past verb for 'every one'"
+    ]
+   ],
+   "check": "Check the noun after 'one of the'",
+   "rule": "'One of the' / 'each of the' is followed by a plural noun, but the verb agrees with 'one' (One of the boys is late).",
+   "why": "'one of the' needs a plural noun, so 'station' must be 'stations'",
+   "trap": {
+    "bad": "station",
+    "badNote": "'every one' is singular, so singular looks right, but the noun after 'of the' must be plural",
+    "good": "stations",
+    "goodNote": "plural noun after 'one of the'"
+   },
+   "others": {
+    "0": "which linked: correct relative clause describing the telegraph",
+    "2": "passed: correct past verb for the singular 'every one'",
+    "3": "could observe: correct modal + base verb"
+   }
+  }
+ },
+ {
+  "id": "P28-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "Founded",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in 1914 by Hiram Percy Maxim, the American Radio Relay League ",
+    "underline": false
+   },
+   {
+    "text": "took its name",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " from the relaying of messages between amateur stations, because ",
+    "underline": false
+   },
+   {
+    "text": "there was",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " few transmitters ",
+    "underline": false
+   },
+   {
+    "text": "powerful enough",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to cover long distances alone.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Founded",
+   "took its name",
+   "there was",
+   "powerful enough"
+  ],
+  "answer": 2,
+  "correction": "there was → there were",
+  "explanation": "In a \"there\" construction, the verb agrees with the noun that follows, and \"transmitters\" is plural, so \"there was\" should be \"there were.\" \"powerful enough\" is correct because \"enough\" properly follows the adjective it modifies.",
+  "full": "Founded in 1914 by Hiram Percy Maxim, the American Radio Relay League took its name from the relaying of messages between amateur stations, because there were few transmitters powerful enough to cover long distances alone.",
+  "ex": {
+   "hint": "'there' + verb → agrees with noun after it → 'transmitters' plural → 'were'",
+   "parse": [
+    [
+     "Founded in 1914 by Hiram Percy Maxim,",
+     "X"
+    ],
+    [
+     "the American Radio Relay League",
+     "S"
+    ],
+    [
+     "took",
+     "V"
+    ],
+    [
+     "its name",
+     "O"
+    ],
+    [
+     "from the relaying of messages between amateur stations,",
+     "X"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "there were",
+     "T"
+    ],
+    [
+     "few transmitters",
+     "S"
+    ],
+    [
+     "powerful enough to cover long distances alone.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "few transmitters: plural real subject after 'there'"
+    ],
+    [
+     "T",
+     "there were: plural verb to match 'transmitters'"
+    ],
+    [
+     "S",
+     "the American Radio Relay League: singular subject of the main clause"
+    ]
+   ],
+   "check": "Find the noun after 'there is/are'",
+   "rule": "In 'there + be', the verb agrees with the noun that follows (There is a book; There are two books).",
+   "why": "the noun after 'there' is plural 'transmitters', so 'there was' must be 'there were'",
+   "trap": {
+    "bad": "there was",
+    "badNote": "singular 'League' is nearby, but the verb agrees with 'transmitters'",
+    "good": "there were",
+    "goodNote": "plural verb for the plural real subject"
+   },
+   "others": {
+    "0": "Founded: correct past participle describing the League",
+    "1": "took its name: correct verb + singular possessive for 'the League'",
+    "3": "powerful enough: correct; 'enough' follows the adjective"
+   }
+  }
+ },
+ {
+  "id": "P28-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "Some historians ",
+    "underline": false
+   },
+   {
+    "text": "have argued",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that if Elisha Gray ",
+    "underline": false
+   },
+   {
+    "text": "would have filed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " his description of a telephone earlier on February 14, 1876, he, ",
+    "underline": false
+   },
+   {
+    "text": "rather than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Bell, ",
+    "underline": false
+   },
+   {
+    "text": "might have won",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " priority for the invention.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have argued",
+   "would have filed",
+   "rather than",
+   "might have won"
+  ],
+  "answer": 1,
+  "correction": "would have filed → had filed",
+  "explanation": "In a past unreal condition, the if-clause takes the past perfect, so \"would have filed\" should be \"had filed.\" \"might have won\" is correct because the result clause of a past unreal condition uses a modal + \"have\" + past participle.",
+  "full": "Some historians have argued that if Elisha Gray had filed his description of a telephone earlier on February 14, 1876, he, rather than Bell, might have won priority for the invention.",
+  "ex": {
+   "hint": "Past unreal if-clause → past perfect → 'had filed', not 'would have'",
+   "parse": [
+    [
+     "Some historians",
+     "S"
+    ],
+    [
+     "have argued",
+     "V"
+    ],
+    [
+     "that if",
+     ""
+    ],
+    [
+     "Elisha Gray",
+     "S"
+    ],
+    [
+     "had filed",
+     "T"
+    ],
+    [
+     "his description of a telephone",
+     "O"
+    ],
+    [
+     "earlier on February 14, 1876,",
+     "X"
+    ],
+    [
+     "he,",
+     "S"
+    ],
+    [
+     "rather than Bell,",
+     "X"
+    ],
+    [
+     "might have won",
+     "V"
+    ],
+    [
+     "priority for the invention.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Elisha Gray: subject of the if-clause"
+    ],
+    [
+     "T",
+     "had filed: past perfect in the if-clause"
+    ],
+    [
+     "V",
+     "might have won: modal + have + past participle in the result clause"
+    ]
+   ],
+   "check": "Check which clause has 'if'",
+   "rule": "Past unreal conditional: if + past perfect, then would/might + have + past participle; never put 'would' in the if-clause (If she had called, I would have answered).",
+   "why": "the if-clause takes the past perfect, so 'would have filed' must be 'had filed'",
+   "trap": {
+    "bad": "would have filed",
+    "badNote": "'would have' is a conditional form, but it belongs in the result clause, not after 'if'",
+    "good": "had filed",
+    "goodNote": "past perfect for a past unreal condition"
+   },
+   "others": {
+    "0": "have argued: correct present perfect for historians' view",
+    "2": "rather than: correct expression of contrast",
+    "3": "might have won: correct result-clause form"
+   }
+  }
+ },
+ {
+  "id": "P28-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "Delegates to the 1906 International Radiotelegraph Convention in Berlin ",
+    "underline": false
+   },
+   {
+    "text": "agreed on",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " SOS ",
+    "underline": false
+   },
+   {
+    "text": "as a",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " distress signal, and ",
+    "underline": false
+   },
+   {
+    "text": "later rules",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " required that every large passenger ship ",
+    "underline": false
+   },
+   {
+    "text": "carries",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a radio staffed around the clock.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "agreed on",
+   "as a",
+   "later rules",
+   "carries"
+  ],
+  "answer": 3,
+  "correction": "carries → carry",
+  "explanation": "After \"require that,\" the verb in the noun clause must be in the base-form subjunctive, so \"carries\" should be \"carry.\" \"agreed on\" is correct because \"agree on\" is the standard expression for reaching a decision about something.",
+  "full": "Delegates to the 1906 International Radiotelegraph Convention in Berlin agreed on SOS as a distress signal, and later rules required that every large passenger ship carry a radio staffed around the clock.",
+  "ex": {
+   "hint": "'required that' → subjunctive → base form 'carry'",
+   "parse": [
+    [
+     "Delegates",
+     "S"
+    ],
+    [
+     "to the 1906 International Radiotelegraph Convention in Berlin",
+     "X"
+    ],
+    [
+     "agreed on",
+     "V"
+    ],
+    [
+     "SOS",
+     "O"
+    ],
+    [
+     "as a distress signal,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "later rules",
+     "S"
+    ],
+    [
+     "required",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every large passenger ship",
+     "S"
+    ],
+    [
+     "carry",
+     "T"
+    ],
+    [
+     "a radio",
+     "O"
+    ],
+    [
+     "staffed around the clock.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "required: a verb that triggers the subjunctive"
+    ],
+    [
+     "S",
+     "every large passenger ship: subject of the 'that' clause"
+    ],
+    [
+     "T",
+     "carry: base-form subjunctive"
+    ]
+   ],
+   "check": "Look for require/demand/insist + that",
+   "rule": "After verbs like require, demand, insist and recommend + that, use the base form for every subject (They required that he leave).",
+   "why": "after 'required that', the verb must be the base form 'carry', not 'carries'",
+   "trap": {
+    "bad": "carries",
+    "badNote": "matches singular 'ship' in normal agreement, but the subjunctive ignores it",
+    "good": "carry",
+    "goodNote": "base-form subjunctive after 'require that'"
+   },
+   "others": {
+    "0": "agreed on: correct expression for deciding on something",
+    "1": "as a: correct preposition + article before 'distress signal'",
+    "2": "later rules: correct adjective + plural noun subject"
+   }
+  }
+ },
+ {
+  "id": "P28-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "The Inverted Jenny, a 24-cent airmail stamp ",
+    "underline": false
+   },
+   {
+    "text": "issued in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " 1918, became ",
+    "underline": false
+   },
+   {
+    "text": "famous",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " when a collector bought a sheet of ",
+    "underline": false
+   },
+   {
+    "text": "one hundreds",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " stamps on which the biplane had been printed ",
+    "underline": false
+   },
+   {
+    "text": "upside down",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "issued in",
+   "famous",
+   "one hundreds",
+   "upside down"
+  ],
+  "answer": 2,
+  "correction": "one hundreds → one hundred",
+  "explanation": "When \"hundred\" follows a specific number such as \"one,\" it stays singular, so \"one hundreds\" should be \"one hundred\"; the plural \"hundreds\" appears only in the indefinite expression \"hundreds of.\" \"upside down\" is correct because it is the standard adverbial phrase for an inverted position.",
+  "full": "The Inverted Jenny, a 24-cent airmail stamp issued in 1918, became famous when a collector bought a sheet of one hundred stamps on which the biplane had been printed upside down.",
+  "ex": {
+   "hint": "Exact number + 'hundred' → stays singular → 'one hundred'",
+   "parse": [
+    [
+     "The Inverted Jenny,",
+     "S"
+    ],
+    [
+     "a 24-cent airmail stamp issued in 1918,",
+     "X"
+    ],
+    [
+     "became",
+     "V"
+    ],
+    [
+     "famous",
+     "O"
+    ],
+    [
+     "when",
+     ""
+    ],
+    [
+     "a collector",
+     "S"
+    ],
+    [
+     "bought",
+     "V"
+    ],
+    [
+     "a sheet",
+     "O"
+    ],
+    [
+     "of",
+     ""
+    ],
+    [
+     "one hundred stamps",
+     "T"
+    ],
+    [
+     "on which the biplane had been printed upside down.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a collector: subject of the 'when' clause"
+    ],
+    [
+     "V",
+     "bought: verb of the 'when' clause"
+    ],
+    [
+     "T",
+     "one hundred: 'hundred' stays singular after a number"
+    ]
+   ],
+   "check": "Check if a specific number comes before hundred/thousand",
+   "rule": "After a specific number, hundred, thousand and million stay singular (two hundred people); the plural is only for 'hundreds of' (hundreds of people).",
+   "why": "'one hundreds' should be 'one hundred' because a specific number precedes it",
+   "trap": {
+    "bad": "one hundreds",
+    "badNote": "there are many stamps, but 'hundred' itself never takes -s after a number",
+    "good": "one hundred",
+    "goodNote": "singular 'hundred' after 'one'"
+   },
+   "others": {
+    "0": "issued in: correct participle + preposition before the year",
+    "1": "famous: correct adjective after 'became'",
+    "3": "upside down: correct adverbial phrase for an inverted position"
+   }
+  }
+ },
+ {
+  "id": "P28-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "Radio physicists in the mid-1920s ",
+    "underline": false
+   },
+   {
+    "text": "found that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " shortwave signals could travel thousands of miles ",
+    "underline": false
+   },
+   {
+    "text": "by reflecting",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " off the ionosphere, and ",
+    "underline": false
+   },
+   {
+    "text": "such",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " skywave propagation remains one of the most useful atmospheric ",
+    "underline": false
+   },
+   {
+    "text": "phenomenons",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "found that",
+   "by reflecting",
+   "such",
+   "phenomenons"
+  ],
+  "answer": 3,
+  "correction": "phenomenons → phenomena",
+  "explanation": "The plural of \"phenomenon\" is the irregular form \"phenomena,\" so \"phenomenons\" should be \"phenomena.\" \"such\" is correct because it can modify an uncountable noun like \"propagation\" without an article.",
+  "full": "Radio physicists in the mid-1920s found that shortwave signals could travel thousands of miles by reflecting off the ionosphere, and such skywave propagation remains one of the most useful atmospheric phenomena.",
+  "ex": {
+   "hint": "'phenomenon' is Greek → irregular plural → 'phenomena'",
+   "parse": [
+    [
+     "Radio physicists",
+     "S"
+    ],
+    [
+     "in the mid-1920s",
+     "X"
+    ],
+    [
+     "found",
+     "V"
+    ],
+    [
+     "that shortwave signals could travel thousands of miles",
+     "O"
+    ],
+    [
+     "by reflecting off the ionosphere,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "such skywave propagation",
+     "S"
+    ],
+    [
+     "remains",
+     "V"
+    ],
+    [
+     "one of the most useful",
+     "O"
+    ],
+    [
+     "atmospheric phenomena.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "such skywave propagation: singular subject of the second clause"
+    ],
+    [
+     "V",
+     "remains: singular verb"
+    ],
+    [
+     "T",
+     "phenomena: irregular plural after 'one of the most useful'"
+    ]
+   ],
+   "check": "Check for words with irregular plurals",
+   "rule": "Some borrowed nouns have irregular plurals: phenomenon → phenomena, criterion → criteria, analysis → analyses.",
+   "why": "'phenomenons' is not standard; the plural of 'phenomenon' is 'phenomena'",
+   "trap": {
+    "bad": "phenomenons",
+    "badNote": "adding -s is the normal rule, but this Greek word changes -on to -a",
+    "good": "phenomena",
+    "goodNote": "the correct irregular plural"
+   },
+   "others": {
+    "0": "found that: correct verb + 'that' clause",
+    "1": "by reflecting: correct preposition + gerund for means",
+    "2": "such: correct; modifies the uncountable 'propagation' without an article"
+   }
+  }
+ },
+ {
+  "id": "P28-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "A Cape",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of Good Hope issued ",
+    "underline": false
+   },
+   {
+    "text": "triangular",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " postage stamps in 1853, and their ",
+    "underline": false
+   },
+   {
+    "text": "unusual shape",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " made them instantly recognizable ",
+    "underline": false
+   },
+   {
+    "text": "among",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the rectangular stamps of other British colonies.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "A Cape",
+   "triangular",
+   "unusual shape",
+   "among"
+  ],
+  "answer": 0,
+  "correction": "A Cape → The Cape",
+  "explanation": "A specific, uniquely named place such as the Cape of Good Hope takes the definite article, so \"A Cape\" should be \"The Cape.\" \"among\" is correct because the stamps are distinguished within a large group of other stamps.",
+  "full": "The Cape of Good Hope issued triangular postage stamps in 1853, and their unusual shape made them instantly recognizable among the rectangular stamps of other British colonies.",
+  "ex": {
+   "hint": "Unique named place → definite article → 'The Cape'",
+   "parse": [
+    [
+     "The Cape of Good Hope",
+     "T"
+    ],
+    [
+     "issued",
+     "V"
+    ],
+    [
+     "triangular postage stamps",
+     "O"
+    ],
+    [
+     "in 1853,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "their unusual shape",
+     "S"
+    ],
+    [
+     "made",
+     "V"
+    ],
+    [
+     "them instantly recognizable",
+     "O"
+    ],
+    [
+     "among the rectangular stamps of other British colonies.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The Cape: a unique, named place takes 'the'"
+    ],
+    [
+     "V",
+     "issued: main verb"
+    ],
+    [
+     "S",
+     "their unusual shape: subject of the second clause"
+    ]
+   ],
+   "check": "Check if the noun is one specific, unique thing",
+   "rule": "Use 'the' with unique things and names with 'of' (the Cape of Good Hope, the Gulf of Mexico); 'a' means any one of many.",
+   "why": "there is only one Cape of Good Hope, so 'A Cape' must be 'The Cape'",
+   "trap": {
+    "bad": "A Cape",
+    "badNote": "'Cape' is a singular noun, but this one is a specific named place",
+    "good": "The Cape",
+    "goodNote": "definite article for a unique place"
+   },
+   "others": {
+    "1": "triangular: correct adjective modifying 'postage stamps'",
+    "2": "unusual shape: correct adjective + noun as subject",
+    "3": "among: correct; used for a group of more than two"
+   }
+  }
+ },
+ {
+  "id": "P28-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Giovanni Caselli's pantelegraph ",
+    "underline": false
+   },
+   {
+    "text": "began service",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " between Paris and Lyon in 1865, but ",
+    "underline": false
+   },
+   {
+    "text": "despite",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " it could transmit ",
+    "underline": false
+   },
+   {
+    "text": "handwritten notes",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " and drawings over telegraph wires, it remained in commercial use for ",
+    "underline": false
+   },
+   {
+    "text": "only a few",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " years.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "began service",
+   "despite",
+   "handwritten notes",
+   "only a few"
+  ],
+  "answer": 1,
+  "correction": "despite → although",
+  "explanation": "\"Despite\" is a preposition and cannot introduce a clause with a subject and verb (\"it could transmit\"), so it should be the conjunction \"although.\" \"only a few\" is correct because \"a few\" properly modifies the plural countable noun \"years.\"",
+  "full": "Giovanni Caselli's pantelegraph began service between Paris and Lyon in 1865, but although it could transmit handwritten notes and drawings over telegraph wires, it remained in commercial use for only a few years.",
+  "ex": {
+   "hint": "Clause 'it could transmit' follows → needs conjunction → 'although'",
+   "parse": [
+    [
+     "Giovanni Caselli's pantelegraph",
+     "S"
+    ],
+    [
+     "began",
+     "V"
+    ],
+    [
+     "service",
+     "O"
+    ],
+    [
+     "between Paris and Lyon in 1865,",
+     "X"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "although",
+     "T"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "could transmit",
+     "V"
+    ],
+    [
+     "handwritten notes and drawings",
+     "O"
+    ],
+    [
+     "over telegraph wires,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "remained",
+     "V"
+    ],
+    [
+     "in commercial use for only a few years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "although: conjunction that can introduce a clause"
+    ],
+    [
+     "S",
+     "it: subject of the 'although' clause"
+    ],
+    [
+     "V",
+     "could transmit: verb of the 'although' clause"
+    ]
+   ],
+   "check": "Check if a subject + verb follows the word",
+   "rule": "'Despite' and 'in spite of' take a noun phrase (despite the rain); 'although' and 'though' take a clause (although it rained).",
+   "why": "'despite' cannot be followed by the clause 'it could transmit', so use 'although'",
+   "trap": {
+    "bad": "despite",
+    "badNote": "has the right meaning, but it is a preposition and needs a noun phrase",
+    "good": "although",
+    "goodNote": "conjunction that introduces a full clause"
+   },
+   "others": {
+    "0": "began service: correct past verb + noun",
+    "2": "handwritten notes: correct adjective + noun as object",
+    "3": "only a few: correct; 'a few' goes with the plural 'years'"
+   }
+  }
+ },
+ {
+  "id": "P28-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "TAT-1, ",
+    "underline": false
+   },
+   {
+    "text": "the first",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " transatlantic telephone cable, had a dramatic ",
+    "underline": false
+   },
+   {
+    "text": "affect",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on long-distance calling when it opened in 1956, because ",
+    "underline": false
+   },
+   {
+    "text": "earlier calls",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " had relied on radio links that were ",
+    "underline": false
+   },
+   {
+    "text": "often distorted",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " by atmospheric conditions.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the first",
+   "affect",
+   "earlier calls",
+   "often distorted"
+  ],
+  "answer": 1,
+  "correction": "affect → effect",
+  "explanation": "After the article and adjective \"a dramatic,\" a noun is required, and the noun meaning \"result\" is \"effect,\" so \"affect\" should be \"effect.\" \"often distorted\" is correct because the radio links were acted on by the atmosphere, which calls for the passive participle.",
+  "full": "TAT-1, the first transatlantic telephone cable, had a dramatic effect on long-distance calling when it opened in 1956, because earlier calls had relied on radio links that were often distorted by atmospheric conditions.",
+  "ex": {
+   "hint": "After 'a dramatic' → noun needed → 'effect', not verb 'affect'",
+   "parse": [
+    [
+     "TAT-1,",
+     "S"
+    ],
+    [
+     "the first transatlantic telephone cable,",
+     "X"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "a dramatic effect",
+     "T"
+    ],
+    [
+     "on long-distance calling",
+     "X"
+    ],
+    [
+     "when it opened in 1956,",
+     "X"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "earlier calls",
+     "S"
+    ],
+    [
+     "had relied on",
+     "V"
+    ],
+    [
+     "radio links",
+     "O"
+    ],
+    [
+     "that were often distorted by atmospheric conditions.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: verb that needs a noun object"
+    ],
+    [
+     "T",
+     "effect: noun meaning 'result'"
+    ],
+    [
+     "S",
+     "TAT-1: subject"
+    ]
+   ],
+   "check": "Check if the slot needs a noun or a verb",
+   "rule": "'Effect' is usually a noun (a big effect); 'affect' is usually a verb (It affects us). Article + adjective signals a noun.",
+   "why": "'a dramatic' needs a noun, so the verb 'affect' must be the noun 'effect'",
+   "trap": {
+    "bad": "affect",
+    "badNote": "sounds the same and is related in meaning, but it is a verb",
+    "good": "effect",
+    "goodNote": "the noun meaning 'result'"
+   },
+   "others": {
+    "0": "the first: correct article + ordinal in the appositive",
+    "2": "earlier calls: correct adjective + plural noun subject",
+    "3": "often distorted: correct adverb + passive participle"
+   }
+  }
+ },
+ {
+  "id": "P28-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "Benjamin Franklin, ",
+    "underline": false
+   },
+   {
+    "text": "which was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " named the first Postmaster General by the Continental Congress in 1775, had ",
+    "underline": false
+   },
+   {
+    "text": "earlier served",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " as a joint deputy postmaster general ",
+    "underline": false
+   },
+   {
+    "text": "for the",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " British colonies and had ",
+    "underline": false
+   },
+   {
+    "text": "shortened",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " delivery times between major cities.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which was",
+   "earlier served",
+   "for the",
+   "shortened"
+  ],
+  "answer": 0,
+  "correction": "which was → who was",
+  "explanation": "The relative pronoun referring to a person must be \"who,\" so \"which was\" should be \"who was.\" \"shortened\" is correct because it is a past participle parallel to \"served\" after \"had.\"",
+  "full": "Benjamin Franklin, who was named the first Postmaster General by the Continental Congress in 1775, had earlier served as a joint deputy postmaster general for the British colonies and had shortened delivery times between major cities.",
+  "ex": {
+   "hint": "Antecedent is a person (Franklin) → 'who', not 'which'",
+   "parse": [
+    [
+     "Benjamin Franklin,",
+     "S"
+    ],
+    [
+     "who was",
+     "T"
+    ],
+    [
+     "named the first Postmaster General by the Continental Congress in 1775,",
+     "X"
+    ],
+    [
+     "had earlier served",
+     "V"
+    ],
+    [
+     "as a joint deputy postmaster general",
+     "O"
+    ],
+    [
+     "for the British colonies",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "had shortened",
+     "V"
+    ],
+    [
+     "delivery times",
+     "O"
+    ],
+    [
+     "between major cities.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Benjamin Franklin: a person, the antecedent"
+    ],
+    [
+     "T",
+     "who: relative pronoun for people"
+    ],
+    [
+     "V",
+     "had earlier served: main verb"
+    ]
+   ],
+   "check": "Check if the antecedent is a person or a thing",
+   "rule": "Use 'who' for people (the man who called) and 'which' for things (the book which I read).",
+   "why": "'which' cannot refer to a person; it must be 'who was'",
+   "trap": {
+    "bad": "which was",
+    "badNote": "fits the clause grammatically, but 'which' is only for things",
+    "good": "who was",
+    "goodNote": "relative pronoun for the person Franklin"
+   },
+   "others": {
+    "1": "earlier served: correct adverb + past participle after 'had'",
+    "2": "for the: correct preposition + article before 'British colonies'",
+    "3": "shortened: correct past participle parallel to 'served'"
+   }
+  }
+ },
+ {
+  "id": "P28-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "Herodotus ",
+    "underline": false
+   },
+   {
+    "text": "must had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " admired the ",
+    "underline": false
+   },
+   {
+    "text": "mounted couriers",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of the Persian Empire, for his praise of their ",
+    "underline": false
+   },
+   {
+    "text": "devotion",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to duty was later ",
+    "underline": false
+   },
+   {
+    "text": "adapted into",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the inscription on New York's James A. Farley Post Office.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must had",
+   "mounted couriers",
+   "devotion",
+   "adapted into"
+  ],
+  "answer": 0,
+  "correction": "must had → must have",
+  "explanation": "A modal is followed by the base form \"have\" plus a past participle, so \"must had\" should be \"must have.\" \"adapted into\" is correct because the passive \"was adapted\" properly describes what happened to the praise.",
+  "full": "Herodotus must have admired the mounted couriers of the Persian Empire, for his praise of their devotion to duty was later adapted into the inscription on New York's James A. Farley Post Office.",
+  "ex": {
+   "hint": "Modal 'must' → base form 'have' + past participle → 'must have'",
+   "parse": [
+    [
+     "Herodotus",
+     "S"
+    ],
+    [
+     "must have",
+     "T"
+    ],
+    [
+     "admired",
+     "V"
+    ],
+    [
+     "the mounted couriers",
+     "O"
+    ],
+    [
+     "of the Persian Empire,",
+     "X"
+    ],
+    [
+     "for",
+     ""
+    ],
+    [
+     "his praise",
+     "S"
+    ],
+    [
+     "of their devotion to duty",
+     "X"
+    ],
+    [
+     "was later adapted",
+     "V"
+    ],
+    [
+     "into the inscription",
+     "O"
+    ],
+    [
+     "on New York's James A. Farley Post Office.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Herodotus: subject"
+    ],
+    [
+     "T",
+     "must have: modal + base form 'have'"
+    ],
+    [
+     "V",
+     "admired: past participle completing the modal perfect"
+    ]
+   ],
+   "check": "Check the word right after the modal",
+   "rule": "A modal (must, should, could) is always followed by a base form; for the past use modal + have + past participle (must have seen).",
+   "why": "'had' cannot follow a modal; it must be 'must have'",
+   "trap": {
+    "bad": "must had",
+    "badNote": "'had' looks past, but after a modal the past is shown with 'have' + participle",
+    "good": "must have",
+    "goodNote": "modal + base 'have' + past participle"
+   },
+   "others": {
+    "1": "mounted couriers: correct participle adjective + noun",
+    "2": "devotion: correct noun after 'their'",
+    "3": "adapted into: correct passive participle + preposition"
+   }
+  }
+ },
+ {
+  "id": "P28-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "The Roman emperor Augustus ",
+    "underline": false
+   },
+   {
+    "text": "organized",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the cursus publicus, a network of ",
+    "underline": false
+   },
+   {
+    "text": "relay stations",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " along the empire's roads, and officials used its fresh horses and vehicles ",
+    "underline": false
+   },
+   {
+    "text": "for carry",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " government dispatches ",
+    "underline": false
+   },
+   {
+    "text": "quickly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " between provinces.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "organized",
+   "relay stations",
+   "for carry",
+   "quickly"
+  ],
+  "answer": 2,
+  "correction": "for carry → to carry",
+  "explanation": "Purpose after a verb such as \"used\" is expressed with an infinitive, so \"for carry\" should be \"to carry.\" \"quickly\" is correct because an adverb is needed to modify the verb \"carry.\"",
+  "full": "The Roman emperor Augustus organized the cursus publicus, a network of relay stations along the empire's roads, and officials used its fresh horses and vehicles to carry government dispatches quickly between provinces.",
+  "ex": {
+   "hint": "Purpose after 'used ... vehicles' → to-infinitive → 'to carry'",
+   "parse": [
+    [
+     "The Roman emperor Augustus",
+     "S"
+    ],
+    [
+     "organized",
+     "V"
+    ],
+    [
+     "the cursus publicus,",
+     "O"
+    ],
+    [
+     "a network of relay stations along the empire's roads,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "officials",
+     "S"
+    ],
+    [
+     "used",
+     "V"
+    ],
+    [
+     "its fresh horses and vehicles",
+     "O"
+    ],
+    [
+     "to carry",
+     "T"
+    ],
+    [
+     "government dispatches",
+     "O"
+    ],
+    [
+     "quickly",
+     ""
+    ],
+    [
+     "between provinces.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "officials: subject of the second clause"
+    ],
+    [
+     "V",
+     "used: verb whose purpose follows"
+    ],
+    [
+     "T",
+     "to carry: infinitive of purpose"
+    ]
+   ],
+   "check": "Check how purpose is expressed after the verb",
+   "rule": "Purpose is shown with a to-infinitive (She came to study), not 'for' + verb; 'for' takes a noun or -ing (for study, for cleaning).",
+   "why": "'for carry' is not a correct purpose form; it must be 'to carry'",
+   "trap": {
+    "bad": "for carry",
+    "badNote": "'for' can show purpose, but never before a base verb",
+    "good": "to carry",
+    "goodNote": "the infinitive of purpose"
+   },
+   "others": {
+    "0": "organized: correct past-tense main verb",
+    "1": "relay stations: correct noun + plural noun in the appositive",
+    "3": "quickly: correct adverb modifying 'carry'"
+   }
+  }
  }
 ];
 
@@ -118653,6 +123175,52 @@ const testPackages = [
    "P27-W23",
    "P27-W24",
    "P27-W25"
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Test 28 — Mail, Telegraph & Telephone",
+  "questionIds": [
+   "P28-S01",
+   "P28-S02",
+   "P28-S03",
+   "P28-S04",
+   "P28-S05",
+   "P28-S06",
+   "P28-S07",
+   "P28-S08",
+   "P28-S09",
+   "P28-S10",
+   "P28-S11",
+   "P28-S12",
+   "P28-S13",
+   "P28-S14",
+   "P28-S15",
+   "P28-W01",
+   "P28-W02",
+   "P28-W03",
+   "P28-W04",
+   "P28-W05",
+   "P28-W06",
+   "P28-W07",
+   "P28-W08",
+   "P28-W09",
+   "P28-W10",
+   "P28-W11",
+   "P28-W12",
+   "P28-W13",
+   "P28-W14",
+   "P28-W15",
+   "P28-W16",
+   "P28-W17",
+   "P28-W18",
+   "P28-W19",
+   "P28-W20",
+   "P28-W21",
+   "P28-W22",
+   "P28-W23",
+   "P28-W24",
+   "P28-W25"
   ]
  }
 ];
