@@ -1,5 +1,7 @@
-// Section 2 (Structure & Written Expression) score conversion, ITP Level 1 scale 31–68.
-// Based on the conversion table commonly used for practice; each official ETS form differs slightly,
+// TOEFL ITP Section 2 (Structure & Written Expression) practice app.
+// Everything runs in the browser; progress is kept in localStorage on this device.
+
+// Section 2 score conversion, ITP Level 1 scale 31–68. Each official ETS form differs slightly,
 // so this is an estimate. The table rises steadily (no two raw scores share a score above the floor).
 const itpScoreTable = {
   40: 68, 39: 67, 38: 65, 37: 63, 36: 61, 35: 60, 34: 58, 33: 57, 32: 56, 31: 55,
@@ -7,442 +9,712 @@ const itpScoreTable = {
   20: 44, 19: 43, 18: 42, 17: 41, 16: 40, 15: 39, 14: 38, 13: 37, 12: 36, 11: 35,
   10: 34, 9: 33, 8: 32, 7: 31, 6: 31, 5: 31, 4: 31, 3: 31, 2: 31, 1: 31, 0: 31
 };
-const PKG_TOTAL = testPackages.length;
-const UNIQUE_TOTAL = new Set(masterQuestions.map(q => q.question || q.sentenceParts.map(s => s.text).join(""))).size;
-document.querySelectorAll(".pkg-total").forEach(el => el.textContent = PKG_TOTAL);
-document.getElementById("unique-total").textContent = UNIQUE_TOTAL;
-document.getElementById("all-option").textContent = `All Questions (${UNIQUE_TOTAL} unique)`;
+const LETTERS = ["A", "B", "C", "D"];
+const PART_A = "Part A: Structure";
+const KEYS = {
+  results: "toefl_itp_swe_10pkt_v1",   // kept from earlier versions so past scores stay
+  session: "toefl_itp_swe_session_v1",
+  missed: "toefl_itp_swe_missed_v1",
+  prefs: "toefl_itp_swe_prefs_v1"
+};
+const FONT_NAMES = ["Normal", "Large", "Larger"];
+
+const $ = id => document.getElementById(id);
 const pad2 = n => String(n).padStart(2, "0");
+const fmtTime = s => `${pad2(Math.floor(Math.max(0, s) / 60))}:${pad2(Math.max(0, s) % 60)}`;
+const pkgTitle = pkg => String(pkg.name).replace(/^Test\s+\d+\s*[—–-]\s*/, "");
+const isStructure = q => q.part === PART_A;
+
+function load(key, fallback) {
+  try { const v = JSON.parse(localStorage.getItem(key)); return v == null ? fallback : v; } catch (e) { return fallback; }
+}
+function save(key, value) {
+  try { if (value == null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* storage full or blocked */ }
+}
 
 const questionMap = new Map(masterQuestions.map(q => [q.id, q]));
-let completedPackages = JSON.parse(localStorage.getItem("toefl_itp_swe_10pkt_v1") || "{}");
+const PKG_TOTAL = testPackages.length;
+const UNIQUE_TOTAL = masterQuestions.length;
 
+let results = load(KEYS.results, {});     // { [testId]: { scaled, correctCount, total, s, w, date } }
+let missed = load(KEYS.missed, {});       // { [questionId]: true } questions answered wrong last time
+let prefs = Object.assign({ theme: null, font: 0, mode: "practice", shuffle: false }, load(KEYS.prefs, {}));
+
+// ---- Current session ----
+let S = null;              // { kind, packageId, label, ids, answers, flags, index, mode, remaining, elapsed }
 let activeQuestions = [];
-let activePackageId = 1;
-let activeLabel = "Test 01";
-let userAnswers = {};
-let currentIndex = 0;
-let mode = "practice";
-let timerInterval = null;
-let secondsRemaining = 25 * 60;
-let startTime = null;
+let tickTimer = null;
+let ticks = 0;
+let reviewFilter = "all";
+let lastResult = null;
 
-// DOM Elements
-const startScreen = document.getElementById("start-screen");
-const quizScreen = document.getElementById("quiz-screen");
-const resultScreen = document.getElementById("result-screen");
-const packageSelect = document.getElementById("package-select");
-const topicFilter = document.getElementById("topic-filter");
-const shuffleToggle = document.getElementById("shuffle-toggle");
-const startBtn = document.getElementById("start-btn");
-const randomPkgBtn = document.getElementById("random-pkg-btn");
-const completedBadge = document.getElementById("completed-badge");
+// ===================== Preferences: theme, text size =====================
+function applyPrefs() {
+  const root = document.documentElement;
+  const dark = prefs.theme ? prefs.theme === "dark"
+    : !!(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  root.setAttribute("data-theme", dark ? "dark" : "light");
+  root.setAttribute("data-font", String(prefs.font || 0));
+  const tb = $("theme-btn");
+  tb.innerHTML = `<span aria-hidden="true">${dark ? "☀️" : "🌙"}</span>`;
+  tb.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+  tb.title = dark ? "Light mode" : "Dark mode";
+  const fb = $("font-btn");
+  fb.setAttribute("aria-label", `Text size: ${FONT_NAMES[prefs.font || 0]}`);
+  fb.title = `Text size: ${FONT_NAMES[prefs.font || 0]}`;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", dark ? "#0b1220" : "#1e40af");
+}
+function savePrefs() { save(KEYS.prefs, prefs); }
 
-const timerBox = document.getElementById("timer-box");
-const timerDisplay = document.getElementById("timer-display");
+$("theme-btn").addEventListener("click", () => {
+  const dark = document.documentElement.getAttribute("data-theme") === "dark";
+  prefs.theme = dark ? "light" : "dark";
+  savePrefs(); applyPrefs();
+});
+$("font-btn").addEventListener("click", () => {
+  prefs.font = ((prefs.font || 0) + 1) % FONT_NAMES.length;
+  savePrefs(); applyPrefs();
+  toast(`Text size: ${FONT_NAMES[prefs.font]}`);
+});
 
-const qPkgBadge = document.getElementById("q-pkg-badge");
-const qPartBadge = document.getElementById("q-part-badge");
-const qTopicBadge = document.getElementById("q-topic-badge");
-const qProgressText = document.getElementById("q-progress-text");
-const progressBarFill = document.getElementById("progress-bar-fill");
-const qInstruction = document.getElementById("q-instruction");
-const qPrompt = document.getElementById("q-prompt");
-const optionsContainer = document.getElementById("options-container");
+// ===================== Small UI helpers =====================
+let toastTimer = null;
+function toast(msg) {
+  const t = $("toast");
+  t.textContent = msg;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 2600);
+}
 
-const feedbackBox = document.getElementById("feedback-box");
-const feedbackHeader = document.getElementById("feedback-header");
-const feedbackCorrection = document.getElementById("feedback-correction");
-const feedbackExplanation = document.getElementById("feedback-explanation");
-
-const prevBtn = document.getElementById("prev-btn");
-const nextBtn = document.getElementById("next-btn");
-const quitBtn = document.getElementById("quit-btn");
-const finishBtn = document.getElementById("finish-btn");
-const sidebarSubmitBtn = document.getElementById("sidebar-submit-btn");
-const navigatorGrid = document.getElementById("navigator-grid");
-
-function renderPackageDropdown() {
-  const prevVal = packageSelect.value || String(testPackages[0].id);
-  packageSelect.innerHTML = "";
-  let doneCount = 0;
-
-  testPackages.forEach(pkg => {
-    const opt = document.createElement("option");
-    opt.value = pkg.id;
-    const record = completedPackages[pkg.id];
-    if (record) {
-      doneCount++;
-      opt.textContent = `${pkg.name} ✓ (Skor: ${record.scaled})`;
-    } else {
-      opt.textContent = pkg.name;
-    }
-    packageSelect.appendChild(opt);
+let modalResolve = null;
+function ask({ title, body, ok = "OK", cancel = "Cancel", danger = false, hideCancel = false }) {
+  return new Promise(resolve => {
+    if (modalResolve) modalResolve(false);
+    modalResolve = resolve;
+    $("modal-title").textContent = title;
+    $("modal-body").textContent = body || "";
+    const okBtn = $("modal-ok"), cancelBtn = $("modal-cancel");
+    okBtn.textContent = ok;
+    okBtn.className = `btn ${danger ? "btn-danger" : "btn-primary"}`;
+    cancelBtn.textContent = cancel;
+    cancelBtn.hidden = hideCancel;
+    $("modal").hidden = false;
+    if (typeof okBtn.focus === "function") okBtn.focus();
   });
+}
+function closeModal(answer) {
+  $("modal").hidden = true;
+  const r = modalResolve; modalResolve = null;
+  if (r) r(answer);
+}
+$("modal-ok").addEventListener("click", () => closeModal(true));
+$("modal-cancel").addEventListener("click", () => closeModal(false));
+$("modal").addEventListener("click", e => { if (e.target === $("modal")) closeModal(false); });
 
-  packageSelect.value = prevVal;
-  completedBadge.textContent = `Completed: ${doneCount} / ${PKG_TOTAL} Tests`;
+function show(screen) {
+  $("home-screen").hidden = screen !== "home";
+  $("quiz-screen").hidden = screen !== "quiz";
+  $("result-screen").hidden = screen !== "result";
+  document.body.setAttribute("data-screen", screen);
+  if (typeof window.scrollTo === "function") window.scrollTo(0, 0);
+}
+
+// ===================== Home =====================
+let testFilter = "all";
+
+function sessionAnswered(sess) { return sess ? Object.keys(sess.answers || {}).length : 0; }
+
+function testStatus(pkg) {
+  const saved = load(KEYS.session, null);
+  if (saved && saved.kind === "test" && saved.packageId === pkg.id) return { state: "progress", saved };
+  if (results[pkg.id]) return { state: "done", rec: results[pkg.id] };
+  return { state: "new" };
+}
+
+function renderHome() {
+  const saved = load(KEYS.session, null);
+
+  // Continue card
+  const cc = $("continue-card");
+  if (saved && Array.isArray(saved.ids) && saved.ids.length) {
+    cc.hidden = false;
+    $("continue-title").textContent = saved.title ? `${saved.label} · ${saved.title}` : saved.label;
+    const n = saved.ids.length, answered = sessionAnswered(saved);
+    $("continue-meta").textContent = `Question ${saved.index + 1} of ${n} · ${answered} answered${saved.mode === "exam" ? ` · ${fmtTime(saved.remaining)} left` : ""}`;
+    $("continue-bar-fill").style.width = `${Math.round((answered / n) * 100)}%`;
+  } else {
+    cc.hidden = true;
+  }
+
+  // Stats
+  const done = testPackages.filter(p => results[p.id]);
+  $("stat-done").textContent = `${done.length} / ${PKG_TOTAL}`;
+  $("stat-avg").textContent = done.length ? Math.round(done.reduce((s, p) => s + results[p.id].scaled, 0) / done.length) : "–";
+  const missedIds = Object.keys(missed).filter(id => questionMap.has(id));
+  $("stat-review").textContent = missedIds.length;
+
+  // Mode
+  document.querySelectorAll(".mode-btn").forEach(b => b.setAttribute("aria-checked", String(b.dataset.mode === prefs.mode)));
+  $("shuffle-toggle").checked = !!prefs.shuffle;
+
+  renderTestGrid();
+  renderWeakTopics(missedIds);
+}
+
+function renderTestGrid() {
+  const grid = $("test-grid");
+  grid.innerHTML = "";
+  let shown = 0;
+  testPackages.forEach(pkg => {
+    const st = testStatus(pkg);
+    if (testFilter !== "all" && st.state !== testFilter) return;
+    shown++;
+    const card = document.createElement("button");
+    card.type = "button";
+    card.className = `test-card is-${st.state}`;
+    let badge;
+    if (st.state === "done") badge = `<span class="t-badge good" title="Latest score">${st.rec.scaled}</span>`;
+    else if (st.state === "progress") badge = `<span class="t-badge warn" title="Answered so far">${sessionAnswered(st.saved)}/${st.saved.ids.length}</span>`;
+    else badge = `<span class="t-badge">New</span>`;
+    card.innerHTML = `<span class="t-top"><span class="t-num">Test ${pad2(pkg.id)}</span>${badge}</span><span class="t-name">${pkgTitle(pkg)}</span>`;
+    card.setAttribute("aria-label", `Test ${pad2(pkg.id)}, ${pkgTitle(pkg)}, ${st.state === "done" ? `latest score ${st.rec.scaled}` : st.state === "progress" ? "in progress" : "not started"}`);
+    card.addEventListener("click", () => openTest(pkg.id));
+    grid.appendChild(card);
+  });
+  $("test-empty").hidden = shown > 0;
+  const showAll = $("show-all-btn");
+  showAll.hidden = !(testFilter === "all" && shown > 8);
+  showAll.textContent = grid.classList.contains("collapsed") ? "Show all tests" : "Show fewer tests";
+}
+
+function renderWeakTopics(missedIds) {
+  const counts = {};
+  missedIds.forEach(id => { const t = questionMap.get(id).topic; counts[t] = (counts[t] || 0) + 1; });
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3);
+  const list = $("weak-list");
+  list.innerHTML = "";
+  if (!top.length) {
+    list.innerHTML = `<p class="empty-note">Finish a test and the topics you miss most will show up here.</p>`;
+  } else {
+    top.forEach(([topic, n]) => {
+      const row = document.createElement("button");
+      row.type = "button";
+      row.className = "weak-row";
+      row.innerHTML = `<span>${topic}</span><span class="weak-count">${n} wrong</span>`;
+      row.title = `Practice all ${topic} questions`;
+      row.addEventListener("click", () => startTopic(topic));
+      list.appendChild(row);
+    });
+  }
+  const mb = $("missed-btn");
+  mb.hidden = missedIds.length === 0;
+  mb.textContent = `Practice my missed questions (${missedIds.length})`;
 }
 
 function initTopicDropdown() {
-  const topics = [...new Set(masterQuestions.map(q => q.topic))].sort();
-  topics.forEach(t => {
+  const counts = {};
+  masterQuestions.forEach(q => { counts[q.topic] = (counts[q.topic] || 0) + 1; });
+  $("all-option").textContent = `All questions (${UNIQUE_TOTAL})`;
+  Object.keys(counts).sort().forEach(t => {
     const opt = document.createElement("option");
     opt.value = t;
-    opt.textContent = `Topic: ${t}`;
-    topicFilter.appendChild(opt);
+    opt.textContent = `${t} (${counts[t]})`;
+    $("topic-filter").appendChild(opt);
   });
 }
 
-randomPkgBtn.addEventListener("click", () => {
-  topicFilter.value = "none";
-  const randPkg = testPackages[Math.floor(Math.random() * testPackages.length)];
-  packageSelect.value = String(randPkg.id);
+document.querySelectorAll(".mode-btn").forEach(btn => btn.addEventListener("click", () => {
+  prefs.mode = btn.dataset.mode; savePrefs(); renderHome();
+}));
+$("shuffle-toggle").addEventListener("change", () => { prefs.shuffle = $("shuffle-toggle").checked; savePrefs(); });
+document.querySelectorAll(".chip[data-filter]").forEach(chip => chip.addEventListener("click", () => {
+  testFilter = chip.dataset.filter;
+  document.querySelectorAll(".chip[data-filter]").forEach(c => {
+    c.classList.toggle("active", c === chip); c.setAttribute("aria-pressed", String(c === chip));
+  });
+  renderTestGrid();
+}));
+$("show-all-btn").addEventListener("click", () => {
+  $("test-grid").classList.toggle("collapsed");
+  renderTestGrid();
+});
+$("random-pkg-btn").addEventListener("click", () => {
+  const pool = testPackages.filter(p => !results[p.id]);
+  const list = pool.length ? pool : testPackages;
+  openTest(list[Math.floor(Math.random() * list.length)].id);
+});
+$("topic-start-btn").addEventListener("click", () => {
+  const v = $("topic-filter").value;
+  if (v === "all") startSession({ kind: "topic", label: "All questions", ids: masterQuestions.map(q => q.id) });
+  else startTopic(v);
+});
+$("missed-btn").addEventListener("click", () => {
+  const ids = masterQuestions.filter(q => missed[q.id]).map(q => q.id);
+  if (ids.length) startSession({ kind: "retry", label: "Missed questions", ids, forceMode: "practice" });
+});
+$("continue-btn").addEventListener("click", resumeSession);
+$("discard-btn").addEventListener("click", async () => {
+  const ok = await ask({ title: "Discard this test?", body: "Your answers so far will be deleted.", ok: "Discard", cancel: "Keep it", danger: true });
+  if (ok) { save(KEYS.session, null); renderHome(); toast("Discarded"); }
 });
 
-topicFilter.addEventListener("change", () => {
-  packageSelect.disabled = topicFilter.value !== "none";
-});
-
-startBtn.addEventListener("click", () => startSession());
-
-function startSession(overridePackageId = null) {
-  mode = document.querySelector('input[name="mode"]:checked').value;
-  const chosenTopic = topicFilter.value;
-
-  if (overridePackageId !== null) {
-    topicFilter.value = "none";
-    packageSelect.disabled = false;
-    packageSelect.value = String(overridePackageId);
-  }
-
-  if (topicFilter.value !== "none") {
-    activePackageId = null;
-    if (chosenTopic === "all") {
-      activeQuestions = [...masterQuestions];
-      activeLabel = `All Questions (${UNIQUE_TOTAL})`;
-    } else {
-      activeQuestions = masterQuestions.filter(q => q.topic === chosenTopic);
-      activeLabel = chosenTopic;
-    }
-  } else {
-    activePackageId = parseInt(packageSelect.value, 10);
-    const pkg = testPackages.find(p => p.id === activePackageId) || testPackages[0];
-    activeQuestions = pkg.questionIds.map(id => questionMap.get(id)).filter(Boolean);
-    activeLabel = `Test ${pad2(pkg.id)}`;
-  }
-
-  if (shuffleToggle.checked) {
-    // Fisher–Yates shuffle within each part so Structure stays before Written Expression.
-    const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; } return a; };
-    const partA = activeQuestions.filter(q => q.part === "Part A: Structure");
-    const partB = activeQuestions.filter(q => q.part !== "Part A: Structure");
-    activeQuestions = [...shuffle(partA), ...shuffle(partB)];
-  }
-
-  userAnswers = {};
-  currentIndex = 0;
-  startTime = Date.now();
-
-  startScreen.style.display = "none";
-  resultScreen.style.display = "none";
-  quizScreen.style.display = "grid";
-  scrollPageTop();
-
-  qPkgBadge.textContent = activeLabel;
-  document.getElementById("sidebar-title").textContent = `Navigator (${activeLabel})`;
-
-  if (mode === "exam") {
-    secondsRemaining = Math.max(60, Math.round((activeQuestions.length / 40) * 25 * 60));
-    timerBox.style.display = "block";
-    updateTimerDisplay();
-    startTimer();
-  } else {
-    timerBox.style.display = "none";
-  }
-
-  buildNavigator();
-  renderQuestion();
+function startTopic(topic) {
+  startSession({ kind: "topic", label: topic, ids: masterQuestions.filter(q => q.topic === topic).map(q => q.id) });
 }
 
-function startTimer() {
-  clearInterval(timerInterval);
-  timerInterval = setInterval(() => {
-    secondsRemaining--;
+async function openTest(pkgId) {
+  const saved = load(KEYS.session, null);
+  if (saved && saved.kind === "test" && saved.packageId === pkgId) { resumeSession(); return; }
+  const pkg = testPackages.find(p => p.id === pkgId) || testPackages[0];
+  startSession({ kind: "test", packageId: pkg.id, label: `Test ${pad2(pkg.id)}`, title: pkgTitle(pkg), ids: pkg.questionIds.slice() });
+}
+
+// ===================== Sessions =====================
+async function startSession(opts) {
+  const saved = load(KEYS.session, null);
+  if (saved && saved.ids && saved.ids.length && sessionAnswered(saved) > 0) {
+    const ok = await ask({
+      title: `Start ${opts.label}?`,
+      body: `You have an unfinished session (${saved.label}, ${sessionAnswered(saved)} answered). Starting a new one deletes it.`,
+      ok: "Start new", cancel: "Cancel"
+    });
+    if (!ok) return;
+  }
+  let ids = opts.ids.filter(id => questionMap.has(id));
+  if (!ids.length) return;
+  if (prefs.shuffle) {
+    // Fisher–Yates within each part, so Structure stays before Written Expression.
+    const shuffle = arr => { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const k = Math.floor(Math.random() * (i + 1)); [a[i], a[k]] = [a[k], a[i]]; } return a; };
+    const a = ids.filter(id => isStructure(questionMap.get(id)));
+    const b = ids.filter(id => !isStructure(questionMap.get(id)));
+    ids = [...shuffle(a), ...shuffle(b)];
+  }
+  const mode = opts.forceMode || prefs.mode;
+  S = {
+    kind: opts.kind, packageId: opts.packageId ?? null, label: opts.label, title: opts.title || "",
+    ids, answers: {}, flags: {}, index: 0, mode,
+    remaining: Math.max(60, Math.round((ids.length / 40) * 25 * 60)), elapsed: 0
+  };
+  enterQuiz();
+}
+
+function resumeSession() {
+  const saved = load(KEYS.session, null);
+  if (!saved || !saved.ids) return;
+  S = Object.assign({ answers: {}, flags: {}, index: 0, elapsed: 0, remaining: 1500 }, saved);
+  S.ids = S.ids.filter(id => questionMap.has(id));
+  S.index = Math.min(Math.max(0, S.index), S.ids.length - 1);
+  enterQuiz();
+}
+
+function persist() { if (S) save(KEYS.session, S); }
+
+function enterQuiz() {
+  activeQuestions = S.ids.map(id => questionMap.get(id));
+  $("q-pkg-badge").textContent = S.title ? `${S.label} · ${S.title}` : S.label;
+  $("timer-box").hidden = S.mode !== "exam";
+  updateTimerDisplay();
+  buildNavigator();
+  show("quiz");
+  closeSheet();
+  renderQuestion();
+  persist();
+  clearInterval(tickTimer);
+  ticks = 0;
+  tickTimer = setInterval(tick, 1000);
+}
+
+function tick() {
+  if (!S || $("quiz-screen").hidden) return;
+  S.elapsed++;
+  if (S.mode === "exam") {
+    S.remaining--;
     updateTimerDisplay();
-    if (secondsRemaining <= 0) {
-      clearInterval(timerInterval);
-      alert("Time is up! Your answers will be submitted automatically.");
-      submitQuiz();
-    }
-  }, 1000);
+    if (S.remaining <= 0) { submitQuiz(true); return; }
+  }
+  if (++ticks % 5 === 0) persist();
 }
 
 function updateTimerDisplay() {
-  const mins = Math.floor(secondsRemaining / 60);
-  const secs = secondsRemaining % 60;
-  timerDisplay.textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  if (!S) return;
+  $("timer-display").textContent = fmtTime(S.remaining);
+  $("timer-box").classList.toggle("warn", S.mode === "exam" && S.remaining <= 300);
 }
 
+function leaveQuiz() {
+  clearInterval(tickTimer);
+  persist();
+  $("timer-box").hidden = true;
+  closeSheet();
+  S = null;
+  renderHome();
+  show("home");
+  toast("Progress saved. Continue any time from Home.");
+}
+$("quit-btn").addEventListener("click", leaveQuiz);
+$("brand-btn").addEventListener("click", () => {
+  if (!$("quiz-screen").hidden) leaveQuiz();
+  else { renderHome(); show("home"); }
+});
+
+// ===================== Question screen =====================
 function buildNavigator() {
-  navigatorGrid.innerHTML = "";
+  const grid = $("navigator-grid");
+  grid.innerHTML = "";
   activeQuestions.forEach((q, idx) => {
     const btn = document.createElement("button");
+    btn.type = "button";
     btn.className = "nav-item";
     btn.textContent = idx + 1;
-    btn.addEventListener("click", () => {
-      currentIndex = idx;
-      renderQuestion();
-      keepCardInView(document.querySelector(".quiz-main"));
-    });
-    navigatorGrid.appendChild(btn);
+    btn.addEventListener("click", () => { goTo(idx); closeSheet(); });
+    grid.appendChild(btn);
   });
+  const practice = S.mode === "practice";
+  $("legend").innerHTML = [
+    ["current", "Current"],
+    practice ? ["correct", "Correct"] : ["answered", "Answered"],
+    practice ? ["incorrect", "Wrong"] : null,
+    ["flagged", "Flagged"],
+    ["empty", "Not answered"]
+  ].filter(Boolean).map(([c, t]) => `<span><i class="dot dot-${c}"></i>${t}</span>`).join("");
 }
 
 function updateNavigator() {
-  const items = navigatorGrid.querySelectorAll(".nav-item");
+  const items = $("navigator-grid").querySelectorAll(".nav-item");
+  let answered = 0, flagged = 0;
   items.forEach((item, idx) => {
-    item.classList.toggle("current", idx === currentIndex);
-    item.classList.toggle("answered", userAnswers[idx] !== undefined);
+    const a = S.answers[idx];
+    const has = a !== undefined;
+    if (has) answered++;
+    if (S.flags[idx]) flagged++;
+    item.classList.toggle("current", idx === S.index);
+    item.classList.toggle("answered", has);
+    item.classList.toggle("flagged", !!S.flags[idx]);
+    if (S.mode === "practice") {
+      item.classList.toggle("correct", has && a === activeQuestions[idx].answer);
+      item.classList.toggle("incorrect", has && a !== activeQuestions[idx].answer);
+    }
+    item.setAttribute("aria-label", `Question ${idx + 1}${has ? ", answered" : ""}${S.flags[idx] ? ", flagged" : ""}`);
   });
+  const left = activeQuestions.length - answered;
+  $("nav-counts").textContent = `${answered} answered · ${flagged} flagged · ${left} left`;
 }
 
-// Keep the top of the current screen in view (matters on phones, where the page is long)
-function scrollPageTop() {
-  if (typeof window !== "undefined" && typeof window.scrollTo === "function") window.scrollTo(0, 0);
+function goTo(idx) {
+  if (!S) return;
+  S.index = Math.min(Math.max(0, idx), activeQuestions.length - 1);
+  renderQuestion();
+  persist();
+  const main = document.querySelector(".quiz-main");
+  if (main && typeof main.getBoundingClientRect === "function" && typeof window.scrollTo === "function") {
+    const header = document.querySelector(".app-header");
+    const offset = (header && header.offsetHeight ? header.offsetHeight : 0) + 12;
+    const top = main.getBoundingClientRect().top;
+    if (top < offset) window.scrollTo(0, Math.max(0, top + window.scrollY - offset));
+  }
 }
-function keepCardInView(el) {
-  if (!el || typeof window === "undefined" || typeof el.getBoundingClientRect !== "function" || typeof window.scrollTo !== "function") return;
-  const header = document.querySelector(".app-header");
-  const offset = (header && header.offsetHeight ? header.offsetHeight : 0) + 20;
-  const top = el.getBoundingClientRect().top;
-  if (top < offset) window.scrollTo(0, Math.max(0, top + window.scrollY - offset));
+
+function choose(idx) {
+  if (!S) return;
+  const q = activeQuestions[S.index];
+  if (S.mode === "practice" && S.answers[S.index] !== undefined) return; // answer is locked once shown
+  if (idx < 0 || idx >= q.options.length) return;
+  S.answers[S.index] = idx;
+  renderQuestion();
+  persist();
+  if (S.mode === "practice") {
+    const fb = $("feedback-box");
+    if (fb && typeof fb.scrollIntoView === "function") fb.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
 }
+
+function toggleFlag() {
+  if (!S) return;
+  if (S.flags[S.index]) delete S.flags[S.index]; else S.flags[S.index] = true;
+  renderQuestion();
+  persist();
+}
+$("flag-btn").addEventListener("click", toggleFlag);
+$("flag-btn-2").addEventListener("click", toggleFlag);
 
 function renderQuestion() {
-  const q = activeQuestions[currentIndex];
+  const q = activeQuestions[S.index];
   const total = activeQuestions.length;
-  const selectedAns = userAnswers[currentIndex];
+  const selected = S.answers[S.index];
+  const practice = S.mode === "practice";
 
-  qPartBadge.textContent = q.part;
-  qTopicBadge.textContent = q.topic;
-  qProgressText.textContent = `Question ${currentIndex + 1} of ${total}`;
-  progressBarFill.style.width = `${((currentIndex + 1) / total) * 100}%`;
+  $("q-part-badge").textContent = q.part;
+  $("q-topic-badge").textContent = q.topic;
+  $("q-topic-badge").hidden = !practice;   // the topic would give the answer away in a timed test
+  $("q-progress-text").textContent = `${S.index + 1} / ${total}`;
+  $("progress-bar-fill").style.width = `${((S.index + 1) / total) * 100}%`;
 
-  if (q.part === "Part A: Structure") {
-    qInstruction.textContent = "Directions: Choose the one word or phrase that best completes the sentence.";
-    qPrompt.textContent = q.question;
+  const flagged = !!S.flags[S.index];
+  ["flag-btn", "flag-btn-2"].forEach(id => {
+    $(id).classList.toggle("on", flagged);
+    $(id).setAttribute("aria-pressed", String(flagged));
+  });
+  document.querySelector("#flag-btn .flag-text").textContent = flagged ? "Flagged" : "Flag";
+
+  if (isStructure(q)) {
+    $("q-instruction").textContent = "Choose the one word or phrase that best completes the sentence.";
+    $("q-prompt").textContent = q.question;
   } else {
-    qInstruction.textContent = "Directions: Identify the one underlined word or phrase that must be changed for the sentence to be grammatically correct.";
-    qPrompt.innerHTML = q.sentenceParts.map(seg => {
-      if (seg.underline) {
-        return `<span class="we-segment">${seg.text}<span class="we-label">[${seg.label}]</span></span>`;
-      }
-      return `<span>${seg.text}</span>`;
-    }).join("");
+    $("q-instruction").textContent = "Choose the one underlined part that must be changed for the sentence to be correct.";
+    $("q-prompt").innerHTML = q.sentenceParts.map(seg => seg.underline
+      ? `<span class="we-segment">${seg.text}<span class="we-label">${seg.label}</span></span>`
+      : `<span>${seg.text}</span>`).join("");
   }
 
-  optionsContainer.innerHTML = "";
-  const letters = ["A", "B", "C", "D"];
-
-  q.options.forEach((optText, idx) => {
+  const box = $("options-container");
+  box.innerHTML = "";
+  q.options.forEach((text, idx) => {
     const btn = document.createElement("button");
+    btn.type = "button";
     btn.className = "option-btn";
-
-    if (selectedAns !== undefined) {
-      if (mode === "practice") {
+    if (selected !== undefined) {
+      if (practice) {
         btn.disabled = true;
         if (idx === q.answer) btn.classList.add("correct");
-        else if (idx === selectedAns) btn.classList.add("incorrect");
-      } else {
-        if (idx === selectedAns) btn.classList.add("selected");
-      }
+        else if (idx === selected) btn.classList.add("incorrect");
+      } else if (idx === selected) btn.classList.add("selected");
     }
-
-    btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span>${optText}</span>`;
-    btn.addEventListener("click", () => {
-      userAnswers[currentIndex] = idx;
-      renderQuestion();
-    });
-    optionsContainer.appendChild(btn);
+    btn.setAttribute("aria-pressed", String(idx === selected));
+    btn.innerHTML = `<span class="option-letter">${LETTERS[idx]}</span><span>${text}</span>`;
+    btn.addEventListener("click", () => choose(idx));
+    box.appendChild(btn);
   });
 
-  if (mode === "practice" && selectedAns !== undefined) {
-    const isCorrect = selectedAns === q.answer;
-    feedbackBox.style.display = "block";
-    feedbackBox.className = `feedback-box ${isCorrect ? "is-correct" : "is-incorrect"}`;
-    feedbackHeader.textContent = isCorrect
-      ? "✓ Correct!"
-      : `✕ Not quite. Answer: (${letters[q.answer]}) ${q.options[q.answer]}`;
-
-    if (q.correction) {
-      feedbackCorrection.style.display = "block";
-      feedbackCorrection.textContent = `Correction: ${q.correction}`;
-    } else {
-      feedbackCorrection.style.display = "none";
-    }
-    feedbackExplanation.innerHTML = renderExplain(q);
+  const fb = $("feedback-box");
+  if (practice && selected !== undefined) {
+    const ok = selected === q.answer;
+    fb.hidden = false;
+    fb.className = `feedback-box ${ok ? "is-correct" : "is-incorrect"}`;
+    $("feedback-header").textContent = ok ? "✓ Correct" : `✕ Not quite. The answer is (${LETTERS[q.answer]}) ${q.options[q.answer]}`;
+    $("feedback-correction").hidden = !q.correction;
+    $("feedback-correction").textContent = q.correction ? `Correction: ${q.correction}` : "";
+    $("feedback-explanation").innerHTML = renderExplain(q);
   } else {
-    feedbackBox.style.display = "none";
+    fb.hidden = true;
   }
 
-  prevBtn.disabled = currentIndex === 0;
-  if (currentIndex === total - 1) {
-    nextBtn.style.display = "none";
-    finishBtn.style.display = "inline-block";
-  } else {
-    nextBtn.style.display = "inline-block";
-    finishBtn.style.display = "none";
-  }
-
+  $("prev-btn").disabled = S.index === 0;
+  const last = S.index === total - 1;
+  $("next-btn").hidden = last;
+  $("finish-btn").hidden = !last;
   updateNavigator();
 }
 
-prevBtn.addEventListener("click", () => {
-  if (currentIndex > 0) {
-    currentIndex--;
-    renderQuestion();
-    keepCardInView(document.querySelector(".quiz-main"));
+$("prev-btn").addEventListener("click", () => goTo(S.index - 1));
+$("next-btn").addEventListener("click", () => goTo(S.index + 1));
+$("finish-btn").addEventListener("click", confirmAndSubmit);
+$("sidebar-submit-btn").addEventListener("click", () => { closeSheet(); confirmAndSubmit(); });
+
+// Phone and tablet: the question map opens as a sheet
+function openSheet() {
+  $("quiz-sidebar").classList.add("open");
+  $("sheet-backdrop").hidden = false;
+  $("map-btn").setAttribute("aria-expanded", "true");
+}
+function closeSheet() {
+  $("quiz-sidebar").classList.remove("open");
+  $("sheet-backdrop").hidden = true;
+  $("map-btn").setAttribute("aria-expanded", "false");
+}
+$("map-btn").addEventListener("click", openSheet);
+$("sheet-close").addEventListener("click", closeSheet);
+$("sheet-backdrop").addEventListener("click", closeSheet);
+
+// Keyboard shortcuts on the question screen
+document.addEventListener("keydown", e => {
+  if (!$("modal").hidden) {
+    if (e.key === "Escape") closeModal(false);
+    return;
   }
+  if (!S || $("quiz-screen").hidden) return;
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const tag = (e.target && e.target.tagName) || "";
+  if (/^(INPUT|SELECT|TEXTAREA)$/.test(tag)) return;
+  const k = String(e.key || "").toLowerCase();
+  const pick = { a: 0, b: 1, c: 2, d: 3, "1": 0, "2": 1, "3": 2, "4": 3 }[k];
+  if (pick !== undefined) { e.preventDefault(); choose(pick); }
+  else if (k === "arrowright") { e.preventDefault(); goTo(S.index + 1); }
+  else if (k === "arrowleft") { e.preventDefault(); goTo(S.index - 1); }
+  else if (k === "f") { e.preventDefault(); toggleFlag(); }
+  else if (k === "escape") closeSheet();
 });
 
-nextBtn.addEventListener("click", () => {
-  if (currentIndex < activeQuestions.length - 1) {
-    currentIndex++;
-    renderQuestion();
-    keepCardInView(document.querySelector(".quiz-main"));
-  }
-});
-
-quitBtn.addEventListener("click", () => {
-  clearInterval(timerInterval);
-  timerBox.style.display = "none";
-  quizScreen.style.display = "none";
-  renderPackageDropdown();
-  startScreen.style.display = "block";
-  scrollPageTop();
-});
-
-finishBtn.addEventListener("click", confirmAndSubmit);
-sidebarSubmitBtn.addEventListener("click", confirmAndSubmit);
-
-function confirmAndSubmit() {
-  const answeredCount = Object.keys(userAnswers).length;
+async function confirmAndSubmit() {
+  if (!S) return;
   const total = activeQuestions.length;
-  if (answeredCount < total) {
-    const ok = confirm(`You have answered ${answeredCount} of ${total} questions. Submit now?`);
-    if (!ok) return;
-  }
-  submitQuiz();
+  const answered = Object.keys(S.answers).length;
+  const flagged = Object.keys(S.flags).length;
+  const parts = [];
+  if (answered < total) parts.push(`${total - answered} not answered`);
+  if (flagged) parts.push(`${flagged} flagged`);
+  const ok = await ask({
+    title: "Submit this test?",
+    body: parts.length ? `You answered ${answered} of ${total} questions (${parts.join(", ")}).` : `All ${total} questions are answered.`,
+    ok: "Submit", cancel: "Keep working"
+  });
+  if (ok) submitQuiz(false);
 }
 
-function submitQuiz() {
-  clearInterval(timerInterval);
-  timerBox.style.display = "none";
-  quizScreen.style.display = "none";
-  resultScreen.style.display = "block";
-  scrollPageTop();
+// ===================== Results =====================
+function submitQuiz(timeUp) {
+  if (!S) return;
+  clearInterval(tickTimer);
+  closeSheet();
+  $("timer-box").hidden = true;
+  if (!$("modal").hidden) closeModal(false);
 
-  const elapsedSeconds = Math.floor((Date.now() - startTime) / 1000);
-  const mins = Math.floor(elapsedSeconds / 60);
-  const secs = elapsedSeconds % 60;
-  document.getElementById("time-taken").textContent = `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+  const qs = activeQuestions;
+  const total = qs.length;
+  let correct = 0, sCorrect = 0, sTotal = 0, wCorrect = 0, wTotal = 0;
+  const wrongIdx = [];
+  qs.forEach((q, i) => {
+    const a = S.answers[i];
+    const ok = a === q.answer;
+    if (ok) correct++;
+    if (isStructure(q)) { sTotal++; if (ok) sCorrect++; } else { wTotal++; if (ok) wCorrect++; }
+    if (!ok) wrongIdx.push(i);
+    // Questions answered wrong go on the review list; answering one right later takes it off.
+    if (ok) delete missed[q.id];
+    else if (a !== undefined) missed[q.id] = true;
+  });
+  save(KEYS.missed, missed);
 
-  let correctCount = 0;
-  activeQuestions.forEach((q, idx) => {
-    if (userAnswers[idx] === q.answer) correctCount++;
+  const scaled = itpScoreTable[Math.round((correct / total) * 40)] ?? 31;
+  const accuracy = Math.round((correct / total) * 100);
+  const isTest = S.kind === "test";
+
+  if (isTest) {
+    results[S.packageId] = { scaled, correctCount: correct, total, s: sCorrect, w: wCorrect, date: new Date().toISOString().slice(0, 10) };
+    save(KEYS.results, results);
+  }
+  save(KEYS.session, null);
+
+  lastResult = { session: S, questions: qs, wrongIdx };
+  $("result-title").textContent = S.title ? `${S.label} · ${S.title}` : S.label;
+  $("scaled-score").textContent = isTest ? scaled : `${accuracy}%`;
+  $("score-caption").textContent = isTest ? "Estimated score · ITP scale 31–68" : "Accuracy";
+  $("raw-score").textContent = `${correct} / ${total}`;
+  $("accuracy-pct").textContent = `${accuracy}%`;
+  $("accuracy-pct").parentElement.hidden = !isTest;
+  $("time-taken").textContent = fmtTime(S.elapsed);
+  $("time-up-note").hidden = !timeUp;
+
+  const bar = (name, c, t) => t ? `
+    <div class="sec-row"><div class="sec-head"><span>${name}</span><strong>${c} / ${t}</strong></div>
+    <div class="sec-bar"><div style="width:${Math.round((c / t) * 100)}%"></div></div></div>` : "";
+  $("section-scores").innerHTML = bar("Part A: Structure", sCorrect, sTotal) + bar("Part B: Written Expression", wCorrect, wTotal);
+
+  const retry = $("retry-btn");
+  retry.hidden = wrongIdx.length === 0;
+  retry.textContent = `Retry wrong ones (${wrongIdx.length})`;
+
+  const nextPkg = isTest ? testPackages[testPackages.findIndex(p => p.id === S.packageId) + 1] : null;
+  const nb = $("next-package-btn");
+  nb.hidden = !nextPkg;
+  if (nextPkg) { nb.textContent = `Next: Test ${pad2(nextPkg.id)} →`; nb.dataset.pkg = nextPkg.id; }
+
+  // Topics missed in this session
+  const tc = {};
+  wrongIdx.forEach(i => { if (S.answers[i] !== undefined) { const t = qs[i].topic; tc[t] = (tc[t] || 0) + 1; } });
+  const topics = Object.entries(tc).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  $("missed-topics-card").hidden = topics.length === 0;
+  $("missed-topics").innerHTML = "";
+  topics.forEach(([t, n]) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "topic-chip";
+    b.innerHTML = `${t} <span>${n}</span>`;
+    b.title = `Practice all ${t} questions`;
+    b.addEventListener("click", () => startTopic(t));
+    $("missed-topics").appendChild(b);
   });
 
-  const total = activeQuestions.length;
-  const proportionalRaw = Math.round((correctCount / total) * 40);
-  const scaled = itpScoreTable[proportionalRaw] ?? 31;
-  const accuracy = Math.round((correctCount / total) * 100);
-
-  document.getElementById("result-title").textContent = `Practice Results — ${activeLabel}`;
-  document.getElementById("scaled-score").textContent = scaled;
-  document.getElementById("raw-score").textContent = `${correctCount} / ${total}`;
-  document.getElementById("accuracy-pct").textContent = `Accuracy: ${accuracy}%`;
-
-  if (activePackageId !== null) {
-    completedPackages[activePackageId] = { scaled, correctCount, total };
-    localStorage.setItem("toefl_itp_swe_10pkt_v1", JSON.stringify(completedPackages));
-    renderPackageDropdown();
-  }
-
-  const nextBtnPkg = document.getElementById("next-package-btn");
-  const nextPkg = activePackageId !== null ? testPackages[testPackages.findIndex(p => p.id === activePackageId) + 1] : null;
-  if (nextPkg) {
-    nextBtnPkg.style.display = "inline-block";
-    nextBtnPkg.textContent = `Next: Test ${pad2(nextPkg.id)} →`;
-  } else {
-    nextBtnPkg.style.display = "none";
-  }
-
-  renderReviewList("all");
+  S = null;
+  setReviewFilter(wrongIdx.length ? "incorrect" : "all");
+  show("result");
 }
+
+function setReviewFilter(f) {
+  reviewFilter = f;
+  document.querySelectorAll("[data-review-filter]").forEach(p => {
+    p.classList.toggle("active", p.dataset.reviewFilter === f);
+    p.setAttribute("aria-pressed", String(p.dataset.reviewFilter === f));
+  });
+  renderReviewList(f);
+}
+document.querySelectorAll("[data-review-filter]").forEach(p => p.addEventListener("click", () => setReviewFilter(p.dataset.reviewFilter)));
 
 function renderReviewList(filter) {
-  const reviewList = document.getElementById("review-list");
-  reviewList.innerHTML = "";
-  const letters = ["A", "B", "C", "D"];
-
-  activeQuestions.forEach((q, idx) => {
-    const userAns = userAnswers[idx];
-    const isCorrect = userAns === q.answer;
-
-    if (filter === "correct" && !isCorrect) return;
-    if (filter === "incorrect" && isCorrect) return;
-
-    const item = document.createElement("div");
-    item.className = `review-item ${isCorrect ? "correct-card" : "incorrect-card"}`;
-
-    const promptText = q.part === "Part A: Structure"
-      ? q.question
-      : q.sentenceParts.map(s => s.underline ? `<u>${s.text}</u> [${s.label}]` : s.text).join("");
-
-    const userAnsText = userAns !== undefined
-      ? `(${letters[userAns]}) ${q.options[userAns]}`
-      : "Not answered";
-
-    const correctAnsText = `(${letters[q.answer]}) ${q.options[q.answer]}`;
-
+  const list = $("review-list");
+  list.innerHTML = "";
+  if (!lastResult) return;
+  const { session, questions } = lastResult;
+  let shown = 0;
+  questions.forEach((q, idx) => {
+    const a = session.answers[idx];
+    const ok = a === q.answer;
+    const flagged = !!session.flags[idx];
+    if (filter === "correct" && !ok) return;
+    if (filter === "incorrect" && ok) return;
+    if (filter === "flagged" && !flagged) return;
+    shown++;
+    const prompt = isStructure(q) ? q.question
+      : q.sentenceParts.map(s => s.underline ? `<u>${s.text}</u><sub class="we-sub">${s.label}</sub>` : s.text).join("");
+    const yours = a !== undefined ? `(${LETTERS[a]}) ${q.options[a]}` : "Not answered";
+    const item = document.createElement("article");
+    item.className = `review-item ${ok ? "correct-card" : "incorrect-card"}`;
     item.innerHTML = `
-      <div class="review-q-title">Question #${idx + 1} — ${q.part} (${q.topic})</div>
-      <p>${promptText}</p>
+      <div class="review-q-title"><span class="r-status">${ok ? "✓" : "✕"}</span> Question ${idx + 1}<span class="r-meta">${isStructure(q) ? "Structure" : "Written Expression"} · ${q.topic}</span>${flagged ? `<span class="r-flag">⚑ Flagged</span>` : ""}</div>
+      <p class="review-prompt">${prompt}</p>
       <div class="review-meta">
-        <strong>Your answer:</strong> <span style="color: ${isCorrect ? '#15803d' : '#b91c1c'}">${userAnsText}</span> |
-        <strong>Answer key:</strong> <span style="color: #15803d">${correctAnsText}</span>
-        ${q.correction ? ` | <strong>Correction:</strong> ${q.correction}` : ""}
+        <div><span>Your answer</span><strong class="${ok ? "txt-good" : "txt-bad"}">${yours}</strong></div>
+        <div><span>Answer key</span><strong class="txt-good">(${LETTERS[q.answer]}) ${q.options[q.answer]}</strong></div>
+        ${q.correction ? `<div><span>Correction</span><strong>${q.correction}</strong></div>` : ""}
       </div>
-      <p style="font-size: 0.92rem; color: #334155;"><strong>Explanation:</strong> ${q.explanation}</p>
-      ${q.ex ? `<details class="ex-details"><summary>Show full breakdown</summary>${renderExplain(q)}</details>` : ""}
-    `;
-    reviewList.appendChild(item);
+      <p class="review-expl">${q.explanation}</p>
+      ${q.ex ? `<details class="ex-details"><summary>Show full breakdown</summary>${renderExplain(q)}</details>` : ""}`;
+    list.appendChild(item);
   });
+  if (!shown) list.innerHTML = `<p class="empty-note">Nothing to show for this filter.</p>`;
 }
 
-document.querySelectorAll(".pill").forEach(pill => {
-  pill.addEventListener("click", () => {
-    document.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
-    pill.classList.add("active");
-    renderReviewList(pill.dataset.reviewFilter);
-  });
+$("retry-btn").addEventListener("click", () => {
+  if (!lastResult || !lastResult.wrongIdx.length) return;
+  const ids = lastResult.wrongIdx.map(i => lastResult.questions[i].id);
+  const base = lastResult.session;
+  startSession({ kind: "retry", label: `Retry: ${base.label}`, ids, forceMode: "practice" });
 });
-
-document.getElementById("next-package-btn").addEventListener("click", () => {
-  const nextPkg = activePackageId !== null ? testPackages[testPackages.findIndex(p => p.id === activePackageId) + 1] : null;
-  if (nextPkg) startSession(nextPkg.id);
+$("next-package-btn").addEventListener("click", () => {
+  const id = parseInt($("next-package-btn").dataset.pkg, 10);
+  if (id) openTest(id);
 });
+$("restart-btn").addEventListener("click", () => { renderHome(); show("home"); });
 
-document.getElementById("restart-btn").addEventListener("click", () => {
-  resultScreen.style.display = "none";
-  renderPackageDropdown();
-  startScreen.style.display = "block";
-  scrollPageTop();
-});
+// Save before the page goes away (closing the tab, switching apps on a phone)
+if (typeof window.addEventListener === "function") {
+  window.addEventListener("pagehide", persist);
+  window.addEventListener("beforeunload", persist);
+}
+if (typeof document.addEventListener === "function") {
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") persist(); });
+}
+if (window.matchMedia) {
+  const mq = window.matchMedia("(prefers-color-scheme: dark)");
+  const onChange = () => { if (!prefs.theme) applyPrefs(); };
+  if (mq.addEventListener) mq.addEventListener("change", onChange); else if (mq.addListener) mq.addListener(onChange);
+}
 
-renderPackageDropdown();
+applyPrefs();
 initTopicDropdown();
+renderHome();
+show("home");
 
 // ---- Detailed explanation (step-by-step breakdown) ----
 function escHtml(s) {
@@ -453,9 +725,8 @@ const ROLE_TAGS = { S: "S", V: "V", O: "O", T: "🎯", X: "" };
 function renderExplain(q) {
   const ex = q.ex;
   if (!ex) return `<p class="ex-plain"><strong>Explanation:</strong> ${escHtml(q.explanation)}</p>`;
-  const L = ["A", "B", "C", "D"];
   const isWE = !!q.sentenceParts;
-  const key = L[q.answer];
+  const key = LETTERS[q.answer];
   const parse = (ex.parse || []).map(([t, r]) => {
     const role = r || "";
     return `<span class="ex-chunk role-${role || "none"}"><span class="ex-chunk-text">${escHtml(t)}</span>${ROLE_TAGS[role] ? `<span class="ex-chunk-tag">${ROLE_TAGS[role]}</span>` : ""}</span>`;
@@ -466,7 +737,7 @@ function renderExplain(q) {
   const tested = (ex.tested || []).map(([r, note]) =>
     `<li><span class="ex-role-pill role-${escHtml(r)}">${escHtml(ROLE_TAGS[r] || r)}</span> ${escHtml(note)}</li>`).join("");
   const others = Object.keys(ex.others || {}).sort().map(i =>
-    `<li><strong>${L[i]}</strong> <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
+    `<li><strong>${LETTERS[i]}</strong> <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
   const trap = ex.trap ? `
     <div class="ex-sec ex-trap"><div class="ex-h">🪤 The trap</div>
       <div class="ex-trap-line bad">❌ <strong>${escHtml(ex.trap.bad)}</strong>: ${escHtml(ex.trap.badNote)}</div>

@@ -4,165 +4,205 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1e40af" />
-  <title>TOEFL ITP Structure &amp; Written Expression Practice</title>
+  <meta name="description" content="TOEFL ITP Section 2 practice tests: Structure and Written Expression, with step-by-step explanations." />
+  <title>TOEFL ITP Structure &amp; Written Expression Practice Tests</title>
+  <script>
+    // Apply saved theme and text size before the page paints, so there is no flash.
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("toefl_itp_swe_prefs_v1") || "{}");
+        var dark = p.theme ? p.theme === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        document.documentElement.setAttribute("data-font", String(p.font || 0));
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="app-container">
-    <header class="app-header">
-      <div class="header-left">
-        <span class="badge">TOEFL ITP®</span>
-        <h1><span class="pkg-total">20</span> Unique Practice Tests — Structure & Written Expression</h1>
-      </div>
-      <div class="header-right" id="timer-box" style="display: none;">
-        <span class="timer-label">Time Left:</span>
-        <span id="timer-display" class="timer-value">25:00</span>
-      </div>
-    </header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="app-header">
+    <button type="button" class="brand" id="brand-btn" aria-label="Go to Home">
+      <span class="badge">TOEFL ITP®</span>
+      <span class="brand-title">Practice Tests<span class="brand-sub"> · Structure &amp; Written Expression</span></span>
+    </button>
+    <div class="header-tools">
+      <div id="timer-box" class="timer" hidden><span class="timer-icon" aria-hidden="true">⏱</span><span id="timer-display">25:00</span></div>
+      <button type="button" id="font-btn" class="icon-btn" aria-label="Text size: Normal" title="Text size">Aa</button>
+      <button type="button" id="theme-btn" class="icon-btn" aria-label="Switch to dark mode" title="Dark mode"><span aria-hidden="true">🌙</span></button>
+    </div>
+  </header>
 
-    <!-- Start / Configuration Screen -->
-    <main id="start-screen" class="card start-screen">
-      <h2>Interactive Question Bank: <span class="pkg-total">20</span> Unique Tests (TOEFL ITP Section 2 Format)</h2>
-      <p class="subtitle">
-        <strong><span class="pkg-total">20</span> practice tests</strong> with <strong><span id="unique-total">800</span> questions, no question repeated</strong> (each test has 40 questions: 15 <em>Part A: Structure</em> + 25 <em>Part B: Written Expression</em>). Difficulty is slightly above the real test, answer keys are spread evenly across A–D, and every question has an explanation.
-      </p>
-
-      <div class="config-grid">
-        <div class="config-card">
-          <h3>1. Choose a Test</h3>
-          <div class="form-group">
-            <label for="package-select">Practice test:</label>
-            <select id="package-select"></select>
-          </div>
-          <div class="package-quick-actions">
-            <button type="button" id="random-pkg-btn" class="btn btn-outline btn-sm">🎲 Random Test</button>
-            <span id="completed-badge" class="completed-counter">Completed: 0 / 20 Tests</span>
-          </div>
-
-          <hr class="divider" />
-
-          <div class="form-group">
-            <label for="topic-filter">Or practice by grammar topic:</label>
-            <select id="topic-filter">
-              <option value="none">-- Use the test selected above --</option>
-              <option value="all" id="all-option">All Questions</option>
-            </select>
+  <div id="main" class="app-container">
+    <!-- ===== Home ===== -->
+    <main id="home-screen" class="home">
+      <section id="continue-card" class="continue-card area-continue" hidden aria-labelledby="continue-title">
+        <div class="continue-kicker">Continue where you left off</div>
+        <div id="continue-title" class="continue-title">Test 01</div>
+        <div class="continue-bar" aria-hidden="true"><div id="continue-bar-fill"></div></div>
+        <div class="continue-row">
+          <span id="continue-meta">Question 1 of 40</span>
+          <div class="continue-actions">
+            <button type="button" id="discard-btn" class="btn btn-on-dark-ghost">Discard</button>
+            <button type="button" id="continue-btn" class="btn btn-accent">Continue</button>
           </div>
         </div>
+      </section>
 
-        <div class="config-card">
-          <h3>2. Choose a Mode</h3>
-          <label class="radio-option">
-            <input type="radio" name="mode" value="practice" checked />
-            <div>
-              <strong>Practice Mode</strong>
-              <span>See the answer key and explanation right after each question.</span>
-            </div>
-          </label>
-          <label class="radio-option">
-            <input type="radio" name="mode" value="exam" />
-            <div>
-              <strong>Timed Test Mode (25 Minutes)</strong>
-              <span>A timed TOEFL ITP Section 2 simulation with a converted score (31–68) at the end.</span>
-            </div>
-          </label>
+      <section class="stats area-stats" aria-label="Your progress">
+        <div class="stat"><div class="stat-value" id="stat-done">0 / 30</div><div class="stat-label">tests done</div></div>
+        <div class="stat"><div class="stat-value" id="stat-avg">–</div><div class="stat-label">average score</div></div>
+        <div class="stat"><div class="stat-value" id="stat-review">0</div><div class="stat-label">questions to review</div></div>
+      </section>
 
-          <label class="checkbox-option">
-            <input type="checkbox" id="shuffle-toggle" />
-            <span>Shuffle question order (Structure stays first, Written Expression second)</span>
-          </label>
+      <section class="panel area-mode" aria-labelledby="mode-title">
+        <h2 id="mode-title" class="panel-title">Mode</h2>
+        <div class="mode-grid" role="radiogroup" aria-labelledby="mode-title">
+          <button type="button" class="mode-btn" role="radio" data-mode="practice" aria-checked="true">
+            <strong>Practice</strong><span>Answer and explanation after each question</span>
+          </button>
+          <button type="button" class="mode-btn" role="radio" data-mode="exam" aria-checked="false">
+            <strong>Timed test</strong><span>25 minutes, score on the 31–68 scale</span>
+          </button>
         </div>
-      </div>
+        <label class="check-row"><input type="checkbox" id="shuffle-toggle" /> <span>Shuffle question order</span></label>
+      </section>
 
-      <div class="start-actions">
-        <button id="start-btn" class="btn btn-primary btn-lg">Start This Test</button>
-      </div>
+      <section class="panel area-tests" aria-labelledby="tests-title">
+        <div class="panel-head">
+          <h2 id="tests-title" class="panel-title">Tests</h2>
+          <button type="button" id="random-pkg-btn" class="btn btn-ghost btn-sm">Random test</button>
+        </div>
+        <div class="chips" role="group" aria-label="Filter tests">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="new" aria-pressed="false">Not started</button>
+          <button type="button" class="chip" data-filter="progress" aria-pressed="false">In progress</button>
+          <button type="button" class="chip" data-filter="done" aria-pressed="false">Done</button>
+        </div>
+        <div id="test-grid" class="test-grid collapsed"></div>
+        <p id="test-empty" class="empty-note" hidden>No tests here yet.</p>
+        <button type="button" id="show-all-btn" class="btn btn-outline btn-block show-all">Show all tests</button>
+      </section>
+
+      <section class="panel area-review" aria-labelledby="review-title">
+        <h2 id="review-title" class="panel-title">Topics to review</h2>
+        <div id="weak-list" class="weak-list"></div>
+        <button type="button" id="missed-btn" class="btn btn-outline btn-block" hidden>Practice my missed questions</button>
+        <div class="topic-picker">
+          <label for="topic-filter">Practice one grammar topic</label>
+          <div class="topic-row">
+            <select id="topic-filter"><option value="all" id="all-option">All questions</option></select>
+            <button type="button" id="topic-start-btn" class="btn btn-primary">Start</button>
+          </div>
+        </div>
+      </section>
     </main>
 
-    <!-- Quiz Screen -->
-    <section id="quiz-screen" class="quiz-layout" style="display: none;">
+    <!-- ===== Quiz ===== -->
+    <section id="quiz-screen" class="quiz" hidden>
       <div class="quiz-main card">
+        <div class="quiz-top">
+          <button type="button" id="quit-btn" class="btn btn-ghost btn-sm">← Home</button>
+          <span id="q-pkg-badge" class="quiz-label">Test 01</span>
+          <span id="q-progress-text" class="progress-text">1 / 40</span>
+          <button type="button" id="map-btn" class="btn btn-ghost btn-sm map-btn" aria-controls="quiz-sidebar" aria-expanded="false">Questions</button>
+        </div>
+        <div class="progress-bar" aria-hidden="true"><div id="progress-bar-fill" class="progress-bar-fill"></div></div>
+
         <div class="question-meta">
-          <span id="q-pkg-badge" class="pkg-badge">Test 01</span>
           <span id="q-part-badge" class="part-badge">Part A: Structure</span>
           <span id="q-topic-badge" class="topic-badge">Topic</span>
-          <span id="q-progress-text" class="progress-text">Question 1 of 40</span>
-        </div>
-
-        <div class="progress-bar-container">
-          <div id="progress-bar-fill" class="progress-bar-fill"></div>
+          <button type="button" id="flag-btn" class="flag-btn" aria-pressed="false"><span aria-hidden="true">⚑</span> <span class="flag-text">Flag</span></button>
         </div>
 
         <p id="q-instruction" class="instruction-text"></p>
         <div id="q-prompt" class="question-prompt"></div>
-        <div id="options-container" class="options-list"></div>
+        <div id="options-container" class="options-list" role="group" aria-label="Answer choices"></div>
 
-        <div id="feedback-box" class="feedback-box" style="display: none;">
+        <div id="feedback-box" class="feedback-box" hidden aria-live="polite">
           <div id="feedback-header" class="feedback-header"></div>
-          <p id="feedback-correction" class="feedback-correction" style="display: none;"></p>
+          <p id="feedback-correction" class="feedback-correction" hidden></p>
           <div id="feedback-explanation" class="feedback-explanation"></div>
         </div>
 
         <div class="quiz-controls">
-          <button id="prev-btn" class="btn btn-secondary">← Previous</button>
-          <div class="right-controls">
-            <button id="quit-btn" class="btn btn-secondary">Main Menu</button>
-            <button id="finish-btn" class="btn btn-danger" style="display: none;">Finish & See Score</button>
-            <button id="next-btn" class="btn btn-primary">Next →</button>
-          </div>
+          <button type="button" id="prev-btn" class="btn btn-secondary">← Previous</button>
+          <button type="button" id="flag-btn-2" class="btn btn-secondary flag-mobile" aria-label="Flag this question" aria-pressed="false">⚑</button>
+          <button type="button" id="next-btn" class="btn btn-primary">Next →</button>
+          <button type="button" id="finish-btn" class="btn btn-primary" hidden>Finish</button>
         </div>
+        <p class="kbd-hint">Keyboard: <kbd>A</kbd>–<kbd>D</kbd> choose · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>F</kbd> flag</p>
       </div>
 
-      <aside class="quiz-sidebar card">
-        <h3 id="sidebar-title">Question Navigator</h3>
-        <div class="legend">
-          <span><i class="dot dot-current"></i> Current</span>
-          <span><i class="dot dot-answered"></i> Answered</span>
-          <span><i class="dot dot-unanswered"></i> Unanswered</span>
+      <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+      <aside id="quiz-sidebar" class="quiz-sidebar card" aria-labelledby="sidebar-title">
+        <div class="sheet-head">
+          <h3 id="sidebar-title">Questions</h3>
+          <button type="button" id="sheet-close" class="icon-btn icon-btn-plain sheet-close" aria-label="Close">✕</button>
         </div>
+        <div id="nav-counts" class="nav-counts"></div>
+        <div id="legend" class="legend"></div>
         <div id="navigator-grid" class="navigator-grid"></div>
-        <button id="sidebar-submit-btn" class="btn btn-outline full-width">Submit Answers</button>
+        <button type="button" id="sidebar-submit-btn" class="btn btn-primary btn-block">Submit test</button>
       </aside>
     </section>
 
-    <!-- Results Screen -->
-    <section id="result-screen" class="card result-screen" style="display: none;">
-      <h2 id="result-title">TOEFL ITP Practice Results</h2>
-      <div class="score-summary-grid">
-        <div class="score-box highlight">
-          <span class="score-label">Estimated Section 2 Score</span>
-          <span id="scaled-score" class="score-big">54</span>
-          <span class="score-sub">ITP Scale (31 – 68)</span>
+    <!-- ===== Results ===== -->
+    <section id="result-screen" class="results" hidden>
+      <div class="card result-hero">
+        <div id="result-title" class="result-title">Test 01</div>
+        <div class="result-score-row">
+          <div class="result-score">
+            <span id="scaled-score" class="score-big">54</span>
+            <span id="score-caption" class="score-caption">Estimated score · ITP scale 31–68</span>
+          </div>
+          <div class="result-facts">
+            <div><span class="fact-label">Correct</span><span id="raw-score" class="fact-value">30 / 40</span></div>
+            <div><span class="fact-label">Accuracy</span><span id="accuracy-pct" class="fact-value">75%</span></div>
+            <div><span class="fact-label">Time</span><span id="time-taken" class="fact-value">12:30</span></div>
+          </div>
         </div>
-        <div class="score-box">
-          <span class="score-label">Correct Answers</span>
-          <span id="raw-score" class="score-big">30 / 40</span>
-          <span id="accuracy-pct" class="score-sub">Accuracy: 75%</span>
-        </div>
-        <div class="score-box">
-          <span class="score-label">Time Taken</span>
-          <span id="time-taken" class="score-big">12:30</span>
-          <span id="next-pkg-hint" class="score-sub">Minutes : Seconds</span>
-        </div>
-      </div>
-
-      <div class="review-header">
-        <h3>Answer Key & Explanations</h3>
-        <div class="filter-pills">
-          <button class="pill active" data-review-filter="all">All</button>
-          <button class="pill" data-review-filter="incorrect">Incorrect Only</button>
-          <button class="pill" data-review-filter="correct">Correct Only</button>
+        <p id="time-up-note" class="time-up-note" hidden>Time ran out, so your answers were submitted automatically.</p>
+        <div id="section-scores" class="section-scores"></div>
+        <div class="result-actions">
+          <button type="button" id="retry-btn" class="btn btn-primary">Retry wrong ones</button>
+          <button type="button" id="next-package-btn" class="btn btn-secondary">Next test →</button>
+          <button type="button" id="restart-btn" class="btn btn-secondary">Home</button>
         </div>
       </div>
 
-      <div id="review-list" class="review-list"></div>
+      <div id="missed-topics-card" class="card" hidden>
+        <h3 class="panel-title">Topics you missed</h3>
+        <div id="missed-topics" class="missed-topics"></div>
+      </div>
 
-      <div class="result-actions">
-        <button id="next-package-btn" class="btn btn-primary btn-lg">Next Test →</button>
-        <button id="restart-btn" class="btn btn-secondary btn-lg">Choose Another Test</button>
+      <div class="card">
+        <div class="review-header">
+          <h3 class="panel-title">Answer key &amp; explanations</h3>
+          <div class="chips" role="group" aria-label="Filter answers">
+            <button type="button" class="chip pill active" data-review-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip pill" data-review-filter="incorrect" aria-pressed="false">Incorrect</button>
+            <button type="button" class="chip pill" data-review-filter="flagged" aria-pressed="false">Flagged</button>
+            <button type="button" class="chip pill" data-review-filter="correct" aria-pressed="false">Correct</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
       </div>
     </section>
   </div>
+
+  <!-- ===== Dialog ===== -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" id="modal-cancel" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="modal-ok" class="btn btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="questions.js"></script>
   <script src="app.js"></script>

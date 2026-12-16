@@ -16,7 +16,12 @@ It currently has **30 tests x 40 questions = 1200 unique questions**, with an En
 - **Wide variety of question types.** The bank uses 34 Structure types and 36 Written Expression types. Inside each test every question tests a different type, and each test has its own mix, so no two tests feel the same.
 - **Topic filter.** Practice one grammar point at a time, across 63 grammar topics (matching Structure and Written Expression types share one topic).
 - **Random order.** Questions can be shuffled within each part, and Part A always comes before Part B.
-- **Saved progress.** Progress is kept in your browser's localStorage.
+- **Home page at a glance.** A Continue card takes you back to the exact question you left, a summary shows tests done, your average score and questions to review, and every test is a card with its latest score or progress. Filter tests by Not started, In progress or Done.
+- **Autosave.** Answers, flags and the timer are saved as you go, so closing the browser loses nothing.
+- **Flag questions.** Flag any question to come back to it. The question map shows which questions are answered, flagged, correct or wrong.
+- **Review after each test.** The results page shows your score, your Structure and Written Expression scores, the topics you missed, and a Retry wrong ones button. Questions you got wrong are collected so you can practice them again from Home.
+- **Keyboard shortcuts on desktop.** Press A–D (or 1–4) to answer, the arrow keys to move, and F to flag.
+- **Comfortable reading.** Dark mode and three text sizes, saved on your device.
 - **Works on any screen.** The layout adapts to desktop, tablet and phone browsers, with large tap targets on touch screens.
 - **No setup.** There is no build step, backend or dependencies, and the app works offline.
 
@@ -66,7 +71,7 @@ Every push to `main` will redeploy the site automatically.
 ```
 index.html     Page layout
 style.css      Styles
-app.js         App logic: test selection, modes, scoring, filters, progress
+app.js         App logic: home, test cards, modes, autosave, flags, scoring, review
 questions.js   Question data (masterQuestions + testPackages)
 ```
 
