@@ -43,7 +43,7 @@ const UNIQUE_TOTAL = masterQuestions.length;
 
 let results = load(KEYS.results, {});     // { [testId]: { scaled, correctCount, total, s, w, date } }
 let missed = load(KEYS.missed, {});       // { [questionId]: true } questions answered wrong last time
-let prefs = Object.assign({ theme: null, font: 0, mode: "practice", shuffle: false }, load(KEYS.prefs, {}));
+let prefs = Object.assign({ theme: null, font: 0, mode: "practice", shuffle: false, group: "general" }, load(KEYS.prefs, {}));
 
 // ---- Current session ----
 let S = null;              // { kind, packageId, label, ids, answers, flags, index, mode, remaining, elapsed }
@@ -165,7 +165,6 @@ function renderHome() {
   $("shuffle-toggle").checked = !!prefs.shuffle;
 
   renderTestGrid();
-  renderTensesGrid();
   renderWeakTopics(missedIds);
 }
 
@@ -183,22 +182,25 @@ function makeTestCard(pkg, st) {
   return card;
 }
 
-function renderTensesGrid() {
-  const panel = document.querySelector(".area-tenses");
-  if (!panel) return;
-  panel.hidden = TENSE_PKGS.length === 0;
-  const grid = $("tenses-grid");
-  grid.innerHTML = "";
-  TENSE_PKGS.forEach(pkg => grid.appendChild(makeTestCard(pkg, testStatus(pkg))));
-  const n = TENSE_PKGS.reduce((s, p) => s + p.questionIds.length, 0);
-  $("tenses-all-btn").textContent = `Practice all tenses questions (${n})`;
-}
+const currentGroup = () => (prefs.group === "tenses" && TENSE_PKGS.length ? "tenses" : "general");
+const groupPkgs = () => (currentGroup() === "tenses" ? TENSE_PKGS : testPackages);
 
 function renderTestGrid() {
   const grid = $("test-grid");
   grid.innerHTML = "";
+  const group = currentGroup();
+  document.querySelectorAll(".seg-btn[data-group]").forEach(b => {
+    const on = b.dataset.group === group;
+    b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on));
+  });
+  const seg = document.querySelector(".seg");
+  if (seg) seg.hidden = TENSE_PKGS.length === 0;
+  $("group-note").hidden = group !== "tenses";
+  const tb = $("tenses-all-btn");
+  tb.hidden = group !== "tenses";
+  tb.textContent = `Practice all tenses questions (${TENSE_PKGS.reduce((s, p) => s + p.questionIds.length, 0)})`;
   let shown = 0;
-  testPackages.forEach(pkg => {
+  groupPkgs().forEach(pkg => {
     const st = testStatus(pkg);
     if (testFilter !== "all" && st.state !== testFilter) return;
     shown++;
@@ -206,7 +208,7 @@ function renderTestGrid() {
   });
   $("test-empty").hidden = shown > 0;
   const showAll = $("show-all-btn");
-  showAll.hidden = !(testFilter === "all" && shown > 8);
+  showAll.hidden = !(group === "general" && testFilter === "all" && shown > 8);
   showAll.textContent = grid.classList.contains("collapsed") ? "Show all tests" : "Show fewer tests";
 }
 
@@ -267,13 +269,16 @@ document.querySelectorAll(".chip[data-filter]").forEach(chip => chip.addEventLis
   });
   renderTestGrid();
 }));
+document.querySelectorAll(".seg-btn[data-group]").forEach(btn => btn.addEventListener("click", () => {
+  prefs.group = btn.dataset.group; savePrefs(); renderTestGrid();
+}));
 $("show-all-btn").addEventListener("click", () => {
   $("test-grid").classList.toggle("collapsed");
   renderTestGrid();
 });
 $("random-pkg-btn").addEventListener("click", () => {
-  const pool = testPackages.filter(p => !results[p.id]);
-  const list = pool.length ? pool : testPackages;
+  const pool = groupPkgs().filter(p => !results[p.id]);
+  const list = pool.length ? pool : groupPkgs();
   openTest(list[Math.floor(Math.random() * list.length)].id);
 });
 $("topic-start-btn").addEventListener("click", () => {

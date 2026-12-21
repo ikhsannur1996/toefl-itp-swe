@@ -69,21 +69,16 @@
         <label class="check-row"><input type="checkbox" id="shuffle-toggle" /> <span>Shuffle question order</span></label>
       </section>
 
-      <section class="panel area-tenses" aria-labelledby="tenses-title">
-        <div class="panel-head">
-          <h2 id="tenses-title" class="panel-title">Tenses</h2>
-          <span class="panel-tag">Tenses only</span>
-        </div>
-        <p class="panel-sub">Every question in these sets tests a verb tense, in both Structure and Written Expression, with the same step-by-step explanations.</p>
-        <div id="tenses-grid" class="test-grid tenses-grid"></div>
-        <button type="button" id="tenses-all-btn" class="btn btn-outline btn-block">Practice all tenses questions</button>
-      </section>
-
       <section class="panel area-tests" aria-labelledby="tests-title">
         <div class="panel-head">
           <h2 id="tests-title" class="panel-title">Tests</h2>
           <button type="button" id="random-pkg-btn" class="btn btn-ghost btn-sm">Random test</button>
         </div>
+        <div class="seg" role="group" aria-label="Test type">
+          <button type="button" class="seg-btn active" data-group="general" aria-pressed="true">General</button>
+          <button type="button" class="seg-btn" data-group="tenses" aria-pressed="false">Tenses</button>
+        </div>
+        <p id="group-note" class="panel-sub" hidden>Every question in these sets tests a verb tense, in both Structure and Written Expression.</p>
         <div class="chips" role="group" aria-label="Filter tests">
           <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="chip" data-filter="new" aria-pressed="false">Not started</button>
@@ -93,6 +88,7 @@
         <div id="test-grid" class="test-grid collapsed"></div>
         <p id="test-empty" class="empty-note" hidden>No tests here yet.</p>
         <button type="button" id="show-all-btn" class="btn btn-outline btn-block show-all">Show all tests</button>
+        <button type="button" id="tenses-all-btn" class="btn btn-outline btn-block" hidden>Practice all tenses questions</button>
       </section>
 
       <section class="panel area-review" aria-labelledby="review-title">
