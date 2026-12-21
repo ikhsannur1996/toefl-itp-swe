@@ -130737,6 +130737,3836 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P31-S01",
+  "part": "Part A: Structure",
+  "topic": "Comparative or Superlative",
+  "qtype": "S15",
+  "question": "Silk is among _______ of all natural fibers, yet it is also remarkably light.",
+  "options": [
+   "the most strong",
+   "stronger",
+   "strongest than",
+   "the strongest"
+  ],
+  "answer": 3,
+  "explanation": "\"Among ... of all natural fibers\" compares silk with the whole group, so the superlative \"the strongest\" is correct. \"stronger\" is a comparative, \"the most strong\" uses \"most\" with a one-syllable adjective, and \"strongest than\" mixes a superlative with \"than.\"",
+  "full": "Silk is among the strongest of all natural fibers, yet it is also remarkably light.",
+  "ex": {
+   "hint": "among ... of all (a group) → the + -est",
+   "parse": [
+    [
+     "Silk",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "among the strongest",
+     "T"
+    ],
+    [
+     "of all natural fibers,",
+     "X"
+    ],
+    [
+     "yet",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "also remarkably light.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb before the comparison"
+    ],
+    [
+     "T",
+     "the strongest: superlative for a whole group"
+    ]
+   ],
+   "check": "Is the comparison with one thing or with a whole group?",
+   "rule": "Compare two things with the comparative (stronger than); compare one with a whole group with the superlative (the strongest of all). Short adjectives take -er/-est; long ones take more/most.",
+   "why": "silk is compared with all natural fibers, so 'the strongest'",
+   "trap": {
+    "bad": "stronger",
+    "badNote": "looks like a comparison, but 'of all natural fibers' needs the superlative",
+    "good": "the strongest",
+    "goodNote": "= strongest in the whole group"
+   },
+   "others": {
+    "0": "the most strong = 'strong' is a short adjective, so it takes -est, not 'most'",
+    "1": "stronger = comparative; 'among ... of all' needs a superlative",
+    "2": "strongest than = a superlative is not followed by 'than'"
+   }
+  }
+ },
+ {
+  "id": "P31-S02",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "_______ several thousand silkworm cocoons to produce enough silk for a single kimono.",
+  "options": [
+   "It takes",
+   "Taking",
+   "There takes",
+   "That takes"
+  ],
+  "answer": 0,
+  "explanation": "The pattern \"It takes + amount + to + verb\" tells how much of something is needed, so \"It takes\" is correct. \"That takes\" and \"There takes\" use the wrong opening word, and \"Taking\" gives the sentence no subject and verb.",
+  "full": "It takes several thousand silkworm cocoons to produce enough silk for a single kimono.",
+  "ex": {
+   "hint": "Amount needed + to + verb → It takes ...",
+   "parse": [
+    [
+     "It takes",
+     "T"
+    ],
+    [
+     "several thousand silkworm cocoons",
+     "O"
+    ],
+    [
+     "to produce enough silk for a single kimono.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It takes: anticipatory 'it' + verb"
+    ],
+    [
+     "O",
+     "several thousand silkworm cocoons: the amount needed"
+    ]
+   ],
+   "check": "Look for 'to + verb' later in the sentence",
+   "rule": "Anticipatory it: It takes + time/amount + to do something (It takes an hour to get there). It is + adjective + to do something (It is hard to sew silk).",
+   "why": "the sentence states the amount needed, so 'It takes'",
+   "trap": {
+    "bad": "There takes",
+    "badNote": "'there' starts many sentences, but it goes with 'be' (there is), not 'take'",
+    "good": "It takes",
+    "goodNote": "= this amount is needed to produce the silk"
+   },
+   "others": {
+    "1": "Taking = an -ing form leaves the sentence without a main verb",
+    "2": "There takes = 'there' is used with 'be', not with 'take'",
+    "3": "That takes = 'that' needs something earlier to refer to; this pattern uses 'it'"
+   }
+  }
+ },
+ {
+  "id": "P31-S03",
+  "part": "Part A: Structure",
+  "topic": "Inverted Conditional (Had / Were / Should)",
+  "qtype": "S12",
+  "question": "_______ the cotton gin not been invented in 1793, cotton might never have become the leading crop of the American South.",
+  "options": [
+   "If",
+   "Has",
+   "Were",
+   "Had"
+  ],
+  "answer": 3,
+  "explanation": "An inverted conditional drops \"if\" and puts \"had\" first, so \"Had the cotton gin not been invented\" is correct for an unreal past condition. \"If\" leaves out \"had,\" \"Has\" is present, and \"Were\" does not form a past perfect.",
+  "full": "Had the cotton gin not been invented in 1793, cotton might never have become the leading crop of the American South.",
+  "ex": {
+   "hint": "Unreal past without 'if' → Had + subject + (not) + V3",
+   "parse": [
+    [
+     "Had",
+     "T"
+    ],
+    [
+     "the cotton gin",
+     "S"
+    ],
+    [
+     "not been invented",
+     "V"
+    ],
+    [
+     "in 1793,",
+     ""
+    ],
+    [
+     "cotton",
+     "S"
+    ],
+    [
+     "might never have become",
+     "V"
+    ],
+    [
+     "the leading crop of the American South.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had: inverted 'if ... had' for an unreal past condition"
+    ],
+    [
+     "V",
+     "might never have become: past result"
+    ]
+   ],
+   "check": "If there is no 'if' and the result uses 'have + V3', try 'Had' at the front",
+   "rule": "Had + subject + V3 = If + subject + had + V3 (Had I known = If I had known). Were + subject = If + subject + were. Should + subject = If + subject + should.",
+   "why": "the condition is unreal and past, so 'Had' with 'been invented'",
+   "trap": {
+    "bad": "If",
+    "badNote": "starts many conditions, but here the sentence has no 'had', so only 'Had' works",
+    "good": "Had",
+    "goodNote": "= If the cotton gin had not been invented"
+   },
+   "others": {
+    "0": "If = 'If' would need 'had' as well: 'If the cotton gin had not been invented'",
+    "1": "Has = present perfect; an unreal past condition needs 'had'",
+    "2": "Were = 'were' is used for unreal present conditions, not with 'been invented'"
+   }
+  }
+ },
+ {
+  "id": "P31-S04",
+  "part": "Part A: Structure",
+  "topic": "Parallel Structure",
+  "qtype": "S23",
+  "question": "Wool is valued for its warmth, its ability to absorb moisture, and _______.",
+  "options": [
+   "because it resists fire",
+   "its natural resistance to fire",
+   "resisting fire naturally",
+   "it naturally resists fire"
+  ],
+  "answer": 1,
+  "explanation": "The list after \"for\" is made of noun phrases (\"its warmth,\" \"its ability\"), so the third item must also be a noun phrase: \"its natural resistance to fire.\" The other choices are a clause, an -ing phrase and a because-clause.",
+  "full": "Wool is valued for its warmth, its ability to absorb moisture, and its natural resistance to fire.",
+  "ex": {
+   "hint": "List of noun phrases (its warmth, its ability) → its + noun",
+   "parse": [
+    [
+     "Wool",
+     "S"
+    ],
+    [
+     "is valued",
+     "V"
+    ],
+    [
+     "for",
+     ""
+    ],
+    [
+     "its warmth, its ability to absorb moisture,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "its natural resistance to fire.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "its warmth, its ability: noun phrases in a list"
+    ],
+    [
+     "T",
+     "its natural resistance to fire: a matching noun phrase"
+    ]
+   ],
+   "check": "Look at the form of the first items in the list",
+   "rule": "Items joined by and/or must have the same grammatical form: nouns with nouns, verbs with verbs (She likes swimming, running and cycling).",
+   "why": "the list uses 'its' + noun, so 'its natural resistance to fire'",
+   "trap": {
+    "bad": "it naturally resists fire",
+    "badNote": "has the same meaning, but it is a clause in a list of noun phrases",
+    "good": "its natural resistance to fire",
+    "goodNote": "= a third noun phrase, parallel with the first two"
+   },
+   "others": {
+    "0": "because it resists fire = a clause of reason, not a noun phrase",
+    "2": "resisting fire naturally = an -ing phrase; it does not match 'its warmth'",
+    "3": "it naturally resists fire = a full clause; the list is made of noun phrases"
+   }
+  }
+ },
+ {
+  "id": "P31-S05",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "S22",
+  "question": "Denim was first worn not by fashionable city dwellers _______ miners and farm workers who needed durable clothing.",
+  "options": [
+   "or by",
+   "but",
+   "but by",
+   "and by"
+  ],
+  "answer": 2,
+  "explanation": "The paired conjunction is \"not ... but,\" and both parts must have the same form, \"by + noun,\" so \"but by\" is correct. \"but\" alone breaks the parallel form, and \"and by\" and \"or by\" do not complete \"not.\"",
+  "full": "Denim was first worn not by fashionable city dwellers but by miners and farm workers who needed durable clothing.",
+  "ex": {
+   "hint": "not by X ... but by Y (parallel)",
+   "parse": [
+    [
+     "Denim",
+     "S"
+    ],
+    [
+     "was first worn",
+     "V"
+    ],
+    [
+     "not by fashionable city dwellers",
+     ""
+    ],
+    [
+     "but by",
+     "T"
+    ],
+    [
+     "miners and farm workers",
+     "O"
+    ],
+    [
+     "who needed durable clothing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was first worn: passive main verb"
+    ],
+    [
+     "T",
+     "but by: second half of 'not by ... but by'"
+    ]
+   ],
+   "check": "When you see 'not', look for its partner 'but'",
+   "rule": "Paired conjunctions: not ... but, not only ... but also, both ... and, either ... or. The words after each part must have the same form (not by car but by train).",
+   "why": "'not by' needs the partner 'but by'",
+   "trap": {
+    "bad": "but",
+    "badNote": "is the right partner, but without 'by' the two parts are not parallel",
+    "good": "but by",
+    "goodNote": "= not by these people, but by those"
+   },
+   "others": {
+    "0": "or by = 'not ... but' is the correct pair, not 'not ... or'",
+    "1": "but = 'not by X but Y' is not parallel; the second part also needs 'by'",
+    "3": "and by = 'not ... but' is the correct pair, not 'not ... and'"
+   }
+  }
+ },
+ {
+  "id": "P31-S06",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject",
+  "qtype": "S01",
+  "question": "In the eighteenth century, _______ made cloth at home on hand-operated looms.",
+  "options": [
+   "most families",
+   "most families who",
+   "having most families",
+   "because most families"
+  ],
+  "answer": 0,
+  "explanation": "The verb \"made\" needs a subject, so \"most families\" is correct. \"most families who\" turns the sentence into a fragment, \"because most families\" makes a dependent clause with no main clause, and \"having most families\" is not a subject.",
+  "full": "In the eighteenth century, most families made cloth at home on hand-operated looms.",
+  "ex": {
+   "hint": "verb 'made' needs a subject → most families",
+   "parse": [
+    [
+     "In the eighteenth century,",
+     "X"
+    ],
+    [
+     "most families",
+     "T"
+    ],
+    [
+     "made",
+     "V"
+    ],
+    [
+     "cloth",
+     "O"
+    ],
+    [
+     "at home on hand-operated looms.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "made: main verb that needs a subject"
+    ],
+    [
+     "T",
+     "most families: the missing subject"
+    ]
+   ],
+   "check": "Find the verb and check that it has a subject",
+   "rule": "Every clause needs a subject and a verb. A relative clause (who ...) or a because-clause cannot replace the subject of the main clause.",
+   "why": "'made' has no subject, so 'most families'",
+   "trap": {
+    "bad": "most families who",
+    "badNote": "has the subject, but 'who' makes the rest a relative clause with no main verb left",
+    "good": "most families",
+    "goodNote": "= the subject of 'made'"
+   },
+   "others": {
+    "1": "most families who = a relative clause leaves 'made' without a main clause",
+    "2": "having most families = an -ing phrase cannot be the subject",
+    "3": "because most families = a because-clause cannot stand alone as the sentence"
+   }
+  }
+ },
+ {
+  "id": "P31-S07",
+  "part": "Part A: Structure",
+  "topic": "Equality Comparison (as ... as, the same ... as)",
+  "qtype": "S17",
+  "question": "A pair of jeans made from recycled cotton can be _______ one made from new fibers.",
+  "options": [
+   "as durable than",
+   "as durable as",
+   "more durable as",
+   "durable as"
+  ],
+  "answer": 1,
+  "explanation": "An equal comparison uses \"as + adjective + as,\" so \"as durable as\" is correct. \"as durable than\" mixes two patterns, \"durable as\" drops the first \"as,\" and \"more durable as\" pairs a comparative with \"as.\"",
+  "full": "A pair of jeans made from recycled cotton can be as durable as one made from new fibers.",
+  "ex": {
+   "hint": "equal comparison → as + adjective + as",
+   "parse": [
+    [
+     "A pair of jeans",
+     "S"
+    ],
+    [
+     "made from recycled cotton",
+     "X"
+    ],
+    [
+     "can be",
+     "V"
+    ],
+    [
+     "as durable as",
+     "T"
+    ],
+    [
+     "one made from new fibers.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can be: linking verb"
+    ],
+    [
+     "T",
+     "as durable as: equal comparison"
+    ]
+   ],
+   "check": "Is the comparison equal or unequal?",
+   "rule": "Equal: as + adjective + as (as strong as steel). Unequal: adjective-er + than or more + adjective + than (stronger than, more durable than).",
+   "why": "the jeans are compared as equal, so 'as durable as'",
+   "trap": {
+    "bad": "as durable than",
+    "badNote": "starts with 'as', but 'as' must be followed by 'as', not 'than'",
+    "good": "as durable as",
+    "goodNote": "= equally durable"
+   },
+   "others": {
+    "0": "as durable than = 'as ... as', not 'as ... than'",
+    "2": "more durable as = a comparative takes 'than', not 'as'",
+    "3": "durable as = the first 'as' is missing"
+   }
+  }
+ },
+ {
+  "id": "P31-S08",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "Fashion historians cannot say exactly _______ to fasten clothing.",
+  "options": [
+   "when were buttons first used",
+   "that when buttons were first used",
+   "when buttons were first used",
+   "buttons were first used when"
+  ],
+  "answer": 2,
+  "explanation": "A noun clause that is the object of \"say\" uses statement word order after the question word, so \"when buttons were first used\" is correct. \"when were buttons first used\" uses question order, and the other two choices put the words in the wrong order or add \"that.\"",
+  "full": "Fashion historians cannot say exactly when buttons were first used to fasten clothing.",
+  "ex": {
+   "hint": "say + question word + statement order (subject + verb)",
+   "parse": [
+    [
+     "Fashion historians",
+     "S"
+    ],
+    [
+     "cannot say",
+     "V"
+    ],
+    [
+     "exactly",
+     ""
+    ],
+    [
+     "when buttons were first used",
+     "T"
+    ],
+    [
+     "to fasten clothing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "cannot say: needs an object"
+    ],
+    [
+     "T",
+     "when buttons were first used: noun clause in statement order"
+    ]
+   ],
+   "check": "After a verb like say or know, check the order inside the question-word clause",
+   "rule": "Embedded questions use statement order: I don't know where he lives (not 'where does he live'). The question word comes first, then subject + verb.",
+   "why": "the clause is the object of 'say', so statement order",
+   "trap": {
+    "bad": "when were buttons first used",
+    "badNote": "is a natural question, but inside a sentence the order must be subject + verb",
+    "good": "when buttons were first used",
+    "goodNote": "= the time buttons were first used"
+   },
+   "others": {
+    "0": "when were buttons first used = question word order inside a noun clause",
+    "1": "that when buttons were first used = 'that' and 'when' cannot both introduce the clause",
+    "3": "buttons were first used when = 'when' cannot come at the end like this"
+   }
+  }
+ },
+ {
+  "id": "P31-S09",
+  "part": "Part A: Structure",
+  "topic": "Absolute Phrase (with + noun + participle)",
+  "qtype": "S34",
+  "question": "The weavers worked in long rows, _______, filling the factory with a constant roar.",
+  "options": [
+   "and their looms clattering",
+   "their looms clattering",
+   "with their looms clattered",
+   "their looms clattered"
+  ],
+  "answer": 1,
+  "explanation": "An absolute phrase (noun + -ing) can add a detail to a sentence, so \"their looms clattering\" is correct. \"their looms clattered\" creates a comma splice, \"and their looms clattering\" leaves \"and\" without a verb, and \"with their looms clattered\" uses the wrong participle.",
+  "full": "The weavers worked in long rows, their looms clattering, filling the factory with a constant roar.",
+  "ex": {
+   "hint": "detail added with a comma → noun + -ing (absolute phrase)",
+   "parse": [
+    [
+     "The weavers",
+     "S"
+    ],
+    [
+     "worked",
+     "V"
+    ],
+    [
+     "in long rows,",
+     "X"
+    ],
+    [
+     "their looms clattering,",
+     "T"
+    ],
+    [
+     "filling the factory with a constant roar.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "worked: main verb"
+    ],
+    [
+     "T",
+     "their looms clattering: absolute phrase adding a detail"
+    ]
+   ],
+   "check": "Check whether the second part has its own main verb",
+   "rule": "Absolute phrase = noun + participle, set off by a comma (She sat quietly, her hands folded). It has no main verb, so it does not make a second clause.",
+   "why": "noun + -ing adds the detail without a second main verb",
+   "trap": {
+    "bad": "their looms clattered",
+    "badNote": "seems natural, but with only a comma it makes two clauses joined incorrectly",
+    "good": "their looms clattering",
+    "goodNote": "= a detail about the looms"
+   },
+   "others": {
+    "0": "and their looms clattering = 'and' needs a full clause after it",
+    "2": "with their looms clattered = with + noun needs an -ing form for an active action",
+    "3": "their looms clattered = a second clause joined with only a comma"
+   }
+  }
+ },
+ {
+  "id": "P31-S10",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject + Verb",
+  "qtype": "S03",
+  "question": "In ancient Rome, _______ purple cloth, because the dye came from thousands of sea snails.",
+  "options": [
+   "the emperor only who wore",
+   "only could the emperor wear",
+   "only the emperor could wear",
+   "only the emperor wearing"
+  ],
+  "answer": 2,
+  "explanation": "The sentence needs a subject and a main verb before \"purple cloth,\" so \"only the emperor could wear\" is correct. \"only the emperor wearing\" has no main verb, \"the emperor only who wore\" is a fragment, and \"only could the emperor wear\" inverts the order in the middle of the sentence.",
+  "full": "In ancient Rome, only the emperor could wear purple cloth, because the dye came from thousands of sea snails.",
+  "ex": {
+   "hint": "missing subject + verb → only the emperor could wear",
+   "parse": [
+    [
+     "In ancient Rome,",
+     "X"
+    ],
+    [
+     "only the emperor could wear",
+     "T"
+    ],
+    [
+     "purple cloth,",
+     "O"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "the dye",
+     "S"
+    ],
+    [
+     "came",
+     "V"
+    ],
+    [
+     "from thousands of sea snails.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "only the emperor could wear: subject + main verb"
+    ],
+    [
+     "V",
+     "came: verb of the because-clause"
+    ]
+   ],
+   "check": "Check whether the main clause has both a subject and a verb",
+   "rule": "A sentence needs a main subject and verb. Inversion after 'only' happens only when 'only' + phrase starts the sentence (Only then could he leave).",
+   "why": "the main clause lacks a subject and verb, so 'only the emperor could wear'",
+   "trap": {
+    "bad": "only could the emperor wear",
+    "badNote": "inversion after 'only' exists, but only when 'only' is at the front of the sentence",
+    "good": "only the emperor could wear",
+    "goodNote": "= subject + modal + verb"
+   },
+   "others": {
+    "0": "the emperor only who wore = a relative clause; the sentence has no main verb",
+    "1": "only could the emperor wear = inversion is used only when 'only' starts the sentence",
+    "3": "only the emperor wearing = no main verb"
+   }
+  }
+ },
+ {
+  "id": "P31-S11",
+  "part": "Part A: Structure",
+  "topic": "Passive Voice",
+  "qtype": "S18",
+  "question": "The first synthetic dye, mauve, _______ by accident in 1856 by an eighteen-year-old chemistry student.",
+  "options": [
+   "was discovering",
+   "had discovered",
+   "discovered",
+   "was discovered"
+  ],
+  "answer": 3,
+  "explanation": "The dye was found by a student, so the subject receives the action, and the passive \"was discovered\" is correct. \"discovered,\" \"had discovered\" and \"was discovering\" are active, as if the dye made the discovery.",
+  "full": "The first synthetic dye, mauve, was discovered by accident in 1856 by an eighteen-year-old chemistry student.",
+  "ex": {
+   "hint": "subject receives the action ('by a student') → was + V3",
+   "parse": [
+    [
+     "The first synthetic dye,",
+     "S"
+    ],
+    [
+     "mauve,",
+     "X"
+    ],
+    [
+     "was discovered",
+     "T"
+    ],
+    [
+     "by accident in 1856",
+     "X"
+    ],
+    [
+     "by an eighteen-year-old chemistry student.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The first synthetic dye: receives the action"
+    ],
+    [
+     "T",
+     "was discovered: simple past passive"
+    ]
+   ],
+   "check": "Look for a 'by' phrase naming who did the action",
+   "rule": "Passive = be + V3. Use it when the subject receives the action (The bridge was built by Roman engineers).",
+   "why": "the student discovered the dye, so 'was discovered'",
+   "trap": {
+    "bad": "discovered",
+    "badNote": "is a past form, but it is active, as if the dye discovered something",
+    "good": "was discovered",
+    "goodNote": "= found by the student"
+   },
+   "others": {
+    "0": "was discovering = active past progressive; the dye was the thing found",
+    "1": "had discovered = active past perfect; the dye did not discover anything",
+    "2": "discovered = active; the dye did not discover anything"
+   }
+  }
+ },
+ {
+  "id": "P31-S12",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ its high price, cashmere remains popular because it is extremely soft and warm.",
+  "options": [
+   "Despite",
+   "Although",
+   "Because of",
+   "Even though"
+  ],
+  "answer": 0,
+  "explanation": "A noun phrase (\"its high price\") after the blank needs a preposition, and the meaning is contrast, so \"Despite\" is correct. \"Although\" and \"Even though\" need a clause, and \"Because of\" shows a reason, not a contrast.",
+  "full": "Despite its high price, cashmere remains popular because it is extremely soft and warm.",
+  "ex": {
+   "hint": "noun phrase + contrast → Despite",
+   "parse": [
+    [
+     "Despite",
+     "T"
+    ],
+    [
+     "its high price,",
+     "X"
+    ],
+    [
+     "cashmere",
+     "S"
+    ],
+    [
+     "remains",
+     "V"
+    ],
+    [
+     "popular",
+     "O"
+    ],
+    [
+     "because it is extremely soft and warm.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Despite: preposition of contrast before a noun phrase"
+    ],
+    [
+     "S",
+     "cashmere: subject of the main clause"
+    ]
+   ],
+   "check": "Check whether a noun phrase or a full clause follows",
+   "rule": "despite / in spite of / because of + noun phrase (despite the rain). although / even though / because + clause (although it rained).",
+   "why": "'its high price' is a noun phrase, and the idea is contrast, so 'Despite'",
+   "trap": {
+    "bad": "Although",
+    "badNote": "has the right contrast meaning, but it must be followed by a subject and verb",
+    "good": "Despite",
+    "goodNote": "= in spite of its high price"
+   },
+   "others": {
+    "1": "Although = a conjunction; it needs a full clause, not a noun phrase",
+    "2": "Because of = shows a reason, but the price is a contrast, not a reason",
+    "3": "Even though = a conjunction; it needs a full clause"
+   }
+  }
+ },
+ {
+  "id": "P31-S13",
+  "part": "Part A: Structure",
+  "topic": "Appositive",
+  "qtype": "S08",
+  "question": "Levi Strauss, _______, began selling sturdy work trousers to gold miners in California in the 1850s.",
+  "options": [
+   "a German immigrant",
+   "was a German immigrant",
+   "he was a German immigrant",
+   "who a German immigrant"
+  ],
+  "answer": 0,
+  "explanation": "A noun phrase set off by commas can rename the subject, so the appositive \"a German immigrant\" is correct. \"he was a German immigrant\" and \"was a German immigrant\" add an extra clause or verb, and \"who a German immigrant\" lacks a verb.",
+  "full": "Levi Strauss, a German immigrant, began selling sturdy work trousers to gold miners in California in the 1850s.",
+  "ex": {
+   "hint": "noun + comma + ___ + comma → appositive noun phrase",
+   "parse": [
+    [
+     "Levi Strauss,",
+     "S"
+    ],
+    [
+     "a German immigrant,",
+     "T"
+    ],
+    [
+     "began selling",
+     "V"
+    ],
+    [
+     "sturdy work trousers",
+     "O"
+    ],
+    [
+     "to gold miners in California in the 1850s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Levi Strauss: subject"
+    ],
+    [
+     "T",
+     "a German immigrant: appositive renaming the subject"
+    ]
+   ],
+   "check": "Look for commas around the blank right after a name",
+   "rule": "An appositive is a noun phrase that renames the noun before it, set off by commas (My neighbor, a doctor, ...). It has no verb.",
+   "why": "a noun phrase renames 'Levi Strauss', so 'a German immigrant'",
+   "trap": {
+    "bad": "he was a German immigrant",
+    "badNote": "gives the right fact, but a full clause cannot sit between commas without a connector",
+    "good": "a German immigrant",
+    "goodNote": "= a phrase that renames Levi Strauss"
+   },
+   "others": {
+    "1": "was a German immigrant = a verb with no subject",
+    "2": "he was a German immigrant = a full clause between commas; it needs a connector",
+    "3": "who a German immigrant = 'who' needs a verb ('who was')"
+   }
+  }
+ },
+ {
+  "id": "P31-S14",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "The Jacquard loom was a machine _______ complex patterns from a series of punched cards.",
+  "options": [
+   "that it wove",
+   "it wove",
+   "wove",
+   "that wove"
+  ],
+  "answer": 3,
+  "explanation": "A relative clause describing \"a machine\" needs a relative pronoun as its subject, so \"that wove\" is correct. \"it wove\" and \"wove\" create a second clause without a connector, and \"that it wove\" adds an extra subject.",
+  "full": "The Jacquard loom was a machine that wove complex patterns from a series of punched cards.",
+  "ex": {
+   "hint": "noun + relative clause → that + verb",
+   "parse": [
+    [
+     "The Jacquard loom",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "a machine",
+     "O"
+    ],
+    [
+     "that wove",
+     "T"
+    ],
+    [
+     "complex patterns",
+     "O"
+    ],
+    [
+     "from a series of punched cards.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "a machine: the noun being described"
+    ],
+    [
+     "T",
+     "that wove: relative clause with 'that' as its subject"
+    ]
+   ],
+   "check": "Check whether the clause after the noun has a connector",
+   "rule": "A relative clause starts with who, which or that, and that word can be its subject (a tool that cuts metal). Do not add another subject after it.",
+   "why": "'that' connects the clause and is its subject",
+   "trap": {
+    "bad": "that it wove",
+    "badNote": "has 'that', but 'it' repeats the subject the relative pronoun already gives",
+    "good": "that wove",
+    "goodNote": "= the machine, which wove patterns"
+   },
+   "others": {
+    "0": "that it wove = 'that' already is the subject; 'it' is extra",
+    "1": "it wove = a second clause with no connector",
+    "2": "wove = a second main verb with no connector"
+   }
+  }
+ },
+ {
+  "id": "P31-S15",
+  "part": "Part A: Structure",
+  "topic": "Missing Main Verb",
+  "qtype": "S02",
+  "question": "Linen, one of the oldest textiles in the world, _______ from the fibers of the flax plant.",
+  "options": [
+   "which is made",
+   "making",
+   "is made",
+   "being made"
+  ],
+  "answer": 2,
+  "explanation": "The subject \"Linen\" needs a main verb, and linen is made by people, so the passive \"is made\" is correct. \"making\" and \"being made\" are not main verbs, and \"which is made\" turns the rest into a relative clause.",
+  "full": "Linen, one of the oldest textiles in the world, is made from the fibers of the flax plant.",
+  "ex": {
+   "hint": "subject + appositive + ___ → main verb (is made)",
+   "parse": [
+    [
+     "Linen,",
+     "S"
+    ],
+    [
+     "one of the oldest textiles in the world,",
+     "X"
+    ],
+    [
+     "is made",
+     "T"
+    ],
+    [
+     "from the fibers of the flax plant.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Linen: subject"
+    ],
+    [
+     "T",
+     "is made: the missing main verb"
+    ]
+   ],
+   "check": "Cross out the phrase between commas and look for the verb",
+   "rule": "Every sentence needs a main verb with a tense (is made, was found). An -ing form or a relative clause cannot be the main verb.",
+   "why": "'Linen' has no main verb, so 'is made'",
+   "trap": {
+    "bad": "which is made",
+    "badNote": "has a verb, but 'which' makes it a relative clause, so the sentence still lacks a main verb",
+    "good": "is made",
+    "goodNote": "= the main verb of 'Linen'"
+   },
+   "others": {
+    "0": "which is made = a relative clause leaves the sentence without a main verb",
+    "1": "making = an -ing form cannot be the main verb",
+    "3": "being made = an -ing passive form cannot be the main verb"
+   }
+  }
+ },
+ {
+  "id": "P31-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun-Antecedent Agreement",
+  "qtype": "W03",
+  "sentenceParts": [
+   {
+    "text": "When a spider ",
+    "underline": false
+   },
+   {
+    "text": "builds",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a web, ",
+    "underline": false
+   },
+   {
+    "text": "it",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " uses several kinds of silk, but most clothing silk comes from moths, which spin ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " cocoons ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a few days.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "builds",
+   "it",
+   "its",
+   "in"
+  ],
+  "answer": 2,
+  "correction": "its → their",
+  "explanation": "The pronoun refers to \"moths,\" which is plural, so \"its\" should be \"their.\" \"it\" is correct because it refers to the singular \"a spider.\"",
+  "full": "When a spider builds a web, it uses several kinds of silk, but most clothing silk comes from moths, which spin their cocoons in a few days.",
+  "ex": {
+   "hint": "pronoun refers to plural 'moths' → their",
+   "parse": [
+    [
+     "When",
+     ""
+    ],
+    [
+     "a spider",
+     "S"
+    ],
+    [
+     "builds",
+     "V"
+    ],
+    [
+     "a web,",
+     "O"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "uses",
+     "V"
+    ],
+    [
+     "several kinds of silk,",
+     "O"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "most clothing silk",
+     "S"
+    ],
+    [
+     "comes",
+     "V"
+    ],
+    [
+     "from moths,",
+     "X"
+    ],
+    [
+     "which spin their cocoons in a few days.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "moths: plural antecedent"
+    ],
+    [
+     "T",
+     "their: plural possessive for 'moths'"
+    ]
+   ],
+   "check": "Find the noun the pronoun points back to",
+   "rule": "A pronoun agrees in number with its antecedent: singular nouns take it/its, plural nouns take they/their.",
+   "why": "'its' refers to plural 'moths', so 'their'",
+   "trap": {
+    "bad": "its",
+    "badNote": "matches 'it' earlier in the sentence, but that 'it' was the spider, not the moths",
+    "good": "their",
+    "goodNote": "plural possessive for 'moths'"
+   },
+   "others": {
+    "0": "builds: singular verb for 'a spider'",
+    "1": "it: singular pronoun for 'a spider'",
+    "3": "in: preposition before a length of time"
+   }
+  }
+ },
+ {
+  "id": "P31-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "A single silkworm cocoon ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " contain a thread ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "one thousands",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " meters ",
+    "underline": false
+   },
+   {
+    "text": "long",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "can",
+   "nearly",
+   "one thousands",
+   "long"
+  ],
+  "answer": 2,
+  "correction": "one thousands → one thousand",
+  "explanation": "After a specific number like \"one,\" \"thousand\" stays singular, so \"one thousands\" should be \"one thousand.\" \"nearly\" is correct, meaning \"almost.\"",
+  "full": "A single silkworm cocoon can contain a thread nearly one thousand meters long.",
+  "ex": {
+   "hint": "number + thousand (no -s)",
+   "parse": [
+    [
+     "A single silkworm cocoon",
+     "S"
+    ],
+    [
+     "can contain",
+     "V"
+    ],
+    [
+     "a thread",
+     "O"
+    ],
+    [
+     "nearly one thousand meters long.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A single silkworm cocoon: subject"
+    ],
+    [
+     "T",
+     "one thousand: number word stays singular after a number"
+    ]
+   ],
+   "check": "Check for a number before hundred, thousand or million",
+   "rule": "After a number, hundred/thousand/million stay singular (two thousand people). Use the plural only with 'of' and no number (thousands of people).",
+   "why": "'one' is a number, so 'thousand' takes no -s",
+   "trap": {
+    "bad": "one thousands",
+    "badNote": "looks like a big amount, but after a number the word stays singular",
+    "good": "one thousand",
+    "goodNote": "exact number + 'thousand'"
+   },
+   "others": {
+    "0": "can: modal of possibility",
+    "1": "nearly: adverb meaning 'almost'",
+    "3": "long: adjective after a measurement"
+   }
+  }
+ },
+ {
+  "id": "P31-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "Cotton ",
+    "underline": false
+   },
+   {
+    "text": "absorbs",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " moisture well, so it has a cooling ",
+    "underline": false
+   },
+   {
+    "text": "affect",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on the body ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hot ",
+    "underline": false
+   },
+   {
+    "text": "weather",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "absorbs",
+   "affect",
+   "in",
+   "weather"
+  ],
+  "answer": 1,
+  "correction": "affect → effect",
+  "explanation": "\"Effect\" is the noun meaning \"result,\" while \"affect\" is usually a verb, so after \"a cooling\" the noun \"effect\" is needed. \"absorbs\" is correct as the singular verb for \"Cotton.\"",
+  "full": "Cotton absorbs moisture well, so it has a cooling effect on the body in hot weather.",
+  "ex": {
+   "hint": "a + adjective + ___ → noun 'effect'",
+   "parse": [
+    [
+     "Cotton",
+     "S"
+    ],
+    [
+     "absorbs",
+     "V"
+    ],
+    [
+     "moisture well,",
+     "O"
+    ],
+    [
+     "so",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "has",
+     "V"
+    ],
+    [
+     "a cooling effect",
+     "T"
+    ],
+    [
+     "on the body in hot weather.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "has: needs a noun object"
+    ],
+    [
+     "T",
+     "effect: the noun meaning 'result'"
+    ]
+   ],
+   "check": "Check whether a noun or a verb is needed",
+   "rule": "affect is usually a verb (Heat affects the body). effect is usually a noun (Heat has an effect on the body).",
+   "why": "after 'a cooling', a noun is needed: 'effect'",
+   "trap": {
+    "bad": "affect",
+    "badNote": "sounds the same, but 'affect' is a verb",
+    "good": "effect",
+    "goodNote": "the noun 'effect'"
+   },
+   "others": {
+    "0": "absorbs: singular verb for 'Cotton'",
+    "2": "in: preposition in 'in hot weather'",
+    "3": "weather: uncountable noun after 'hot'"
+   }
+  }
+ },
+ {
+  "id": "P31-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Synthetic fabrics became popular ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the 1950s ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " they were cheap and ",
+    "underline": false
+   },
+   {
+    "text": "easy",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to wash, ",
+    "underline": false
+   },
+   {
+    "text": "despite",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " they did not breathe as well as cotton.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "because",
+   "easy",
+   "despite"
+  ],
+  "answer": 3,
+  "correction": "despite → although",
+  "explanation": "\"Despite\" is a preposition and cannot be followed by a full clause (\"they did not breathe\"), so it should be the conjunction \"although.\" \"because\" is correct before the clause \"they were cheap.\"",
+  "full": "Synthetic fabrics became popular in the 1950s because they were cheap and easy to wash, although they did not breathe as well as cotton.",
+  "ex": {
+   "hint": "clause follows → conjunction 'although', not 'despite'",
+   "parse": [
+    [
+     "Synthetic fabrics",
+     "S"
+    ],
+    [
+     "became",
+     "V"
+    ],
+    [
+     "popular",
+     "O"
+    ],
+    [
+     "in the 1950s",
+     ""
+    ],
+    [
+     "because they were cheap and easy to wash,",
+     "X"
+    ],
+    [
+     "although",
+     "T"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "did not breathe",
+     "V"
+    ],
+    [
+     "as well as cotton.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "although: conjunction before a clause"
+    ],
+    [
+     "S",
+     "they: subject, so a clause follows"
+    ]
+   ],
+   "check": "See whether a noun phrase or a subject + verb follows",
+   "rule": "although / even though + clause (although it rained). despite / in spite of + noun phrase (despite the rain).",
+   "why": "a subject and verb follow, so 'although'",
+   "trap": {
+    "bad": "despite",
+    "badNote": "has the right contrast meaning, but it cannot be followed by a clause",
+    "good": "although",
+    "goodNote": "conjunction before a clause"
+   },
+   "others": {
+    "0": "in: preposition before a decade",
+    "1": "because: conjunction before the clause 'they were cheap'",
+    "2": "easy: adjective before 'to wash'"
+   }
+  }
+ },
+ {
+  "id": "P31-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Bamboo fabric is ",
+    "underline": false
+   },
+   {
+    "text": "not only",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " soft ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " absorbent ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "as well",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " naturally resistant to bacteria.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "not only",
+   "and",
+   "but",
+   "as well"
+  ],
+  "answer": 3,
+  "correction": "as well → also",
+  "explanation": "The paired conjunction is \"not only ... but also,\" so \"but as well\" should be \"but also.\" \"and\" is correct in joining \"soft\" and \"absorbent.\"",
+  "full": "Bamboo fabric is not only soft and absorbent but also naturally resistant to bacteria.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "Bamboo fabric",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "not only soft and absorbent",
+     ""
+    ],
+    [
+     "but also",
+     "T"
+    ],
+    [
+     "naturally resistant to bacteria.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "but also: partner of 'not only'"
+    ]
+   ],
+   "check": "When you see 'not only', look for 'but also'",
+   "rule": "Paired conjunctions come in fixed pairs: not only ... but also, both ... and, either ... or, neither ... nor.",
+   "why": "'not only' needs the partner 'but also'",
+   "trap": {
+    "bad": "as well",
+    "badNote": "means the same in everyday English, but the fixed pair is 'but also'",
+    "good": "also",
+    "goodNote": "the correct partner of 'not only'"
+   },
+   "others": {
+    "0": "not only: first half of the pair",
+    "1": "and: joins 'soft' and 'absorbent'",
+    "2": "but: part of 'but also'"
+   }
+  }
+ },
+ {
+  "id": "P31-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "In the museum's textile collection ",
+    "underline": false
+   },
+   {
+    "text": "there",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " rare silk robes from China, and ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of the robes ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " its own embroidered pattern.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "there",
+   "are",
+   "each",
+   "have"
+  ],
+  "answer": 3,
+  "correction": "have → has",
+  "explanation": "\"Each of the robes\" is singular, so the verb must be \"has,\" which also matches \"its.\" \"are\" is correct because \"rare silk robes\" is plural.",
+  "full": "In the museum's textile collection there are rare silk robes from China, and each of the robes has its own embroidered pattern.",
+  "ex": {
+   "hint": "each of + plural noun → singular verb",
+   "parse": [
+    [
+     "In the museum's textile collection",
+     "X"
+    ],
+    [
+     "there are",
+     "V"
+    ],
+    [
+     "rare silk robes from China,",
+     "S"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "each of the robes",
+     "S"
+    ],
+    [
+     "has",
+     "T"
+    ],
+    [
+     "its own embroidered pattern.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "each of the robes: singular subject ('each')"
+    ],
+    [
+     "T",
+     "has: singular verb"
+    ]
+   ],
+   "check": "With each, every, one of, look at the first word",
+   "rule": "each / every / one of + plural noun takes a singular verb (Each of the students has a book).",
+   "why": "'each' is singular, so 'has'",
+   "trap": {
+    "bad": "have",
+    "badNote": "agrees with 'robes', but the subject is 'each'",
+    "good": "has",
+    "goodNote": "singular verb for 'each'"
+   },
+   "others": {
+    "0": "there: begins 'there are'",
+    "1": "are: plural verb for 'rare silk robes'",
+    "2": "each: singular subject meaning 'every one'"
+   }
+  }
+ },
+ {
+  "id": "P31-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "invention",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of the sewing machine in the 1840s ",
+    "underline": false
+   },
+   {
+    "text": "greatly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " increased the ",
+    "underline": false
+   },
+   {
+    "text": "produce",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of ",
+    "underline": false
+   },
+   {
+    "text": "ready-made",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " clothing.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "invention",
+   "greatly",
+   "produce",
+   "ready-made"
+  ],
+  "answer": 2,
+  "correction": "produce → production",
+  "explanation": "After \"the\" and before \"of,\" a noun is needed, and the noun meaning \"making\" is \"production,\" so \"produce\" should be \"production.\" \"greatly\" is correct as an adverb describing \"increased.\"",
+  "full": "The invention of the sewing machine in the 1840s greatly increased the production of ready-made clothing.",
+  "ex": {
+   "hint": "the + ___ + of → noun 'production'",
+   "parse": [
+    [
+     "The invention",
+     "S"
+    ],
+    [
+     "of the sewing machine in the 1840s",
+     "X"
+    ],
+    [
+     "greatly increased",
+     "V"
+    ],
+    [
+     "the production",
+     "T"
+    ],
+    [
+     "of ready-made clothing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "greatly increased: needs a noun object"
+    ],
+    [
+     "T",
+     "the production: noun after 'the'"
+    ]
+   ],
+   "check": "After 'the' and before 'of', expect a noun",
+   "rule": "Use the right word form: produce (verb), production (noun, the act of making), productive (adjective). As a noun, 'produce' means farm products like fruit.",
+   "why": "'increased the ___ of clothing' needs the noun 'production'",
+   "trap": {
+    "bad": "produce",
+    "badNote": "'produce' can be a noun, but it means fruit and vegetables",
+    "good": "production",
+    "goodNote": "the noun for 'making'"
+   },
+   "others": {
+    "0": "invention: noun, subject of the sentence",
+    "1": "greatly: adverb describing 'increased'",
+    "3": "ready-made: compound adjective describing 'clothing'"
+   }
+  }
+ },
+ {
+  "id": "P31-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "A ",
+    "underline": false
+   },
+   {
+    "text": "three-years",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " apprenticeship ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " once required before a tailor ",
+    "underline": false
+   },
+   {
+    "text": "could",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " open a shop of ",
+    "underline": false
+   },
+   {
+    "text": "his or her",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " own.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "three-years",
+   "was",
+   "could",
+   "his or her"
+  ],
+  "answer": 0,
+  "correction": "three-years → three-year",
+  "explanation": "A number + noun used as an adjective before another noun stays singular, so \"three-years\" should be \"three-year.\" \"could\" is correct in the past after \"was required.\"",
+  "full": "A three-year apprenticeship was once required before a tailor could open a shop of his or her own.",
+  "ex": {
+   "hint": "number + noun as adjective → singular (three-year)",
+   "parse": [
+    [
+     "A three-year apprenticeship",
+     "T"
+    ],
+    [
+     "was once required",
+     "V"
+    ],
+    [
+     "before",
+     ""
+    ],
+    [
+     "a tailor",
+     "S"
+    ],
+    [
+     "could open",
+     "V"
+    ],
+    [
+     "a shop of his or her own.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "three-year: compound adjective, singular"
+    ],
+    [
+     "V",
+     "was once required: past passive"
+    ]
+   ],
+   "check": "Is the number + noun used before another noun?",
+   "rule": "A compound adjective with a number takes no -s (a ten-minute break, a five-year plan), even though the meaning is plural.",
+   "why": "'three-year' describes 'apprenticeship', so no -s",
+   "trap": {
+    "bad": "three-years",
+    "badNote": "the meaning is plural, but before a noun the compound stays singular",
+    "good": "three-year",
+    "goodNote": "compound adjective without -s"
+   },
+   "others": {
+    "1": "was: past passive helper",
+    "2": "could: past of 'can'",
+    "3": "his or her: possessive for 'a tailor'"
+   }
+  }
+ },
+ {
+  "id": "P31-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "Modern ",
+    "underline": false
+   },
+   {
+    "text": "athletic",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " clothing is much lighter ",
+    "underline": false
+   },
+   {
+    "text": "then",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the wool uniforms ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " athletes wore ",
+    "underline": false
+   },
+   {
+    "text": "a century ago",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "athletic",
+   "then",
+   "that",
+   "a century ago"
+  ],
+  "answer": 1,
+  "correction": "then → than",
+  "explanation": "A comparison with \"lighter\" uses \"than,\" not \"then,\" which refers to time, so \"then\" should be \"than.\" \"that\" is correct as the relative pronoun for \"uniforms.\"",
+  "full": "Modern athletic clothing is much lighter than the wool uniforms that athletes wore a century ago.",
+  "ex": {
+   "hint": "comparative (lighter) → than",
+   "parse": [
+    [
+     "Modern athletic clothing",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "much lighter than",
+     "T"
+    ],
+    [
+     "the wool uniforms",
+     "O"
+    ],
+    [
+     "that athletes wore a century ago.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "lighter than: comparative + than"
+    ]
+   ],
+   "check": "After a comparative (-er), look for 'than'",
+   "rule": "than is used in comparisons (taller than). then is about time or sequence (We ate, then we left).",
+   "why": "'lighter' needs 'than'",
+   "trap": {
+    "bad": "then",
+    "badNote": "sounds almost the same, but 'then' is about time",
+    "good": "than",
+    "goodNote": "'than' after a comparative"
+   },
+   "others": {
+    "0": "athletic: adjective describing clothing",
+    "2": "that: relative pronoun for 'uniforms'",
+    "3": "a century ago: time phrase with the past 'wore'"
+   }
+  }
+ },
+ {
+  "id": "P31-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "Many fashion schools ",
+    "underline": false
+   },
+   {
+    "text": "require",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that every student ",
+    "underline": false
+   },
+   {
+    "text": "completes",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " an internship ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "graduating",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "require",
+   "completes",
+   "before",
+   "graduating"
+  ],
+  "answer": 1,
+  "correction": "completes → complete",
+  "explanation": "After \"require that,\" English uses the base form of the verb (the subjunctive), so \"completes\" should be \"complete.\" \"graduating\" is correct as a gerund after \"before.\"",
+  "full": "Many fashion schools require that every student complete an internship before graduating.",
+  "ex": {
+   "hint": "require that + subject + base verb",
+   "parse": [
+    [
+     "Many fashion schools",
+     "S"
+    ],
+    [
+     "require",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every student",
+     "S"
+    ],
+    [
+     "complete",
+     "T"
+    ],
+    [
+     "an internship",
+     "O"
+    ],
+    [
+     "before graduating.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "require: verb that triggers the subjunctive"
+    ],
+    [
+     "T",
+     "complete: base form after 'require that'"
+    ]
+   ],
+   "check": "After require, insist, demand or suggest + that, use the base form",
+   "rule": "Subjunctive: verbs like require, insist, demand, recommend + that + subject + base verb (They require that he arrive early), even with a singular subject.",
+   "why": "after 'require that', the verb stays in the base form",
+   "trap": {
+    "bad": "completes",
+    "badNote": "agrees with 'every student', but after 'require that' the verb takes no -s",
+    "good": "complete",
+    "goodNote": "base form in a subjunctive clause"
+   },
+   "others": {
+    "0": "require: plural present verb for 'schools'",
+    "2": "before: preposition followed by a gerund",
+    "3": "graduating: gerund after 'before'"
+   }
+  }
+ },
+ {
+  "id": "P31-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "The price of cotton ",
+    "underline": false
+   },
+   {
+    "text": "rose",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " sharply in 2011, and many clothing companies ",
+    "underline": false
+   },
+   {
+    "text": "were forced",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to ",
+    "underline": false
+   },
+   {
+    "text": "rise",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " their ",
+    "underline": false
+   },
+   {
+    "text": "prices",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "rose",
+   "were forced",
+   "rise",
+   "prices"
+  ],
+  "answer": 2,
+  "correction": "rise → raise",
+  "explanation": "\"Raise\" takes an object (\"their prices\"), while \"rise\" does not, so \"rise\" should be \"raise.\" \"rose\" is correct because \"the price\" rose by itself.",
+  "full": "The price of cotton rose sharply in 2011, and many clothing companies were forced to raise their prices.",
+  "ex": {
+   "hint": "verb + object (their prices) → raise",
+   "parse": [
+    [
+     "The price of cotton",
+     "S"
+    ],
+    [
+     "rose",
+     "V"
+    ],
+    [
+     "sharply in 2011,",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "many clothing companies",
+     "S"
+    ],
+    [
+     "were forced",
+     "V"
+    ],
+    [
+     "to raise",
+     "T"
+    ],
+    [
+     "their prices.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "raise: takes an object"
+    ],
+    [
+     "O",
+     "their prices: the object of 'raise'"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "raise (raised, raised) takes an object: raise prices. rise (rose, risen) has no object: prices rise.",
+   "why": "'their prices' is an object, so 'raise'",
+   "trap": {
+    "bad": "rise",
+    "badNote": "looks like 'rose' earlier, but 'rise' cannot take an object",
+    "good": "raise",
+    "goodNote": "'raise' with an object"
+   },
+   "others": {
+    "0": "rose: past of 'rise' with no object",
+    "1": "were forced: past passive",
+    "3": "prices: plural object"
+   }
+  }
+ },
+ {
+  "id": "P31-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If the mill ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " installed modern safety equipment, the fire ",
+    "underline": false
+   },
+   {
+    "text": "would",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " not ",
+    "underline": false
+   },
+   {
+    "text": "spread",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " so quickly through the ",
+    "underline": false
+   },
+   {
+    "text": "building",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "would",
+   "spread",
+   "building"
+  ],
+  "answer": 2,
+  "correction": "spread → have spread",
+  "explanation": "An unreal past condition (\"If ... had installed\") takes \"would have\" + past participle in the result, so \"would not spread\" should be \"would not have spread.\" \"had\" is correct in the if-clause.",
+  "full": "If the mill had installed modern safety equipment, the fire would not have spread so quickly through the building.",
+  "ex": {
+   "hint": "if + had + V3 → would (not) have + V3",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "the mill",
+     "S"
+    ],
+    [
+     "had installed",
+     "V"
+    ],
+    [
+     "modern safety equipment,",
+     "O"
+    ],
+    [
+     "the fire",
+     "S"
+    ],
+    [
+     "would not have spread",
+     "T"
+    ],
+    [
+     "so quickly through the building.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had installed: unreal past condition"
+    ],
+    [
+     "T",
+     "would not have spread: unreal past result"
+    ]
+   ],
+   "check": "Match the result clause to a past-perfect if-clause",
+   "rule": "Unreal past: If + had + V3, would/could/might have + V3 (If he had studied, he would have passed).",
+   "why": "the condition is about the past, so 'would not have spread'",
+   "trap": {
+    "bad": "spread",
+    "badNote": "fits a present unreal result, but the condition is in the past",
+    "good": "have spread",
+    "goodNote": "would have + V3 for an unreal past result"
+   },
+   "others": {
+    "0": "had: helper of the past perfect in the if-clause",
+    "1": "would: modal in the result clause",
+    "3": "building: singular noun after 'the'"
+   }
+  }
+ },
+ {
+  "id": "P31-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "The craft of lace making ",
+    "underline": false
+   },
+   {
+    "text": "has been teached",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " from mother to daughter for generations in this village, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " few young people ",
+    "underline": false
+   },
+   {
+    "text": "outside",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " it know ",
+    "underline": false
+   },
+   {
+    "text": "how",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to do it.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has been teached",
+   "and",
+   "outside",
+   "how"
+  ],
+  "answer": 0,
+  "correction": "has been teached → has been taught",
+  "explanation": "The past participle of \"teach\" is \"taught,\" so \"has been teached\" should be \"has been taught.\" \"how\" is correct before \"to do it.\"",
+  "full": "The craft of lace making has been taught from mother to daughter for generations in this village, and few young people outside it know how to do it.",
+  "ex": {
+   "hint": "teach → taught → taught",
+   "parse": [
+    [
+     "The craft of lace making",
+     "S"
+    ],
+    [
+     "has been taught",
+     "T"
+    ],
+    [
+     "from mother to daughter for generations in this village,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "few young people",
+     "S"
+    ],
+    [
+     "outside it",
+     "X"
+    ],
+    [
+     "know",
+     "V"
+    ],
+    [
+     "how to do it.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The craft of lace making: receives the action"
+    ],
+    [
+     "T",
+     "has been taught: present perfect passive with the right participle"
+    ]
+   ],
+   "check": "Check irregular past participles",
+   "rule": "teach–taught–taught, catch–caught–caught, bring–brought–brought. 'Teached' is not a word.",
+   "why": "the participle of 'teach' is 'taught'",
+   "trap": {
+    "bad": "has been teached",
+    "badNote": "follows the regular -ed pattern, but 'teach' is irregular",
+    "good": "has been taught",
+    "goodNote": "the irregular participle 'taught'"
+   },
+   "others": {
+    "1": "and: joins the two clauses",
+    "2": "outside: preposition meaning 'not in'",
+    "3": "how: question word before 'to do it'"
+   }
+  }
+ },
+ {
+  "id": "P31-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "Rayon, a fiber ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "makes",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " from wood pulp, was first produced ",
+    "underline": false
+   },
+   {
+    "text": "commercially",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in the ",
+    "underline": false
+   },
+   {
+    "text": "early",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " 1900s.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "makes",
+   "commercially",
+   "early"
+  ],
+  "answer": 1,
+  "correction": "makes → is made",
+  "explanation": "The fiber does not make anything; people make it from wood pulp, so the passive \"is made\" is needed instead of \"makes.\" \"commercially\" is correct as an adverb describing \"produced.\"",
+  "full": "Rayon, a fiber that is made from wood pulp, was first produced commercially in the early 1900s.",
+  "ex": {
+   "hint": "fiber receives the action → is + V3",
+   "parse": [
+    [
+     "Rayon,",
+     "S"
+    ],
+    [
+     "a fiber that is made from wood pulp,",
+     "T"
+    ],
+    [
+     "was first produced",
+     "V"
+    ],
+    [
+     "commercially in the early 1900s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Rayon: the fiber, which receives the action"
+    ],
+    [
+     "T",
+     "is made: present passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action",
+   "rule": "Use the passive (be + V3) when the subject receives the action (Paper is made from wood).",
+   "why": "people make rayon, so 'is made'",
+   "trap": {
+    "bad": "makes",
+    "badNote": "looks like a simple present verb, but it makes the fiber the maker",
+    "good": "is made",
+    "goodNote": "present passive"
+   },
+   "others": {
+    "0": "that: relative pronoun for 'a fiber'",
+    "2": "commercially: adverb describing 'produced'",
+    "3": "early: adjective before '1900s'"
+   }
+  }
+ },
+ {
+  "id": "P31-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Form after Modal or Auxiliary",
+  "qtype": "W11",
+  "sentenceParts": [
+   {
+    "text": "Designers ",
+    "underline": false
+   },
+   {
+    "text": "must considered",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " how a fabric will ",
+    "underline": false
+   },
+   {
+    "text": "behave",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " when it is ",
+    "underline": false
+   },
+   {
+    "text": "washed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " many ",
+    "underline": false
+   },
+   {
+    "text": "times",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must considered",
+   "behave",
+   "washed",
+   "times"
+  ],
+  "answer": 0,
+  "correction": "must considered → must consider",
+  "explanation": "A modal such as \"must\" is followed by the base form of the verb, so \"must considered\" should be \"must consider.\" \"washed\" is correct in the passive \"is washed.\"",
+  "full": "Designers must consider how a fabric will behave when it is washed many times.",
+  "ex": {
+   "hint": "modal + base verb",
+   "parse": [
+    [
+     "Designers",
+     "S"
+    ],
+    [
+     "must consider",
+     "T"
+    ],
+    [
+     "how a fabric will behave",
+     "O"
+    ],
+    [
+     "when it is washed many times.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Designers: subject"
+    ],
+    [
+     "T",
+     "must consider: modal + base verb"
+    ]
+   ],
+   "check": "After a modal, check for the base form",
+   "rule": "Modals (must, can, should, will, may) are followed by the base verb: must go, can swim, should eat.",
+   "why": "'must' needs the base form 'consider'",
+   "trap": {
+    "bad": "must considered",
+    "badNote": "the -ed seems right for a careful action, but a modal takes the base form",
+    "good": "must consider",
+    "goodNote": "modal + base verb"
+   },
+   "others": {
+    "1": "behave: base verb after 'will'",
+    "2": "washed: past participle in 'is washed'",
+    "3": "times: plural noun after 'many'"
+   }
+  }
+ },
+ {
+  "id": "P31-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "Fast-fashion brands release new styles ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " few weeks, and ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a result, ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " garments are worn for ",
+    "underline": false
+   },
+   {
+    "text": "more than",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a year.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "every",
+   "as",
+   "less",
+   "more than"
+  ],
+  "answer": 2,
+  "correction": "less → fewer",
+  "explanation": "\"Garments\" is a countable plural noun, so it takes \"fewer,\" not \"less.\" \"every\" is correct in \"every few weeks.\"",
+  "full": "Fast-fashion brands release new styles every few weeks, and as a result, fewer garments are worn for more than a year.",
+  "ex": {
+   "hint": "countable plural (garments) → fewer",
+   "parse": [
+    [
+     "Fast-fashion brands",
+     "S"
+    ],
+    [
+     "release",
+     "V"
+    ],
+    [
+     "new styles every few weeks,",
+     "O"
+    ],
+    [
+     "and as a result,",
+     ""
+    ],
+    [
+     "fewer garments",
+     "T"
+    ],
+    [
+     "are worn",
+     "V"
+    ],
+    [
+     "for more than a year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "fewer garments: countable plural"
+    ],
+    [
+     "V",
+     "are worn: plural passive verb"
+    ]
+   ],
+   "check": "Is the noun countable or uncountable?",
+   "rule": "fewer + countable plural (fewer shirts); less + uncountable (less water).",
+   "why": "'garments' can be counted, so 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "is common in speech, but with countable nouns the rule is 'fewer'",
+    "good": "fewer",
+    "goodNote": "'fewer' with countable nouns"
+   },
+   "others": {
+    "0": "every: used in 'every few weeks'",
+    "1": "as: part of 'as a result'",
+    "3": "more than: comparison before 'a year'"
+   }
+  }
+ },
+ {
+  "id": "P31-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "The judges ",
+    "underline": false
+   },
+   {
+    "text": "gave",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the award to ",
+    "underline": false
+   },
+   {
+    "text": "she",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " and her partner ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " collection of recycled evening wear.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "gave",
+   "she",
+   "for",
+   "their"
+  ],
+  "answer": 1,
+  "correction": "she → her",
+  "explanation": "After the preposition \"to,\" the object pronoun \"her\" is needed, so \"she\" should be \"her.\" \"their\" is correct as the possessive for the two designers.",
+  "full": "The judges gave the award to her and her partner for their collection of recycled evening wear.",
+  "ex": {
+   "hint": "preposition (to) + object pronoun → her",
+   "parse": [
+    [
+     "The judges",
+     "S"
+    ],
+    [
+     "gave",
+     "V"
+    ],
+    [
+     "the award",
+     "O"
+    ],
+    [
+     "to her and her partner",
+     "T"
+    ],
+    [
+     "for their collection of recycled evening wear.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "gave: main verb"
+    ],
+    [
+     "T",
+     "to her: object pronoun after a preposition"
+    ]
+   ],
+   "check": "Cover 'and her partner' and read the pronoun alone",
+   "rule": "Use subject pronouns (I, he, she) as subjects and object pronouns (me, him, her) after verbs and prepositions (to her, for him).",
+   "why": "'to she' is wrong; after 'to' it must be 'her'",
+   "trap": {
+    "bad": "she",
+    "badNote": "sounds polite next to 'her partner', but after 'to' the object form is needed",
+    "good": "her",
+    "goodNote": "object pronoun after a preposition"
+   },
+   "others": {
+    "0": "gave: simple past main verb",
+    "2": "for: preposition giving the reason",
+    "3": "their: plural possessive for the two designers"
+   }
+  }
+ },
+ {
+  "id": "P31-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "Fishermen in the North Atlantic wore sweaters ",
+    "underline": false
+   },
+   {
+    "text": "treated",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " with natural oils ",
+    "underline": false
+   },
+   {
+    "text": "for keep",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " out the cold ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "icy",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " spray.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "treated",
+   "for keep",
+   "and",
+   "icy"
+  ],
+  "answer": 1,
+  "correction": "for keep → to keep",
+  "explanation": "Purpose is expressed with \"to\" + base verb, so \"for keep\" should be \"to keep.\" \"treated\" is correct as a past participle describing the sweaters.",
+  "full": "Fishermen in the North Atlantic wore sweaters treated with natural oils to keep out the cold and the icy spray.",
+  "ex": {
+   "hint": "purpose → to + base verb",
+   "parse": [
+    [
+     "Fishermen",
+     "S"
+    ],
+    [
+     "in the North Atlantic",
+     "X"
+    ],
+    [
+     "wore",
+     "V"
+    ],
+    [
+     "sweaters",
+     "O"
+    ],
+    [
+     "treated with natural oils",
+     "X"
+    ],
+    [
+     "to keep",
+     "T"
+    ],
+    [
+     "out the cold and the icy spray.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wore: main verb"
+    ],
+    [
+     "T",
+     "to keep: infinitive of purpose"
+    ]
+   ],
+   "check": "When the phrase gives a purpose, check for 'to' + verb",
+   "rule": "Infinitive of purpose: to + base verb (She saved money to buy a car). 'for' is followed by a noun or -ing (for warmth, for keeping warm), never a base verb.",
+   "why": "purpose needs 'to keep'",
+   "trap": {
+    "bad": "for keep",
+    "badNote": "'for' can show purpose, but not before a base verb",
+    "good": "to keep",
+    "goodNote": "infinitive of purpose"
+   },
+   "others": {
+    "0": "treated: past participle describing the sweaters",
+    "2": "and: joins 'the cold' and 'the icy spray'",
+    "3": "icy: adjective describing the spray"
+   }
+  }
+ },
+ {
+  "id": "P31-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The colorful patterns on a traditional Guatemalan blouse ",
+    "underline": false
+   },
+   {
+    "text": "tells",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " which village ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " weaver comes from, ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " each community uses ",
+    "underline": false
+   },
+   {
+    "text": "distinct",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " designs.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "tells",
+   "its",
+   "since",
+   "distinct"
+  ],
+  "answer": 0,
+  "correction": "tells → tell",
+  "explanation": "The subject is \"The colorful patterns,\" which is plural, so the verb should be \"tell,\" not \"tells.\" The phrase \"on a traditional Guatemalan blouse\" does not change the subject.",
+  "full": "The colorful patterns on a traditional Guatemalan blouse tell which village its weaver comes from, since each community uses distinct designs.",
+  "ex": {
+   "hint": "plural subject (patterns) + phrase → plural verb",
+   "parse": [
+    [
+     "The colorful patterns",
+     "S"
+    ],
+    [
+     "on a traditional Guatemalan blouse",
+     "X"
+    ],
+    [
+     "tell",
+     "T"
+    ],
+    [
+     "which village its weaver comes from,",
+     "O"
+    ],
+    [
+     "since each community uses distinct designs.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The colorful patterns: plural subject"
+    ],
+    [
+     "T",
+     "tell: plural verb"
+    ]
+   ],
+   "check": "Cross out the phrase after the subject, then check the verb",
+   "rule": "The verb agrees with the main subject, not with a noun in a phrase after it (The keys on the table are mine).",
+   "why": "'patterns' is plural, so 'tell'",
+   "trap": {
+    "bad": "tells",
+    "badNote": "agrees with 'blouse', but the subject is 'patterns'",
+    "good": "tell",
+    "goodNote": "plural verb for 'patterns'"
+   },
+   "others": {
+    "1": "its: singular possessive for the blouse",
+    "2": "since: conjunction meaning 'because'",
+    "3": "distinct: adjective meaning 'different from others'"
+   }
+  }
+ },
+ {
+  "id": "P31-W20",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "Visitors to the exhibition are often ",
+    "underline": false
+   },
+   {
+    "text": "amazing",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " by the ",
+    "underline": false
+   },
+   {
+    "text": "tiny",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " stitches that the embroiderers ",
+    "underline": false
+   },
+   {
+    "text": "used",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to create ",
+    "underline": false
+   },
+   {
+    "text": "such",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " detailed scenes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "amazing",
+   "tiny",
+   "used",
+   "such"
+  ],
+  "answer": 0,
+  "correction": "amazing → amazed",
+  "explanation": "The visitors feel amazement, so the -ed adjective \"amazed\" is needed; \"amazing\" describes the thing that causes the feeling. \"such\" is correct before an adjective + plural noun.",
+  "full": "Visitors to the exhibition are often amazed by the tiny stitches that the embroiderers used to create such detailed scenes.",
+  "ex": {
+   "hint": "people feel the emotion → -ed (amazed)",
+   "parse": [
+    [
+     "Visitors",
+     "S"
+    ],
+    [
+     "to the exhibition",
+     "X"
+    ],
+    [
+     "are often amazed",
+     "T"
+    ],
+    [
+     "by the tiny stitches",
+     "X"
+    ],
+    [
+     "that the embroiderers used to create such detailed scenes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Visitors: the people who feel the emotion"
+    ],
+    [
+     "T",
+     "amazed: -ed adjective for the feeling"
+    ]
+   ],
+   "check": "Ask who feels the emotion and what causes it",
+   "rule": "-ed adjectives describe how people feel (amazed, bored). -ing adjectives describe what causes the feeling (amazing, boring).",
+   "why": "the visitors feel amazement, so 'amazed'",
+   "trap": {
+    "bad": "amazing",
+    "badNote": "is a real word, but it describes the stitches, not the visitors",
+    "good": "amazed",
+    "goodNote": "-ed for the person's feeling"
+   },
+   "others": {
+    "1": "tiny: adjective meaning 'very small'",
+    "2": "used: simple past for what the embroiderers did",
+    "3": "such: used before adjective + plural noun"
+   }
+  }
+ },
+ {
+  "id": "P31-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "ancient",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Egyptians ",
+    "underline": false
+   },
+   {
+    "text": "wove",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " linen so fine that ",
+    "underline": false
+   },
+   {
+    "text": "it",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " was almost ",
+    "underline": false
+   },
+   {
+    "text": "transparent and see-through",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ancient",
+   "wove",
+   "it",
+   "transparent and see-through"
+  ],
+  "answer": 3,
+  "correction": "transparent and see-through → transparent",
+  "explanation": "\"Transparent\" and \"see-through\" mean the same thing, so using both is redundant; the sentence needs only \"transparent.\" \"wove\" is correct as the past of \"weave.\"",
+  "full": "The ancient Egyptians wove linen so fine that it was almost transparent.",
+  "ex": {
+   "hint": "two words with the same meaning → keep one",
+   "parse": [
+    [
+     "The ancient Egyptians",
+     "S"
+    ],
+    [
+     "wove",
+     "V"
+    ],
+    [
+     "linen",
+     "O"
+    ],
+    [
+     "so fine",
+     ""
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "almost transparent.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wove: past of 'weave'"
+    ],
+    [
+     "T",
+     "transparent: one word is enough"
+    ]
+   ],
+   "check": "Look for two words that repeat the same idea",
+   "rule": "Avoid redundancy: do not repeat the same meaning (return back, new innovation, transparent and see-through).",
+   "why": "'transparent' already means 'see-through'",
+   "trap": {
+    "bad": "transparent and see-through",
+    "badNote": "sounds emphatic, but the two words mean the same",
+    "good": "transparent",
+    "goodNote": "one word for one meaning"
+   },
+   "others": {
+    "0": "ancient: adjective describing the Egyptians",
+    "1": "wove: past of 'weave'",
+    "2": "it: pronoun for 'linen'"
+   }
+  }
+ },
+ {
+  "id": "P31-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "waterproof",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " fabric ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "many",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hikers prefer ",
+    "underline": false
+   },
+   {
+    "text": "it was",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " invented in 1969.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "waterproof",
+   "that",
+   "many",
+   "it was"
+  ],
+  "answer": 3,
+  "correction": "it was → was",
+  "explanation": "The subject \"The waterproof fabric\" already has a verb, \"was invented,\" so the extra pronoun \"it\" must be removed: \"it was\" should be \"was.\" \"that\" is correct as the relative pronoun for \"fabric.\"",
+  "full": "The waterproof fabric that many hikers prefer was invented in 1969.",
+  "ex": {
+   "hint": "subject already named → no extra 'it'",
+   "parse": [
+    [
+     "The waterproof fabric",
+     "S"
+    ],
+    [
+     "that many hikers prefer",
+     "X"
+    ],
+    [
+     "was invented",
+     "T"
+    ],
+    [
+     "in 1969.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The waterproof fabric: the subject"
+    ],
+    [
+     "T",
+     "was invented: the main verb, with no extra pronoun"
+    ]
+   ],
+   "check": "Cross out the relative clause and read subject + verb",
+   "rule": "Do not repeat the subject with a pronoun (The man who called me he was angry → The man who called me was angry).",
+   "why": "'fabric' is the subject, so 'it' is extra",
+   "trap": {
+    "bad": "it was",
+    "badNote": "seems to restart the sentence, but the subject was already given",
+    "good": "was",
+    "goodNote": "subject + verb with no extra pronoun"
+   },
+   "others": {
+    "0": "waterproof: adjective describing the fabric",
+    "1": "that: relative pronoun for 'fabric'",
+    "2": "many: quantifier before 'hikers'"
+   }
+  }
+ },
+ {
+  "id": "P31-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "The original design was ",
+    "underline": false
+   },
+   {
+    "text": "her's",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", but ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " company ",
+    "underline": false
+   },
+   {
+    "text": "later",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " claimed it as ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " own.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "her's",
+   "the",
+   "later",
+   "its"
+  ],
+  "answer": 0,
+  "correction": "her's → hers",
+  "explanation": "The possessive pronoun \"hers\" never takes an apostrophe, so \"her's\" should be \"hers.\" \"its\" is correct as the possessive for \"the company.\"",
+  "full": "The original design was hers, but the company later claimed it as its own.",
+  "ex": {
+   "hint": "possessive pronoun → no apostrophe (hers)",
+   "parse": [
+    [
+     "The original design",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "hers,",
+     "T"
+    ],
+    [
+     "but",
+     ""
+    ],
+    [
+     "the company",
+     "S"
+    ],
+    [
+     "later claimed",
+     "V"
+    ],
+    [
+     "it as its own.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: linking verb"
+    ],
+    [
+     "T",
+     "hers: possessive pronoun without an apostrophe"
+    ]
+   ],
+   "check": "Check possessive pronouns for apostrophes",
+   "rule": "Possessive pronouns have no apostrophe: hers, its, ours, yours, theirs. (it's = it is)",
+   "why": "'hers' has no apostrophe",
+   "trap": {
+    "bad": "her's",
+    "badNote": "looks like a normal possessive, but pronouns never use an apostrophe",
+    "good": "hers",
+    "goodNote": "'hers' without an apostrophe"
+   },
+   "others": {
+    "1": "the: article before 'company'",
+    "2": "later: adverb meaning 'afterward'",
+    "3": "its: possessive for 'the company'"
+   }
+  }
+ },
+ {
+  "id": "P31-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "Some ",
+    "underline": false
+   },
+   {
+    "text": "fabrics",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " shrink when washed in hot water, ",
+    "underline": false
+   },
+   {
+    "text": "while",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "another",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " keep their shape ",
+    "underline": false
+   },
+   {
+    "text": "even",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " after many washes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "fabrics",
+   "while",
+   "another",
+   "even"
+  ],
+  "answer": 2,
+  "correction": "another → others",
+  "explanation": "\"Another\" means \"one more\" and is singular, but the verb \"keep\" and \"their\" show a plural meaning, so \"another\" should be \"others.\" \"while\" is correct for a contrast.",
+  "full": "Some fabrics shrink when washed in hot water, while others keep their shape even after many washes.",
+  "ex": {
+   "hint": "plural contrast with 'some' → others",
+   "parse": [
+    [
+     "Some fabrics",
+     "S"
+    ],
+    [
+     "shrink",
+     "V"
+    ],
+    [
+     "when washed in hot water,",
+     "X"
+    ],
+    [
+     "while",
+     ""
+    ],
+    [
+     "others",
+     "T"
+    ],
+    [
+     "keep",
+     "V"
+    ],
+    [
+     "their shape even after many washes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Some fabrics: plural"
+    ],
+    [
+     "T",
+     "others: plural pronoun, contrasting with 'some'"
+    ]
+   ],
+   "check": "Check whether the word means one or many",
+   "rule": "another = one more (another shirt). other + plural noun (other fabrics). others = other ones (Some ..., others ...).",
+   "why": "'keep' and 'their' are plural, so 'others'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means 'a different one', but it is singular",
+    "good": "others",
+    "goodNote": "'others' for a plural group"
+   },
+   "others": {
+    "0": "fabrics: plural noun after 'Some'",
+    "1": "while: conjunction showing contrast",
+    "3": "even: adverb meaning 'surprisingly also'"
+   }
+  }
+ },
+ {
+  "id": "P31-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "Many shoppers now ",
+    "underline": false
+   },
+   {
+    "text": "try",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to ",
+    "underline": false
+   },
+   {
+    "text": "avoid",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cheap clothing, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " some refuse ",
+    "underline": false
+   },
+   {
+    "text": "buying",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " garments from brands with poor labor records.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "try",
+   "avoid",
+   "and",
+   "buying"
+  ],
+  "answer": 3,
+  "correction": "buying → to buy",
+  "explanation": "\"Refuse\" is followed by an infinitive, so \"refuse buying\" should be \"refuse to buy.\" \"avoid\" is correct as the base verb after \"try to.\"",
+  "full": "Many shoppers now try to avoid cheap clothing, and some refuse to buy garments from brands with poor labor records.",
+  "ex": {
+   "hint": "refuse + to + base verb",
+   "parse": [
+    [
+     "Many shoppers",
+     "S"
+    ],
+    [
+     "now try",
+     "V"
+    ],
+    [
+     "to avoid cheap clothing,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "some",
+     "S"
+    ],
+    [
+     "refuse",
+     "V"
+    ],
+    [
+     "to buy",
+     "T"
+    ],
+    [
+     "garments from brands with poor labor records.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "refuse: verb followed by an infinitive"
+    ],
+    [
+     "T",
+     "to buy: infinitive after 'refuse'"
+    ]
+   ],
+   "check": "Check which form the verb before the blank takes",
+   "rule": "Some verbs take an infinitive (refuse, decide, hope, plan to do). Others take a gerund (avoid, enjoy, finish doing).",
+   "why": "'refuse' takes 'to buy'",
+   "trap": {
+    "bad": "buying",
+    "badNote": "'avoid' earlier takes -ing, but 'refuse' takes an infinitive",
+    "good": "to buy",
+    "goodNote": "infinitive after 'refuse'"
+   },
+   "others": {
+    "0": "try: plural present verb for 'shoppers'",
+    "1": "avoid: base verb after 'to'",
+    "2": "and: joins the two clauses"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -157297,6 +161127,52 @@ const testPackages = [
    "P30-W23",
    "P30-W24",
    "P30-W25"
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Test 31 — Textiles, Fashion & Clothing",
+  "questionIds": [
+   "P31-S01",
+   "P31-S02",
+   "P31-S03",
+   "P31-S04",
+   "P31-S05",
+   "P31-S06",
+   "P31-S07",
+   "P31-S08",
+   "P31-S09",
+   "P31-S10",
+   "P31-S11",
+   "P31-S12",
+   "P31-S13",
+   "P31-S14",
+   "P31-S15",
+   "P31-W01",
+   "P31-W02",
+   "P31-W03",
+   "P31-W04",
+   "P31-W05",
+   "P31-W06",
+   "P31-W07",
+   "P31-W08",
+   "P31-W09",
+   "P31-W10",
+   "P31-W11",
+   "P31-W12",
+   "P31-W13",
+   "P31-W14",
+   "P31-W15",
+   "P31-W16",
+   "P31-W17",
+   "P31-W18",
+   "P31-W19",
+   "P31-W20",
+   "P31-W21",
+   "P31-W22",
+   "P31-W23",
+   "P31-W24",
+   "P31-W25"
   ]
  }
 ];
