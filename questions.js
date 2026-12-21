@@ -138337,6 +138337,3572 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P33-S01",
+  "part": "Part A: Structure",
+  "topic": "Parallel Structure",
+  "qtype": "S23",
+  "question": "Coffee beans must be picked, dried and _______ before they can be brewed.",
+  "options": [
+   "roasting",
+   "roasted",
+   "they are roasted",
+   "to roast"
+  ],
+  "answer": 1,
+  "explanation": "The items after \"must be\" are past participles (\"picked, dried\"), so the third item must be \"roasted.\" \"roasting,\" \"to roast\" and \"they are roasted\" break the parallel list.",
+  "full": "Coffee beans must be picked, dried and roasted before they can be brewed.",
+  "ex": {
+   "hint": "must be + picked, dried and ___ → past participle",
+   "parse": [
+    [
+     "Coffee beans",
+     "S"
+    ],
+    [
+     "must be picked, dried and roasted",
+     "T"
+    ],
+    [
+     "before they can be brewed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Coffee beans: receive all three actions"
+    ],
+    [
+     "T",
+     "picked, dried and roasted: three past participles"
+    ]
+   ],
+   "check": "Check that every item in the list has the same form",
+   "rule": "Parallel structure: words joined by and/or share one form (washed, cut and cooked; to read, to write and to speak).",
+   "why": "'picked' and 'dried' are past participles, so 'roasted'",
+   "trap": {
+    "bad": "roasting",
+    "badNote": "is a verb form, but it does not match 'picked' and 'dried'",
+    "good": "roasted",
+    "goodNote": "= past participle, parallel with the list"
+   },
+   "others": {
+    "0": "roasting = -ing form breaks the list of past participles",
+    "2": "they are roasted = a full clause where one past participle is needed",
+    "3": "to roast = infinitive breaks the list of past participles"
+   }
+  }
+ },
+ {
+  "id": "P33-S02",
+  "part": "Part A: Structure",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "S20",
+  "question": "Tea experts recommend that green tea _______ with water that is well below boiling.",
+  "options": [
+   "will be brewed",
+   "be brewed",
+   "is brewed",
+   "brews"
+  ],
+  "answer": 1,
+  "explanation": "After \"recommend that,\" English uses the base form of the verb, and the tea receives the action, so the passive base form \"be brewed\" is correct. \"is brewed,\" \"brews\" and \"will be brewed\" do not follow the pattern.",
+  "full": "Tea experts recommend that green tea be brewed with water that is well below boiling.",
+  "ex": {
+   "hint": "recommend that + subject + base form (be + V3 for passive)",
+   "parse": [
+    [
+     "Tea experts",
+     "S"
+    ],
+    [
+     "recommend",
+     "V"
+    ],
+    [
+     "that green tea",
+     "S"
+    ],
+    [
+     "be brewed",
+     "T"
+    ],
+    [
+     "with water that is well below boiling.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "recommend: triggers the base form"
+    ],
+    [
+     "T",
+     "be brewed: passive base form"
+    ]
+   ],
+   "check": "After recommend, suggest or insist + that, look for the base form",
+   "rule": "Subjunctive: recommend/suggest/insist/require that + subject + base verb; passive: be + V3 (They insist that the room be cleaned daily).",
+   "why": "after 'recommend that', the passive base form is 'be brewed'",
+   "trap": {
+    "bad": "is brewed",
+    "badNote": "is passive, but 'recommend that' needs the base form 'be'",
+    "good": "be brewed",
+    "goodNote": "= passive base form in a subjunctive clause"
+   },
+   "others": {
+    "0": "will be brewed = future; this pattern takes the base form",
+    "2": "is brewed = present passive; after 'recommend that' use the base form",
+    "3": "brews = active -s form; the tea is brewed by someone, and the base form is needed"
+   }
+  }
+ },
+ {
+  "id": "P33-S03",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "Many people in Britain enjoy _______ tea with milk in the afternoon.",
+  "options": [
+   "drinking",
+   "to drink",
+   "drank",
+   "drink"
+  ],
+  "answer": 0,
+  "explanation": "\"Enjoy\" is followed by the gerund (-ing form), so \"enjoy drinking\" is correct. \"to drink,\" \"drink\" and \"drank\" are forms that \"enjoy\" does not take.",
+  "full": "Many people in Britain enjoy drinking tea with milk in the afternoon.",
+  "ex": {
+   "hint": "enjoy + -ing",
+   "parse": [
+    [
+     "Many people in Britain",
+     "S"
+    ],
+    [
+     "enjoy",
+     "V"
+    ],
+    [
+     "drinking",
+     "T"
+    ],
+    [
+     "tea with milk",
+     "O"
+    ],
+    [
+     "in the afternoon.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "enjoy: verb followed by a gerund"
+    ],
+    [
+     "T",
+     "drinking: gerund after 'enjoy'"
+    ]
+   ],
+   "check": "Check which form the verb before the blank takes",
+   "rule": "Verbs + -ing: enjoy, avoid, finish, mind, suggest, keep. Verbs + to: want, hope, decide, plan, agree.",
+   "why": "'enjoy' takes the gerund 'drinking'",
+   "trap": {
+    "bad": "to drink",
+    "badNote": "works after many verbs, but 'enjoy' takes -ing",
+    "good": "drinking",
+    "goodNote": "= gerund after 'enjoy'"
+   },
+   "others": {
+    "1": "to drink = 'enjoy' is followed by a gerund, not an infinitive",
+    "2": "drank = a past form cannot follow 'enjoy'",
+    "3": "drink = a base verb cannot follow 'enjoy'"
+   }
+  }
+ },
+ {
+  "id": "P33-S04",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Place Expression or so/neither",
+  "qtype": "S13",
+  "question": "Ethiopia grows a great deal of coffee, and so _______ Brazil, the largest producer in the world.",
+  "options": [
+   "did",
+   "does",
+   "do",
+   "is"
+  ],
+  "answer": 1,
+  "explanation": "After \"and so,\" the auxiliary that matches the first verb comes before the subject; \"grows\" is simple present and \"Brazil\" is singular, so \"so does Brazil\" is correct. \"is\" is the wrong auxiliary, \"do\" is plural and \"did\" is past.",
+  "full": "Ethiopia grows a great deal of coffee, and so does Brazil, the largest producer in the world.",
+  "ex": {
+   "hint": "and so + auxiliary that matches the first verb + subject",
+   "parse": [
+    [
+     "Ethiopia",
+     "S"
+    ],
+    [
+     "grows",
+     "V"
+    ],
+    [
+     "a great deal of coffee,",
+     "O"
+    ],
+    [
+     "and so does",
+     "T"
+    ],
+    [
+     "Brazil,",
+     "S"
+    ],
+    [
+     "the largest producer in the world.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "grows: simple present, so the helper is 'does'"
+    ],
+    [
+     "T",
+     "so does: inverted auxiliary before 'Brazil'"
+    ]
+   ],
+   "check": "Look at the verb in the first clause to choose the auxiliary",
+   "rule": "so/neither + auxiliary + subject: She likes tea, and so do I. He can't swim, and neither can she. The auxiliary matches the tense and the subject.",
+   "why": "'grows' is present and 'Brazil' is singular, so 'does'",
+   "trap": {
+    "bad": "is",
+    "badNote": "fits after 'so' with 'be' verbs, but the first verb is 'grows'",
+    "good": "does",
+    "goodNote": "= so + does + singular subject"
+   },
+   "others": {
+    "0": "did = past; 'grows' is present",
+    "2": "do = plural; 'Brazil' is singular",
+    "3": "is = the first clause uses 'grows', so the helper is 'does', not 'is'"
+   }
+  }
+ },
+ {
+  "id": "P33-S05",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "Saffron, _______ comes from the dried threads of a crocus flower, is one of the most expensive spices in the world.",
+  "options": [
+   "which",
+   "who",
+   "what",
+   "it"
+  ],
+  "answer": 0,
+  "explanation": "A clause between commas that describes a thing begins with \"which,\" so \"Saffron, which comes from ...\" is correct. \"who\" is for people, \"it\" adds a separate clause, and \"what\" cannot describe a noun.",
+  "full": "Saffron, which comes from the dried threads of a crocus flower, is one of the most expensive spices in the world.",
+  "ex": {
+   "hint": "thing + comma clause → which",
+   "parse": [
+    [
+     "Saffron,",
+     "S"
+    ],
+    [
+     "which comes from the dried threads of a crocus flower,",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one of the most expensive spices in the world.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Saffron: a thing, and the main subject"
+    ],
+    [
+     "T",
+     "which: relative pronoun for a thing"
+    ]
+   ],
+   "check": "Ask whether the noun is a person or a thing",
+   "rule": "Relative pronouns: who for people, which for things, whose for possession. Only which (not that) follows a comma.",
+   "why": "saffron is a thing in a comma clause, so 'which'",
+   "trap": {
+    "bad": "who",
+    "badNote": "can begin a relative clause, but it is only for people",
+    "good": "which",
+    "goodNote": "= relative pronoun for a thing"
+   },
+   "others": {
+    "1": "who = used for people; saffron is a thing",
+    "2": "what = cannot begin a clause that describes a noun",
+    "3": "it = makes a second clause with no connector"
+   }
+  }
+ },
+ {
+  "id": "P33-S06",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "S22",
+  "question": "Cinnamon was valued in ancient Egypt not only as a flavoring _______ as an ingredient in perfumes.",
+  "options": [
+   "and also",
+   "but as well",
+   "or",
+   "but also"
+  ],
+  "answer": 3,
+  "explanation": "\"Not only\" is paired with \"but also,\" so \"not only as a flavoring but also as an ingredient\" is correct. \"and also,\" \"or\" and \"but as well\" are not the partner of \"not only.\"",
+  "full": "Cinnamon was valued in ancient Egypt not only as a flavoring but also as an ingredient in perfumes.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "Cinnamon",
+     "S"
+    ],
+    [
+     "was valued",
+     "V"
+    ],
+    [
+     "in ancient Egypt",
+     "X"
+    ],
+    [
+     "not only as a flavoring",
+     "O"
+    ],
+    [
+     "but also as an ingredient in perfumes.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was valued: main verb"
+    ],
+    [
+     "T",
+     "but also: partner of 'not only'"
+    ]
+   ],
+   "check": "When you see the first half of a pair, look for its partner",
+   "rule": "Paired conjunctions: not only ... but also, either ... or, neither ... nor, both ... and. The parts after each word are parallel (as a flavoring / as an ingredient).",
+   "why": "'not only' needs 'but also'",
+   "trap": {
+    "bad": "and also",
+    "badNote": "has a similar meaning, but 'not only' pairs only with 'but also'",
+    "good": "but also",
+    "goodNote": "= the partner of 'not only'"
+   },
+   "others": {
+    "0": "and also = 'not only' pairs with 'but also', not 'and also'",
+    "1": "but as well = the fixed pair is 'but also'",
+    "2": "or = 'not only' does not pair with 'or'"
+   }
+  }
+ },
+ {
+  "id": "P33-S07",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ its bitter taste, black coffee is the most popular way to drink coffee in many countries.",
+  "options": [
+   "Despite",
+   "Although",
+   "However",
+   "Because of"
+  ],
+  "answer": 0,
+  "explanation": "A noun phrase follows the blank (\"its bitter taste\"), and the meaning is contrast, so the preposition \"Despite\" is correct. \"Although\" needs a clause, \"Because of\" shows cause, and \"However\" cannot be used this way.",
+  "full": "Despite its bitter taste, black coffee is the most popular way to drink coffee in many countries.",
+  "ex": {
+   "hint": "noun phrase + contrast → Despite",
+   "parse": [
+    [
+     "Despite its bitter taste,",
+     "T"
+    ],
+    [
+     "black coffee",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the most popular way to drink coffee",
+     "O"
+    ],
+    [
+     "in many countries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Despite its bitter taste: preposition + noun phrase"
+    ],
+    [
+     "S",
+     "black coffee: subject of the main clause"
+    ]
+   ],
+   "check": "See whether a noun phrase or a full clause follows the blank",
+   "rule": "despite/in spite of + noun phrase; although/even though + subject + verb (despite the rain / although it rained).",
+   "why": "'its bitter taste' is a noun phrase showing contrast, so 'Despite'",
+   "trap": {
+    "bad": "Although",
+    "badNote": "has the right contrast meaning, but it needs a clause, not a noun phrase",
+    "good": "Despite",
+    "goodNote": "= preposition of contrast"
+   },
+   "others": {
+    "1": "Although = a conjunction; it needs a subject and verb, not a noun phrase",
+    "2": "However = a transition word; it cannot join a noun phrase to the clause",
+    "3": "Because of = shows cause; the bitter taste is not the reason for its popularity"
+   }
+  }
+ },
+ {
+  "id": "P33-S08",
+  "part": "Part A: Structure",
+  "topic": "Missing Main Verb",
+  "qtype": "S02",
+  "question": "Black pepper, once so valuable that it was used as money, _______ the most widely traded spice in the world.",
+  "options": [
+   "that still",
+   "which is still",
+   "still being",
+   "is still"
+  ],
+  "answer": 3,
+  "explanation": "The subject \"Black pepper\" needs a main verb after the phrase between the commas, so \"is still\" is correct. \"still being\" is not a finite verb, and \"which is still\" and \"that still\" leave the sentence without a main verb.",
+  "full": "Black pepper, once so valuable that it was used as money, is still the most widely traded spice in the world.",
+  "ex": {
+   "hint": "subject + phrase between commas → main verb needed",
+   "parse": [
+    [
+     "Black pepper,",
+     "S"
+    ],
+    [
+     "once so valuable that it was used as money,",
+     "X"
+    ],
+    [
+     "is still",
+     "T"
+    ],
+    [
+     "the most widely traded spice in the world.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Black pepper: subject with no main verb yet"
+    ],
+    [
+     "T",
+     "is still: the main verb"
+    ]
+   ],
+   "check": "Cross out the phrase between commas, then look for the verb",
+   "rule": "Every sentence needs a main verb. A phrase set off by commas, a relative clause or an -ing form alone cannot be the main verb.",
+   "why": "'Black pepper' needs a main verb, so 'is still'",
+   "trap": {
+    "bad": "which is still",
+    "badNote": "contains 'is', but 'which' turns it into a relative clause",
+    "good": "is still",
+    "goodNote": "= main verb for 'Black pepper'"
+   },
+   "others": {
+    "0": "that still = no verb at all",
+    "1": "which is still = a relative clause; the sentence still has no main verb",
+    "2": "still being = an -ing form cannot be the main verb"
+   }
+  }
+ },
+ {
+  "id": "P33-S09",
+  "part": "Part A: Structure",
+  "topic": "Inverted Conditional (Had / Were / Should)",
+  "qtype": "S12",
+  "question": "_______ the tea leaves left in hot water too long, the drink would become bitter.",
+  "options": [
+   "Did",
+   "If",
+   "Were",
+   "Having"
+  ],
+  "answer": 2,
+  "explanation": "The result \"would become\" shows an unreal condition, and \"Were + subject + past participle\" is the inverted form of \"If the tea leaves were left,\" so \"Were\" is correct. \"If\" would need \"were,\" \"Having\" does not form a condition, and \"Did\" is not used for inversion here.",
+  "full": "Were the tea leaves left in hot water too long, the drink would become bitter.",
+  "ex": {
+   "hint": "would + inversion → Were + subject + V3 (= If ... were left)",
+   "parse": [
+    [
+     "Were the tea leaves left",
+     "T"
+    ],
+    [
+     "in hot water too long,",
+     "X"
+    ],
+    [
+     "the drink",
+     "S"
+    ],
+    [
+     "would become",
+     "V"
+    ],
+    [
+     "bitter.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Were the tea leaves left: inverted 'if' clause"
+    ],
+    [
+     "V",
+     "would become: unreal result"
+    ]
+   ],
+   "check": "If a sentence starts with Were, Had or Should, test it as an if-clause",
+   "rule": "Inverted conditionals drop 'if': If it were = Were it; If they had = Had they; If you should = Should you (Were the price lower, more people would buy it).",
+   "why": "'Were the tea leaves left' = 'If the tea leaves were left'",
+   "trap": {
+    "bad": "If",
+    "badNote": "begins a condition, but with 'left' alone the leaves would be doing the leaving",
+    "good": "Were",
+    "goodNote": "= If the tea leaves were left"
+   },
+   "others": {
+    "0": "Did = 'did' does not start an inverted conditional",
+    "1": "If = 'If the tea leaves left' makes the leaves do the leaving; it would need 'were left'",
+    "3": "Having = makes a phrase, not a condition with 'would'"
+   }
+  }
+ },
+ {
+  "id": "P33-S10",
+  "part": "Part A: Structure",
+  "topic": "Cleft Sentence (It is / was ... that)",
+  "qtype": "S21",
+  "question": "It is the caffeine in coffee _______ helps many people stay awake.",
+  "options": [
+   "what",
+   "it",
+   "what it",
+   "that"
+  ],
+  "answer": 3,
+  "explanation": "A cleft sentence \"It is X that ...\" highlights one part, here \"the caffeine,\" and \"that\" is the subject of \"helps,\" so \"that\" is correct. \"it\" and \"what it\" add an extra subject, and \"what\" does not fit the pattern.",
+  "full": "It is the caffeine in coffee that helps many people stay awake.",
+  "ex": {
+   "hint": "It is + focus + that + verb",
+   "parse": [
+    [
+     "It is",
+     "X"
+    ],
+    [
+     "the caffeine in coffee",
+     "O"
+    ],
+    [
+     "that",
+     "T"
+    ],
+    [
+     "helps",
+     "V"
+    ],
+    [
+     "many people stay awake.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "that: joins the focus to the rest of the sentence"
+    ],
+    [
+     "V",
+     "helps: its subject is 'that'"
+    ]
+   ],
+   "check": "If a sentence starts with It is/It was + a noun, look for 'that' or 'who'",
+   "rule": "Cleft sentence: It is/was + focus + that/who + the rest (It was the noise that woke me).",
+   "why": "the cleft pattern needs 'that' as the subject of 'helps'",
+   "trap": {
+    "bad": "what",
+    "badNote": "can begin a noun clause, but a cleft sentence uses 'that'",
+    "good": "that",
+    "goodNote": "= the connector in 'It is ... that'"
+   },
+   "others": {
+    "0": "what = does not join the two parts of a cleft sentence",
+    "1": "it = adds a second subject; the cleft pattern needs 'that'",
+    "2": "what it = wrong word and an extra subject"
+   }
+  }
+ },
+ {
+  "id": "P33-S11",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "Some coffee shops let customers _______ their own beans before the coffee is brewed.",
+  "options": [
+   "ground",
+   "grinding",
+   "to grind",
+   "grind"
+  ],
+  "answer": 3,
+  "explanation": "The causative \"let + person + base verb\" means \"allow someone to do something,\" so \"let customers grind\" is correct. \"to grind,\" \"ground\" and \"grinding\" are forms that do not follow \"let.\"",
+  "full": "Some coffee shops let customers grind their own beans before the coffee is brewed.",
+  "ex": {
+   "hint": "let + person + base verb",
+   "parse": [
+    [
+     "Some coffee shops",
+     "S"
+    ],
+    [
+     "let",
+     "V"
+    ],
+    [
+     "customers grind",
+     "T"
+    ],
+    [
+     "their own beans",
+     "O"
+    ],
+    [
+     "before the coffee is brewed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "let: causative verb"
+    ],
+    [
+     "T",
+     "customers grind: person + base verb"
+    ]
+   ],
+   "check": "After let, make or have + a person, use the base verb",
+   "rule": "let/make/have + person + base verb (They let us leave early). allow/get + person + to + verb (They allowed us to leave).",
+   "why": "'let' + 'customers' needs the base form 'grind'",
+   "trap": {
+    "bad": "to grind",
+    "badNote": "matches 'allow customers to grind', but 'let' takes no 'to'",
+    "good": "grind",
+    "goodNote": "= base verb after 'let' + person"
+   },
+   "others": {
+    "0": "ground = 'let' + person is not followed by a past form",
+    "1": "grinding = 'let' + person is not followed by -ing",
+    "2": "to grind = 'let' + person takes the base verb without 'to'"
+   }
+  }
+ },
+ {
+  "id": "P33-S12",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "_______ the seventeenth century, coffeehouses had become popular meeting places in London.",
+  "options": [
+   "At",
+   "By",
+   "During of",
+   "Since"
+  ],
+  "answer": 1,
+  "explanation": "\"By + a past time\" goes with the past perfect \"had become,\" meaning \"no later than that time,\" so \"By\" is correct. \"Since\" needs a tense that reaches up to now, \"During of\" adds \"of,\" and \"At\" is the wrong preposition for a century.",
+  "full": "By the seventeenth century, coffeehouses had become popular meeting places in London.",
+  "ex": {
+   "hint": "past perfect + deadline → By + time",
+   "parse": [
+    [
+     "By the seventeenth century,",
+     "T"
+    ],
+    [
+     "coffeehouses",
+     "S"
+    ],
+    [
+     "had become",
+     "V"
+    ],
+    [
+     "popular meeting places in London.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "By the seventeenth century: a past deadline"
+    ],
+    [
+     "V",
+     "had become: past perfect, finished by then"
+    ]
+   ],
+   "check": "Look at the verb tense to choose the time preposition",
+   "rule": "by + time = no later than (By 1700, it had spread). since + starting point with the present perfect. in/during + a period (in the 1600s, during the war).",
+   "why": "'had become' is past perfect, so 'By'",
+   "trap": {
+    "bad": "Since",
+    "badNote": "is a time preposition, but it goes with the present perfect, not 'had become'",
+    "good": "By",
+    "goodNote": "= no later than that century"
+   },
+   "others": {
+    "0": "At = a century takes 'in' or 'by', not 'at'",
+    "2": "During of = 'during' takes no 'of'",
+    "3": "Since = goes with the present perfect up to now, not 'had become'"
+   }
+  }
+ },
+ {
+  "id": "P33-S13",
+  "part": "Part A: Structure",
+  "topic": "Passive Voice",
+  "qtype": "S18",
+  "question": "Most of the world's vanilla _______ by hand on the island of Madagascar.",
+  "options": [
+   "pollinates",
+   "pollinated",
+   "is pollinated",
+   "is pollinating"
+  ],
+  "answer": 2,
+  "explanation": "Farmers pollinate the vanilla flowers, so the vanilla receives the action and the passive \"is pollinated\" is correct; \"by hand\" also points to the passive. \"pollinates\" and \"is pollinating\" are active, and \"pollinated\" alone is not a full verb.",
+  "full": "Most of the world's vanilla is pollinated by hand on the island of Madagascar.",
+  "ex": {
+   "hint": "subject receives the action (by hand) → is + V3",
+   "parse": [
+    [
+     "Most of the world's vanilla",
+     "S"
+    ],
+    [
+     "is pollinated",
+     "T"
+    ],
+    [
+     "by hand",
+     "X"
+    ],
+    [
+     "on the island of Madagascar.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Most of the world's vanilla: receives the action"
+    ],
+    [
+     "T",
+     "is pollinated: present passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Passive voice = be + V3 (The letters are delivered by hand). The doer, if named, follows 'by'.",
+   "why": "people pollinate the vanilla, so 'is pollinated'",
+   "trap": {
+    "bad": "pollinated",
+    "badNote": "is the right past participle, but without 'is' there is no main verb",
+    "good": "is pollinated",
+    "goodNote": "= present passive"
+   },
+   "others": {
+    "0": "pollinates = active; the vanilla does not pollinate anything",
+    "1": "pollinated = a past participle alone leaves the sentence without a main verb",
+    "3": "is pollinating = active progressive; the vanilla receives the action"
+   }
+  }
+ },
+ {
+  "id": "P33-S14",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "_______ several years for a new tea bush to produce leaves that can be harvested.",
+  "options": [
+   "Taking",
+   "It is taken",
+   "It takes",
+   "There takes"
+  ],
+  "answer": 2,
+  "explanation": "The pattern \"It takes + time + for someone + to do something\" uses \"It\" as an empty subject, so \"It takes\" is correct. \"Taking\" has no main verb, \"There takes\" uses the wrong subject, and \"It is taken\" is passive.",
+  "full": "It takes several years for a new tea bush to produce leaves that can be harvested.",
+  "ex": {
+   "hint": "time needed → It takes + time + for + noun + to + verb",
+   "parse": [
+    [
+     "It takes",
+     "T"
+    ],
+    [
+     "several years",
+     "O"
+    ],
+    [
+     "for a new tea bush to produce leaves",
+     "X"
+    ],
+    [
+     "that can be harvested.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It takes: empty 'it' + verb"
+    ],
+    [
+     "O",
+     "several years: the time needed"
+    ]
+   ],
+   "check": "Look for 'for ... to' after a length of time",
+   "rule": "Anticipatory it: It takes + time + (for someone) + to + verb (It takes ten minutes to walk there). It is + adjective + to + verb (It is easy to learn).",
+   "why": "the pattern for time needed is 'It takes'",
+   "trap": {
+    "bad": "Taking",
+    "badNote": "sounds like a time expression, but it gives the sentence no verb",
+    "good": "It takes",
+    "goodNote": "= empty 'it' + takes"
+   },
+   "others": {
+    "0": "Taking = an -ing form gives the sentence no main verb",
+    "1": "It is taken = passive changes the meaning; the pattern is 'It takes + time'",
+    "3": "There takes = 'there' is used with 'be', not 'takes'"
+   }
+  }
+ },
+ {
+  "id": "P33-S15",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject + Verb",
+  "qtype": "S03",
+  "question": "In the fifteenth century, _______ in Yemen, where Sufi monks drank it to stay awake during night prayers.",
+  "options": [
+   "coffee first brewing",
+   "the first brewing of coffee",
+   "coffee was first brewed",
+   "was first brewed coffee"
+  ],
+  "answer": 2,
+  "explanation": "After the opening phrase, the sentence needs both a subject and a main verb, so \"coffee was first brewed\" is correct. \"coffee first brewing\" and \"the first brewing of coffee\" have no main verb, and \"was first brewed coffee\" puts the verb before the subject.",
+  "full": "In the fifteenth century, coffee was first brewed in Yemen, where Sufi monks drank it to stay awake during night prayers.",
+  "ex": {
+   "hint": "opening phrase + blank + where-clause → subject + verb needed",
+   "parse": [
+    [
+     "In the fifteenth century,",
+     "X"
+    ],
+    [
+     "coffee was first brewed",
+     "T"
+    ],
+    [
+     "in Yemen,",
+     "X"
+    ],
+    [
+     "where Sufi monks drank it to stay awake during night prayers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "coffee was first brewed: subject + main verb"
+    ],
+    [
+     "S",
+     "coffee: the subject the sentence was missing"
+    ]
+   ],
+   "check": "Cross out the phrases and clauses; see if a subject and verb are left",
+   "rule": "Every sentence needs a subject and a main verb. Phrases (In the fifteenth century) and dependent clauses (where ...) do not count.",
+   "why": "the sentence lacks a subject and a verb, so 'coffee was first brewed'",
+   "trap": {
+    "bad": "the first brewing of coffee",
+    "badNote": "names the right idea, but it has no verb",
+    "good": "coffee was first brewed",
+    "goodNote": "= subject + main verb"
+   },
+   "others": {
+    "0": "coffee first brewing = an -ing form; there is no main verb",
+    "1": "the first brewing of coffee = a noun phrase with no verb",
+    "3": "was first brewed coffee = the subject must come before the verb"
+   }
+  }
+ },
+ {
+  "id": "P33-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "Herbal teas ",
+    "underline": false
+   },
+   {
+    "text": "generally",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "contain",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " calories than ",
+    "underline": false
+   },
+   {
+    "text": "sweetened",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " soft drinks.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "generally",
+   "contain",
+   "less",
+   "sweetened"
+  ],
+  "answer": 2,
+  "correction": "less → fewer",
+  "explanation": "\"Calories\" is a plural countable noun, so it takes \"fewer,\" not \"less.\" \"sweetened\" is correct as an adjective before \"soft drinks.\"",
+  "full": "Herbal teas generally contain fewer calories than sweetened soft drinks.",
+  "ex": {
+   "hint": "plural countable noun → fewer",
+   "parse": [
+    [
+     "Herbal teas",
+     "S"
+    ],
+    [
+     "generally contain",
+     "V"
+    ],
+    [
+     "fewer calories",
+     "T"
+    ],
+    [
+     "than sweetened soft drinks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "contain: plural verb"
+    ],
+    [
+     "T",
+     "fewer calories: countable noun"
+    ]
+   ],
+   "check": "Check whether the noun after less/fewer can be counted",
+   "rule": "fewer + plural countable nouns (fewer calories, fewer cups); less + uncountable nouns (less sugar, less caffeine).",
+   "why": "'calories' can be counted, so 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "is common in speech, but written English uses 'fewer' with countable nouns",
+    "good": "fewer",
+    "goodNote": "'fewer' for a countable noun"
+   },
+   "others": {
+    "0": "generally: adverb meaning 'usually'",
+    "1": "contain: plural verb for 'Herbal teas'",
+    "3": "sweetened: adjective describing 'soft drinks'"
+   }
+  }
+ },
+ {
+  "id": "P33-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "The aroma of ",
+    "underline": false
+   },
+   {
+    "text": "freshly",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "ground",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " coffee spreads ",
+    "underline": false
+   },
+   {
+    "text": "quick",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " through a small kitchen ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " wakes everyone up.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "freshly",
+   "ground",
+   "quick",
+   "and"
+  ],
+  "answer": 2,
+  "correction": "quick → quickly",
+  "explanation": "The word describes how the aroma spreads, a verb, so it must be the adverb \"quickly,\" not the adjective \"quick.\" \"freshly\" is correct as an adverb before the participle \"ground.\"",
+  "full": "The aroma of freshly ground coffee spreads quickly through a small kitchen and wakes everyone up.",
+  "ex": {
+   "hint": "describes a verb (spreads) → adverb",
+   "parse": [
+    [
+     "The aroma",
+     "S"
+    ],
+    [
+     "of freshly ground coffee",
+     "X"
+    ],
+    [
+     "spreads quickly",
+     "T"
+    ],
+    [
+     "through a small kitchen",
+     "X"
+    ],
+    [
+     "and wakes everyone up.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "spreads: the verb being described"
+    ],
+    [
+     "T",
+     "quickly: adverb for 'spreads'"
+    ]
+   ],
+   "check": "Ask what the word describes: a noun or a verb?",
+   "rule": "Adjectives describe nouns (a quick walk); adverbs describe verbs, adjectives and participles (walk quickly, freshly ground).",
+   "why": "'spreads' is a verb, so 'quickly'",
+   "trap": {
+    "bad": "quick",
+    "badNote": "has the right meaning, but an adjective cannot describe a verb",
+    "good": "quickly",
+    "goodNote": "adverb for a verb"
+   },
+   "others": {
+    "0": "freshly: adverb before the participle 'ground'",
+    "1": "ground: past participle of 'grind'",
+    "3": "and: joins the two verbs"
+   }
+  }
+ },
+ {
+  "id": "P33-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "There are ",
+    "underline": false
+   },
+   {
+    "text": "several",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "type",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of tea, ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " all of them come from ",
+    "underline": false
+   },
+   {
+    "text": "the same",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " plant.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "several",
+   "type",
+   "but",
+   "the same"
+  ],
+  "answer": 1,
+  "correction": "type → types",
+  "explanation": "\"Several\" is followed by a plural noun, so \"type\" should be \"types.\" \"the same\" is correct before \"plant.\"",
+  "full": "There are several types of tea, but all of them come from the same plant.",
+  "ex": {
+   "hint": "several + plural noun",
+   "parse": [
+    [
+     "There are",
+     "V"
+    ],
+    [
+     "several types of tea,",
+     "T"
+    ],
+    [
+     "but all of them",
+     "S"
+    ],
+    [
+     "come from the same plant.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are: plural verb"
+    ],
+    [
+     "T",
+     "several types: plural after 'several'"
+    ]
+   ],
+   "check": "Check the noun after several, many, few or both",
+   "rule": "several/many/a few/both + plural countable noun (several types, many kinds).",
+   "why": "'several' needs the plural 'types'",
+   "trap": {
+    "bad": "type",
+    "badNote": "matches 'tea', but 'several' needs a plural noun",
+    "good": "types",
+    "goodNote": "plural noun after 'several'"
+   },
+   "others": {
+    "0": "several: quantifier",
+    "2": "but: conjunction showing contrast",
+    "3": "the same: phrase before 'plant'"
+   }
+  }
+ },
+ {
+  "id": "P33-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "Tea ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "such",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " popular in Turkey ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the average person drinks ",
+    "underline": false
+   },
+   {
+    "text": "several",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cups a day.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "such",
+   "that",
+   "several"
+  ],
+  "answer": 1,
+  "correction": "such → so",
+  "explanation": "\"Such\" is used before a noun phrase, but here an adjective alone follows (\"popular\"), so \"such\" should be \"so.\" \"that\" is correct as the start of the result clause.",
+  "full": "Tea is so popular in Turkey that the average person drinks several cups a day.",
+  "ex": {
+   "hint": "so + adjective + that",
+   "parse": [
+    [
+     "Tea",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "so popular in Turkey",
+     "T"
+    ],
+    [
+     "that the average person drinks several cups a day.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "so popular: so + adjective"
+    ]
+   ],
+   "check": "Check whether an adjective alone or an adjective + noun follows",
+   "rule": "so + adjective + that (so popular that); such + (a) + adjective + noun + that (such a popular drink that).",
+   "why": "'popular' is an adjective alone, so 'so'",
+   "trap": {
+    "bad": "such",
+    "badNote": "is used for results too, but only before a noun phrase",
+    "good": "so",
+    "goodNote": "'so' before an adjective"
+   },
+   "others": {
+    "0": "is: linking verb",
+    "2": "that: starts the result clause",
+    "3": "several: quantifier before 'cups'"
+   }
+  }
+ },
+ {
+  "id": "P33-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "rich",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " flavor of coffee beans ",
+    "underline": false
+   },
+   {
+    "text": "grown",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " volcanic slopes of Hawaii ",
+    "underline": false
+   },
+   {
+    "text": "attract",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " buyers from all over the world.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "rich",
+   "grown",
+   "the",
+   "attract"
+  ],
+  "answer": 3,
+  "correction": "attract → attracts",
+  "explanation": "The subject is \"flavor,\" which is singular, so the verb should be \"attracts,\" not \"attract.\" The phrase \"of coffee beans grown on the volcanic slopes of Hawaii\" does not change the subject.",
+  "full": "The rich flavor of coffee beans grown on the volcanic slopes of Hawaii attracts buyers from all over the world.",
+  "ex": {
+   "hint": "singular subject (flavor) + long phrase → attracts",
+   "parse": [
+    [
+     "The rich flavor",
+     "S"
+    ],
+    [
+     "of coffee beans grown on the volcanic slopes of Hawaii",
+     "X"
+    ],
+    [
+     "attracts",
+     "T"
+    ],
+    [
+     "buyers from all over the world.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The rich flavor: singular subject"
+    ],
+    [
+     "T",
+     "attracts: singular verb"
+    ]
+   ],
+   "check": "Cross out the of-phrase, then check the verb",
+   "rule": "The verb agrees with the head noun of the subject, not with nouns in the phrase after it (The color of the flowers is bright).",
+   "why": "'flavor' is singular, so 'attracts'",
+   "trap": {
+    "bad": "attract",
+    "badNote": "agrees with 'beans', but the subject is 'flavor'",
+    "good": "attracts",
+    "goodNote": "singular verb for 'flavor'"
+   },
+   "others": {
+    "0": "rich: adjective describing 'flavor'",
+    "1": "grown: past participle describing the beans",
+    "2": "the: article before 'volcanic slopes'"
+   }
+  }
+ },
+ {
+  "id": "P33-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "There ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " hundreds of tea shops ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Istanbul, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " many ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " them stay open late.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "in",
+   "and",
+   "of"
+  ],
+  "answer": 0,
+  "correction": "is → are",
+  "explanation": "After \"There,\" the verb agrees with the noun that follows, and \"hundreds of tea shops\" is plural, so \"is\" should be \"are.\" \"in\" is correct as a preposition of place.",
+  "full": "There are hundreds of tea shops in Istanbul, and many of them stay open late.",
+  "ex": {
+   "hint": "There + be + plural noun → are",
+   "parse": [
+    [
+     "There",
+     "X"
+    ],
+    [
+     "are",
+     "T"
+    ],
+    [
+     "hundreds of tea shops",
+     "S"
+    ],
+    [
+     "in Istanbul,",
+     "X"
+    ],
+    [
+     "and many of them",
+     "S"
+    ],
+    [
+     "stay open late.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "are: plural verb after 'There'"
+    ],
+    [
+     "S",
+     "hundreds of tea shops: plural subject"
+    ]
+   ],
+   "check": "After 'There is/are', find the noun that follows",
+   "rule": "In 'There + be' sentences, the verb agrees with the noun after it (There is a shop; There are many shops).",
+   "why": "'hundreds of tea shops' is plural, so 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is common after 'There', but the noun after it is plural",
+    "good": "are",
+    "goodNote": "plural verb after 'There'"
+   },
+   "others": {
+    "1": "in: preposition of place",
+    "2": "and: joins the two clauses",
+    "3": "of: in 'many of them'"
+   }
+  }
+ },
+ {
+  "id": "P33-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "People who ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " trouble ",
+    "underline": false
+   },
+   {
+    "text": "sleeping",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "should",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " avoid ",
+    "underline": false
+   },
+   {
+    "text": "to drink",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " coffee in the evening.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "sleeping",
+   "should",
+   "to drink"
+  ],
+  "answer": 3,
+  "correction": "to drink → drinking",
+  "explanation": "\"Avoid\" is followed by a gerund, so \"to drink\" should be \"drinking.\" \"sleeping\" is correct after \"have trouble.\"",
+  "full": "People who have trouble sleeping should avoid drinking coffee in the evening.",
+  "ex": {
+   "hint": "avoid + -ing",
+   "parse": [
+    [
+     "People",
+     "S"
+    ],
+    [
+     "who have trouble sleeping",
+     "X"
+    ],
+    [
+     "should avoid",
+     "V"
+    ],
+    [
+     "drinking",
+     "T"
+    ],
+    [
+     "coffee in the evening.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "should avoid: verb followed by a gerund"
+    ],
+    [
+     "T",
+     "drinking: gerund after 'avoid'"
+    ]
+   ],
+   "check": "Check which form follows the verb",
+   "rule": "Verbs + -ing: avoid, enjoy, finish, keep, mind. Expressions + -ing: have trouble sleeping, be used to waking.",
+   "why": "'avoid' takes the gerund 'drinking'",
+   "trap": {
+    "bad": "to drink",
+    "badNote": "works after many verbs, but 'avoid' takes -ing",
+    "good": "drinking",
+    "goodNote": "gerund after 'avoid'"
+   },
+   "others": {
+    "0": "have: plural verb in the who-clause",
+    "1": "sleeping: -ing after 'have trouble'",
+    "2": "should: modal before 'avoid'"
+   }
+  }
+ },
+ {
+  "id": "P33-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "Coffee tasters judge beans ",
+    "underline": false
+   },
+   {
+    "text": "according to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " several ",
+    "underline": false
+   },
+   {
+    "text": "criterion",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "including",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " aroma, acidity and ",
+    "underline": false
+   },
+   {
+    "text": "body",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "according to",
+   "criterion",
+   "including",
+   "body"
+  ],
+  "answer": 1,
+  "correction": "criterion → criteria",
+  "explanation": "\"Several\" needs a plural noun, and the plural of \"criterion\" is \"criteria,\" so \"criterion\" should be \"criteria.\" \"including\" is correct before a list of examples.",
+  "full": "Coffee tasters judge beans according to several criteria, including aroma, acidity and body.",
+  "ex": {
+   "hint": "several + plural → criteria",
+   "parse": [
+    [
+     "Coffee tasters",
+     "S"
+    ],
+    [
+     "judge",
+     "V"
+    ],
+    [
+     "beans",
+     "O"
+    ],
+    [
+     "according to several criteria,",
+     "T"
+    ],
+    [
+     "including aroma, acidity and body.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "judge: plural verb"
+    ],
+    [
+     "T",
+     "several criteria: irregular plural"
+    ]
+   ],
+   "check": "Check irregular plurals after several, many or these",
+   "rule": "Greek and Latin plurals: criterion → criteria, phenomenon → phenomena, analysis → analyses, datum → data.",
+   "why": "'several' needs the plural 'criteria'",
+   "trap": {
+    "bad": "criterion",
+    "badNote": "is the right word, but the singular form after 'several'",
+    "good": "criteria",
+    "goodNote": "the irregular plural 'criteria'"
+   },
+   "others": {
+    "0": "according to: preposition meaning 'based on'",
+    "2": "including: introduces examples",
+    "3": "body: noun for the fullness of the taste"
+   }
+  }
+ },
+ {
+  "id": "P33-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "According to legend, tea was ",
+    "underline": false
+   },
+   {
+    "text": "first",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "drank",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in China ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " leaves fell into ",
+    "underline": false
+   },
+   {
+    "text": "an",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " emperor's cup of hot water.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "first",
+   "drank",
+   "when",
+   "an"
+  ],
+  "answer": 1,
+  "correction": "drank → drunk",
+  "explanation": "A passive verb needs the past participle, and the past participle of \"drink\" is \"drunk,\" so \"drank\" should be \"drunk.\" \"an\" is correct before the vowel sound in \"emperor.\"",
+  "full": "According to legend, tea was first drunk in China when leaves fell into an emperor's cup of hot water.",
+  "ex": {
+   "hint": "was + V3 (drink-drank-drunk)",
+   "parse": [
+    [
+     "According to legend,",
+     "X"
+    ],
+    [
+     "tea",
+     "S"
+    ],
+    [
+     "was first drunk",
+     "T"
+    ],
+    [
+     "in China",
+     "X"
+    ],
+    [
+     "when leaves fell into an emperor's cup of hot water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "tea: receives the action"
+    ],
+    [
+     "T",
+     "was drunk: passive with the past participle"
+    ]
+   ],
+   "check": "After be or have, check for the past participle",
+   "rule": "Irregular verbs: drink-drank-drunk, begin-began-begun, sing-sang-sung. The passive uses be + past participle.",
+   "why": "after 'was', the past participle is 'drunk'",
+   "trap": {
+    "bad": "drank",
+    "badNote": "is the simple past, but the passive needs the past participle",
+    "good": "drunk",
+    "goodNote": "past participle 'drunk'"
+   },
+   "others": {
+    "0": "first: adverb meaning 'for the first time'",
+    "2": "when: starts the time clause",
+    "3": "an: article before a vowel sound"
+   }
+  }
+ },
+ {
+  "id": "P33-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "In the Middle Ages, spices ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Asia ",
+    "underline": false
+   },
+   {
+    "text": "were",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "so",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " valuable that a single shipload could make a merchant ",
+    "underline": false
+   },
+   {
+    "text": "wealth",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "from",
+   "were",
+   "so",
+   "wealth"
+  ],
+  "answer": 3,
+  "correction": "wealth → wealthy",
+  "explanation": "After \"make a merchant,\" an adjective is needed to describe the merchant, so the noun \"wealth\" should be the adjective \"wealthy.\" \"so\" is correct before the adjective \"valuable.\"",
+  "full": "In the Middle Ages, spices from Asia were so valuable that a single shipload could make a merchant wealthy.",
+  "ex": {
+   "hint": "make + person + adjective",
+   "parse": [
+    [
+     "In the Middle Ages,",
+     "X"
+    ],
+    [
+     "spices from Asia",
+     "S"
+    ],
+    [
+     "were",
+     "V"
+    ],
+    [
+     "so valuable",
+     "O"
+    ],
+    [
+     "that a single shipload could make a merchant wealthy.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "were: linking verb"
+    ],
+    [
+     "T",
+     "make a merchant wealthy: verb + object + adjective"
+    ]
+   ],
+   "check": "After make + a person, check whether a noun or adjective fits",
+   "rule": "make + object + adjective (make someone happy, make someone rich). Word forms: wealth (noun), wealthy (adjective).",
+   "why": "'make a merchant ___' needs the adjective 'wealthy'",
+   "trap": {
+    "bad": "wealth",
+    "badNote": "has the right meaning, but it is a noun where an adjective is needed",
+    "good": "wealthy",
+    "goodNote": "the adjective 'wealthy'"
+   },
+   "others": {
+    "0": "from: preposition of origin",
+    "1": "were: plural past verb",
+    "2": "so: in 'so ... that'"
+   }
+  }
+ },
+ {
+  "id": "P33-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "The coffee guild ",
+    "underline": false
+   },
+   {
+    "text": "once",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " demanded ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " every new member ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the trade ",
+    "underline": false
+   },
+   {
+    "text": "passes",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a tasting test.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "once",
+   "that",
+   "of",
+   "passes"
+  ],
+  "answer": 3,
+  "correction": "passes → pass",
+  "explanation": "After \"demanded that,\" English uses the base form of the verb for every subject, so \"passes\" should be \"pass.\" \"that\" is correct as the start of the clause.",
+  "full": "The coffee guild once demanded that every new member of the trade pass a tasting test.",
+  "ex": {
+   "hint": "demand that + subject + base verb",
+   "parse": [
+    [
+     "The coffee guild",
+     "S"
+    ],
+    [
+     "once demanded",
+     "V"
+    ],
+    [
+     "that every new member of the trade",
+     "S"
+    ],
+    [
+     "pass",
+     "T"
+    ],
+    [
+     "a tasting test.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "demanded: triggers the base form"
+    ],
+    [
+     "T",
+     "pass: subjunctive base form"
+    ]
+   ],
+   "check": "After demand, insist or require + that, check for the base form",
+   "rule": "Subjunctive: demand/insist/require/recommend that + subject + base verb (They demanded that he leave).",
+   "why": "after 'demanded that', the verb stays 'pass'",
+   "trap": {
+    "bad": "passes",
+    "badNote": "agrees with 'member' normally, but this pattern takes the base form",
+    "good": "pass",
+    "goodNote": "base form in a subjunctive clause"
+   },
+   "others": {
+    "0": "once: adverb meaning 'at one time'",
+    "1": "that: starts the clause",
+    "2": "of: in 'member of the trade'"
+   }
+  }
+ },
+ {
+  "id": "P33-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "The traders ",
+    "underline": false
+   },
+   {
+    "text": "returned back",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to Venice ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ships ",
+    "underline": false
+   },
+   {
+    "text": "full of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " pepper and ",
+    "underline": false
+   },
+   {
+    "text": "cloves",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "returned back",
+   "with",
+   "full of",
+   "cloves"
+  ],
+  "answer": 0,
+  "correction": "returned back → returned",
+  "explanation": "\"Return\" already means \"go back,\" so \"back\" repeats the meaning; \"returned back\" should be \"returned.\" \"full of\" is correct before the list of spices.",
+  "full": "The traders returned to Venice with ships full of pepper and cloves.",
+  "ex": {
+   "hint": "return = go back → no 'back'",
+   "parse": [
+    [
+     "The traders",
+     "S"
+    ],
+    [
+     "returned",
+     "T"
+    ],
+    [
+     "to Venice",
+     "X"
+    ],
+    [
+     "with ships full of pepper and cloves.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The traders: subject"
+    ],
+    [
+     "T",
+     "returned: already means 'came back'"
+    ]
+   ],
+   "check": "Look for words that repeat the meaning of another word",
+   "rule": "Avoid redundancy: return back, repeat again, advance forward, join together, new innovation.",
+   "why": "'return' already includes 'back', so only 'returned'",
+   "trap": {
+    "bad": "returned back",
+    "badNote": "sounds natural in speech, but 'back' repeats the meaning of 'return'",
+    "good": "returned",
+    "goodNote": "'returned' alone"
+   },
+   "others": {
+    "1": "with: preposition meaning 'having'",
+    "2": "full of: phrase meaning 'filled with'",
+    "3": "cloves: plural noun in the list"
+   }
+  }
+ },
+ {
+  "id": "P33-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "The town of Darjeeling ",
+    "underline": false
+   },
+   {
+    "text": "it sits",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in the foothills of the Himalayas, ",
+    "underline": false
+   },
+   {
+    "text": "where",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " tea bushes grow ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "steep",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " slopes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "it sits",
+   "where",
+   "on",
+   "steep"
+  ],
+  "answer": 0,
+  "correction": "it sits → sits",
+  "explanation": "\"The town of Darjeeling\" is already the subject, so the extra pronoun \"it\" must be removed: \"it sits\" should be \"sits.\" \"where\" is correct as the relative adverb for a place.",
+  "full": "The town of Darjeeling sits in the foothills of the Himalayas, where tea bushes grow on steep slopes.",
+  "ex": {
+   "hint": "subject already given → no extra 'it'",
+   "parse": [
+    [
+     "The town of Darjeeling",
+     "S"
+    ],
+    [
+     "sits",
+     "T"
+    ],
+    [
+     "in the foothills of the Himalayas,",
+     "X"
+    ],
+    [
+     "where tea bushes grow on steep slopes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The town of Darjeeling: the subject"
+    ],
+    [
+     "T",
+     "sits: main verb with no extra pronoun"
+    ]
+   ],
+   "check": "Check that the subject is not repeated by a pronoun",
+   "rule": "Do not repeat the subject with a pronoun (The town sits ..., not The town it sits ...).",
+   "why": "'The town of Darjeeling' is the subject, so 'it' is extra",
+   "trap": {
+    "bad": "it sits",
+    "badNote": "seems to point back to the town, but the subject is already there",
+    "good": "sits",
+    "goodNote": "verb with no extra pronoun"
+   },
+   "others": {
+    "1": "where: relative adverb for a place",
+    "2": "on: preposition of place",
+    "3": "steep: adjective describing 'slopes'"
+   }
+  }
+ },
+ {
+  "id": "P33-W14",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "Many visitors are ",
+    "underline": false
+   },
+   {
+    "text": "surprising",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " by how ",
+    "underline": false
+   },
+   {
+    "text": "strong",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Turkish coffee is, ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " it is served ",
+    "underline": false
+   },
+   {
+    "text": "without",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " being filtered.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "surprising",
+   "strong",
+   "since",
+   "without"
+  ],
+  "answer": 0,
+  "correction": "surprising → surprised",
+  "explanation": "The visitors feel the surprise, so the -ed adjective \"surprised\" is needed; \"surprising\" describes the thing that causes it. \"strong\" is correct as an adjective after \"how.\"",
+  "full": "Many visitors are surprised by how strong Turkish coffee is, since it is served without being filtered.",
+  "ex": {
+   "hint": "people who feel it → -ed adjective",
+   "parse": [
+    [
+     "Many visitors",
+     "S"
+    ],
+    [
+     "are surprised",
+     "T"
+    ],
+    [
+     "by how strong Turkish coffee is,",
+     "X"
+    ],
+    [
+     "since it is served without being filtered.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many visitors: the people who feel the surprise"
+    ],
+    [
+     "T",
+     "surprised: -ed adjective for the feeling"
+    ]
+   ],
+   "check": "Ask whether the noun feels the emotion or causes it",
+   "rule": "-ed adjectives describe how someone feels (surprised, bored); -ing adjectives describe what causes the feeling (surprising, boring).",
+   "why": "the visitors feel surprise, so 'surprised'",
+   "trap": {
+    "bad": "surprising",
+    "badNote": "is a real word, but it describes the cause, not the people who feel it",
+    "good": "surprised",
+    "goodNote": "-ed adjective for a feeling"
+   },
+   "others": {
+    "1": "strong: adjective after 'how'",
+    "2": "since: conjunction meaning 'because'",
+    "3": "without: preposition before 'being filtered'"
+   }
+  }
+ },
+ {
+  "id": "P33-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "Spices were used ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " flavor food, ",
+    "underline": false
+   },
+   {
+    "text": "preserve",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " meat, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "making",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " medicines.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "to",
+   "preserve",
+   "and",
+   "making"
+  ],
+  "answer": 3,
+  "correction": "making → make",
+  "explanation": "The items after \"to\" are base verbs (\"flavor,\" \"preserve\"), so the third item should be \"make,\" not \"making.\"",
+  "full": "Spices were used to flavor food, preserve meat, and make medicines.",
+  "ex": {
+   "hint": "to + flavor, preserve, and ___ → base verb",
+   "parse": [
+    [
+     "Spices",
+     "S"
+    ],
+    [
+     "were used",
+     "V"
+    ],
+    [
+     "to flavor food, preserve meat, and make",
+     "T"
+    ],
+    [
+     "medicines.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "were used: main verb"
+    ],
+    [
+     "T",
+     "flavor, preserve, make: parallel base verbs"
+    ]
+   ],
+   "check": "Check that every item in the list has the same form",
+   "rule": "Parallel structure: items joined by and share one form (to cook, clean and shop).",
+   "why": "the list uses base verbs, so 'make'",
+   "trap": {
+    "bad": "making",
+    "badNote": "is a verb form, but it breaks the list of base verbs",
+    "good": "make",
+    "goodNote": "base verb, parallel with the list"
+   },
+   "others": {
+    "0": "to: introduces the list of purposes",
+    "1": "preserve: base verb in the list",
+    "2": "and: joins the last item"
+   }
+  }
+ },
+ {
+  "id": "P33-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "Coffee prices ",
+    "underline": false
+   },
+   {
+    "text": "raised",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " sharply in 1977 ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a frost ",
+    "underline": false
+   },
+   {
+    "text": "destroyed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of Brazil's crop.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "raised",
+   "after",
+   "destroyed",
+   "much"
+  ],
+  "answer": 0,
+  "correction": "raised → rose",
+  "explanation": "\"Raise\" needs an object, but here the prices go up by themselves, so the verb is \"rise,\" past \"rose\": \"raised\" should be \"rose.\" \"destroyed\" is correct as the simple past.",
+  "full": "Coffee prices rose sharply in 1977 after a frost destroyed much of Brazil's crop.",
+  "ex": {
+   "hint": "go up by itself (no object) → rise / rose",
+   "parse": [
+    [
+     "Coffee prices",
+     "S"
+    ],
+    [
+     "rose sharply",
+     "T"
+    ],
+    [
+     "in 1977",
+     "X"
+    ],
+    [
+     "after a frost destroyed much of Brazil's crop.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Coffee prices: go up by themselves"
+    ],
+    [
+     "T",
+     "rose: past of 'rise', no object"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "rise-rose-risen (no object: prices rose); raise-raised-raised (with an object: they raised prices). Also lie/lay, sit/set.",
+   "why": "the prices went up with no object, so 'rose'",
+   "trap": {
+    "bad": "raised",
+    "badNote": "means 'increase', but 'raise' needs an object",
+    "good": "rose",
+    "goodNote": "'rose' with no object"
+   },
+   "others": {
+    "1": "after: conjunction of time",
+    "2": "destroyed: simple past",
+    "3": "much: quantifier before 'of'"
+   }
+  }
+ },
+ {
+  "id": "P33-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Arabica beans are ",
+    "underline": false
+   },
+   {
+    "text": "generally",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "more sweet",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " than Robusta beans ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " contain ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " caffeine.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "generally",
+   "more sweet",
+   "and",
+   "less"
+  ],
+  "answer": 1,
+  "correction": "more sweet → sweeter",
+  "explanation": "One-syllable adjectives like \"sweet\" form the comparative with -er, so \"more sweet\" should be \"sweeter.\" \"less\" is correct before the uncountable noun \"caffeine.\"",
+  "full": "Arabica beans are generally sweeter than Robusta beans and contain less caffeine.",
+  "ex": {
+   "hint": "one-syllable adjective → -er (sweeter)",
+   "parse": [
+    [
+     "Arabica beans",
+     "S"
+    ],
+    [
+     "are generally",
+     "V"
+    ],
+    [
+     "sweeter than Robusta beans",
+     "T"
+    ],
+    [
+     "and contain less caffeine.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Arabica beans: subject"
+    ],
+    [
+     "T",
+     "sweeter: comparative of a short adjective"
+    ]
+   ],
+   "check": "Count the syllables of the adjective",
+   "rule": "One-syllable adjectives take -er/-est (sweeter, strongest); most adjectives of three syllables take more/most (more expensive).",
+   "why": "'sweet' is short, so 'sweeter'",
+   "trap": {
+    "bad": "more sweet",
+    "badNote": "'more' works for long adjectives, but 'sweet' takes -er",
+    "good": "sweeter",
+    "goodNote": "-er comparative"
+   },
+   "others": {
+    "0": "generally: adverb meaning 'usually'",
+    "2": "and: joins the two verbs",
+    "3": "less: used with uncountable 'caffeine'"
+   }
+  }
+ },
+ {
+  "id": "P33-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Iced tea is ",
+    "underline": false
+   },
+   {
+    "text": "popular",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "both",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in the American South ",
+    "underline": false
+   },
+   {
+    "text": "as well as",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Japan.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "popular",
+   "both",
+   "as well as",
+   "in"
+  ],
+  "answer": 2,
+  "correction": "as well as → and",
+  "explanation": "\"Both\" is paired with \"and,\" so \"both in the American South as well as in Japan\" should be \"both ... and in Japan.\" \"in\" is correct, matching \"in the American South.\"",
+  "full": "Iced tea is popular both in the American South and in Japan.",
+  "ex": {
+   "hint": "both ... and",
+   "parse": [
+    [
+     "Iced tea",
+     "S"
+    ],
+    [
+     "is popular",
+     "V"
+    ],
+    [
+     "both in the American South and in Japan.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "both ... and: paired conjunction"
+    ]
+   ],
+   "check": "When you see 'both', look for 'and'",
+   "rule": "Paired conjunctions: both ... and, either ... or, neither ... nor, not only ... but also.",
+   "why": "'both' pairs only with 'and'",
+   "trap": {
+    "bad": "as well as",
+    "badNote": "has a similar meaning, but 'both' must pair with 'and'",
+    "good": "and",
+    "goodNote": "'and' as the partner of 'both'"
+   },
+   "others": {
+    "0": "popular: adjective after 'is'",
+    "1": "both: first part of the pair",
+    "3": "in: matches 'in the American South'"
+   }
+  }
+ },
+ {
+  "id": "P33-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "Tea ",
+    "underline": false
+   },
+   {
+    "text": "reached",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Europe in ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " early seventeenth century, ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Dutch traders brought it ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " China.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "reached",
+   "a",
+   "when",
+   "from"
+  ],
+  "answer": 1,
+  "correction": "a → the",
+  "explanation": "A specific century is named, so the article must be \"the\": \"in the early seventeenth century.\" \"when\" is correct as the start of the time clause.",
+  "full": "Tea reached Europe in the early seventeenth century, when Dutch traders brought it from China.",
+  "ex": {
+   "hint": "specific century → the",
+   "parse": [
+    [
+     "Tea",
+     "S"
+    ],
+    [
+     "reached",
+     "V"
+    ],
+    [
+     "Europe",
+     "O"
+    ],
+    [
+     "in the early seventeenth century,",
+     "T"
+    ],
+    [
+     "when Dutch traders brought it from China.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "reached: simple past"
+    ],
+    [
+     "T",
+     "the early seventeenth century: a specific time"
+    ]
+   ],
+   "check": "Ask whether the noun is one specific thing",
+   "rule": "Use 'the' with centuries, decades and other specific periods (in the 1990s, in the nineteenth century). 'A' is for one of many.",
+   "why": "a named century is specific, so 'the'",
+   "trap": {
+    "bad": "a",
+    "badNote": "is an article, but a specific century needs 'the'",
+    "good": "the",
+    "goodNote": "'the' for a specific period"
+   },
+   "others": {
+    "0": "reached: simple past",
+    "2": "when: starts the time clause",
+    "3": "from: preposition of origin"
+   }
+  }
+ },
+ {
+  "id": "P33-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "Most cinnamon ",
+    "underline": false
+   },
+   {
+    "text": "today",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "produces",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in Sri Lanka ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Indonesia ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the bark of trees.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "today",
+   "produces",
+   "and",
+   "from"
+  ],
+  "answer": 1,
+  "correction": "produces → is produced",
+  "explanation": "Farmers produce the cinnamon, so it receives the action and the passive \"is produced\" is needed; \"produces\" is active. \"from\" is correct in \"from the bark of trees.\"",
+  "full": "Most cinnamon today is produced in Sri Lanka and Indonesia from the bark of trees.",
+  "ex": {
+   "hint": "subject receives the action → is + V3",
+   "parse": [
+    [
+     "Most cinnamon",
+     "S"
+    ],
+    [
+     "today",
+     "X"
+    ],
+    [
+     "is produced",
+     "T"
+    ],
+    [
+     "in Sri Lanka and Indonesia",
+     "X"
+    ],
+    [
+     "from the bark of trees.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Most cinnamon: receives the action"
+    ],
+    [
+     "T",
+     "is produced: present passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Passive = be + V3 (Rice is grown in Asia). An active verb would need an object.",
+   "why": "people produce cinnamon, so 'is produced'",
+   "trap": {
+    "bad": "produces",
+    "badNote": "is the right tense, but active voice makes the cinnamon the producer",
+    "good": "is produced",
+    "goodNote": "present passive"
+   },
+   "others": {
+    "0": "today: adverb of time",
+    "2": "and: joins the two countries",
+    "3": "from: preposition showing the source"
+   }
+  }
+ },
+ {
+  "id": "P33-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "Caffeine levels ",
+    "underline": false
+   },
+   {
+    "text": "vary",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "widely",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "between",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the hundreds of tea varieties ",
+    "underline": false
+   },
+   {
+    "text": "grown",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " in China.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "vary",
+   "widely",
+   "between",
+   "grown"
+  ],
+  "answer": 2,
+  "correction": "between → among",
+  "explanation": "\"Between\" is used for two things, while \"among\" is used for three or more; \"hundreds of tea varieties\" are many, so \"between\" should be \"among.\" \"widely\" is correct as an adverb describing \"vary.\"",
+  "full": "Caffeine levels vary widely among the hundreds of tea varieties grown in China.",
+  "ex": {
+   "hint": "more than two → among",
+   "parse": [
+    [
+     "Caffeine levels",
+     "S"
+    ],
+    [
+     "vary widely",
+     "V"
+    ],
+    [
+     "among the hundreds of tea varieties",
+     "T"
+    ],
+    [
+     "grown in China.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "vary: plural verb"
+    ],
+    [
+     "T",
+     "among: for a large group"
+    ]
+   ],
+   "check": "Count the things being compared",
+   "rule": "between = two people or things (between the two shops); among = three or more (among the students). Other pairs: affect/effect, most/almost.",
+   "why": "hundreds of varieties are many, so 'among'",
+   "trap": {
+    "bad": "between",
+    "badNote": "is used in comparisons, but only for two things",
+    "good": "among",
+    "goodNote": "'among' for many things"
+   },
+   "others": {
+    "0": "vary: plural verb for 'levels'",
+    "1": "widely: adverb describing 'vary'",
+    "3": "grown: past participle describing the varieties"
+   }
+  }
+ },
+ {
+  "id": "P33-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "Coffee ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " grown in ",
+    "underline": false
+   },
+   {
+    "text": "more than",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " seventy countries ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " provides jobs for ",
+    "underline": false
+   },
+   {
+    "text": "hundred of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " millions of people.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "more than",
+   "and",
+   "hundred of"
+  ],
+  "answer": 3,
+  "correction": "hundred of → hundreds of",
+  "explanation": "When no exact number comes before it, \"hundred\" is plural with \"of,\" so \"hundred of millions\" should be \"hundreds of millions.\" \"more than\" is correct before the number \"seventy.\"",
+  "full": "Coffee is grown in more than seventy countries and provides jobs for hundreds of millions of people.",
+  "ex": {
+   "hint": "no exact number → hundreds of",
+   "parse": [
+    [
+     "Coffee",
+     "S"
+    ],
+    [
+     "is grown",
+     "V"
+    ],
+    [
+     "in more than seventy countries",
+     "X"
+    ],
+    [
+     "and provides jobs",
+     "V"
+    ],
+    [
+     "for hundreds of millions of people.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "provides: singular verb for 'Coffee'"
+    ],
+    [
+     "T",
+     "hundreds of: plural without an exact number"
+    ]
+   ],
+   "check": "Check whether an exact number comes before hundred or thousand",
+   "rule": "two hundred people (exact number, no -s, no of); hundreds of people (no exact number, -s + of). Same for thousand, million, dozen.",
+   "why": "no exact number comes first, so 'hundreds of'",
+   "trap": {
+    "bad": "hundred of",
+    "badNote": "has 'of', but without a number before it 'hundred' must be plural",
+    "good": "hundreds of",
+    "goodNote": "'hundreds of'"
+   },
+   "others": {
+    "0": "is: singular verb for 'Coffee'",
+    "1": "more than: before a number",
+    "2": "and: joins the two verbs"
+   }
+  }
+ },
+ {
+  "id": "P33-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "The Dutch guarded ",
+    "underline": false
+   },
+   {
+    "text": "theirs",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " spice trade ",
+    "underline": false
+   },
+   {
+    "text": "closely",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " punished anyone ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " smuggled nutmeg.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "theirs",
+   "closely",
+   "and",
+   "who"
+  ],
+  "answer": 0,
+  "correction": "theirs → their",
+  "explanation": "A possessive before a noun (\"spice trade\") must be \"their,\" not \"theirs,\" which stands alone. \"closely\" is correct as an adverb describing \"guarded.\"",
+  "full": "The Dutch guarded their spice trade closely and punished anyone who smuggled nutmeg.",
+  "ex": {
+   "hint": "possessive before a noun → their",
+   "parse": [
+    [
+     "The Dutch",
+     "S"
+    ],
+    [
+     "guarded",
+     "V"
+    ],
+    [
+     "their spice trade",
+     "T"
+    ],
+    [
+     "closely and punished anyone who smuggled nutmeg.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "guarded: simple past"
+    ],
+    [
+     "T",
+     "their: possessive before a noun"
+    ]
+   ],
+   "check": "Check whether a noun follows the possessive",
+   "rule": "Before a noun: my, your, his, her, its, our, their. Alone: mine, yours, his, hers, ours, theirs (The trade was theirs).",
+   "why": "'spice trade' follows, so 'their'",
+   "trap": {
+    "bad": "theirs",
+    "badNote": "is a possessive, but it is used only without a noun after it",
+    "good": "their",
+    "goodNote": "'their' before a noun"
+   },
+   "others": {
+    "1": "closely: adverb describing 'guarded'",
+    "2": "and: joins the two verbs",
+    "3": "who: relative pronoun for 'anyone'"
+   }
+  }
+ },
+ {
+  "id": "P33-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "Ancient Arab traders ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " sold cinnamon ",
+    "underline": false
+   },
+   {
+    "text": "must",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "have knew",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " where it grew, but they ",
+    "underline": false
+   },
+   {
+    "text": "kept",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the source a secret.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who",
+   "must",
+   "have knew",
+   "kept"
+  ],
+  "answer": 2,
+  "correction": "have knew → have known",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" and the past participle of \"know\" is \"known,\" so \"have knew\" should be \"have known.\" \"must\" is correct for a strong guess about the past.",
+  "full": "Ancient Arab traders who sold cinnamon must have known where it grew, but they kept the source a secret.",
+  "ex": {
+   "hint": "must have + V3 (known)",
+   "parse": [
+    [
+     "Ancient Arab traders",
+     "S"
+    ],
+    [
+     "who sold cinnamon",
+     "X"
+    ],
+    [
+     "must have known",
+     "T"
+    ],
+    [
+     "where it grew,",
+     "O"
+    ],
+    [
+     "but they kept the source a secret.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Ancient Arab traders: subject"
+    ],
+    [
+     "T",
+     "must have known: guess about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "must/should/could/might + have + V3 for the past (They must have left). know-knew-known.",
+   "why": "'must have' needs the past participle 'known'",
+   "trap": {
+    "bad": "have knew",
+    "badNote": "is the simple past, but after 'have' the past participle is needed",
+    "good": "have known",
+    "goodNote": "past participle 'known'"
+   },
+   "others": {
+    "0": "who: relative pronoun for the traders",
+    "1": "must: modal of strong guess",
+    "3": "kept: simple past"
+   }
+  }
+ },
+ {
+  "id": "P33-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "Decaffeinated coffee ",
+    "underline": false
+   },
+   {
+    "text": "looks",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "almost",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the same ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "regular",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " coffee but contains very little caffeine.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "looks",
+   "almost",
+   "than",
+   "regular"
+  ],
+  "answer": 2,
+  "correction": "than → as",
+  "explanation": "\"The same\" is followed by \"as,\" not \"than,\" so \"the same than\" should be \"the same as.\" \"almost\" is correct as an adverb before \"the same.\"",
+  "full": "Decaffeinated coffee looks almost the same as regular coffee but contains very little caffeine.",
+  "ex": {
+   "hint": "the same + as",
+   "parse": [
+    [
+     "Decaffeinated coffee",
+     "S"
+    ],
+    [
+     "looks",
+     "V"
+    ],
+    [
+     "almost the same as regular coffee",
+     "T"
+    ],
+    [
+     "but contains very little caffeine.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "looks: linking verb"
+    ],
+    [
+     "T",
+     "the same as: fixed comparison"
+    ]
+   ],
+   "check": "Check the partner word after the same, different, similar",
+   "rule": "the same as, similar to, different from; than only after comparatives (bigger than, more than).",
+   "why": "'the same' needs 'as'",
+   "trap": {
+    "bad": "than",
+    "badNote": "is a comparison word, but it follows comparatives, not 'the same'",
+    "good": "as",
+    "goodNote": "'as' after 'the same'"
+   },
+   "others": {
+    "0": "looks: linking verb",
+    "1": "almost: adverb meaning 'nearly'",
+    "3": "regular: adjective describing 'coffee'"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -168711,6 +172277,52 @@ const testPackages = [
    "P32-W23",
    "P32-W24",
    "P32-W25"
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Test 33 — Coffee, Tea & Spices",
+  "questionIds": [
+   "P33-S01",
+   "P33-S02",
+   "P33-S03",
+   "P33-S04",
+   "P33-S05",
+   "P33-S06",
+   "P33-S07",
+   "P33-S08",
+   "P33-S09",
+   "P33-S10",
+   "P33-S11",
+   "P33-S12",
+   "P33-S13",
+   "P33-S14",
+   "P33-S15",
+   "P33-W01",
+   "P33-W02",
+   "P33-W03",
+   "P33-W04",
+   "P33-W05",
+   "P33-W06",
+   "P33-W07",
+   "P33-W08",
+   "P33-W09",
+   "P33-W10",
+   "P33-W11",
+   "P33-W12",
+   "P33-W13",
+   "P33-W14",
+   "P33-W15",
+   "P33-W16",
+   "P33-W17",
+   "P33-W18",
+   "P33-W19",
+   "P33-W20",
+   "P33-W21",
+   "P33-W22",
+   "P33-W23",
+   "P33-W24",
+   "P33-W25"
   ]
  }
 ];
