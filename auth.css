@@ -65,3 +65,4 @@ body.auth-open { overflow: hidden; }
   .auth-card { padding: 22px 16px 18px; }
   .auth-title { font-size: 1.3rem; }
 }
+.auth-resend { align-self: center; margin-top: -6px; }

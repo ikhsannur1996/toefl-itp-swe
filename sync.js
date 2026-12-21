@@ -102,6 +102,7 @@
           '<button type="button" id="auth-forgot" class="auth-link">Forgot password?</button>' +
           '<button type="button" id="auth-switch" class="auth-link">Create an account</button>' +
         '</div>' +
+        '<button type="button" id="auth-resend" class="auth-link auth-resend" hidden>Resend confirmation email</button>' +
       '</form>';
     document.body.appendChild(authBox);
 
@@ -112,6 +113,7 @@
     document.getElementById("auth-forgot").addEventListener("click", function () {
       setMode(mode === "forgot" ? "signin" : "forgot");
     });
+    document.getElementById("auth-resend").addEventListener("click", resendConfirm);
     document.getElementById("auth-show").addEventListener("click", function () {
       var p = document.getElementById("auth-pass");
       var show = p.type === "password";
@@ -141,6 +143,7 @@
     document.getElementById("auth-switch").textContent = m === "signin" ? "Create an account" : "Back to sign in";
     document.getElementById("auth-switch").hidden = m === "newpass";
     document.getElementById("auth-forgot").hidden = m !== "signin";
+    document.getElementById("auth-resend").hidden = true;
     msg("");
   }
 
@@ -160,12 +163,22 @@
   function friendly(err) {
     var t = (err && (err.message || err.error_description)) || String(err || "");
     if (/invalid login credentials/i.test(t)) return "Wrong email or password.";
-    if (/email not confirmed/i.test(t)) return "Please confirm your email first. Check your inbox for the link.";
+    if (/email not confirmed/i.test(t)) return "Please confirm your email first. Tap the link in the email we sent, or resend it below.";
     if (/already registered|already exists/i.test(t)) return "This email already has an account. Sign in instead.";
     if (/password should be at least|weak password/i.test(t)) return "Use a password of at least 6 characters.";
     if (/rate limit|too many/i.test(t)) return "Too many tries. Please wait a minute and try again.";
     if (/fetch|network|failed to fetch/i.test(t)) return "Can't reach the server. Check your connection and try again.";
     return t || "Something went wrong. Please try again.";
+  }
+
+  async function resendConfirm() {
+    var email = (document.getElementById("auth-email").value || "").trim();
+    if (!/^\S+@\S+\.\S+$/.test(email)) { msg("Enter your email first, then tap Resend."); return; }
+    try {
+      var r = await client.auth.resend({ type: "signup", email: email, options: { emailRedirectTo: location.origin + location.pathname } });
+      if (r.error) throw r.error;
+      msg("A new confirmation link is on its way. Open the newest email and tap its link.", true);
+    } catch (err) { msg(friendly(err)); }
   }
 
   async function onSubmit(e) {
@@ -202,6 +215,7 @@
       }
     } catch (err) {
       msg(friendly(err));
+      if (/email not confirmed/i.test((err && err.message) || "")) document.getElementById("auth-resend").hidden = false;
     } finally {
       busy(false);
       if (mode !== "newpass") document.getElementById("auth-pass").value = "";
@@ -425,6 +439,15 @@
     client = window.supabase.createClient(cfg.url, cfg.anonKey, {
       auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, storageKey: "toefl_itp_swe_auth_v1" }
     });
+    var linkError = null;
+    var hp = new URLSearchParams((location.hash || "").replace(/^#/, "") + "&" + (location.search || "").replace(/^\?/, ""));
+    if (hp.get("error") || hp.get("error_code")) {
+      var code = hp.get("error_code") || "";
+      linkError = code === "otp_expired"
+        ? "That email link has expired or was already used. Sign in to get a new one, or tap Forgot password?"
+        : (hp.get("error_description") || "That email link didn't work.").replace(/\+/g, " ");
+      try { history.replaceState(null, "", location.pathname); } catch (e) {}
+    }
     var recovering = /type=recovery/.test(location.hash + location.search);
     client.auth.onAuthStateChange(function (event) {
       if (event === "PASSWORD_RECOVERY") { recovering = true; showAuth("newpass"); }
@@ -436,6 +459,7 @@
       await afterSignIn(session.user);
     } else {
       showAuth("signin");
+      if (linkError) msg(linkError);
     }
   }
 
