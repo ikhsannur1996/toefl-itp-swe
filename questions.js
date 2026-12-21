@@ -134567,6 +134567,3776 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P32-S01",
+  "part": "Part A: Structure",
+  "topic": "Cleft Sentence (It is / was ... that)",
+  "qtype": "S21",
+  "question": "It was in 1953 _______ the summit of Mount Everest.",
+  "options": [
+   "that climbers first reached",
+   "that first reaching climbers",
+   "climbers first reached",
+   "when did climbers first reach"
+  ],
+  "answer": 0,
+  "explanation": "A cleft sentence (\"It was ... that ...\") highlights one part, here the year, and the rest follows \"that\" in normal word order, so \"that climbers first reached\" is correct. \"when did climbers first reach\" uses question order, \"climbers first reached\" leaves out \"that,\" and \"that first reaching climbers\" has no verb.",
+  "full": "It was in 1953 that climbers first reached the summit of Mount Everest.",
+  "ex": {
+   "hint": "It was + focus + that + subject + verb",
+   "parse": [
+    [
+     "It was in 1953",
+     "X"
+    ],
+    [
+     "that climbers first reached",
+     "T"
+    ],
+    [
+     "the summit of Mount Everest.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "that climbers first reached: the rest of the cleft sentence"
+    ],
+    [
+     "S",
+     "climbers: subject inside the that-clause"
+    ]
+   ],
+   "check": "When a sentence starts 'It was ...', look for 'that'",
+   "rule": "Cleft sentence: It is/was + the part you stress + that/who + the rest (It was in Paris that they met).",
+   "why": "'It was in 1953' needs 'that' + subject + verb",
+   "trap": {
+    "bad": "climbers first reached",
+    "badNote": "has the right words, but the cleft pattern needs 'that' to join the clause",
+    "good": "that climbers first reached",
+    "goodNote": "= the event that happened in 1953"
+   },
+   "others": {
+    "1": "that first reaching climbers = no main verb after 'that'",
+    "2": "climbers first reached = the cleft 'It was ...' needs 'that' to join the clause",
+    "3": "when did climbers first reach = question word order inside a statement"
+   }
+  }
+ },
+ {
+  "id": "P32-S02",
+  "part": "Part A: Structure",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "S20",
+  "question": "Park rules require that every hiker _______ a permit before entering the backcountry.",
+  "options": [
+   "will obtain",
+   "obtain",
+   "obtained",
+   "obtains"
+  ],
+  "answer": 1,
+  "explanation": "After \"require that,\" English uses the base form of the verb for every subject, so \"obtain\" is correct. \"obtains,\" \"obtained\" and \"will obtain\" are ordinary tense forms that do not follow this pattern.",
+  "full": "Park rules require that every hiker obtain a permit before entering the backcountry.",
+  "ex": {
+   "hint": "require that + subject + base verb",
+   "parse": [
+    [
+     "Park rules",
+     "S"
+    ],
+    [
+     "require",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "every hiker",
+     "S"
+    ],
+    [
+     "obtain",
+     "T"
+    ],
+    [
+     "a permit",
+     "O"
+    ],
+    [
+     "before entering the backcountry.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "require: triggers the base form"
+    ],
+    [
+     "T",
+     "obtain: base form, even after 'every hiker'"
+    ]
+   ],
+   "check": "After require, insist, demand or recommend + that, use the base form",
+   "rule": "Subjunctive: require/insist/demand/recommend/suggest + that + subject + base verb (The law requires that each driver carry a license).",
+   "why": "after 'require that', the verb stays 'obtain'",
+   "trap": {
+    "bad": "obtains",
+    "badNote": "agrees with 'every hiker' in a normal sentence, but 'require that' takes the base form",
+    "good": "obtain",
+    "goodNote": "= base form in a subjunctive clause"
+   },
+   "others": {
+    "0": "will obtain = future; this pattern takes the base form",
+    "2": "obtained = past form; after 'require that' use the base form",
+    "3": "obtains = -s form; after 'require that' use the base form"
+   }
+  }
+ },
+ {
+  "id": "P32-S03",
+  "part": "Part A: Structure",
+  "topic": "Introductory Participial Phrase (correct agent)",
+  "qtype": "S25",
+  "question": "Covered in snow for most of the year, _______.",
+  "options": [
+   "only a few species of plants grow on the Antarctic Peninsula",
+   "few species of plants can survive on the Antarctic Peninsula",
+   "the Antarctic Peninsula supports only a few species of plants",
+   "there are only a few species of plants on the Antarctic Peninsula"
+  ],
+  "answer": 2,
+  "explanation": "The opening phrase \"Covered in snow for most of the year\" must describe the subject that follows, and only the land is covered in snow, so \"the Antarctic Peninsula supports only a few species of plants\" is correct. The other choices make \"plants\" or \"there\" the subject, which the phrase cannot describe.",
+  "full": "Covered in snow for most of the year, the Antarctic Peninsula supports only a few species of plants.",
+  "ex": {
+   "hint": "opening participle phrase → the next word must be what it describes",
+   "parse": [
+    [
+     "Covered in snow for most of the year,",
+     "X"
+    ],
+    [
+     "the Antarctic Peninsula supports only a few species of plants.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the Antarctic Peninsula: the thing covered in snow"
+    ],
+    [
+     "V",
+     "supports: main verb after the right subject"
+    ]
+   ],
+   "check": "Ask what the opening phrase describes, then check the subject",
+   "rule": "An introductory participial phrase describes the subject right after the comma (Tired from the trip, she slept). If the subject is wrong, the phrase dangles.",
+   "why": "the peninsula is covered in snow, so it must be the subject",
+   "trap": {
+    "bad": "only a few species of plants grow on the Antarctic Peninsula",
+    "badNote": "states a true fact, but it makes the plants the thing covered in snow",
+    "good": "the Antarctic Peninsula supports only a few species of plants",
+    "goodNote": "= the land is the subject the phrase describes"
+   },
+   "others": {
+    "0": "only a few species of plants grow ... = the plants are not what is covered in snow most of the year",
+    "1": "few species of plants can survive ... = the opening phrase would describe the plants, not the land",
+    "3": "there are only a few species ... = 'there' cannot be covered in snow"
+   }
+  }
+ },
+ {
+  "id": "P32-S04",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adjective Clause (participial phrase after a noun)",
+  "qtype": "S07",
+  "question": "Camels, _______ for long journeys across hot deserts, can drink more than one hundred liters of water in a few minutes.",
+  "options": [
+   "they are well suited",
+   "which well suited",
+   "are well suited",
+   "well suited"
+  ],
+  "answer": 3,
+  "explanation": "A reduced relative clause (which are → removed) can describe a noun, so \"well suited\" is correct. \"are well suited\" and \"they are well suited\" add another verb or clause, and \"which well suited\" lacks a verb.",
+  "full": "Camels, well suited for long journeys across hot deserts, can drink more than one hundred liters of water in a few minutes.",
+  "ex": {
+   "hint": "noun + reduced clause (which are) → past participle phrase",
+   "parse": [
+    [
+     "Camels,",
+     "S"
+    ],
+    [
+     "well suited for long journeys across hot deserts,",
+     "T"
+    ],
+    [
+     "can drink",
+     "V"
+    ],
+    [
+     "more than one hundred liters of water",
+     "O"
+    ],
+    [
+     "in a few minutes.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Camels: subject"
+    ],
+    [
+     "T",
+     "well suited: reduced clause describing camels"
+    ]
+   ],
+   "check": "Cross out the phrase between commas and check the main verb",
+   "rule": "A relative clause can be reduced by dropping 'which/who + be' (Camels, which are well suited ... → Camels, well suited ...).",
+   "why": "the main verb is 'can drink', so the phrase is only 'well suited'",
+   "trap": {
+    "bad": "are well suited",
+    "badNote": "gives a true fact, but it adds a second main verb",
+    "good": "well suited",
+    "goodNote": "= which are well suited"
+   },
+   "others": {
+    "0": "they are well suited = an extra clause with its own subject",
+    "1": "which well suited = 'which' needs a verb ('which are')",
+    "2": "are well suited = a second verb inside the phrase between commas"
+   }
+  }
+ },
+ {
+  "id": "P32-S05",
+  "part": "Part A: Structure",
+  "topic": "Verb + Object + Infinitive (enable / allow / require ... to)",
+  "qtype": "S27",
+  "question": "Thick layers of fat _______ in water that is close to freezing.",
+  "options": [
+   "allow polar bears swimming",
+   "allow polar bears to swim",
+   "allow polar bears swim",
+   "allow to polar bears swim"
+  ],
+  "answer": 1,
+  "explanation": "\"Allow\" follows the pattern verb + object + to + base verb, so \"allow polar bears to swim\" is correct. The other choices use -ing, put \"to\" in the wrong place, or leave it out.",
+  "full": "Thick layers of fat allow polar bears to swim in water that is close to freezing.",
+  "ex": {
+   "hint": "allow + object + to + verb",
+   "parse": [
+    [
+     "Thick layers of fat",
+     "S"
+    ],
+    [
+     "allow polar bears to swim",
+     "T"
+    ],
+    [
+     "in water that is close to freezing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Thick layers of fat: subject"
+    ],
+    [
+     "T",
+     "allow polar bears to swim: verb + object + to + base verb"
+    ]
+   ],
+   "check": "After allow, enable, permit or require, look for object + to + verb",
+   "rule": "Verb + object + infinitive: allow/enable/permit/require/encourage someone to do something (The app allows users to share files).",
+   "why": "'allow' needs object + 'to swim'",
+   "trap": {
+    "bad": "allow polar bears swimming",
+    "badNote": "sounds possible, but 'allow' + object needs 'to' + base verb",
+    "good": "allow polar bears to swim",
+    "goodNote": "= allow + object + infinitive"
+   },
+   "others": {
+    "0": "allow polar bears swimming = 'allow' + object takes 'to' + verb, not -ing",
+    "2": "allow polar bears swim = 'to' is missing before the verb",
+    "3": "allow to polar bears swim = 'to' goes after the object, before the verb"
+   }
+  }
+ },
+ {
+  "id": "P32-S06",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "_______ the high peaks of the Andes, the air contains about half as much oxygen as it does at sea level.",
+  "options": [
+   "Through",
+   "Since",
+   "On",
+   "In spite"
+  ],
+  "answer": 2,
+  "explanation": "The phrase tells where the air is thin, so the preposition of place \"On\" is correct: \"On the high peaks.\" \"In spite\" is incomplete and shows contrast, \"Since\" is about time or reason, and \"Through\" shows movement.",
+  "full": "On the high peaks of the Andes, the air contains about half as much oxygen as it does at sea level.",
+  "ex": {
+   "hint": "location on a peak → On",
+   "parse": [
+    [
+     "On the high peaks of the Andes,",
+     "T"
+    ],
+    [
+     "the air",
+     "S"
+    ],
+    [
+     "contains",
+     "V"
+    ],
+    [
+     "about half as much oxygen",
+     "O"
+    ],
+    [
+     "as it does at sea level.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "On the high peaks: prepositional phrase of place"
+    ],
+    [
+     "S",
+     "the air: subject of the main clause"
+    ]
+   ],
+   "check": "Ask whether the phrase shows place, time or reason",
+   "rule": "Prepositions of place: on a mountain/peak, in a valley, at the summit. A prepositional phrase can begin a sentence and is followed by a comma.",
+   "why": "the phrase gives a place, so 'On'",
+   "trap": {
+    "bad": "Since",
+    "badNote": "can begin a sentence, but it is about time or reason, not place",
+    "good": "On",
+    "goodNote": "= at the location of the peaks"
+   },
+   "others": {
+    "0": "Through = means movement from one side to the other, not location",
+    "1": "Since = shows time or reason, not place",
+    "3": "In spite = must be 'in spite of', and the meaning is contrast, not place"
+   }
+  }
+ },
+ {
+  "id": "P32-S07",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Negative or Limiting Expression",
+  "qtype": "S11",
+  "question": "Only in the coldest months _______ across the frozen lake safely.",
+  "options": [
+   "can trucks drive",
+   "do trucks can drive",
+   "trucks drive",
+   "trucks can drive"
+  ],
+  "answer": 0,
+  "explanation": "When \"Only\" + a phrase begins a sentence, the auxiliary comes before the subject, so \"can trucks drive\" is correct. \"trucks can drive\" and \"trucks drive\" use normal word order, and \"do trucks can drive\" uses two auxiliaries.",
+  "full": "Only in the coldest months can trucks drive across the frozen lake safely.",
+  "ex": {
+   "hint": "Only + phrase at the front → auxiliary + subject + verb",
+   "parse": [
+    [
+     "Only in the coldest months",
+     ""
+    ],
+    [
+     "can trucks drive",
+     "T"
+    ],
+    [
+     "across the frozen lake safely.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "can trucks drive: inverted modal + subject + verb"
+    ],
+    [
+     "S",
+     "trucks: subject placed after 'can'"
+    ]
+   ],
+   "check": "If a sentence starts with Only + a phrase, check for inversion",
+   "rule": "Only + time/place/condition at the front → auxiliary + subject (Only then did I understand. Only at night can you see them).",
+   "why": "'Only in the coldest months' at the front needs 'can trucks drive'",
+   "trap": {
+    "bad": "trucks can drive",
+    "badNote": "is a normal statement, but 'Only ...' at the front requires inversion",
+    "good": "can trucks drive",
+    "goodNote": "= inverted modal + subject"
+   },
+   "others": {
+    "1": "do trucks can drive = two auxiliaries together",
+    "2": "trucks drive = normal word order and no auxiliary",
+    "3": "trucks can drive = normal word order after 'Only in ...'"
+   }
+  }
+ },
+ {
+  "id": "P32-S08",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "Mountain guides often have climbers _______ for several days at base camp before attempting the summit.",
+  "options": [
+   "to rest",
+   "to have rested",
+   "rested",
+   "rest"
+  ],
+  "answer": 3,
+  "explanation": "The causative \"have + person + base verb\" means \"make someone do something,\" so \"have climbers rest\" is correct. \"to rest\" and \"to have rested\" add \"to,\" and \"rested\" would be used only if the climbers received the action.",
+  "full": "Mountain guides often have climbers rest for several days at base camp before attempting the summit.",
+  "ex": {
+   "hint": "have + person + base verb (causative)",
+   "parse": [
+    [
+     "Mountain guides",
+     "S"
+    ],
+    [
+     "often have",
+     "V"
+    ],
+    [
+     "climbers rest",
+     "T"
+    ],
+    [
+     "for several days at base camp",
+     "X"
+    ],
+    [
+     "before attempting the summit.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have: causative verb"
+    ],
+    [
+     "T",
+     "climbers rest: person + base verb"
+    ]
+   ],
+   "check": "After have, make or let + a person, use the base verb",
+   "rule": "Causatives: have/make/let + person + base verb (The teacher had us read aloud). get + person + to + verb (She got him to help). have + thing + V3 (I had my car repaired).",
+   "why": "'have' + 'climbers' needs the base form 'rest'",
+   "trap": {
+    "bad": "to rest",
+    "badNote": "sounds like 'get climbers to rest', but 'have' + person takes no 'to'",
+    "good": "rest",
+    "goodNote": "= the guides make the climbers rest"
+   },
+   "others": {
+    "0": "to rest = 'have' + person takes the base verb, not 'to'",
+    "1": "to have rested = 'to' is not used after 'have' + person",
+    "2": "rested = 'have' + person + V3 means the person receives the action"
+   }
+  }
+ },
+ {
+  "id": "P32-S09",
+  "part": "Part A: Structure",
+  "topic": "So / Such ... That",
+  "qtype": "S19",
+  "question": "Death Valley is _______ summer air temperatures there have reached 54 degrees Celsius.",
+  "options": [
+   "so hot that",
+   "such hot that",
+   "so hot as",
+   "too hot that"
+  ],
+  "answer": 0,
+  "explanation": "A result clause after an adjective uses \"so + adjective + that,\" so \"so hot that\" is correct. \"such hot that\" needs a noun after the adjective, \"so hot as\" uses the wrong partner, and \"too hot that\" mixes two patterns.",
+  "full": "Death Valley is so hot that summer air temperatures there have reached 54 degrees Celsius.",
+  "ex": {
+   "hint": "adjective + result clause → so + adjective + that",
+   "parse": [
+    [
+     "Death Valley",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "so hot that",
+     "T"
+    ],
+    [
+     "summer air temperatures there",
+     "S"
+    ],
+    [
+     "have reached",
+     "V"
+    ],
+    [
+     "54 degrees Celsius.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb before the adjective"
+    ],
+    [
+     "T",
+     "so hot that: adjective + result"
+    ]
+   ],
+   "check": "Check whether an adjective alone or an adjective + noun follows",
+   "rule": "so + adjective/adverb + that (so cold that); such + (a) + adjective + noun + that (such a cold place that).",
+   "why": "'hot' is an adjective alone, so 'so hot that'",
+   "trap": {
+    "bad": "such hot that",
+    "badNote": "has the right 'that', but 'such' needs a noun after the adjective",
+    "good": "so hot that",
+    "goodNote": "= so + adjective + result"
+   },
+   "others": {
+    "1": "such hot that = 'such' is used before a noun phrase, not a bare adjective",
+    "2": "so hot as = the pattern for a result is 'so ... that'",
+    "3": "too hot that = 'too' is followed by 'to' + verb, not 'that'"
+   }
+  }
+ },
+ {
+  "id": "P32-S10",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Subject",
+  "qtype": "S09",
+  "question": "_______ is still debated by scientists who study how deserts form.",
+  "options": [
+   "The Sahara turned from grassland into desert",
+   "Because the Sahara turned from grassland into desert",
+   "Why did the Sahara turn from grassland into desert",
+   "Why the Sahara turned from grassland into desert"
+  ],
+  "answer": 3,
+  "explanation": "A noun clause beginning with a question word, in statement order, can be the subject of \"is still debated,\" so \"Why the Sahara turned from grassland into desert\" is correct. The full clause gives two main verbs, the question-order choice is wrong inside a sentence, and a because-clause cannot be a subject.",
+  "full": "Why the Sahara turned from grassland into desert is still debated by scientists who study how deserts form.",
+  "ex": {
+   "hint": "blank + 'is still debated' → noun clause as subject (statement order)",
+   "parse": [
+    [
+     "Why the Sahara turned from grassland into desert",
+     "T"
+    ],
+    [
+     "is still debated",
+     "V"
+    ],
+    [
+     "by scientists",
+     "X"
+    ],
+    [
+     "who study how deserts form.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Why the Sahara turned ...: noun clause as the subject"
+    ],
+    [
+     "V",
+     "is still debated: main verb"
+    ]
+   ],
+   "check": "Find the main verb, then ask what its subject is",
+   "rule": "A noun clause (that/why/how/whether + statement order) can be a subject (How the pyramids were built is still a mystery).",
+   "why": "'is still debated' needs a subject, so the why-clause in statement order",
+   "trap": {
+    "bad": "Why did the Sahara turn from grassland into desert",
+    "badNote": "is a good question, but inside a sentence the order must be subject + verb",
+    "good": "Why the Sahara turned from grassland into desert",
+    "goodNote": "= the reason, used as the subject"
+   },
+   "others": {
+    "0": "The Sahara turned from grassland into desert = a full clause; with 'is still debated' there are two main verbs",
+    "1": "Because the Sahara turned ... = a because-clause cannot be the subject",
+    "2": "Why did the Sahara turn ... = question word order inside a noun clause"
+   }
+  }
+ },
+ {
+  "id": "P32-S11",
+  "part": "Part A: Structure",
+  "topic": "Conditional Sentence (if-clause tense)",
+  "qtype": "S14",
+  "question": "If the ice sheet covering Greenland _______ completely, global sea levels would rise by about seven meters.",
+  "options": [
+   "melts",
+   "melted",
+   "would melt",
+   "has melted"
+  ],
+  "answer": 1,
+  "explanation": "The result \"would rise\" shows an unreal or unlikely condition, so the if-clause takes the simple past \"melted.\" \"melts\" goes with \"will,\" \"would melt\" puts \"would\" in the if-clause, and \"has melted\" does not fit the pattern.",
+  "full": "If the ice sheet covering Greenland melted completely, global sea levels would rise by about seven meters.",
+  "ex": {
+   "hint": "result 'would rise' → if + simple past",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "the ice sheet",
+     "S"
+    ],
+    [
+     "covering Greenland",
+     "X"
+    ],
+    [
+     "melted",
+     "T"
+    ],
+    [
+     "completely,",
+     ""
+    ],
+    [
+     "global sea levels",
+     "S"
+    ],
+    [
+     "would rise",
+     "V"
+    ],
+    [
+     "by about seven meters.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "melted: simple past in the if-clause"
+    ],
+    [
+     "V",
+     "would rise: unreal result"
+    ]
+   ],
+   "check": "Look at the result clause to choose the if-clause tense",
+   "rule": "Unreal or unlikely condition: If + simple past, would + base verb (If it snowed here, schools would close).",
+   "why": "'would rise' needs the simple past 'melted' in the if-clause",
+   "trap": {
+    "bad": "melts",
+    "badNote": "describes a real condition, but the result uses 'would'",
+    "good": "melted",
+    "goodNote": "= imagining the whole ice sheet melted"
+   },
+   "others": {
+    "0": "melts = simple present; it goes with 'will', not 'would'",
+    "2": "would melt = 'would' belongs in the result clause",
+    "3": "has melted = present perfect; it does not match 'would rise'"
+   }
+  }
+ },
+ {
+  "id": "P32-S12",
+  "part": "Part A: Structure",
+  "topic": "Double Comparative (the more ..., the more ...)",
+  "qtype": "S16",
+  "question": "_______ a climber goes, the colder and thinner the air becomes.",
+  "options": [
+   "Higher",
+   "The more high",
+   "As higher",
+   "The higher"
+  ],
+  "answer": 3,
+  "explanation": "A double comparative uses \"the + comparative ..., the + comparative,\" so \"The higher\" matches \"the colder.\" \"Higher\" lacks \"the,\" \"The more high\" uses \"more\" with a short adjective, and \"As higher\" uses the wrong word.",
+  "full": "The higher a climber goes, the colder and thinner the air becomes.",
+  "ex": {
+   "hint": "the + -er ..., the + -er (double comparative)",
+   "parse": [
+    [
+     "The higher",
+     "T"
+    ],
+    [
+     "a climber",
+     "S"
+    ],
+    [
+     "goes,",
+     "V"
+    ],
+    [
+     "the colder and thinner",
+     "O"
+    ],
+    [
+     "the air",
+     "S"
+    ],
+    [
+     "becomes.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The higher: first half of the double comparative"
+    ],
+    [
+     "O",
+     "the colder and thinner: second half"
+    ]
+   ],
+   "check": "If the second half starts with 'the + -er', the first half must too",
+   "rule": "Double comparative: The more you practice, the better you get. Both halves start with 'the' + comparative.",
+   "why": "'the colder' needs the partner 'The higher'",
+   "trap": {
+    "bad": "Higher",
+    "badNote": "is the right comparative, but the pattern needs 'the' in front",
+    "good": "The higher",
+    "goodNote": "= the + comparative, matching 'the colder'"
+   },
+   "others": {
+    "0": "Higher = the double comparative needs 'the' in both parts",
+    "1": "The more high = 'high' takes -er, not 'more'",
+    "2": "As higher = the pattern is 'the ... the', not 'as'"
+   }
+  }
+ },
+ {
+  "id": "P32-S13",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "Desert plants such as cacti avoid _______ water by storing it in thick stems and opening their pores only at night.",
+  "options": [
+   "lost",
+   "losing",
+   "to lose",
+   "lose"
+  ],
+  "answer": 1,
+  "explanation": "\"Avoid\" is followed by a gerund (-ing form), so \"avoid losing\" is correct. \"to lose,\" \"lose\" and \"lost\" are forms that \"avoid\" does not take.",
+  "full": "Desert plants such as cacti avoid losing water by storing it in thick stems and opening their pores only at night.",
+  "ex": {
+   "hint": "avoid + -ing",
+   "parse": [
+    [
+     "Desert plants",
+     "S"
+    ],
+    [
+     "such as cacti",
+     "X"
+    ],
+    [
+     "avoid",
+     "V"
+    ],
+    [
+     "losing",
+     "T"
+    ],
+    [
+     "water",
+     "O"
+    ],
+    [
+     "by storing it in thick stems and opening their pores only at night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "avoid: verb followed by a gerund"
+    ],
+    [
+     "T",
+     "losing: gerund after 'avoid'"
+    ]
+   ],
+   "check": "Check which form the verb before the blank takes",
+   "rule": "Verbs followed by -ing: avoid, enjoy, finish, consider, keep, mind. Verbs followed by to: want, decide, hope, plan, refuse.",
+   "why": "'avoid' takes the gerund 'losing'",
+   "trap": {
+    "bad": "to lose",
+    "badNote": "is common after many verbs, but 'avoid' takes -ing",
+    "good": "losing",
+    "goodNote": "= gerund after 'avoid'"
+   },
+   "others": {
+    "0": "lost = a past form cannot follow 'avoid'",
+    "2": "to lose = 'avoid' is followed by a gerund, not an infinitive",
+    "3": "lose = a base verb cannot follow 'avoid'"
+   }
+  }
+ },
+ {
+  "id": "P32-S14",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clause (when/after/once + -ing or V3)",
+  "qtype": "S05",
+  "question": "_______ the summit, the climbers spent only fifteen minutes there before starting the dangerous descent.",
+  "options": [
+   "After reaching",
+   "After they reaching",
+   "After to reach",
+   "After reached"
+  ],
+  "answer": 0,
+  "explanation": "A reduced adverb clause with \"after\" uses the -ing form when the subject is the same as in the main clause, so \"After reaching\" is correct. The other choices use a past form, add a subject, or add \"to.\"",
+  "full": "After reaching the summit, the climbers spent only fifteen minutes there before starting the dangerous descent.",
+  "ex": {
+   "hint": "After + -ing (same subject as the main clause)",
+   "parse": [
+    [
+     "After reaching",
+     "T"
+    ],
+    [
+     "the summit,",
+     "O"
+    ],
+    [
+     "the climbers",
+     "S"
+    ],
+    [
+     "spent",
+     "V"
+    ],
+    [
+     "only fifteen minutes there",
+     "O"
+    ],
+    [
+     "before starting the dangerous descent.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "After reaching: reduced time clause"
+    ],
+    [
+     "S",
+     "the climbers: the ones who reached the summit"
+    ]
+   ],
+   "check": "Check the form after after, before, while or when",
+   "rule": "A time clause can be reduced to after/before/while + -ing when its subject matches the main subject (After finishing the test, she left).",
+   "why": "the climbers reached the summit, so 'After reaching'",
+   "trap": {
+    "bad": "After reached",
+    "badNote": "has the past meaning, but after a preposition the verb takes -ing",
+    "good": "After reaching",
+    "goodNote": "= after they reached"
+   },
+   "others": {
+    "1": "After they reaching = a subject cannot go before -ing here",
+    "2": "After to reach = 'after' is not followed by 'to' + verb",
+    "3": "After reached = after a preposition, use -ing, not a past form"
+   }
+  }
+ },
+ {
+  "id": "P32-S15",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Place Expression or so/neither",
+  "qtype": "S13",
+  "question": "High above the tree line _______ a meadow of tiny flowers that bloom for only a few weeks each summer.",
+  "options": [
+   "it lies",
+   "lying",
+   "lies",
+   "lie"
+  ],
+  "answer": 2,
+  "explanation": "When a place expression begins the sentence, the verb can come before the subject, so \"High above the tree line lies a meadow\" is correct, with singular \"lies\" for \"a meadow.\" \"it lies\" adds a subject, \"lying\" is not a main verb, and \"lie\" is plural.",
+  "full": "High above the tree line lies a meadow of tiny flowers that bloom for only a few weeks each summer.",
+  "ex": {
+   "hint": "place expression at the front → verb + subject (lies a meadow)",
+   "parse": [
+    [
+     "High above the tree line",
+     ""
+    ],
+    [
+     "lies",
+     "T"
+    ],
+    [
+     "a meadow of tiny flowers",
+     "S"
+    ],
+    [
+     "that bloom for only a few weeks each summer.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "lies: verb placed before the subject"
+    ],
+    [
+     "S",
+     "a meadow of tiny flowers: singular subject after the verb"
+    ]
+   ],
+   "check": "After a place expression at the front, look for the subject after the verb",
+   "rule": "Inversion after place expressions: Around the corner stands a church. On the hill lies an old castle. The verb agrees with the subject that follows.",
+   "why": "the subject 'a meadow' comes after the verb, so singular 'lies'",
+   "trap": {
+    "bad": "it lies",
+    "badNote": "looks like a normal subject + verb, but the real subject is 'a meadow'",
+    "good": "lies",
+    "goodNote": "= verb before the singular subject"
+   },
+   "others": {
+    "0": "it lies = 'it' is an extra subject; 'a meadow' is the subject",
+    "1": "lying = an -ing form cannot be the main verb",
+    "3": "lie = plural verb; 'a meadow' is singular"
+   }
+  }
+ },
+ {
+  "id": "P32-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The amount of ice in the mountain glaciers of the Alps ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " decreased by more than half ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 1900, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the decline is ",
+    "underline": false
+   },
+   {
+    "text": "speeding",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " up.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "since",
+   "and",
+   "speeding"
+  ],
+  "answer": 0,
+  "correction": "have → has",
+  "explanation": "The subject is \"The amount,\" which is singular, so the verb should be \"has,\" not \"have.\" The phrase \"of ice in the mountain glaciers of the Alps\" does not change the subject.",
+  "full": "The amount of ice in the mountain glaciers of the Alps has decreased by more than half since 1900, and the decline is speeding up.",
+  "ex": {
+   "hint": "singular subject (amount) + long phrase → has",
+   "parse": [
+    [
+     "The amount",
+     "S"
+    ],
+    [
+     "of ice in the mountain glaciers of the Alps",
+     "X"
+    ],
+    [
+     "has decreased",
+     "T"
+    ],
+    [
+     "by more than half since 1900,",
+     ""
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "the decline",
+     "S"
+    ],
+    [
+     "is speeding up.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The amount: singular subject"
+    ],
+    [
+     "T",
+     "has decreased: singular verb"
+    ]
+   ],
+   "check": "Cross out the of-phrase, then check the verb",
+   "rule": "The verb agrees with the head noun of the subject, not with nouns in phrases after it (The number of cars has grown).",
+   "why": "'amount' is singular, so 'has'",
+   "trap": {
+    "bad": "have",
+    "badNote": "agrees with 'glaciers', but the subject is 'The amount'",
+    "good": "has",
+    "goodNote": "singular verb for 'The amount'"
+   },
+   "others": {
+    "1": "since: preposition before the starting point 1900",
+    "2": "and: joins the two clauses",
+    "3": "speeding: -ing form in 'is speeding up'"
+   }
+  }
+ },
+ {
+  "id": "P32-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "The Gobi Desert, which ",
+    "underline": false
+   },
+   {
+    "text": "stretches",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " across parts of China and Mongolia, is ",
+    "underline": false
+   },
+   {
+    "text": "one",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of the ",
+    "underline": false
+   },
+   {
+    "text": "few",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " deserts where dinosaur eggs have been found in ",
+    "underline": false
+   },
+   {
+    "text": "a large numbers",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "stretches",
+   "one",
+   "few",
+   "a large numbers"
+  ],
+  "answer": 3,
+  "correction": "a large numbers → large numbers",
+  "explanation": "\"A\" is used only with a singular noun, so \"a large numbers\" should be \"large numbers.\" \"few\" is correct in \"one of the few deserts.\"",
+  "full": "The Gobi Desert, which stretches across parts of China and Mongolia, is one of the few deserts where dinosaur eggs have been found in large numbers.",
+  "ex": {
+   "hint": "no 'a' before a plural noun",
+   "parse": [
+    [
+     "The Gobi Desert,",
+     "S"
+    ],
+    [
+     "which stretches across parts of China and Mongolia,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one of the few deserts",
+     "O"
+    ],
+    [
+     "where dinosaur eggs have been found",
+     "X"
+    ],
+    [
+     "in large numbers.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Gobi Desert: subject"
+    ],
+    [
+     "T",
+     "in large numbers: plural noun without 'a'"
+    ]
+   ],
+   "check": "Check that 'a' or 'an' comes only before a singular noun",
+   "rule": "a/an + singular countable noun (a large number). No article with plural nouns in a general phrase (in large numbers).",
+   "why": "'numbers' is plural, so drop 'a'",
+   "trap": {
+    "bad": "a large numbers",
+    "badNote": "mixes 'a large number' and 'large numbers'",
+    "good": "large numbers",
+    "goodNote": "the plural phrase without 'a'"
+   },
+   "others": {
+    "0": "stretches: singular verb for 'The Gobi Desert'",
+    "1": "one: used in 'one of the few deserts'",
+    "2": "few: used in 'the few', meaning 'the small number of'"
+   }
+  }
+ },
+ {
+  "id": "P32-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "The penguin colony returns each year to ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " same beach, and ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " pair builds ",
+    "underline": false
+   },
+   {
+    "text": "it's",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " nest ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " small stones.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "each",
+   "it's",
+   "from"
+  ],
+  "answer": 2,
+  "correction": "it's → its",
+  "explanation": "\"It's\" means \"it is\"; the possessive form is \"its,\" so \"it's nest\" should be \"its nest.\" \"each\" is correct before the singular noun \"pair.\"",
+  "full": "The penguin colony returns each year to the same beach, and each pair builds its nest from small stones.",
+  "ex": {
+   "hint": "possessive → its (no apostrophe)",
+   "parse": [
+    [
+     "The penguin colony",
+     "S"
+    ],
+    [
+     "returns",
+     "V"
+    ],
+    [
+     "each year to the same beach,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "each pair",
+     "S"
+    ],
+    [
+     "builds",
+     "V"
+    ],
+    [
+     "its nest",
+     "T"
+    ],
+    [
+     "from small stones.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "each pair: singular owner"
+    ],
+    [
+     "T",
+     "its: possessive pronoun"
+    ]
+   ],
+   "check": "Replace it's with 'it is' and see if it still makes sense",
+   "rule": "its = belonging to it (The bird built its nest). it's = it is or it has (It's cold).",
+   "why": "'it is nest' makes no sense, so 'its'",
+   "trap": {
+    "bad": "it's",
+    "badNote": "looks like a possessive, but the apostrophe means 'it is'",
+    "good": "its",
+    "goodNote": "possessive 'its'"
+   },
+   "others": {
+    "0": "the: article in 'the same beach'",
+    "1": "each: singular determiner before 'pair'",
+    "3": "from: preposition showing the material"
+   }
+  }
+ },
+ {
+  "id": "P32-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "Several ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "highest",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "mountain",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in the world ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " located in the Karakoram range.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "highest",
+   "mountain",
+   "are"
+  ],
+  "answer": 2,
+  "correction": "mountain → mountains",
+  "explanation": "\"Several of the\" is followed by a plural noun, so \"mountain\" should be \"mountains.\" \"are\" is correct as the plural verb.",
+  "full": "Several of the highest mountains in the world are located in the Karakoram range.",
+  "ex": {
+   "hint": "several of the + plural noun",
+   "parse": [
+    [
+     "Several of the highest mountains",
+     "T"
+    ],
+    [
+     "in the world",
+     "X"
+    ],
+    [
+     "are located",
+     "V"
+    ],
+    [
+     "in the Karakoram range.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "mountains: plural after 'several of the'"
+    ],
+    [
+     "V",
+     "are located: plural verb"
+    ]
+   ],
+   "check": "After several, many, few or one of the, check the noun's number",
+   "rule": "several / many / a few / both + plural noun (several mountains). one of the + plural noun (one of the mountains).",
+   "why": "'several of the' needs the plural 'mountains'",
+   "trap": {
+    "bad": "mountain",
+    "badNote": "matches 'the world', but 'several' needs a plural",
+    "good": "mountains",
+    "goodNote": "plural noun after 'several of the'"
+   },
+   "others": {
+    "0": "of: part of 'several of the'",
+    "1": "highest: superlative before the noun",
+    "3": "are: plural verb for 'several'"
+   }
+  }
+ },
+ {
+  "id": "P32-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "It is essential that every climber ",
+    "underline": false
+   },
+   {
+    "text": "carries",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " extra oxygen ",
+    "underline": false
+   },
+   {
+    "text": "above",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " eight thousand meters, ",
+    "underline": false
+   },
+   {
+    "text": "where",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the air is ",
+    "underline": false
+   },
+   {
+    "text": "dangerously",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " thin.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "carries",
+   "above",
+   "where",
+   "dangerously"
+  ],
+  "answer": 0,
+  "correction": "carries → carry",
+  "explanation": "After \"It is essential that,\" English uses the base form of the verb for every subject, so \"carries\" should be \"carry.\" \"dangerously\" is correct as an adverb describing \"thin.\"",
+  "full": "It is essential that every climber carry extra oxygen above eight thousand meters, where the air is dangerously thin.",
+  "ex": {
+   "hint": "It is essential that + subject + base verb",
+   "parse": [
+    [
+     "It is essential that",
+     ""
+    ],
+    [
+     "every climber",
+     "S"
+    ],
+    [
+     "carry",
+     "T"
+    ],
+    [
+     "extra oxygen",
+     "O"
+    ],
+    [
+     "above eight thousand meters,",
+     "X"
+    ],
+    [
+     "where the air is dangerously thin.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every climber: singular, but the verb still takes the base form"
+    ],
+    [
+     "T",
+     "carry: subjunctive base form"
+    ]
+   ],
+   "check": "After essential, important, necessary + that, use the base form",
+   "rule": "Subjunctive: It is essential/important/necessary/vital that + subject + base verb (It is vital that she be on time).",
+   "why": "after 'It is essential that', use 'carry'",
+   "trap": {
+    "bad": "carries",
+    "badNote": "agrees with 'every climber' normally, but this pattern takes the base form",
+    "good": "carry",
+    "goodNote": "base form in a subjunctive clause"
+   },
+   "others": {
+    "1": "above: preposition meaning 'higher than'",
+    "2": "where: relative adverb for the altitude",
+    "3": "dangerously: adverb describing 'thin'"
+   }
+  }
+ },
+ {
+  "id": "P32-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "Sand dunes ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " move several meters ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " year, and in some areas they ",
+    "underline": false
+   },
+   {
+    "text": "threaten",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "survive",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of entire villages.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "can",
+   "each",
+   "threaten",
+   "survive"
+  ],
+  "answer": 3,
+  "correction": "survive → survival",
+  "explanation": "After \"the\" and before \"of,\" a noun is needed, so the verb \"survive\" should be the noun \"survival.\" \"threaten\" is correct as the plural verb for \"they.\"",
+  "full": "Sand dunes can move several meters each year, and in some areas they threaten the survival of entire villages.",
+  "ex": {
+   "hint": "the + ___ + of → noun 'survival'",
+   "parse": [
+    [
+     "Sand dunes",
+     "S"
+    ],
+    [
+     "can move",
+     "V"
+    ],
+    [
+     "several meters each year,",
+     ""
+    ],
+    [
+     "and in some areas",
+     ""
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "threaten",
+     "V"
+    ],
+    [
+     "the survival",
+     "T"
+    ],
+    [
+     "of entire villages.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "threaten: needs a noun object"
+    ],
+    [
+     "T",
+     "the survival: noun after 'the'"
+    ]
+   ],
+   "check": "After 'the' and before 'of', expect a noun",
+   "rule": "Word forms: survive (verb), survival (noun), surviving (adjective/-ing). Articles are followed by nouns (the survival of species).",
+   "why": "'the ___ of' needs the noun 'survival'",
+   "trap": {
+    "bad": "survive",
+    "badNote": "has the right meaning, but it is a verb where a noun is needed",
+    "good": "survival",
+    "goodNote": "the noun 'survival'"
+   },
+   "others": {
+    "0": "can: modal of possibility",
+    "1": "each: singular determiner before 'year'",
+    "2": "threaten: plural present verb for 'they'"
+   }
+  }
+ },
+ {
+  "id": "P32-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "Expedition members were trained to ",
+    "underline": false
+   },
+   {
+    "text": "read",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " maps, ",
+    "underline": false
+   },
+   {
+    "text": "repair",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " equipment, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "treating",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " frostbite.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "read",
+   "repair",
+   "and",
+   "treating"
+  ],
+  "answer": 3,
+  "correction": "treating → treat",
+  "explanation": "All three items after \"to\" must be base verbs, so \"treating\" should be \"treat,\" parallel with \"read\" and \"repair.\"",
+  "full": "Expedition members were trained to read maps, repair equipment, and treat frostbite.",
+  "ex": {
+   "hint": "to + read, repair, and ___ → treat",
+   "parse": [
+    [
+     "Expedition members",
+     "S"
+    ],
+    [
+     "were trained",
+     "V"
+    ],
+    [
+     "to read maps, repair equipment, and",
+     "O"
+    ],
+    [
+     "treat",
+     "T"
+    ],
+    [
+     "frostbite.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "read, repair: base verbs in the list"
+    ],
+    [
+     "T",
+     "treat: a matching base verb"
+    ]
+   ],
+   "check": "Check that every item in the list has the same form",
+   "rule": "Parallel structure: items joined by and/or share one form (to cook, clean and shop; swimming, running and cycling).",
+   "why": "the list uses base verbs, so 'treat'",
+   "trap": {
+    "bad": "treating",
+    "badNote": "-ing is a common verb form, but it breaks the list of base verbs",
+    "good": "treat",
+    "goodNote": "base verb, parallel with the list"
+   },
+   "others": {
+    "0": "read: base verb after 'to'",
+    "1": "repair: base verb in the list",
+    "2": "and: joins the last item"
+   }
+  }
+ },
+ {
+  "id": "P32-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "Most climbers ",
+    "underline": false
+   },
+   {
+    "text": "spend",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " about ",
+    "underline": false
+   },
+   {
+    "text": "two month",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on Everest, ",
+    "underline": false
+   },
+   {
+    "text": "gradually",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " adapting to the altitude ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " attempting the summit.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "spend",
+   "two month",
+   "gradually",
+   "before"
+  ],
+  "answer": 1,
+  "correction": "two month → two months",
+  "explanation": "After a number greater than one, a countable noun is plural, so \"two month\" should be \"two months.\" \"gradually\" is correct as an adverb describing \"adapting.\"",
+  "full": "Most climbers spend about two months on Everest, gradually adapting to the altitude before attempting the summit.",
+  "ex": {
+   "hint": "number > 1 + plural noun",
+   "parse": [
+    [
+     "Most climbers",
+     "S"
+    ],
+    [
+     "spend",
+     "V"
+    ],
+    [
+     "about two months",
+     "T"
+    ],
+    [
+     "on Everest,",
+     "X"
+    ],
+    [
+     "gradually adapting to the altitude",
+     "X"
+    ],
+    [
+     "before attempting the summit.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "spend: needs a length of time"
+    ],
+    [
+     "T",
+     "two months: plural after 'two'"
+    ]
+   ],
+   "check": "Check the noun after a number",
+   "rule": "After a number greater than one, countable nouns are plural (two months, three days). As a compound adjective they stay singular (a two-month trip).",
+   "why": "'two' needs the plural 'months'",
+   "trap": {
+    "bad": "two month",
+    "badNote": "looks like 'a two-month stay', but here it is a noun, not an adjective",
+    "good": "two months",
+    "goodNote": "plural noun after a number"
+   },
+   "others": {
+    "0": "spend: plural present verb for 'climbers'",
+    "2": "gradually: adverb meaning 'slowly, step by step'",
+    "3": "before: preposition followed by a gerund"
+   }
+  }
+ },
+ {
+  "id": "P32-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Many",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " mountain villages survived harsh winters ",
+    "underline": false
+   },
+   {
+    "text": "because of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " their residents stored food ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "underground",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cellars.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Many",
+   "because of",
+   "in",
+   "underground"
+  ],
+  "answer": 1,
+  "correction": "because of → because",
+  "explanation": "A full clause (\"their residents stored food\") follows, so the conjunction \"because\" is needed instead of the preposition \"because of.\" \"in\" is correct as a preposition of place.",
+  "full": "Many mountain villages survived harsh winters because their residents stored food in underground cellars.",
+  "ex": {
+   "hint": "clause follows → because (not because of)",
+   "parse": [
+    [
+     "Many mountain villages",
+     "S"
+    ],
+    [
+     "survived",
+     "V"
+    ],
+    [
+     "harsh winters",
+     "O"
+    ],
+    [
+     "because",
+     "T"
+    ],
+    [
+     "their residents",
+     "S"
+    ],
+    [
+     "stored",
+     "V"
+    ],
+    [
+     "food in underground cellars.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "because: conjunction before a clause"
+    ],
+    [
+     "S",
+     "their residents: subject of the clause that follows"
+    ]
+   ],
+   "check": "Check whether a noun phrase or a subject + verb follows",
+   "rule": "because + clause (because it rained); because of + noun phrase (because of the rain).",
+   "why": "a subject and verb follow, so 'because'",
+   "trap": {
+    "bad": "because of",
+    "badNote": "has the right meaning, but 'because of' needs a noun phrase",
+    "good": "because",
+    "goodNote": "conjunction before a clause"
+   },
+   "others": {
+    "0": "Many: quantifier before 'mountain villages'",
+    "2": "in: preposition of place",
+    "3": "underground: adjective describing the cellars"
+   }
+  }
+ },
+ {
+  "id": "P32-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "Some parts of the desert ",
+    "underline": false
+   },
+   {
+    "text": "receive",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " so little rain that ",
+    "underline": false
+   },
+   {
+    "text": "almost",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "nothing",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " grows there, and visitors can travel for days without seeing ",
+    "underline": false
+   },
+   {
+    "text": "no",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " plants at all.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "receive",
+   "almost",
+   "nothing",
+   "no"
+  ],
+  "answer": 3,
+  "correction": "no → any",
+  "explanation": "\"Without\" is already negative, so \"without seeing no plants\" is a double negative; \"no\" should be \"any.\" \"nothing\" is correct as the subject of \"grows.\"",
+  "full": "Some parts of the desert receive so little rain that almost nothing grows there, and visitors can travel for days without seeing any plants at all.",
+  "ex": {
+   "hint": "without + any (not 'no')",
+   "parse": [
+    [
+     "Some parts of the desert",
+     "S"
+    ],
+    [
+     "receive",
+     "V"
+    ],
+    [
+     "so little rain",
+     ""
+    ],
+    [
+     "that almost nothing grows there,",
+     "X"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "visitors",
+     "S"
+    ],
+    [
+     "can travel",
+     "V"
+    ],
+    [
+     "for days",
+     ""
+    ],
+    [
+     "without seeing any plants at all.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can travel: main verb"
+    ],
+    [
+     "T",
+     "without seeing any plants: one negative only"
+    ]
+   ],
+   "check": "Count the negative words in the clause",
+   "rule": "Use only one negative word: without, never, hardly and no already make the clause negative, so use any, ever, anything after them.",
+   "why": "'without' is negative, so 'any'",
+   "trap": {
+    "bad": "no",
+    "badNote": "sounds strong, but with 'without' it makes a double negative",
+    "good": "any",
+    "goodNote": "'any' after a negative word"
+   },
+   "others": {
+    "0": "receive: plural verb for 'parts'",
+    "1": "almost: adverb before 'nothing'",
+    "2": "nothing: pronoun meaning 'not anything', subject of 'grows'"
+   }
+  }
+ },
+ {
+  "id": "P32-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "experienced",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " guide ",
+    "underline": false
+   },
+   {
+    "text": "warned",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " my friend and ",
+    "underline": false
+   },
+   {
+    "text": "I",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " not to cross the glacier ",
+    "underline": false
+   },
+   {
+    "text": "alone",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "experienced",
+   "warned",
+   "I",
+   "alone"
+  ],
+  "answer": 2,
+  "correction": "I → me",
+  "explanation": "After the verb \"warned,\" the object pronoun is needed, so \"my friend and I\" should be \"my friend and me.\" \"alone\" is correct as an adverb.",
+  "full": "The experienced guide warned my friend and me not to cross the glacier alone.",
+  "ex": {
+   "hint": "verb + object pronoun → me",
+   "parse": [
+    [
+     "The experienced guide",
+     "S"
+    ],
+    [
+     "warned",
+     "V"
+    ],
+    [
+     "my friend and me",
+     "T"
+    ],
+    [
+     "not to cross the glacier alone.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "warned: needs an object"
+    ],
+    [
+     "T",
+     "me: object pronoun"
+    ]
+   ],
+   "check": "Remove 'my friend and' and read the pronoun alone",
+   "rule": "Use I as a subject and me as an object (He warned me; He warned my friend and me).",
+   "why": "'warned I' is wrong; the object form is 'me'",
+   "trap": {
+    "bad": "I",
+    "badNote": "sounds polite, but here the pronoun is an object",
+    "good": "me",
+    "goodNote": "object pronoun after a verb"
+   },
+   "others": {
+    "0": "experienced: adjective describing the guide",
+    "1": "warned: simple past main verb",
+    "3": "alone: adverb meaning 'without others'"
+   }
+  }
+ },
+ {
+  "id": "P32-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "Scientists believe that ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of the Sahara ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " once green, because rock paintings that ",
+    "underline": false
+   },
+   {
+    "text": "have discovered",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in the region show ",
+    "underline": false
+   },
+   {
+    "text": "herds",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of grazing cattle.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "much",
+   "was",
+   "have discovered",
+   "herds"
+  ],
+  "answer": 2,
+  "correction": "have discovered → have been discovered",
+  "explanation": "The paintings did not discover anything; researchers discovered them, so the passive \"have been discovered\" is needed. \"was\" is correct as the past verb for \"much of the Sahara.\"",
+  "full": "Scientists believe that much of the Sahara was once green, because rock paintings that have been discovered in the region show herds of grazing cattle.",
+  "ex": {
+   "hint": "paintings receive the action → have been + V3",
+   "parse": [
+    [
+     "Scientists",
+     "S"
+    ],
+    [
+     "believe",
+     "V"
+    ],
+    [
+     "that",
+     ""
+    ],
+    [
+     "much of the Sahara",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "once green,",
+     "O"
+    ],
+    [
+     "because",
+     ""
+    ],
+    [
+     "rock paintings",
+     "S"
+    ],
+    [
+     "that have been discovered in the region",
+     "T"
+    ],
+    [
+     "show",
+     "V"
+    ],
+    [
+     "herds of grazing cattle.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "rock paintings: receive the action"
+    ],
+    [
+     "T",
+     "have been discovered: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject of the clause does the action",
+   "rule": "Passive = be + V3 in the needed tense; present perfect passive = have/has been + V3 (Many fossils have been found here).",
+   "why": "people discovered the paintings, so 'have been discovered'",
+   "trap": {
+    "bad": "have discovered",
+    "badNote": "has the right tense, but active voice makes the paintings the discoverers",
+    "good": "have been discovered",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "much: quantifier for a part of the Sahara",
+    "1": "was: past verb for 'much of the Sahara'",
+    "3": "herds: plural noun after 'show'"
+   }
+  }
+ },
+ {
+  "id": "P32-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "Strong desert winds carve rocks into strange shapes, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "these",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "natural",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "phenomenon",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " attract many visitors.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "and",
+   "these",
+   "natural",
+   "phenomenon"
+  ],
+  "answer": 3,
+  "correction": "phenomenon → phenomena",
+  "explanation": "\"These\" and the verb \"attract\" are plural, so the plural form \"phenomena\" is needed instead of the singular \"phenomenon.\" \"these\" is correct as the plural determiner.",
+  "full": "Strong desert winds carve rocks into strange shapes, and these natural phenomena attract many visitors.",
+  "ex": {
+   "hint": "these + plural → phenomena",
+   "parse": [
+    [
+     "Strong desert winds",
+     "S"
+    ],
+    [
+     "carve",
+     "V"
+    ],
+    [
+     "rocks into strange shapes,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "these natural phenomena",
+     "T"
+    ],
+    [
+     "attract",
+     "V"
+    ],
+    [
+     "many visitors.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "these natural phenomena: plural subject"
+    ],
+    [
+     "V",
+     "attract: plural verb"
+    ]
+   ],
+   "check": "Check irregular plurals after these, those or many",
+   "rule": "Some nouns have Greek or Latin plurals: phenomenon → phenomena, criterion → criteria, analysis → analyses.",
+   "why": "'these' and 'attract' need the plural 'phenomena'",
+   "trap": {
+    "bad": "phenomenon",
+    "badNote": "looks like a normal noun, but its plural is 'phenomena'",
+    "good": "phenomena",
+    "goodNote": "the irregular plural"
+   },
+   "others": {
+    "0": "and: joins the two clauses",
+    "1": "these: plural determiner",
+    "2": "natural: adjective before the noun"
+   }
+  }
+ },
+ {
+  "id": "P32-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If the climbers ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " turned back when the storm ",
+    "underline": false
+   },
+   {
+    "text": "began",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "all",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of them ",
+    "underline": false
+   },
+   {
+    "text": "would survive",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "began",
+   "all",
+   "would survive"
+  ],
+  "answer": 3,
+  "correction": "would survive → would have survived",
+  "explanation": "An unreal past condition (\"If ... had turned back\") takes \"would have\" + past participle in the result, so \"would survive\" should be \"would have survived.\" \"began\" is correct in the simple past.",
+  "full": "If the climbers had turned back when the storm began, all of them would have survived.",
+  "ex": {
+   "hint": "if + had + V3 → would have + V3",
+   "parse": [
+    [
+     "If",
+     ""
+    ],
+    [
+     "the climbers",
+     "S"
+    ],
+    [
+     "had turned back",
+     "V"
+    ],
+    [
+     "when the storm began,",
+     "X"
+    ],
+    [
+     "all of them",
+     "S"
+    ],
+    [
+     "would have survived.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had turned back: unreal past condition"
+    ],
+    [
+     "T",
+     "would have survived: unreal past result"
+    ]
+   ],
+   "check": "Match the result clause to a past-perfect if-clause",
+   "rule": "Unreal past: If + had + V3, would/could/might have + V3 (If they had left earlier, they would have arrived on time).",
+   "why": "the condition is about the past, so 'would have survived'",
+   "trap": {
+    "bad": "would survive",
+    "badNote": "fits an unreal present, but the climb is in the past",
+    "good": "would have survived",
+    "goodNote": "would have + V3 for an unreal past result"
+   },
+   "others": {
+    "0": "had: helper of the past perfect in the if-clause",
+    "1": "began: simple past in the when-clause",
+    "2": "all: quantifier in 'all of them'"
+   }
+  }
+ },
+ {
+  "id": "P32-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "Among the plants ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " grow ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the tundra ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " mosses, lichens and ",
+    "underline": false
+   },
+   {
+    "text": "low",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " shrubs.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "in",
+   "is",
+   "low"
+  ],
+  "answer": 2,
+  "correction": "is → are",
+  "explanation": "In this inverted sentence the subject comes after the verb, and the subject \"mosses, lichens and low shrubs\" is plural, so \"is\" should be \"are.\" \"that\" is correct as the relative pronoun for \"the plants.\"",
+  "full": "Among the plants that grow in the tundra are mosses, lichens and low shrubs.",
+  "ex": {
+   "hint": "inverted sentence: verb agrees with the subject after it",
+   "parse": [
+    [
+     "Among the plants that grow in the tundra",
+     "X"
+    ],
+    [
+     "are",
+     "T"
+    ],
+    [
+     "mosses, lichens and low shrubs.",
+     "S"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "are: plural verb before the subject"
+    ],
+    [
+     "S",
+     "mosses, lichens and low shrubs: plural subject"
+    ]
+   ],
+   "check": "When a phrase starts the sentence, find the subject after the verb",
+   "rule": "In inverted sentences (Among the ... are ...; On the hill stands ...), the verb agrees with the subject that follows it.",
+   "why": "the subject after the verb is plural, so 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "agrees with 'tundra', but the real subject comes after the verb",
+    "good": "are",
+    "goodNote": "plural verb for a plural subject"
+   },
+   "others": {
+    "0": "that: relative pronoun for 'the plants'",
+    "1": "in: preposition of place",
+    "3": "low: adjective describing 'shrubs'"
+   }
+  }
+ },
+ {
+  "id": "P32-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Desert animals survive ",
+    "underline": false
+   },
+   {
+    "text": "either",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " by ",
+    "underline": false
+   },
+   {
+    "text": "staying",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " underground during the day ",
+    "underline": false
+   },
+   {
+    "text": "or",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to get",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " water from their food.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "either",
+   "staying",
+   "or",
+   "to get"
+  ],
+  "answer": 3,
+  "correction": "to get → by getting",
+  "explanation": "The parts joined by \"either ... or\" must have the same form, so \"to get\" should be \"by getting,\" parallel with \"by staying.\" \"either\" is correct as the first part of the pair.",
+  "full": "Desert animals survive either by staying underground during the day or by getting water from their food.",
+  "ex": {
+   "hint": "either by + -ing ... or by + -ing",
+   "parse": [
+    [
+     "Desert animals",
+     "S"
+    ],
+    [
+     "survive",
+     "V"
+    ],
+    [
+     "either by staying underground during the day",
+     ""
+    ],
+    [
+     "or",
+     ""
+    ],
+    [
+     "by getting",
+     "T"
+    ],
+    [
+     "water from their food.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "survive: main verb"
+    ],
+    [
+     "T",
+     "by getting: parallel with 'by staying'"
+    ]
+   ],
+   "check": "Check that the parts after 'either' and 'or' match",
+   "rule": "Paired conjunctions join parallel parts: either by train or by bus; both to read and to write.",
+   "why": "'either by staying' needs 'or by getting'",
+   "trap": {
+    "bad": "to get",
+    "badNote": "shows purpose, but it does not match 'by staying'",
+    "good": "by getting",
+    "goodNote": "parallel 'by + -ing'"
+   },
+   "others": {
+    "0": "either: first part of 'either ... or'",
+    "1": "staying: gerund after 'by'",
+    "2": "or: second part of the pair"
+   }
+  }
+ },
+ {
+  "id": "P32-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "Temperatures in the desert drop ",
+    "underline": false
+   },
+   {
+    "text": "rapid",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " after sunset, ",
+    "underline": false
+   },
+   {
+    "text": "so",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " nights can be ",
+    "underline": false
+   },
+   {
+    "text": "surprisingly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "cold",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "rapid",
+   "so",
+   "surprisingly",
+   "cold"
+  ],
+  "answer": 0,
+  "correction": "rapid → rapidly",
+  "explanation": "The word describes how temperatures drop, a verb, so it must be the adverb \"rapidly,\" not the adjective \"rapid.\" \"surprisingly\" is correct as an adverb describing \"cold.\"",
+  "full": "Temperatures in the desert drop rapidly after sunset, so nights can be surprisingly cold.",
+  "ex": {
+   "hint": "describes a verb (drop) → adverb (-ly)",
+   "parse": [
+    [
+     "Temperatures",
+     "S"
+    ],
+    [
+     "in the desert",
+     "X"
+    ],
+    [
+     "drop rapidly",
+     "T"
+    ],
+    [
+     "after sunset,",
+     ""
+    ],
+    [
+     "so",
+     ""
+    ],
+    [
+     "nights",
+     "S"
+    ],
+    [
+     "can be",
+     "V"
+    ],
+    [
+     "surprisingly cold.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "drop: verb being described"
+    ],
+    [
+     "T",
+     "rapidly: adverb describing 'drop'"
+    ]
+   ],
+   "check": "Ask what the word describes: a noun or a verb?",
+   "rule": "Adjectives describe nouns (a rapid drop); adverbs describe verbs, adjectives and other adverbs (drop rapidly, surprisingly cold).",
+   "why": "'drop' is a verb, so 'rapidly'",
+   "trap": {
+    "bad": "rapid",
+    "badNote": "means the right thing, but an adjective cannot describe a verb",
+    "good": "rapidly",
+    "goodNote": "adverb for a verb"
+   },
+   "others": {
+    "1": "so: conjunction showing the result",
+    "2": "surprisingly: adverb before the adjective 'cold'",
+    "3": "cold: adjective after 'be'"
+   }
+  }
+ },
+ {
+  "id": "P32-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "The Matterhorn, ",
+    "underline": false
+   },
+   {
+    "text": "whose",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " sharp peak ",
+    "underline": false
+   },
+   {
+    "text": "it rises",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " above the Swiss town of Zermatt, ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " first climbed ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " 1865.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "whose",
+   "it rises",
+   "was",
+   "in"
+  ],
+  "answer": 1,
+  "correction": "it rises → rises",
+  "explanation": "In the relative clause, \"sharp peak\" is already the subject, so the extra pronoun \"it\" must be removed: \"it rises\" should be \"rises.\" \"whose\" is correct as the possessive relative pronoun.",
+  "full": "The Matterhorn, whose sharp peak rises above the Swiss town of Zermatt, was first climbed in 1865.",
+  "ex": {
+   "hint": "subject already in the clause → no extra 'it'",
+   "parse": [
+    [
+     "The Matterhorn,",
+     "S"
+    ],
+    [
+     "whose sharp peak rises above the Swiss town of Zermatt,",
+     "T"
+    ],
+    [
+     "was first climbed",
+     "V"
+    ],
+    [
+     "in 1865.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Matterhorn: main subject"
+    ],
+    [
+     "T",
+     "whose sharp peak rises: relative clause with no extra pronoun"
+    ]
+   ],
+   "check": "Check that a relative clause has only one subject",
+   "rule": "Do not add a pronoun to repeat a subject already given (the peak, which it rises → the peak, which rises).",
+   "why": "'sharp peak' is the subject of 'rises', so 'it' is extra",
+   "trap": {
+    "bad": "it rises",
+    "badNote": "seems to clarify, but the clause already has a subject",
+    "good": "rises",
+    "goodNote": "no extra pronoun"
+   },
+   "others": {
+    "0": "whose: possessive relative pronoun for the Matterhorn",
+    "2": "was: past passive helper",
+    "3": "in: preposition before a year"
+   }
+  }
+ },
+ {
+  "id": "P32-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "Scientists drill deep into the Antarctic ice ",
+    "underline": false
+   },
+   {
+    "text": "for study",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " air bubbles ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " were trapped ",
+    "underline": false
+   },
+   {
+    "text": "hundreds",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of thousands of years ",
+    "underline": false
+   },
+   {
+    "text": "ago",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "for study",
+   "that",
+   "hundreds",
+   "ago"
+  ],
+  "answer": 0,
+  "correction": "for study → to study",
+  "explanation": "Purpose is expressed with \"to\" + base verb, so \"for study\" should be \"to study.\" \"ago\" is correct after a length of time.",
+  "full": "Scientists drill deep into the Antarctic ice to study air bubbles that were trapped hundreds of thousands of years ago.",
+  "ex": {
+   "hint": "purpose → to + base verb",
+   "parse": [
+    [
+     "Scientists",
+     "S"
+    ],
+    [
+     "drill",
+     "V"
+    ],
+    [
+     "deep into the Antarctic ice",
+     "X"
+    ],
+    [
+     "to study",
+     "T"
+    ],
+    [
+     "air bubbles",
+     "O"
+    ],
+    [
+     "that were trapped hundreds of thousands of years ago.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "drill: main verb"
+    ],
+    [
+     "T",
+     "to study: infinitive of purpose"
+    ]
+   ],
+   "check": "When the phrase gives a purpose, check for 'to' + verb",
+   "rule": "Infinitive of purpose: to + base verb (He came to help). 'for' + noun or -ing (for research, for studying).",
+   "why": "the purpose needs 'to study'",
+   "trap": {
+    "bad": "for study",
+    "badNote": "'for' can show purpose, but not before a base verb",
+    "good": "to study",
+    "goodNote": "infinitive of purpose"
+   },
+   "others": {
+    "1": "that: relative pronoun for 'air bubbles'",
+    "2": "hundreds: plural with 'of thousands' when no exact number is given",
+    "3": "ago: follows a length of time"
+   }
+  }
+ },
+ {
+  "id": "P32-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "The camel is well adapted ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " desert life, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " it is ",
+    "underline": false
+   },
+   {
+    "text": "capable to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " going for days ",
+    "underline": false
+   },
+   {
+    "text": "without",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " water.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "to",
+   "and",
+   "capable to",
+   "without"
+  ],
+  "answer": 2,
+  "correction": "capable to → capable of",
+  "explanation": "The fixed expression is \"capable of\" + -ing, so \"capable to\" should be \"capable of.\" \"adapted to\" is correct, because \"adapt\" takes \"to.\"",
+  "full": "The camel is well adapted to desert life, and it is capable of going for days without water.",
+  "ex": {
+   "hint": "capable + of + -ing",
+   "parse": [
+    [
+     "The camel",
+     "S"
+    ],
+    [
+     "is well adapted",
+     "V"
+    ],
+    [
+     "to desert life,",
+     "O"
+    ],
+    [
+     "and",
+     ""
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "capable of going",
+     "T"
+    ],
+    [
+     "for days without water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb before 'capable'"
+    ],
+    [
+     "T",
+     "capable of: fixed preposition"
+    ]
+   ],
+   "check": "Check fixed adjective + preposition pairs",
+   "rule": "Fixed expressions: capable of, afraid of, interested in, adapted to, similar to, different from.",
+   "why": "'capable' takes 'of', followed by -ing",
+   "trap": {
+    "bad": "capable to",
+    "badNote": "sounds like 'able to', but 'capable' takes 'of'",
+    "good": "capable of",
+    "goodNote": "the fixed pair 'capable of'"
+   },
+   "others": {
+    "0": "to: preposition in 'adapted to'",
+    "1": "and: joins the two clauses",
+    "3": "without: preposition meaning 'not having'"
+   }
+  }
+ },
+ {
+  "id": "P32-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "Roald Amundsen, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " led the first expedition to reach the South Pole, ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " earlier sailed through ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Northwest Passage ",
+    "underline": false
+   },
+   {
+    "text": "as well",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which",
+   "had",
+   "the",
+   "as well"
+  ],
+  "answer": 0,
+  "correction": "which → who",
+  "explanation": "Amundsen is a person, so the relative pronoun must be \"who,\" not \"which.\" \"had\" is correct because the sailing came before the Pole expedition.",
+  "full": "Roald Amundsen, who led the first expedition to reach the South Pole, had earlier sailed through the Northwest Passage as well.",
+  "ex": {
+   "hint": "person → who",
+   "parse": [
+    [
+     "Roald Amundsen,",
+     "S"
+    ],
+    [
+     "who led the first expedition to reach the South Pole,",
+     "T"
+    ],
+    [
+     "had earlier sailed",
+     "V"
+    ],
+    [
+     "through the Northwest Passage as well.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Roald Amundsen: a person"
+    ],
+    [
+     "T",
+     "who: relative pronoun for a person"
+    ]
+   ],
+   "check": "Check whether the relative pronoun refers to a person or a thing",
+   "rule": "who for people, which for things, that for both in restrictive clauses, whose for possession.",
+   "why": "Amundsen is a person, so 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "can start a clause, but it is used for things",
+    "good": "who",
+    "goodNote": "'who' for a person"
+   },
+   "others": {
+    "1": "had: helper of the past perfect 'had sailed'",
+    "2": "the: article in 'the Northwest Passage'",
+    "3": "as well: means 'also'"
+   }
+  }
+ },
+ {
+  "id": "P32-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "The water in ",
+    "underline": false
+   },
+   {
+    "text": "some",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " desert lakes is ",
+    "underline": false
+   },
+   {
+    "text": "as salty than",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " seawater, ",
+    "underline": false
+   },
+   {
+    "text": "so",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " very few ",
+    "underline": false
+   },
+   {
+    "text": "animals",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " can live in it.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "some",
+   "as salty than",
+   "so",
+   "animals"
+  ],
+  "answer": 1,
+  "correction": "as salty than → as salty as",
+  "explanation": "An equal comparison uses \"as ... as,\" so \"as salty than\" should be \"as salty as.\" \"so\" is correct, showing the result.",
+  "full": "The water in some desert lakes is as salty as seawater, so very few animals can live in it.",
+  "ex": {
+   "hint": "as + adjective + as",
+   "parse": [
+    [
+     "The water",
+     "S"
+    ],
+    [
+     "in some desert lakes",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "as salty as",
+     "T"
+    ],
+    [
+     "seawater,",
+     "O"
+    ],
+    [
+     "so",
+     ""
+    ],
+    [
+     "very few animals",
+     "S"
+    ],
+    [
+     "can live",
+     "V"
+    ],
+    [
+     "in it.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "as salty as: equal comparison"
+    ]
+   ],
+   "check": "Check that 'as' is followed by 'as', and an -er form by 'than'",
+   "rule": "Equal: as + adjective + as. Unequal: adjective-er / more + adjective + than.",
+   "why": "'as salty' needs the partner 'as'",
+   "trap": {
+    "bad": "as salty than",
+    "badNote": "mixes two comparison patterns",
+    "good": "as salty as",
+    "goodNote": "'as ... as' for an equal comparison"
+   },
+   "others": {
+    "0": "some: determiner before 'desert lakes'",
+    "2": "so: conjunction showing the result",
+    "3": "animals: plural noun after 'very few'"
+   }
+  }
+ },
+ {
+  "id": "P32-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "Climbers often ",
+    "underline": false
+   },
+   {
+    "text": "begin",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "twelve-hours",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " climb to the summit ",
+    "underline": false
+   },
+   {
+    "text": "shortly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " after ",
+    "underline": false
+   },
+   {
+    "text": "midnight",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "begin",
+   "twelve-hours",
+   "shortly",
+   "midnight"
+  ],
+  "answer": 1,
+  "correction": "twelve-hours → twelve-hour",
+  "explanation": "A number + noun used as an adjective before a noun stays singular, so \"twelve-hours\" should be \"twelve-hour.\" \"shortly\" is correct, meaning \"soon.\"",
+  "full": "Climbers often begin the twelve-hour climb to the summit shortly after midnight.",
+  "ex": {
+   "hint": "number + noun before a noun → singular (twelve-hour)",
+   "parse": [
+    [
+     "Climbers",
+     "S"
+    ],
+    [
+     "often begin",
+     "V"
+    ],
+    [
+     "the twelve-hour climb",
+     "T"
+    ],
+    [
+     "to the summit",
+     "X"
+    ],
+    [
+     "shortly after midnight.",
+     ""
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "often begin: main verb"
+    ],
+    [
+     "T",
+     "twelve-hour: compound adjective without -s"
+    ]
+   ],
+   "check": "Is the number + noun used before another noun?",
+   "rule": "Compound adjectives with numbers take no -s (a five-day trip, a twelve-hour shift).",
+   "why": "'twelve-hour' describes 'climb', so no -s",
+   "trap": {
+    "bad": "twelve-hours",
+    "badNote": "the climb lasts many hours, but as an adjective the word stays singular",
+    "good": "twelve-hour",
+    "goodNote": "compound adjective without -s"
+   },
+   "others": {
+    "0": "begin: plural present verb for 'climbers'",
+    "2": "shortly: adverb meaning 'soon'",
+    "3": "midnight: noun after 'after'"
+   }
+  }
+ },
+ {
+  "id": "P32-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Although Everest ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the highest mountain above sea level, Mauna Kea in Hawaii ",
+    "underline": false
+   },
+   {
+    "text": "is more tall",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " when measured ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " base on the ocean floor.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "is more tall",
+   "from",
+   "its"
+  ],
+  "answer": 1,
+  "correction": "is more tall → is taller",
+  "explanation": "Short adjectives like \"tall\" form the comparative with -er, so \"more tall\" should be \"taller.\" \"from\" is correct in \"measured from its base.\"",
+  "full": "Although Everest is the highest mountain above sea level, Mauna Kea in Hawaii is taller when measured from its base on the ocean floor.",
+  "ex": {
+   "hint": "one-syllable adjective → -er (taller)",
+   "parse": [
+    [
+     "Although",
+     ""
+    ],
+    [
+     "Everest",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the highest mountain above sea level,",
+     "O"
+    ],
+    [
+     "Mauna Kea",
+     "S"
+    ],
+    [
+     "in Hawaii",
+     "X"
+    ],
+    [
+     "is taller",
+     "T"
+    ],
+    [
+     "when measured from its base on the ocean floor.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Mauna Kea: subject"
+    ],
+    [
+     "T",
+     "is taller: comparative of a short adjective"
+    ]
+   ],
+   "check": "Count the syllables of the adjective",
+   "rule": "One-syllable adjectives take -er/-est (taller, tallest); longer ones take more/most (more beautiful).",
+   "why": "'tall' is short, so 'taller'",
+   "trap": {
+    "bad": "is more tall",
+    "badNote": "'more' works for long adjectives, but 'tall' takes -er",
+    "good": "is taller",
+    "goodNote": "-er comparative"
+   },
+   "others": {
+    "0": "is: verb for 'Everest'",
+    "2": "from: preposition in 'measured from'",
+    "3": "its: singular possessive for Mauna Kea"
+   }
+  }
+ },
+ {
+  "id": "P32-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "Most",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " all of Antarctica ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " covered by ice that ",
+    "underline": false
+   },
+   {
+    "text": "averages",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " more than two kilometers in ",
+    "underline": false
+   },
+   {
+    "text": "thickness",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Most",
+   "is",
+   "averages",
+   "thickness"
+  ],
+  "answer": 0,
+  "correction": "Most → Almost",
+  "explanation": "\"Almost\" means \"nearly\" and can come before \"all,\" while \"most\" cannot, so \"Most all\" should be \"Almost all.\" \"averages\" is correct as a verb meaning \"has an average of.\"",
+  "full": "Almost all of Antarctica is covered by ice that averages more than two kilometers in thickness.",
+  "ex": {
+   "hint": "___ all → Almost (not Most)",
+   "parse": [
+    [
+     "Almost all of Antarctica",
+     "T"
+    ],
+    [
+     "is covered",
+     "V"
+    ],
+    [
+     "by ice",
+     "X"
+    ],
+    [
+     "that averages more than two kilometers in thickness.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Almost all: adverb before 'all'"
+    ],
+    [
+     "V",
+     "is covered: passive main verb"
+    ]
+   ],
+   "check": "Check which word can come before 'all'",
+   "rule": "almost = nearly (almost all, almost every). most = the greatest part (most of the ice). 'Most all' is not standard written English.",
+   "why": "'all' needs 'Almost' before it",
+   "trap": {
+    "bad": "Most",
+    "badNote": "sounds natural in speech, but written English uses 'almost all'",
+    "good": "Almost",
+    "goodNote": "'almost' meaning 'nearly'"
+   },
+   "others": {
+    "1": "is: singular verb for 'all of Antarctica'",
+    "2": "averages: verb meaning 'has an average of'",
+    "3": "thickness: noun after 'in'"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -161173,6 +164943,52 @@ const testPackages = [
    "P31-W23",
    "P31-W24",
    "P31-W25"
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Test 32 — Mountains, Deserts & Polar Regions",
+  "questionIds": [
+   "P32-S01",
+   "P32-S02",
+   "P32-S03",
+   "P32-S04",
+   "P32-S05",
+   "P32-S06",
+   "P32-S07",
+   "P32-S08",
+   "P32-S09",
+   "P32-S10",
+   "P32-S11",
+   "P32-S12",
+   "P32-S13",
+   "P32-S14",
+   "P32-S15",
+   "P32-W01",
+   "P32-W02",
+   "P32-W03",
+   "P32-W04",
+   "P32-W05",
+   "P32-W06",
+   "P32-W07",
+   "P32-W08",
+   "P32-W09",
+   "P32-W10",
+   "P32-W11",
+   "P32-W12",
+   "P32-W13",
+   "P32-W14",
+   "P32-W15",
+   "P32-W16",
+   "P32-W17",
+   "P32-W18",
+   "P32-W19",
+   "P32-W20",
+   "P32-W21",
+   "P32-W22",
+   "P32-W23",
+   "P32-W24",
+   "P32-W25"
   ]
  }
 ];
