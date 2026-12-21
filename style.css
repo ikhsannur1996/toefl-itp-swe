@@ -132,12 +132,15 @@ button { cursor: pointer; touch-action: manipulation; }
 /* ===== Home ===== */
 .home {
   display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "continue" "stats" "mode" "tests" "review";
+  grid-template-areas: "continue" "stats" "mode" "tenses" "tests" "review";
 }
 .area-continue { grid-area: continue; }
 .area-stats { grid-area: stats; }
 .area-mode { grid-area: mode; }
 .area-tests { grid-area: tests; }
+.area-tenses { grid-area: tenses; }
+.panel-sub { font-size: 0.86rem; color: var(--muted); line-height: 1.45; margin-top: -4px; }
+.panel-tag { font-size: 0.72rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); white-space: nowrap; }
 .area-review { grid-area: review; }
 
 .continue-card {
@@ -361,7 +364,7 @@ kbd { font-family: inherit; font-size: 0.75rem; font-weight: 700; padding: 1px 6
 @media (min-width: 768px) {
   .home {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-areas: "continue continue" "stats stats" "mode review" "tests tests";
+    grid-template-areas: "continue continue" "stats stats" "mode review" "tenses tenses" "tests tests";
     align-items: start;
   }
   .test-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
@@ -372,8 +375,8 @@ kbd { font-family: inherit; font-size: 0.75rem; font-weight: 700; padding: 1px 6
 @media (min-width: 1100px) {
   .home {
     grid-template-columns: minmax(0, 1fr) 360px;
-    grid-template-areas: "tests continue" "tests stats" "tests mode" "tests review" "tests .";
-    grid-template-rows: auto auto auto auto 1fr;
+    grid-template-areas: "tests continue" "tests stats" "tests mode" "tests tenses" "tests review" "tests .";
+    grid-template-rows: auto auto auto auto auto 1fr;
   }
   .stat-value { font-size: 1.25rem; }
 }
@@ -441,6 +444,9 @@ kbd { font-family: inherit; font-size: 0.75rem; font-weight: 700; padding: 1px 6
   .continue-actions { width: 100%; }
   .continue-actions .btn { flex: 1; }
 }
+/* The Tenses panel always shows its two sets side by side */
+.test-grid.tenses-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 340px) { .test-grid.tenses-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-height: 500px) and (orientation: landscape) { .app-header { position: static; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 

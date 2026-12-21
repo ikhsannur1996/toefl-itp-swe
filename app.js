@@ -22,7 +22,8 @@ const FONT_NAMES = ["Normal", "Large", "Larger"];
 const $ = id => document.getElementById(id);
 const pad2 = n => String(n).padStart(2, "0");
 const fmtTime = s => `${pad2(Math.floor(Math.max(0, s) / 60))}:${pad2(Math.max(0, s) % 60)}`;
-const pkgTitle = pkg => String(pkg.name).replace(/^Test\s+\d+\s*[—–-]\s*/, "");
+const pkgTitle = pkg => String(pkg.name).replace(/^(Test|Tenses)\s+\d+\s*[—–-]\s*/, "");
+const pkgLabel = pkg => pkg.label || `Test ${pad2(pkg.id)}`;
 const isStructure = q => q.part === PART_A;
 
 function load(key, fallback) {
@@ -34,7 +35,10 @@ function save(key, value) {
 }
 
 const questionMap = new Map(masterQuestions.map(q => [q.id, q]));
-const PKG_TOTAL = testPackages.length;
+const TENSE_PKGS = typeof tensesPackages !== "undefined" ? tensesPackages : [];
+const ALL_PKGS = testPackages.concat(TENSE_PKGS);
+const PKG_TOTAL = ALL_PKGS.length;
+const groupOf = id => (TENSE_PKGS.some(p => p.id === id) ? TENSE_PKGS : testPackages);
 const UNIQUE_TOTAL = masterQuestions.length;
 
 let results = load(KEYS.results, {});     // { [testId]: { scaled, correctCount, total, s, w, date } }
@@ -150,7 +154,7 @@ function renderHome() {
   }
 
   // Stats
-  const done = testPackages.filter(p => results[p.id]);
+  const done = ALL_PKGS.filter(p => results[p.id]);
   $("stat-done").textContent = `${done.length} / ${PKG_TOTAL}`;
   $("stat-avg").textContent = done.length ? Math.round(done.reduce((s, p) => s + results[p.id].scaled, 0) / done.length) : "–";
   const missedIds = Object.keys(missed).filter(id => questionMap.has(id));
@@ -161,7 +165,33 @@ function renderHome() {
   $("shuffle-toggle").checked = !!prefs.shuffle;
 
   renderTestGrid();
+  renderTensesGrid();
   renderWeakTopics(missedIds);
+}
+
+function makeTestCard(pkg, st) {
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = `test-card is-${st.state}`;
+  let badge;
+  if (st.state === "done") badge = `<span class="t-badge good" title="Latest score">${st.rec.scaled}</span>`;
+  else if (st.state === "progress") badge = `<span class="t-badge warn" title="Answered so far">${sessionAnswered(st.saved)}/${st.saved.ids.length}</span>`;
+  else badge = `<span class="t-badge">New</span>`;
+  card.innerHTML = `<span class="t-top"><span class="t-num">${pkgLabel(pkg)}</span>${badge}</span><span class="t-name">${pkgTitle(pkg)}</span>`;
+  card.setAttribute("aria-label", `${pkgLabel(pkg)}, ${pkgTitle(pkg)}, ${st.state === "done" ? `latest score ${st.rec.scaled}` : st.state === "progress" ? "in progress" : "not started"}`);
+  card.addEventListener("click", () => openTest(pkg.id));
+  return card;
+}
+
+function renderTensesGrid() {
+  const panel = document.querySelector(".area-tenses");
+  if (!panel) return;
+  panel.hidden = TENSE_PKGS.length === 0;
+  const grid = $("tenses-grid");
+  grid.innerHTML = "";
+  TENSE_PKGS.forEach(pkg => grid.appendChild(makeTestCard(pkg, testStatus(pkg))));
+  const n = TENSE_PKGS.reduce((s, p) => s + p.questionIds.length, 0);
+  $("tenses-all-btn").textContent = `Practice all tenses questions (${n})`;
 }
 
 function renderTestGrid() {
@@ -172,17 +202,7 @@ function renderTestGrid() {
     const st = testStatus(pkg);
     if (testFilter !== "all" && st.state !== testFilter) return;
     shown++;
-    const card = document.createElement("button");
-    card.type = "button";
-    card.className = `test-card is-${st.state}`;
-    let badge;
-    if (st.state === "done") badge = `<span class="t-badge good" title="Latest score">${st.rec.scaled}</span>`;
-    else if (st.state === "progress") badge = `<span class="t-badge warn" title="Answered so far">${sessionAnswered(st.saved)}/${st.saved.ids.length}</span>`;
-    else badge = `<span class="t-badge">New</span>`;
-    card.innerHTML = `<span class="t-top"><span class="t-num">Test ${pad2(pkg.id)}</span>${badge}</span><span class="t-name">${pkgTitle(pkg)}</span>`;
-    card.setAttribute("aria-label", `Test ${pad2(pkg.id)}, ${pkgTitle(pkg)}, ${st.state === "done" ? `latest score ${st.rec.scaled}` : st.state === "progress" ? "in progress" : "not started"}`);
-    card.addEventListener("click", () => openTest(pkg.id));
-    grid.appendChild(card);
+    grid.appendChild(makeTestCard(pkg, st));
   });
   $("test-empty").hidden = shown > 0;
   const showAll = $("show-all-btn");
@@ -218,12 +238,22 @@ function initTopicDropdown() {
   const counts = {};
   masterQuestions.forEach(q => { counts[q.topic] = (counts[q.topic] || 0) + 1; });
   $("all-option").textContent = `All questions (${UNIQUE_TOTAL})`;
-  Object.keys(counts).sort().forEach(t => {
+  const TENSE_PREFIX = "Tenses: ";
+  const topics = Object.keys(counts).sort();
+  const addOpt = (parent, t, text) => {
     const opt = document.createElement("option");
     opt.value = t;
-    opt.textContent = `${t} (${counts[t]})`;
-    $("topic-filter").appendChild(opt);
-  });
+    opt.textContent = `${text} (${counts[t]})`;
+    parent.appendChild(opt);
+  };
+  topics.filter(t => !t.startsWith(TENSE_PREFIX)).forEach(t => addOpt($("topic-filter"), t, t));
+  const tenseTopics = topics.filter(t => t.startsWith(TENSE_PREFIX));
+  if (tenseTopics.length) {
+    const group = document.createElement("optgroup");
+    group.label = "Tenses";
+    tenseTopics.forEach(t => addOpt(group, t, t.slice(TENSE_PREFIX.length)));
+    $("topic-filter").appendChild(group);
+  }
 }
 
 document.querySelectorAll(".mode-btn").forEach(btn => btn.addEventListener("click", () => {
@@ -251,6 +281,10 @@ $("topic-start-btn").addEventListener("click", () => {
   if (v === "all") startSession({ kind: "topic", label: "All questions", ids: masterQuestions.map(q => q.id) });
   else startTopic(v);
 });
+$("tenses-all-btn").addEventListener("click", () => {
+  const ids = TENSE_PKGS.flatMap(p => p.questionIds);
+  if (ids.length) startSession({ kind: "topic", label: "All tenses questions", ids });
+});
 $("missed-btn").addEventListener("click", () => {
   const ids = masterQuestions.filter(q => missed[q.id]).map(q => q.id);
   if (ids.length) startSession({ kind: "retry", label: "Missed questions", ids, forceMode: "practice" });
@@ -268,8 +302,8 @@ function startTopic(topic) {
 async function openTest(pkgId) {
   const saved = load(KEYS.session, null);
   if (saved && saved.kind === "test" && saved.packageId === pkgId) { resumeSession(); return; }
-  const pkg = testPackages.find(p => p.id === pkgId) || testPackages[0];
-  startSession({ kind: "test", packageId: pkg.id, label: `Test ${pad2(pkg.id)}`, title: pkgTitle(pkg), ids: pkg.questionIds.slice() });
+  const pkg = ALL_PKGS.find(p => p.id === pkgId) || testPackages[0];
+  startSession({ kind: "test", packageId: pkg.id, label: pkgLabel(pkg), title: pkgTitle(pkg), ids: pkg.questionIds.slice() });
 }
 
 // ===================== Sessions =====================
@@ -624,10 +658,11 @@ function submitQuiz(timeUp) {
   retry.hidden = wrongIdx.length === 0;
   retry.textContent = `Retry wrong ones (${wrongIdx.length})`;
 
-  const nextPkg = isTest ? testPackages[testPackages.findIndex(p => p.id === S.packageId) + 1] : null;
+  const group = isTest ? groupOf(S.packageId) : [];
+  const nextPkg = isTest ? group[group.findIndex(p => p.id === S.packageId) + 1] : null;
   const nb = $("next-package-btn");
   nb.hidden = !nextPkg;
-  if (nextPkg) { nb.textContent = `Next: Test ${pad2(nextPkg.id)} →`; nb.dataset.pkg = nextPkg.id; }
+  if (nextPkg) { nb.textContent = `Next: ${pkgLabel(nextPkg)} →`; nb.dataset.pkg = nextPkg.id; }
 
   // Topics missed in this session
   const tc = {};
