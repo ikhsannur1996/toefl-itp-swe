@@ -66,6 +66,18 @@ This is a plain static site, so Vercel needs no build settings.
 
 Every push to `main` will redeploy the site automatically.
 
+## Sign-in and progress sync (Supabase)
+
+The site asks you to sign in, and keeps your scores, review list, unfinished test and settings in your account, so they follow you between phone and laptop. Progress is also kept in the browser, so the app still works offline and syncs again later. Progress made on a device before sign-in existed moves to your account the first time you sign in there.
+
+Set-up, once:
+
+1. In Supabase, open **SQL Editor → New query**, paste `supabase-setup.sql`, and click **Run**. It creates the `progress` table with row-level security, so each account can only read and change its own row.
+2. In **Authentication → URL Configuration**, set **Site URL** to the site's address (for example `https://toefl-itp-swe.vercel.app`) and add the same address under **Redirect URLs**, so confirmation and password-reset emails link back to the site.
+3. Put the project URL and the **publishable (anon)** key in `config.js`. That key is meant to be public. Never put a secret or `service_role` key in this repository.
+
+Leave `url` empty in `config.js` to run the app without sign-in.
+
 ## Project structure
 
 ```
@@ -73,6 +85,11 @@ index.html     Page layout
 style.css      Styles
 app.js         App logic: home, test cards, modes, autosave, flags, scoring, review
 questions.js   Question data (masterQuestions + testPackages)
+config.js      Supabase project URL and publishable key
+sync.js        Sign-in screen and progress sync; starts app.js after sign-in
+auth.css       Styles for the sign-in screen and account button
+vendor/        supabase-js v2 (UMD build)
+supabase-setup.sql  Table and row-level security for synced progress
 ```
 
 ## Adding more tests

@@ -1,5 +1,5 @@
 // TOEFL ITP Section 2 (Structure & Written Expression) practice app.
-// Everything runs in the browser; progress is kept in localStorage on this device.
+// Everything runs in the browser; progress is kept in localStorage and, when signed in, synced by sync.js.
 
 // Section 2 score conversion, ITP Level 1 scale 31–68. Each official ETS form differs slightly,
 // so this is an estimate. The table rises steadily (no two raw scores share a score above the floor).
@@ -30,6 +30,7 @@ function load(key, fallback) {
 }
 function save(key, value) {
   try { if (value == null) localStorage.removeItem(key); else localStorage.setItem(key, JSON.stringify(value)); } catch (e) { /* storage full or blocked */ }
+  if (window.ProgressSync) window.ProgressSync.changed(key);   // sync.js pushes it to the account
 }
 
 const questionMap = new Map(masterQuestions.map(q => [q.id, q]));

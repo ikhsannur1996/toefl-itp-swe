@@ -18,6 +18,7 @@
     })();
   </script>
   <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -205,6 +206,9 @@
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="questions.js"></script>
-  <script src="app.js"></script>
+  <script src="config.js"></script>
+  <script src="vendor/supabase.js"></script>
+  <!-- sync.js signs in, loads progress from the account, then starts app.js -->
+  <script src="sync.js"></script>
 </body>
 </html>

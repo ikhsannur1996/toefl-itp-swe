@@ -1,0 +1,67 @@
+/* Sign-in screen and account button (see sync.js). Uses the theme variables from style.css. */
+body.auth-open { overflow: hidden; }
+.auth-screen {
+  position: fixed; inset: 0; z-index: 200;
+  display: flex; align-items: center; justify-content: center;
+  padding: 24px 16px calc(24px + env(safe-area-inset-bottom));
+  background: var(--bg);
+  overflow-y: auto;
+}
+.auth-screen[hidden] { display: none; }
+.auth-card {
+  width: 100%; max-width: 400px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 28px 24px 22px;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.auth-brand { display: flex; align-items: center; gap: 8px; color: var(--muted); font-weight: 600; font-size: 0.9rem; }
+.auth-brand .badge { background: var(--primary); color: var(--on-primary); }
+.auth-title { margin: 4px 0 0; font-size: 1.5rem; line-height: 1.25; color: var(--text); }
+.auth-sub { margin: -6px 0 4px; color: var(--muted); font-size: 0.95rem; line-height: 1.45; }
+.auth-field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.9rem; color: var(--text-2); }
+.auth-field[hidden] { display: none; }
+.auth-field input {
+  width: 100%; box-sizing: border-box;
+  font: inherit; font-weight: 400; font-size: 16px; /* 16px stops iOS from zooming in */
+  color: var(--text); background: var(--surface-2);
+  border: 1px solid var(--border-strong); border-radius: 10px;
+  padding: 12px 12px; min-height: 46px;
+}
+.auth-field input:focus { outline: 2px solid var(--primary); outline-offset: 1px; border-color: var(--primary); }
+.auth-pass-row { position: relative; display: block; }
+.auth-pass-row input { padding-right: 68px; }
+.auth-show {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%);
+  border: 0; background: transparent; color: var(--primary);
+  font: inherit; font-weight: 600; font-size: 0.85rem; padding: 8px 10px; cursor: pointer; border-radius: 8px;
+}
+.auth-msg { margin: 0; padding: 10px 12px; border-radius: 10px; font-size: 0.9rem; line-height: 1.4; background: var(--bad-bg); color: var(--bad); }
+.auth-msg.ok { background: var(--good-bg); color: var(--good); }
+.auth-msg[hidden] { display: none; }
+.auth-submit { width: 100%; min-height: 48px; font-size: 1rem; }
+.auth-submit.loading { opacity: 0.7; cursor: progress; }
+.auth-links { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.auth-link {
+  border: 0; background: transparent; color: var(--primary);
+  font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 2px; cursor: pointer;
+}
+.auth-link[hidden] { display: none; }
+.auth-link:hover, .auth-show:hover { text-decoration: underline; }
+
+.account-btn { position: relative; }
+.sync-dot {
+  position: absolute; right: 5px; bottom: 5px;
+  width: 8px; height: 8px; border-radius: 50%;
+  background: #94a3b8; box-shadow: 0 0 0 2px var(--header);
+}
+.sync-dot[data-state="synced"] { background: #22c55e; }
+.sync-dot[data-state="pending"] { background: #f59e0b; }
+.sync-dot[data-state="offline"], .sync-dot[data-state="error"] { background: #ef4444; }
+
+@media (max-width: 380px) {
+  .auth-card { padding: 22px 16px 18px; }
+  .auth-title { font-size: 1.3rem; }
+}
