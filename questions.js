@@ -267948,7 +267948,34 @@ const masterQuestions = [
     "0": "will be training = does not show the length of time up to race day",
     "2": "are training = present progressive does not fit 'By race day'",
     "3": "have trained = present perfect reaches only up to now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "runners",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will have been training",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by race day",
+    "by + future time",
+    "for + length of time",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By race day … for more than a year",
+     "future point + duration → will have been training"
+    ]
+   ]
   }
  },
  {
@@ -268009,7 +268036,40 @@ const masterQuestions = [
     "0": "had begun the runners = the subject must come between 'had' and the participle",
     "2": "did the runners begin = 'hardly ... when' takes the past perfect",
     "3": "the runners had begun = 'Hardly' at the front needs inversion"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Hardly",
+     "adverb",
+     "negative opener",
+     "–"
+    ],
+    [
+     "had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "runners",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "hardly … when",
+    "no sooner … than",
+    "scarcely … when",
+    "negative adverb at front"
+   ],
+   "ws": [
+    [
+     "Hardly … when it started",
+     "inversion → had the runners begun"
+    ]
+   ]
   }
  },
  {
@@ -268070,7 +268130,44 @@ const masterQuestions = [
     "0": "would have been = past result, but 'now' shows a present result",
     "2": "will be = real future; the condition did not happen",
     "3": "had been = not a result form"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had practiced",
+     "verb",
+     "if-clause verb",
+     "–"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ],
+    [
+     "would be",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "now",
+    "if + had + V3",
+    "today",
+    "at present"
+   ],
+   "ws": [
+    [
+     "If I had practiced more last summer",
+     "past condition"
+    ],
+    [
+     "now",
+     "present result → would be"
+    ]
+   ]
   }
  },
  {
@@ -268131,7 +268228,44 @@ const masterQuestions = [
     "0": "was used to go = 'be used to' needs -ing and means 'accustomed to'",
     "1": "use to go = in a statement the form is 'used to'",
     "3": "would went = after 'would' use the base verb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would go",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "every Sunday",
+     "noun phrase",
+     "time marker",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "every sunday",
+    "when i was a child",
+    "often in the past",
+    "used to"
+   ],
+   "ws": [
+    [
+     "When I was a child",
+     "past time"
+    ],
+    [
+     "every Sunday",
+     "repeated past action → would go"
+    ]
+   ]
   }
  },
  {
@@ -268196,7 +268330,44 @@ const masterQuestions = [
     "1": "am I building = question order and no backshift",
     "2": "was I building = question order is not used in a reported question",
     "3": "am building = after 'asked', the present shifts back"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "what",
+     "pronoun",
+     "question word",
+     "–"
+    ],
+    [
+     "was building",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "asked + what",
+    "wanted to know",
+    "wondered",
+    "said that"
+   ],
+   "ws": [
+    [
+     "My teacher asked me what",
+     "reported question → subject + verb order"
+    ],
+    [
+     "asked",
+     "past reporting verb → was building"
+    ]
+   ]
   }
  },
  {
@@ -268261,7 +268432,34 @@ const masterQuestions = [
     "0": "is check = after 'is' the verb needs -ing",
     "1": "checks = a habit, not something happening now",
     "2": "checked = past; the sentence is about now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is checking",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "is not in his office",
+    "now",
+    "right now",
+    "at the moment"
+   ],
+   "ws": [
+    [
+     "The coach is not in his office",
+     "action happening now → is checking"
+    ]
+   ]
   }
  },
  {
@@ -268322,7 +268520,44 @@ const masterQuestions = [
     "0": "will studied = after 'will' use a base form or 'be + -ing'",
     "1": "has studied = present perfect looks back",
     "3": "studies = simple present does not show an action in progress tonight"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "she",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will be studying",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "all evening",
+     "noun phrase",
+     "time marker",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "tonight … all evening",
+    "at this time tomorrow",
+    "all evening",
+    "at noon tomorrow"
+   ],
+   "ws": [
+    [
+     "tonight",
+     "future time"
+    ],
+    [
+     "all evening",
+     "in progress then → will be studying"
+    ]
+   ]
   }
  },
  {
@@ -268387,7 +268622,40 @@ const masterQuestions = [
     "1": "would having = not a correct verb form",
     "2": "having = an -ing form gives the clause no verb",
     "3": "has = after 'wished', a present-time wish uses a past form"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wished",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "she",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "wished",
+    "wish",
+    "as if",
+    "it is time"
+   ],
+   "ws": [
+    [
+     "wished she",
+     "unreal wish → past form had"
+    ]
+   ]
   }
  },
  {
@@ -268448,7 +268716,44 @@ const masterQuestions = [
     "0": "seeming = an -ing form gives the sentence no main verb",
     "1": "was seeming = 'seem' is a state verb, so no -ing",
     "2": "is seeming = state verb in the progressive, and the match is past"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "referee",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "seemed",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "nervous",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "seem + adjective",
+    "know, believe, prefer",
+    "own, belong, need",
+    "state verb"
+   ],
+   "ws": [
+    [
+     "seemed nervous",
+     "state verb → no -ing"
+    ],
+    [
+     "during his first match",
+     "finished past time → simple past"
+    ]
+   ]
   }
  },
  {
@@ -268509,7 +268814,40 @@ const masterQuestions = [
     "0": "were built = passive; the students did the building",
     "1": "have been building = reaches up to now, not to a past event",
     "3": "build = present; the story is past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "students",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had been building",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "erupted",
+     "verb",
+     "clause verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for weeks before",
+    "for + length",
+    "before + past event",
+    "by the time"
+   ],
+   "ws": [
+    [
+     "for weeks before it finally erupted",
+     "duration up to past event → had been building"
+    ]
+   ]
   }
  },
  {
@@ -268570,7 +268908,40 @@ const masterQuestions = [
     "0": "would bring = points to a later time, but Gaul was already conquered",
     "1": "brings = present; the story is in the past",
     "2": "has brought = present perfect; the story is in the past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "crossed",
+     "verb",
+     "clause verb",
+     "–"
+    ],
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had brought",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already",
+    "when + simple past"
+   ],
+   "ws": [
+    [
+     "By the time Julius Caesar crossed",
+     "earlier past action → had brought"
+    ]
+   ]
   }
  },
  {
@@ -268627,7 +268998,44 @@ const masterQuestions = [
     "0": "would be disallowed = unreal present; the match is over",
     "1": "will have been disallowed = future perfect; the condition is unreal past",
     "3": "had been disallowed = repeats the if-clause form"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had checked",
+     "verb",
+     "if-clause verb",
+     "–"
+    ],
+    [
+     "goal",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would have been disallowed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + v3",
+    "would have",
+    "unless + had",
+    "but for"
+   ],
+   "ws": [
+    [
+     "If the referee had checked",
+     "past unreal → would have been"
+    ],
+    [
+     "the goal",
+     "receives action → been disallowed"
+    ]
+   ]
   }
  },
  {
@@ -268688,7 +269096,38 @@ const masterQuestions = [
     "0": "had found = active past perfect",
     "2": "are finding = active progressive",
     "3": "have found = active; the coins did not find anything"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "coins",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been found",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "over the past century",
+    "since",
+    "so far",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "Many Roman coins",
+     "plural, receives action → have been found"
+    ],
+    [
+     "over the past century",
+     "up to now → present perfect"
+    ]
+   ]
   }
  },
  {
@@ -268749,7 +269188,40 @@ const masterQuestions = [
     "1": "must had = after a modal use 'have'",
     "2": "should have had = means they did not have it",
     "3": "must have = present meaning; the engineers lived long ago"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must have had",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "since",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since + evidence",
+    "must have + v3",
+    "surely",
+    "clearly"
+   ],
+   "ws": [
+    [
+     "since some of their aqueducts still carry water",
+     "evidence → must have had"
+    ]
+   ]
   }
  },
  {
@@ -268810,7 +269282,44 @@ const masterQuestions = [
     "0": "was completing = active progressive",
     "1": "completed = active; the building did not complete anything",
     "2": "has been completed = present perfect cannot go with 'in AD 80'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Colosseum",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "which",
+     "pronoun",
+     "relative subject",
+     "singular"
+    ],
+    [
+     "was completed",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in ad 80",
+    "past date",
+    "by + agent",
+    "which + verb"
+   ],
+   "ws": [
+    [
+     "The Colosseum, which",
+     "receives the action → passive"
+    ],
+    [
+     "in AD 80",
+     "past date → was completed"
+    ]
+   ]
   }
  },
  {
@@ -268905,7 +269414,34 @@ const masterQuestions = [
     "0": "have: helper of the perfect",
     "1": "already: adverb",
     "2": "been: part of the passive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "tickets",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have already been sold",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "have already been",
+    "have been + v3",
+    "already",
+    "by + agent"
+   ],
+   "ws": [
+    [
+     "have already been",
+     "passive perfect → V3 sold"
+    ]
+   ]
   }
  },
  {
@@ -269008,7 +269544,40 @@ const masterQuestions = [
     "1": "on: in 'on TV'",
     "2": "with: preposition",
     "3": "cousins: plural noun"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "saw",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "yesterday",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "yesterday",
+    "last week",
+    "ago",
+    "in 2010"
+   ],
+   "ws": [
+    [
+     "yesterday",
+     "finished time → simple past saw"
+    ]
+   ]
   }
  },
  {
@@ -269111,7 +269680,34 @@ const masterQuestions = [
     "0": "often: adverb of frequency",
     "2": "in: preposition of place",
     "3": "was: simple past of 'be'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "father",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "used to play",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when he was young",
+    "often",
+    "in the past",
+    "every summer"
+   ],
+   "ws": [
+    [
+     "often … when he was young",
+     "past habit → used to play"
+    ]
+   ]
   }
  },
  {
@@ -269214,7 +269810,44 @@ const masterQuestions = [
     "0": "While: starts the time clause",
     "1": "were: helper of the past progressive",
     "2": "explained: simple past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "players",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "fans",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were singing",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "while",
+    "were warming up",
+    "when",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "While the players were warming up",
+     "past scene in progress"
+    ],
+    [
+     "the fans",
+     "plural, in progress → were singing"
+    ]
+   ]
   }
  },
  {
@@ -269317,7 +269950,38 @@ const masterQuestions = [
     "0": "will: helper",
     "1": "be: part of 'will be'",
     "3": "in: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "judges",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will be looking",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at noon tomorrow",
+    "will be + -ing",
+    "this time next week",
+    "all day tomorrow"
+   ],
+   "ws": [
+    [
+     "At noon tomorrow",
+     "future moment in progress"
+    ],
+    [
+     "will be",
+     "needs -ing → looking"
+    ]
+   ]
   }
  },
  {
@@ -269420,7 +270084,40 @@ const masterQuestions = [
     "1": "the: article",
     "2": "will: future in the result",
     "3": "fizz: base verb"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "you",
+     "pronoun",
+     "subject",
+     "–"
+    ],
+    [
+     "mix",
+     "verb",
+     "if-clause verb",
+     "–"
+    ],
+    [
+     "will fizz",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "will in main clause",
+    "unless",
+    "when"
+   ],
+   "ws": [
+    [
+     "If you … the mixture will fizz",
+     "if-clause → present mix"
+    ]
+   ]
   }
  },
  {
@@ -269527,7 +270224,44 @@ const masterQuestions = [
     "0": "always: adverb of frequency",
     "1": "boils: simple present",
     "2": "at: preposition"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Water",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "air pressure",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "is",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "always",
+    "general fact",
+    "boils",
+    "every time"
+   ],
+   "ws": [
+    [
+     "Water always boils",
+     "general fact → simple present"
+    ],
+    [
+     "because the air pressure",
+     "permanent state → is"
+    ]
+   ]
   }
  },
  {
@@ -269630,7 +270364,40 @@ const masterQuestions = [
     "0": "begin: present in the time clause",
     "1": "will: helper",
     "3": "all: quantifier"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "begin",
+     "verb",
+     "clause verb",
+     "plural"
+    ],
+    [
+     "city",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will have finished",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time + present",
+    "by next year",
+    "by then",
+    "before"
+   ],
+   "ws": [
+    [
+     "By the time the Olympics begin",
+     "done before future point → will have finished"
+    ]
+   ]
   }
  },
  {
@@ -269737,7 +270504,34 @@ const masterQuestions = [
     "0": "heavy: adjective after 'look'",
     "1": "wait: base verb in a request",
     "3": "them: object pronoun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will help",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wait a moment",
+    "offer",
+    "promise",
+    "i'll"
+   ],
+   "ws": [
+    [
+     "wait a moment and I",
+     "offer now → will help"
+    ]
+   ]
   }
  },
  {
@@ -269840,7 +270634,44 @@ const masterQuestions = [
     "0": "had: helper",
     "2": "would: unreal result",
     "3": "so: adverb before 'tired'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "had gone",
+     "verb",
+     "if-clause verb",
+     "–"
+    ],
+    [
+     "would not be",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "last night",
+    "had + v3",
+    "if + had",
+    "now"
+   ],
+   "ws": [
+    [
+     "If I had",
+     "had + V3 → gone"
+    ],
+    [
+     "last night … now",
+     "mixed conditional"
+    ]
+   ]
   }
  },
  {
@@ -269943,7 +270774,34 @@ const masterQuestions = [
     "1": "but: conjunction showing contrast",
     "2": "are: plural verb after 'there'",
     "3": "left: past participle meaning 'remaining'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "team",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is winning",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "at the moment",
+    "now",
+    "currently",
+    "right now"
+   ],
+   "ws": [
+    [
+     "at the moment",
+     "in progress now → is winning"
+    ]
+   ]
   }
  },
  {
@@ -270050,7 +270908,44 @@ const masterQuestions = [
     "0": "said: past reporting verb",
     "1": "that: starts the reported clause",
     "2": "were: backshifted 'are'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "said",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would start",
+     "verb",
+     "clause verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "said that",
+    "told",
+    "past reporting verb",
+    "later event"
+   ],
+   "ws": [
+    [
+     "The coach said that",
+     "past reporting → backshift"
+    ],
+    [
+     "the next game",
+     "future in past → would"
+    ]
+   ]
   }
  },
  {
@@ -270157,7 +271052,40 @@ const masterQuestions = [
     "1": "the: article",
     "2": "so: conjunction showing the result",
     "3": "is: helper of the present progressive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "first time",
+     "noun phrase",
+     "complement",
+     "singular"
+    ],
+    [
+     "school",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has won",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the second time",
+    "the best … ever",
+    "the only time"
+   ],
+   "ws": [
+    [
+     "This is the first time",
+     "present perfect → has won"
+    ]
+   ]
   }
  },
  {
@@ -270260,7 +271188,40 @@ const masterQuestions = [
     "0": "having: starts the perfect participle",
     "2": "finally: adverb",
     "3": "in: preposition before a month"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "runner",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "having trained",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "broke",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "having + v3",
+    "for months",
+    "after + -ing",
+    "earlier action"
+   ],
+   "ws": [
+    [
+     "having … for months",
+     "perfect participle → trained"
+    ]
+   ]
   }
  },
  {
@@ -270363,7 +271324,40 @@ const masterQuestions = [
     "0": "the: article",
     "1": "how: question word",
     "2": "what: question word"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "what",
+     "pronoun",
+     "question word",
+     "–"
+    ],
+    [
+     "cost",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "asked + what",
+    "how their machine worked",
+    "wanted to know",
+    "wondered"
+   ],
+   "ws": [
+    [
+     "asked the students how their machine worked",
+     "reported question → it cost"
+    ]
+   ]
   }
  },
  {
@@ -270462,7 +271456,44 @@ const masterQuestions = [
     "0": "When: starts the time clause",
     "2": "will: future in the main clause",
     "3": "their: possessive"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "When",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "bell",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "rings",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "when",
+    "as soon as",
+    "before / after",
+    "until"
+   ],
+   "ws": [
+    [
+     "When the bell",
+     "time clause → present rings"
+    ],
+    [
+     "the students will present",
+     "future meaning in main clause only"
+    ]
+   ]
   }
  },
  {
@@ -270569,7 +271600,44 @@ const masterQuestions = [
     "0": "often: adverb of frequency",
     "1": "spoke: simple past",
     "3": "rather than: means 'instead of'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "as though",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "were",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "as though",
+    "as if",
+    "wish",
+    "it is time"
+   ],
+   "ws": [
+    [
+     "as though he",
+     "unreal comparison → past form were"
+    ],
+    [
+     "spoke",
+     "past verb → past form"
+    ]
+   ]
   }
  },
  {
@@ -270676,7 +271744,44 @@ const masterQuestions = [
     "0": "clearly: adverb",
     "1": "liked: simple past",
     "3": "the: article"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "liked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "preferred",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "prefer",
+    "like, love, know",
+    "belong, own",
+    "state verb"
+   ],
+   "ws": [
+    [
+     "they",
+     "state verb prefer → preferred"
+    ],
+    [
+     "clearly liked … but",
+     "parallel simple past"
+    ]
+   ]
   }
  },
  {
@@ -270779,7 +271884,40 @@ const masterQuestions = [
     "0": "has: helper",
     "2": "since: before a starting point",
     "3": "when: relative adverb for the year"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Rome",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since 1871",
+    "since",
+    "for + length",
+    "so far"
+   ],
+   "ws": [
+    [
+     "has … since 1871",
+     "has + V3 → been"
+    ]
+   ]
   }
  },
  {
@@ -270886,7 +272024,44 @@ const masterQuestions = [
     "0": "suspected: past verb",
     "1": "that: starts the noun clause",
     "2": "would: future in the past"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "suspected",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "Rome",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would",
+     "verb",
+     "modal",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 44 bc",
+    "suspected that",
+    "would lead",
+    "past viewpoint"
+   ],
+   "ws": [
+    [
+     "In 44 BC … suspected that",
+     "future from past → would"
+    ],
+    [
+     "would lead to civil war, and that Rome",
+     "parallel → would soon become"
+    ]
+   ]
   }
  },
  {
@@ -270985,7 +272160,40 @@ const masterQuestions = [
     "0": "had: helper of the past perfect",
     "1": "did: inverted helper",
     "3": "its: possessive for Greece"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Only after",
+     "adverb phrase",
+     "negative opener",
+     "–"
+    ],
+    [
+     "did",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "begin",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "only after … did",
+    "not until",
+    "never",
+    "only when"
+   ],
+   "ws": [
+    [
+     "did they",
+     "did + base verb → begin"
+    ]
+   ]
   }
  },
  {
@@ -271088,7 +272296,40 @@ const masterQuestions = [
     "1": "ignored: past participle",
     "2": "erupted: simple past",
     "3": "in: preposition before a year"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "citizens",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had ignored",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "erupted",
+     "verb",
+     "clause verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "before + past event",
+    "by the time",
+    "in ad 79",
+    "already"
+   ],
+   "ws": [
+    [
+     "before Vesuvius erupted in AD 79",
+     "earlier past → had ignored"
+    ]
+   ]
   }
  },
  {
@@ -271191,7 +272432,38 @@ const masterQuestions = [
     "0": "won: simple past",
     "1": "her: possessive",
     "2": "had: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "gymnast",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had been competing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "for twelve years",
+    "had been",
+    "for + length"
+   ],
+   "ws": [
+    [
+     "had been",
+     "needs -ing → competing"
+    ],
+    [
+     "By the time she won … for twelve years",
+     "past perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -271290,7 +272562,40 @@ const masterQuestions = [
     "1": "and: joins the last item",
     "2": "established: simple past",
     "3": "across: preposition"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "army",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "built",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "constructed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "constructed … and established",
+    "list of verbs",
+    "x, y and z",
+    "and"
+   ],
+   "ws": [
+    [
+     "constructed bridges and established forts",
+     "parallel past → built"
+    ]
+   ]
   }
  },
  {
@@ -271393,7 +272698,40 @@ const masterQuestions = [
     "0": "lasted: simple past",
     "2": "before: time conjunction",
     "3": "finally: adverb"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "lasted",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "for",
+     "preposition",
+     "time marker",
+     "–"
+    ],
+    [
+     "two years",
+     "noun phrase",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "for + length",
+    "during + noun",
+    "since + point",
+    "ago"
+   ],
+   "ws": [
+    [
+     "lasted for two years",
+     "length of time → for"
+    ]
+   ]
   }
  },
  {
@@ -271454,7 +272792,33 @@ const masterQuestions = [
     "0": "is seeing = progressive; the pattern takes the present perfect",
     "2": "saw = simple past; the pattern takes the present perfect",
     "3": "sees = simple present; the pattern takes the present perfect"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "my little brother",
+     "noun phrase",
+     "subject",
+     "singular"
+    ],
+    [
+     "has seen",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the first time",
+    "the second time"
+   ],
+   "ws": [
+    [
+     "This is the first time",
+     "present perfect → has seen"
+    ]
+   ]
   }
  },
  {
@@ -271515,7 +272879,38 @@ const masterQuestions = [
     "0": "is paying = progressive; a tradition is a general fact",
     "2": "pay = plural; 'the bride's family' is singular here",
     "3": "paid = past; the tradition still exists"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "family",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "pays",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "traditionally",
+    "usually",
+    "every year",
+    "in many countries"
+   ],
+   "ws": [
+    [
+     "traditionally",
+     "simple present (custom)"
+    ],
+    [
+     "the bride's family … pays",
+     "singular subject → pays"
+    ]
+   ]
   }
  },
  {
@@ -271576,7 +272971,34 @@ const masterQuestions = [
     "0": "is raining = present progressive cannot be used with 'since'",
     "1": "rains = simple present cannot be used with 'since'",
     "3": "rained = simple past cannot be used with 'since' + a starting point"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has rained",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "up to now",
+    "ever since"
+   ],
+   "ws": [
+    [
+     "since the start",
+     "present perfect → has rained"
+    ]
+   ]
   }
  },
  {
@@ -271633,7 +273055,38 @@ const masterQuestions = [
     "0": "had already delivered = active; the cake did not deliver anything",
     "1": "already delivered = active simple past",
     "3": "has already been delivered = present perfect; the story is past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "cake",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "delivered",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already",
+    "had been + V3"
+   ],
+   "ws": [
+    [
+     "By the time the guests arrived",
+     "past perfect → had … been"
+    ],
+    [
+     "the wedding cake",
+     "receives action → passive"
+    ]
+   ]
   }
  },
  {
@@ -271698,7 +273151,34 @@ const masterQuestions = [
     "0": "are planning = present progressive does not fit the future end point",
     "1": "will be planning = does not show the length of time up to next June",
     "3": "have planned = present perfect reaches only up to now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Ana and Luis",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "planning",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "for two years",
+    "by next June",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By the time they marry next June … for two years",
+     "future perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -271759,7 +273239,38 @@ const masterQuestions = [
     "1": "would rain = 'would' is not used in the if-clause",
     "2": "will rain = 'will' is not used in the if-clause of a real condition",
     "3": "rained = goes with 'would', not 'will'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "rains",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "will move",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "if",
+    "unless",
+    "will in the result",
+    "as long as"
+   ],
+   "ws": [
+    [
+     "will move",
+     "if-clause → simple present: rains"
+    ],
+    [
+     "tomorrow",
+     "future meaning, but present after if"
+    ]
+   ]
   }
  },
  {
@@ -271820,7 +273331,34 @@ const masterQuestions = [
     "1": "will look = real future; the condition did not happen",
     "2": "might have looked = past result, but 'today' shows a present result",
     "3": "had looked = not a result form"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "homes",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "might look",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "today",
+    "now",
+    "would/might + base verb"
+   ],
+   "ws": [
+    [
+     "had never developed … today",
+     "mixed conditional → might look"
+    ]
+   ]
   }
  },
  {
@@ -271881,7 +273419,34 @@ const masterQuestions = [
     "0": "knowing = an -ing form gives the sentence no main verb",
     "1": "has been knowing = state verb in the progressive",
     "2": "is knowing = 'know' is a state verb, so no -ing"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Grandma",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "knows",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "know",
+    "by heart",
+    "believe",
+    "remember"
+   ],
+   "ws": [
+    [
+     "by heart",
+     "state verb → knows (no -ing)"
+    ]
+   ]
   }
  },
  {
@@ -271946,7 +273511,34 @@ const masterQuestions = [
     "0": "will leave = 'will' is not used after 'It's time'",
     "1": "leave = after 'It's time we', use a past form",
     "3": "have left = present perfect does not fit this pattern"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "left",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it's time",
+    "it's high time",
+    "wish",
+    "as if"
+   ],
+   "ws": [
+    [
+     "It's time we",
+     "past form → left"
+    ]
+   ]
   }
  },
  {
@@ -272007,7 +273599,34 @@ const masterQuestions = [
     "1": "tracked = simple past does not go with 'so far'",
     "2": "track = present does not show the total up to now",
     "3": "had tracked = needs a later past event"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Meteorologists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have tracked",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "so far",
+    "this season",
+    "up to now",
+    "already"
+   ],
+   "ws": [
+    [
+     "so far this season",
+     "present perfect → have tracked"
+    ]
+   ]
   }
  },
  {
@@ -272072,7 +273691,34 @@ const masterQuestions = [
     "0": "goes = present; the other verbs are past",
     "1": "going = -ing form gives the clause no verb",
     "2": "has gone = present perfect breaks the list of simple past verbs"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "power",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "went",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and",
+    "knocked … flooded",
+    "during the storm",
+    "comma list"
+   ],
+   "ws": [
+    [
+     "knocked … flooded",
+     "parallel past → went"
+    ]
+   ]
   }
  },
  {
@@ -272137,7 +273783,34 @@ const masterQuestions = [
     "1": "are refining = present progressive cannot go with 'for nearly a decade'",
     "2": "refine = simple present does not show the long effort",
     "3": "had refined = past perfect, but the result is now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been refining",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "for nearly a decade",
+    "since",
+    "all day",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "for nearly a decade … finally ready",
+     "have been + -ing"
+    ]
+   ]
   }
  },
  {
@@ -272198,7 +273871,40 @@ const masterQuestions = [
     "0": "having discard = after 'having' use the past participle",
     "1": "had discarded = a finite verb between commas needs a subject",
     "2": "has discarded = present perfect; the story is past"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "having",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "discarded",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "produced",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "having + V3",
+    "after",
+    "once",
+    "finally"
+   ],
+   "ws": [
+    [
+     "finally produced",
+     "earlier action → having discarded"
+    ]
+   ]
   }
  },
  {
@@ -272259,7 +273965,38 @@ const masterQuestions = [
     "0": "use to = wrong form, and it would need a base verb",
     "1": "would = takes a base verb, not -ing",
     "2": "used to = for a past habit it takes a base verb, not -ing"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "inventors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "working",
+     "gerund",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "be used to + -ing",
+    "get used to",
+    "accustomed to",
+    "in the nineteenth century"
+   ],
+   "ws": [
+    [
+     "working",
+     "be used to + -ing → were used to"
+    ],
+    [
+     "In the nineteenth century",
+     "past, plural → were"
+    ]
+   ]
   }
  },
  {
@@ -272324,7 +274061,34 @@ const masterQuestions = [
     "0": "makes = simple present does not make a prediction here",
     "2": "has made = present perfect says it already happened",
     "3": "made = past; the cyclone is still approaching"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "cyclone",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will make",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "within the next",
+    "warn that",
+    "tomorrow",
+    "predict"
+   ],
+   "ws": [
+    [
+     "within the next forty-eight hours",
+     "future prediction → will make"
+    ]
+   ]
   }
  },
  {
@@ -272431,7 +274195,34 @@ const masterQuestions = [
     "0": "said: past reporting verb",
     "2": "the: in 'the next day'",
     "3": "so: conjunction showing the result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "said",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "would rain",
+     "verb",
+     "verb in that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "said that",
+    "the next day",
+    "told",
+    "reported"
+   ],
+   "ws": [
+    [
+     "said that … the next day",
+     "future in the past → would rain"
+    ]
+   ]
   }
  },
  {
@@ -272534,7 +274325,34 @@ const masterQuestions = [
     "0": "arrive: present in the time clause",
     "1": "will: helper",
     "2": "probably: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "band",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will probably have set up",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "by then",
+    "by next",
+    "before"
+   ],
+   "ws": [
+    [
+     "By the time the guests arrive",
+     "future perfect → will have set up"
+    ]
+   ]
   }
  },
  {
@@ -272641,7 +274459,34 @@ const masterQuestions = [
     "0": "won: simple past",
     "2": "in: preposition before a year",
     "3": "becoming: participle showing the result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Marie Curie",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "won",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1911",
+    "in 1903",
+    "ago",
+    "last year"
+   ],
+   "ws": [
+    [
+     "in 1903 and won her second in 1911",
+     "simple past → won"
+    ]
+   ]
   }
  },
  {
@@ -272744,7 +274589,34 @@ const masterQuestions = [
     "0": "the: article",
     "1": "will: helper",
     "3": "for: before a length of time"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "couple",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will have been saving",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the end of",
+    "for two years",
+    "will have been",
+    "by then"
+   ],
+   "ws": [
+    [
+     "will have been … for two years",
+     "been + -ing → saving"
+    ]
+   ]
   }
  },
  {
@@ -272843,7 +274715,34 @@ const masterQuestions = [
     "0": "had: inverted helper",
     "1": "arrived: past participle",
     "3": "started: simple past"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "No sooner",
+     "adverb",
+     "linker",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no sooner … than",
+    "hardly … when",
+    "scarcely … when",
+    "rather … than"
+   ],
+   "ws": [
+    [
+     "No sooner had",
+     "pair → than"
+    ]
+   ]
   }
  },
  {
@@ -272946,7 +274845,34 @@ const masterQuestions = [
     "0": "had: helper of the past perfect",
     "1": "patented: past participle",
     "2": "he: subject"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had patented",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "would have become",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "earlier",
+    "would have",
+    "had I known"
+   ],
+   "ws": [
+    [
+     "If the inventor had patented",
+     "third conditional → would have become"
+    ]
+   ]
   }
  },
  {
@@ -273049,7 +274975,34 @@ const masterQuestions = [
     "0": "were: unreal present",
     "1": "would: modal",
     "3": "months: noun in 'months ago'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "were",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "would have planned",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "months ago",
+    "if + past",
+    "would have + V3",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "months ago",
+     "past result → would have planned"
+    ]
+   ]
   }
  },
  {
@@ -273148,7 +275101,34 @@ const masterQuestions = [
     "1": "passed: past participle",
     "2": "left: simple past",
     "3": "the: article"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "thunderstorm",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had already passed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already",
+    "when + past"
+   ],
+   "ws": [
+    [
+     "by the time we left",
+     "past perfect → had passed"
+    ]
+   ]
   }
  },
  {
@@ -273255,7 +275235,34 @@ const masterQuestions = [
     "1": "fly: base verb",
     "2": "but: conjunction",
     "3": "proved: simple past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "believed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "would ever fly",
+     "verb",
+     "verb in that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "believed that",
+    "in 1903",
+    "thought that",
+    "expected"
+   ],
+   "ws": [
+    [
+     "In 1903 … believed that",
+     "future in the past → would"
+    ]
+   ]
   }
  },
  {
@@ -273354,7 +275361,34 @@ const masterQuestions = [
     "0": "Look: base verb in a command",
     "1": "I: subject",
     "3": "any: in 'any minute now'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is going to rain",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "look at",
+    "any minute now",
+    "black clouds",
+    "be going to"
+   ],
+   "ws": [
+    [
+     "Look at those black clouds … any minute now",
+     "evidence now → is going to rain"
+    ]
+   ]
   }
  },
  {
@@ -273457,7 +275491,34 @@ const masterQuestions = [
     "0": "had: helper",
     "2": "before: time conjunction",
     "3": "finally: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "couple",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had been dating",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for six years",
+    "before",
+    "had been",
+    "until"
+   ],
+   "ws": [
+    [
+     "had been … for six years",
+     "been + -ing → dating"
+    ]
+   ]
   }
  },
  {
@@ -273556,7 +275617,38 @@ const masterQuestions = [
     "0": "Before: time conjunction",
     "1": "would: repeated past action",
     "3": "wide: adjective"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "people",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would wear",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "would + base verb",
+    "used to",
+    "before",
+    "in the past"
+   ],
+   "ws": [
+    [
+     "would",
+     "base verb → wear"
+    ],
+    [
+     "Before umbrellas became common",
+     "repeated past action"
+    ]
+   ]
   }
  },
  {
@@ -273655,7 +275747,34 @@ const masterQuestions = [
     "1": "went: simple past",
     "2": "to: part of the infinitive",
     "3": "flying: adjective"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Having invented",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "Bell",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "having + V3",
+    "after",
+    "went on to",
+    "once"
+   ],
+   "ws": [
+    [
+     "Having",
+     "past participle → invented"
+    ]
+   ]
   }
  },
  {
@@ -273758,7 +275877,34 @@ const masterQuestions = [
     "0": "will: helper",
     "2": "in: preposition",
     "3": "her: possessive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "sister",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will be walking",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this time next",
+    "at 8 tomorrow",
+    "will be + -ing",
+    "at this moment next week"
+   ],
+   "ws": [
+    [
+     "This time next Saturday",
+     "future progressive → will be walking"
+    ]
+   ]
   }
  },
  {
@@ -273861,7 +276007,34 @@ const masterQuestions = [
     "0": "because: conjunction",
     "1": "it: empty subject",
     "2": "has: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been raining",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "for three days",
+    "since",
+    "has been",
+    "all week"
+   ],
+   "ws": [
+    [
+     "has been … for three days",
+     "been + -ing → raining"
+    ]
+   ]
   }
  },
  {
@@ -273964,7 +276137,40 @@ const masterQuestions = [
     "0": "rises: simple present",
     "1": "and: joins the two verbs",
     "3": "in: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Sun",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "rises",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "sets",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "rises",
+    "always",
+    "general truth",
+    "every day"
+   ],
+   "ws": [
+    [
+     "rises in the east and",
+     "parallel fact → sets"
+    ]
+   ]
   }
  },
  {
@@ -274071,7 +276277,33 @@ const masterQuestions = [
     "1": "at: preposition",
     "2": "in: preposition",
     "3": "and: joins the two clauses"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "have been",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the first time",
+    "the best … ever"
+   ],
+   "ws": [
+    [
+     "This is the first time I",
+     "present perfect → have been"
+    ]
+   ]
   }
  },
  {
@@ -274174,7 +276406,40 @@ const masterQuestions = [
     "0": "flickered: simple past",
     "1": "went: simple past",
     "2": "while: conjunction"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "couple",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were cutting",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "went out",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "while",
+    "when",
+    "as",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "while the couple",
+     "action in progress → were cutting"
+    ]
+   ]
   }
  },
  {
@@ -274277,7 +276542,34 @@ const masterQuestions = [
     "1": "will: future in the main clause",
     "2": "in: preposition",
     "3": "garden: noun"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "rain",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "stops",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "once",
+    "when",
+    "as soon as",
+    "until"
+   ],
+   "ws": [
+    [
+     "Once the rain",
+     "time clause → present: stops"
+    ]
+   ]
   }
  },
  {
@@ -274380,7 +276672,34 @@ const masterQuestions = [
     "0": "many: quantifier",
     "1": "have: helper",
     "3": "by: introduces the doer"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "devices",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been invented",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by + doer",
+    "over the last",
+    "have been + V3",
+    "passive"
+   ],
+   "ws": [
+    [
+     "devices have … by women",
+     "passive → have been invented"
+    ]
+   ]
   }
  },
  {
@@ -274483,7 +276802,34 @@ const masterQuestions = [
     "0": "has: helper",
     "2": "since: before a starting point",
     "3": "children: plural noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "groom",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has known",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "has + V3",
+    "ever since"
+   ],
+   "ws": [
+    [
+     "has … since they were children",
+     "past participle → known"
+    ]
+   ]
   }
  },
  {
@@ -274582,7 +276928,34 @@ const masterQuestions = [
     "0": "probably: adverb",
     "2": "than: comparison word",
     "3": "a: article"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "umbrella",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "costs",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "cost",
+    "weigh",
+    "own",
+    "contain"
+   ],
+   "ws": [
+    [
+     "costs more than",
+     "state verb → costs (no -ing)"
+    ]
+   ]
   }
  },
  {
@@ -274685,7 +277058,40 @@ const masterQuestions = [
     "0": "said: simple past",
     "1": "that: starts the reported clause",
     "2": "her: possessive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "would rather",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "guests",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "did not take",
+     "verb",
+     "verb in that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "would rather + someone",
+    "it's time",
+    "wish",
+    "as if"
+   ],
+   "ws": [
+    [
+     "would rather her guests",
+     "past form → did not"
+    ]
+   ]
   }
  },
  {
@@ -274788,7 +277194,34 @@ const masterQuestions = [
     "1": "who: relative pronoun",
     "2": "was: helper of the past progressive",
     "3": "on: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "call",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was made",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in 1973",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "in 1973",
+     "simple past passive → was made"
+    ]
+   ]
   }
  },
  {
@@ -274891,7 +277324,40 @@ const masterQuestions = [
     "0": "uprooted: simple past",
     "1": "damaged: simple past",
     "2": "and: joins the last item"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "storm",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "uprooted",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "left",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and",
+    "uprooted … damaged",
+    "comma list",
+    "both … and"
+   ],
+   "ws": [
+    [
+     "uprooted trees, damaged roofs and",
+     "parallel past → left"
+    ]
+   ]
   }
  },
  {
@@ -274952,7 +277418,38 @@ const masterQuestions = [
     "0": "plays = a habit, not something happening now",
     "1": "has play = after 'has' use the past participle",
     "2": "played = past; 'Quiet, please!' shows it is happening now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "My brother",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is playing",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "now",
+    "quiet, please!",
+    "currently",
+    "at the moment"
+   ],
+   "ws": [
+    [
+     "Quiet, please!",
+     "happening now → is playing"
+    ],
+    [
+     "My brother",
+     "singular → is + -ing"
+    ]
+   ]
   }
  },
  {
@@ -275009,7 +277506,40 @@ const masterQuestions = [
     "1": "strikes = present; the event is historical",
     "2": "had been striking = needs a later past event",
     "3": "has struck = present perfect cannot go with 'in 1906'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "earthquake",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "struck",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "in 1906",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1906",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "in 1906",
+     "past date → simple past struck"
+    ]
+   ]
   }
  },
  {
@@ -275074,7 +277604,44 @@ const masterQuestions = [
     "1": "did I read = question order is not used in a reported question",
     "2": "have read = after 'asked', the present perfect shifts back",
     "3": "had I read = question order is not used in a reported question"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "whether",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "had read",
+     "verb",
+     "verb in reported question",
+     "–"
+    ]
+   ],
+   "signals": [
+    "asked whether",
+    "asked if",
+    "wanted to know",
+    "before"
+   ],
+   "ws": [
+    [
+     "asked me whether I",
+     "subject + verb order, backshift"
+    ],
+    [
+     "before",
+     "earlier action → had read"
+    ]
+   ]
   }
  },
  {
@@ -275131,7 +277698,38 @@ const masterQuestions = [
     "0": "lent = past; this is still true",
     "1": "lends = singular; 'libraries' is plural",
     "2": "are lending = progressive; this is a general fact"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "libraries",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "lend",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "most + plural noun",
+    "for free",
+    "usually",
+    "every day"
+   ],
+   "ws": [
+    [
+     "Most public libraries",
+     "plural subject → lend (no -s)"
+    ],
+    [
+     "for free",
+     "general fact → simple present"
+    ]
+   ]
   }
  },
  {
@@ -275192,7 +277790,40 @@ const masterQuestions = [
     "0": "has started = present perfect breaks the list",
     "2": "starting = -ing breaks the list",
     "3": "starts = present; the other verbs are past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "logged in",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "chose",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "started",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "logged in, chose … and",
+    "and",
+    "then",
+    "list of verbs"
+   ],
+   "ws": [
+    [
+     "logged in, chose a character and",
+     "past list → started"
+    ]
+   ]
   }
  },
  {
@@ -275253,7 +277884,44 @@ const masterQuestions = [
     "1": "Having been study = after 'been' use -ing",
     "2": "Have been studying = a finite verb needs a subject",
     "3": "Had been studying = a finite verb needs a subject"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Having been studying",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "student",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "took",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for six hours straight",
+    "having been + -ing",
+    "for + length",
+    "before the main verb"
+   ],
+   "ws": [
+    [
+     "for six hours straight",
+     "long action → Having been studying"
+    ],
+    [
+     "finally took",
+     "later past verb → perfect participle"
+    ]
+   ]
   }
  },
  {
@@ -275310,7 +277978,40 @@ const masterQuestions = [
     "0": "ago = follows a length of time",
     "2": "already = used in positive statements, not after 'not'",
     "3": "since = needs a starting point after it"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "have not",
+     "verb",
+     "auxiliary",
+     "plural"
+    ],
+    [
+     "yet",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "found",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "have not yet",
+    "not … yet",
+    "already",
+    "so far"
+   ],
+   "ws": [
+    [
+     "have not",
+     "negative present perfect → yet"
+    ]
+   ]
   }
  },
  {
@@ -275367,7 +278068,38 @@ const masterQuestions = [
     "0": "own = plural; 'The city library' is singular",
     "2": "is owning = 'own' is a state verb, so no -ing",
     "3": "has been owning = state verb in the progressive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "library",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "owns",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "own",
+    "belong",
+    "possess",
+    "have (= possess)"
+   ],
+   "ws": [
+    [
+     "The city library",
+     "singular subject → owns"
+    ],
+    [
+     "owns",
+     "state verb → no -ing"
+    ]
+   ]
   }
  },
  {
@@ -275428,7 +278160,44 @@ const masterQuestions = [
     "0": "replaced = active; the catalog did not replace anything",
     "1": "was replacing = active progressive",
     "2": "has replaced = active, and it cannot go with 'in the 1990s'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "catalog",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was replaced",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "by",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by + doer",
+    "in the 1990s",
+    "was/were + V3",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "by a computer database",
+     "passive → was replaced"
+    ],
+    [
+     "in the 1990s",
+     "past time → was"
+    ]
+   ]
   }
  },
  {
@@ -275489,7 +278258,34 @@ const masterQuestions = [
     "1": "will spend = does not show the total completed by the deadline",
     "2": "have spent = reaches only up to now",
     "3": "spend = present does not fit a future deadline"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "players",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will have spent",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the end of this year",
+    "by + future time",
+    "by next week",
+    "by 2030"
+   ],
+   "ws": [
+    [
+     "By the end of this year",
+     "future perfect → will have spent"
+    ]
+   ]
   }
  },
  {
@@ -275550,7 +278346,40 @@ const masterQuestions = [
     "0": "occur = present; the story is past",
     "1": "were occurred = 'occur' has no passive",
     "2": "have been occurring = reaches up to now, not to a past event"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "tremors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had been occurring",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "struck",
+     "verb",
+     "verb in time clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for days before",
+    "noticed (past)",
+    "for + length",
+    "before + past event"
+   ],
+   "ws": [
+    [
+     "for days before the main earthquake struck",
+     "up to a past event → had been occurring"
+    ]
+   ]
   }
  },
  {
@@ -275611,7 +278440,34 @@ const masterQuestions = [
     "0": "had grown = past perfect needs a later past event",
     "1": "grew = simple past cannot be used with 'since' up to now",
     "3": "grows = present cannot be used with 'since'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Library of Congress",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has grown",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since its founding in 1800",
+    "since + past point",
+    "for + period",
+    "so far"
+   ],
+   "ws": [
+    [
+     "Since its founding in 1800",
+     "period up to now → has grown"
+    ]
+   ]
   }
  },
  {
@@ -275672,7 +278528,40 @@ const masterQuestions = [
     "0": "have already fled = present perfect; the story is past",
     "1": "were already fled = 'flee' is not used in the passive here",
     "3": "already flee = present"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "residents",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had already fled",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "reached",
+     "verb",
+     "verb in time clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "already",
+    "before",
+    "when + past"
+   ],
+   "ws": [
+    [
+     "By the time rescuers reached",
+     "earlier past event → had fled"
+    ]
+   ]
   }
  },
  {
@@ -275737,7 +278626,40 @@ const masterQuestions = [
     "0": "contain = present; 'future skyscrapers' needs a future form",
     "1": "contained = past; the buildings are in the future",
     "3": "have contained = present perfect looks back"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "predict",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "will contain",
+     "verb",
+     "verb in that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "predict",
+    "future",
+    "expect",
+    "in the future"
+   ],
+   "ws": [
+    [
+     "predict that future skyscrapers",
+     "prediction → will contain"
+    ]
+   ]
   }
  },
  {
@@ -275798,7 +278720,40 @@ const masterQuestions = [
     "0": "will have survived = future perfect; the condition is unreal",
     "2": "would survive = unreal present; the earthquake is past",
     "3": "had survived = condition form, not a result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "been built",
+     "verb",
+     "verb in condition",
+     "–"
+    ],
+    [
+     "would have survived",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + subject + v3",
+    "if + had + v3",
+    "would have",
+    "otherwise"
+   ],
+   "ws": [
+    [
+     "Had the tower been built",
+     "third conditional → would have survived"
+    ]
+   ]
   }
  },
  {
@@ -275905,7 +278860,34 @@ const masterQuestions = [
     "1": "the: article",
     "2": "and: joins the clauses",
     "3": "huge: adjective"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "first time",
+     "noun phrase",
+     "complement",
+     "singular"
+    ],
+    [
+     "have visited",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the first time",
+    "ever",
+    "the best … ever"
+   ],
+   "ws": [
+    [
+     "This is the first time",
+     "present perfect → have visited"
+    ]
+   ]
   }
  },
  {
@@ -276008,7 +278990,38 @@ const masterQuestions = [
     "0": "will: helper",
     "2": "without: preposition",
     "3": "break: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "gamers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will have been playing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by midnight",
+    "for ten hours",
+    "by + future time",
+    "will have been + -ing"
+   ],
+   "ws": [
+    [
+     "will have been",
+     "+ -ing → playing"
+    ],
+    [
+     "By midnight … for ten hours",
+     "future perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -276107,7 +279120,38 @@ const masterQuestions = [
     "1": "that: relative pronoun",
     "2": "slowly: adverb",
     "3": "time: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "crust",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "consists",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "consist of",
+    "fact",
+    "belong",
+    "contain"
+   ],
+   "ws": [
+    [
+     "The Earth's crust",
+     "singular fact → consists"
+    ],
+    [
+     "consists of",
+     "state verb → no -ing"
+    ]
+   ]
   }
  },
  {
@@ -276206,7 +279250,40 @@ const masterQuestions = [
     "0": "before: adverb",
     "2": "seen: past participle",
     "3": "in: preposition"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Never before",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "never before",
+    "hardly",
+    "no sooner",
+    "rarely"
+   ],
+   "ws": [
+    [
+     "Never before",
+     "inversion → had I seen"
+    ]
+   ]
   }
  },
  {
@@ -276309,7 +279386,40 @@ const masterQuestions = [
     "0": "having: starts the participle",
     "1": "been: part of 'having been'",
     "3": "now: adverb"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "game",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "having been updated",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "runs",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "having been",
+    "twice this month",
+    "by + doer",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "having been",
+     "+ V3 → updated"
+    ]
+   ]
   }
  },
  {
@@ -276408,7 +279518,34 @@ const masterQuestions = [
     "0": "opened: simple past",
     "2": "and: joins the two verbs",
     "3": "still: adverb"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "opened",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "1895",
+     "noun",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "opened in 1895",
+    "in + year",
+    "since + present perfect",
+    "ago"
+   ],
+   "ws": [
+    [
+     "opened",
+     "simple past + year → in"
+    ]
+   ]
   }
  },
  {
@@ -276511,7 +279648,40 @@ const masterQuestions = [
     "1": "in: preposition",
     "2": "reading: -ing describing the activity",
     "3": "comics: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "As kids",
+     "phrase",
+     "time marker",
+     "plural"
+    ],
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "used to spend",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "as kids",
+    "when I was young",
+    "used to",
+    "would"
+   ],
+   "ws": [
+    [
+     "As kids",
+     "past habit → used to"
+    ]
+   ]
   }
  },
  {
@@ -276614,7 +279784,40 @@ const masterQuestions = [
     "0": "jumped: simple past",
     "1": "grabbed: simple past",
     "3": "the: article"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "jumped",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "grabbed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "opened",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "jumped … grabbed … and",
+    "and",
+    "then",
+    "list of verbs"
+   ],
+   "ws": [
+    [
+     "jumped over the wall, grabbed the key and",
+     "past list → opened"
+    ]
+   ]
   }
  },
  {
@@ -276717,7 +279920,40 @@ const masterQuestions = [
     "0": "finally: adverb",
     "2": "after: preposition",
     "3": "construction: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "library",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "opened",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "last Monday",
+     "noun phrase",
+     "time marker",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "last monday",
+    "yesterday",
+    "ago",
+    "in + year"
+   ],
+   "ws": [
+    [
+     "last Monday",
+     "finished time → opened"
+    ]
+   ]
   }
  },
  {
@@ -276820,7 +280056,44 @@ const masterQuestions = [
     "0": "had: helper",
     "1": "enforced: past participle",
     "2": "fewer: quantifier"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had enforced",
+     "verb",
+     "verb in condition",
+     "–"
+    ],
+    [
+     "buildings",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would be",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "today",
+    "now",
+    "decades ago",
+    "if + had + v3"
+   ],
+   "ws": [
+    [
+     "today",
+     "present result → would be"
+    ],
+    [
+     "If the city had enforced",
+     "mixed conditional"
+    ]
+   ]
   }
  },
  {
@@ -276923,7 +280196,34 @@ const masterQuestions = [
     "0": "must: modal",
     "1": "have: helper",
     "3": "because: conjunction"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "book",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "must have been returned",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "may have",
+    "could have",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "The missing book must have",
+     "passive → been returned"
+    ]
+   ]
   }
  },
  {
@@ -277026,7 +280326,38 @@ const masterQuestions = [
     "1": "for: before a length of time",
     "2": "but: conjunction",
     "3": "halfway: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "have been reading",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for two weeks",
+    "since",
+    "all day",
+    "have been + -ing"
+   ],
+   "ws": [
+    [
+     "have been",
+     "+ -ing → reading"
+    ],
+    [
+     "for two weeks",
+     "action still going on"
+    ]
+   ]
   }
  },
  {
@@ -277125,7 +280456,34 @@ const masterQuestions = [
     "1": "that: starts the noun clause",
     "2": "too: adverb",
     "3": "for: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "players",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "believe",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "believe",
+    "know",
+    "think (opinion)",
+    "understand"
+   ],
+   "ws": [
+    [
+     "Many players believe",
+     "state verb → no -ing"
+    ]
+   ]
   }
  },
  {
@@ -277228,7 +280586,34 @@ const masterQuestions = [
     "0": "After: preposition",
     "1": "wished: simple past",
     "2": "had: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "wished",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "had bought",
+     "verb",
+     "verb in wish clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wished",
+    "if only",
+    "after the earthquake",
+    "had + v3"
+   ],
+   "ws": [
+    [
+     "wished they had",
+     "past regret → had bought"
+    ]
+   ]
   }
  },
  {
@@ -277331,7 +280716,34 @@ const masterQuestions = [
     "0": "will: helper",
     "2": "in: preposition",
     "3": "with: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will be sitting",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at this time tomorrow",
+    "this time next week",
+    "at 8 tomorrow",
+    "will be + -ing"
+   ],
+   "ws": [
+    [
+     "At this time tomorrow",
+     "in progress → will be sitting"
+    ]
+   ]
   }
  },
  {
@@ -277434,7 +280846,40 @@ const masterQuestions = [
     "0": "When: time conjunction",
     "1": "hit: simple past",
     "2": "were: past of 'be'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "hit",
+     "verb",
+     "verb in time clause",
+     "–"
+    ],
+    [
+     "librarian",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was shelving",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "when",
+    "while",
+    "at that moment",
+    "interrupted action"
+   ],
+   "ws": [
+    [
+     "When the earthquake hit",
+     "in progress → was shelving"
+    ]
+   ]
   }
  },
  {
@@ -277533,7 +280978,40 @@ const masterQuestions = [
     "1": "collapsed: past participle",
     "2": "arrived: simple past",
     "3": "at: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "building",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had already collapsed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "arrived",
+     "verb",
+     "verb in time clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "already … when",
+    "by the time",
+    "before",
+    "after"
+   ],
+   "ws": [
+    [
+     "already collapsed when the rescue team arrived",
+     "earlier past → had"
+    ]
+   ]
   }
  },
  {
@@ -277636,7 +281114,34 @@ const masterQuestions = [
     "0": "was: past of 'be'",
     "1": "across: preposition",
     "3": "gradually: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was destroyed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "over several centuries",
+    "by + doer",
+    "receives the action",
+    "was/were + v3"
+   ],
+   "ws": [
+    [
+     "it was destroyed",
+     "library receives the action → was"
+    ]
+   ]
   }
  },
  {
@@ -277739,7 +281244,38 @@ const masterQuestions = [
     "0": "had: helper",
     "1": "been: part of 'had been'",
     "3": "before: time conjunction"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "developers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had been testing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for months before",
+    "had been + -ing",
+    "for + length",
+    "before + past event"
+   ],
+   "ws": [
+    [
+     "had been",
+     "+ -ing → testing"
+    ],
+    [
+     "for months before they released it",
+     "past perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -277846,7 +281382,34 @@ const masterQuestions = [
     "0": "started: simple past",
     "1": "had: simple past of 'have'",
     "3": "three: number"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "would take",
+     "verb",
+     "verb in that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had no idea that",
+    "thought that",
+    "knew that",
+    "past viewpoint"
+   ],
+   "ws": [
+    [
+     "When I started the game, I had no idea",
+     "past view → would take"
+    ]
+   ]
   }
  },
  {
@@ -277949,7 +281512,40 @@ const masterQuestions = [
     "1": "could: modal in the result",
     "2": "before: preposition",
     "3": "classes: plural noun"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "opened",
+     "verb",
+     "verb in condition",
+     "–"
+    ],
+    [
+     "could study",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + past",
+    "could study",
+    "would",
+    "unreal present"
+   ],
+   "ws": [
+    [
+     "could study",
+     "unreal present → If … opened"
+    ]
+   ]
   }
  },
  {
@@ -278056,7 +281652,40 @@ const masterQuestions = [
     "0": "told: past reporting verb",
     "1": "that: starts the reported clause",
     "2": "was: backshifted 'is'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "told",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "was",
+     "verb",
+     "verb in reported clause",
+     "singular"
+    ],
+    [
+     "had to",
+     "verb",
+     "verb in reported clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "told me that",
+    "said that",
+    "was overdue",
+    "backshift"
+   ],
+   "ws": [
+    [
+     "told me that the book was overdue",
+     "backshift → had to"
+    ]
+   ]
   }
  },
  {
@@ -278163,7 +281792,40 @@ const masterQuestions = [
     "0": "give: base verb in a request",
     "1": "to: preposition",
     "2": "and: conjunction"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "give",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will charge",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "give it to me and",
+    "offer",
+    "decision now",
+    "i'll"
+   ],
+   "ws": [
+    [
+     "give it to me and I",
+     "offer → will charge"
+    ]
+   ]
   }
  },
  {
@@ -278266,7 +281928,38 @@ const masterQuestions = [
     "0": "has: helper",
     "2": "since: before a starting point",
     "3": "was: past passive helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "castle",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has withstood",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since it was built",
+    "since",
+    "for",
+    "has + v3"
+   ],
+   "ws": [
+    [
+     "has",
+     "+ V3 → withstood"
+    ],
+    [
+     "since it was built",
+     "present perfect"
+    ]
+   ]
   }
  },
  {
@@ -278369,7 +282062,44 @@ const masterQuestions = [
     "0": "across: preposition meaning 'all over'",
     "1": "had: helper of the past perfect",
     "2": "been: part of the passive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "libraries",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had been funded",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "by",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by 1919",
+    "by + doer",
+    "had been + v3",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "had been",
+     "+ V3 → funded"
+    ],
+    [
+     "by the businessman",
+     "passive doer"
+    ]
+   ]
   }
  },
  {
@@ -278430,7 +282160,43 @@ const masterQuestions = [
     "0": "will leave = 'will' is not used in the if-clause of a real condition",
     "2": "would leave = 'would' is not used in the if-clause",
     "3": "left = goes with 'would', not 'will'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "train",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "leaves",
+     "verb",
+     "verb of if-clause",
+     "singular"
+    ],
+    [
+     "will reach",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + present, will + verb",
+    "real condition",
+    "unless + present"
+   ],
+   "ws": [
+    [
+     "If the train … we will reach",
+     "will in result → present in if-clause"
+    ],
+    [
+     "the train",
+     "singular subject → leaves"
+    ]
+   ]
   }
  },
  {
@@ -278491,7 +282257,44 @@ const masterQuestions = [
     "1": "had seen = needs a later past event",
     "2": "saw = simple past does not go with 'so far'",
     "3": "see = present does not show a total up to now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "have seen",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "times",
+     "noun",
+     "time marker",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "so far",
+    "three times",
+    "up to now",
+    "already"
+   ],
+   "ws": [
+    [
+     "three times so far",
+     "repeated up to now → present perfect"
+    ],
+    [
+     "I",
+     "subject I → have seen"
+    ]
+   ]
   }
  },
  {
@@ -278552,7 +282355,37 @@ const masterQuestions = [
     "1": "carry = simple present does not make an offer",
     "2": "carried = past; the offer is about now",
     "3": "am carrying = describes something already happening"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will carry",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "offer / decision now",
+    "I'll … for you",
+    "shall I …?"
+   ],
+   "ws": [
+    [
+     "That bag looks heavy; I",
+     "offer made now → will carry"
+    ],
+    [
+     "for you",
+     "offer → will + base verb"
+    ]
+   ]
   }
  },
  {
@@ -278613,7 +282446,43 @@ const masterQuestions = [
     "0": "Has grown = a finite verb needs a subject",
     "1": "Having grow = after 'having' use the past participle",
     "3": "Had grown = a finite verb needs a subject"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Having grown",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "reef",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "now stretches",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "for thousands of years",
+    "having + V3",
+    "earlier action, comma, subject"
+   ],
+   "ws": [
+    [
+     "Having grown … for thousands of years",
+     "earlier action → having + V3"
+    ],
+    [
+     "the reef now stretches",
+     "main verb present → participle phrase"
+    ]
+   ]
   }
  },
  {
@@ -278674,7 +282543,43 @@ const masterQuestions = [
     "0": "would have had = past result, but 'now' shows a present result",
     "2": "had had = not a result form",
     "3": "will have = real future"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had been protected",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "villages",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would have",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "now",
+    "decades ago … now",
+    "if + had + V3, would + verb"
+   ],
+   "ws": [
+    [
+     "decades ago",
+     "past condition → had been protected"
+    ],
+    [
+     "to catch now",
+     "present result → would have"
+    ]
+   ]
   }
  },
  {
@@ -278735,7 +282640,43 @@ const masterQuestions = [
     "0": "rehearse = present; the story is past",
     "1": "were rehearsed = passive; the actors did the rehearsing",
     "3": "have been rehearsing = reaches up to now, not to a past event"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "actors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had been rehearsing",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "changed",
+     "verb",
+     "verb of when-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for three months … when",
+    "for + time + when + past",
+    "had been + -ing"
+   ],
+   "ws": [
+    [
+     "for three months when",
+     "duration up to a past event → had been + -ing"
+    ],
+    [
+     "suddenly changed",
+     "past event → past perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -278796,7 +282737,43 @@ const masterQuestions = [
     "1": "arrives = present; the other verbs are past",
     "2": "arriving = -ing breaks the list",
     "3": "has arrived = present perfect breaks the list"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "left",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "crossed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "arrived",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "left … crossed … and",
+    "x, y and z",
+    "list of past verbs"
+   ],
+   "ws": [
+    [
+     "left Paris … crossed the Alps",
+     "past verbs in a list → arrived"
+    ],
+    [
+     "at dawn",
+     "same past story → simple past"
+    ]
+   ]
   }
  },
  {
@@ -278857,7 +282834,40 @@ const masterQuestions = [
     "0": "has made = present perfect cannot go with 'in 1883'",
     "1": "makes = present; this is a historical event",
     "2": "had been making = needs a later past event"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Orient Express",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "made",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "1883",
+     "noun",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1883",
+    "last year",
+    "ago",
+    "in + past year"
+   ],
+   "ws": [
+    [
+     "in 1883",
+     "finished past time → made"
+    ]
+   ]
   }
  },
  {
@@ -278918,7 +282928,43 @@ const masterQuestions = [
     "0": "is running = after a past reporting verb, the present shifts back",
     "1": "will run = changes the meaning to a future event",
     "2": "runs = present; it does not shift back"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "announced",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "train",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was running",
+     "verb",
+     "verb of that-clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "announced that",
+    "said / told that",
+    "past reporting verb"
+   ],
+   "ws": [
+    [
+     "announced that",
+     "past reporting verb → was running"
+    ],
+    [
+     "the train",
+     "singular subject → was"
+    ]
+   ]
   }
  },
  {
@@ -278979,7 +283025,43 @@ const masterQuestions = [
     "0": "rebuilt = active; the theater did not rebuild anything",
     "1": "has rebuilt = active, and it cannot go with 'in 1997'",
     "3": "was rebuilding = active progressive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Globe Theatre",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was rebuilt",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "1997",
+     "noun",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1997",
+    "subject receives the action",
+    "was / were + V3"
+   ],
+   "ws": [
+    [
+     "Globe Theatre was rebuilt",
+     "thing receives action → passive"
+    ],
+    [
+     "in 1997",
+     "past date → was + V3"
+    ]
+   ]
   }
  },
  {
@@ -279044,7 +283126,44 @@ const masterQuestions = [
     "0": "are planting = present progressive does not fit the future end point",
     "1": "have planted = reaches only up to now",
     "2": "will be planting = does not show the length of time up to 2030"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "divers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will have been planting",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "fifteen years",
+     "noun",
+     "time marker",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by the time … in 2030",
+    "for nearly fifteen years",
+    "by + future time",
+    "will have been + -ing"
+   ],
+   "ws": [
+    [
+     "By the time … in 2030",
+     "future point → will have been + -ing"
+    ],
+    [
+     "for nearly fifteen years",
+     "duration up to then → progressive"
+    ]
+   ]
   }
  },
  {
@@ -279105,7 +283224,43 @@ const masterQuestions = [
     "0": "use to = wrong form, and it needs a base verb",
     "2": "used to = for a past habit it takes a base verb, not -ing",
     "3": "would = takes a base verb, not -ing"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "passengers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were used to",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "arriving",
+     "gerund",
+     "object of to",
+     "–"
+    ]
+   ],
+   "signals": [
+    "be used to + -ing",
+    "get used to + -ing",
+    "used to + base verb"
+   ],
+   "ws": [
+    [
+     "arriving",
+     "-ing after → were used to"
+    ],
+    [
+     "passengers",
+     "plural past subject → were"
+    ]
+   ]
   }
  },
  {
@@ -279166,7 +283321,39 @@ const masterQuestions = [
     "1": "runs = present; the viewpoint is past",
     "2": "will run = after a past viewpoint, 'will' changes to 'would'",
     "3": "has run = present perfect; the run was still in the future then"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had no idea",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "play",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would run",
+     "verb",
+     "verb of that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had no idea that",
+    "knew / thought that",
+    "future in the past → would"
+   ],
+   "ws": [
+    [
+     "had no idea that",
+     "past viewpoint, later event → would run"
+    ]
+   ]
   }
  },
  {
@@ -279227,7 +283414,44 @@ const masterQuestions = [
     "0": "must have damaged = active; the reef did not damage anything",
     "2": "must be damaged = present; the damage was last summer",
     "3": "should have been damaged = means it was expected but did not happen"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reef",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "must have been damaged",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "has turned",
+     "verb",
+     "evidence verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "last summer",
+    "because + evidence",
+    "must have + V3",
+    "by + agent"
+   ],
+   "ws": [
+    [
+     "by unusually warm water last summer",
+     "past passive guess → must have been damaged"
+    ],
+    [
+     "has turned white",
+     "evidence now → must have"
+    ]
+   ]
   }
  },
  {
@@ -279288,7 +283512,38 @@ const masterQuestions = [
     "0": "have caused = present perfect does not fit 'At present'",
     "1": "causing = an -ing form gives the sentence no main verb",
     "3": "caused = past; 'At present' shows now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "temperatures",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are causing",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "at present",
+    "now",
+    "currently",
+    "at the moment"
+   ],
+   "ws": [
+    [
+     "At present",
+     "action now → are + -ing"
+    ],
+    [
+     "rising ocean temperatures",
+     "plural subject → are causing"
+    ]
+   ]
   }
  },
  {
@@ -279391,7 +283646,44 @@ const masterQuestions = [
     "0": "told: past reporting verb",
     "2": "the: in 'the next morning'",
     "3": "because of: preposition before a noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "told",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "boat",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would leave",
+     "verb",
+     "verb of that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "told us that",
+    "the next morning",
+    "said that",
+    "past reporting verb"
+   ],
+   "ws": [
+    [
+     "told us that",
+     "past reporting verb → would leave"
+    ],
+    [
+     "the next morning",
+     "later event → would leave"
+    ]
+   ]
   }
  },
  {
@@ -279494,7 +283786,40 @@ const masterQuestions = [
     "0": "wait: base verb in a request",
     "1": "until: time conjunction",
     "3": "completely: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "until",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "train",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "stops",
+     "verb",
+     "verb of time clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "until",
+    "when / before / after",
+    "as soon as",
+    "no will in time clause"
+   ],
+   "ws": [
+    [
+     "until the train",
+     "time clause → present stops"
+    ]
+   ]
   }
  },
  {
@@ -279597,7 +283922,43 @@ const masterQuestions = [
     "0": "reefs: plural noun",
     "2": "yet: conjunction showing contrast",
     "3": "support: simple present"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reefs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "cover",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "support",
+     "verb",
+     "verb of 2nd clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "general fact",
+    "percent of the ocean floor",
+    "always / usually"
+   ],
+   "ws": [
+    [
+     "less than one percent of the ocean floor",
+     "general fact → simple present cover"
+    ],
+    [
+     "they support",
+     "parallel present → cover"
+    ]
+   ]
   }
  },
  {
@@ -279700,7 +284061,38 @@ const masterQuestions = [
     "0": "is: present of 'be'",
     "1": "and: conjunction",
     "3": "to: part of the infinitive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "everyone",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "wants",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "want",
+    "know / like / need",
+    "state verb",
+    "belong / own"
+   ],
+   "ws": [
+    [
+     "everyone",
+     "singular subject → wants"
+    ],
+    [
+     "to see the new musical",
+     "want is a state → no -ing"
+    ]
+   ]
   }
  },
  {
@@ -279803,7 +284195,38 @@ const masterQuestions = [
     "0": "are: present of 'be'",
     "1": "because: conjunction",
     "2": "have: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been standing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since noon",
+    "have been + -ing",
+    "for + time",
+    "all day"
+   ],
+   "ws": [
+    [
+     "have been",
+     "been + verb → -ing standing"
+    ],
+    [
+     "since noon",
+     "action up to now → have been standing"
+    ]
+   ]
   }
  },
  {
@@ -279902,7 +284325,38 @@ const masterQuestions = [
     "0": "Oh: exclamation",
     "2": "here: adverb of place",
     "3": "then: means 'in that case'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will sit",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "oh",
+    "then",
+    "decision now",
+    "I'll"
+   ],
+   "ws": [
+    [
+     "Oh, there's an empty seat",
+     "decision made now → will sit"
+    ],
+    [
+     "then",
+     "sudden decision → will + base verb"
+    ]
+   ]
   }
  },
  {
@@ -280005,7 +284459,37 @@ const masterQuestions = [
     "1": "an: article",
     "2": "in: preposition",
     "3": "its: possessive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "company",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has performed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the second time",
+    "the best … ever"
+   ],
+   "ws": [
+    [
+     "This is the first time",
+     "first time → present perfect has performed"
+    ],
+    [
+     "in its ninety-year history",
+     "experience up to now → has performed"
+    ]
+   ]
   }
  },
  {
@@ -280108,7 +284592,33 @@ const masterQuestions = [
     "0": "had: helper",
     "1": "taken: past participle",
     "2": "would: modal"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had taken",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "would have seen",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "would have + V3",
+    "past unreal condition"
+   ],
+   "ws": [
+    [
+     "If we had taken",
+     "past unreal → would have seen"
+    ]
+   ]
   }
  },
  {
@@ -280211,7 +284721,40 @@ const masterQuestions = [
     "1": "carrying: participle phrase",
     "2": "between: preposition",
     "3": "Farringdon: place name"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "railway",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "opened",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "1863",
+     "noun",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1863",
+    "ago",
+    "last year",
+    "in + past year"
+   ],
+   "ws": [
+    [
+     "in 1863",
+     "finished past time → opened"
+    ]
+   ]
   }
  },
  {
@@ -280314,7 +284857,37 @@ const masterQuestions = [
     "0": "were: unreal present",
     "1": "would: modal",
     "2": "have: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "were",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "would have learned",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "years ago",
+    "would have + V3",
+    "if + were … would have"
+   ],
+   "ws": [
+    [
+     "would have",
+     "would have + V3 → learned"
+    ],
+    [
+     "years ago",
+     "past result → would have learned"
+    ]
+   ]
   }
  },
  {
@@ -280413,7 +284986,40 @@ const masterQuestions = [
     "0": "has: inverted helper",
     "1": "a: article",
     "3": "such: before adjective + noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Seldom",
+     "adverb",
+     "negative opener",
+     "–"
+    ],
+    [
+     "play",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "received",
+     "participle",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "seldom",
+    "rarely",
+    "never",
+    "hardly"
+   ],
+   "ws": [
+    [
+     "Seldom has a play",
+     "has + subject → V3 received"
+    ]
+   ]
   }
  },
  {
@@ -280516,7 +285122,33 @@ const masterQuestions = [
     "0": "will: helper",
     "2": "through: preposition",
     "3": "by: in 'by train'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "will be traveling",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at noon tomorrow",
+    "this time tomorrow",
+    "at + future time"
+   ],
+   "ws": [
+    [
+     "At noon tomorrow",
+     "in progress then → will be traveling"
+    ]
+   ]
   }
  },
  {
@@ -280619,7 +285251,43 @@ const masterQuestions = [
     "0": "must: modal",
     "2": "because: conjunction",
     "3": "gave: simple past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "audience",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "must have enjoyed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "gave",
+     "verb",
+     "evidence verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must + have + V3",
+    "because + past evidence",
+    "must have / may have"
+   ],
+   "ws": [
+    [
+     "because they gave",
+     "past evidence → must have enjoyed"
+    ],
+    [
+     "must",
+     "modal + have + V3 → have enjoyed"
+    ]
+   ]
   }
  },
  {
@@ -280718,7 +285386,43 @@ const masterQuestions = [
     "1": "begun: past participle",
     "2": "so: conjunction",
     "3": "find: base verb"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "play",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has already begun",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "already",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "already",
+    "yet in negatives / questions",
+    "has + V3"
+   ],
+   "ws": [
+    [
+     "has already begun",
+     "positive present perfect → already"
+    ],
+    [
+     "so please find your seats quickly",
+     "it has begun → already"
+    ]
+   ]
   }
  },
  {
@@ -280817,7 +285521,38 @@ const masterQuestions = [
     "0": "has: helper",
     "1": "recently: adverb",
     "3": "of: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "station",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has recently been turned",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "recently",
+    "has been + V3",
+    "into + noun",
+    "subject receives the action"
+   ],
+   "ws": [
+    [
+     "The old station has recently",
+     "station receives action → been turned"
+    ],
+    [
+     "into a museum",
+     "passive change → has been turned"
+    ]
+   ]
   }
  },
  {
@@ -280916,7 +285651,39 @@ const masterQuestions = [
     "0": "While: conjunction",
     "1": "were: helper",
     "2": "exploring: -ing form"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "were exploring",
+     "verb",
+     "verb of while-clause",
+     "plural"
+    ],
+    [
+     "turtle",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "swam",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "while + past progressive",
+    "when + simple past",
+    "past story"
+   ],
+   "ws": [
+    [
+     "While the divers were exploring",
+     "past background → simple past swam"
+    ]
+   ]
   }
  },
  {
@@ -281015,7 +285782,38 @@ const masterQuestions = [
     "0": "Please: polite word",
     "1": "be: base verb",
     "2": "now: time word"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "actors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "now are rehearsing",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "now",
+    "please be quiet",
+    "at the moment",
+    "look! / listen!"
+   ],
+   "ws": [
+    [
+     "Please be quiet",
+     "action happening now → are rehearsing"
+    ],
+    [
+     "the actors now",
+     "plural subject + now → are rehearsing"
+    ]
+   ]
   }
  },
  {
@@ -281118,7 +285916,39 @@ const masterQuestions = [
     "0": "put: simple past",
     "1": "checked: simple past",
     "2": "her: possessive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "put",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "checked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "jumped",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "put … checked … and",
+    "x, y and z",
+    "list of past verbs"
+   ],
+   "ws": [
+    [
+     "put on her mask, checked",
+     "past verbs in a list → jumped"
+    ]
+   ]
   }
  },
  {
@@ -281221,7 +286051,44 @@ const masterQuestions = [
     "1": "since: time conjunction",
     "2": "left: simple past",
     "3": "school: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "uncle",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has worked",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "since",
+     "conjunction",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since he left school",
+    "since + past point",
+    "for + length",
+    "ever since"
+   ],
+   "ws": [
+    [
+     "since he left school",
+     "since + past point → has worked"
+    ],
+    [
+     "My uncle",
+     "singular subject → has"
+    ]
+   ]
   }
  },
  {
@@ -281320,7 +286187,43 @@ const masterQuestions = [
     "1": "and: joins the two causes",
     "2": "overfishing: noun",
     "3": "over: preposition of time"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reefs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been damaged",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "pollution",
+     "noun",
+     "agent",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "by + agent",
+    "over the past century",
+    "have been + V3"
+   ],
+   "ws": [
+    [
+     "by pollution and overfishing",
+     "agent → passive have been damaged"
+    ],
+    [
+     "over the past century",
+     "up to now → present perfect passive"
+    ]
+   ]
   }
  },
  {
@@ -281423,7 +286326,40 @@ const masterQuestions = [
     "1": "at: preposition",
     "2": "Theatre: noun",
     "3": "in: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "saw",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "Last night",
+     "noun",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "last night",
+    "yesterday",
+    "ago",
+    "in + past year"
+   ],
+   "ws": [
+    [
+     "Last night",
+     "finished past time → saw"
+    ]
+   ]
   }
  },
  {
@@ -281530,7 +286466,43 @@ const masterQuestions = [
     "1": "before: preposition",
     "2": "but: conjunction",
     "3": "delayed: simple past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "promised",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would reach",
+     "verb",
+     "verb of that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "promised that",
+    "said / told that",
+    "past reporting verb"
+   ],
+   "ws": [
+    [
+     "promised that",
+     "past viewpoint → would reach"
+    ],
+    [
+     "a storm delayed us",
+     "past story → would, not will"
+    ]
+   ]
   }
  },
  {
@@ -281633,7 +286605,40 @@ const masterQuestions = [
     "0": "wish: present verb",
     "2": "on: preposition",
     "3": "without: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "tourists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "wish",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "could dive",
+     "verb",
+     "verb of wish-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wish",
+    "if only",
+    "as if",
+    "it is time"
+   ],
+   "ws": [
+    [
+     "wish they",
+     "present unreal wish → could"
+    ]
+   ]
   }
  },
  {
@@ -281736,7 +286741,43 @@ const masterQuestions = [
     "0": "had: helper",
     "1": "been: part of 'had been'",
     "3": "its: possessive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "orchestra",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had been tuning",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "rose",
+     "verb",
+     "verb of when-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for ten minutes when",
+    "had been + -ing",
+    "for + time + when + past"
+   ],
+   "ws": [
+    [
+     "had been",
+     "been + verb → -ing tuning"
+    ],
+    [
+     "for ten minutes when the curtain rose",
+     "duration up to past event → had been tuning"
+    ]
+   ]
   }
  },
  {
@@ -281835,7 +286876,39 @@ const masterQuestions = [
     "0": "were: past of 'be'",
     "1": "once: adverb meaning 'in the past'",
     "3": "without: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "passengers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were once used to",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "traveling",
+     "gerund",
+     "object of to",
+     "–"
+    ]
+   ],
+   "signals": [
+    "be used to + -ing",
+    "get used to + -ing",
+    "used to + base verb"
+   ],
+   "ws": [
+    [
+     "were once used to",
+     "be used to + -ing → traveling"
+    ]
+   ]
   }
  },
  {
@@ -281896,7 +286969,37 @@ const masterQuestions = [
     "1": "would rise = goes with an unreal 'if' + past, not 'add'",
     "2": "rose = past; the if-clause is present",
     "3": "has risen = present perfect does not fit a result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "add",
+     "verb",
+     "main verb (if-clause)",
+     "–"
+    ],
+    [
+     "the bread",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "if … will",
+    "unless + present"
+   ],
+   "ws": [
+    [
+     "If you add",
+     "real condition → will + base verb"
+    ],
+    [
+     "add",
+     "present in if-clause → will rise"
+    ]
+   ]
   }
  },
  {
@@ -281957,7 +287060,33 @@ const masterQuestions = [
     "0": "will be working = does not show the length of time up to six o'clock",
     "1": "has worked = reaches only up to now",
     "3": "works = present does not fit a future end point"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the baker",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "for three hours",
+     "preposition phrase",
+     "duration",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by + future time … for",
+    "by then",
+    "for + length"
+   ],
+   "ws": [
+    [
+     "By six o'clock tomorrow … for three hours",
+     "future perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -282018,7 +287147,33 @@ const masterQuestions = [
     "0": "should check = advice for now; the bread is already burnt",
     "1": "must check = a rule for now, not a past mistake",
     "2": "should had checked = after a modal use 'have'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "is burnt",
+     "verb",
+     "main verb (result)",
+     "singular"
+    ],
+    [
+     "the baker",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "should have + V3",
+    "result now, mistake before",
+    "too late"
+   ],
+   "ws": [
+    [
+     "The bread is burnt",
+     "past mistake → should have checked"
+    ]
+   ]
   }
  },
  {
@@ -282079,7 +287234,33 @@ const masterQuestions = [
     "0": "saw = simple past; the pattern takes the past perfect",
     "1": "have seen = present perfect goes with 'It is the first time'",
     "2": "see = present; the sentence is past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "It was",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "the first time",
+     "noun phrase",
+     "complement",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "it was the first time",
+    "it is the first time",
+    "this is the best"
+   ],
+   "ws": [
+    [
+     "It was the first time",
+     "past perfect → had seen"
+    ]
+   ]
   }
  },
  {
@@ -282140,7 +287321,34 @@ const masterQuestions = [
     "1": "has reached = present perfect cannot go with a past date",
     "2": "had been reaching = needs a later past event",
     "3": "reaches = present; this is historical"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Roald Amundsen",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "in December 1911",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in December 1911",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "in December 1911",
+     "finished past time → reached"
+    ]
+   ]
   }
  },
  {
@@ -282201,7 +287409,34 @@ const masterQuestions = [
     "0": "is = present cannot be used with 'since'",
     "1": "has be = after 'has' use the past participle 'been'",
     "2": "was = simple past suggests it is closed now"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The bakery",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since 1952",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since 1952",
+    "for + length",
+    "ever since",
+    "so far"
+   ],
+   "ws": [
+    [
+     "since 1952",
+     "present perfect → has been"
+    ]
+   ]
   }
  },
  {
@@ -282262,7 +287497,33 @@ const masterQuestions = [
     "1": "will be remembered = real future; the condition did not happen",
     "2": "had been remembered = not a result form",
     "3": "might have been remembered = past result, but 'today' shows a present result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had carried",
+     "verb",
+     "main verb (if-clause)",
+     "–"
+    ],
+    [
+     "today",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "today",
+    "now",
+    "if + had + V3"
+   ],
+   "ws": [
+    [
+     "had carried … today",
+     "mixed conditional → might be remembered"
+    ]
+   ]
   }
  },
  {
@@ -282323,7 +287584,37 @@ const masterQuestions = [
     "0": "completed = active simple past",
     "1": "had completed = active; the bridge did not complete anything",
     "3": "has been completed = present perfect; the story is past"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the Golden Gate Bridge",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "By April 1937",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by april 1937",
+    "by the time",
+    "before + past event"
+   ],
+   "ws": [
+    [
+     "By April 1937",
+     "past perfect"
+    ],
+    [
+     "the Golden Gate Bridge",
+     "receives action → had been completed"
+    ]
+   ]
   }
  },
  {
@@ -282384,7 +287675,40 @@ const masterQuestions = [
     "0": "have been trudging = reaches up to now, not to a past event",
     "2": "trudge = present; the story is past",
     "3": "were trudged = passive; the explorers did the walking"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The explorers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "for weeks",
+     "preposition phrase",
+     "duration",
+     "–"
+    ],
+    [
+     "spotted",
+     "verb",
+     "verb (later past event)",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for weeks … before",
+    "for + length",
+    "by the time",
+    "until"
+   ],
+   "ws": [
+    [
+     "for weeks before they finally spotted",
+     "past perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -282445,7 +287769,33 @@ const masterQuestions = [
     "0": "will thicken = changes the meaning to the future",
     "1": "is thickening = after a past reporting verb, the present shifts back",
     "2": "thickens = present; it does not shift back"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wrote",
+     "verb",
+     "main verb (reporting)",
+     "–"
+    ],
+    [
+     "the ice",
+     "noun",
+     "subject of that-clause",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "wrote that",
+    "said that",
+    "told + backshift"
+   ],
+   "ws": [
+    [
+     "wrote … that the ice",
+     "backshift → was thickening"
+    ]
+   ]
   }
  },
  {
@@ -282506,7 +287856,34 @@ const masterQuestions = [
     "0": "will finish = 'will' is not used in a time clause",
     "2": "finishing = an -ing form gives the clause no verb",
     "3": "would finish = conditional; this is a real future event"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "will reopen",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the engineers",
+     "noun",
+     "subject of time clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "as soon as",
+    "when",
+    "after",
+    "until"
+   ],
+   "ws": [
+    [
+     "as soon as the engineers",
+     "simple present → finish"
+    ]
+   ]
   }
  },
  {
@@ -282567,7 +287944,34 @@ const masterQuestions = [
     "0": "carries = singular; 'bridges' is plural",
     "1": "carried = past; this is still true",
     "3": "are carrying = progressive; this is a general fact"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Suspension bridges",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "carry",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "general fact",
+    "always",
+    "every",
+    "usually"
+   ],
+   "ws": [
+    [
+     "Suspension bridges",
+     "plural fact → carry"
+    ]
+   ]
   }
  },
  {
@@ -282624,7 +288028,40 @@ const masterQuestions = [
     "1": "the explorers realized = 'Only after ...' at the front needs inversion",
     "2": "the explorers did realize = the auxiliary must come before the subject",
     "3": "realized the explorers = the main verb cannot come before the subject"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Only after",
+     "adverb phrase",
+     "fronted modifier",
+     "–"
+    ],
+    [
+     "the explorers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "realize",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "only after",
+    "not until",
+    "never",
+    "no sooner"
+   ],
+   "ws": [
+    [
+     "Only after",
+     "inversion → did the explorers realize"
+    ]
+   ]
   }
  },
  {
@@ -282681,7 +288118,34 @@ const masterQuestions = [
     "0": "weigh = plural; 'This round loaf' is singular",
     "2": "is weighing = 'weigh' meaning 'have a weight' is a state verb",
     "3": "weighing = an -ing form gives the sentence no verb"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "This round loaf",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "weighs",
+     "verb",
+     "main verb (stative)",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "weigh",
+    "know",
+    "belong",
+    "contain"
+   ],
+   "ws": [
+    [
+     "This round loaf … more than two kilograms",
+     "stative simple present → weighs"
+    ]
+   ]
   }
  },
  {
@@ -282742,7 +288206,34 @@ const masterQuestions = [
     "0": "were already moved = passive; the crew did the moving",
     "2": "have already moved = present perfect; the story is past",
     "3": "already move = present"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "sank",
+     "verb",
+     "verb (later past event)",
+     "–"
+    ],
+    [
+     "the crew",
+     "noun",
+     "subject",
+     "–"
+    ]
+   ],
+   "signals": [
+    "already",
+    "when + past",
+    "by the time",
+    "before"
+   ],
+   "ws": [
+    [
+     "When Shackleton's ship Endurance finally sank",
+     "earlier past → had already moved"
+    ]
+   ]
   }
  },
  {
@@ -282845,7 +288336,40 @@ const masterQuestions = [
     "1": "and: joins the two questions",
     "2": "it: pronoun for the bread",
     "3": "cost: simple past"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "main verb (reporting)",
+     "–"
+    ],
+    [
+     "the bakery",
+     "noun",
+     "subject of noun clause",
+     "singular"
+    ],
+    [
+     "sold",
+     "verb",
+     "verb of noun clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "asked whether",
+    "asked if",
+    "wondered",
+    "how much"
+   ],
+   "ws": [
+    [
+     "asked whether",
+     "statement order → the bakery sold"
+    ]
+   ]
   }
  },
  {
@@ -282948,7 +288472,34 @@ const masterQuestions = [
     "0": "the: article",
     "1": "in: preposition",
     "3": "over: means 'more than'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By dawn tomorrow",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "the bakers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by dawn tomorrow",
+    "by + future time",
+    "by the time",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By dawn tomorrow",
+     "future perfect → will have baked"
+    ]
+   ]
   }
  },
  {
@@ -283051,7 +288602,43 @@ const masterQuestions = [
     "0": "wrote: past reporting verb",
     "2": "and: conjunction",
     "3": "not: makes 'could' negative"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wrote",
+     "verb",
+     "main verb (reporting)",
+     "–"
+    ],
+    [
+     "his men",
+     "noun",
+     "subject of that-clause",
+     "plural"
+    ],
+    [
+     "could",
+     "verb",
+     "modal (past)",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wrote that",
+    "said that",
+    "reported that"
+   ],
+   "ws": [
+    [
+     "wrote that his men",
+     "backshift → were"
+    ],
+    [
+     "could not go on",
+     "past in same clause → were"
+    ]
+   ]
   }
  },
  {
@@ -283150,7 +288737,34 @@ const masterQuestions = [
     "1": "in: preposition",
     "2": "than: comparison word",
     "3": "one: pronoun for 'kitchen'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Bread dough",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "rises",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "general fact",
+    "always",
+    "in a warm kitchen",
+    "usually"
+   ],
+   "ws": [
+    [
+     "Bread dough … faster in a warm kitchen",
+     "general fact → rises"
+    ]
+   ]
   }
  },
  {
@@ -283253,7 +288867,34 @@ const masterQuestions = [
     "0": "arrived: simple past",
     "1": "already: adverb",
     "3": "four: number"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "arrived",
+     "verb",
+     "verb (later past event)",
+     "–"
+    ],
+    [
+     "the explorers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "when + past",
+    "already",
+    "by the time",
+    "before"
+   ],
+   "ws": [
+    [
+     "When the rescue ship arrived",
+     "earlier past → had survived"
+    ]
+   ]
   }
  },
  {
@@ -283360,7 +289001,33 @@ const masterQuestions = [
     "0": "will: helper",
     "1": "be: base verb",
     "2": "in: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the scientists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "This time next week",
+     "noun phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this time next week",
+    "at this time tomorrow",
+    "at noon tomorrow"
+   ],
+   "ws": [
+    [
+     "This time next week",
+     "future progressive → will be collecting"
+    ]
+   ]
   }
  },
  {
@@ -283463,7 +289130,34 @@ const masterQuestions = [
     "0": "has: helper",
     "1": "been: part of the passive",
     "3": "because: in 'because of'"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "has been closed",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "last Monday",
+     "noun phrase",
+     "starting point",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since last monday",
+    "since + point",
+    "for + length",
+    "ever since"
+   ],
+   "ws": [
+    [
+     "has been closed since last Monday",
+     "starting point → since"
+    ]
+   ]
   }
  },
  {
@@ -283562,7 +289256,33 @@ const masterQuestions = [
     "1": "for: before a length of time",
     "2": "knows: present verb",
     "3": "is: present verb"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Having",
+     "participle",
+     "perfect participle auxiliary",
+     "–"
+    ],
+    [
+     "Mr. Rossi",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "having + v3",
+    "having finished",
+    "after having"
+   ],
+   "ws": [
+    [
+     "Having",
+     "perfect participle → baked"
+    ]
+   ]
   }
  },
  {
@@ -283665,7 +289385,34 @@ const masterQuestions = [
     "0": "across: preposition",
     "2": "of: in 'built of wood'",
     "3": "burned: simple past"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The first bridges",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were built",
+     "verb",
+     "main verb (passive)",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "receives the action",
+    "of wood",
+    "by + agent",
+    "were + v3"
+   ],
+   "ws": [
+    [
+     "The first bridges … of wood",
+     "passive plural → were built"
+    ]
+   ]
   }
  },
  {
@@ -283764,7 +289511,40 @@ const masterQuestions = [
     "0": "did: inverted helper",
     "1": "the: article",
     "3": "that: starts the noun clause"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Little",
+     "adverb",
+     "fronted negative",
+     "–"
+    ],
+    [
+     "did",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "know",
+     "verb",
+     "main verb (base)",
+     "–"
+    ]
+   ],
+   "signals": [
+    "little did",
+    "never did",
+    "not until",
+    "only then"
+   ],
+   "ws": [
+    [
+     "Little did",
+     "did + base verb → know"
+    ]
+   ]
   }
  },
  {
@@ -283863,7 +289643,33 @@ const masterQuestions = [
     "1": "suddenly: adverb",
     "2": "cracked: simple past",
     "3": "beneath: preposition meaning 'under'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The crew",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "cracked",
+     "verb",
+     "verb (interrupting event)",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when + past",
+    "while",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "when the ice suddenly cracked",
+     "past progressive → were sleeping"
+    ]
+   ]
   }
  },
  {
@@ -283966,7 +289772,43 @@ const masterQuestions = [
     "0": "mixes: simple present",
     "1": "shapes: simple present",
     "3": "them: object pronoun"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "mixes",
+     "verb",
+     "parallel verb",
+     "singular"
+    ],
+    [
+     "shapes",
+     "verb",
+     "parallel verb",
+     "singular"
+    ],
+    [
+     "every day",
+     "noun phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "every day",
+    "and",
+    "x, y and z"
+   ],
+   "ws": [
+    [
+     "mixes … shapes",
+     "parallel present → bakes"
+    ],
+    [
+     "every day",
+     "habit → simple present"
+    ]
+   ]
   }
  },
  {
@@ -284065,7 +289907,34 @@ const masterQuestions = [
     "0": "get: present verb",
     "2": "far: adverb",
     "3": "zero: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "get used to",
+     "verb phrase",
+     "main verb",
+     "–"
+    ],
+    [
+     "working",
+     "gerund",
+     "object of to",
+     "–"
+    ]
+   ],
+   "signals": [
+    "get used to",
+    "be used to",
+    "look forward to",
+    "object to"
+   ],
+   "ws": [
+    [
+     "get used to",
+     "to + -ing → working"
+    ]
+   ]
   }
  },
  {
@@ -284164,7 +290033,44 @@ const masterQuestions = [
     "0": "could: modal",
     "2": "if: starts the condition",
     "3": "had: helper"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "could",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "have",
+     "verb",
+     "perfect auxiliary",
+     "–"
+    ],
+    [
+     "died",
+     "participle",
+     "main verb (V3)",
+     "–"
+    ]
+   ],
+   "signals": [
+    "could have",
+    "should have",
+    "must have",
+    "if + had + v3"
+   ],
+   "ws": [
+    [
+     "could have",
+     "modal perfect → died"
+    ],
+    [
+     "if the rescue ship had arrived",
+     "unreal past → could have died"
+    ]
+   ]
   }
  },
  {
@@ -284271,7 +290177,33 @@ const masterQuestions = [
     "0": "promised: simple past",
     "2": "with: preposition",
     "3": "and: conjunction"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "promised",
+     "verb",
+     "main verb (reporting)",
+     "–"
+    ],
+    [
+     "he",
+     "pronoun",
+     "subject of that-clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "promised that",
+    "said that",
+    "was going to"
+   ],
+   "ws": [
+    [
+     "promised that he",
+     "future in the past → would"
+    ]
+   ]
   }
  },
  {
@@ -284374,7 +290306,34 @@ const masterQuestions = [
     "1": "a: article",
     "2": "made: past participle",
     "3": "with: preposition"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "This is the first time",
+     "clause",
+     "main clause",
+     "singular"
+    ],
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this is the first time",
+    "it is the first time",
+    "ever",
+    "the best … ever"
+   ],
+   "ws": [
+    [
+     "This is the first time",
+     "present perfect → have tried"
+    ]
+   ]
   }
  },
  {
@@ -284477,7 +290436,37 @@ const masterQuestions = [
     "0": "the: article",
     "1": "will: helper",
     "2": "been: part of 'have been'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the crew",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "for a year",
+     "preposition phrase",
+     "duration",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the end of the month",
+    "will have been",
+    "for + length"
+   ],
+   "ws": [
+    [
+     "will have been",
+     "been + -ing → repairing"
+    ],
+    [
+     "By the end of the month … for a year",
+     "future perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -284576,7 +290565,34 @@ const masterQuestions = [
     "0": "Hurry: base verb",
     "1": "The: article",
     "2": "closes: simple present for a schedule"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the staff",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "now",
+    "right now",
+    "at the moment",
+    "hurry up"
+   ],
+   "ws": [
+    [
+     "now",
+     "present progressive → are cleaning"
+    ]
+   ]
   }
  },
  {
@@ -284679,7 +290695,38 @@ const masterQuestions = [
     "0": "wished: simple past",
     "1": "would: hoped-for change",
     "2": "soon: adverb"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wished",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the sun",
+     "noun",
+     "subject of that-clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "wished that",
+    "wish + would",
+    "as if",
+    "it is time"
+   ],
+   "ws": [
+    [
+     "wished that",
+     "hoped-for change → would return"
+    ],
+    [
+     "would end soon and",
+     "parallel → would return"
+    ]
+   ]
   }
  },
  {
@@ -284778,7 +290825,40 @@ const masterQuestions = [
     "0": "If: starts the condition",
     "2": "may: modal",
     "3": "in: preposition"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the dough",
+     "noun",
+     "subject of if-clause",
+     "uncountable"
+    ],
+    [
+     "may collapse",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "when",
+    "unless",
+    "as soon as"
+   ],
+   "ws": [
+    [
+     "If the dough",
+     "present in if-clause → rises"
+    ]
+   ]
   }
  },
  {
@@ -284881,7 +290961,40 @@ const masterQuestions = [
     "0": "opened: simple past",
     "1": "and: conjunction",
     "3": "until: preposition"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The Golden Gate Bridge",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "opened",
+     "verb",
+     "parallel verb",
+     "–"
+    ],
+    [
+     "until 1964",
+     "preposition phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "until 1964",
+    "in 1937",
+    "ago",
+    "last year"
+   ],
+   "ws": [
+    [
+     "opened in 1937 … until 1964",
+     "finished past → was"
+    ]
+   ]
   }
  },
  {
@@ -284984,7 +291097,44 @@ const masterQuestions = [
     "0": "because: conjunction",
     "2": "for: before a length of time",
     "3": "hour: noun"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "have been",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "for an hour",
+     "preposition phrase",
+     "duration",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for an hour",
+    "have been + -ing",
+    "since",
+    "all day"
+   ],
+   "ws": [
+    [
+     "have been",
+     "been + -ing → kneading"
+    ],
+    [
+     "for an hour",
+     "present perfect progressive"
+    ]
+   ]
   }
  },
  {
@@ -285087,7 +291237,37 @@ const masterQuestions = [
     "0": "their: possessive",
     "1": "had: helper",
     "2": "already: adverb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "their story",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had already been told",
+     "verb",
+     "main verb (passive)",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "already",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "By the time the explorers returned",
+     "past perfect"
+    ],
+    [
+     "their story",
+     "receives action → had been told"
+    ]
+   ]
   }
  },
  {
@@ -285190,7 +291370,34 @@ const masterQuestions = [
     "0": "was: helper of the passive",
     "1": "in: preposition before a year",
     "2": "140: number"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "was built",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "140 years",
+     "noun phrase",
+     "length of time",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "years ago",
+    "since + point",
+    "for + length",
+    "in 1883"
+   ],
+   "ws": [
+    [
+     "more than 140 years",
+     "length back from now → ago"
+    ]
+   ]
   }
  },
  {
@@ -285293,7 +291500,40 @@ const masterQuestions = [
     "1": "on: in 'on my way'",
     "2": "home: adverb",
     "3": "tonight: time word"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Don't worry",
+     "verb phrase",
+     "reassurance",
+     "–"
+    ],
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "tonight",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "tonight",
+    "don't worry",
+    "i promise",
+    "tomorrow"
+   ],
+   "ws": [
+    [
+     "Don't worry … tonight",
+     "promise → will buy"
+    ]
+   ]
   }
  }
 ];
