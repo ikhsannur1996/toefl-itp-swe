@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#1e40af" />
+  <meta name="description" content="TOEFL ITP Section 2 practice tests: Structure and Written Expression, with step-by-step explanations." />
+  <title>TOEFL ITP Structure &amp; Written Expression Practice Tests</title>
+  <script>
+    // Apply saved theme and text size before the page paints, so there is no flash.
+    (function () {
+      try {
+        var p = JSON.parse(localStorage.getItem("toefl_itp_swe_prefs_v1") || "{}");
+        var dark = p.theme ? p.theme === "dark" : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        document.documentElement.setAttribute("data-font", String(p.font || 0));
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="auth.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="app-header">
+    <button type="button" class="brand" id="brand-btn" aria-label="Go to Home">
+      <span class="badge">TOEFL ITP®</span>
+      <span class="brand-title">Practice Tests<span class="brand-sub"> · Structure &amp; Written Expression</span></span>
+    </button>
+    <div class="header-tools">
+      <div id="timer-box" class="timer" hidden><span class="timer-icon" aria-hidden="true">⏱</span><span id="timer-display">25:00</span></div>
+      <button type="button" id="weak-btn" class="icon-btn" aria-label="Weak topics" title="Weak topics"><span aria-hidden="true">📊</span></button>
+      <button type="button" id="font-btn" class="icon-btn" aria-label="Text size: Normal" title="Text size">Aa</button>
+      <button type="button" id="theme-btn" class="icon-btn" aria-label="Switch to dark mode" title="Dark mode"><span aria-hidden="true">🌙</span></button>
+    </div>
+  </header>
+
+  <div id="main" class="app-container">
+    <!-- ===== Home ===== -->
+    <main id="home-screen" class="home">
+      <section id="continue-card" class="continue-card area-continue" hidden aria-labelledby="continue-title">
+        <div class="continue-kicker">Continue where you left off</div>
+        <div id="continue-title" class="continue-title">Test 01</div>
+        <div class="continue-bar" aria-hidden="true"><div id="continue-bar-fill"></div></div>
+        <div class="continue-row">
+          <span id="continue-meta">Question 1 of 40</span>
+          <div class="continue-actions">
+            <button type="button" id="discard-btn" class="btn btn-on-dark-ghost">Discard</button>
+            <button type="button" id="continue-btn" class="btn btn-accent">Continue</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats area-stats" aria-label="Your progress">
+        <div class="stat"><div class="stat-value" id="stat-done">0 / 30</div><div class="stat-label">tests done</div></div>
+        <div class="stat"><div class="stat-value" id="stat-avg">–</div><div class="stat-label">average score</div></div>
+        <div class="stat"><div class="stat-value" id="stat-review">0</div><div class="stat-label">questions to review</div></div>
+      </section>
+
+      <section class="panel area-mode" aria-labelledby="mode-title">
+        <h2 id="mode-title" class="panel-title">Mode</h2>
+        <div class="mode-grid" role="radiogroup" aria-labelledby="mode-title">
+          <button type="button" class="mode-btn" role="radio" data-mode="practice" aria-checked="true">
+            <strong>Practice</strong><span>Answer and explanation after each question</span>
+          </button>
+          <button type="button" class="mode-btn" role="radio" data-mode="exam" aria-checked="false">
+            <strong>Timed test</strong><span>25 minutes, score on the 31–68 scale</span>
+          </button>
+        </div>
+        <label class="check-row"><input type="checkbox" id="shuffle-toggle" /> <span>Shuffle question order</span></label>
+      </section>
+
+      <section class="panel area-tests" aria-labelledby="tests-title">
+        <div class="panel-head">
+          <h2 id="tests-title" class="panel-title">Tests</h2>
+          <button type="button" id="random-pkg-btn" class="btn btn-ghost btn-sm">Random test</button>
+        </div>
+        <div class="seg" role="group" aria-label="Test type">
+          <button type="button" class="seg-btn active" data-group="general" aria-pressed="true">General</button>
+          <button type="button" class="seg-btn" data-group="tenses" aria-pressed="false">Tenses</button>
+        </div>
+        <p id="group-note" class="panel-sub" hidden>Every question in these sets tests a verb tense, in both Structure and Written Expression.</p>
+        <div class="chips" role="group" aria-label="Filter tests">
+          <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-filter="new" aria-pressed="false">Not started</button>
+          <button type="button" class="chip" data-filter="progress" aria-pressed="false">In progress</button>
+          <button type="button" class="chip" data-filter="done" aria-pressed="false">Done</button>
+        </div>
+        <div id="test-grid" class="test-grid collapsed"></div>
+        <p id="test-empty" class="empty-note" hidden>No tests here yet.</p>
+        <button type="button" id="show-all-btn" class="btn btn-outline btn-block show-all">Show all tests</button>
+        <button type="button" id="tenses-all-btn" class="btn btn-outline btn-block" hidden>Practice all tenses questions</button>
+      </section>
+
+      <section class="panel area-review" aria-labelledby="review-title">
+        <div class="panel-head">
+          <h2 id="review-title" class="panel-title">Topics to review</h2>
+          <button type="button" id="weak-open-btn" class="btn btn-ghost btn-sm">📊 Weak topics</button>
+        </div>
+        <div id="weak-list" class="weak-list"></div>
+        <button type="button" id="missed-btn" class="btn btn-outline btn-block" hidden>Practice my missed questions</button>
+        <div class="topic-picker">
+          <label for="topic-filter">Practice one grammar topic</label>
+          <div class="topic-row">
+            <select id="topic-filter"><option value="all" id="all-option">All questions</option></select>
+            <button type="button" id="topic-start-btn" class="btn btn-primary">Start</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <!-- ===== Weak topics ===== -->
+    <main id="weak-screen" class="weak" hidden aria-labelledby="wk-title">
+      <div class="wk-top">
+        <button type="button" id="wk-home-btn" class="btn btn-ghost btn-sm">← Home</button>
+        <div>
+          <h2 id="wk-title" class="wk-title">Weak topics</h2>
+          <p class="panel-sub">Every question you submit counts. The weakest topics come first, so you know what to practise next.</p>
+        </div>
+      </div>
+      <section class="stats" aria-label="Topic summary">
+        <div class="stat"><div class="stat-value" id="wk-tried">0</div><div class="stat-label">topics practised</div></div>
+        <div class="stat"><div class="stat-value" id="wk-weak">0</div><div class="stat-label">weak topics</div></div>
+        <div class="stat"><div class="stat-value" id="wk-acc">–</div><div class="stat-label">overall accuracy</div></div>
+      </section>
+      <section class="panel" aria-label="Topics">
+        <div class="wk-tools">
+          <div class="chips" role="group" aria-label="Filter topics">
+            <button type="button" class="chip active" data-wk-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip" data-wk-filter="structure" aria-pressed="false">Structure</button>
+            <button type="button" class="chip" data-wk-filter="written" aria-pressed="false">Written Expression</button>
+            <button type="button" class="chip" data-wk-filter="tenses" aria-pressed="false">Tenses</button>
+          </div>
+          <label class="wk-sort-label">Sort
+            <select id="wk-sort">
+              <option value="weak">Weakest first</option>
+              <option value="wrong">Most wrong answers</option>
+              <option value="least">Least practised</option>
+              <option value="az">A–Z</option>
+            </select>
+          </label>
+        </div>
+        <p class="wk-legend"><span class="wk-key st-weak">Weak: under 60%</span><span class="wk-key st-improving">Improving: 60–79%</span><span class="wk-key st-strong">Strong: 80% and up</span><span class="wk-key st-few">Few answers: under 3</span></p>
+        <div id="wk-list" class="wk-list"></div>
+        <p id="wk-empty" class="empty-note" hidden>Submit a test or a practice session and your topics show up here.</p>
+        <button type="button" id="wk-new-btn" class="btn btn-outline btn-block">Show topics not tried yet</button>
+      </section>
+    </main>
+
+    <!-- ===== Quiz ===== -->
+    <section id="quiz-screen" class="quiz" hidden>
+      <div class="quiz-main card">
+        <div class="quiz-top">
+          <button type="button" id="quit-btn" class="btn btn-ghost btn-sm">← Home</button>
+          <span id="q-pkg-badge" class="quiz-label">Test 01</span>
+          <span id="q-progress-text" class="progress-text">1 / 40</span>
+          <button type="button" id="map-btn" class="btn btn-ghost btn-sm map-btn" aria-controls="quiz-sidebar" aria-expanded="false">Questions</button>
+        </div>
+        <div class="progress-bar" aria-hidden="true"><div id="progress-bar-fill" class="progress-bar-fill"></div></div>
+
+        <div class="question-meta">
+          <span id="q-part-badge" class="part-badge">Part A: Structure</span>
+          <span id="q-topic-badge" class="topic-badge">Topic</span>
+          <button type="button" id="flag-btn" class="flag-btn" aria-pressed="false"><span aria-hidden="true">⚑</span> <span class="flag-text">Flag</span></button>
+        </div>
+
+        <p id="q-instruction" class="instruction-text"></p>
+        <div id="q-prompt" class="question-prompt"></div>
+        <div id="options-container" class="options-list" role="group" aria-label="Answer choices"></div>
+
+        <div id="feedback-box" class="feedback-box" hidden aria-live="polite">
+          <div id="feedback-header" class="feedback-header"></div>
+          <p id="feedback-correction" class="feedback-correction" hidden></p>
+          <div id="feedback-explanation" class="feedback-explanation"></div>
+        </div>
+
+        <div class="quiz-controls">
+          <button type="button" id="prev-btn" class="btn btn-secondary">← Previous</button>
+          <button type="button" id="flag-btn-2" class="btn btn-secondary flag-mobile" aria-label="Flag this question" aria-pressed="false">⚑</button>
+          <button type="button" id="next-btn" class="btn btn-primary">Next →</button>
+          <button type="button" id="finish-btn" class="btn btn-primary" hidden>Finish</button>
+        </div>
+        <p class="kbd-hint">Keyboard: <kbd>A</kbd>–<kbd>D</kbd> choose · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>F</kbd> flag</p>
+      </div>
+
+      <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+      <aside id="quiz-sidebar" class="quiz-sidebar card" aria-labelledby="sidebar-title">
+        <div class="sheet-head">
+          <h3 id="sidebar-title">Questions</h3>
+          <button type="button" id="sheet-close" class="icon-btn icon-btn-plain sheet-close" aria-label="Close">✕</button>
+        </div>
+        <div id="nav-counts" class="nav-counts"></div>
+        <div id="legend" class="legend"></div>
+        <div id="navigator-grid" class="navigator-grid"></div>
+        <button type="button" id="sidebar-submit-btn" class="btn btn-primary btn-block">Submit test</button>
+      </aside>
+    </section>
+
+    <!-- ===== Results ===== -->
+    <section id="result-screen" class="results" hidden>
+      <div class="card result-hero">
+        <div id="result-title" class="result-title">Test 01</div>
+        <div class="result-score-row">
+          <div class="result-score">
+            <span id="scaled-score" class="score-big">54</span>
+            <span id="score-caption" class="score-caption">Estimated score · ITP scale 31–68</span>
+          </div>
+          <div class="result-facts">
+            <div><span class="fact-label">Correct</span><span id="raw-score" class="fact-value">30 / 40</span></div>
+            <div><span class="fact-label">Accuracy</span><span id="accuracy-pct" class="fact-value">75%</span></div>
+            <div><span class="fact-label">Time</span><span id="time-taken" class="fact-value">12:30</span></div>
+          </div>
+        </div>
+        <p id="time-up-note" class="time-up-note" hidden>Time ran out, so your answers were submitted automatically.</p>
+        <div id="section-scores" class="section-scores"></div>
+        <div class="result-actions">
+          <button type="button" id="retry-btn" class="btn btn-primary">Retry wrong ones</button>
+          <button type="button" id="next-package-btn" class="btn btn-secondary">Next test →</button>
+          <button type="button" id="restart-btn" class="btn btn-secondary">Home</button>
+        </div>
+      </div>
+
+      <div id="missed-topics-card" class="card" hidden>
+        <div class="panel-head">
+          <h3 class="panel-title">Topics you missed</h3>
+          <button type="button" id="result-weak-btn" class="btn btn-ghost btn-sm">📊 All weak topics</button>
+        </div>
+        <div id="missed-topics" class="missed-topics"></div>
+      </div>
+
+      <div class="card">
+        <div class="review-header">
+          <h3 class="panel-title">Answer key &amp; explanations</h3>
+          <div class="chips" role="group" aria-label="Filter answers">
+            <button type="button" class="chip pill active" data-review-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="chip pill" data-review-filter="incorrect" aria-pressed="false">Incorrect</button>
+            <button type="button" class="chip pill" data-review-filter="flagged" aria-pressed="false">Flagged</button>
+            <button type="button" class="chip pill" data-review-filter="correct" aria-pressed="false">Correct</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ===== Dialog ===== -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-body">
+      <h3 id="modal-title"></h3>
+      <p id="modal-body"></p>
+      <div class="modal-actions">
+        <button type="button" id="modal-cancel" class="btn btn-secondary">Cancel</button>
+        <button type="button" id="modal-ok" class="btn btn-primary">OK</button>
+      </div>
+    </div>
+  </div>
+  <div id="rule-modal" class="modal" hidden>
+    <div class="modal-box rule-box" role="dialog" aria-modal="true" aria-labelledby="rule-title">
+      <div id="rule-body"></div>
+      <div class="modal-actions">
+        <button type="button" id="rule-close" class="btn btn-secondary">Close</button>
+        <button type="button" id="rule-practice" class="btn btn-primary">Practise this topic</button>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="questions.js"></script>
+  <script src="rules.js"></script>
+  
+  
+  <!-- sync.js signs in, loads progress from the account, then starts app.js -->
+  <script src="app.js"></script>
+</body>
+</html>
