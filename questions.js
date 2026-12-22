@@ -141903,6 +141903,3536 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P34-S01",
+  "part": "Part A: Structure",
+  "topic": "Word Order (adjectives, enough, such a)",
+  "qtype": "S31",
+  "question": "The courtroom was not _______ to hold all the reporters who came to the trial.",
+  "options": [
+   "large enough",
+   "enough largely",
+   "as large enough",
+   "enough large"
+  ],
+  "answer": 0,
+  "explanation": "\"Enough\" comes after an adjective, so \"large enough\" is correct. \"enough large\" and \"enough largely\" put \"enough\" in the wrong place, and \"as large enough\" mixes two patterns.",
+  "full": "The courtroom was not large enough to hold all the reporters who came to the trial.",
+  "ex": {
+   "hint": "adjective + enough + to + verb",
+   "parse": [
+    [
+     "The courtroom",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "not large enough",
+     "T"
+    ],
+    [
+     "to hold all the reporters",
+     "X"
+    ],
+    [
+     "who came to the trial.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: linking verb before the adjective"
+    ],
+    [
+     "T",
+     "large enough: adjective + enough"
+    ]
+   ],
+   "check": "Check where 'enough' sits next to an adjective or a noun",
+   "rule": "enough goes after adjectives and adverbs (big enough, quickly enough) and before nouns (enough chairs).",
+   "why": "'large' is an adjective, so 'large enough'",
+   "trap": {
+    "bad": "enough large",
+    "badNote": "has the right words, but 'enough' must follow the adjective",
+    "good": "large enough",
+    "goodNote": "= adjective + enough"
+   },
+   "others": {
+    "1": "enough largely = 'largely' is an adverb and 'enough' is in the wrong place",
+    "2": "as large enough = 'as' and 'enough' cannot be combined this way",
+    "3": "enough large = 'enough' goes after an adjective, not before it"
+   }
+  }
+ },
+ {
+  "id": "P34-S02",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "The doctor had the patient _______ a deep breath before listening to her lungs.",
+  "options": [
+   "taken",
+   "take",
+   "to take",
+   "taking"
+  ],
+  "answer": 1,
+  "explanation": "The causative \"have + person + base verb\" means \"ask someone to do something,\" so \"had the patient take\" is correct. \"to take,\" \"taken\" and \"taking\" are forms that do not follow this pattern.",
+  "full": "The doctor had the patient take a deep breath before listening to her lungs.",
+  "ex": {
+   "hint": "have + person + base verb",
+   "parse": [
+    [
+     "The doctor",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "the patient take",
+     "T"
+    ],
+    [
+     "a deep breath",
+     "O"
+    ],
+    [
+     "before listening to her lungs.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: causative verb"
+    ],
+    [
+     "T",
+     "the patient take: person + base verb"
+    ]
+   ],
+   "check": "After have, make or let + a person, use the base verb",
+   "rule": "have/make/let + person + base verb (She had him sign the form). get + person + to + verb. have + thing + V3 (I had my eyes tested).",
+   "why": "'had' + 'the patient' needs the base verb 'take'",
+   "trap": {
+    "bad": "to take",
+    "badNote": "fits 'get the patient to take', but 'have' + person takes no 'to'",
+    "good": "take",
+    "goodNote": "= base verb after 'have' + person"
+   },
+   "others": {
+    "0": "taken = 'have' + person + V3 means the person receives the action",
+    "2": "to take = 'have' + person takes the base verb without 'to'",
+    "3": "taking = 'have' + person is not followed by -ing here"
+   }
+  }
+ },
+ {
+  "id": "P34-S03",
+  "part": "Part A: Structure",
+  "topic": "Perfect Tense with Time Marker",
+  "qtype": "S32",
+  "question": "By the time the ambulance arrived, the nurse _______ the bleeding.",
+  "options": [
+   "was stopped",
+   "had stopped",
+   "stops",
+   "has stopped"
+  ],
+  "answer": 1,
+  "explanation": "The nurse finished before a past moment (\"By the time the ambulance arrived\"), so the past perfect \"had stopped\" is correct. \"has stopped\" and \"stops\" are present forms, and \"was stopped\" is passive.",
+  "full": "By the time the ambulance arrived, the nurse had stopped the bleeding.",
+  "ex": {
+   "hint": "By the time + simple past → had + V3",
+   "parse": [
+    [
+     "By the time the ambulance arrived,",
+     "X"
+    ],
+    [
+     "the nurse",
+     "S"
+    ],
+    [
+     "had stopped",
+     "T"
+    ],
+    [
+     "the bleeding.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the nurse: did the action"
+    ],
+    [
+     "T",
+     "had stopped: finished before the ambulance came"
+    ]
+   ],
+   "check": "Find the past time marker and ask which action came first",
+   "rule": "Past perfect (had + V3) for the earlier of two past events (By the time I called, she had left).",
+   "why": "she stopped it before the ambulance came, so 'had stopped'",
+   "trap": {
+    "bad": "has stopped",
+    "badNote": "shows a finished action, but the story is in the past",
+    "good": "had stopped",
+    "goodNote": "= finished before a past moment"
+   },
+   "others": {
+    "0": "was stopped = passive; the nurse did the stopping",
+    "2": "stops = simple present does not fit a past story",
+    "3": "has stopped = present perfect; the story is in the past"
+   }
+  }
+ },
+ {
+  "id": "P34-S04",
+  "part": "Part A: Structure",
+  "topic": "So / Such ... That",
+  "qtype": "S19",
+  "question": "The myth of Icarus is _______ old story that most children know it.",
+  "options": [
+   "so",
+   "so an",
+   "such an",
+   "such"
+  ],
+  "answer": 2,
+  "explanation": "Before an adjective + singular noun (\"old story\"), the result pattern is \"such a/an + adjective + noun + that,\" so \"such an\" is correct. \"so\" needs an adjective alone, \"such\" without \"an\" is incomplete, and \"so an\" is not a pattern.",
+  "full": "The myth of Icarus is such an old story that most children know it.",
+  "ex": {
+   "hint": "such + a/an + adjective + noun + that",
+   "parse": [
+    [
+     "The myth of Icarus",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "such an old story",
+     "T"
+    ],
+    [
+     "that most children know it.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "such an old story: such + an + adjective + noun"
+    ]
+   ],
+   "check": "Check whether a noun follows the adjective",
+   "rule": "such (a/an) + adjective + noun + that (such a long day that); so + adjective + that (so long that).",
+   "why": "'old story' is adjective + noun, so 'such an'",
+   "trap": {
+    "bad": "so",
+    "badNote": "shows a result, but it cannot come before adjective + noun",
+    "good": "such an",
+    "goodNote": "= such an + adjective + noun"
+   },
+   "others": {
+    "0": "so = 'so' goes before an adjective alone, not adjective + noun",
+    "1": "so an = 'so' cannot be followed by 'an' + adjective + noun",
+    "3": "such = before a singular countable noun, 'such' needs 'a' or 'an'"
+   }
+  }
+ },
+ {
+  "id": "P34-S05",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clause (when/after/once + -ing or V3)",
+  "qtype": "S05",
+  "question": "_______ by the jury, the defendant was released from custody within the hour.",
+  "options": [
+   "Once acquitted",
+   "Once he acquitted",
+   "Once acquitting",
+   "Once was acquitted"
+  ],
+  "answer": 0,
+  "explanation": "A reduced time clause can use \"once + past participle\" when the subject of the main clause receives the action, so \"Once acquitted\" (= Once he was acquitted) is correct. The other choices make the defendant do the acquitting or leave out a subject.",
+  "full": "Once acquitted by the jury, the defendant was released from custody within the hour.",
+  "ex": {
+   "hint": "Once + V3 (passive, same subject as main clause)",
+   "parse": [
+    [
+     "Once acquitted",
+     "T"
+    ],
+    [
+     "by the jury,",
+     "X"
+    ],
+    [
+     "the defendant",
+     "S"
+    ],
+    [
+     "was released",
+     "V"
+    ],
+    [
+     "from custody within the hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Once acquitted: reduced passive time clause"
+    ],
+    [
+     "S",
+     "the defendant: the person acquitted"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Reduced adverb clauses: once/when/after + V3 for passive meaning (Once finished, the report was sent), + -ing for active meaning.",
+   "why": "the jury acquitted him, so 'Once acquitted'",
+   "trap": {
+    "bad": "Once acquitting",
+    "badNote": "has the right shape, but -ing makes the defendant the one who acquits",
+    "good": "Once acquitted",
+    "goodNote": "= once he was acquitted"
+   },
+   "others": {
+    "1": "Once he acquitted = active and makes him the one who acquits",
+    "2": "Once acquitting = active -ing; the defendant did not acquit anyone",
+    "3": "Once was acquitted = a verb with no subject"
+   }
+  }
+ },
+ {
+  "id": "P34-S06",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "Doctors still do not fully understand _______ some people never seem to catch the common cold.",
+  "options": [
+   "why",
+   "because",
+   "that why",
+   "why do"
+  ],
+  "answer": 0,
+  "explanation": "The object of \"understand\" is a noun clause, which uses a question word + statement order, so \"why some people never seem\" is correct. \"why do\" adds question order, \"because\" cannot be an object, and \"that why\" doubles the connector.",
+  "full": "Doctors still do not fully understand why some people never seem to catch the common cold.",
+  "ex": {
+   "hint": "understand + wh-word + subject + verb",
+   "parse": [
+    [
+     "Doctors",
+     "S"
+    ],
+    [
+     "still do not fully understand",
+     "V"
+    ],
+    [
+     "why",
+     "T"
+    ],
+    [
+     "some people never seem to catch the common cold.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "understand: needs an object"
+    ],
+    [
+     "T",
+     "why: starts the noun clause"
+    ]
+   ],
+   "check": "Check the word order after the question word",
+   "rule": "Embedded questions use statement order: I don't know why he left (not why did he leave).",
+   "why": "a noun clause with statement order follows, so 'why'",
+   "trap": {
+    "bad": "why do",
+    "badNote": "starts with 'why', but question order is not used inside a sentence",
+    "good": "why",
+    "goodNote": "= question word + statement order"
+   },
+   "others": {
+    "1": "because = an adverb clause cannot be the object of 'understand'",
+    "2": "that why = two connectors cannot be used together",
+    "3": "why do = question order cannot be used inside a sentence"
+   }
+  }
+ },
+ {
+  "id": "P34-S07",
+  "part": "Part A: Structure",
+  "topic": "Equality Comparison (as ... as, the same ... as)",
+  "qtype": "S17",
+  "question": "In regions where malaria is common, a single mosquito bite can be _______ dangerous as a snakebite.",
+  "options": [
+   "as just",
+   "just than",
+   "just so",
+   "just as"
+  ],
+  "answer": 3,
+  "explanation": "An equal comparison uses \"as + adjective + as,\" and \"just\" goes before it for emphasis, so \"just as dangerous as\" is correct. \"just so,\" \"as just\" and \"just than\" break the pattern.",
+  "full": "In regions where malaria is common, a single mosquito bite can be just as dangerous as a snakebite.",
+  "ex": {
+   "hint": "(just) as + adjective + as",
+   "parse": [
+    [
+     "In regions where malaria is common,",
+     "X"
+    ],
+    [
+     "a single mosquito bite",
+     "S"
+    ],
+    [
+     "can be",
+     "V"
+    ],
+    [
+     "just as dangerous as a snakebite.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a single mosquito bite: subject"
+    ],
+    [
+     "T",
+     "just as dangerous as: equal comparison"
+    ]
+   ],
+   "check": "If you see 'as' after the adjective, look for 'as' before it",
+   "rule": "Equal comparison: as + adjective + as; just/nearly/twice go before the first 'as' (nearly as tall as, twice as long as).",
+   "why": "the second 'as' needs 'just as' before the adjective",
+   "trap": {
+    "bad": "just so",
+    "badNote": "sounds emphatic, but the pattern needs 'as ... as'",
+    "good": "just as",
+    "goodNote": "= as ... as with 'just' for emphasis"
+   },
+   "others": {
+    "0": "as just = 'just' must come before the first 'as'",
+    "1": "just than = 'than' goes with comparatives, not with 'as'",
+    "2": "just so = the pattern is 'as ... as', not 'so ... as' here"
+   }
+  }
+ },
+ {
+  "id": "P34-S08",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Subject",
+  "qtype": "S09",
+  "question": "_______ ancient healers called 'bad air' turned out to be malaria spread by mosquitoes.",
+  "options": [
+   "That",
+   "What",
+   "Which",
+   "It"
+  ],
+  "answer": 1,
+  "explanation": "The subject of \"turned out\" is a noun clause, and something is missing inside it (healers called ___ \"bad air\"), so \"What\" is correct. \"That\" cannot fill a missing part, \"Which\" needs a noun to refer to, and \"It\" creates two clauses.",
+  "full": "What ancient healers called 'bad air' turned out to be malaria spread by mosquitoes.",
+  "ex": {
+   "hint": "missing part inside the clause + subject of the verb → What",
+   "parse": [
+    [
+     "What ancient healers called 'bad air'",
+     "T"
+    ],
+    [
+     "turned out",
+     "V"
+    ],
+    [
+     "to be malaria spread by mosquitoes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "What ancient healers called 'bad air': noun clause as the subject"
+    ],
+    [
+     "V",
+     "turned out: main verb"
+    ]
+   ],
+   "check": "Find the main verb, then ask what its subject is",
+   "rule": "A what-clause = 'the thing that' and can be a subject (What she said surprised us). Use 'that' only when the clause is complete.",
+   "why": "'called ___ bad air' is missing its object, so 'What'",
+   "trap": {
+    "bad": "That",
+    "badNote": "can begin a noun clause, but only when nothing is missing inside it",
+    "good": "What",
+    "goodNote": "= the thing that ancient healers called 'bad air'"
+   },
+   "others": {
+    "0": "That = 'that' cannot begin a clause with a missing object",
+    "2": "Which = 'which' needs a noun before it",
+    "3": "It = 'It' makes two clauses with no connector"
+   }
+  }
+ },
+ {
+  "id": "P34-S09",
+  "part": "Part A: Structure",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "S33",
+  "question": "The ancient skull has a drilled hole that later healed, so the patient _______ the operation.",
+  "options": [
+   "must survive",
+   "can have survived",
+   "should have survived",
+   "must have survived"
+  ],
+  "answer": 3,
+  "explanation": "The healed bone is evidence for a confident conclusion about the past, so \"must have survived\" is correct. \"must survive\" refers to now, \"should have survived\" suggests he did not, and \"can have survived\" is not used this way.",
+  "full": "The ancient skull has a drilled hole that later healed, so the patient must have survived the operation.",
+  "ex": {
+   "hint": "evidence → confident past conclusion → must have + V3",
+   "parse": [
+    [
+     "The ancient skull",
+     "S"
+    ],
+    [
+     "has",
+     "V"
+    ],
+    [
+     "a drilled hole that later healed,",
+     "O"
+    ],
+    [
+     "so the patient",
+     "S"
+    ],
+    [
+     "must have survived",
+     "T"
+    ],
+    [
+     "the operation.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the patient: subject of the conclusion"
+    ],
+    [
+     "T",
+     "must have survived: confident guess about the past"
+    ]
+   ],
+   "check": "Ask whether the modal shows certainty, possibility or advice about the past",
+   "rule": "must have + V3 = almost certain; may/might/could have + V3 = possible; should have + V3 = expected but not done.",
+   "why": "the bone healed, so he almost certainly survived",
+   "trap": {
+    "bad": "should have survived",
+    "badNote": "is a past modal, but it suggests he did not survive",
+    "good": "must have survived",
+    "goodNote": "= a confident conclusion about the past"
+   },
+   "others": {
+    "0": "must survive = refers to the present or future",
+    "1": "can have survived = 'can have' is not used for a confident past guess",
+    "2": "should have survived = means it was expected but did not happen"
+   }
+  }
+ },
+ {
+  "id": "P34-S10",
+  "part": "Part A: Structure",
+  "topic": "Concession (no matter how / however + adjective)",
+  "qtype": "S36",
+  "question": "_______ the evidence may seem, a jury must still consider every reasonable doubt.",
+  "options": [
+   "Although convincing",
+   "However convincingly",
+   "No matter convincing",
+   "However convincing"
+  ],
+  "answer": 3,
+  "explanation": "A concession meaning \"it does not matter how\" uses \"However + adjective + subject + verb,\" so \"However convincing the evidence may seem\" is correct. \"convincingly\" is an adverb, \"No matter\" needs \"how,\" and \"Although convincing\" has the wrong word order.",
+  "full": "However convincing the evidence may seem, a jury must still consider every reasonable doubt.",
+  "ex": {
+   "hint": "However / No matter how + adjective + subject + verb",
+   "parse": [
+    [
+     "However convincing",
+     "T"
+    ],
+    [
+     "the evidence may seem,",
+     "X"
+    ],
+    [
+     "a jury",
+     "S"
+    ],
+    [
+     "must still consider",
+     "V"
+    ],
+    [
+     "every reasonable doubt.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "However convincing: concession + adjective"
+    ],
+    [
+     "S",
+     "a jury: subject of the main clause"
+    ]
+   ],
+   "check": "After however or no matter how, check for an adjective and then subject + verb",
+   "rule": "However/No matter how + adjective + subject + verb (However hard it is, keep going). 'seem' takes an adjective.",
+   "why": "'seem' needs an adjective, so 'However convincing'",
+   "trap": {
+    "bad": "However convincingly",
+    "badNote": "has the right connector, but 'seem' needs an adjective, not an adverb",
+    "good": "However convincing",
+    "goodNote": "= no matter how convincing"
+   },
+   "others": {
+    "0": "Although convincing = 'although' cannot be followed by an adjective + subject + verb this way",
+    "1": "However convincingly = 'seem' is followed by an adjective, not an adverb",
+    "2": "No matter convincing = 'no matter' needs 'how' before the adjective"
+   }
+  }
+ },
+ {
+  "id": "P34-S11",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Negative or Limiting Expression",
+  "qtype": "S11",
+  "question": "Not until the discovery of penicillin in 1928 _______ an effective weapon against bacterial infections.",
+  "options": [
+   "doctors did have",
+   "had doctors",
+   "did doctors have",
+   "doctors had"
+  ],
+  "answer": 2,
+  "explanation": "When \"Not until + time\" begins a sentence, the main clause uses inversion with an auxiliary, so \"did doctors have\" is correct. \"doctors had\" and \"doctors did have\" keep normal order, and \"had doctors\" inverts the main verb.",
+  "full": "Not until the discovery of penicillin in 1928 did doctors have an effective weapon against bacterial infections.",
+  "ex": {
+   "hint": "Not until + time at the front → did + subject + base verb",
+   "parse": [
+    [
+     "Not until the discovery of penicillin in 1928",
+     "X"
+    ],
+    [
+     "did doctors have",
+     "T"
+    ],
+    [
+     "an effective weapon",
+     "O"
+    ],
+    [
+     "against bacterial infections.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "did doctors have: inverted auxiliary + subject + verb"
+    ],
+    [
+     "O",
+     "an effective weapon: object of 'have'"
+    ]
+   ],
+   "check": "If a sentence starts with Not until, Only, Never or Rarely, check for inversion",
+   "rule": "Negative or limiting words at the front → auxiliary + subject + verb (Not until noon did he call. Never have I seen ...).",
+   "why": "'Not until' at the front needs 'did doctors have'",
+   "trap": {
+    "bad": "had doctors",
+    "badNote": "looks inverted, but modern English uses 'did' + base verb with 'have'",
+    "good": "did doctors have",
+    "goodNote": "= did + subject + base verb"
+   },
+   "others": {
+    "0": "doctors did have = the auxiliary must come before the subject",
+    "1": "had doctors = 'had' as a main verb is not inverted in modern English; use 'did'",
+    "3": "doctors had = normal word order after 'Not until' at the front"
+   }
+  }
+ },
+ {
+  "id": "P34-S12",
+  "part": "Part A: Structure",
+  "topic": "Infinitive or Gerund Phrase as Subject",
+  "qtype": "S37",
+  "question": "_______ a contract without reading every clause is a mistake that lawyers warn against constantly.",
+  "options": [
+   "Signed",
+   "Sign",
+   "The signing",
+   "Signing"
+  ],
+  "answer": 3,
+  "explanation": "A gerund phrase can be the subject of a sentence, so \"Signing a contract ... is a mistake\" is correct. \"Sign\" and \"Signed\" cannot be subjects, and \"The signing\" would need \"of.\"",
+  "full": "Signing a contract without reading every clause is a mistake that lawyers warn against constantly.",
+  "ex": {
+   "hint": "subject of 'is' → gerund phrase",
+   "parse": [
+    [
+     "Signing a contract without reading every clause",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "a mistake that lawyers warn against constantly.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Signing a contract: gerund phrase as the subject"
+    ],
+    [
+     "V",
+     "is: singular verb for the gerund phrase"
+    ]
+   ],
+   "check": "Find the main verb, then check what can be its subject",
+   "rule": "A gerund (-ing) or infinitive (to + verb) phrase can be a subject and takes a singular verb (Swimming every day keeps her fit).",
+   "why": "the subject is an action, so the gerund 'Signing'",
+   "trap": {
+    "bad": "The signing",
+    "badNote": "is a noun form, but it would need 'of' before its object",
+    "good": "Signing",
+    "goodNote": "= gerund phrase as the subject"
+   },
+   "others": {
+    "0": "Signed = a past form cannot be the subject",
+    "1": "Sign = a base verb cannot be the subject of 'is'",
+    "2": "The signing = 'the signing' needs 'of' before 'a contract'"
+   }
+  }
+ },
+ {
+  "id": "P34-S13",
+  "part": "Part A: Structure",
+  "topic": "Fronted Adjective Inversion (So rare is ... that)",
+  "qtype": "S35",
+  "question": "So persuasive _______ that the jury reached a verdict in under an hour.",
+  "options": [
+   "the prosecutor's argument was",
+   "did the prosecutor's argument",
+   "was the prosecutor's argument",
+   "the prosecutor's argument"
+  ],
+  "answer": 2,
+  "explanation": "When \"So + adjective\" begins the sentence, the verb \"be\" comes before the subject, so \"So persuasive was the prosecutor's argument that ...\" is correct. The other choices keep normal order, use \"did,\" or have no verb.",
+  "full": "So persuasive was the prosecutor's argument that the jury reached a verdict in under an hour.",
+  "ex": {
+   "hint": "So + adjective at the front → be + subject + that",
+   "parse": [
+    [
+     "So persuasive",
+     "X"
+    ],
+    [
+     "was the prosecutor's argument",
+     "T"
+    ],
+    [
+     "that the jury reached a verdict in under an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "was the prosecutor's argument: verb before subject"
+    ],
+    [
+     "V",
+     "was: the verb 'be', inverted"
+    ]
+   ],
+   "check": "If 'So + adjective' starts the sentence, check for inversion",
+   "rule": "Fronted so/such for emphasis: So + adjective + be + subject + that (So strong was the wind that ...). Such + be + noun + that (Such was the noise that ...).",
+   "why": "'So persuasive' at the front needs 'was the prosecutor's argument'",
+   "trap": {
+    "bad": "the prosecutor's argument was",
+    "badNote": "is normal order, but 'So + adjective' at the front needs inversion",
+    "good": "was the prosecutor's argument",
+    "goodNote": "= inverted 'was' + subject"
+   },
+   "others": {
+    "0": "the prosecutor's argument was = after 'So + adjective' at the front, the verb comes before the subject",
+    "1": "did the prosecutor's argument = 'be' does not use 'did' for inversion",
+    "3": "the prosecutor's argument = there is no verb"
+   }
+  }
+ },
+ {
+  "id": "P34-S14",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ the Hippocratic physicians had no knowledge of germs, they insisted on cleanliness when treating wounds.",
+  "options": [
+   "Despite",
+   "Although",
+   "Nevertheless",
+   "In spite of"
+  ],
+  "answer": 1,
+  "explanation": "A full clause follows the blank (\"the Hippocratic physicians had no knowledge\"), and the meaning is contrast, so the conjunction \"Although\" is correct. \"Despite\" and \"In spite of\" need a noun phrase, and \"Nevertheless\" cannot join the clauses.",
+  "full": "Although the Hippocratic physicians had no knowledge of germs, they insisted on cleanliness when treating wounds.",
+  "ex": {
+   "hint": "clause + contrast → Although",
+   "parse": [
+    [
+     "Although",
+     "T"
+    ],
+    [
+     "the Hippocratic physicians",
+     "S"
+    ],
+    [
+     "had no knowledge of germs,",
+     "V"
+    ],
+    [
+     "they insisted on cleanliness",
+     "X"
+    ],
+    [
+     "when treating wounds.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Although: conjunction of contrast"
+    ],
+    [
+     "S",
+     "the Hippocratic physicians: subject of the first clause"
+    ]
+   ],
+   "check": "See whether a noun phrase or a full clause follows the blank",
+   "rule": "although/even though + subject + verb; despite/in spite of + noun phrase; nevertheless/however start a new sentence or follow a semicolon.",
+   "why": "a full clause showing contrast follows, so 'Although'",
+   "trap": {
+    "bad": "Despite",
+    "badNote": "has the right meaning, but it cannot take a full clause",
+    "good": "Although",
+    "goodNote": "= conjunction of contrast"
+   },
+   "others": {
+    "0": "Despite = a preposition; it cannot be followed by a full clause",
+    "2": "Nevertheless = a transition word; it cannot join two clauses with a comma",
+    "3": "In spite of = a preposition; it needs a noun phrase"
+   }
+  }
+ },
+ {
+  "id": "P34-S15",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "_______ that the Library of Alexandria held medical texts that are now lost forever.",
+  "options": [
+   "It is widely believed",
+   "Widely believed",
+   "Being widely believed",
+   "It widely believes"
+  ],
+  "answer": 0,
+  "explanation": "The pattern \"It is + past participle + that ...\" uses an empty \"It\" for an idea that people hold, so \"It is widely believed\" is correct. \"Widely believed\" and \"Being widely believed\" have no main verb, and \"It widely believes\" is active.",
+  "full": "It is widely believed that the Library of Alexandria held medical texts that are now lost forever.",
+  "ex": {
+   "hint": "It is + V3 (believed/said/thought) + that",
+   "parse": [
+    [
+     "It is widely believed",
+     "T"
+    ],
+    [
+     "that the Library of Alexandria held medical texts",
+     "O"
+    ],
+    [
+     "that are now lost forever.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It is widely believed: empty 'it' + passive verb"
+    ],
+    [
+     "O",
+     "that the Library ...: the idea that people believe"
+    ]
+   ],
+   "check": "If a that-clause follows the blank, check for 'It is + V3'",
+   "rule": "Anticipatory it: It is said/believed/thought that ... (It is said that the house is haunted).",
+   "why": "people believe the idea, so 'It is widely believed'",
+   "trap": {
+    "bad": "Widely believed",
+    "badNote": "has the right words, but the sentence needs a subject and a verb",
+    "good": "It is widely believed",
+    "goodNote": "= empty 'it' + passive verb"
+   },
+   "others": {
+    "1": "Widely believed = no subject or main verb",
+    "2": "Being widely believed = an -ing phrase gives the sentence no main verb",
+    "3": "It widely believes = active; people believe it, so the passive is needed"
+   }
+  }
+ },
+ {
+  "id": "P34-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "The outcome of the trial ",
+    "underline": false
+   },
+   {
+    "text": "depends of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the testimony of one witness, ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " saw ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " accident ",
+    "underline": false
+   },
+   {
+    "text": "clearly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "depends of",
+   "who",
+   "the",
+   "clearly"
+  ],
+  "answer": 0,
+  "correction": "depends of → depends on",
+  "explanation": "\"Depend\" is followed by \"on,\" not \"of,\" so \"depends of\" should be \"depends on.\" \"who\" is correct for the witness, a person.",
+  "full": "The outcome of the trial depends on the testimony of one witness, who saw the accident clearly.",
+  "ex": {
+   "hint": "depend + on",
+   "parse": [
+    [
+     "The outcome of the trial",
+     "S"
+    ],
+    [
+     "depends on",
+     "T"
+    ],
+    [
+     "the testimony of one witness,",
+     "O"
+    ],
+    [
+     "who saw the accident clearly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The outcome: singular subject"
+    ],
+    [
+     "T",
+     "depends on: fixed verb + preposition"
+    ]
+   ],
+   "check": "Check the preposition that the verb always takes",
+   "rule": "Verb + preposition pairs: depend on, consist of, insist on, rely on, result in, belong to.",
+   "why": "'depend' always takes 'on'",
+   "trap": {
+    "bad": "depends of",
+    "badNote": "is a common preposition, but 'depend' takes 'on'",
+    "good": "depends on",
+    "goodNote": "'on' after 'depend'"
+   },
+   "others": {
+    "1": "who: relative pronoun for a person",
+    "2": "the: article before 'accident'",
+    "3": "clearly: adverb describing 'saw'"
+   }
+  }
+ },
+ {
+  "id": "P34-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If I ",
+    "underline": false
+   },
+   {
+    "text": "were",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a doctor, I ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " work in a rural clinic ",
+    "underline": false
+   },
+   {
+    "text": "where",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " help is ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " needed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were",
+   "will",
+   "where",
+   "most"
+  ],
+  "answer": 1,
+  "correction": "will → would",
+  "explanation": "An unreal present condition (\"If I were a doctor\") takes \"would\" in the result, so \"will\" should be \"would.\" \"were\" is correct for an unreal condition.",
+  "full": "If I were a doctor, I would work in a rural clinic where help is most needed.",
+  "ex": {
+   "hint": "If + were (unreal) → would + base verb",
+   "parse": [
+    [
+     "If I were a doctor,",
+     "X"
+    ],
+    [
+     "I",
+     "S"
+    ],
+    [
+     "would work",
+     "T"
+    ],
+    [
+     "in a rural clinic where help is most needed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "I: subject of the result"
+    ],
+    [
+     "T",
+     "would work: unreal present result"
+    ]
+   ],
+   "check": "Match the result verb to the condition",
+   "rule": "Unreal present: If + past (were), would + base verb (If I were rich, I would travel).",
+   "why": "'If I were' is unreal, so 'would'",
+   "trap": {
+    "bad": "will",
+    "badNote": "goes with real conditions, but 'If I were' is unreal",
+    "good": "would",
+    "goodNote": "'would' for an unreal result"
+   },
+   "others": {
+    "0": "were: unreal past form after 'If I'",
+    "2": "where: relative adverb for the clinic",
+    "3": "most: adverb meaning 'to the greatest degree'"
+   }
+  }
+ },
+ {
+  "id": "P34-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "The court ",
+    "underline": false
+   },
+   {
+    "text": "issued",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a ",
+    "underline": false
+   },
+   {
+    "text": "five-years",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ban ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the company's ",
+    "underline": false
+   },
+   {
+    "text": "sales",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "issued",
+   "five-years",
+   "on",
+   "sales"
+  ],
+  "answer": 1,
+  "correction": "five-years → five-year",
+  "explanation": "A number + noun used as an adjective before a noun stays singular, so \"five-years\" should be \"five-year.\" \"on\" is correct in \"a ban on.\"",
+  "full": "The court issued a five-year ban on the company's sales.",
+  "ex": {
+   "hint": "number + noun before a noun → singular",
+   "parse": [
+    [
+     "The court",
+     "S"
+    ],
+    [
+     "issued",
+     "V"
+    ],
+    [
+     "a five-year ban",
+     "T"
+    ],
+    [
+     "on the company's sales.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "issued: simple past"
+    ],
+    [
+     "T",
+     "five-year: compound adjective without -s"
+    ]
+   ],
+   "check": "Is the number + noun used before another noun?",
+   "rule": "Compound adjectives with numbers take no -s (a ten-minute break, a two-week trip).",
+   "why": "'five-year' describes 'ban', so no -s",
+   "trap": {
+    "bad": "five-years",
+    "badNote": "the ban lasts five years, but as an adjective the word stays singular",
+    "good": "five-year",
+    "goodNote": "compound adjective without -s"
+   },
+   "others": {
+    "0": "issued: simple past",
+    "2": "on: preposition after 'ban'",
+    "3": "sales: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P34-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "Many people ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the village ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " allergic ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " penicillin ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " must take other drugs.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "are",
+   "for",
+   "and"
+  ],
+  "answer": 2,
+  "correction": "for → to",
+  "explanation": "The adjective \"allergic\" is followed by \"to,\" so \"allergic for\" should be \"allergic to.\" \"are\" is correct as the plural verb.",
+  "full": "Many people in the village are allergic to penicillin and must take other drugs.",
+  "ex": {
+   "hint": "allergic + to",
+   "parse": [
+    [
+     "Many people in the village",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "allergic to",
+     "T"
+    ],
+    [
+     "penicillin",
+     "O"
+    ],
+    [
+     "and must take other drugs.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are: plural verb"
+    ],
+    [
+     "T",
+     "allergic to: adjective + fixed preposition"
+    ]
+   ],
+   "check": "Check the preposition that goes with the adjective",
+   "rule": "Adjective + preposition: allergic to, afraid of, responsible for, similar to, aware of.",
+   "why": "'allergic' takes 'to'",
+   "trap": {
+    "bad": "for",
+    "badNote": "is a common preposition, but 'allergic' takes 'to'",
+    "good": "to",
+    "goodNote": "'to' after 'allergic'"
+   },
+   "others": {
+    "0": "in: preposition of place",
+    "1": "are: plural verb",
+    "3": "and: joins the two verbs"
+   }
+  }
+ },
+ {
+  "id": "P34-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "The lawyer ",
+    "underline": false
+   },
+   {
+    "text": "gave",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " copies of the contract ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " my partner and ",
+    "underline": false
+   },
+   {
+    "text": "I",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the meeting.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "gave",
+   "to",
+   "I",
+   "before"
+  ],
+  "answer": 2,
+  "correction": "I → me",
+  "explanation": "After the preposition \"to,\" the object pronoun is needed, so \"my partner and I\" should be \"my partner and me.\" \"before\" is correct as a preposition of time.",
+  "full": "The lawyer gave copies of the contract to my partner and me before the meeting.",
+  "ex": {
+   "hint": "preposition + object pronoun → me",
+   "parse": [
+    [
+     "The lawyer",
+     "S"
+    ],
+    [
+     "gave",
+     "V"
+    ],
+    [
+     "copies of the contract",
+     "O"
+    ],
+    [
+     "to my partner and me",
+     "T"
+    ],
+    [
+     "before the meeting.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "gave: simple past"
+    ],
+    [
+     "T",
+     "me: object pronoun after 'to'"
+    ]
+   ],
+   "check": "Remove 'my partner and' and read the pronoun alone",
+   "rule": "Use I as a subject; me after verbs and prepositions (for my sister and me, between you and me).",
+   "why": "'to I' is wrong, so 'me'",
+   "trap": {
+    "bad": "I",
+    "badNote": "sounds polite, but after 'to' the object form is needed",
+    "good": "me",
+    "goodNote": "object pronoun after a preposition"
+   },
+   "others": {
+    "0": "gave: simple past",
+    "1": "to: preposition before the receivers",
+    "3": "before: preposition of time"
+   }
+  }
+ },
+ {
+  "id": "P34-W06",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "The witness ",
+    "underline": false
+   },
+   {
+    "text": "said",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that ",
+    "underline": false
+   },
+   {
+    "text": "she",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " had ",
+    "underline": false
+   },
+   {
+    "text": "seen",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "none",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " person near the house.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "said",
+   "she",
+   "seen",
+   "none"
+  ],
+  "answer": 3,
+  "correction": "none → no",
+  "explanation": "Before a noun (\"person\"), the negative word is \"no\"; \"none\" stands alone as a pronoun, so \"none person\" should be \"no person.\" \"seen\" is correct as the past participle.",
+  "full": "The witness said that she had seen no person near the house.",
+  "ex": {
+   "hint": "no + noun; none = pronoun alone",
+   "parse": [
+    [
+     "The witness",
+     "S"
+    ],
+    [
+     "said",
+     "V"
+    ],
+    [
+     "that she had seen",
+     "X"
+    ],
+    [
+     "no person",
+     "T"
+    ],
+    [
+     "near the house.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "said: reporting verb"
+    ],
+    [
+     "T",
+     "no person: 'no' before a noun"
+    ]
+   ],
+   "check": "Check whether a noun follows the negative word",
+   "rule": "no + noun (no money, no person); none = not one, used alone or with 'of' (None of them came); not + verb or adjective.",
+   "why": "a noun follows, so 'no'",
+   "trap": {
+    "bad": "none",
+    "badNote": "is a negative word, but it cannot come right before a noun",
+    "good": "no",
+    "goodNote": "'no' before a noun"
+   },
+   "others": {
+    "0": "said: simple past",
+    "1": "she: subject pronoun",
+    "2": "seen: past participle after 'had'"
+   }
+  }
+ },
+ {
+  "id": "P34-W07",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "ancient",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " myth of Pandora ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " still ",
+    "underline": false
+   },
+   {
+    "text": "taught",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " because its lesson is so ",
+    "underline": false
+   },
+   {
+    "text": "interested",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ancient",
+   "is",
+   "taught",
+   "interested"
+  ],
+  "answer": 3,
+  "correction": "interested → interesting",
+  "explanation": "The lesson causes interest, so the -ing adjective \"interesting\" is needed; \"interested\" describes people who feel interest. \"taught\" is correct as the passive past participle.",
+  "full": "The ancient myth of Pandora is still taught because its lesson is so interesting.",
+  "ex": {
+   "hint": "thing that causes the feeling → -ing adjective",
+   "parse": [
+    [
+     "The ancient myth of Pandora",
+     "S"
+    ],
+    [
+     "is still taught",
+     "V"
+    ],
+    [
+     "because its lesson",
+     "S"
+    ],
+    [
+     "is so interesting.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its lesson: causes the interest"
+    ],
+    [
+     "T",
+     "interesting: -ing adjective for the cause"
+    ]
+   ],
+   "check": "Ask whether the noun feels the emotion or causes it",
+   "rule": "-ing adjectives for the cause (an interesting book); -ed adjectives for the person who feels it (an interested reader).",
+   "why": "the lesson causes interest, so 'interesting'",
+   "trap": {
+    "bad": "interested",
+    "badNote": "is a real word, but it describes people who feel interest",
+    "good": "interesting",
+    "goodNote": "-ing adjective for the cause"
+   },
+   "others": {
+    "0": "ancient: adjective meaning 'very old'",
+    "1": "is: helper of the passive",
+    "2": "taught: past participle of 'teach'"
+   }
+  }
+ },
+ {
+  "id": "P34-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "The surgery was ",
+    "underline": false
+   },
+   {
+    "text": "postponed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " two days ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "storm",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "postponed",
+   "for",
+   "because",
+   "storm"
+  ],
+  "answer": 2,
+  "correction": "because → because of",
+  "explanation": "A noun phrase follows (\"the storm\"), so the preposition \"because of\" is needed, not the conjunction \"because.\" \"for\" is correct before a length of time.",
+  "full": "The surgery was postponed for two days because of the storm.",
+  "ex": {
+   "hint": "noun phrase follows → because of",
+   "parse": [
+    [
+     "The surgery",
+     "S"
+    ],
+    [
+     "was postponed",
+     "V"
+    ],
+    [
+     "for two days",
+     "X"
+    ],
+    [
+     "because of the storm.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was postponed: passive main verb"
+    ],
+    [
+     "T",
+     "because of: preposition before a noun phrase"
+    ]
+   ],
+   "check": "See whether a clause or a noun phrase follows",
+   "rule": "because + clause (because it rained); because of + noun phrase (because of the rain).",
+   "why": "'the storm' is a noun phrase, so 'because of'",
+   "trap": {
+    "bad": "because",
+    "badNote": "has the right meaning, but it needs a full clause after it",
+    "good": "because of",
+    "goodNote": "'because of' before a noun"
+   },
+   "others": {
+    "0": "postponed: past participle in the passive",
+    "1": "for: before a length of time",
+    "3": "storm: noun"
+   }
+  }
+ },
+ {
+  "id": "P34-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "During the trial, the defendant ",
+    "underline": false
+   },
+   {
+    "text": "scarcely",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "never",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " looked ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "jury",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "scarcely",
+   "never",
+   "at",
+   "jury"
+  ],
+  "answer": 1,
+  "correction": "never → ever",
+  "explanation": "\"Scarcely\" is already negative, so \"scarcely never\" is a double negative; \"never\" should be \"ever.\" \"at\" is correct in \"looked at.\"",
+  "full": "During the trial, the defendant scarcely ever looked at the jury.",
+  "ex": {
+   "hint": "scarcely + ever (not never)",
+   "parse": [
+    [
+     "During the trial,",
+     "X"
+    ],
+    [
+     "the defendant",
+     "S"
+    ],
+    [
+     "scarcely ever looked",
+     "T"
+    ],
+    [
+     "at the jury.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the defendant: subject"
+    ],
+    [
+     "T",
+     "scarcely ever: one negative only"
+    ]
+   ],
+   "check": "Count the negative words in the clause",
+   "rule": "hardly, scarcely, barely and seldom are negative; use ever/any after them (She hardly ever calls).",
+   "why": "'scarcely' is negative, so 'ever'",
+   "trap": {
+    "bad": "never",
+    "badNote": "sounds strong, but with 'scarcely' it makes a double negative",
+    "good": "ever",
+    "goodNote": "'ever' after 'scarcely'"
+   },
+   "others": {
+    "0": "scarcely: negative adverb",
+    "2": "at: in 'looked at'",
+    "3": "jury: noun"
+   }
+  }
+ },
+ {
+  "id": "P34-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "Many ",
+    "underline": false
+   },
+   {
+    "text": "ancient",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "culture",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " told stories ",
+    "underline": false
+   },
+   {
+    "text": "about",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a great flood that ",
+    "underline": false
+   },
+   {
+    "text": "covered",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the earth.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ancient",
+   "culture",
+   "about",
+   "covered"
+  ],
+  "answer": 1,
+  "correction": "culture → cultures",
+  "explanation": "\"Many\" is followed by a plural countable noun, so \"culture\" should be \"cultures.\" \"covered\" is correct as the simple past.",
+  "full": "Many ancient cultures told stories about a great flood that covered the earth.",
+  "ex": {
+   "hint": "many + plural noun",
+   "parse": [
+    [
+     "Many ancient cultures",
+     "T"
+    ],
+    [
+     "told",
+     "V"
+    ],
+    [
+     "stories about a great flood",
+     "O"
+    ],
+    [
+     "that covered the earth.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Many ancient cultures: plural after 'many'"
+    ],
+    [
+     "V",
+     "told: simple past"
+    ]
+   ],
+   "check": "Check the noun after many, several, few or both",
+   "rule": "many/several/few/a number of + plural countable noun.",
+   "why": "'many' needs the plural 'cultures'",
+   "trap": {
+    "bad": "culture",
+    "badNote": "is the right word, but 'many' needs a plural",
+    "good": "cultures",
+    "goodNote": "plural noun after 'many'"
+   },
+   "others": {
+    "0": "ancient: adjective meaning 'very old'",
+    "2": "about: preposition meaning 'on the subject of'",
+    "3": "covered: simple past"
+   }
+  }
+ },
+ {
+  "id": "P34-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun-Antecedent Agreement",
+  "qtype": "W03",
+  "sentenceParts": [
+   {
+    "text": "The doctors at the clinic said that ",
+    "underline": false
+   },
+   {
+    "text": "he",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "would",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "review",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the test results ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Friday.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "he",
+   "would",
+   "review",
+   "by"
+  ],
+  "answer": 0,
+  "correction": "he → they",
+  "explanation": "The pronoun refers to \"The doctors,\" which is plural, so \"he\" should be \"they.\" \"would\" is correct as the backshifted \"will.\"",
+  "full": "The doctors at the clinic said that they would review the test results by Friday.",
+  "ex": {
+   "hint": "plural antecedent (doctors) → they",
+   "parse": [
+    [
+     "The doctors at the clinic",
+     "S"
+    ],
+    [
+     "said",
+     "V"
+    ],
+    [
+     "that they would review",
+     "T"
+    ],
+    [
+     "the test results by Friday.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The doctors: plural antecedent"
+    ],
+    [
+     "T",
+     "they: plural pronoun"
+    ]
+   ],
+   "check": "Find the noun that the pronoun refers to",
+   "rule": "A pronoun agrees in number with its antecedent: the doctors → they/their; the doctor → he, she or they.",
+   "why": "'The doctors' is plural, so 'they'",
+   "trap": {
+    "bad": "he",
+    "badNote": "is a pronoun, but it does not match the plural 'doctors'",
+    "good": "they",
+    "goodNote": "plural pronoun 'they'"
+   },
+   "others": {
+    "1": "would: backshifted 'will'",
+    "2": "review: base verb after 'would'",
+    "3": "by: preposition meaning 'no later than'"
+   }
+  }
+ },
+ {
+  "id": "P34-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "Doctors recommend that a patient ",
+    "underline": false
+   },
+   {
+    "text": "takes",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " full course of antibiotics ",
+    "underline": false
+   },
+   {
+    "text": "even",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " after ",
+    "underline": false
+   },
+   {
+    "text": "feeling",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " better.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "takes",
+   "the",
+   "even",
+   "feeling"
+  ],
+  "answer": 0,
+  "correction": "takes → take",
+  "explanation": "After \"recommend that,\" English uses the base form of the verb for every subject, so \"takes\" should be \"take.\" \"feeling\" is correct after the preposition \"after.\"",
+  "full": "Doctors recommend that a patient take the full course of antibiotics even after feeling better.",
+  "ex": {
+   "hint": "recommend that + subject + base verb",
+   "parse": [
+    [
+     "Doctors",
+     "S"
+    ],
+    [
+     "recommend",
+     "V"
+    ],
+    [
+     "that a patient take",
+     "T"
+    ],
+    [
+     "the full course of antibiotics",
+     "O"
+    ],
+    [
+     "even after feeling better.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "recommend: triggers the base form"
+    ],
+    [
+     "T",
+     "take: subjunctive base form"
+    ]
+   ],
+   "check": "After recommend, suggest, insist or demand + that, check for the base form",
+   "rule": "Subjunctive: recommend/suggest/insist that + subject + base verb, even with he/she/it (We suggest that he rest).",
+   "why": "after 'recommend that', the verb stays 'take'",
+   "trap": {
+    "bad": "takes",
+    "badNote": "agrees with 'a patient' normally, but this pattern takes the base form",
+    "good": "take",
+    "goodNote": "base form in a subjunctive clause"
+   },
+   "others": {
+    "1": "the: article before 'full course'",
+    "2": "even: adverb for emphasis",
+    "3": "feeling: gerund after 'after'"
+   }
+  }
+ },
+ {
+  "id": "P34-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "The prosecutor ",
+    "underline": false
+   },
+   {
+    "text": "decided",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "calling",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "any",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " more witnesses.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "decided",
+   "not",
+   "calling",
+   "any"
+  ],
+  "answer": 2,
+  "correction": "calling → to call",
+  "explanation": "\"Decide\" is followed by an infinitive, so \"not calling\" should be \"not to call.\" \"any\" is correct in a negative sentence.",
+  "full": "The prosecutor decided not to call any more witnesses.",
+  "ex": {
+   "hint": "decide + (not) to + verb",
+   "parse": [
+    [
+     "The prosecutor",
+     "S"
+    ],
+    [
+     "decided",
+     "V"
+    ],
+    [
+     "not to call",
+     "T"
+    ],
+    [
+     "any more witnesses.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "decided: verb followed by an infinitive"
+    ],
+    [
+     "T",
+     "not to call: negative infinitive"
+    ]
+   ],
+   "check": "Check which form follows the verb",
+   "rule": "Verbs + to: decide, agree, refuse, hope, plan, promise. The negative is 'not to' (She decided not to go).",
+   "why": "'decide' takes 'to call'",
+   "trap": {
+    "bad": "calling",
+    "badNote": "is a verb form, but 'decide' takes an infinitive",
+    "good": "to call",
+    "goodNote": "infinitive after 'decide'"
+   },
+   "others": {
+    "0": "decided: simple past",
+    "1": "not: makes the infinitive negative",
+    "3": "any: determiner in a negative sentence"
+   }
+  }
+ },
+ {
+  "id": "P34-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "The new medicine ",
+    "underline": false
+   },
+   {
+    "text": "works",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "remarkably",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "quick",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " headaches.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "works",
+   "remarkably",
+   "quick",
+   "on"
+  ],
+  "answer": 2,
+  "correction": "quick → quickly",
+  "explanation": "The word describes how the medicine works, a verb, so it must be the adverb \"quickly.\" \"remarkably\" is correct as an adverb before \"quickly.\"",
+  "full": "The new medicine works remarkably quickly on headaches.",
+  "ex": {
+   "hint": "describes a verb (works) → adverb",
+   "parse": [
+    [
+     "The new medicine",
+     "S"
+    ],
+    [
+     "works",
+     "V"
+    ],
+    [
+     "remarkably quickly",
+     "T"
+    ],
+    [
+     "on headaches.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "works: verb being described"
+    ],
+    [
+     "T",
+     "quickly: adverb for 'works'"
+    ]
+   ],
+   "check": "Ask what the word describes: a noun or a verb?",
+   "rule": "Adverbs describe verbs, adjectives and other adverbs (works quickly, remarkably quickly).",
+   "why": "'works' is a verb, so 'quickly'",
+   "trap": {
+    "bad": "quick",
+    "badNote": "has the right meaning, but an adjective cannot describe a verb",
+    "good": "quickly",
+    "goodNote": "adverb for a verb"
+   },
+   "others": {
+    "0": "works: present verb",
+    "1": "remarkably: adverb meaning 'very'",
+    "3": "on: preposition"
+   }
+  }
+ },
+ {
+  "id": "P34-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "Medusa's gaze ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "able",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to turn ",
+    "underline": false
+   },
+   {
+    "text": "anyone",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " who looked at her ",
+    "underline": false
+   },
+   {
+    "text": "into",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " stone.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "able",
+   "anyone",
+   "into"
+  ],
+  "answer": 1,
+  "correction": "able → ability",
+  "explanation": "After \"the,\" a noun is needed, so the adjective \"able\" should be the noun \"ability.\" \"into\" is correct in \"turn ... into stone.\"",
+  "full": "Medusa's gaze had the ability to turn anyone who looked at her into stone.",
+  "ex": {
+   "hint": "the + ___ + to → noun 'ability'",
+   "parse": [
+    [
+     "Medusa's gaze",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "the ability",
+     "T"
+    ],
+    [
+     "to turn anyone who looked at her into stone.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: needs a noun object"
+    ],
+    [
+     "T",
+     "the ability: noun after 'the'"
+    ]
+   ],
+   "check": "After 'the', expect a noun",
+   "rule": "Word forms: able (adjective), ability (noun), enable (verb). 'the ability to + verb'.",
+   "why": "'the ___ to' needs the noun 'ability'",
+   "trap": {
+    "bad": "able",
+    "badNote": "has the right meaning, but it is an adjective",
+    "good": "ability",
+    "goodNote": "the noun 'ability'"
+   },
+   "others": {
+    "0": "had: simple past",
+    "2": "anyone: pronoun meaning 'any person'",
+    "3": "into: in 'turn ... into'"
+   }
+  }
+ },
+ {
+  "id": "P34-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "The old will ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " written ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " faded ink ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " was not ",
+    "underline": false
+   },
+   {
+    "text": "enough clear",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to read.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was",
+   "in",
+   "and",
+   "enough clear"
+  ],
+  "answer": 3,
+  "correction": "enough clear → clear enough",
+  "explanation": "\"Enough\" comes after an adjective, so \"enough clear\" should be \"clear enough.\" \"in\" is correct in \"written in faded ink.\"",
+  "full": "The old will was written in faded ink and was not clear enough to read.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "The old will",
+     "S"
+    ],
+    [
+     "was written in faded ink",
+     "V"
+    ],
+    [
+     "and was not clear enough",
+     "T"
+    ],
+    [
+     "to read.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The old will: subject"
+    ],
+    [
+     "T",
+     "clear enough: adjective + enough"
+    ]
+   ],
+   "check": "Check where 'enough' sits next to the adjective",
+   "rule": "enough after adjectives and adverbs (clear enough), before nouns (enough time); too + adjective + to (too faded to read).",
+   "why": "'clear' is an adjective, so 'clear enough'",
+   "trap": {
+    "bad": "enough clear",
+    "badNote": "has the right words, but 'enough' must follow the adjective",
+    "good": "clear enough",
+    "goodNote": "'clear enough'"
+   },
+   "others": {
+    "0": "was: helper of the passive",
+    "1": "in: in 'written in faded ink'",
+    "2": "and: joins the two verbs"
+   }
+  }
+ },
+ {
+  "id": "P34-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "The ancient Egyptians ",
+    "underline": false
+   },
+   {
+    "text": "used",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " honey ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " wounds ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a way ",
+    "underline": false
+   },
+   {
+    "text": "for prevent",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " infection.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "used",
+   "on",
+   "as",
+   "for prevent"
+  ],
+  "answer": 3,
+  "correction": "for prevent → to prevent",
+  "explanation": "Purpose after \"a way\" is shown with \"to + base verb,\" so \"for prevent\" should be \"to prevent.\" \"used\" is correct as the simple past.",
+  "full": "The ancient Egyptians used honey on wounds as a way to prevent infection.",
+  "ex": {
+   "hint": "a way + to + verb",
+   "parse": [
+    [
+     "The ancient Egyptians",
+     "S"
+    ],
+    [
+     "used",
+     "V"
+    ],
+    [
+     "honey on wounds",
+     "O"
+    ],
+    [
+     "as a way to prevent",
+     "T"
+    ],
+    [
+     "infection.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "used: simple past"
+    ],
+    [
+     "T",
+     "to prevent: infinitive of purpose"
+    ]
+   ],
+   "check": "Check the form after 'for' or before a base verb",
+   "rule": "Purpose: to + base verb (a way to prevent it); for + noun or -ing (a way of preventing it, for prevention).",
+   "why": "a base verb follows, so 'to prevent'",
+   "trap": {
+    "bad": "for prevent",
+    "badNote": "can show purpose, but not before a base verb",
+    "good": "to prevent",
+    "goodNote": "'to' before a base verb"
+   },
+   "others": {
+    "0": "used: simple past",
+    "1": "on: preposition of place",
+    "2": "as: preposition meaning 'in the role of'"
+   }
+  }
+ },
+ {
+  "id": "P34-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "The Hippocratic Oath, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "dates",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " from ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " fifth century BC, ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " still recited by some medical graduates.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which",
+   "dates",
+   "a",
+   "is"
+  ],
+  "answer": 2,
+  "correction": "a → the",
+  "explanation": "A specific century is named, so the article must be \"the\": \"from the fifth century BC.\" \"dates\" is correct as the singular present verb.",
+  "full": "The Hippocratic Oath, which dates from the fifth century BC, is still recited by some medical graduates.",
+  "ex": {
+   "hint": "specific century → the",
+   "parse": [
+    [
+     "The Hippocratic Oath,",
+     "S"
+    ],
+    [
+     "which dates from the fifth century BC,",
+     "T"
+    ],
+    [
+     "is still recited",
+     "V"
+    ],
+    [
+     "by some medical graduates.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Hippocratic Oath: subject"
+    ],
+    [
+     "T",
+     "the fifth century: a specific period"
+    ]
+   ],
+   "check": "Ask whether the noun is one specific thing",
+   "rule": "Use 'the' with ordinal numbers and centuries (the fifth century, the first day).",
+   "why": "'fifth century' is specific, so 'the'",
+   "trap": {
+    "bad": "a",
+    "badNote": "is an article, but an ordinal century needs 'the'",
+    "good": "the",
+    "goodNote": "'the' with a specific century"
+   },
+   "others": {
+    "0": "which: relative pronoun for a thing",
+    "1": "dates: singular present verb",
+    "3": "is: singular verb for 'The Hippocratic Oath'"
+   }
+  }
+ },
+ {
+  "id": "P34-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "affect",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of the verdict ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " public opinion was ",
+    "underline": false
+   },
+   {
+    "text": "immediate",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " lasting.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "affect",
+   "on",
+   "immediate",
+   "and"
+  ],
+  "answer": 0,
+  "correction": "affect → effect",
+  "explanation": "After \"The,\" a noun is needed, and the noun meaning \"result\" is \"effect,\" so \"affect\" should be \"effect.\" \"on\" is correct in \"effect on.\"",
+  "full": "The effect of the verdict on public opinion was immediate and lasting.",
+  "ex": {
+   "hint": "the + noun (result) → effect",
+   "parse": [
+    [
+     "The effect",
+     "T"
+    ],
+    [
+     "of the verdict on public opinion",
+     "X"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "immediate and lasting.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The effect: noun meaning 'result'"
+    ],
+    [
+     "V",
+     "was: singular verb for 'effect'"
+    ]
+   ],
+   "check": "Check whether a noun or a verb is needed",
+   "rule": "affect is usually a verb (The news affected her); effect is usually a noun (The news had an effect on her).",
+   "why": "a noun after 'The' is needed, so 'effect'",
+   "trap": {
+    "bad": "affect",
+    "badNote": "looks similar, but it is usually a verb",
+    "good": "effect",
+    "goodNote": "the noun 'effect'"
+   },
+   "others": {
+    "1": "on: in 'effect on'",
+    "2": "immediate: adjective after 'was'",
+    "3": "and: joins the two adjectives"
+   }
+  }
+ },
+ {
+  "id": "P34-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "The ancient statute ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "finally",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " repealed ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " it ",
+    "underline": false
+   },
+   {
+    "text": "had criticized",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " for centuries.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was",
+   "finally",
+   "after",
+   "had criticized"
+  ],
+  "answer": 3,
+  "correction": "had criticized → had been criticized",
+  "explanation": "People criticized the statute, so it receives the action and the past perfect passive \"had been criticized\" is needed. \"after\" is correct as a time conjunction.",
+  "full": "The ancient statute was finally repealed after it had been criticized for centuries.",
+  "ex": {
+   "hint": "receives the action + earlier past → had been + V3",
+   "parse": [
+    [
+     "The ancient statute",
+     "S"
+    ],
+    [
+     "was finally repealed",
+     "V"
+    ],
+    [
+     "after it",
+     "X"
+    ],
+    [
+     "had been criticized",
+     "T"
+    ],
+    [
+     "for centuries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was repealed: passive main verb"
+    ],
+    [
+     "T",
+     "had been criticized: past perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "Past perfect passive: had been + V3 (The rule had been ignored for years). 'Statute' means a written law.",
+   "why": "people criticized the statute, so 'had been criticized'",
+   "trap": {
+    "bad": "had criticized",
+    "badNote": "has the right tense, but active voice makes the law the critic",
+    "good": "had been criticized",
+    "goodNote": "past perfect passive"
+   },
+   "others": {
+    "0": "was: helper of the passive",
+    "1": "finally: adverb meaning 'at last'",
+    "2": "after: time conjunction"
+   }
+  }
+ },
+ {
+  "id": "P34-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "One witness ",
+    "underline": false
+   },
+   {
+    "text": "supported",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the defendant's story, but ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "another",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " witness ",
+    "underline": false
+   },
+   {
+    "text": "contradicted",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " it.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "supported",
+   "the",
+   "another",
+   "contradicted"
+  ],
+  "answer": 2,
+  "correction": "another → other",
+  "explanation": "After \"the,\" English uses \"other,\" not \"another,\" which already contains \"an,\" so \"the another\" should be \"the other.\" \"contradicted\" is correct as the simple past.",
+  "full": "One witness supported the defendant's story, but the other witness contradicted it.",
+  "ex": {
+   "hint": "the + other (not another)",
+   "parse": [
+    [
+     "One witness",
+     "S"
+    ],
+    [
+     "supported",
+     "V"
+    ],
+    [
+     "the defendant's story,",
+     "O"
+    ],
+    [
+     "but the other witness",
+     "T"
+    ],
+    [
+     "contradicted it.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "One witness: the first of two"
+    ],
+    [
+     "T",
+     "the other: the second of two"
+    ]
+   ],
+   "check": "Check the word before other/another",
+   "rule": "another = an + other, used with a singular noun and no article (another day); the other = the second of two or the rest (the other side).",
+   "why": "'the' cannot go before 'another', so 'other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means 'one more', but it already contains 'an'",
+    "good": "other",
+    "goodNote": "'the other' for the second of two"
+   },
+   "others": {
+    "0": "supported: simple past",
+    "1": "the: article before 'other'",
+    "3": "contradicted: simple past"
+   }
+  }
+ },
+ {
+  "id": "P34-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "A good physician must ",
+    "underline": false
+   },
+   {
+    "text": "listen",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " carefully, ",
+    "underline": false
+   },
+   {
+    "text": "diagnosing",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " accurately and ",
+    "underline": false
+   },
+   {
+    "text": "explain",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " treatment ",
+    "underline": false
+   },
+   {
+    "text": "clearly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "listen",
+   "diagnosing",
+   "explain",
+   "clearly"
+  ],
+  "answer": 1,
+  "correction": "diagnosing → diagnose",
+  "explanation": "The items after \"must\" are base verbs (\"listen,\" \"explain\"), so \"diagnosing\" should be \"diagnose.\"",
+  "full": "A good physician must listen carefully, diagnose accurately and explain treatment clearly.",
+  "ex": {
+   "hint": "must + listen, diagnose and explain",
+   "parse": [
+    [
+     "A good physician",
+     "S"
+    ],
+    [
+     "must listen carefully, diagnose accurately",
+     "T"
+    ],
+    [
+     "and explain treatment clearly.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A good physician: subject"
+    ],
+    [
+     "T",
+     "listen, diagnose, explain: parallel base verbs"
+    ]
+   ],
+   "check": "Check that every item in the list has the same form",
+   "rule": "Parallel structure: verbs after one modal share the base form (He must read, write and speak well).",
+   "why": "the list uses base verbs, so 'diagnose'",
+   "trap": {
+    "bad": "diagnosing",
+    "badNote": "is a verb form, but it breaks the list of base verbs",
+    "good": "diagnose",
+    "goodNote": "base verb, parallel with the list"
+   },
+   "others": {
+    "0": "listen: base verb after 'must'",
+    "2": "explain: base verb in the list",
+    "3": "clearly: adverb describing 'explain'"
+   }
+  }
+ },
+ {
+  "id": "P34-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "The scribes ",
+    "underline": false
+   },
+   {
+    "text": "must had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " worked ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " years to copy the ",
+    "underline": false
+   },
+   {
+    "text": "entire",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " legal code ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " hand.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must had",
+   "for",
+   "entire",
+   "by"
+  ],
+  "answer": 0,
+  "correction": "must had → must have",
+  "explanation": "After a modal, the perfect helper is \"have,\" not \"had,\" so \"must had worked\" should be \"must have worked.\" \"by hand\" is correct, meaning \"manually.\"",
+  "full": "The scribes must have worked for years to copy the entire legal code by hand.",
+  "ex": {
+   "hint": "modal + have + V3",
+   "parse": [
+    [
+     "The scribes",
+     "S"
+    ],
+    [
+     "must have worked",
+     "T"
+    ],
+    [
+     "for years",
+     "X"
+    ],
+    [
+     "to copy the entire legal code by hand.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The scribes: subject"
+    ],
+    [
+     "T",
+     "must have worked: modal perfect"
+    ]
+   ],
+   "check": "After must, should, could or might, check for 'have'",
+   "rule": "Modal perfect: modal + have + V3 (They must have known). A modal is never followed by 'had'.",
+   "why": "after 'must', the helper is 'have'",
+   "trap": {
+    "bad": "must had",
+    "badNote": "shows the past, but a modal is followed by the base form 'have'",
+    "good": "must have",
+    "goodNote": "'must have'"
+   },
+   "others": {
+    "1": "for: before a length of time",
+    "2": "entire: adjective meaning 'whole'",
+    "3": "by: in 'by hand'"
+   }
+  }
+ },
+ {
+  "id": "P34-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "After ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " long operation, the surgeon ",
+    "underline": false
+   },
+   {
+    "text": "needed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "lay",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " down for an hour.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "needed",
+   "to",
+   "lay"
+  ],
+  "answer": 3,
+  "correction": "lay → lie",
+  "explanation": "\"Lie\" means to rest in a flat position and takes no object, while \"lay\" means to put something down, so \"lay down\" should be \"lie down.\" \"needed\" is correct as the simple past.",
+  "full": "After the long operation, the surgeon needed to lie down for an hour.",
+  "ex": {
+   "hint": "rest (no object) → lie",
+   "parse": [
+    [
+     "After the long operation,",
+     "X"
+    ],
+    [
+     "the surgeon",
+     "S"
+    ],
+    [
+     "needed",
+     "V"
+    ],
+    [
+     "to lie down",
+     "T"
+    ],
+    [
+     "for an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "needed: main verb"
+    ],
+    [
+     "T",
+     "lie down: rest, no object"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "lie-lay-lain (rest, no object: lie down); lay-laid-laid (put something, with an object: lay the book down).",
+   "why": "the surgeon rests with no object, so 'lie'",
+   "trap": {
+    "bad": "lay",
+    "badNote": "sounds natural in speech, but 'lay' needs an object",
+    "good": "lie",
+    "goodNote": "'lie' with no object"
+   },
+   "others": {
+    "0": "the: article before 'long operation'",
+    "1": "needed: simple past",
+    "2": "to: part of the infinitive"
+   }
+  }
+ },
+ {
+  "id": "P34-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "The plaintiff, ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " house had been damaged by the flood, ",
+    "underline": false
+   },
+   {
+    "text": "sued",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the city ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " failing to maintain ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " levees.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who",
+   "sued",
+   "for",
+   "its"
+  ],
+  "answer": 0,
+  "correction": "who → whose",
+  "explanation": "The clause shows possession (the plaintiff's house), so the relative pronoun must be \"whose,\" not \"who.\" \"its\" is correct for the city.",
+  "full": "The plaintiff, whose house had been damaged by the flood, sued the city for failing to maintain its levees.",
+  "ex": {
+   "hint": "possession → whose",
+   "parse": [
+    [
+     "The plaintiff,",
+     "S"
+    ],
+    [
+     "whose house had been damaged by the flood,",
+     "T"
+    ],
+    [
+     "sued",
+     "V"
+    ],
+    [
+     "the city for failing to maintain its levees.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The plaintiff: the owner of the house"
+    ],
+    [
+     "T",
+     "whose: possessive relative pronoun"
+    ]
+   ],
+   "check": "Ask whether the relative clause shows possession",
+   "rule": "whose + noun for possession (the man whose car was stolen); who as a subject (the man who called). 'Plaintiff' = the person who sues.",
+   "why": "it is the plaintiff's house, so 'whose'",
+   "trap": {
+    "bad": "who",
+    "badNote": "refers to a person, but it does not show possession",
+    "good": "whose",
+    "goodNote": "'whose' for possession"
+   },
+   "others": {
+    "1": "sued: simple past",
+    "2": "for: in 'sued ... for'",
+    "3": "its: possessive for the city"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -179495,6 +183025,52 @@ const testPackages = [
    "P33-W23",
    "P33-W24",
    "P33-W25"
+  ]
+ },
+ {
+  "id": 34,
+  "name": "Test 34 — Law, Medicine & Mythology",
+  "questionIds": [
+   "P34-S01",
+   "P34-S02",
+   "P34-S03",
+   "P34-S04",
+   "P34-S05",
+   "P34-S06",
+   "P34-S07",
+   "P34-S08",
+   "P34-S09",
+   "P34-S10",
+   "P34-S11",
+   "P34-S12",
+   "P34-S13",
+   "P34-S14",
+   "P34-S15",
+   "P34-W01",
+   "P34-W02",
+   "P34-W03",
+   "P34-W04",
+   "P34-W05",
+   "P34-W06",
+   "P34-W07",
+   "P34-W08",
+   "P34-W09",
+   "P34-W10",
+   "P34-W11",
+   "P34-W12",
+   "P34-W13",
+   "P34-W14",
+   "P34-W15",
+   "P34-W16",
+   "P34-W17",
+   "P34-W18",
+   "P34-W19",
+   "P34-W20",
+   "P34-W21",
+   "P34-W22",
+   "P34-W23",
+   "P34-W24",
+   "P34-W25"
   ]
  }
 ];
