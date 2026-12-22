@@ -15,7 +15,8 @@ const KEYS = {
   results: "toefl_itp_swe_10pkt_v1",   // kept from earlier versions so past scores stay
   session: "toefl_itp_swe_session_v1",
   missed: "toefl_itp_swe_missed_v1",
-  prefs: "toefl_itp_swe_prefs_v1"
+  prefs: "toefl_itp_swe_prefs_v1",
+  stats: "toefl_itp_swe_stats_v1"      // { [questionId]: [right, wrong, lastTime, lastOk] }
 };
 const FONT_NAMES = ["Normal", "Large", "Larger"];
 
@@ -43,6 +44,13 @@ const UNIQUE_TOTAL = masterQuestions.length;
 
 let results = load(KEYS.results, {});     // { [testId]: { scaled, correctCount, total, s, w, date } }
 let missed = load(KEYS.missed, {});       // { [questionId]: true } questions answered wrong last time
+let stats = load(KEYS.stats, null);      // per-question history, used by the weak topic monitor
+if (!stats) {
+  // First run with this version: start from the review list (each missed question = 1 wrong answer).
+  stats = {};
+  Object.keys(missed).forEach(id => { stats[id] = [0, 1, 0, 0]; });
+  if (Object.keys(stats).length) save(KEYS.stats, stats);
+}
 let prefs = Object.assign({ theme: null, font: 0, mode: "practice", shuffle: false, group: "general" }, load(KEYS.prefs, {}));
 
 // ---- Current session ----
@@ -122,6 +130,7 @@ function show(screen) {
   $("home-screen").hidden = screen !== "home";
   $("quiz-screen").hidden = screen !== "quiz";
   $("result-screen").hidden = screen !== "result";
+  $("weak-screen").hidden = screen !== "weak";
   document.body.setAttribute("data-screen", screen);
   if (typeof window.scrollTo === "function") window.scrollTo(0, 0);
 }
@@ -213,21 +222,19 @@ function renderTestGrid() {
 }
 
 function renderWeakTopics(missedIds) {
-  const counts = {};
-  missedIds.forEach(id => { const t = questionMap.get(id).topic; counts[t] = (counts[t] || 0) + 1; });
-  const top = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3);
+  const top = topicStats().filter(t => t.wrong > 0).sort(byWeakness).slice(0, 3);
   const list = $("weak-list");
   list.innerHTML = "";
   if (!top.length) {
     list.innerHTML = `<p class="empty-note">Finish a test and the topics you miss most will show up here.</p>`;
   } else {
-    top.forEach(([topic, n]) => {
+    top.forEach(t => {
       const row = document.createElement("button");
       row.type = "button";
       row.className = "weak-row";
-      row.innerHTML = `<span>${topic}</span><span class="weak-count">${n} wrong</span>`;
-      row.title = `Practice all ${topic} questions`;
-      row.addEventListener("click", () => startTopic(topic));
+      row.innerHTML = `<span>${escHtml(t.topic)}</span><span class="weak-count">${t.acc}% · ${t.wrong} wrong</span>`;
+      row.title = `Practise ${t.topic}`;
+      row.addEventListener("click", () => startWeakPractice(t.topic));
       list.appendChild(row);
     });
   }
@@ -235,6 +242,121 @@ function renderWeakTopics(missedIds) {
   mb.hidden = missedIds.length === 0;
   mb.textContent = `Practice my missed questions (${missedIds.length})`;
 }
+
+// ===================== Weak topic monitor =====================
+const TENSE_PREFIX_W = "Tenses: ";
+let TOPIC_INFO = null;   // topic -> { ids, parts:Set }
+function topicInfo() {
+  if (TOPIC_INFO) return TOPIC_INFO;
+  TOPIC_INFO = {};
+  masterQuestions.forEach(q => {
+    const t = TOPIC_INFO[q.topic] || (TOPIC_INFO[q.topic] = { ids: [], s: 0, w: 0 });
+    t.ids.push(q.id);
+    if (isStructure(q)) t.s++; else t.w++;
+  });
+  return TOPIC_INFO;
+}
+function topicStats() {
+  const info = topicInfo();
+  return Object.keys(info).map(topic => {
+    const ids = info[topic].ids;
+    let right = 0, wrong = 0, tried = 0, last = 0;
+    const recent = [];
+    ids.forEach(id => {
+      const st = stats[id];
+      if (!st) return;
+      right += st[0]; wrong += st[1]; tried++;
+      if (st[2] > last) last = st[2];
+      recent.push([st[2], st[3]]);
+    });
+    const attempts = right + wrong;
+    const acc = attempts ? Math.round((right / attempts) * 100) : 0;
+    let status = "new";
+    if (attempts) status = attempts < 3 ? "few" : acc < 60 ? "weak" : acc < 80 ? "improving" : "strong";
+    recent.sort((a, b) => a[0] - b[0]);
+    return {
+      topic, ids, right, wrong, attempts, tried, acc, status, last,
+      recent: recent.slice(-5).map(r => r[1]),
+      tense: topic.startsWith(TENSE_PREFIX_W), s: info[topic].s > 0, w: info[topic].w > 0,
+      score: (wrong + 1) / (attempts + 2)   // smoothed error rate: a topic needs more than one miss to look weak
+    };
+  });
+}
+const byWeakness = (a, b) => b.score - a.score || b.wrong - a.wrong || a.topic.localeCompare(b.topic);
+
+// Practice a topic: last-wrong questions first, then ones never tried, then the rest (oldest first).
+function startWeakPractice(topic, n = 10) {
+  const ids = (topicInfo()[topic] || { ids: [] }).ids;
+  const rank = id => { const st = stats[id]; return !st ? 1 : st[3] === 0 ? 0 : 2; };
+  const sorted = ids.slice().sort((a, b) => rank(a) - rank(b) || ((stats[a] || [])[2] || 0) - ((stats[b] || [])[2] || 0));
+  const pick = sorted.slice(0, n);
+  const order = id => (isStructure(questionMap.get(id)) ? 0 : 1);
+  pick.sort((a, b) => order(a) - order(b));
+  if (pick.length) startSession({ kind: "topic", label: `Weak topic: ${topic.replace(/^Tenses: /, "Tenses · ")}`, ids: pick, forceMode: "practice" });
+}
+
+let weakFilter = "all", weakSort = "weak", weakShowNew = false;
+const STATUS_LABEL = { weak: "Weak", improving: "Improving", strong: "Strong", few: "Few answers", new: "Not tried" };
+function openWeak() {
+  renderWeak();
+  show("weak");
+}
+function renderWeak() {
+  const all = topicStats();
+  const tried = all.filter(t => t.attempts);
+  const totalR = tried.reduce((s, t) => s + t.right, 0), totalA = tried.reduce((s, t) => s + t.attempts, 0);
+  $("wk-tried").textContent = `${tried.length} / ${all.length}`;
+  $("wk-weak").textContent = tried.filter(t => t.status === "weak").length;
+  $("wk-acc").textContent = totalA ? `${Math.round((totalR / totalA) * 100)}%` : "–";
+
+  document.querySelectorAll("[data-wk-filter]").forEach(b => {
+    const on = b.dataset.wkFilter === weakFilter;
+    b.classList.toggle("active", on); b.setAttribute("aria-pressed", String(on));
+  });
+  $("wk-sort").value = weakSort;
+  const pass = t => weakFilter === "all" ? true
+    : weakFilter === "tenses" ? t.tense
+    : weakFilter === "structure" ? !t.tense && t.s
+    : !t.tense && t.w;
+  let rows = all.filter(pass);
+  const untried = rows.filter(t => !t.attempts);
+  if (!weakShowNew) rows = rows.filter(t => t.attempts);
+  const sorters = {
+    weak: (a, b) => (!!b.attempts - !!a.attempts) || byWeakness(a, b),
+    wrong: (a, b) => b.wrong - a.wrong || byWeakness(a, b),
+    least: (a, b) => a.attempts - b.attempts || a.topic.localeCompare(b.topic),
+    az: (a, b) => a.topic.localeCompare(b.topic)
+  };
+  rows.sort(sorters[weakSort] || sorters.weak);
+  const nb = $("wk-new-btn");
+  nb.textContent = weakShowNew ? "Hide topics not tried yet" : `Show topics not tried yet (${untried.length})`;
+  nb.hidden = untried.length === 0;
+
+  const list = $("wk-list");
+  list.innerHTML = "";
+  $("wk-empty").hidden = rows.length > 0;
+  rows.forEach(t => {
+    const el = document.createElement("article");
+    el.className = `wk-row st-${t.status}`;
+    const parts = t.tense ? ["Tenses"] : [t.s ? "Structure" : "", t.w ? "Written Expression" : ""].filter(Boolean);
+    const recent = t.recent.length ? `<span class="wk-recent" aria-label="Last answers">${t.recent.map(r => `<i class="${r ? "r1" : "r0"}">${r ? "✓" : "✗"}</i>`).join("")}</span>` : "";
+    el.innerHTML = `
+      <div class="wk-head"><h3 class="wk-name">${escHtml(t.topic.replace(/^Tenses: /, ""))}</h3><span class="wk-pill">${STATUS_LABEL[t.status]}</span></div>
+      <div class="wk-tags">${parts.map(p => `<span>${p}</span>`).join("")}</div>
+      <div class="wk-bar" aria-hidden="true"><div style="width:${t.attempts ? t.acc : 0}%"></div></div>
+      <div class="wk-facts"><span><b>${t.attempts ? t.acc + "%" : "–"}</b> correct</span><span>${t.right}/${t.attempts} answers</span><span>${t.wrong} wrong</span><span>${t.tried} of ${t.ids.length} questions tried</span>${recent}</div>
+      <div class="wk-actions"><button type="button" class="btn btn-primary btn-sm" data-wk-practice>Practise ${Math.min(10, t.ids.length)}</button><button type="button" class="btn btn-secondary btn-sm" data-rule-topic="${escHtml(t.topic)}">📇 Rule card</button></div>`;
+    el.querySelector("[data-wk-practice]").addEventListener("click", () => startWeakPractice(t.topic));
+    list.appendChild(el);
+  });
+}
+document.querySelectorAll("[data-wk-filter]").forEach(b => b.addEventListener("click", () => { weakFilter = b.dataset.wkFilter; renderWeak(); }));
+$("wk-sort").addEventListener("change", () => { weakSort = $("wk-sort").value; renderWeak(); });
+$("wk-new-btn").addEventListener("click", () => { weakShowNew = !weakShowNew; renderWeak(); });
+$("wk-home-btn").addEventListener("click", () => { renderHome(); show("home"); });
+$("weak-open-btn").addEventListener("click", openWeak);
+$("weak-btn").addEventListener("click", () => { if (!$("quiz-screen").hidden) leaveQuiz(); openWeak(); });
+$("result-weak-btn").addEventListener("click", openWeak);
 
 function initTopicDropdown() {
   const counts = {};
@@ -541,9 +663,9 @@ function renderQuestion() {
     fb.hidden = false;
     fb.className = `feedback-box ${ok ? "is-correct" : "is-incorrect"}`;
     $("feedback-header").textContent = ok ? "✓ Correct" : `✕ Not quite. The answer is (${LETTERS[q.answer]}) ${q.options[q.answer]}`;
-    $("feedback-correction").hidden = !q.correction;
+    $("feedback-correction").hidden = !q.correction || !!q.ex;
     $("feedback-correction").textContent = q.correction ? `Correction: ${q.correction}` : "";
-    $("feedback-explanation").innerHTML = renderExplain(q);
+    $("feedback-explanation").innerHTML = renderExplain(q, selected);
   } else {
     fb.hidden = true;
   }
@@ -631,8 +753,15 @@ function submitQuiz(timeUp) {
     // Questions answered wrong go on the review list; answering one right later takes it off.
     if (ok) delete missed[q.id];
     else if (a !== undefined) missed[q.id] = true;
+    if (a !== undefined) {
+      const st = stats[q.id] || [0, 0, 0, 0];
+      if (ok) st[0]++; else st[1]++;
+      st[2] = Math.floor(Date.now() / 1000); st[3] = ok ? 1 : 0;
+      stats[q.id] = st;
+    }
   });
   save(KEYS.missed, missed);
+  save(KEYS.stats, stats);
 
   const scaled = itpScoreTable[Math.round((correct / total) * 40)] ?? 31;
   const accuracy = Math.round((correct / total) * 100);
@@ -728,7 +857,7 @@ function renderReviewList(filter) {
         ${q.correction ? `<div><span>Correction</span><strong>${q.correction}</strong></div>` : ""}
       </div>
       <p class="review-expl">${q.explanation}</p>
-      ${q.ex ? `<details class="ex-details"><summary>Show full breakdown</summary>${renderExplain(q)}</details>` : ""}`;
+      ${q.ex ? `<details class="ex-details"><summary>Show full breakdown</summary>${renderExplain(q, a)}</details>` : ""}`;
     list.appendChild(item);
   });
   if (!shown) list.innerHTML = `<p class="empty-note">Nothing to show for this filter.</p>`;
@@ -771,41 +900,156 @@ function escHtml(s) {
 }
 const ROLE_NAMES = { S: "Subject", V: "Verb", O: "Object", T: "Tested", X: "Extra (cross out)" };
 const ROLE_TAGS = { S: "S", V: "V", O: "O", T: "🎯", X: "" };
-function renderExplain(q) {
+const ROLE_CLASS = { S: "rs", V: "rv", O: "ro", T: "rt", X: "rx" };
+const capFirst = s => { s = String(s || "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : s; };
+const endDot = s => (/[.!?)"']$/.test(s) ? s : s + ".");
+const sectionName = q => (isStructure(q) ? "Structure" : "Written Expression");
+
+// Wrong form → right form, from a correction like "make → makes"
+function splitCorrection(q) {
+  const c = String(q.correction || "");
+  const k = c.indexOf("→");
+  return k < 0 ? null : { wrong: c.slice(0, k).trim(), right: c.slice(k + 1).trim() };
+}
+
+function renderExplain(q, selected) {
   const ex = q.ex;
   if (!ex) return `<p class="ex-plain"><strong>Explanation:</strong> ${escHtml(q.explanation)}</p>`;
   const isWE = !!q.sentenceParts;
   const key = LETTERS[q.answer];
-  const parse = (ex.parse || []).map(([t, r]) => {
+  const corr = isWE ? splitCorrection(q) : null;
+
+  // Your answer
+  let yours = "";
+  if (selected !== undefined && selected !== null) {
+    const ok = selected === q.answer;
+    yours = `<div class="ex2-pk ${ok ? "ok" : "bad"}">Your answer: ${LETTERS[selected]} (${escHtml(q.options[selected])}) is ${ok ? "correct ✅" : "not correct ❌"}</div>`;
+  }
+  const ansText = endDot(capFirst(ex.why || q.explanation || ""));
+  const ans = isWE
+    ? `<div class="ex2-ans">✅ ${key} is the error${corr ? `: <b>${escHtml(corr.wrong)}</b> → <b>${escHtml(corr.right)}</b>` : ""}. ${escHtml(ansText)}</div>`
+    : `<div class="ex2-ans">✅ ${key}. ${escHtml(ansText)}</div>`;
+
+  // Sentence map
+  const map = (ex.parse || []).map(([t, r]) => {
     const role = r || "";
-    return `<span class="ex-chunk role-${role || "none"}"><span class="ex-chunk-text">${escHtml(t)}</span>${ROLE_TAGS[role] ? `<span class="ex-chunk-tag">${ROLE_TAGS[role]}</span>` : ""}</span>`;
-  }).join(" ");
+    let text = escHtml(t);
+    let tag = ROLE_TAGS[role] || "";
+    if (role === "T") {
+      tag = `🎯${ex.trole ? " " + escHtml(ex.trole) : ""}`;
+      if (corr && corr.right && String(t).includes(corr.right) && corr.wrong) {
+        text = escHtml(t).replace(escHtml(corr.right), `<s class="ex2-was">${escHtml(corr.wrong)}</s> ${escHtml(corr.right)}`);
+        tag += " ✗→✓";
+      }
+    }
+    const cls = role === "T" ? "rt" : (ROLE_CLASS[role] || "rn");
+    return `<span class="wd ${cls}"><span>${text}</span><i>${tag}</i></span>`;
+  }).join("");
   const used = new Set((ex.parse || []).map(p => p[1]).filter(Boolean));
-  const legend = ["S", "V", "O", "T", "X"].filter(r => used.has(r))
-    .map(r => `<span class="ex-legend-item role-${r}">${r === "X" ? "grey = cross out" : `${ROLE_TAGS[r]} ${ROLE_NAMES[r]}`}</span>`).join("");
-  const tested = (ex.tested || []).map(([r, note]) =>
-    `<li><span class="ex-role-pill role-${escHtml(r)}">${escHtml(ROLE_TAGS[r] || r)}</span> ${escHtml(note)}</li>`).join("");
-  const others = Object.keys(ex.others || {}).sort().map(i =>
-    `<li><strong>${LETTERS[i]}</strong> <span class="ex-mark">${isWE ? "✓" : "✗"}</span> ${escHtml(ex.others[i])}</li>`).join("");
-  const trap = ex.trap ? `
-    <div class="ex-sec ex-trap"><div class="ex-h">🪤 The trap</div>
-      <div class="ex-trap-line bad">❌ <strong>${escHtml(ex.trap.bad)}</strong>: ${escHtml(ex.trap.badNote)}</div>
-      <div class="ex-trap-line good">✅ <strong>${escHtml(ex.trap.good)}</strong>: ${escHtml(ex.trap.goodNote)}</div>
-    </div>` : "";
+  const legend = [
+    used.has("S") ? `<span><i class="dt dt-s"></i>Subject</span>` : "",
+    used.has("V") ? `<span><i class="dt dt-v"></i>Verb</span>` : "",
+    used.has("O") ? `<span><i class="dt dt-o"></i>Object</span>` : "",
+    used.has("T") ? `<span><i class="dt dt-t"></i>🎯 Tested</span>` : "",
+    used.has("X") ? `<span><s>grey</s> = cross out</span>` : ""
+  ].join("");
+  const lines = (ex.tested || []).map(([r, note]) =>
+    `<b class="${ROLE_CLASS[r] || "rn"}">${escHtml(ROLE_TAGS[r] || r)}</b><span>${escHtml(note)}</span>`).join("");
+
+  // Word table and signal words
+  const words = (ex.words || []).length ? `<table class="ex2-table"><thead><tr><th>Word</th><th>Type</th><th>Job</th><th>Number</th></tr></thead><tbody>${
+    ex.words.map(r => `<tr>${r.map(c => `<td>${escHtml(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>` : "";
+  const signals = (ex.signals || []).length ? `<div class="ex2-signals">🔔 <b>Signal words:</b> ${ex.signals.map(escHtml).join(", ")}</div>` : "";
+  const more = words || signals ? `<details class="ex2-more"><summary>More: word table and signal words</summary>${words}${signals}</details>` : "";
+
+  const ws = (ex.ws || []).length ? `<div class="ex2-box sg"><span class="tag">🚦 WORD SIGNALS</span>${
+    ex.ws.map(([cue, res]) => `<div><span class="mk">${escHtml(cue)}</span> → ${escHtml(res)}</div>`).join("")}</div>` : "";
+
+  const otherIdx = Object.keys(ex.others || {}).map(Number).sort((a, b) => a - b);
+  const others = otherIdx.length ? `<div class="ex2-box no"><span class="tag">❌ OTHER OPTIONS</span>${
+    otherIdx.map(i => `<div><b>${LETTERS[i]}.</b> ${escHtml(ex.others[i])}${i === selected ? ` <em class="ex2-you">(your answer)</em>` : ""}</div>`).join("")}${
+    isWE ? `<div class="ex2-note">These parts are already correct, so they are not the error.</div>` : ""}</div>` : "";
+
+  const trap = ex.trap ? `<div class="ex2-dsec"><b>🪤 The trap</b>
+      <div class="bad">❌ <strong>${escHtml(ex.trap.bad)}</strong>: ${escHtml(ex.trap.badNote)}</div>
+      <div class="good">✅ <strong>${escHtml(ex.trap.good)}</strong>: ${escHtml(ex.trap.goodNote)}</div></div>` : "";
+  const details = `<div class="ex2-det" hidden>
+      ${ex.rule ? `<div class="ex2-dsec"><b>📘 Rule</b><p>${escHtml(ex.rule)}</p></div>` : ""}
+      <div class="ex2-dsec"><b>✅ Correct sentence</b><p class="ex2-full">${escHtml(q.full || "")}</p></div>
+      ${trap}
+    </div>`;
+
   return `
-  <div class="ex">
-    <div class="ex-top"><span class="ex-section">${escHtml(q.topic)}</span><span class="ex-correct">✅ Correct: ${key}${isWE && q.correction ? ` (${escHtml(q.correction)})` : ""}</span></div>
-    <div class="ex-sec"><div class="ex-h">🧭 Identification</div>
-      ${ex.hint ? `<div class="ex-hint">💡 ${escHtml(ex.hint)}</div>` : ""}
-      <div class="ex-parse">${parse}</div>
-      ${legend ? `<div class="ex-legend">${legend}</div>` : ""}
+  <div class="ex2">
+    <div class="ex2-sec"><div class="m">Section</div><b>${sectionName(q)} · ${escHtml(q.topic)}</b></div>
+    ${yours}
+    ${ans}
+    <div class="ex2-idn"><div class="ex2-h">🧭 Identification</div>
+      ${ex.hint ? `<div class="ex2-key">💡 ${escHtml(ex.hint)}</div>` : ""}
+      <div class="ex2-map">${map}</div>
+      ${legend ? `<div class="ex2-leg">${legend}</div>` : ""}
+      ${lines ? `<div class="ex2-ln">${lines}</div>` : ""}
+      ${ex.check ? `<div class="ex2-check">✅ <b>Check first:</b> ${escHtml(endDot(capFirst(ex.check)))}</div>` : ""}
+      ${more}
     </div>
-    ${tested ? `<div class="ex-sec"><div class="ex-h">🎯 Tested</div><ul class="ex-list">${tested}</ul></div>` : ""}
-    ${ex.check ? `<div class="ex-check">✅ Check first: ${escHtml(ex.check)}</div>` : ""}
-    ${ex.rule ? `<div class="ex-sec"><div class="ex-h">📘 Rule</div><p>${escHtml(ex.rule)}</p></div>` : ""}
-    ${ex.why ? `<div class="ex-sec"><div class="ex-h">💬 Why ${key}</div><p>${escHtml(ex.why)}</p></div>` : ""}
-    <div class="ex-sec"><div class="ex-h">✅ Corrected sentence</div><p class="ex-full">${escHtml(q.full || "")}</p></div>
-    ${trap}
-    ${others ? `<div class="ex-sec"><div class="ex-h">🔎 ${isWE ? "Why the other underlined parts are correct" : "Why the other options are wrong"}</div><ul class="ex-list">${others}</ul></div>` : ""}
+    ${ws}
+    ${others}
+    <div class="ex2-btns">
+      <button type="button" class="ex2-btn" data-rule-card="${escHtml(q.id)}">📇 Rule card</button>
+      <button type="button" class="ex2-btn" data-ex-toggle aria-expanded="false">▾ Show details</button>
+    </div>
+    ${details}
   </div>`;
 }
+
+// Buttons inside explanations (feedback box and review list)
+document.addEventListener("click", e => {
+  const t = e.target && e.target.closest ? e.target.closest("[data-ex-toggle],[data-rule-card],[data-rule-topic]") : null;
+  if (!t) return;
+  if (t.hasAttribute("data-ex-toggle")) {
+    const det = t.closest(".ex2").querySelector(".ex2-det");
+    const open = det.hidden;
+    det.hidden = !open;
+    t.setAttribute("aria-expanded", String(open));
+    t.textContent = open ? "▴ Hide details" : "▾ Show details";
+  } else if (t.hasAttribute("data-rule-card")) {
+    const q = questionMap.get(t.getAttribute("data-rule-card"));
+    if (q) openRuleCard(q.topic, q);
+  } else {
+    openRuleCard(t.getAttribute("data-rule-topic"));
+  }
+});
+
+// ---- Rule cards (one per topic, from rules.js; falls back to a question's own rule) ----
+function openRuleCard(topic, q) {
+  const cards = typeof ruleCards !== "undefined" ? ruleCards : {};
+  const c = cards[topic];
+  const sample = q || masterQuestions.find(x => x.topic === topic && x.ex);
+  const parts = [];
+  parts.push(`<div class="rc-kicker">📇 Rule card</div><h3 id="rule-title" class="rc-title">${escHtml(topic.replace(/^Tenses: /, ""))}</h3>`);
+  if (c) {
+    parts.push(`<p class="rc-rule">${escHtml(c.rule)}</p>`);
+    if (c.pattern) parts.push(`<div class="rc-pattern">${escHtml(c.pattern)}</div>`);
+    if ((c.right || []).length || (c.wrong || []).length) parts.push(`<div class="rc-ex">${
+      (c.right || []).map(x => `<div class="good">✅ ${escHtml(x)}</div>`).join("")}${
+      (c.wrong || []).map(x => `<div class="bad">❌ ${escHtml(x)}</div>`).join("")}</div>`);
+    if (c.tip) parts.push(`<div class="rc-tip">💡 ${escHtml(c.tip)}</div>`);
+    if ((c.signals || []).length) parts.push(`<div class="rc-sig">🔔 <b>Signal words:</b> ${c.signals.map(escHtml).join(", ")}</div>`);
+  } else if (sample && sample.ex) {
+    parts.push(`<p class="rc-rule">${escHtml(sample.ex.rule)}</p>`);
+    if (sample.ex.hint) parts.push(`<div class="rc-tip">💡 ${escHtml(sample.ex.hint)}</div>`);
+  }
+  const n = masterQuestions.filter(x => x.topic === topic).length;
+  $("rule-body").innerHTML = parts.join("");
+  const pb = $("rule-practice");
+  pb.textContent = `Practise this topic (${Math.min(10, n)})`;
+  pb.onclick = () => { closeRuleCard(); startWeakPractice(topic); };
+  pb.hidden = !S ? false : true;   // no new session from inside a running quiz
+  $("rule-modal").hidden = false;
+  const close = $("rule-close");
+  if (close && typeof close.focus === "function") close.focus();
+}
+function closeRuleCard() { $("rule-modal").hidden = true; }
+$("rule-close").addEventListener("click", closeRuleCard);
+$("rule-modal").addEventListener("click", e => { if (e.target === $("rule-modal")) closeRuleCard(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("rule-modal").hidden) closeRuleCard(); });

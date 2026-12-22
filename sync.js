@@ -11,9 +11,10 @@
     session: "toefl_itp_swe_session_v1",
     missed: "toefl_itp_swe_missed_v1",
     prefs: "toefl_itp_swe_prefs_v1",
+    stats: "toefl_itp_swe_stats_v1",     // per-question answer history (weak topic monitor)
     meta: "toefl_itp_swe_sync_meta_v1"   // { userId, changedAt, syncedAt }
   };
-  var FIELDS = ["results", "missed", "session", "prefs"];
+  var FIELDS = ["results", "missed", "session", "prefs", "stats"];
   var TABLE = "progress";
   var PUSH_DELAY = 3000;      // after a finished test, a setting or a review change
   var SESSION_DELAY = 20000;  // quiz autosave (every few seconds while answering)
@@ -64,6 +65,17 @@
       if (!out[k] || String(a[k].date || "") >= String(out[k].date || "")) out[k] = a[k];
     }
     return out;
+  }
+  // Answer history: per question keep the copy with more answers (ties: the later one).
+  function mergeStats(a, b) {
+    var out = {}, k;
+    a = a || {}; b = b || {};
+    for (k in b) out[k] = b[k];
+    for (k in a) {
+      var x = a[k], y = out[k];
+      if (!y || (x[0] + x[1]) > (y[0] + y[1]) || ((x[0] + x[1]) === (y[0] + y[1]) && x[2] >= y[2])) out[k] = x;
+    }
+    return Object.keys(out).length ? out : null;
   }
   function mergeMissed(a, b) {
     var out = {}, k;
@@ -274,7 +286,7 @@
     try { await flushPush(); } catch (e) {}
     try { await client.auth.signOut(); } catch (e) {}
     // Clear this account's progress from the device; display settings stay.
-    writeLS(LS.results, null); writeLS(LS.missed, null); writeLS(LS.session, null); writeLS(LS.meta, null);
+    writeLS(LS.results, null); writeLS(LS.missed, null); writeLS(LS.session, null); writeLS(LS.stats, null); writeLS(LS.meta, null);
     location.reload();
   }
 
@@ -306,7 +318,7 @@
     var merged;
 
     if (!server) {
-      merged = useLocal ? local : { results: null, missed: null, session: null, prefs: local.prefs };
+      merged = useLocal ? local : { results: null, missed: null, session: null, prefs: local.prefs, stats: null };
     } else if (mine) {
       // Same account on this device: newer side wins, results are always merged.
       var localNewer = m.changedAt && (!row.updated_at || m.changedAt > row.updated_at) && m.changedAt !== m.syncedAt;
@@ -315,7 +327,8 @@
         results: mergeResults(localNewer ? local.results : server.results, localNewer ? server.results : local.results),
         missed: base.missed || null,
         session: base.session || null,
-        prefs: base.prefs || local.prefs || null
+        prefs: base.prefs || local.prefs || null,
+        stats: mergeStats(local.stats, server.stats)
       };
     } else if (firstOnDevice && hasLocalProgress(local)) {
       // First sign-in on a device that already had progress: combine both.
@@ -323,11 +336,12 @@
         results: mergeResults(server.results, local.results),
         missed: mergeMissed(server.missed, local.missed),
         session: server.session || local.session || null,
-        prefs: server.prefs || local.prefs || null
+        prefs: server.prefs || local.prefs || null,
+        stats: mergeStats(local.stats, server.stats)
       };
     } else {
       // Another account used this device before, or nothing local: take the server copy.
-      merged = { results: server.results || null, missed: server.missed || null, session: server.session || null, prefs: server.prefs || local.prefs || null };
+      merged = { results: server.results || null, missed: server.missed || null, session: server.session || null, prefs: server.prefs || local.prefs || null, stats: server.stats || null };
     }
 
     FIELDS.forEach(function (f) { writeLS(LS[f], merged[f] == null ? null : merged[f]); });
@@ -352,6 +366,7 @@
       var row = await fetchRow();
       // Another device may have finished a test meanwhile: keep its scores too.
       if (row && row.data && row.data.results) local.results = mergeResults(local.results, row.data.results);
+      if (row && row.data && row.data.stats) local.stats = mergeStats(local.stats, row.data.stats);
       var at = await writeRow(local);
       setMeta({ userId: user.id, syncedAt: at, changedAt: at });
       setSync("synced");
@@ -424,7 +439,7 @@
       // A different account than the one whose progress is on this device: don't mix them.
       var m = meta();
       if (m.userId && m.userId !== user.id) {
-        writeLS(LS.results, null); writeLS(LS.missed, null); writeLS(LS.session, null);
+        writeLS(LS.results, null); writeLS(LS.missed, null); writeLS(LS.session, null); writeLS(LS.stats, null);
         setMeta({ userId: user.id, changedAt: null, syncedAt: null });
       }
     }
