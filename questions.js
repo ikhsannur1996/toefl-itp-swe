@@ -55919,7 +55919,34 @@ const masterQuestions = [
     "0": "offering = a gerund; 'hope' does not take -ing",
     "2": "that offer = a clause needs its own subject and verb (that he could offer)",
     "3": "offer of = a noun phrase; 'hoped offer of a game' has no verb form after 'hoped'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "hoped",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "hope",
+    "want",
+    "decide",
+    "agree to"
+   ],
+   "ws": [
+    [
+     "hoped",
+     "infinitive → to offer"
+    ]
+   ]
   }
  },
  {
@@ -56000,7 +56027,40 @@ const masterQuestions = [
     "0": "American football adopted = normal word order; 'Not until' needs inversion",
     "1": "adopted American football = verb before subject but no auxiliary; it reads as if football is the object",
     "2": "American football did adopt = subject before 'did'; not inverted"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Not until",
+     "adverb phrase",
+     "negative opener",
+     "–"
+    ],
+    [
+     "American football",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "adopt",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not until",
+    "never",
+    "rarely",
+    "only then"
+   ],
+   "ws": [
+    [
+     "Not until the late nineteenth century",
+     "inversion → did + subject + verb"
+    ]
+   ]
   }
  },
  {
@@ -56081,7 +56141,43 @@ const masterQuestions = [
     "1": "originally using = an -ing form is not a main verb",
     "2": "was originally used = passive; it cannot take the object 'peach baskets'",
     "3": "that originally used = starts another relative clause, so there is still no main verb"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Basketball",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "which",
+     "pronoun",
+     "linker",
+     "–"
+    ],
+    [
+     "used",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "subject + , which … ,",
+    "long relative clause",
+    "no main verb yet"
+   ],
+   "ws": [
+    [
+     "Basketball, which",
+     "main verb still needed after clause"
+    ],
+    [
+     "peach baskets",
+     "object → active verb used"
+    ]
+   ]
   }
  },
  {
@@ -56154,7 +56250,39 @@ const masterQuestions = [
     "0": "to practice = 'to' is used only with passive 'be made to'",
     "2": "practicing = 'make' + object is not followed by -ing",
     "3": "practiced = a past form cannot follow 'made them'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "made",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "them",
+     "pronoun",
+     "object",
+     "plural"
+    ],
+    [
+     "practice",
+     "verb",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "made + object",
+    "let + object",
+    "have + object"
+   ],
+   "ws": [
+    [
+     "made them",
+     "causative → base verb practice"
+    ]
+   ]
   }
  },
  {
@@ -56239,7 +56367,33 @@ const masterQuestions = [
     "0": "Despite = a preposition; it needs a noun, not a clause",
     "1": "Due to = a preposition showing cause; wrong meaning and it cannot take a clause",
     "3": "In spite of = a preposition; it cannot introduce 'chess was considered'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "chess",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "was considered",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "subject + verb after blank",
+    "although vs despite",
+    "though"
+   ],
+   "ws": [
+    [
+     "chess was considered",
+     "clause follows → conjunction Although"
+    ]
+   ]
   }
  },
  {
@@ -56324,7 +56478,40 @@ const masterQuestions = [
     "0": "If = would need 'had' after the subject (If the Games had not been)",
     "1": "Were = 'were ... been boycotted' is not a correct verb form",
     "3": "Should = used for future possibility; 'should ... been' is not a correct form"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "Had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "the 1980 Moscow Games",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would have had",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "would have + V3",
+    "had + subject",
+    "no if",
+    "were / should + subject"
+   ],
+   "ws": [
+    [
+     "would have had",
+     "past unreal → Had + subject"
+    ]
+   ]
   }
  },
  {
@@ -56405,7 +56592,39 @@ const masterQuestions = [
     "1": "Usually it is taken = passive; the pattern uses active 'it takes'",
     "2": "What usually takes = a noun clause with no main verb after it",
     "3": "There usually takes = 'there' works only with 'be' (there is), not 'takes'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "takes",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "for a sumo wrestler to rise",
+     "infinitive",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it takes + time",
+    "for + person + to",
+    "it is + adjective + to"
+   ],
+   "ws": [
+    [
+     "years … for a sumo wrestler to rise",
+     "It takes pattern → It usually takes"
+    ]
+   ]
   }
  },
  {
@@ -56482,7 +56701,43 @@ const masterQuestions = [
     "0": "rougher = missing 'the'; both halves need it",
     "2": "the roughest = a superlative; the pattern uses comparatives",
     "3": "the more rougher = double comparative; use '-er' or 'more', not both"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The more frequently",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "the rougher",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "became",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the more …, the …",
+    "the + comparative",
+    "the less"
+   ],
+   "ws": [
+    [
+     "The more frequently",
+     "second half → the + comparative"
+    ],
+    [
+     "became",
+     "linking verb → adjective rougher"
+    ]
+   ]
   }
  },
  {
@@ -56563,7 +56818,44 @@ const masterQuestions = [
     "0": "had already contested = active; skating would be the competitor",
     "1": "has already been contested = present perfect; does not fit a past time (1924)",
     "3": "was already contesting = active and wrong tense"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "figure skating",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "had already been contested",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "already",
+    "by + agent",
+    "be + V3"
+   ],
+   "ws": [
+    [
+     "By the time … were organized",
+     "past perfect → had been"
+    ],
+    [
+     "figure skating",
+     "receives action → passive"
+    ]
+   ]
   }
  },
  {
@@ -56652,7 +56944,39 @@ const masterQuestions = [
     "0": "so a soft, heavily used ball = 'so' must go right before an adjective, not before 'a'",
     "1": "a such soft, heavily used ball = wrong order; 'such' comes before 'a'",
     "2": "so soft, heavily used balls = 'so' cannot modify a noun phrase; use 'such'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "such",
+     "determiner",
+     "modifier",
+     "–"
+    ],
+    [
+     "ball",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "such a + adjective + noun",
+    "so + adjective",
+    "… that"
+   ],
+   "ws": [
+    [
+     "such a soft, heavily used ball that",
+     "such a + adjective + noun + that"
+    ]
+   ]
   }
  },
  {
@@ -56741,7 +57065,33 @@ const masterQuestions = [
     "1": "for each player in turn = a prepositional phrase; it cannot be a subject",
     "2": "by each player in turn = a prepositional phrase; it cannot be a subject",
     "3": "when each player in turn = makes a dependent clause; no main clause is left"
-   }
+   },
+   "trole": "S",
+   "words": [
+    [
+     "player",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "slides",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "verb with no subject",
+    "in the + noun, …",
+    "singular verb -s"
+   ],
+   "ws": [
+    [
+     "slides",
+     "needs subject → each player in turn"
+    ]
+   ]
   }
  },
  {
@@ -56818,7 +57168,39 @@ const masterQuestions = [
     "0": "who he = 'he' repeats the subject; 'who' is already the subject",
     "1": "he = no connector; it creates a second clause inside the sentence",
     "2": "whom = object form; a subject is needed before 'was credited'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "Abner Doubleday",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "who",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "person + , who",
+    "who + verb",
+    "which for things"
+   ],
+   "ws": [
+    [
+     "Abner Doubleday, who was",
+     "person subject → who"
+    ]
+   ]
   }
  },
  {
@@ -56891,7 +57273,39 @@ const masterQuestions = [
     "1": "Once it popularized = active; tennis did not popularize anything, and there is no object",
     "2": "Once was popularized = a verb with no subject",
     "3": "Once popularizing = active; wrongly makes tennis the doer"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Once",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "popularized",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "lawn tennis",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "once / when / after + V3",
+    "comma + subject",
+    "reduced clause"
+   ],
+   "ws": [
+    [
+     "lawn tennis",
+     "receives action → Once popularized"
+    ]
+   ]
   }
  },
  {
@@ -56976,7 +57390,39 @@ const masterQuestions = [
     "0": "whether or not was handling allowed = a clause with no proper subject order; not a noun phrase",
     "1": "they allowed the ball to be handled = a full clause; does not match the noun phrases",
     "2": "to allow handling of the ball = an infinitive; cannot follow 'in' or match the list"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "the number",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "the size",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "the rules",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "a, b, and c",
+    "list after in",
+    "and + same form"
+   ],
+   "ws": [
+    [
+     "the number … the size … and",
+     "parallel noun → the rules"
+    ]
+   ]
   }
  },
  {
@@ -57049,7 +57495,39 @@ const masterQuestions = [
     "0": "where stood the spina = makes a dependent clause; no main verb is left",
     "2": "the spina standing = no finite verb",
     "3": "did the spina stand = question order; not used after a place phrase"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "At the center",
+     "prepositional phrase",
+     "place opener",
+     "–"
+    ],
+    [
+     "stood",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "the spina",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "place phrase first",
+    "here / there + verb",
+    "verb + subject"
+   ],
+   "ws": [
+    [
+     "At the center of the ancient Roman Circus Maximus",
+     "place opener → verb before subject"
+    ]
+   ]
   }
  },
  {
@@ -57172,7 +57650,34 @@ const masterQuestions = [
     "0": "whose: correct possessive relative; the contests belong to the walkers",
     "2": "their: correct plural possessive for 'walkers'",
     "3": "to: correct; you forfeit something to someone"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "either",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "or",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "or",
+    "either … or",
+    "neither … nor",
+    "both … and"
+   ],
+   "ws": [
+    [
+     "either to cover … or to forfeit",
+     "or → either"
+    ]
+   ]
   }
  },
  {
@@ -57295,7 +57800,33 @@ const masterQuestions = [
     "0": "was founded: correct passive; the league was founded by people",
     "1": "its: correct singular possessive for 'the League'",
     "3": "to keep: correct; parallel with 'to give' after 'hoped'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "Black players",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "modifier",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "of + pronoun + own",
+    "plural noun → their",
+    "singular noun → its"
+   ],
+   "ws": [
+    [
+     "Black players … of their own",
+     "plural antecedent → their"
+    ]
+   ]
   }
  },
  {
@@ -57422,7 +57953,33 @@ const masterQuestions = [
     "0": "that: correct relative pronoun for 'game', subject of 'originated'",
     "1": "is: correct singular verb for 'Go'",
     "2": "widely: correct adverb modifying 'played'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "extraordinarily",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "deep",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "adverb + adjective",
+    "-ly before adjective",
+    "is considered + adjective"
+   ],
+   "ws": [
+    [
+     "extraordinarily deep",
+     "before adjective → adverb extraordinarily"
+    ]
+   ]
   }
  },
  {
@@ -57541,7 +58098,33 @@ const masterQuestions = [
     "1": "was adapted: correct passive; lacrosse was adapted by people",
     "2": "had played: correct past perfect for the earlier time",
     "3": "before: correct preposition before the noun 'European contact'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "One",
+     "pronoun",
+     "modifier",
+     "singular"
+    ],
+    [
+     "sports",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "one of the + superlative",
+    "one of the + plural noun",
+    "each of the"
+   ],
+   "ws": [
+    [
+     "One of the oldest sports",
+     "plural noun → sports"
+    ]
+   ]
   }
  },
  {
@@ -57664,7 +58247,39 @@ const masterQuestions = [
     "1": "has increased: correct singular present perfect; agrees with 'the number' and fits 'since'",
     "2": "considerably: correct adverb modifying 'has increased'",
     "3": "after: correct conjunction introducing 'the Houston Texans joined'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "franchises",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "The number of",
+     "noun phrase",
+     "subject",
+     "singular"
+    ],
+    [
+     "has increased",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "number of + plural noun",
+    "amount of + uncountable",
+    "fewer / less"
+   ],
+   "ws": [
+    [
+     "franchises",
+     "countable noun → The number of"
+    ]
+   ]
   }
  },
  {
@@ -57791,7 +58406,34 @@ const masterQuestions = [
     "0": "introduction: correct noun after the possessive 'Camp's'",
     "1": "was: correct singular past verb for 'introduction'",
     "2": "might: correct modal for an imagined past result"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "might",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "have remained",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "might have + V3",
+    "must have",
+    "should have",
+    "could have"
+   ],
+   "ws": [
+    [
+     "might have remained",
+     "modal + have → V3 remained"
+    ]
+   ]
   }
  },
  {
@@ -57914,7 +58556,33 @@ const masterQuestions = [
     "0": "who: correct relative pronoun for a person, subject of 'became'",
     "1": "the first: correct; ordinals take 'the'",
     "2": "completed: correct simple past main verb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had swum",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "men",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "had + V3",
+    "have / has + V3",
+    "swim swam swum"
+   ],
+   "ws": [
+    [
+     "had swum",
+     "had + past participle → swum"
+    ]
+   ]
   }
  },
  {
@@ -58045,7 +58713,33 @@ const masterQuestions = [
     "0": "ended: correct simple past main verb",
     "1": "a: correct article before the consonant sound in 'thrilling'",
     "3": "cheered: correct past verb of the 'as' clause"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "thrilling",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "victory",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "a + -ing adjective + noun",
+    "thing causes feeling",
+    "-ed for people who feel"
+   ],
+   "ws": [
+    [
+     "a thrilling victory",
+     "causes the feeling → -ing thrilling"
+    ]
+   ]
   }
  },
  {
@@ -58172,7 +58866,34 @@ const masterQuestions = [
     "0": "threatened: correct past main verb",
     "1": "to abolish: correct; 'threaten' takes an infinitive",
     "3": "the number of: correct with the countable noun 'injuries'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "agreed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "to change",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "agree",
+    "threaten",
+    "decide",
+    "hope"
+   ],
+   "ws": [
+    [
+     "agreed to change",
+     "agree + infinitive → to change"
+    ]
+   ]
   }
  },
  {
@@ -58299,7 +59020,33 @@ const masterQuestions = [
     "1": "grew: correct past of 'grow', the main verb",
     "2": "were built: correct plural passive for 'thousands of courses'",
     "3": "within: correct preposition with a time period"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "popularity",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "grew",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the + ___ + of",
+    "noun as subject",
+    "-ity / -ness endings"
+   ],
+   "ws": [
+    [
+     "The popularity of",
+     "the + noun + of → popularity"
+    ]
+   ]
   }
  },
  {
@@ -58418,7 +59165,33 @@ const masterQuestions = [
     "0": "dramatic: correct adjective before the noun",
     "2": "enabling: correct participle phrase showing the result",
     "3": "that: correct relative pronoun for 'heights'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "a dramatic effect",
+     "noun phrase",
+     "object",
+     "singular"
+    ],
+    [
+     "had",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "have an effect on",
+    "a + adjective + noun",
+    "affect is a verb"
+   ],
+   "ws": [
+    [
+     "had a dramatic effect on",
+     "article + adjective → noun effect"
+    ]
+   ]
   }
  },
  {
@@ -58545,7 +59318,33 @@ const masterQuestions = [
     "0": "was: correct singular past verb for 'race'",
     "1": "perhaps the most: correct; 'most' with the long adjective 'prestigious'",
     "2": "because: correct conjunction before the clause 'it could be entered'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "the wealthiest",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "citizens",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "the + -est",
+    "the most + long adjective",
+    "no most + -est"
+   ],
+   "ws": [
+    [
+     "the wealthiest",
+     "-est already superlative → no most"
+    ]
+   ]
   }
  },
  {
@@ -58660,7 +59459,33 @@ const masterQuestions = [
     "0": "which: correct relative pronoun for a thing, after a comma",
     "2": "during: correct preposition with a time period",
     "3": "later: correct adverb modifying 'developed'"
-   }
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "an",
+     "article",
+     "modifier",
+     "singular"
+    ],
+    [
+     "after-dinner amusement",
+     "noun",
+     "complement",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "an + vowel sound",
+    "a + consonant sound",
+    "an hour, a university"
+   ],
+   "ws": [
+    [
+     "an after-dinner",
+     "vowel sound → an"
+    ]
+   ]
   }
  },
  {
@@ -58787,7 +59612,33 @@ const masterQuestions = [
     "0": "enormously: correct adverb modifying 'popular'",
     "2": "held: correct past participle = 'that were held'",
     "3": "such as: correct; introduces an example"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "took part",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "in",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "take part in",
+    "participate in",
+    "fixed phrase"
+   ],
+   "ws": [
+    [
+     "took part in",
+     "fixed phrase → in"
+    ]
+   ]
   }
  },
  {
@@ -58914,7 +59765,33 @@ const masterQuestions = [
     "0": "immense: correct adjective modifying 'popularity'",
     "1": "helped: correct singular past verb for 'popularity'",
     "2": "to build: correct; 'help someone (to) do' allows the infinitive"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "raise",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "ticket revenue",
+     "noun",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "raise + object",
+    "rise with no object",
+    "lay / set + object"
+   ],
+   "ws": [
+    [
+     "raise ticket revenue",
+     "has object → transitive raise"
+    ]
+   ]
   }
  },
  {
@@ -59037,7 +59914,33 @@ const masterQuestions = [
     "0": "was legalized: correct passive; the pass was legalized by officials",
     "2": "that: correct; introduces what the reformers hoped",
     "3": "reduce: correct base verb after 'would'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "the reason",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the reason was that",
+    "reason why",
+    "no because after reason"
+   ],
+   "ws": [
+    [
+     "the reason was that",
+     "reason + be → that, not because"
+    ]
+   ]
   }
  },
  {
@@ -59168,7 +60071,40 @@ const masterQuestions = [
     "0": "did not permit: correct negative past verb for plural 'rules'",
     "1": "in possession: correct; = holding the ball",
     "3": "but: correct; 'no/scarcely any choice but to' = except"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "scarcely",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "any",
+     "determiner",
+     "modifier",
+     "–"
+    ],
+    [
+     "choice",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "scarcely any",
+    "hardly any",
+    "barely",
+    "no double negative"
+   ],
+   "ws": [
+    [
+     "scarcely any choice",
+     "negative scarcely → any, not no"
+    ]
+   ]
   }
  },
  {
@@ -59279,7 +60215,34 @@ const masterQuestions = [
     "1": "them: correct plural pronoun for 'the Championships'",
     "2": "in: correct; 'in the world' after a superlative",
     "3": "still: correct adverb with 'in existence'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The Wimbledon Championships",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been held",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "since 1877",
+    "since",
+    "for + period",
+    "so far"
+   ],
+   "ws": [
+    [
+     "since 1877",
+     "present perfect → have been held"
+    ]
+   ]
   }
  },
  {
@@ -59398,7 +60361,39 @@ const masterQuestions = [
     "0": "whose: correct possessive relative; Thorpe's performance",
     "1": "astonished: correct past verb in the 'whose' clause",
     "2": "competed: correct past main verb for 'Jim Thorpe'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "sports",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "that",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "rewarded",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "thing + that / which",
+    "person + who",
+    "whose + noun"
+   ],
+   "ws": [
+    [
+     "two sports that",
+     "things → that, not who"
+    ]
+   ]
   }
  },
  {
@@ -59509,7 +60504,34 @@ const masterQuestions = [
     "0": "evaluated: correct past main verb for 'judges'",
     "1": "several: correct quantifier for a plural count noun",
     "3": "including: correct; introduces an example"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "several",
+     "determiner",
+     "modifier",
+     "plural"
+    ],
+    [
+     "criteria",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "several",
+    "many",
+    "criterion / criteria",
+    "phenomenon / phenomena"
+   ],
+   "ws": [
+    [
+     "several criteria",
+     "plural → criteria"
+    ]
+   ]
   }
  },
  {
@@ -59632,7 +60654,39 @@ const masterQuestions = [
     "1": "such as: correct; introduces examples",
     "2": "were played: correct plural passive for 'games'",
     "3": "long before: correct conjunction for a time clause"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "Other",
+     "determiner",
+     "modifier",
+     "plural"
+    ],
+    [
+     "games",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were played",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "other + plural noun",
+    "another + singular noun",
+    "the others"
+   ],
+   "ws": [
+    [
+     "Other bat-and-ball games",
+     "plural noun → Other"
+    ]
+   ]
   }
  },
  {
@@ -59747,7 +60801,34 @@ const masterQuestions = [
     "0": "routinely: correct adverb modifying 'shave'",
     "1": "their: correct plural possessive for 'swimmers'",
     "3": "the: correct; 'of the water' makes the sensation specific"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "shave",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to reduce",
+     "infinitive",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "to + verb for purpose",
+    "in order to",
+    "so as to",
+    "not for + verb"
+   ],
+   "ws": [
+    [
+     "to reduce drag",
+     "purpose → infinitive to reduce"
+    ]
+   ]
   }
  },
  {
@@ -59874,7 +60955,33 @@ const masterQuestions = [
     "0": "decided: correct participle in passive 'is decided'",
     "2": "in which: correct; introduces the clause about the tournament",
     "3": "in: correct; 'compete in pairs'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "three-day",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "tournament",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "number-noun + noun",
+    "a five-year plan",
+    "no -s in hyphen"
+   ],
+   "ws": [
+    [
+     "a three-day tournament",
+     "compound adjective → singular day"
+    ]
+   ]
   }
  },
  {
@@ -59989,7 +61096,33 @@ const masterQuestions = [
     "1": "than: correct after the comparative 'longer'",
     "2": "most: correct; = the majority of other contests",
     "3": "which: correct relative pronoun for 'contests', subject of 'are decided'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "as long as",
+     "adverb phrase",
+     "modifier",
+     "–"
+    ],
+    [
+     "five days",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "as … as",
+    "as many as",
+    "as long as"
+   ],
+   "ws": [
+    [
+     "as long as five days",
+     "equality → as long as"
+    ]
+   ]
   }
  },
  {
@@ -60112,7 +61245,34 @@ const masterQuestions = [
     "0": "hundreds of: correct; plural with 'of' when no exact number comes before",
     "1": "are nominated: correct plural passive for 'Thoroughbreds'",
     "3": "are: correct plural verb for 'two dozen' horses"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "two dozen",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "number + dozen",
+    "dozens of",
+    "hundreds of",
+    "two hundred"
+   ],
+   "ws": [
+    [
+     "two dozen",
+     "exact number → no -s, dozen"
+    ]
+   ]
   }
  },
  {
@@ -60197,7 +61357,44 @@ const masterQuestions = [
     "1": "were there = question word order; a statement needs 'there were'",
     "2": "there being = no finite verb, so the main clause still has no verb",
     "3": "having been = a participle, not a finite verb; the main clause stays incomplete"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Although",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "there were",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "reporters",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "although … ,",
+    "adverb clause + comma",
+    "there + be",
+    "missing main clause"
+   ],
+   "ws": [
+    [
+     "Although many people associate",
+     "adverb clause → main clause needed"
+    ],
+    [
+     "there were muckraking reporters",
+     "there + be → plural subject after verb"
+    ]
+   ]
   }
  },
  {
@@ -60278,7 +61475,38 @@ const masterQuestions = [
     "0": "Although = a conjunction; it needs a subject and verb after it, not just a noun phrase",
     "1": "Even though = a conjunction; it must introduce a full clause",
     "3": "In spite = incomplete; the phrase is 'in spite of'"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "Despite",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "cost",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "despite + noun",
+    "in spite of",
+    "because of",
+    "blank + noun phrase"
+   ],
+   "ws": [
+    [
+     "the relatively high cost of early receivers,",
+     "noun phrase, no verb → preposition"
+    ],
+    [
+     "Despite the relatively high cost",
+     "preposition → despite"
+    ]
+   ]
   }
  },
  {
@@ -60363,7 +61591,44 @@ const masterQuestions = [
     "0": "was founded = a second main verb; the sentence already has 'became'",
     "2": "which founded = active; the AP did not found anything, it was founded",
     "3": "it was founded = a new clause with its own subject and verb, inside the sentence without a connector"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The Associated Press",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "founded",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "became",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    ", + phrase + ,",
+    "by + agent",
+    "noun + V3",
+    "reduced clause"
+   ],
+   "ws": [
+    [
+     "founded by several New York newspapers",
+     "passive meaning → past participle"
+    ],
+    [
+     "became",
+     "main verb already present → no second verb"
+    ]
+   ]
   }
  },
  {
@@ -60440,7 +61705,44 @@ const masterQuestions = [
     "0": "Its reporters were all typing at once = a full clause; with only a comma it makes a comma splice",
     "2": "Dozens of reporters typed at once = a full clause; joined by a comma it makes a comma splice",
     "3": "Since dozens of reporters typing at once = 'since' needs a finite verb, but 'typing' is not one"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "With",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "reporters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "typing",
+     "participle",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "with + noun + -ing",
+    "opening phrase + comma",
+    "no full clause",
+    "comma splice trap"
+   ],
+   "ws": [
+    [
+     "With dozens of reporters typing",
+     "with + noun + -ing → absolute phrase"
+    ],
+    [
+     "the newsroom … was",
+     "main clause follows → no second clause"
+    ]
+   ]
   }
  },
  {
@@ -60529,7 +61831,40 @@ const masterQuestions = [
     "0": "recording = an -ing form; 'enable' takes object + to-infinitive, not -ing",
     "1": "record = a bare verb; 'enable' needs 'to' before it",
     "2": "for recording = 'enable' is not followed by 'for' + -ing"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "enabled",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "crews",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "to record",
+     "infinitive",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "enable + object + to",
+    "allow … to",
+    "require … to",
+    "encourage … to"
+   ],
+   "ws": [
+    [
+     "enabled local television crews",
+     "enable + object → to record"
+    ]
+   ]
   }
  },
  {
@@ -60610,7 +61945,44 @@ const masterQuestions = [
     "1": "If = would need 'had' after the subject (If the reporters had not promised)",
     "2": "Have = present form; a past unreal condition needs 'Had'",
     "3": "Should = must be followed by a base verb ('promise'), not 'promised'"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "reporters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "might never have reached",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + subject + V3",
+    "might have + V3",
+    "were + subject",
+    "should + subject"
+   ],
+   "ws": [
+    [
+     "the two reporters not promised",
+     "had + subject + V3 → inverted conditional"
+    ],
+    [
+     "might never have reached",
+     "past unreal result → Had"
+    ]
+   ]
   }
  },
  {
@@ -60691,7 +62063,44 @@ const masterQuestions = [
     "0": "have purchased = active; it says the newspapers bought something",
     "1": "were purchasing = active and past progressive; wrong voice and wrong tense with 'Since'",
     "2": "had been purchased = past perfect; 'Since' + a period up to now needs the present perfect"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "newspapers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been purchased",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "Since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since + past point",
+    "by + agent",
+    "for + period",
+    "be + V3"
+   ],
+   "ws": [
+    [
+     "Since the late twentieth century",
+     "present perfect"
+    ],
+    [
+     "by large media corporations",
+     "passive → have been purchased"
+    ]
+   ]
   }
  },
  {
@@ -60776,7 +62185,34 @@ const masterQuestions = [
     "1": "it was Paul Julius Reuter = would need 'who' before 'used'; two verbs with no connector",
     "2": "by Paul Julius Reuter = a prepositional phrase; 'used' would have no subject",
     "3": "Paul Julius Reuter, who = 'who used' becomes a relative clause, so there is no main verb"
-   }
+   },
+   "trole": "S",
+   "words": [
+    [
+     "Paul Julius Reuter",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "used",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "blank + verb",
+    "in + year + ,",
+    "no subject",
+    "plain noun"
+   ],
+   "ws": [
+    [
+     "In 1850, … used",
+     "verb with no subject → noun subject"
+    ]
+   ]
   }
  },
  {
@@ -60853,7 +62289,40 @@ const masterQuestions = [
     "0": "was a correspondent for CBS = a second verb; the sentence already has 'became'",
     "1": "he was a correspondent for CBS = an extra clause; 'Murrow' already is the subject",
     "3": "whom a correspondent for CBS = 'whom' starts a clause that has no verb"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "Edward R. Murrow",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "correspondent",
+     "noun",
+     "appositive",
+     "singular"
+    ],
+    [
+     "became",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "noun + , + noun phrase + ,",
+    "subject … main verb",
+    "no second verb",
+    "renames the noun"
+   ],
+   "ws": [
+    [
+     "Edward R. Murrow, … became",
+     "main verb present → appositive noun phrase"
+    ]
+   ]
   }
  },
  {
@@ -60930,7 +62399,40 @@ const masterQuestions = [
     "0": "than did = 'than' needs a comparative like 'more'; here the pattern is 'as many ... as'",
     "1": "so did = means 'also'; it does not complete a comparison",
     "2": "that did = 'that' does not complete 'as many ... as'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "as many",
+     "adjective",
+     "modifier",
+     "plural"
+    ],
+    [
+     "households",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "as did",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "as many",
+    "as … as",
+    "the same … as",
+    "as much"
+   ],
+   "ws": [
+    [
+     "as many American households",
+     "as … as → as did"
+    ]
+   ]
   }
  },
  {
@@ -61019,7 +62521,44 @@ const masterQuestions = [
     "1": "Only a little = for uncountable nouns (a little film), not plural 'newsreels'",
     "2": "Only a small amount = for uncountable nouns; countable nouns take 'a small number'",
     "3": "Only much = 'much' is for uncountable nouns, not countable plurals"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "newsreels",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "survive",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "a few",
+     "quantifier",
+     "modifier",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "a few + plural",
+    "many",
+    "a little + uncountable",
+    "much"
+   ],
+   "ws": [
+    [
+     "of the newsreels",
+     "countable plural → a few"
+    ],
+    [
+     "survive",
+     "plural verb → a few"
+    ]
+   ]
   }
  },
  {
@@ -61092,7 +62631,44 @@ const masterQuestions = [
     "0": "more rapid = a comparative; 'Of all' needs a superlative",
     "2": "most rapidly = an adverb; 'to be' needs an adjective",
     "3": "the more rapid = only for a choice between two things"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "Of all",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "methods",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "proved to be",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "of all",
+    "in the world",
+    "the + -est",
+    "three or more"
+   ],
+   "ws": [
+    [
+     "Of all the methods",
+     "three or more → superlative"
+    ],
+    [
+     "proved to be",
+     "linking verb → adjective the most rapid"
+    ]
+   ]
   }
  },
  {
@@ -61169,7 +62745,44 @@ const masterQuestions = [
     "0": "approving = active; the article does not approve, it is approved",
     "1": "it approved = active, and the article did not approve anything",
     "3": "has approved = active verb with no subject; the meaning needs the passive"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Once",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "approved",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "article",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "once + V3",
+    "when + V3",
+    "by + agent",
+    "after + -ing"
+   ],
+   "ws": [
+    [
+     "Once … by an editor",
+     "passive meaning → approved"
+    ],
+    [
+     "a news article",
+     "subject receives action → past participle"
+    ]
+   ]
   }
  },
  {
@@ -61250,7 +62863,40 @@ const masterQuestions = [
     "0": "remaining = -ing form; it breaks the series of base verbs",
     "1": "to be remained = 'remain' cannot be passive, and an extra 'to be' breaks the series",
     "3": "remains = finite -s form; it cannot follow 'to'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "read",
+     "verb",
+     "series item",
+     "–"
+    ],
+    [
+     "adjust",
+     "verb",
+     "series item",
+     "–"
+    ],
+    [
+     "remain",
+     "verb",
+     "series item",
+     "–"
+    ]
+   ],
+   "signals": [
+    "a, b, and c",
+    "be able to + base verb",
+    "series after and",
+    "same form"
+   ],
+   "ws": [
+    [
+     "to read copy smoothly, adjust",
+     "base verbs → remain"
+    ]
+   ]
   }
  },
  {
@@ -61315,7 +62961,40 @@ const masterQuestions = [
     "0": "the need of war correspondents is = the subject is 'the need', which cannot be 'working'",
     "2": "it is still necessary for war correspondents = the subject 'it' cannot be 'working'; dangling modifier",
     "3": "there is still pressure on war correspondents = the subject is 'pressure', not the people working"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Working",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "war correspondents",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must still try",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "opening -ing phrase",
+    "comma + subject",
+    "doer of the action",
+    "dangling modifier"
+   ],
+   "ws": [
+    [
+     "Working under tight deadlines",
+     "doer must follow comma → war correspondents"
+    ]
+   ]
   }
  },
  {
@@ -61430,7 +63109,40 @@ const masterQuestions = [
     "0": "published: correct past participle = 'that are published'",
     "2": "since: correct with the present perfect and a starting point in time",
     "3": "largely because of: correct preposition before the noun phrase 'competition'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The number",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "newspapers",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "has declined",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the number of",
+    "of + noun",
+    "a number of",
+    "along with"
+   ],
+   "ws": [
+    [
+     "The number of daily newspapers",
+     "singular subject → has declined"
+    ]
+   ]
   }
  },
  {
@@ -61565,7 +63277,40 @@ const masterQuestions = [
     "0": "such as: correct; introduces examples of networks",
     "1": "to sponsors: correct; 'sell something to someone'",
     "3": "directly: correct adverb modifying 'placed'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "sponsors",
+     "noun",
+     "antecedent",
+     "plural"
+    ],
+    [
+     "who",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "modifier",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "who = noun before",
+    "plural antecedent",
+    "they / their",
+    "it / its"
+   ],
+   "ws": [
+    [
+     "to sponsors, who",
+     "plural antecedent → their"
+    ]
+   ]
   }
  },
  {
@@ -61688,7 +63433,34 @@ const masterQuestions = [
     "0": "allowed: correct past verb in the pattern allow + object + to",
     "1": "to broadcast: correct infinitive after 'allowed networks'",
     "3": "ordinary viewers: correct adjective + noun after the preposition 'to'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "considerably",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "more immediate",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "-ly + adjective",
+    "+ more + adjective",
+    "very / much",
+    "modifies adjective"
+   ],
+   "ws": [
+    [
+     "considerably more immediate",
+     "modifies comparative adjective → adverb"
+    ]
+   ]
   }
  },
  {
@@ -61803,7 +63575,44 @@ const masterQuestions = [
     "0": "rapid: correct adjective describing the noun 'growth'",
     "2": "has forced: correct singular verb for 'growth'",
     "3": "heavily: correct adverb modifying 'invest'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "The",
+     "article",
+     "determiner",
+     "–"
+    ],
+    [
+     "rapid",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "growth",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the + adjective + ___",
+    "___ + of",
+    "subject position",
+    "noun form"
+   ],
+   "ws": [
+    [
+     "The rapid",
+     "article + adjective → noun growth"
+    ],
+    [
+     "of online news sites has forced",
+     "subject before verb → noun"
+    ]
+   ]
   }
  },
  {
@@ -61926,7 +63735,34 @@ const masterQuestions = [
     "0": "a pioneering: correct article + adjective in the appositive",
     "2": "that: correct relative pronoun for 'pamphlets'",
     "3": "across: correct; 'across the country' = throughout the country"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "both",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "and",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "both … and",
+    "either … or",
+    "neither … nor",
+    "not only … but also"
+   ],
+   "ws": [
+    [
+     "through newspaper editorials and through",
+     "and → both … and"
+    ]
+   ]
   }
  },
  {
@@ -62049,7 +63885,34 @@ const masterQuestions = [
     "1": "are delivered: correct plural passive for 'newspapers'",
     "2": "than: correct after the comparative 'fewer'",
     "3": "prefer to get: correct; 'prefer' + infinitive, plural for 'readers'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "Fewer",
+     "adjective",
+     "modifier",
+     "plural"
+    ],
+    [
+     "newspapers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "fewer + plural",
+    "less + uncountable",
+    "than",
+    "many"
+   ],
+   "ws": [
+    [
+     "newspapers are delivered",
+     "countable plural → Fewer"
+    ]
+   ]
   }
  },
  {
@@ -62180,7 +64043,34 @@ const masterQuestions = [
     "0": "which: correct relative pronoun for 'the fairness doctrine', a thing",
     "1": "enforced: correct past verb in the 'which' clause",
     "3": "contrasting: correct -ing adjective = viewpoints that contrast"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "could not",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "ignore",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "can / could",
+    "must / should",
+    "will / would",
+    "modal + base verb"
+   ],
+   "ws": [
+    [
+     "could not",
+     "modal → base verb ignore"
+    ]
+   ]
   }
  },
  {
@@ -62307,7 +64197,44 @@ const masterQuestions = [
     "0": "early: correct adjective describing 'radio dramas'",
     "2": "had previously worked: correct past perfect for an earlier action",
     "3": "heavily: correct adverb modifying 'relied'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "were",
+     "verb",
+     "auxiliary",
+     "plural"
+    ],
+    [
+     "written",
+     "participle",
+     "main verb",
+     "–"
+    ],
+    [
+     "by playwrights",
+     "preposition",
+     "agent",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "be + V3",
+    "by + agent",
+    "was / were",
+    "has / had + V3"
+   ],
+   "ws": [
+    [
+     "were",
+     "passive → past participle written"
+    ],
+    [
+     "by playwrights",
+     "agent → passive"
+    ]
+   ]
   }
  },
  {
@@ -62438,7 +64365,40 @@ const masterQuestions = [
     "0": "in the 1930s: correct prepositional phrase of time",
     "1": "reassuring: correct -ing adjective; the chats caused reassurance",
     "2": "conversational: correct adjective describing 'tone'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "policies",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "seem",
+     "verb",
+     "linking verb",
+     "–"
+    ],
+    [
+     "frightening",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "seem + adjective",
+    "causes the feeling",
+    "-ing vs -ed",
+    "make + noun + adjective"
+   ],
+   "ws": [
+    [
+     "made complicated economic policies seem less",
+     "policies cause fear → frightening"
+    ]
+   ]
   }
  },
  {
@@ -62553,7 +64513,34 @@ const masterQuestions = [
     "0": "several weeks: correct; 'several' + plural noun",
     "1": "finally: correct adverb before the verb 'agreed'",
     "3": "had verified: correct past perfect; the checking happened earlier"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "agreed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "to publish",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "agree to",
+    "decide to",
+    "refuse to",
+    "hope to"
+   ],
+   "ws": [
+    [
+     "agreed",
+     "agree + to-infinitive → to publish"
+    ]
+   ]
   }
  },
  {
@@ -62684,7 +64671,40 @@ const masterQuestions = [
     "1": "treated: correct past tense, parallel with 'relied'",
     "2": "campaigns: correct plural noun object of 'treated'",
     "3": "a form of: correct; 'treat something as a form of entertainment'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "relied",
+     "verb",
+     "series item",
+     "–"
+    ],
+    [
+     "neglected",
+     "verb",
+     "series item",
+     "–"
+    ],
+    [
+     "treated",
+     "verb",
+     "series item",
+     "–"
+    ]
+   ],
+   "signals": [
+    "a, b, and c",
+    "series of verbs",
+    "past tense series",
+    "same form"
+   ],
+   "ws": [
+    [
+     "relied … and treated",
+     "past tense series → neglected"
+    ]
+   ]
   }
  },
  {
@@ -62795,7 +64815,38 @@ const masterQuestions = [
     "0": "Of all: correct; signals a superlative among a group",
     "1": "that emerged: correct relative clause in the past",
     "2": "may have had: correct modal + have + past participle"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "Of all",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "the greatest",
+     "adjective",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "of all",
+    "one-syllable + -est",
+    "the most + long adjective",
+    "in the world"
+   ],
+   "ws": [
+    [
+     "Of all the news formats",
+     "superlative needed"
+    ],
+    [
+     "the greatest effect",
+     "one syllable → greatest, not most great"
+    ]
+   ]
   }
  },
  {
@@ -62926,7 +64977,40 @@ const masterQuestions = [
     "0": "launched: correct past verb for 1885",
     "2": "sharply: correct adverb modifying 'criticized'",
     "3": "one of: correct; 'one of' + plural noun 'columns'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "letter",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "of",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "hers",
+     "pronoun",
+     "object of preposition",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "a … of + hers",
+    "a friend of mine",
+    "of theirs",
+    "double possessive"
+   ],
+   "ws": [
+    [
+     "an angry letter of",
+     "a + noun + of → hers"
+    ]
+   ]
   }
  },
  {
@@ -63049,7 +65133,34 @@ const masterQuestions = [
     "0": "spend months: correct; 'spend' + an amount of time",
     "1": "gathering: correct; spend time + -ing",
     "2": "conducting: correct -ing, parallel with 'gathering'"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "depend",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "on",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "depend on",
+    "rely on",
+    "consist of",
+    "fixed verb + preposition"
+   ],
+   "ws": [
+    [
+     "may depend",
+     "fixed pair → depend on"
+    ]
+   ]
   }
  },
  {
@@ -63180,7 +65291,34 @@ const masterQuestions = [
     "1": "sharply: correct adverb modifying 'raise'",
     "2": "the cost of: correct; singular subject of 'increased'",
     "3": "increased: correct; here it has no object, which is fine for 'increase'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "raise",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "subscription prices",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "raise + object",
+    "rise (no object)",
+    "lay + object",
+    "set + object"
+   ],
+   "ws": [
+    [
+     "raise subscription prices",
+     "object follows → transitive raise"
+    ]
+   ]
   }
  },
  {
@@ -63303,7 +65441,34 @@ const masterQuestions = [
     "0": "argue: correct plural verb for 'Media scholars'",
     "1": "the main reason: correct subject of 'is'",
     "2": "have lost: correct plural present perfect for 'newspapers'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "reason",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is that",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the reason … is that",
+    "not is because",
+    "reason why",
+    "double meaning"
+   ],
+   "ws": [
+    [
+     "the main reason … is that",
+     "reason … is → is that"
+    ]
+   ]
   }
  },
  {
@@ -63434,7 +65599,34 @@ const masterQuestions = [
     "0": "suggested: correct past verb for 'Surveys'",
     "1": "were relying: correct past progressive for an ongoing situation",
     "2": "their: correct plural possessive for 'Americans'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "as much as",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "on newspapers",
+     "preposition",
+     "complement",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "as much",
+    "as … as",
+    "than after -er/more",
+    "the same as"
+   ],
+   "ws": [
+    [
+     "nearly as much as",
+     "as much → as, not than"
+    ]
+   ]
   }
  },
  {
@@ -63553,7 +65745,34 @@ const masterQuestions = [
     "1": "published: correct past main verb",
     "2": "revealing: correct -ing phrase describing 'articles'",
     "3": "routinely ignored: correct past participle after 'had', with an adverb"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "three-month",
+     "adjective",
+     "modifier",
+     "singular"
+    ],
+    [
+     "investigation",
+     "noun",
+     "object of preposition",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "number-noun + noun",
+    "a five-year plan",
+    "hyphen + singular",
+    "no -s before noun"
+   ],
+   "ws": [
+    [
+     "a three-month investigation",
+     "number + noun before noun → singular"
+    ]
+   ]
   }
  },
  {
@@ -63668,7 +65887,34 @@ const masterQuestions = [
     "1": "uncovered: correct past verb in the 'who' clause",
     "2": "later described: correct past main verb",
     "3": "best-selling: correct compound adjective before 'book'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "The reporters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "who",
+     "pronoun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "people + who",
+    "things + which",
+    "whose + noun",
+    "where + place"
+   ],
+   "ws": [
+    [
+     "The reporters who",
+     "people → who"
+    ]
+   ]
   }
  },
  {
@@ -63783,7 +66029,34 @@ const masterQuestions = [
     "0": "use: correct plural present verb for 'Editors'",
     "2": "which stories: correct; 'which' + noun starts the noun clause",
     "3": "its likely interest: correct; 'its' refers to 'an event'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "several",
+     "adjective",
+     "modifier",
+     "plural"
+    ],
+    [
+     "criteria",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "several + plural",
+    "criteria / criterion",
+    "phenomena / phenomenon",
+    "data / datum"
+   ],
+   "ws": [
+    [
+     "several criteria",
+     "several → plural criteria"
+    ]
+   ]
   }
  },
  {
@@ -63910,7 +66183,34 @@ const masterQuestions = [
     "1": "would review: correct modal + base verb",
     "2": "before it: correct; 'it' refers to 'every article'",
     "3": "was sent: correct singular passive; the article is sent"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "the senior reporters and she",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "would review",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "noun + and + pronoun",
+    "subject of verb",
+    "he / she / they",
+    "not him / her"
+   ],
+   "ws": [
+    [
+     "the senior reporters and she would review",
+     "subject of would review → she"
+    ]
+   ]
   }
  },
  {
@@ -64025,7 +66325,40 @@ const masterQuestions = [
     "0": "made: correct past participle = 'that were made'",
     "1": "during: correct preposition before 'the Second World War'",
     "3": "studying: correct -ing phrase = 'historians who study'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The archive",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "recordings",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "remains",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + noun",
+    "made by",
+    "along with",
+    "as well as"
+   ],
+   "ws": [
+    [
+     "The archive of recordings",
+     "singular head noun → remains"
+    ]
+   ]
   }
  },
  {
@@ -64156,7 +66489,40 @@ const masterQuestions = [
     "0": "that: correct relative pronoun, object of 'drew'",
     "1": "were: correct plural verb for 'cartoons'",
     "2": "damaging: correct adjective after 'so' in 'so ... that'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "William M. Tweed",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "reportedly",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "demanded",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "subject + appositive + verb",
+    "no extra pronoun",
+    "the river it flows",
+    "one subject only"
+   ],
+   "ws": [
+    [
+     "William M. Tweed, … reportedly demanded",
+     "subject already named → no he"
+    ]
+   ]
   }
  },
  {
@@ -64287,7 +66653,34 @@ const masterQuestions = [
     "0": "rely: correct plural verb for 'stations'",
     "1": "donations: correct plural noun after 'rely on'",
     "2": "and: correct; joins two independent clauses"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "because of",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "cuts",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "because of + noun",
+    "because + clause",
+    "despite + noun",
+    "due to"
+   ],
+   "ws": [
+    [
+     "because of recent cuts",
+     "noun phrase, no verb → because of"
+    ]
+   ]
   }
  },
  {
@@ -64422,7 +66815,38 @@ const masterQuestions = [
     "0": "had opened: correct past perfect with 'By the late 1990s'",
     "1": "dozens of: correct plural with no exact number before it",
     "3": "around: correct; 'around the world' = throughout the world"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "hundreds of",
+     "noun",
+     "modifier",
+     "plural"
+    ],
+    [
+     "millions of homes",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "hundreds of",
+    "dozens of",
+    "thousands of",
+    "no number before"
+   ],
+   "ws": [
+    [
+     "in dozens of countries",
+     "no number → plural dozens of"
+    ],
+    [
+     "hundreds of millions",
+     "no number → hundreds of"
+    ]
+   ]
   }
  },
  {
@@ -64515,7 +66939,34 @@ const masterQuestions = [
     "1": "to obstruct = an infinitive; 'avoid' takes only a gerund",
     "2": "obstruct = a base verb; it cannot be the object of 'avoid'",
     "3": "obstructed = a past form; 'avoid' needs an -ing object"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "avoid",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "obstructing",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "avoid + -ing",
+    "enjoy + -ing",
+    "finish + -ing",
+    "consider + -ing"
+   ],
+   "ws": [
+    [
+     "must avoid obstructing",
+     "avoid + gerund → obstructing"
+    ]
+   ]
   }
  },
  {
@@ -64600,7 +67051,40 @@ const masterQuestions = [
     "0": "enable customers shifting = wrong verb form; 'enable' needs a to-infinitive after the object",
     "2": "enable customers shift = missing the required 'to'",
     "3": "enable for customers to shift = 'enable' takes a direct object, not 'for'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Smart meters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "enable",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "customers",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "enable + object + to",
+    "allow + object + to",
+    "require + object + to",
+    "encourage + object + to"
+   ],
+   "ws": [
+    [
+     "enable customers to shift",
+     "enable + object + to-infinitive"
+    ]
+   ]
   }
  },
  {
@@ -64677,7 +67161,43 @@ const masterQuestions = [
     "0": "are installed = a second main verb with no connector",
     "1": "they are installed = an extra subject and verb; 'Wind turbines' is already the subject",
     "3": "which installed = active meaning; the turbines did not install anything ('which are installed' would be needed)"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Wind turbines",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "installed",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "can take",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "noun + V3 + place phrase",
+    "main verb already there",
+    "which are + V3 shortened"
+   ],
+   "ws": [
+    [
+     "Wind turbines installed in shallow coastal waters",
+     "passive meaning → past participle installed"
+    ],
+    [
+     "can take",
+     "main verb already present"
+    ]
+   ]
   }
  },
  {
@@ -64754,7 +67274,43 @@ const masterQuestions = [
     "0": "Most ozone-depleting chemicals were banned = a full clause; two clauses cannot be joined by a comma alone",
     "1": "Because of banning most ozone-depleting chemicals = 'banning' has no clear doer and does not fit 'under the Montreal Protocol'",
     "2": "Having banned most ozone-depleting chemicals = dangling; it says the ozone layer did the banning"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "chemicals",
+     "noun",
+     "subject of phrase",
+     "plural"
+    ],
+    [
+     "banned",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "the ozone layer",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "with + noun + V3",
+    "comma + full main clause",
+    "with the work finished"
+   ],
+   "ws": [
+    [
+     "With most ozone-depleting chemicals banned",
+     "with + noun + participle"
+    ],
+    [
+     "the ozone layer … is expected",
+     "full clause → opener is a phrase"
+    ]
+   ]
   }
  },
  {
@@ -64843,7 +67399,40 @@ const masterQuestions = [
     "0": "the open ocean far from shore = no preposition; it cannot link to 'anchored'",
     "2": "where the open ocean far from shore = a clause with no verb",
     "3": "the open ocean is far from shore = a new clause inside a subject that already has the verb 'is exposed'"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "equipment",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "anchored",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "in",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "anchored in",
+    "located in",
+    "built on",
+    "participle + place"
+   ],
+   "ws": [
+    [
+     "anchored in the open ocean",
+     "place needs a preposition → in"
+    ]
+   ]
   }
  },
  {
@@ -64928,7 +67517,37 @@ const masterQuestions = [
     "1": "have replanted = active; the land cannot do the replanting",
     "2": "were replanting = active past progressive; wrong voice and does not fit 'since'",
     "3": "being replanted = an -ing form with no helping verb; the clause has no main verb"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "millions of hectares",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been replanted",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "since + year",
+    "subject receives the action",
+    "have been + V3"
+   ],
+   "ws": [
+    [
+     "Since the early 2000s",
+     "present perfect"
+    ],
+    [
+     "millions of hectares … have been replanted … with trees",
+     "passive → have been replanted"
+    ]
+   ]
   }
  },
  {
@@ -65017,7 +67636,38 @@ const masterQuestions = [
     "0": "must occur = present or future meaning; the eruption was in the past",
     "2": "must had occurred = a modal must be followed by 'have', not 'had'",
     "3": "must be occurred = 'occur' is intransitive and has no passive form"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "eruption",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "must have occurred",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the year 536",
+    "conclude that",
+    "must have + V3",
+    "past evidence"
+   ],
+   "ws": [
+    [
+     "dated to the year 536",
+     "past time → must have + V3"
+    ],
+    [
+     "scientists conclude that",
+     "confident past guess → must have occurred"
+    ]
+   ]
   }
  },
  {
@@ -65106,7 +67756,34 @@ const masterQuestions = [
     "0": "a great deal of = only for uncountable nouns",
     "2": "a large amount of = only for uncountable nouns",
     "3": "much = only for uncountable nouns"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "species",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have declined",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "species + have",
+    "a large number of + plural",
+    "many + plural",
+    "a great deal of + uncountable"
+   ],
+   "ws": [
+    [
+     "species of frogs and salamanders have declined",
+     "countable plural → a large number of"
+    ]
+   ]
   }
  },
  {
@@ -65191,7 +67868,33 @@ const masterQuestions = [
     "1": "such much = 'such' goes with a noun phrase ('such a lot of'), never with 'much'",
     "2": "so many = only for countable plural nouns",
     "3": "too much = is followed by an infinitive, not a 'that' result clause"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "sulfur",
+     "noun",
+     "object",
+     "uncountable"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "so much + uncountable + that",
+    "so many + plural + that",
+    "such + noun + that"
+   ],
+   "ws": [
+    [
+     "so much sulfur that",
+     "uncountable noun + that → so much"
+    ]
+   ]
   }
  },
  {
@@ -65280,7 +67983,39 @@ const masterQuestions = [
     "0": "Difficult it is = wrong word order for a normal statement",
     "1": "That is difficult = 'that' has nothing to refer to; the pattern needs 'it'",
     "3": "Being difficult = no main verb; the sentence becomes a fragment"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "to predict",
+     "infinitive",
+     "real subject",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it is + adjective + to",
+    "it takes … to",
+    "adjective + to-infinitive"
+   ],
+   "ws": [
+    [
+     "It is difficult to predict",
+     "it + be + adjective + to-infinitive"
+    ]
+   ]
   }
  },
  {
@@ -65369,7 +68104,34 @@ const masterQuestions = [
     "0": "the same than = 'than' is for comparatives, not for 'same'",
     "1": "same as = missing the required 'the'",
     "2": "as same as = mixes 'as ... as' with 'same'; not a real pattern"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "same",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "as",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the same as",
+    "as … as",
+    "similar to",
+    "different from"
+   ],
+   "ws": [
+    [
+     "the same as one",
+     "same → the same as"
+    ]
+   ]
   }
  },
  {
@@ -65458,7 +68220,43 @@ const masterQuestions = [
     "0": "vast stores of organic carbon lying = no main verb, only an -ing form",
     "1": "lying vast stores of organic carbon = 'lying' is not a main verb",
     "3": "do vast stores of organic carbon lie = do-support is for negative openings, not place phrases"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Within",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "lie",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "stores",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "opening place phrase",
+    "within / under / on + place",
+    "here comes / there goes"
+   ],
+   "ws": [
+    [
+     "Within the frozen soils of the Arctic tundra lie",
+     "place opener → verb before subject"
+    ],
+    [
+     "lie vast stores",
+     "plural subject → lie"
+    ]
+   ]
   }
  },
  {
@@ -65543,7 +68341,39 @@ const masterQuestions = [
     "0": "saving money = a gerund; not parallel with 'locate' and 'reduce'",
     "1": "money is saved = a full passive clause; not parallel with the verbs",
     "2": "to saving money = 'to' + gerund; not parallel and not a correct form after 'help'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "help",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "locate",
+     "verb",
+     "object complement",
+     "–"
+    ],
+    [
+     "reduce",
+     "verb",
+     "object complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "a, b, and c",
+    "help + object + base verb",
+    "and / or"
+   ],
+   "ws": [
+    [
+     "locate air leaks, reduce heating demand, and save",
+     "parallel base verb → save"
+    ]
+   ]
   }
  },
  {
@@ -65624,7 +68454,39 @@ const masterQuestions = [
     "0": "Once it releasing = an -ing form with a subject but no helping verb",
     "1": "Once releasing = active; methane does not release anything here",
     "3": "Once was released = a verb with no subject"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "methane",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "released",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "traps",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "once + V3",
+    "when / after + V3",
+    "once opened"
+   ],
+   "ws": [
+    [
+     "Once released into the atmosphere, methane",
+     "methane receives action → Once released"
+    ]
+   ]
   }
  },
  {
@@ -65713,7 +68575,39 @@ const masterQuestions = [
     "0": "to switch off = 'let' does not take a to-infinitive",
     "1": "switching off = 'let' needs a base verb, not -ing",
     "2": "switched off = a past participle; the company does the switching (active)"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "let",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "the company",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "switch off",
+     "verb",
+     "object complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "let + object + base verb",
+    "make + object + base verb",
+    "have + object + base verb"
+   ],
+   "ws": [
+    [
+     "let the company switch off",
+     "let + object + base verb"
+    ]
+   ]
   }
  },
  {
@@ -65828,7 +68722,34 @@ const masterQuestions = [
     "1": "of: correct; 'that of' = 'the output of'",
     "2": "the leading: correct superlative-type phrase before 'producer'",
     "3": "in: correct preposition in 'in the nation'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "output",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "exceeds",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + plural noun",
+    "noun + participle phrase",
+    "along with",
+    "as well as"
+   ],
+   "ws": [
+    [
+     "The combined output … now exceeds",
+     "singular verb → exceeds"
+    ]
+   ]
   }
  },
  {
@@ -65955,7 +68876,39 @@ const masterQuestions = [
     "0": "floods: correct singular verb for 'the reservoir'",
     "1": "such: correct before the plural noun 'projects'",
     "2": "displace: correct plural verb for 'such projects'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "salmon",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "rely",
+     "verb",
+     "verb",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "possessive",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "salmon that rely",
+    "plural noun → they / their",
+    "singular noun → it / its"
+   ],
+   "ws": [
+    [
+     "salmon that rely … to reach their",
+     "plural antecedent → their"
+    ]
+   ]
   }
  },
  {
@@ -66074,7 +69027,33 @@ const masterQuestions = [
     "0": "thermal: correct adjective describing 'plants'",
     "2": "a feature: correct noun phrase renaming the whole idea",
     "3": "conventional: correct adjective describing 'photovoltaic panels'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "generate",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "continuously",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "verb + object + adverb",
+    "-ly after the verb phrase",
+    "describes a verb → adverb"
+   ],
+   "ws": [
+    [
+     "can generate electricity continuously",
+     "describes verb → adverb continuously"
+    ]
+   ]
   }
  },
  {
@@ -66197,7 +69176,33 @@ const masterQuestions = [
     "0": "sits: correct singular verb for 'which' (Iceland)",
     "2": "obtains: correct singular main verb for 'Iceland'",
     "3": "hydroelectric: correct adjective paired with 'geothermal'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "one",
+     "pronoun",
+     "object of preposition",
+     "singular"
+    ],
+    [
+     "regions",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "one of the most + plural",
+    "one of the + plural",
+    "each of the + plural"
+   ],
+   "ws": [
+    [
+     "one of the most volcanically active regions",
+     "one of the + plural noun → regions"
+    ]
+   ]
   }
  },
  {
@@ -66324,7 +69329,34 @@ const masterQuestions = [
     "1": "has risen: correct singular verb for 'The number'",
     "2": "the majority: correct noun phrase before 'of new car sales'",
     "3": "in: correct preposition in 'in the country'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "number",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "cars",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "number of + plural",
+    "amount of + uncountable",
+    "fewer / less",
+    "many / much"
+   ],
+   "ws": [
+    [
+     "The number of electric cars",
+     "countable plural → number"
+    ]
+   ]
   }
  },
  {
@@ -66447,7 +69479,40 @@ const masterQuestions = [
     "1": "strengthening: correct gerund after 'by', parallel with 'restoring'",
     "2": "that: correct relative pronoun for 'wetlands'",
     "3": "limiting: correct gerund, parallel with 'strengthening' and 'restoring'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Coastal cities",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must",
+     "modal",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "prepare",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must + base verb",
+    "can / should + base verb",
+    "no to after a modal",
+    "have to / ought to"
+   ],
+   "ws": [
+    [
+     "must prepare",
+     "modal + base verb → prepare"
+    ]
+   ]
   }
  },
  {
@@ -66570,7 +69635,39 @@ const masterQuestions = [
     "0": "studying: correct participle describing 'Researchers'",
     "1": "found: correct simple past main verb",
     "2": "significant: correct adjective describing 'portion'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "portion",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "sunk",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + V3",
+    "have / has + V3",
+    "sink, sank, sunk"
+   ],
+   "ws": [
+    [
+     "had sunk",
+     "had + past participle → sunk"
+    ]
+   ]
   }
  },
  {
@@ -66701,7 +69798,39 @@ const masterQuestions = [
     "0": "living: correct participle describing 'residents'",
     "1": "were: correct plural verb for 'Many residents'",
     "2": "several: correct pronoun meaning 'several residents'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "several",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "became",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "interested",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "person + became",
+    "feel / become + -ed",
+    "interested in"
+   ],
+   "ws": [
+    [
+     "several became more interested in it",
+     "person feels it → interested"
+    ]
+   ]
   }
  },
  {
@@ -66816,7 +69945,34 @@ const masterQuestions = [
     "1": "intended: correct past participle; the policy is intended (passive)",
     "2": "from: correct preposition in 'cut emissions from'",
     "3": "electricity: correct noun used as a modifier in 'the electricity sector'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "considered",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "banning",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "consider + -ing",
+    "avoid + -ing",
+    "suggest + -ing",
+    "enjoy + -ing"
+   ],
+   "ws": [
+    [
+     "have considered banning",
+     "consider + gerund → banning"
+    ]
+   ]
   }
  },
  {
@@ -66947,7 +70103,40 @@ const masterQuestions = [
     "0": "contains: correct singular verb for 'one'",
     "1": "more than: correct phrase before a number",
     "3": "together: correct adverb meaning 'combined'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "four",
+     "number",
+     "modifier",
+     "–"
+    ],
+    [
+     "million",
+     "number",
+     "modifier",
+     "–"
+    ],
+    [
+     "panels",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "exact number + million",
+    "two hundred",
+    "millions of",
+    "a dozen"
+   ],
+   "ws": [
+    [
+     "four million photovoltaic panels",
+     "exact number → million, no -s"
+    ]
+   ]
   }
  },
  {
@@ -67078,7 +70267,33 @@ const masterQuestions = [
     "0": "releases: correct singular verb for 'natural gas'",
     "2": "although: correct connector before the clause 'methane ... reduces'",
     "3": "and: correct conjunction joining 'wells' and 'pipelines'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "cleaner",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "fuel",
+     "noun",
+     "complement",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "-er adjective",
+    "-er + than",
+    "more + long adjective"
+   ],
+   "ws": [
+    [
+     "a cleaner fuel",
+     "-er comparative → no more"
+    ]
+   ]
   }
  },
  {
@@ -67205,7 +70420,33 @@ const masterQuestions = [
     "0": "begun: correct past participle after 'have'",
     "1": "painting: correct gerund after 'begin'",
     "2": "along: correct preposition for place with 'busy streets'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "have begun",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to reduce",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "to + base verb (purpose)",
+    "in order to",
+    "so as to"
+   ],
+   "ws": [
+    [
+     "planting trees along busy streets to reduce",
+     "purpose → to reduce"
+    ]
+   ]
   }
  },
  {
@@ -67332,7 +70573,39 @@ const masterQuestions = [
     "1": "could: correct modal in the result clause",
     "2": "permanently: correct adverb describing 'shift'",
     "3": "vast: correct adjective describing 'amounts'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "lost",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "could shift",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + past … could",
+    "if + past … would",
+    "if I were"
+   ],
+   "ws": [
+    [
+     "If the Amazon rainforest lost … could shift",
+     "unreal if-clause → past simple lost"
+    ]
+   ]
   }
  },
  {
@@ -67459,7 +70732,40 @@ const masterQuestions = [
     "0": "expands: correct singular verb for 'seawater'",
     "1": "shrink: correct plural verb for 'mountain glaciers'",
     "3": "throughout: correct preposition meaning 'in every part of'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "cause",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "sea level",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "to rise",
+     "infinitive",
+     "object complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no object after the verb",
+    "rise / raise",
+    "lie / lay",
+    "sit / set"
+   ],
+   "ws": [
+    [
+     "the sea level to rise along",
+     "no object → intransitive rise"
+    ]
+   ]
   }
  },
  {
@@ -67590,7 +70896,39 @@ const masterQuestions = [
     "0": "economists: correct plural noun after 'Many'",
     "1": "the main: correct article + adjective before 'reason'",
     "2": "during: correct preposition before 'the past decade'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "reason",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the reason … is that",
+    "reason why",
+    "because (redundant)"
+   ],
+   "ws": [
+    [
+     "the main reason … is that",
+     "reason is → that, not because"
+    ]
+   ]
   }
  },
  {
@@ -67725,7 +71063,39 @@ const masterQuestions = [
     "0": "remove: correct active plural verb; the systems remove the gas",
     "1": "is compressed: correct passive; the gas is compressed",
     "3": "remain: correct base verb after 'can'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "gas",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "is compressed",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "injected",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "is + V3 and V3",
+    "subject receives the action",
+    "by + agent"
+   ],
+   "ws": [
+    [
+     "the gas is compressed and injected",
+     "parallel passive → injected"
+    ]
+   ]
   }
  },
  {
@@ -67848,7 +71218,34 @@ const masterQuestions = [
     "0": "whose: correct possessive relative; the concentration of carbon dioxide",
     "2": "now exceeds: correct present verb for a fact true now",
     "3": "largely: correct adverb meaning 'mostly'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "concentration",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "stood",
+     "verb",
+     "verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "250 years ago",
+    "ago",
+    "in + past year",
+    "last century"
+   ],
+   "ws": [
+    [
+     "roughly 250 years ago",
+     "past simple → stood"
+    ]
+   ]
   }
  },
  {
@@ -67971,7 +71368,33 @@ const masterQuestions = [
     "0": "who: correct pronoun for 'the Kenyan activist', a person",
     "1": "inspired: correct past main verb for 'Wangari Maathai'",
     "3": "millions: correct 'millions of' with no exact number before it"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "women",
+     "noun",
+     "antecedent",
+     "plural"
+    ],
+    [
+     "who",
+     "pronoun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "person + who",
+    "thing + which",
+    "whose + noun"
+   ],
+   "ws": [
+    [
+     "rural women who went",
+     "people → who"
+    ]
+   ]
   }
  },
  {
@@ -68082,7 +71505,34 @@ const masterQuestions = [
     "1": "typically: correct adverb describing 'include'",
     "2": "performance: correct noun in the series of items",
     "3": "the use: correct noun phrase, parallel with 'the performance'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "criteria",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "include",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "criteria / criterion",
+    "phenomena / phenomenon",
+    "data",
+    "plural verb include"
+   ],
+   "ws": [
+    [
+     "The criteria used … typically include",
+     "already plural → criteria"
+    ]
+   ]
   }
  },
  {
@@ -68209,7 +71659,40 @@ const masterQuestions = [
     "0": "their: correct possessive before 'survival'",
     "2": "increasingly: correct adverb describing 'threatened'",
     "3": "warming: correct -ing adjective; the seas are warming"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "communities",
+     "noun",
+     "antecedent",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "possessive determiner",
+     "plural"
+    ],
+    [
+     "fisheries",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "pronoun + noun",
+    "their / theirs",
+    "her / hers",
+    "its"
+   ],
+   "ws": [
+    [
+     "on their fisheries",
+     "before a noun → their"
+    ]
+   ]
   }
  },
  {
@@ -68336,7 +71819,33 @@ const masterQuestions = [
     "0": "insisted: correct past main verb",
     "1": "shared: correct past participle in 'be shared'; the cost is shared",
     "3": "for: correct preposition before 'decades'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "between",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "them",
+     "pronoun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "between … and + object",
+    "preposition + me / him / them",
+    "with / for + object"
+   ],
+   "ws": [
+    [
+     "between the mining company and them",
+     "object of preposition → them"
+    ]
+   ]
   }
  },
  {
@@ -68467,7 +71976,40 @@ const masterQuestions = [
     "0": "consumes: correct singular verb for 'Lithium mining'",
     "2": "strongly: correct adverb describing 'opposed'",
     "3": "near: correct preposition before the noun phrase 'their farms'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "although",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "metal",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "although + clause",
+    "despite + noun",
+    "because / because of",
+    "even though"
+   ],
+   "ws": [
+    [
+     "although the metal is essential",
+     "subject + verb follows → although"
+    ]
+   ]
   }
  },
  {
@@ -68582,7 +72124,34 @@ const masterQuestions = [
     "1": "enough: correct quantifier before 'electricity'",
     "2": "several thousand: correct; 'thousand' stays singular after a number word",
     "3": "according to: correct phrase naming the source"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Each",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is capable",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "each of the",
+    "every",
+    "one of the",
+    "there is / there are"
+   ],
+   "ws": [
+    [
+     "Each of the turbines … is capable",
+     "each → singular verb is"
+    ]
+   ]
   }
  },
  {
@@ -68705,7 +72274,34 @@ const masterQuestions = [
     "0": "have to: correct phrase after 'would'",
     "1": "either: correct first part of the pair",
     "3": "pay: correct base verb, parallel with 'install'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "either",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "or",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "either … or",
+    "neither … nor",
+    "both … and",
+    "not only … but also"
+   ],
+   "ws": [
+    [
+     "either install … or pay",
+     "either → or"
+    ]
+   ]
   }
  },
  {
@@ -68832,7 +72428,40 @@ const masterQuestions = [
     "0": "scientists: correct plural noun after 'panel of'",
     "1": "owner: correct singular noun after 'each'",
     "2": "carefully: correct adverb describing 'limit'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "recommended",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "owner",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "limit",
+     "verb",
+     "verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "recommended that",
+    "insist that",
+    "essential that",
+    "demand that"
+   ],
+   "ws": [
+    [
+     "recommended that each orchard owner carefully limit",
+     "subjunctive → base verb limit"
+    ]
+   ]
   }
  },
  {
@@ -68917,7 +72546,37 @@ const masterQuestions = [
     "0": "must understand the underlying principle = present meaning; it clashes with 'long before Pythagoras was born'",
     "1": "must had understood the underlying principle = a modal is never followed by 'had'; it needs 'have'",
     "2": "must be understood the underlying principle = passive, but the scribes did the understanding and 'the principle' is an object"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "scribes",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must have understood",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "long before",
+    "evidence about the past",
+    "must have + V3"
+   ],
+   "ws": [
+    [
+     "long before Pythagoras was born",
+     "past conclusion → must have understood"
+    ],
+    [
+     "its scribes must have understood",
+     "modal perfect → have + V3"
+    ]
+   ]
   }
  },
  {
@@ -68986,7 +72645,43 @@ const masterQuestions = [
     "0": "did Pierre de Fermat truly have a valid proof = direct-question order and no connecting word",
     "1": "whether truly did Pierre de Fermat have a valid proof = inverted order after 'whether'; noun clauses use statement order",
     "2": "Pierre de Fermat truly had whether a valid proof = 'whether' is in the wrong place; it must start the clause"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "debate",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "Pierre de Fermat",
+     "noun",
+     "subject of clause",
+     "singular"
+    ],
+    [
+     "had",
+     "verb",
+     "verb of clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "debate whether",
+    "wonder / ask + if",
+    "whether + subject + verb"
+   ],
+   "ws": [
+    [
+     "still debate whether",
+     "noun clause → statement order"
+    ],
+    [
+     "whether Pierre de Fermat truly had",
+     "whether + subject + verb"
+    ]
+   ]
   }
  },
  {
@@ -69063,7 +72758,33 @@ const masterQuestions = [
     "0": "the most = superlative 'the greatest number', which does not fit a general comparison",
     "1": "most of = needs a determiner after it (most of the problems)",
     "3": "almost = an adverb; it cannot modify a noun directly"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "most",
+     "adjective",
+     "quantifier",
+     "–"
+    ],
+    [
+     "problems",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "most + plural noun",
+    "most of the + noun",
+    "no determiner"
+   ],
+   "ws": [
+    [
+     "most problems in mathematics",
+     "general plural noun → most"
+    ]
+   ]
   }
  },
  {
@@ -69152,7 +72873,39 @@ const masterQuestions = [
     "1": "Even a fast computer would take centuries it = a stray 'it' at the end makes the clause ungrammatical",
     "2": "Taking even a fast computer centuries = no main verb for the sentence",
     "3": "Centuries would it take even a fast computer = inversion with nothing to trigger it"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "would take",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "to find",
+     "infinitive",
+     "real subject",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it takes + time",
+    "to-infinitive after time",
+    "no subject yet"
+   ],
+   "ws": [
+    [
+     "It would take … centuries to find",
+     "it + take + person + time + to"
+    ]
+   ]
   }
  },
  {
@@ -69229,7 +72982,43 @@ const masterQuestions = [
     "1": "mathematicians were able = normal order; not allowed after an opening 'Not until'",
     "2": "mathematicians able were = scrambled order; the verb cannot come last",
     "3": "able were mathematicians = the adjective cannot move to the front of the clause"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Not until",
+     "adverb",
+     "limiting phrase",
+     "–"
+    ],
+    [
+     "were",
+     "verb",
+     "auxiliary",
+     "plural"
+    ],
+    [
+     "mathematicians",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "not until",
+    "never / rarely",
+    "only then"
+   ],
+   "ws": [
+    [
+     "Not until the development",
+     "negative opener → auxiliary + subject"
+    ],
+    [
+     "were mathematicians able",
+     "inverted order → were + subject"
+    ]
+   ]
   }
  },
  {
@@ -69314,7 +73103,33 @@ const masterQuestions = [
     "0": "having performed = a perfect gerund; 'want' does not take a gerund",
     "1": "perform = the bare verb is missing 'to'",
     "3": "for performing = 'want' takes no preposition before its object verb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "wanted",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "to perform",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wanted + to",
+    "want / hope / decide",
+    "plan / agree + to"
+   ],
+   "ws": [
+    [
+     "wanted to perform",
+     "want + to-infinitive → to perform"
+    ]
+   ]
   }
  },
  {
@@ -69395,7 +73210,33 @@ const masterQuestions = [
     "1": "closer = drops the required 'the'",
     "2": "the closest = superlative; the pattern needs a comparative",
     "3": "so closer = 'so' is not used in this pattern and cannot modify a comparative"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The larger",
+     "adjective",
+     "comparative",
+     "–"
+    ],
+    [
+     "the closer",
+     "adjective",
+     "comparative",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the larger …, the …",
+    "the more …, the more …",
+    "the + -er, the + -er"
+   ],
+   "ws": [
+    [
+     "The larger the sample … the closer",
+     "double comparative → the closer"
+    ]
+   ]
   }
  },
  {
@@ -69480,7 +73321,33 @@ const masterQuestions = [
     "0": "as quickly than = mixes 'as' with 'than'",
     "1": "so quickly that = a result pattern; it gives the wrong meaning here",
     "2": "more quickly as = a comparative must be followed by 'than', not 'as'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "quickly",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "as",
+     "conjunction",
+     "comparison word",
+     "–"
+    ]
+   ],
+   "signals": [
+    "almost as … as",
+    "as + adjective/adverb + as",
+    "not as … as"
+   ],
+   "ws": [
+    [
+     "almost as quickly as",
+     "equal comparison → as … as"
+    ]
+   ]
   }
  },
  {
@@ -69557,7 +73424,43 @@ const masterQuestions = [
     "0": "was a British mathematician and logician = a second main verb next to 'proposed'",
     "2": "who a British mathematician and logician = 'who' needs a verb (who was)",
     "3": "he was a British mathematician and logician = a whole new clause with no connector"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "Alan Turing",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "mathematician and logician",
+     "noun",
+     "appositive",
+     "singular"
+    ],
+    [
+     "proposed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "noun + comma + ___ + comma",
+    "main verb already present",
+    "a / an + noun"
+   ],
+   "ws": [
+    [
+     "Alan Turing, a British mathematician",
+     "appositive noun phrase, no verb"
+    ],
+    [
+     "proposed",
+     "main verb exists → no second verb"
+    ]
+   ]
   }
  },
  {
@@ -69638,7 +73541,39 @@ const masterQuestions = [
     "0": "verifies = ordinary present form; the subjunctive drops the -s",
     "1": "verified = past form; not used after 'It is essential that'",
     "2": "will verify = future with 'will'; the subjunctive uses the bare base verb"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "essential",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "statistician",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "verify",
+     "verb",
+     "verb of clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it is essential that",
+    "demand / insist / recommend",
+    "important / necessary that"
+   ],
+   "ws": [
+    [
+     "essential that a statistician verify",
+     "subjunctive → base verb verify"
+    ]
+   ]
   }
  },
  {
@@ -69715,7 +73650,39 @@ const masterQuestions = [
     "0": "a such irregular shape = the article cannot come before 'such'",
     "1": "such irregular a shape = 'so' word order used with 'such'",
     "3": "an irregular such shape = 'such' cannot come after the adjective"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "such",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "an",
+     "article",
+     "determiner",
+     "singular"
+    ],
+    [
+     "shape",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "such + a/an + adjective + noun",
+    "so + adjective + a/an",
+    "such … as"
+   ],
+   "ws": [
+    [
+     "such an irregular shape as",
+     "such + an + adjective + noun"
+    ]
+   ]
   }
  },
  {
@@ -69788,7 +73755,43 @@ const masterQuestions = [
     "0": "it implemented correctly = active verb with no object; the algorithm does not implement anything",
     "1": "implementing correctly = active meaning; the algorithm receives the action",
     "3": "correctly implementing it = active; it says the algorithm implements itself"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "implemented",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "algorithm",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "can be reused",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "once + V3",
+    "when / after + participle",
+    "subject receives action"
+   ],
+   "ws": [
+    [
+     "Once implemented",
+     "passive reduced clause → V3"
+    ],
+    [
+     "algorithm can be reused",
+     "passive meaning → implemented"
+    ]
+   ]
   }
  },
  {
@@ -69865,7 +73868,39 @@ const masterQuestions = [
     "0": "to organize it into tables = infinitive; not parallel with the -ing items",
     "2": "they organize it into tables = a full clause; the list needs -ing phrases",
     "3": "organization of it into tables = a noun phrase; not parallel with the -ing items"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "collecting",
+     "gerund",
+     "series item",
+     "–"
+    ],
+    [
+     "cleaning",
+     "gerund",
+     "series item",
+     "–"
+    ],
+    [
+     "organizing",
+     "gerund",
+     "series item",
+     "–"
+    ]
+   ],
+   "signals": [
+    "collecting, cleaning, and",
+    "x, y, and z",
+    "same form in a series"
+   ],
+   "ws": [
+    [
+     "collecting … cleaning … and organizing",
+     "parallel -ing → organizing"
+    ]
+   ]
   }
  },
  {
@@ -69942,7 +73977,33 @@ const masterQuestions = [
     "0": "and also = wrong partner for 'not only'",
     "2": "but it also = adds a subject 'it' with no verb after it",
     "3": "as well as also = not a partner of 'not only', and 'also' is redundant"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "not only",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "but also",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not only … but also",
+    "both … and",
+    "either … or"
+   ],
+   "ws": [
+    [
+     "not only in pure number theory but also",
+     "not only → but also"
+    ]
+   ]
   }
  },
  {
@@ -70023,7 +74084,39 @@ const masterQuestions = [
     "1": "the conclusion of the computer scientists was = makes 'the conclusion' the analyzer",
     "2": "it was concluded by the computer scientists = 'it' is the subject; a dangling modifier",
     "3": "the computer scientists' conclusion was = 'conclusion' is the subject; a conclusion cannot analyze"
-   }
+   },
+   "trole": "S",
+   "words": [
+    [
+     "Having analyzed",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "computer scientists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "concluded",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "having + V3, …",
+    "-ing phrase + comma",
+    "doer right after the comma"
+   ],
+   "ws": [
+    [
+     "Having analyzed … the computer scientists",
+     "doer after comma → the computer scientists"
+    ]
+   ]
   }
  },
  {
@@ -70146,7 +74239,39 @@ const masterQuestions = [
     "0": "rapid: correct adjective describing the noun 'growth'",
     "2": "complex: correct adjective describing 'systems'",
     "3": "far too: correct intensifier + too before an adjective and infinitive (too difficult to model)"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "growth",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "decades",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "has made",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + noun",
+    "over the past + plural",
+    "along with / as well as"
+   ],
+   "ws": [
+    [
+     "The rapid growth … has made",
+     "singular subject → has made"
+    ]
+   ]
   }
  },
  {
@@ -70265,7 +74390,33 @@ const masterQuestions = [
     "0": "is defined as: correct singular passive with 'A prime number'",
     "2": "such: correct before the plural noun 'numbers' (such numbers)",
     "3": "essential to: correct adjective + preposition pair"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "a whole number",
+     "noun",
+     "antecedent",
+     "singular"
+    ],
+    [
+     "itself",
+     "pronoun",
+     "complement",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "a + singular noun",
+    "itself / themselves",
+    "one and itself"
+   ],
+   "ws": [
+    [
+     "a whole number … one and itself",
+     "singular antecedent → itself"
+    ]
+   ]
   }
  },
  {
@@ -70396,7 +74547,33 @@ const masterQuestions = [
     "0": "large: correct adjective before the noun 'data sets'",
     "1": "for weeks: correct preposition for a length of time",
     "2": "often: correct frequency adverb placed before the participle"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "was often performed",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "inaccurately",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "verb + -ly",
+    "performed / done + adverb",
+    "adjective vs adverb"
+   ],
+   "ws": [
+    [
+     "performed inaccurately",
+     "describes a verb → adverb inaccurately"
+    ]
+   ]
   }
  },
  {
@@ -70515,7 +74692,33 @@ const masterQuestions = [
     "1": "bitter: correct adjective describing 'dispute'",
     "2": "who: correct subject of the clause 'who deserved credit'",
     "3": "for: correct preposition in 'credit for'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "both",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "and",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "both … and",
+    "either … or",
+    "neither … nor"
+   ],
+   "ws": [
+    [
+     "both by Isaac Newton … and by Gottfried Leibniz",
+     "and partner → both"
+    ]
+   ]
   }
  },
  {
@@ -70638,7 +74841,33 @@ const masterQuestions = [
     "1": "encoded: correct past participle in the passive 'can be encoded'",
     "2": "and: correctly joins 'encoded' and 'transmitted'",
     "3": "reliably: correct adverb describing 'transmitted'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "paper",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "showed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "subject + pronoun + verb",
+    "no repeated subject",
+    "noun + it + verb"
+   ],
+   "ws": [
+    [
+     "paper on information theory showed",
+     "subject given → no it → showed"
+    ]
+   ]
   }
  },
  {
@@ -70765,7 +74994,33 @@ const masterQuestions = [
     "0": "randomly: correct adverb describing how subjects are assigned",
     "1": "observed: correct past participle (= that are observed)",
     "3": "other: correct adjective before the plural 'factors'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "differences",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "can be attributed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "modal + be + V3",
+    "can / may / must",
+    "receives the action"
+   ],
+   "ws": [
+    [
+     "any differences … can be attributed",
+     "modal passive → can be attributed"
+    ]
+   ]
   }
  },
  {
@@ -70888,7 +75143,33 @@ const masterQuestions = [
     "0": "whose: correct possessive relative (Cantor's ideas)",
     "2": "strictly: correct adverb describing the adjective 'larger'",
     "3": "than others: correctly completes the comparative 'larger'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Georg Cantor",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had written",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "had + V3",
+    "by the 1890s",
+    "have / has + V3"
+   ],
+   "ws": [
+    [
+     "By the 1890s … had written",
+     "past perfect → had + written"
+    ]
+   ]
   }
  },
  {
@@ -71027,7 +75308,39 @@ const masterQuestions = [
     "0": "puzzling: correct -ing; the problem causes the puzzlement",
     "1": "which: correct relative pronoun for the thing 'strategy' in a comma clause",
     "2": "their: correct plural possessive for 'students'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "mathematicians",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "confused",
+     "participle",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "been + -ed + by",
+    "person feels → -ed",
+    "thing causes → -ing"
+   ],
+   "ws": [
+    [
+     "mathematicians have been confused by it",
+     "person feels it → confused"
+    ]
+   ]
   }
  },
  {
@@ -71150,7 +75463,33 @@ const masterQuestions = [
     "1": "that: correct relative pronoun for 'tests'",
     "2": "as expected: correct fixed phrase",
     "3": "a variety of: correct quantifier before the plural 'conditions'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "want",
+     "verb",
+     "verb of clause",
+     "plural"
+    ],
+    [
+     "to avoid",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "want + to",
+    "hope / decide + to",
+    "avoid / enjoy + -ing"
+   ],
+   "ws": [
+    [
+     "who want to avoid",
+     "want + to-infinitive → to avoid"
+    ]
+   ]
   }
  },
  {
@@ -71269,7 +75608,39 @@ const masterQuestions = [
     "0": "avoid: correct base form after 'should'",
     "2": "that: correct relative pronoun for 'the patterns'",
     "3": "to communicate: correct infinitive after 'wishes'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "should present",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "avoid",
+     "verb",
+     "series item",
+     "–"
+    ],
+    [
+     "highlight",
+     "verb",
+     "series item",
+     "–"
+    ]
+   ],
+   "signals": [
+    "should + base, base, and base",
+    "x, y, and z",
+    "same form in a series"
+   ],
+   "ws": [
+    [
+     "should present … avoid … and highlight",
+     "parallel base verbs → highlight"
+    ]
+   ]
   }
  },
  {
@@ -71392,7 +75763,33 @@ const masterQuestions = [
     "0": "taught: correct past participle (= that are commonly taught)",
     "1": "generally: correct adverb before 'considered'",
     "3": "performance: correct noun after the possessive 'its worst-case'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "one of the fastest",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "algorithms",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "one of the + -est",
+    "of all the …",
+    "no most + -est"
+   ],
+   "ws": [
+    [
+     "Of all the sorting algorithms … one of the fastest",
+     "superlative → fastest, no most"
+    ]
+   ]
   }
  },
  {
@@ -71523,7 +75920,33 @@ const masterQuestions = [
     "0": "existed: correct past verb in the 'before' clause",
     "1": "a detailed: correct; 'detailed' starts with a consonant sound",
     "3": "first published: correct ordinal + participle after 'the'"
-   }
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "an",
+     "article",
+     "determiner",
+     "singular"
+    ],
+    [
+     "algorithm",
+     "noun",
+     "object of preposition",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "an + vowel sound",
+    "a + consonant sound",
+    "an hour / a university"
+   ],
+   "ws": [
+    [
+     "an algorithm",
+     "vowel sound → an"
+    ]
+   ]
   }
  },
  {
@@ -71650,7 +76073,33 @@ const masterQuestions = [
     "0": "any: correct before the singular possessive 'survey's'",
     "2": "very large: correct adverb + adjective before 'sample'",
     "3": "misleading: correct -ing adjective; the results mislead people"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "depends",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "on",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "depend on",
+    "rely on",
+    "consist of / result in"
+   ],
+   "ws": [
+    [
+     "depends heavily on",
+     "fixed pair → depends on"
+    ]
+   ]
   }
  },
  {
@@ -71773,7 +76222,33 @@ const masterQuestions = [
     "0": "placed: correct past participle (= transistors that are placed)",
     "2": "had predicted: correct past perfect; the prediction came earlier",
     "3": "every two: correct in 'every two years'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "the number",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "rose",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "no object after verb",
+    "rise / raise",
+    "lie / lay, sit / set"
+   ],
+   "ws": [
+    [
+     "on a single chip rose roughly",
+     "no object → intransitive rose"
+    ]
+   ]
   }
  },
  {
@@ -71908,7 +76383,33 @@ const masterQuestions = [
     "0": "exactly: correct adverb describing 'represented'",
     "1": "may accumulate: correct modal + base verb",
     "2": "sometimes: correct frequency adverb before 'check'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "programmers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "return",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "return back",
+    "repeat again",
+    "advance forward"
+   ],
+   "ws": [
+    [
+     "and then return to earlier steps",
+     "return already means back → return"
+    ]
+   ]
   }
  },
  {
@@ -72027,7 +76528,33 @@ const masterQuestions = [
     "1": "all: correct quantifier before 'true statements'",
     "2": "about: correct preposition (statements about something)",
     "3": "numbers: correct plural noun after 'the natural'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "no",
+     "adjective",
+     "negative",
+     "–"
+    ],
+    [
+     "can ever prove",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no … ever",
+    "not … any",
+    "hardly / scarcely + ever"
+   ],
+   "ws": [
+    [
+     "no consistent formal system … can ever prove",
+     "one negative only → ever"
+    ]
+   ]
   }
  },
  {
@@ -72158,7 +76685,33 @@ const masterQuestions = [
     "0": "derives: correct present tense for a general fact; agrees with 'The term'",
     "1": "whose: correct possessive relative (the scholar's book)",
     "3": "more than: correct before the number 'eight centuries'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "book",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "introduced",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "ago",
+    "more than … ago",
+    "last century / in 1200"
+   ],
+   "ws": [
+    [
+     "more than eight centuries ago",
+     "finished past → introduced"
+    ]
+   ]
   }
  },
  {
@@ -72293,7 +76846,33 @@ const masterQuestions = [
     "0": "a: correct article before the consonant sound in 'pioneering'",
     "1": "designed: correct past participle (= a language that was designed)",
     "3": "machine code: correct noun object of 'into'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "compilers",
+     "noun",
+     "antecedent",
+     "plural"
+    ],
+    [
+     "which",
+     "pronoun",
+     "subject of clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "thing + comma + which",
+    "who for people only",
+    "which for things"
+   ],
+   "ws": [
+    [
+     "compilers, which translate",
+     "thing antecedent → which"
+    ]
+   ]
   }
  },
  {
@@ -72432,7 +77011,39 @@ const masterQuestions = [
     "0": "according to: correct fixed preposition",
     "1": "strict: correct adjective before 'requirements'",
     "2": "is: correct singular verb for 'the most important' (one thing: security)"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "speed and simplicity",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "criteria",
+     "noun",
+     "complement",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "criteria / phenomena / data",
+    "already plural",
+    "no extra -s"
+   ],
+   "ws": [
+    [
+     "key criteria",
+     "plural already → criteria"
+    ]
+   ]
   }
  },
  {
@@ -72551,7 +77162,33 @@ const masterQuestions = [
     "1": "transformed: correct past main verb for the 1970s event",
     "2": "financial: correct adjective before 'planning'",
     "3": "effects: correct plural noun after 'the'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "invention",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "transformed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the + ___ + of",
+    "article before noun",
+    "-tion / -ment / -ness"
+   ],
+   "ws": [
+    [
+     "The invention of the electronic spreadsheet",
+     "the + ___ + of → noun invention"
+    ]
+   ]
   }
  },
  {
@@ -72670,7 +77307,33 @@ const masterQuestions = [
     "0": "popularized: correct past participle (= which was popularized)",
     "2": "why: correct in the fixed phrase 'which is why'",
     "3": "digital: correct adjective before 'audio and imaging'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "faster",
+     "adverb",
+     "comparative",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "comparison word",
+     "–"
+    ]
+   ],
+   "signals": [
+    "-er + than",
+    "more … than",
+    "as … as for equal"
+   ],
+   "ws": [
+    [
+     "times faster than the direct method",
+     "comparative → than"
+    ]
+   ]
   }
  },
  {
@@ -72797,7 +77460,33 @@ const masterQuestions = [
     "0": "recovered: correct past participle (= which was recovered)",
     "1": "precisely: correct adverb describing the participle 'cut'",
     "2": "its makers: correct; 'its' refers to the singular 'mechanism'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "makers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must have known",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have + V3",
+    "should / could have + V3",
+    "know-knew-known"
+   ],
+   "ws": [
+    [
+     "its makers must have known",
+     "modal perfect → have + known"
+    ]
+   ]
   }
  },
  {
@@ -72928,7 +77617,33 @@ const masterQuestions = [
     "0": "discards: correct singular verb for 'JPEG compression'",
     "1": "rarely: correct frequency adverb before 'notices'",
     "2": "apply: correct plural present verb for 'web developers'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "apply",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to shrink",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "to + base for purpose",
+    "in order to",
+    "not for + base verb"
+   ],
+   "ws": [
+    [
+     "apply it to shrink",
+     "purpose → to shrink"
+    ]
+   ]
   }
  },
  {
@@ -73043,7 +77758,33 @@ const masterQuestions = [
     "0": "volunteer: correct noun used as an adjective before 'computing project'",
     "1": "discovered: correct simple past for 2018; agrees with 'project'",
     "3": "remained: correct past verb for a completed period"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "24-million-digit",
+     "adjective",
+     "modifier",
+     "singular"
+    ],
+    [
+     "prime number",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "number-noun + noun",
+    "a five-year plan",
+    "hyphenated modifier stays singular"
+   ],
+   "ws": [
+    [
+     "a 24-million-digit prime number",
+     "modifier noun singular → digit"
+    ]
+   ]
   }
  },
  {
@@ -73174,7 +77915,33 @@ const masterQuestions = [
     "1": "such as: correct phrase introducing an example",
     "2": "verified: correct past participle in 'have verified'",
     "3": "managed: correct past participle in 'have never managed to prove'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "are",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "conjectures",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "there + be + noun",
+    "several / many + plural",
+    "there is / there are"
+   ],
+   "ws": [
+    [
+     "There are still several famous conjectures",
+     "plural noun after there → are"
+    ]
+   ]
   }
  },
  {
@@ -73243,7 +78010,40 @@ const masterQuestions = [
     "0": "enough deep to submerge Mount Everest entirely = 'enough' placed before the adjective; it must follow it",
     "1": "deep so enough that Mount Everest is submerged = 'so' and 'enough' cannot be combined this way",
     "2": "such deep that it could submerge Mount Everest = 'such' goes before a noun phrase, not a bare adjective"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "deep",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "enough",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "be + adjective + enough",
+    "enough + to-infinitive",
+    "tall enough / fast enough",
+    "enough + noun"
+   ],
+   "ws": [
+    [
+     "is deep enough to submerge",
+     "adjective + enough + to-infinitive"
+    ]
+   ]
   }
  },
  {
@@ -73324,7 +78124,44 @@ const masterQuestions = [
     "0": "Despite of = not standard English ('despite' or 'in spite of'), and a preposition cannot take a clause",
     "2": "Even = an adverb; alone it cannot introduce a clause (it would need 'even though')",
     "3": "Nevertheless = a sentence adverb; it cannot join two clauses into one sentence"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "the Northwest Passage",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "had been sought",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "clause + comma + clause",
+    "although / even though",
+    "despite + noun",
+    "because vs. because of"
+   ],
+   "ws": [
+    [
+     "the Northwest Passage had been sought",
+     "subject + verb → conjunction although"
+    ],
+    [
+     "for centuries, it was not",
+     "contrast between clauses → although"
+    ]
+   ]
   }
  },
  {
@@ -73409,7 +78246,43 @@ const masterQuestions = [
     "1": "allows hikers and sailors pinpointing = -ing is the wrong form after 'allow' + object",
     "2": "allows to hikers and sailors pinpoint = 'to' is in the wrong place; the object comes right after 'allows'",
     "3": "allows hikers and sailors pinpoint = drops the 'to' that 'allow' requires"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "The Global Positioning System",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "allows",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "hikers and sailors",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "allows + object + to",
+    "enable / allow / require",
+    "permit / encourage + object + to"
+   ],
+   "ws": [
+    [
+     "allows hikers and sailors to pinpoint",
+     "allow + object → to-infinitive"
+    ],
+    [
+     "The Global Positioning System … allows",
+     "no main verb yet → singular verb allows"
+    ]
+   ]
   }
  },
  {
@@ -73494,7 +78367,40 @@ const masterQuestions = [
     "1": "to sail = an infinitive; 'avoid' does not take one",
     "2": "sail = a bare verb cannot be the object of 'avoided'",
     "3": "to sailing = 'to' here is not a preposition, so this form is wrong"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "mariners",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "avoided",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "sailing",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "avoided + -ing",
+    "avoid / enjoy / finish + gerund",
+    "consider / deny + -ing",
+    "prefer / decide + to"
+   ],
+   "ws": [
+    [
+     "avoided sailing",
+     "avoid → gerund sailing"
+    ]
+   ]
   }
  },
  {
@@ -73575,7 +78481,43 @@ const masterQuestions = [
     "0": "What = needs a gap inside the clause, but 'Columbus had reached the outskirts' is complete",
     "1": "Because = makes an adverb clause, leaving 'was' with no subject",
     "3": "It was = adds a main verb and leaves the sentence with two verbs and no link"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Christopher Columbus",
+     "noun",
+     "subject of noun clause",
+     "singular"
+    ],
+    [
+     "had reached",
+     "verb",
+     "verb of noun clause",
+     "singular"
+    ],
+    [
+     "was",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "blank + complete clause + verb",
+    "that-clause as subject",
+    "whether / what + clause as subject"
+   ],
+   "ws": [
+    [
+     "Christopher Columbus had reached",
+     "complete clause → that"
+    ],
+    [
+     "Europeans, was a conviction",
+     "clause is subject of was → That"
+    ]
+   ]
   }
  },
  {
@@ -73660,7 +78602,44 @@ const masterQuestions = [
     "0": "must be poisoned = present time; the event happened in the past",
     "2": "may have poisoned = active; it does not fit 'by their own canned provisions'",
     "3": "might poison = present/future and active; wrong time and voice"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The members",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "may have been poisoned",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "by their own canned provisions",
+     "phrase",
+     "agent",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by + agent → passive",
+    "may have / must have + V3",
+    "past guess about an event",
+    "since + past evidence"
+   ],
+   "ws": [
+    [
+     "by their own canned provisions",
+     "passive → may have been poisoned"
+    ],
+    [
+     "some researchers argue",
+     "past guess → may have + been + V3"
+    ]
+   ]
   }
  },
  {
@@ -73737,7 +78716,44 @@ const masterQuestions = [
     "0": "have tried without success to reach it = present perfect; it cannot connect to a past time point",
     "1": "try without success to reach it = simple present; wrong time",
     "2": "would try without success to reach it = refers to a later time, not an earlier one"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "stood",
+     "verb",
+     "verb of time clause",
+     "plural"
+    ],
+    [
+     "climbers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had tried",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "before + past",
+    "already / by 1953",
+    "earlier action → had + V3"
+   ],
+   "ws": [
+    [
+     "By the time … stood",
+     "earlier past action → past perfect"
+    ],
+    [
+     "several earlier expeditions",
+     "earlier attempts → had tried"
+    ]
+   ]
   }
  },
  {
@@ -73806,7 +78822,40 @@ const masterQuestions = [
     "0": "the deeper = comparative; used for two items, not all rivers",
     "2": "deepest than any = mixes the superlative with 'than'; also missing 'the'",
     "3": "most deepest = double superlative; use either 'most' or '-est', not both"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "the Congo",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "deepest",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "of all the + plural noun",
+    "on earth / in the world",
+    "the + -est",
+    "one out of a group"
+   ],
+   "ws": [
+    [
+     "Of all the rivers on Earth",
+     "whole group → superlative the deepest"
+    ]
+   ]
   }
  },
  {
@@ -73883,7 +78932,39 @@ const masterQuestions = [
     "0": "Nearly as large than = mixes 'as' with 'than'",
     "1": "Nearly so large like = 'so' and 'like' do not form an equality comparison",
     "3": "Nearly as larger as = the comparative 'larger' cannot go inside 'as ... as'"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "large",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "Lake Superior",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "as + adjective + as",
+    "nearly / almost / twice + as … as",
+    "the same + noun + as"
+   ],
+   "ws": [
+    [
+     "Nearly as large as the entire country",
+     "equality → as + adjective + as"
+    ]
+   ]
   }
  },
  {
@@ -73972,7 +79053,43 @@ const masterQuestions = [
     "0": "such obscured = 'such' goes before a noun phrase, not a participle",
     "2": "very heavily obscured = 'very' cannot pair with 'that' to show a result",
     "3": "so heavy obscured = needs the adverb 'heavily', not the adjective 'heavy'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "was",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "obscured",
+     "participle",
+     "complement",
+     "–"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "so + adjective/adverb + that",
+    "such + noun + that",
+    "result clause with that"
+   ],
+   "ws": [
+    [
+     "obscured by ice and fog that",
+     "result that → so + adverb"
+    ],
+    [
+     "was so heavily obscured",
+     "adverb modifies participle → heavily"
+    ]
+   ]
   }
  },
  {
@@ -74053,7 +79170,44 @@ const masterQuestions = [
     "0": "it lies = adds an extra subject; 'an island' is already the subject",
     "1": "lying = not a finite verb, so the sentence has no main verb",
     "3": "where lies = makes the main clause dependent, leaving no main clause"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "At the mouth of the Amazon River",
+     "phrase",
+     "place expression",
+     "–"
+    ],
+    [
+     "lies",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "an island",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "place phrase at the start",
+    "verb + subject after place phrase",
+    "here / there / on the hill + verb",
+    "so / neither + auxiliary"
+   ],
+   "ws": [
+    [
+     "At the mouth of the Amazon River",
+     "place phrase first → verb before subject"
+    ],
+    [
+     "lies an island",
+     "singular subject after → verb lies"
+    ]
+   ]
   }
  },
  {
@@ -74134,7 +79288,40 @@ const masterQuestions = [
     "1": "how had the continents moved = question word order; not used inside a sentence",
     "2": "how did the continents move = question word order with 'did'; not used inside a sentence",
     "3": "the continents how had moved = scrambled order; the question word must come first"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "explain",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the continents",
+     "noun",
+     "subject of noun clause",
+     "plural"
+    ],
+    [
+     "had moved",
+     "verb",
+     "verb of noun clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "explain / know / wonder + wh-word",
+    "how + subject + verb",
+    "no question word order",
+    "whether / why / where + clause"
+   ],
+   "ws": [
+    [
+     "explain how the continents had moved",
+     "embedded question → statement order"
+    ]
+   ]
   }
  },
  {
@@ -74203,7 +79390,43 @@ const masterQuestions = [
     "0": "In 1488 it was when = wrong order; the cleft must begin with 'It was'",
     "1": "It was in 1488 when that = two connectors ('when' and 'that'); only one is allowed",
     "2": "Was it in 1488 that = question order, but the sentence is a statement"
-   }
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It was",
+     "phrase",
+     "cleft opener",
+     "singular"
+    ],
+    [
+     "in 1488",
+     "phrase",
+     "focus",
+     "–"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it was + focus + that",
+    "it is … that",
+    "focus on a time or place"
+   ],
+   "ws": [
+    [
+     "It was in 1488 that",
+     "cleft → It was + focus + that"
+    ],
+    [
+     "the Portuguese navigator Bartolomeu Dias rounded",
+     "full clause follows → cleft with that"
+    ]
+   ]
   }
  },
  {
@@ -74276,7 +79499,44 @@ const masterQuestions = [
     "1": "it measured = active; the summit did not measure anything",
     "2": "measuring = active; it would mean the summit measured something",
     "3": "had measured = active with no subject; also wrong voice"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Once",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "measured",
+     "participle",
+     "verb of reduced clause",
+     "–"
+    ],
+    [
+     "the summit",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "once / when / after + V3",
+    "by + agent → passive participle",
+    "once / after + -ing",
+    "same subject in both clauses"
+   ],
+   "ws": [
+    [
+     "Once measured accurately by the Great",
+     "by + agent → passive participle measured"
+    ],
+    [
+     "the summit … was recognized",
+     "summit is measured → V3, not -ing"
+    ]
+   ]
   }
  },
  {
@@ -74361,7 +79621,40 @@ const masterQuestions = [
     "0": "but also they recorded = adds a new subject; the two parts are no longer parallel",
     "1": "and also recording = 'not only' needs 'but also', and -ing is not parallel",
     "2": "but also recording = -ing breaks the parallel with 'produced'"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "The voyages",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "produced",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "recorded",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "not only … but also",
+    "both … and",
+    "either … or / neither … nor",
+    "parallel verb forms"
+   ],
+   "ws": [
+    [
+     "not only produced … but also recorded",
+     "not only → but also + past verb"
+    ]
+   ]
   }
  },
  {
@@ -74480,7 +79773,39 @@ const masterQuestions = [
     "0": "detailed: correct adjective describing 'charts'",
     "1": "were: correct plural verb for 'charts'",
     "3": "state: correct noun used as an adjective in 'state secret'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "knowledge",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "of coastal routes",
+     "phrase",
+     "modifier",
+     "–"
+    ],
+    [
+     "was considered",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + plural noun before the verb",
+    "along with / as well as",
+    "head noun decides the verb"
+   ],
+   "ws": [
+    [
+     "the knowledge of coastal routes was",
+     "head noun knowledge → singular was considered"
+    ]
+   ]
   }
  },
  {
@@ -74595,7 +79920,40 @@ const masterQuestions = [
     "0": "who: correct relative pronoun for people",
     "2": "to locate: correct infinitive of purpose",
     "3": "beyond: correct preposition in 'far beyond the horizon'"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "navigators",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "relied on",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "possessive",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "plural noun → their",
+    "check the antecedent",
+    "his/her vs. their",
+    "its vs. their"
+   ],
+   "ws": [
+    [
+     "Polynesian navigators … relied on their",
+     "plural antecedent → their"
+    ]
+   ]
   }
  },
  {
@@ -74718,7 +80076,39 @@ const masterQuestions = [
     "0": "scholar: correct noun in the subject phrase 'The Moroccan scholar Ibn Battuta'",
     "1": "much of: correct quantifier for an area ('much of North Africa')",
     "2": "describes: correct singular verb for 'his memoir'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "remarkably",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "vivid",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "detail",
+     "noun",
+     "object of preposition",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "adverb + adjective + noun",
+    "-ly before an adjective",
+    "very / extremely / remarkably"
+   ],
+   "ws": [
+    [
+     "remarkably vivid detail",
+     "adjective vivid → adverb remarkably"
+    ]
+   ]
   }
  },
  {
@@ -74841,7 +80231,39 @@ const masterQuestions = [
     "0": "which: correct relative pronoun for a thing (the lake)",
     "1": "also: correct adverb placed after 'is'",
     "3": "more than: correct comparison before a number"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "one of the oldest",
+     "phrase",
+     "quantifier",
+     "–"
+    ],
+    [
+     "lakes",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "one of the + superlative",
+    "one of + plural noun",
+    "each of / many of"
+   ],
+   "ws": [
+    [
+     "one of the oldest lakes",
+     "one of the → plural noun lakes"
+    ]
+   ]
   }
  },
  {
@@ -74964,7 +80386,40 @@ const masterQuestions = [
     "0": "received: correct past verb, matching 'filled'",
     "2": "filled: correct past main verb for 'they'",
     "3": "and: correct conjunction joining 'mountains and animals'"
-   }
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "a small number of",
+     "phrase",
+     "quantifier",
+     "–"
+    ],
+    [
+     "reports",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "received",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "countable plural noun",
+    "number of / amount of",
+    "fewer / less",
+    "many / much"
+   ],
+   "ws": [
+    [
+     "a small number of reports",
+     "countable noun → number of"
+    ]
+   ]
   }
  },
  {
@@ -75083,7 +80538,39 @@ const masterQuestions = [
     "1": "that: correct relative pronoun for 'a method'",
     "2": "elapsed: correct participle adjective in 'elapsed time' (time that has passed)",
     "3": "its: correct singular possessive referring to 'the vessel'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Sailors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had to",
+     "verb",
+     "semi-modal",
+     "–"
+    ],
+    [
+     "rely",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had to + base verb",
+    "modal + base verb",
+    "must / can / should + base"
+   ],
+   "ws": [
+    [
+     "had to rely",
+     "had to → base verb rely"
+    ]
+   ]
   }
  },
  {
@@ -75206,7 +80693,40 @@ const masterQuestions = [
     "0": "mapped: correct past participle after 'had'",
     "1": "the world's: correct possessive form",
     "3": "in detail: correct fixed phrase"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the interiors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "had not yet been",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "drawn",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "been + V3",
+    "have / had + V3",
+    "draw – drew – drawn",
+    "passive be + past participle"
+   ],
+   "ws": [
+    [
+     "had not yet been drawn",
+     "been → past participle drawn"
+    ]
+   ]
   }
  },
  {
@@ -75337,7 +80857,40 @@ const masterQuestions = [
     "0": "stranded: correct past participle; the crew were left stuck",
     "1": "was crushed: correct passive; the ship was crushed by the ice",
     "2": "all of them: correct quantifier + object pronoun, subject of 'were rescued'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "an outcome",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "find",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "astonishing",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "thing causes the feeling → -ing",
+    "person feels it → -ed",
+    "find + object + adjective",
+    "interesting / interested"
+   ],
+   "ws": [
+    [
+     "an outcome many historians still find astonishing",
+     "outcome causes surprise → astonishing"
+    ]
+   ]
   }
  },
  {
@@ -75444,7 +80997,39 @@ const masterQuestions = [
     "1": "coastal: correct adjective describing 'Peru'",
     "2": "helping to make: correct; 'help' can be followed by a to-infinitive",
     "3": "driest: correct superlative after 'one of the'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "a strong",
+     "phrase",
+     "modifier",
+     "–"
+    ],
+    [
+     "effect",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "has",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "a / an + adjective + noun",
+    "have an effect on",
+    "affect = verb, effect = noun"
+   ],
+   "ws": [
+    [
+     "has a strong effect on",
+     "article + adjective → noun effect"
+    ]
+   ]
   }
  },
  {
@@ -75567,7 +81152,40 @@ const masterQuestions = [
     "0": "had not opened: correct past perfect in a past unreal if-clause",
     "1": "traveling: correct -ing participle describing 'ships'",
     "3": "around: correct preposition for sailing round the Cape"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "had not opened",
+     "verb",
+     "verb of if-clause",
+     "singular"
+    ],
+    [
+     "would have continued",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "would have + V3",
+    "past unreal condition",
+    "could / might have + V3"
+   ],
+   "ws": [
+    [
+     "If the Suez Canal had not opened",
+     "past unreal → would have continued"
+    ]
+   ]
   }
  },
  {
@@ -75686,7 +81304,40 @@ const masterQuestions = [
     "0": "which: correct relative pronoun for the railway, a thing",
     "2": "vast: correct adjective before 'forests and steppes'",
     "3": "reaching: correct gerund after the preposition 'before'"
-   }
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "seven-day",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "journey",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "make",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "number-noun before a noun",
+    "a five-year plan",
+    "no -s in a compound modifier",
+    "hyphenated number + noun"
+   ],
+   "ws": [
+    [
+     "a seven-day journey",
+     "compound before noun → singular seven-day"
+    ]
+   ]
   }
  },
  {
@@ -75813,7 +81464,40 @@ const masterQuestions = [
     "1": "the largest: correct superlative with 'the'",
     "2": "if: correct conjunction introducing the condition",
     "3": "included: correct past participle in the passive 'are included'"
-   }
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "The",
+     "article",
+     "determiner",
+     "–"
+    ],
+    [
+     "Sahara",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "unique named place → the",
+    "the + desert / ocean / river name",
+    "the + superlative",
+    "a / an for one of many"
+   ],
+   "ws": [
+    [
+     "The Sahara, which covers",
+     "only one Sahara → the"
+    ]
+   ]
   }
  },
  {
@@ -75932,7 +81616,39 @@ const masterQuestions = [
     "0": "reached: correct past verb in the 'which' clause",
     "1": "reportedly: correct adverb meaning 'according to reports'",
     "3": "which: correct; 'some of which' refers to the vessels"
-   }
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "were",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "composed",
+     "participle",
+     "complement",
+     "–"
+    ],
+    [
+     "of",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "composed of",
+    "consist of / made up of",
+    "fixed verb + preposition"
+   ],
+   "ws": [
+    [
+     "were reportedly composed of scores",
+     "fixed expression → composed of"
+    ]
+   ]
   }
  },
  {
@@ -76051,7 +81767,40 @@ const masterQuestions = [
     "1": "periodically: correct adverb between 'must' and 'revise'",
     "2": "the outlines: correct object of 'revise'",
     "3": "such as: correct phrase introducing an example"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "global sea levels",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have risen",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "steadily",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no object after the verb",
+    "rise – rose – risen",
+    "raise + object",
+    "lie / lay, sit / set"
+   ],
+   "ws": [
+    [
+     "sea levels have risen steadily",
+     "no object → intransitive risen"
+    ]
+   ]
   }
  },
  {
@@ -76166,7 +81915,39 @@ const masterQuestions = [
     "0": "after: correct preposition before 'Magellan's death'",
     "1": "was: correct singular verb for 'the Victoria'",
     "2": "that: correct relative pronoun for 'the only ship'"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "the Victoria",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "returned",
+     "verb",
+     "verb of relative clause",
+     "singular"
+    ],
+    [
+     "to Spain",
+     "phrase",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "return back",
+    "repeat back / advance forward",
+    "same idea said twice"
+   ],
+   "ws": [
+    [
+     "eventually returned to Spain",
+     "return already means back → returned"
+    ]
+   ]
   }
  },
  {
@@ -76293,7 +82074,40 @@ const masterQuestions = [
     "1": "since: correct conjunction meaning 'because'",
     "2": "more concerned: correct comparative paired with 'than'",
     "3": "than with: correct; parallel with 'with religious symbolism'"
-   }
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "hardly",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "ever",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "reflected",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "hardly ever",
+    "hardly / scarcely / barely + ever",
+    "no second negative",
+    "not … any"
+   ],
+   "ws": [
+    [
+     "hardly ever reflected",
+     "hardly is negative → ever, not never"
+    ]
+   ]
   }
  },
  {
@@ -76412,7 +82226,44 @@ const masterQuestions = [
     "0": "Working: correct -ing phrase describing Eratosthenes",
     "1": "compared: correct simple past for a finished action",
     "3": "more than: correct comparison before a number"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Eratosthenes",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "compared",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "estimated",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "ago",
+    "years ago / in 1500",
+    "last century",
+    "finished past → simple past"
+   ],
+   "ws": [
+    [
+     "more than two thousand years ago",
+     "ago → past simple estimated"
+    ],
+    [
+     "compared … and estimated",
+     "parallel past verbs → estimated"
+    ]
+   ]
   }
  },
  {
@@ -76519,7 +82370,37 @@ const masterQuestions = [
     "0": "rising: correct participle phrase describing the river",
     "1": "of: correct preposition in 'the Black Forest of southwestern Germany'",
     "3": "before emptying: correct preposition + gerund"
-   }
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The Danube River",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "flows",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "subject + comma phrase + verb",
+    "no pronoun repeating the subject",
+    "noun, …, it + verb"
+   ],
+   "ws": [
+    [
+     "The Danube River, rising",
+     "subject already stated → no it"
+    ],
+    [
+     "Germany, flows through",
+     "verb follows directly → flows"
+    ]
+   ]
   }
  },
  {
@@ -76638,7 +82519,40 @@ const masterQuestions = [
     "0": "were: correct plural verb in the passive 'were astonished'",
     "1": "other: correct before the plural noun 'effects'",
     "2": "of them: correct; object pronoun after 'many of'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "these",
+     "pronoun",
+     "determiner",
+     "plural"
+    ],
+    [
+     "phenomena",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "recorded",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "these / those + plural",
+    "phenomenon → phenomena",
+    "criterion → criteria",
+    "datum → data"
+   ],
+   "ws": [
+    [
+     "these strange phenomena",
+     "these → plural phenomena"
+    ]
+   ]
   }
  },
  {
@@ -76765,7 +82679,44 @@ const masterQuestions = [
     "1": "too: correct in the 'too + adjective + to' pattern",
     "2": "to serve: correct infinitive completing 'too obstructed ... to'",
     "3": "into: correct preposition of direction"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "The French",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "exploration",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "revealed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the + adjective + noun",
+    "noun + of + noun",
+    "-tion / -ment / -ness nouns",
+    "subject position needs a noun"
+   ],
+   "ws": [
+    [
+     "The French exploration of the Mekong",
+     "article + adjective + of → noun exploration"
+    ],
+    [
+     "exploration … revealed",
+     "subject of revealed → noun"
+    ]
+   ]
   }
  },
  {
@@ -76876,7 +82827,40 @@ const masterQuestions = [
     "0": "stretches: correct singular verb for 'which' (Indonesia)",
     "1": "is made up: correct; 'be made up of' is a fixed passive expression",
     "2": "only: correct adverb limiting 'about six thousand'"
-   }
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "six",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "thousand",
+     "noun",
+     "quantifier",
+     "singular"
+    ],
+    [
+     "are inhabited",
+     "verb",
+     "verb of relative clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "number + thousand / hundred",
+    "no -s after a number",
+    "thousands of + noun",
+    "two dozen / three million"
+   ],
+   "ws": [
+    [
+     "about six thousand of which",
+     "number + thousand → no -s"
+    ]
+   ]
   }
  },
  {
@@ -77003,7 +82987,40 @@ const masterQuestions = [
     "0": "northernmost: correct superlative adjective",
     "2": "largely: correct adverb modifying 'because of the warm waters'",
     "3": "carried: correct past participle; the waters are carried by the current"
-   }
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "although",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "lies",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "although + subject + verb",
+    "despite + noun / -ing",
+    "because vs. because of",
+    "even though"
+   ],
+   "ws": [
+    [
+     "although it lies just south",
+     "subject + verb → conjunction although"
+    ]
+   ]
   }
  },
  {
@@ -77142,7 +83159,40 @@ const masterQuestions = [
     "0": "measured: correct past verb for 'teams of surveyors'",
     "1": "across: correct preposition in 'across the subcontinent'",
     "2": "the triangles: correct; 'the' because the triangles were already mentioned"
-   }
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "each of",
+     "phrase",
+     "quantifier",
+     "–"
+    ],
+    [
+     "positions",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "would be",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "each of the + plural",
+    "every + singular noun",
+    "no every of",
+    "one of / each of"
+   ],
+   "ws": [
+    [
+     "each of the calculated positions",
+     "of the + plural → each of"
+    ]
+   ]
   }
  },
  {
@@ -77265,7 +83315,40 @@ const masterQuestions = [
     "0": "Stretching: correct -ing phrase describing Chile",
     "2": "even at: correct; 'even' adds emphasis to 'at its broadest point'",
     "3": "broadest: correct superlative for one point of the country"
-   }
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "Chile",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "as long as",
+     "phrase",
+     "comparison",
+     "–"
+    ],
+    [
+     "wide",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "as … as",
+    "times as + adjective + as",
+    "more + adjective + than",
+    "the same as / different from"
+   ],
+   "ws": [
+    [
+     "ten times as long as",
+     "as long → as, not than"
+    ]
+   ]
   }
  },
  {
@@ -77384,7 +83467,40 @@ const masterQuestions = [
     "0": "set sail: correct; the past of 'set' is 'set'",
     "2": "laying: correct -ing participle showing the result ('lay' = put down)",
     "3": "of: correct preposition in 'the foundations of'"
-   }
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "set sail",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "to survey",
+     "infinitive",
+     "purpose",
+     "–"
+    ],
+    [
+     "the depths",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "purpose + verb → to + base",
+    "in order to",
+    "for + noun / -ing",
+    "so that + clause"
+   ],
+   "ws": [
+    [
+     "to survey the depths",
+     "purpose with a verb → to-infinitive"
+    ]
+   ]
   }
  },
  {
