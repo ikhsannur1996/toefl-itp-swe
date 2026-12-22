@@ -148907,6 +148907,3464 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P36-S01",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adjective Clause (participial phrase after a noun)",
+  "qtype": "S07",
+  "question": "Lava _______ from a volcano can reach temperatures of over 1,000 degrees Celsius.",
+  "options": [
+   "flows",
+   "is flowing",
+   "flowing",
+   "which flowing"
+  ],
+  "answer": 2,
+  "explanation": "The sentence already has its main verb, \"can reach.\" A reduced adjective clause, \"flowing from a volcano\" (= which flows from a volcano), describes \"Lava,\" so \"flowing\" is correct.",
+  "full": "Lava flowing from a volcano can reach temperatures of over 1,000 degrees Celsius.",
+  "ex": {
+   "hint": "noun + -ing phrase = reduced 'which' clause",
+   "parse": [
+    [
+     "Lava",
+     "S"
+    ],
+    [
+     "flowing from a volcano",
+     "T"
+    ],
+    [
+     "can reach",
+     "V"
+    ],
+    [
+     "temperatures of over 1,000 degrees Celsius.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Lava: subject"
+    ],
+    [
+     "T",
+     "flowing from a volcano: describes the lava"
+    ],
+    [
+     "V",
+     "can reach: main verb"
+    ]
+   ],
+   "check": "Find the main verb first, then see what the blank adds",
+   "rule": "A participle phrase after a noun shortens an adjective clause (lava which flows → lava flowing).",
+   "why": "'can reach' is the main verb, so the blank is 'flowing'",
+   "trap": {
+    "bad": "flows",
+    "badNote": "is a verb, but the sentence already has one",
+    "good": "flowing",
+    "goodNote": "= reduced adjective clause"
+   },
+   "others": {
+    "0": "flows = gives the sentence two main verbs ('flows' and 'can reach')",
+    "1": "is flowing = another full verb; the sentence already has 'can reach'",
+    "3": "which flowing = 'which' needs a full verb after it"
+   }
+  }
+ },
+ {
+  "id": "P36-S02",
+  "part": "Part A: Structure",
+  "topic": "Parallel Structure",
+  "qtype": "S23",
+  "question": "Jazz musicians often improvise, experiment with rhythm and _______ with one another on stage.",
+  "options": [
+   "response",
+   "responding",
+   "to respond",
+   "respond"
+  ],
+  "answer": 3,
+  "explanation": "The list \"improvise, experiment ... and ___\" is made of base verbs after \"often,\" so the third item must be \"respond.\"",
+  "full": "Jazz musicians often improvise, experiment with rhythm and respond with one another on stage.",
+  "ex": {
+   "hint": "A, B and C keep the same form",
+   "parse": [
+    [
+     "Jazz musicians",
+     "S"
+    ],
+    [
+     "often improvise, experiment with rhythm",
+     "V"
+    ],
+    [
+     "and respond",
+     "T"
+    ],
+    [
+     "with one another on stage.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Jazz musicians: subject"
+    ],
+    [
+     "V",
+     "improvise, experiment: base verbs"
+    ],
+    [
+     "T",
+     "respond: third verb in the list"
+    ]
+   ],
+   "check": "Look at the other items in the list",
+   "rule": "Items joined by 'and' in a list take the same form.",
+   "why": "the list uses base verbs, so 'respond'",
+   "trap": {
+    "bad": "responding",
+    "badNote": "is a verb form, but it breaks the list",
+    "good": "respond",
+    "goodNote": "= parallel base verb"
+   },
+   "others": {
+    "0": "response = a noun, not a verb",
+    "1": "responding = breaks the pattern of base verbs 'improvise, experiment'",
+    "2": "to respond = adds 'to' where the other verbs have none"
+   }
+  }
+ },
+ {
+  "id": "P36-S03",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "Bacteria are tiny living things _______ can survive in boiling water or in ice.",
+  "options": [
+   "which of some",
+   "they",
+   "some of which",
+   "some of them"
+  ],
+  "answer": 2,
+  "explanation": "The blank must join a second clause to \"living things.\" \"Some of which\" is a relative phrase that does this, so it is correct.",
+  "full": "Bacteria are tiny living things some of which can survive in boiling water or in ice.",
+  "ex": {
+   "hint": "noun + some of which + verb",
+   "parse": [
+    [
+     "Bacteria",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "tiny living things",
+     "O"
+    ],
+    [
+     "some of which can survive",
+     "T"
+    ],
+    [
+     "in boiling water or in ice.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Bacteria: subject"
+    ],
+    [
+     "V",
+     "are: main verb"
+    ],
+    [
+     "T",
+     "some of which can survive: relative clause"
+    ]
+   ],
+   "check": "If there are two verbs, check for a word that joins the clauses",
+   "rule": "Quantifier + of which/whom starts an adjective clause (many of which, some of whom).",
+   "why": "a joining word is needed, so 'some of which'",
+   "trap": {
+    "bad": "some of them",
+    "badNote": "sounds natural, but it leaves two clauses with no connector",
+    "good": "some of which",
+    "goodNote": "= relative phrase"
+   },
+   "others": {
+    "0": "which of some = wrong word order",
+    "1": "they = a pronoun cannot join two clauses",
+    "3": "some of them = joins two clauses with no connector"
+   }
+  }
+ },
+ {
+  "id": "P36-S04",
+  "part": "Part A: Structure",
+  "topic": "Adverb Placement (only, even, hardly, ever)",
+  "qtype": "S40",
+  "question": "The village near the volcano was evacuated _______ hours before the eruption began.",
+  "options": [
+   "only a few",
+   "only few",
+   "a few only",
+   "few only"
+  ],
+  "answer": 0,
+  "explanation": "\"Only\" goes right before the phrase it limits, and \"a few hours\" means a small number of hours, so \"only a few hours before\" is correct.",
+  "full": "The village near the volcano was evacuated only a few hours before the eruption began.",
+  "ex": {
+   "hint": "only + the phrase it limits",
+   "parse": [
+    [
+     "The village near the volcano",
+     "S"
+    ],
+    [
+     "was evacuated",
+     "V"
+    ],
+    [
+     "only a few hours",
+     "T"
+    ],
+    [
+     "before the eruption began.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was evacuated: passive verb"
+    ],
+    [
+     "T",
+     "only a few hours: 'only' before the phrase it limits"
+    ]
+   ],
+   "check": "Check where 'only' sits and what it limits",
+   "rule": "Put only right before the word or phrase it limits (only a few hours, only once).",
+   "why": "'only' limits 'a few hours', so it comes first",
+   "trap": {
+    "bad": "a few only",
+    "badNote": "has the right words, but 'only' comes after the phrase",
+    "good": "only a few",
+    "goodNote": "= only + a few"
+   },
+   "others": {
+    "1": "only few = 'few' without 'a' means almost none, which does not fit 'hours before'",
+    "2": "a few only = 'only' goes before the phrase it limits",
+    "3": "few only = wrong order and wrong meaning"
+   }
+  }
+ },
+ {
+  "id": "P36-S05",
+  "part": "Part A: Structure",
+  "topic": "Concession (no matter how / however + adjective)",
+  "qtype": "S36",
+  "question": "_______ the trumpet player was, she still practiced scales every morning.",
+  "options": [
+   "However talented",
+   "Although talented",
+   "Talented however",
+   "How talented"
+  ],
+  "answer": 0,
+  "explanation": "\"However + adjective + subject + verb\" means \"no matter how talented she was,\" so \"However talented\" is correct.",
+  "full": "However talented the trumpet player was, she still practiced scales every morning.",
+  "ex": {
+   "hint": "However + adjective + S + V, main clause",
+   "parse": [
+    [
+     "However talented the trumpet player was,",
+     "T"
+    ],
+    [
+     "she",
+     "S"
+    ],
+    [
+     "still practiced",
+     "V"
+    ],
+    [
+     "scales every morning.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "However talented: concession"
+    ],
+    [
+     "S",
+     "she: subject"
+    ],
+    [
+     "V",
+     "still practiced: main verb"
+    ]
+   ],
+   "check": "If the adjective comes before the subject + verb, think of 'however'",
+   "rule": "However/No matter how + adjective + S + V = it does not matter how ...",
+   "why": "the pattern needs 'However talented'",
+   "trap": {
+    "bad": "Although talented",
+    "badNote": "shows contrast, but it does not fit the word order",
+    "good": "However talented",
+    "goodNote": "= However + adjective"
+   },
+   "others": {
+    "1": "Although talented = 'although' cannot be followed by 'the trumpet player was'",
+    "2": "Talented however = wrong order",
+    "3": "How talented = a question or exclamation, not a concession"
+   }
+  }
+ },
+ {
+  "id": "P36-S06",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "_______ to study microbes without a microscope.",
+  "options": [
+   "Being impossible",
+   "Impossible",
+   "It impossible",
+   "It is impossible"
+  ],
+  "answer": 3,
+  "explanation": "The sentence needs a subject and verb. Anticipatory \"It is\" + adjective + infinitive is correct: \"It is impossible to study microbes.\"",
+  "full": "It is impossible to study microbes without a microscope.",
+  "ex": {
+   "hint": "It is + adjective + to-infinitive",
+   "parse": [
+    [
+     "It is impossible",
+     "T"
+    ],
+    [
+     "to study microbes",
+     "S"
+    ],
+    [
+     "without a microscope.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It is impossible: anticipatory 'It' + verb + adjective"
+    ],
+    [
+     "S",
+     "to study microbes: the real subject"
+    ]
+   ],
+   "check": "Check whether the sentence has a subject and a verb",
+   "rule": "It is + adjective + to-infinitive (It is hard to learn a language).",
+   "why": "the sentence needs 'It is'",
+   "trap": {
+    "bad": "Impossible",
+    "badNote": "is the right adjective, but the sentence has no verb",
+    "good": "It is impossible",
+    "goodNote": "= It + is + adjective"
+   },
+   "others": {
+    "0": "Being impossible = no main verb",
+    "1": "Impossible = no subject or verb",
+    "2": "It impossible = missing 'is'"
+   }
+  }
+ },
+ {
+  "id": "P36-S07",
+  "part": "Part A: Structure",
+  "topic": "Fronted Adjective Inversion (So rare is ... that)",
+  "qtype": "S35",
+  "question": "So powerful _______ that its ash cloud circled the globe.",
+  "options": [
+   "the 1883 eruption of Krakatoa was",
+   "was the 1883 eruption of Krakatoa",
+   "the 1883 eruption of Krakatoa",
+   "was it the 1883 eruption of Krakatoa"
+  ],
+  "answer": 1,
+  "explanation": "When \"So + adjective\" begins the sentence, the verb comes before the subject, so \"was the 1883 eruption of Krakatoa\" is correct.",
+  "full": "So powerful was the 1883 eruption of Krakatoa that its ash cloud circled the globe.",
+  "ex": {
+   "hint": "So + adjective + be + subject + that",
+   "parse": [
+    [
+     "So powerful",
+     "X"
+    ],
+    [
+     "was the 1883 eruption of Krakatoa",
+     "T"
+    ],
+    [
+     "that its ash cloud circled the globe.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "was the 1883 eruption: inverted verb + subject"
+    ],
+    [
+     "S",
+     "the 1883 eruption of Krakatoa: subject after 'was'"
+    ]
+   ],
+   "check": "If a sentence starts with So + adjective, check for inversion",
+   "rule": "So + adjective + be + subject + that (So rare is this bird that ...).",
+   "why": "'So powerful' at the front needs 'was the eruption'",
+   "trap": {
+    "bad": "the 1883 eruption of Krakatoa was",
+    "badNote": "is normal order, but the fronted 'So' needs inversion",
+    "good": "was the 1883 eruption of Krakatoa",
+    "goodNote": "= inverted 'was' + subject"
+   },
+   "others": {
+    "0": "the 1883 eruption of Krakatoa was = 'So + adjective' at the front needs inversion",
+    "2": "the 1883 eruption of Krakatoa = no verb",
+    "3": "was it the 1883 eruption of Krakatoa = 'it' is an extra subject"
+   }
+  }
+ },
+ {
+  "id": "P36-S08",
+  "part": "Part A: Structure",
+  "topic": "Infinitive or Gerund Phrase as Subject",
+  "qtype": "S37",
+  "question": "_______ the history of jazz means studying the history of American cities.",
+  "options": [
+   "To studying",
+   "Study",
+   "Studied",
+   "Studying"
+  ],
+  "answer": 3,
+  "explanation": "The subject of \"means\" must be a noun phrase. A gerund phrase, \"Studying the history of jazz,\" works as the subject, so \"Studying\" is correct.",
+  "full": "Studying the history of jazz means studying the history of American cities.",
+  "ex": {
+   "hint": "gerund phrase as subject",
+   "parse": [
+    [
+     "Studying the history of jazz",
+     "T"
+    ],
+    [
+     "means",
+     "V"
+    ],
+    [
+     "studying the history of American cities.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Studying the history of jazz: gerund subject"
+    ],
+    [
+     "V",
+     "means: main verb"
+    ]
+   ],
+   "check": "Ask what the subject of the main verb is",
+   "rule": "A gerund (-ing) phrase can be the subject of a sentence.",
+   "why": "the subject needs a gerund, so 'Studying'",
+   "trap": {
+    "bad": "Study",
+    "badNote": "is the right verb, but a base verb cannot be the subject",
+    "good": "Studying",
+    "goodNote": "= gerund subject"
+   },
+   "others": {
+    "0": "To studying = 'to' + -ing is wrong",
+    "1": "Study = a base verb cannot be the subject here",
+    "2": "Studied = past form cannot be the subject"
+   }
+  }
+ },
+ {
+  "id": "P36-S09",
+  "part": "Part A: Structure",
+  "topic": "Absolute Phrase (with + noun + participle)",
+  "qtype": "S34",
+  "question": "The band played until midnight, _______ for an encore.",
+  "options": [
+   "the audience still calls",
+   "with the audience still calling",
+   "with the audience still called",
+   "and still calling the audience"
+  ],
+  "answer": 1,
+  "explanation": "An absolute phrase \"with + noun + -ing\" adds a detail, so \"with the audience still calling\" is correct.",
+  "full": "The band played until midnight, with the audience still calling for an encore.",
+  "ex": {
+   "hint": "with + noun + -ing",
+   "parse": [
+    [
+     "The band",
+     "S"
+    ],
+    [
+     "played",
+     "V"
+    ],
+    [
+     "until midnight,",
+     "X"
+    ],
+    [
+     "with the audience still calling",
+     "T"
+    ],
+    [
+     "for an encore.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The band: subject"
+    ],
+    [
+     "V",
+     "played: main verb"
+    ],
+    [
+     "T",
+     "with the audience still calling: absolute phrase"
+    ]
+   ],
+   "check": "If the main clause is complete, look for an added phrase",
+   "rule": "Absolute phrase: with + noun + -ing (active) or V3 (passive).",
+   "why": "the audience was doing the calling, so 'with the audience still calling'",
+   "trap": {
+    "bad": "with the audience still called",
+    "badNote": "has the right pattern, but the passive form is wrong",
+    "good": "with the audience still calling",
+    "goodNote": "= absolute phrase with -ing"
+   },
+   "others": {
+    "0": "the audience still calls = a second clause with no connector",
+    "2": "with the audience still called = passive; the audience did the calling",
+    "3": "and still calling the audience = changes the meaning; the band was not calling the audience"
+   }
+  }
+ },
+ {
+  "id": "P36-S10",
+  "part": "Part A: Structure",
+  "topic": "Quantifiers and Articles",
+  "qtype": "S30",
+  "question": "A single gram of soil may contain _______ of bacteria.",
+  "options": [
+   "billions",
+   "the billion",
+   "a billions",
+   "billion"
+  ],
+  "answer": 0,
+  "explanation": "\"Billions of\" is used for an unstated large number, so \"billions\" is correct.",
+  "full": "A single gram of soil may contain billions of bacteria.",
+  "ex": {
+   "hint": "billions of + plural noun",
+   "parse": [
+    [
+     "A single gram of soil",
+     "S"
+    ],
+    [
+     "may contain",
+     "V"
+    ],
+    [
+     "billions",
+     "T"
+    ],
+    [
+     "of bacteria.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A single gram of soil: subject"
+    ],
+    [
+     "T",
+     "billions: number word"
+    ]
+   ],
+   "check": "Check whether a number comes before 'billion'",
+   "rule": "two billion (with a number) vs. billions of (no number).",
+   "why": "no number comes before it, so 'billions'",
+   "trap": {
+    "bad": "billion",
+    "badNote": "is the right word, but it needs -s here",
+    "good": "billions",
+    "goodNote": "= billions of"
+   },
+   "others": {
+    "1": "the billion = 'the' does not fit an unspecified amount",
+    "2": "a billions = 'a' cannot go with a plural",
+    "3": "billion = without a number before it, 'billion' needs -s"
+   }
+  }
+ },
+ {
+  "id": "P36-S11",
+  "part": "Part A: Structure",
+  "topic": "Whether or Not / Whatever / Whoever Clauses",
+  "qtype": "S39",
+  "question": "_______ wins the prize will perform at the national jazz festival.",
+  "options": [
+   "Who that",
+   "Whoever",
+   "Whomever",
+   "Anyone"
+  ],
+  "answer": 1,
+  "explanation": "The blank is the subject of \"wins,\" and the whole clause is the subject of \"will perform.\" \"Whoever\" does both jobs, so it is correct.",
+  "full": "Whoever wins the prize will perform at the national jazz festival.",
+  "ex": {
+   "hint": "Whoever + verb as a subject clause",
+   "parse": [
+    [
+     "Whoever wins the prize",
+     "T"
+    ],
+    [
+     "will perform",
+     "V"
+    ],
+    [
+     "at the national jazz festival.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whoever wins the prize: noun clause subject"
+    ],
+    [
+     "V",
+     "will perform: main verb"
+    ]
+   ],
+   "check": "Ask what job the word does inside its own clause",
+   "rule": "Whoever (subject) vs. whomever (object): whoever wins, whomever you choose.",
+   "why": "it is the subject of 'wins', so 'Whoever'",
+   "trap": {
+    "bad": "Whomever",
+    "badNote": "is a -ever word, but it is the object form",
+    "good": "Whoever",
+    "goodNote": "= subject 'Whoever'"
+   },
+   "others": {
+    "0": "Who that = two relative words together",
+    "2": "Whomever = object form; the blank is the subject of 'wins'",
+    "3": "Anyone = needs 'who' after it to work here"
+   }
+  }
+ },
+ {
+  "id": "P36-S12",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ its small size, the microbe can destroy an entire crop.",
+  "options": [
+   "Although",
+   "However",
+   "Despite",
+   "Even"
+  ],
+  "answer": 2,
+  "explanation": "A noun phrase follows the blank (\"its small size\"), so the preposition \"Despite\" is correct, not the conjunction \"Although.\"",
+  "full": "Despite its small size, the microbe can destroy an entire crop.",
+  "ex": {
+   "hint": "Despite + noun phrase",
+   "parse": [
+    [
+     "Despite its small size,",
+     "T"
+    ],
+    [
+     "the microbe",
+     "S"
+    ],
+    [
+     "can destroy",
+     "V"
+    ],
+    [
+     "an entire crop.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Despite its small size: preposition + noun"
+    ],
+    [
+     "S",
+     "the microbe: subject"
+    ]
+   ],
+   "check": "Check whether a noun or a clause follows the blank",
+   "rule": "despite/in spite of + noun; although + S + V.",
+   "why": "a noun follows, so 'Despite'",
+   "trap": {
+    "bad": "Although",
+    "badNote": "has the same meaning, but it needs a clause",
+    "good": "Despite",
+    "goodNote": "= preposition + noun"
+   },
+   "others": {
+    "0": "Although = needs a subject and verb after it",
+    "1": "However = needs an adjective or a comma here",
+    "3": "Even = needs 'though' or 'if' to join"
+   }
+  }
+ },
+ {
+  "id": "P36-S13",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "Scientists still do not fully understand _______ before an eruption.",
+  "options": [
+   "what happens inside a volcano",
+   "does what happen inside a volcano",
+   "what happens inside a volcano does",
+   "what does happen inside a volcano"
+  ],
+  "answer": 0,
+  "explanation": "After \"understand,\" the embedded question uses statement order. \"What\" is the subject, so \"what happens inside a volcano\" is correct.",
+  "full": "Scientists still do not fully understand what happens inside a volcano before an eruption.",
+  "ex": {
+   "hint": "verb + question word + statement order",
+   "parse": [
+    [
+     "Scientists",
+     "S"
+    ],
+    [
+     "still do not fully understand",
+     "V"
+    ],
+    [
+     "what happens inside a volcano",
+     "T"
+    ],
+    [
+     "before an eruption.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "do not understand: main verb"
+    ],
+    [
+     "T",
+     "what happens inside a volcano: noun clause object"
+    ]
+   ],
+   "check": "Check for question order inside a statement",
+   "rule": "Embedded questions use statement order (I know what happened).",
+   "why": "after 'understand', 'what happens'",
+   "trap": {
+    "bad": "what does happen inside a volcano",
+    "badNote": "looks like a question, but an embedded question has no 'does'",
+    "good": "what happens inside a volcano",
+    "goodNote": "= statement order"
+   },
+   "others": {
+    "1": "does what happen inside a volcano = question order inside a statement",
+    "2": "what happens inside a volcano does = extra verb at the end",
+    "3": "what does happen inside a volcano = 'does' is not needed in an embedded question"
+   }
+  }
+ },
+ {
+  "id": "P36-S14",
+  "part": "Part A: Structure",
+  "topic": "So / Such ... That",
+  "qtype": "S19",
+  "question": "The improvised solo was _______ that the audience stood up and cheered.",
+  "options": [
+   "such brilliant",
+   "so brilliant",
+   "such brilliantly",
+   "so a brilliant"
+  ],
+  "answer": 1,
+  "explanation": "An adjective alone follows the blank before \"that,\" so \"so brilliant\" is correct. \"Such\" needs a noun: \"such a brilliant solo.\"",
+  "full": "The improvised solo was so brilliant that the audience stood up and cheered.",
+  "ex": {
+   "hint": "so + adjective + that",
+   "parse": [
+    [
+     "The improvised solo",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "so brilliant",
+     "T"
+    ],
+    [
+     "that the audience stood up and cheered.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The improvised solo: subject"
+    ],
+    [
+     "T",
+     "so brilliant: so + adjective"
+    ]
+   ],
+   "check": "Check whether a noun follows the adjective",
+   "rule": "so + adjective + that; such (a) + adjective + noun + that.",
+   "why": "no noun follows, so 'so brilliant'",
+   "trap": {
+    "bad": "such brilliant",
+    "badNote": "shows degree, but 'such' needs a noun",
+    "good": "so brilliant",
+    "goodNote": "= so + adjective"
+   },
+   "others": {
+    "0": "such brilliant = 'such' needs a noun after the adjective",
+    "2": "such brilliantly = an adverb cannot follow 'was'",
+    "3": "so a brilliant = 'a' does not go after 'so' here"
+   }
+  }
+ },
+ {
+  "id": "P36-S15",
+  "part": "Part A: Structure",
+  "topic": "Verb + Object + Infinitive (enable / allow / require ... to)",
+  "qtype": "S27",
+  "question": "New laboratory tools have enabled researchers _______ microbes that were once invisible.",
+  "options": [
+   "identifying",
+   "identify",
+   "identified",
+   "to identify"
+  ],
+  "answer": 3,
+  "explanation": "The pattern is \"enable + object + to-infinitive,\" so \"to identify\" is correct.",
+  "full": "New laboratory tools have enabled researchers to identify microbes that were once invisible.",
+  "ex": {
+   "hint": "enable + object + to + verb",
+   "parse": [
+    [
+     "New laboratory tools",
+     "S"
+    ],
+    [
+     "have enabled",
+     "V"
+    ],
+    [
+     "researchers",
+     "O"
+    ],
+    [
+     "to identify",
+     "T"
+    ],
+    [
+     "microbes that were once invisible.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have enabled: main verb"
+    ],
+    [
+     "O",
+     "researchers: object"
+    ],
+    [
+     "T",
+     "to identify: infinitive after the object"
+    ]
+   ],
+   "check": "After enable, allow or require + object, look for 'to'",
+   "rule": "enable/allow/require/encourage + object + to + verb.",
+   "why": "'enable researchers' needs 'to identify'",
+   "trap": {
+    "bad": "identify",
+    "badNote": "is the right verb, but it needs 'to'",
+    "good": "to identify",
+    "goodNote": "= object + to-infinitive"
+   },
+   "others": {
+    "0": "identifying = 'enable' takes an infinitive, not -ing",
+    "1": "identify = 'enable' needs 'to' before the verb",
+    "2": "identified = past form does not follow an object here"
+   }
+  }
+ },
+ {
+  "id": "P36-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "Mount Vesuvius ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " erupted more than ",
+    "underline": false
+   },
+   {
+    "text": "three dozens",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " times ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the year 79 ",
+    "underline": false
+   },
+   {
+    "text": "AD",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "three dozens",
+   "since",
+   "AD"
+  ],
+  "answer": 1,
+  "correction": "three dozens → three dozen",
+  "explanation": "After a number, \"dozen\" stays singular, so \"three dozens\" should be \"three dozen.\"",
+  "full": "Mount Vesuvius has erupted more than three dozen times since the year 79 AD.",
+  "ex": {
+   "hint": "number + dozen (no -s)",
+   "parse": [
+    [
+     "Mount Vesuvius",
+     "S"
+    ],
+    [
+     "has erupted",
+     "V"
+    ],
+    [
+     "more than three dozen times",
+     "T"
+    ],
+    [
+     "since the year 79 AD.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "has erupted: present perfect"
+    ],
+    [
+     "T",
+     "three dozen: number + dozen"
+    ]
+   ],
+   "check": "Check dozen, hundred and thousand after a number",
+   "rule": "three dozen, five hundred; but dozens of, hundreds of.",
+   "why": "a number comes first, so 'three dozen'",
+   "trap": {
+    "bad": "three dozens",
+    "badNote": "looks plural, but after a number 'dozen' has no -s",
+    "good": "three dozen",
+    "goodNote": "'three dozen'"
+   },
+   "others": {
+    "0": "has: helper",
+    "2": "since: before a starting point",
+    "3": "AD: year marker"
+   }
+  }
+ },
+ {
+  "id": "P36-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "Jazz ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " known ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " its ",
+    "underline": false
+   },
+   {
+    "text": "energize",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " rhythms and ",
+    "underline": false
+   },
+   {
+    "text": "bold",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " harmonies.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "for",
+   "energize",
+   "bold"
+  ],
+  "answer": 2,
+  "correction": "energize → energetic",
+  "explanation": "An adjective is needed before the noun \"rhythms,\" so the verb \"energize\" should be \"energetic.\"",
+  "full": "Jazz is known for its energetic rhythms and bold harmonies.",
+  "ex": {
+   "hint": "adjective before a noun",
+   "parse": [
+    [
+     "Jazz",
+     "S"
+    ],
+    [
+     "is known",
+     "V"
+    ],
+    [
+     "for its energetic rhythms",
+     "T"
+    ],
+    [
+     "and bold harmonies.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is known: passive"
+    ],
+    [
+     "T",
+     "energetic rhythms: adjective + noun"
+    ]
+   ],
+   "check": "Ask what word form goes before a noun",
+   "rule": "Use an adjective before a noun (energetic music, not energize music).",
+   "why": "'rhythms' needs an adjective, so 'energetic'",
+   "trap": {
+    "bad": "energize",
+    "badNote": "is a verb, but a noun needs an adjective before it",
+    "good": "energetic",
+    "goodNote": "adjective 'energetic'"
+   },
+   "others": {
+    "0": "is: helper of the passive",
+    "1": "for: in 'known for'",
+    "3": "bold: adjective"
+   }
+  }
+ },
+ {
+  "id": "P36-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "The scientist ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " discovered penicillin ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Alexander Fleming, ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Scottish ",
+    "underline": false
+   },
+   {
+    "text": "doctor",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which",
+   "was",
+   "a",
+   "doctor"
+  ],
+  "answer": 0,
+  "correction": "which → who",
+  "explanation": "The relative pronoun refers to a person, \"The scientist,\" so \"which\" should be \"who.\"",
+  "full": "The scientist who discovered penicillin was Alexander Fleming, a Scottish doctor.",
+  "ex": {
+   "hint": "person → who",
+   "parse": [
+    [
+     "The scientist who discovered penicillin",
+     "T"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "Alexander Fleming, a Scottish doctor.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "who discovered: clause about a person"
+    ],
+    [
+     "V",
+     "was: main verb"
+    ]
+   ],
+   "check": "Check whether the noun before the pronoun is a person or a thing",
+   "rule": "who for people, which for things.",
+   "why": "'scientist' is a person, so 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "is a relative pronoun, but it is for things",
+    "good": "who",
+    "goodNote": "'who'"
+   },
+   "others": {
+    "1": "was: main verb",
+    "2": "a: article",
+    "3": "doctor: noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "Either",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the drummer or ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " guitarists ",
+    "underline": false
+   },
+   {
+    "text": "plays",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a solo ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " each song.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Either",
+   "the",
+   "plays",
+   "after"
+  ],
+  "answer": 2,
+  "correction": "plays → play",
+  "explanation": "With \"either ... or,\" the verb agrees with the nearer subject, \"the guitarists,\" which is plural, so \"plays\" should be \"play.\"",
+  "full": "Either the drummer or the guitarists play a solo after each song.",
+  "ex": {
+   "hint": "either A or B + verb agrees with B",
+   "parse": [
+    [
+     "Either the drummer or the guitarists",
+     "S"
+    ],
+    [
+     "play",
+     "T"
+    ],
+    [
+     "a solo",
+     "O"
+    ],
+    [
+     "after each song.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the guitarists: nearer subject, plural"
+    ],
+    [
+     "T",
+     "play: plural verb"
+    ]
+   ],
+   "check": "With either/or and neither/nor, find the subject closest to the verb",
+   "rule": "Either/Neither A or/nor B: the verb agrees with B.",
+   "why": "'the guitarists' is nearer and plural, so 'play'",
+   "trap": {
+    "bad": "plays",
+    "badNote": "agrees with 'the drummer', but the nearer subject decides",
+    "good": "play",
+    "goodNote": "plural 'play'"
+   },
+   "others": {
+    "0": "Either: first part of the pair",
+    "1": "the: article",
+    "3": "after: preposition"
+   }
+  }
+ },
+ {
+  "id": "P36-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "The temperature ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " lava is ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " higher ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "boiling water",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "much",
+   "than",
+   "boiling water"
+  ],
+  "answer": 3,
+  "correction": "boiling water → that of boiling water",
+  "explanation": "The sentence compares a temperature with water, two unlike things. It must compare temperature with temperature: \"than that of boiling water.\"",
+  "full": "The temperature of lava is much higher than that of boiling water.",
+  "ex": {
+   "hint": "compare like with like → that of",
+   "parse": [
+    [
+     "The temperature of lava",
+     "S"
+    ],
+    [
+     "is much higher",
+     "V"
+    ],
+    [
+     "than that of boiling water.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The temperature of lava: first thing compared"
+    ],
+    [
+     "T",
+     "that of boiling water: the temperature of water"
+    ]
+   ],
+   "check": "Ask what exactly is being compared",
+   "rule": "Compare the same kind of thing (the price of gold vs. that of silver).",
+   "why": "it compares temperatures, so 'that of boiling water'",
+   "trap": {
+    "bad": "boiling water",
+    "badNote": "is the right noun, but it compares temperature with water",
+    "good": "that of boiling water",
+    "goodNote": "'that of'"
+   },
+   "others": {
+    "0": "of: preposition",
+    "1": "much: makes the comparison stronger",
+    "2": "than: comparison word"
+   }
+  }
+ },
+ {
+  "id": "P36-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "The early microscope ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " so weak that ",
+    "underline": false
+   },
+   {
+    "text": "scientists",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "could",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "hardly not see",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " bacteria.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was",
+   "scientists",
+   "could",
+   "hardly not see"
+  ],
+  "answer": 3,
+  "correction": "hardly not see → hardly see",
+  "explanation": "\"Hardly\" is already negative, so \"hardly not see\" is a double negative. Remove \"not.\"",
+  "full": "The early microscope was so weak that scientists could hardly see bacteria.",
+  "ex": {
+   "hint": "hardly is negative; no 'not'",
+   "parse": [
+    [
+     "The early microscope",
+     "S"
+    ],
+    [
+     "was so weak",
+     "V"
+    ],
+    [
+     "that scientists could hardly see",
+     "T"
+    ],
+    [
+     "bacteria.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The early microscope: subject"
+    ],
+    [
+     "T",
+     "could hardly see: one negative word"
+    ]
+   ],
+   "check": "Look for two negative words together",
+   "rule": "hardly, scarcely, barely and never already make a sentence negative.",
+   "why": "'hardly' is negative, so remove 'not'",
+   "trap": {
+    "bad": "hardly not see",
+    "badNote": "makes it negative, but 'hardly' already does",
+    "good": "hardly see",
+    "goodNote": "one negative"
+   },
+   "others": {
+    "0": "was: main verb",
+    "1": "scientists: plural subject",
+    "2": "could: modal"
+   }
+  }
+ },
+ {
+  "id": "P36-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "On",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the corner ",
+    "underline": false
+   },
+   {
+    "text": "where",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " many legends played, there ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a famous jazz club ",
+    "underline": false
+   },
+   {
+    "text": "still",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " open.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "On",
+   "where",
+   "are",
+   "still"
+  ],
+  "answer": 2,
+  "correction": "are → is",
+  "explanation": "After \"there,\" the verb agrees with the noun that follows, \"a famous jazz club,\" which is singular, so \"are\" should be \"is.\"",
+  "full": "On the corner where many legends played, there is a famous jazz club still open.",
+  "ex": {
+   "hint": "there + be + noun: agree with the noun",
+   "parse": [
+    [
+     "On the corner where many legends played,",
+     "X"
+    ],
+    [
+     "there is",
+     "T"
+    ],
+    [
+     "a famous jazz club",
+     "S"
+    ],
+    [
+     "still open.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "is: singular verb"
+    ],
+    [
+     "S",
+     "a famous jazz club: real subject, singular"
+    ]
+   ],
+   "check": "After 'there', find the noun the verb agrees with",
+   "rule": "There is + singular noun; there are + plural noun.",
+   "why": "'a famous jazz club' is singular, so 'is'",
+   "trap": {
+    "bad": "are",
+    "badNote": "is a correct verb, but it is plural",
+    "good": "is",
+    "goodNote": "'is'"
+   },
+   "others": {
+    "0": "On: preposition",
+    "1": "where: relative adverb for a place",
+    "3": "still: adverb"
+   }
+  }
+ },
+ {
+  "id": "P36-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "villagers",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "refused",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to leave their homes ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the danger ",
+    "underline": false
+   },
+   {
+    "text": "posed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " by the volcano.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "villagers",
+   "refused",
+   "because",
+   "posed"
+  ],
+  "answer": 2,
+  "correction": "because → despite",
+  "explanation": "A noun phrase follows (\"the danger posed by the volcano\"), and the meaning is contrast. \"Because\" needs a clause, so it should be \"despite.\"",
+  "full": "The villagers refused to leave their homes despite the danger posed by the volcano.",
+  "ex": {
+   "hint": "despite + noun",
+   "parse": [
+    [
+     "The villagers",
+     "S"
+    ],
+    [
+     "refused",
+     "V"
+    ],
+    [
+     "to leave their homes",
+     "O"
+    ],
+    [
+     "despite the danger posed by the volcano.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "refused: verb"
+    ],
+    [
+     "T",
+     "despite the danger: preposition + noun"
+    ]
+   ],
+   "check": "Check whether a noun or a clause follows, and the meaning",
+   "rule": "because + clause, because of + noun; despite + noun for contrast.",
+   "why": "a noun follows and the meaning is contrast, so 'despite'",
+   "trap": {
+    "bad": "because",
+    "badNote": "is a connector, but it needs a clause and shows cause",
+    "good": "despite",
+    "goodNote": "'despite'"
+   },
+   "others": {
+    "0": "villagers: subject noun",
+    "1": "refused: simple past",
+    "3": "posed: past participle (= which was posed)"
+   }
+  }
+ },
+ {
+  "id": "P36-W09",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "No",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " all bacteria ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " harmful; many of ",
+    "underline": false
+   },
+   {
+    "text": "them",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "help",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " us digest food.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "No",
+   "are",
+   "them",
+   "help"
+  ],
+  "answer": 0,
+  "correction": "No → Not",
+  "explanation": "Before \"all,\" the negative word is \"Not,\" so \"No all bacteria\" should be \"Not all bacteria.\"",
+  "full": "Not all bacteria are harmful; many of them help us digest food.",
+  "ex": {
+   "hint": "Not all + noun",
+   "parse": [
+    [
+     "Not all bacteria",
+     "T"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "harmful;",
+     "O"
+    ],
+    [
+     "many of them help us digest food.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Not all bacteria: negative subject"
+    ],
+    [
+     "V",
+     "are: verb"
+    ]
+   ],
+   "check": "Check the word before all, every or a quantifier",
+   "rule": "Not all / not every; no + noun (no bacteria); none of + noun.",
+   "why": "before 'all', use 'Not'",
+   "trap": {
+    "bad": "No",
+    "badNote": "is negative, but it does not go before 'all'",
+    "good": "Not",
+    "goodNote": "'Not'"
+   },
+   "others": {
+    "1": "are: plural verb",
+    "2": "them: object pronoun",
+    "3": "help: plural verb"
+   }
+  }
+ },
+ {
+  "id": "P36-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "Louis Armstrong enjoyed ",
+    "underline": false
+   },
+   {
+    "text": "to play",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "audiences",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " all ",
+    "underline": false
+   },
+   {
+    "text": "over",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the world.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "to play",
+   "for",
+   "audiences",
+   "over"
+  ],
+  "answer": 0,
+  "correction": "to play → playing",
+  "explanation": "\"Enjoy\" is followed by a gerund, so \"enjoyed to play\" should be \"enjoyed playing.\"",
+  "full": "Louis Armstrong enjoyed playing for audiences all over the world.",
+  "ex": {
+   "hint": "enjoy + -ing",
+   "parse": [
+    [
+     "Louis Armstrong",
+     "S"
+    ],
+    [
+     "enjoyed",
+     "V"
+    ],
+    [
+     "playing",
+     "T"
+    ],
+    [
+     "for audiences all over the world.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "enjoyed: verb"
+    ],
+    [
+     "T",
+     "playing: gerund after 'enjoy'"
+    ]
+   ],
+   "check": "Check which verb form follows the first verb",
+   "rule": "enjoy, finish, avoid, mind + -ing.",
+   "why": "'enjoyed' needs 'playing'",
+   "trap": {
+    "bad": "to play",
+    "badNote": "is a verb form, but 'enjoy' takes -ing",
+    "good": "playing",
+    "goodNote": "gerund 'playing'"
+   },
+   "others": {
+    "1": "for: preposition",
+    "2": "audiences: plural noun",
+    "3": "over: in 'all over'"
+   }
+  }
+ },
+ {
+  "id": "P36-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun-Antecedent Agreement",
+  "qtype": "W03",
+  "sentenceParts": [
+   {
+    "text": "Every volcano ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " its own pattern, and scientists ",
+    "underline": false
+   },
+   {
+    "text": "study",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " history ",
+    "underline": false
+   },
+   {
+    "text": "carefully",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "study",
+   "their",
+   "carefully"
+  ],
+  "answer": 2,
+  "correction": "their → its",
+  "explanation": "The pronoun refers to \"Every volcano,\" which is singular, so \"their\" should be \"its.\"",
+  "full": "Every volcano has its own pattern, and scientists study its history carefully.",
+  "ex": {
+   "hint": "singular antecedent → its",
+   "parse": [
+    [
+     "Every volcano has its own pattern,",
+     "X"
+    ],
+    [
+     "and scientists",
+     "S"
+    ],
+    [
+     "study",
+     "V"
+    ],
+    [
+     "its history carefully.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "study: verb"
+    ],
+    [
+     "T",
+     "its history: refers to 'every volcano'"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun agrees with its antecedent in number.",
+   "why": "'Every volcano' is singular, so 'its'",
+   "trap": {
+    "bad": "their",
+    "badNote": "is a possessive, but it is plural",
+    "good": "its",
+    "goodNote": "singular 'its'"
+   },
+   "others": {
+    "0": "has: singular verb",
+    "1": "study: plural verb",
+    "3": "carefully: adverb"
+   }
+  }
+ },
+ {
+  "id": "P36-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "The two jazz pianists ",
+    "underline": false
+   },
+   {
+    "text": "admired",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "themselves",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "so much",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " that they recorded an album ",
+    "underline": false
+   },
+   {
+    "text": "together",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "admired",
+   "themselves",
+   "so much",
+   "together"
+  ],
+  "answer": 1,
+  "correction": "themselves → each other",
+  "explanation": "Each pianist admired the other, so the reciprocal \"each other\" is needed, not the reflexive \"themselves.\"",
+  "full": "The two jazz pianists admired each other so much that they recorded an album together.",
+  "ex": {
+   "hint": "two people doing it to one another → each other",
+   "parse": [
+    [
+     "The two jazz pianists",
+     "S"
+    ],
+    [
+     "admired",
+     "V"
+    ],
+    [
+     "each other",
+     "T"
+    ],
+    [
+     "so much that they recorded an album together.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "admired: verb"
+    ],
+    [
+     "T",
+     "each other: reciprocal pronoun"
+    ]
+   ],
+   "check": "Ask whether the action goes back to the same person or between two people",
+   "rule": "themselves = the action returns to the subject; each other = between two people.",
+   "why": "they admired one another, so 'each other'",
+   "trap": {
+    "bad": "themselves",
+    "badNote": "is an object pronoun, but it means each admired himself or herself",
+    "good": "each other",
+    "goodNote": "'each other'"
+   },
+   "others": {
+    "0": "admired: simple past",
+    "2": "so much: degree",
+    "3": "together: adverb"
+   }
+  }
+ },
+ {
+  "id": "P36-W13",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "audience",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " was ",
+    "underline": false
+   },
+   {
+    "text": "amazing",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the speed of the saxophonist's ",
+    "underline": false
+   },
+   {
+    "text": "fingers",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "audience",
+   "amazing",
+   "by",
+   "fingers"
+  ],
+  "answer": 1,
+  "correction": "amazing → amazed",
+  "explanation": "The audience felt the amazement, so the -ed adjective \"amazed\" is needed.",
+  "full": "The audience was amazed by the speed of the saxophonist's fingers.",
+  "ex": {
+   "hint": "feeling → -ed adjective",
+   "parse": [
+    [
+     "The audience",
+     "S"
+    ],
+    [
+     "was amazed",
+     "T"
+    ],
+    [
+     "by the speed of the saxophonist's fingers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The audience: the people who feel it"
+    ],
+    [
+     "T",
+     "amazed: -ed adjective for a feeling"
+    ]
+   ],
+   "check": "Ask whether the subject feels it or causes it",
+   "rule": "-ed = how someone feels; -ing = what causes the feeling.",
+   "why": "the audience felt it, so 'amazed'",
+   "trap": {
+    "bad": "amazing",
+    "badNote": "is an adjective, but it describes the cause",
+    "good": "amazed",
+    "goodNote": "'amazed'"
+   },
+   "others": {
+    "0": "audience: subject noun",
+    "2": "by: preposition",
+    "3": "fingers: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Form after Modal or Auxiliary",
+  "qtype": "W11",
+  "sentenceParts": [
+   {
+    "text": "Some microbes can ",
+    "underline": false
+   },
+   {
+    "text": "surviving",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " places ",
+    "underline": false
+   },
+   {
+    "text": "where",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "no",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " other life exists.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "surviving",
+   "in",
+   "where",
+   "no"
+  ],
+  "answer": 0,
+  "correction": "surviving → survive",
+  "explanation": "After a modal like \"can,\" the base verb is used, so \"can surviving\" should be \"can survive.\"",
+  "full": "Some microbes can survive in places where no other life exists.",
+  "ex": {
+   "hint": "modal + base verb",
+   "parse": [
+    [
+     "Some microbes",
+     "S"
+    ],
+    [
+     "can survive",
+     "T"
+    ],
+    [
+     "in places where no other life exists.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Some microbes: subject"
+    ],
+    [
+     "T",
+     "can survive: modal + base verb"
+    ]
+   ],
+   "check": "After a modal, check for the base verb",
+   "rule": "can, could, may, must, should + base verb.",
+   "why": "'can' needs 'survive'",
+   "trap": {
+    "bad": "surviving",
+    "badNote": "is a verb form, but a modal needs the base verb",
+    "good": "survive",
+    "goodNote": "base verb"
+   },
+   "others": {
+    "1": "in: preposition",
+    "2": "where: relative adverb",
+    "3": "no: negative determiner"
+   }
+  }
+ },
+ {
+  "id": "P36-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "The festival was a ",
+    "underline": false
+   },
+   {
+    "text": "three-days",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "celebration",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " jazz, blues ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " gospel.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "three-days",
+   "celebration",
+   "of",
+   "and"
+  ],
+  "answer": 0,
+  "correction": "three-days → three-day",
+  "explanation": "A hyphenated number + noun used before a noun stays singular, so \"three-days\" should be \"three-day.\"",
+  "full": "The festival was a three-day celebration of jazz, blues and gospel.",
+  "ex": {
+   "hint": "number-noun modifier is singular",
+   "parse": [
+    [
+     "The festival",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "a three-day celebration",
+     "T"
+    ],
+    [
+     "of jazz, blues and gospel.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The festival: subject"
+    ],
+    [
+     "T",
+     "three-day celebration: compound modifier"
+    ]
+   ],
+   "check": "Check hyphenated modifiers before a noun",
+   "rule": "a three-day festival, a ten-year-old child (no -s).",
+   "why": "before a noun, 'three-day'",
+   "trap": {
+    "bad": "three-days",
+    "badNote": "looks plural, but a modifier before a noun stays singular",
+    "good": "three-day",
+    "goodNote": "'three-day'"
+   },
+   "others": {
+    "1": "celebration: noun",
+    "2": "of: preposition",
+    "3": "and: conjunction"
+   }
+  }
+ },
+ {
+  "id": "P36-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "The sound of a muted trumpet is ",
+    "underline": false
+   },
+   {
+    "text": "different",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the sound of ",
+    "underline": false
+   },
+   {
+    "text": "an",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " open ",
+    "underline": false
+   },
+   {
+    "text": "one",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "different",
+   "than",
+   "an",
+   "one"
+  ],
+  "answer": 1,
+  "correction": "than → from",
+  "explanation": "In formal written English, \"different\" is followed by \"from,\" so \"different than\" should be \"different from.\"",
+  "full": "The sound of a muted trumpet is different from the sound of an open one.",
+  "ex": {
+   "hint": "different from",
+   "parse": [
+    [
+     "The sound of a muted trumpet",
+     "S"
+    ],
+    [
+     "is different",
+     "V"
+    ],
+    [
+     "from the sound of an open one.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The sound: subject"
+    ],
+    [
+     "T",
+     "from the sound: comparison phrase"
+    ]
+   ],
+   "check": "Check the word after different, similar or the same",
+   "rule": "different from; similar to; the same as.",
+   "why": "the formal pattern is 'different from'",
+   "trap": {
+    "bad": "than",
+    "badNote": "is common in speech, but formal English uses 'from'",
+    "good": "from",
+    "goodNote": "'from'"
+   },
+   "others": {
+    "0": "different: adjective",
+    "2": "an: article before a vowel sound",
+    "3": "one: pronoun for 'trumpet'"
+   }
+  }
+ },
+ {
+  "id": "P36-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Volcanic ash is not only dangerous to breathe ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "damaging",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to aircraft ",
+    "underline": false
+   },
+   {
+    "text": "engines",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "neither",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "but",
+   "damaging",
+   "engines",
+   "neither"
+  ],
+  "answer": 3,
+  "correction": "neither → as well",
+  "explanation": "The pair is \"not only ... but (also),\" and \"neither\" does not belong in it. Replace \"neither\" with \"as well\" (or drop it).",
+  "full": "Volcanic ash is not only dangerous to breathe but damaging to aircraft engines as well.",
+  "ex": {
+   "hint": "not only A but also B",
+   "parse": [
+    [
+     "Volcanic ash",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "not only dangerous to breathe but damaging to aircraft engines",
+     "X"
+    ],
+    [
+     "as well.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Volcanic ash: subject"
+    ],
+    [
+     "T",
+     "as well: completes the 'not only ... but' idea"
+    ]
+   ],
+   "check": "Check that the paired words belong together",
+   "rule": "not only ... but also; neither ... nor; either ... or.",
+   "why": "'not only ... but' does not take 'neither'",
+   "trap": {
+    "bad": "neither",
+    "badNote": "is a paired word, but it belongs with 'nor'",
+    "good": "as well",
+    "goodNote": "'as well'"
+   },
+   "others": {
+    "0": "but: second part of the pair",
+    "1": "damaging: adjective",
+    "2": "engines: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "Many bacteria are ",
+    "underline": false
+   },
+   {
+    "text": "capable",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " living without oxygen, and ",
+    "underline": false
+   },
+   {
+    "text": "others",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "depend in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " it.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "capable",
+   "of",
+   "others",
+   "depend in"
+  ],
+  "answer": 3,
+  "correction": "depend in → depend on",
+  "explanation": "The verb \"depend\" takes the preposition \"on,\" so \"depend in it\" should be \"depend on it.\"",
+  "full": "Many bacteria are capable of living without oxygen, and others depend on it.",
+  "ex": {
+   "hint": "depend on",
+   "parse": [
+    [
+     "Many bacteria are capable of living without oxygen,",
+     "X"
+    ],
+    [
+     "and others",
+     "S"
+    ],
+    [
+     "depend on",
+     "T"
+    ],
+    [
+     "it.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "others: subject"
+    ],
+    [
+     "T",
+     "depend on: verb + preposition"
+    ]
+   ],
+   "check": "Check the preposition after the verb",
+   "rule": "depend on, rely on, consist of, capable of.",
+   "why": "the verb takes 'on'",
+   "trap": {
+    "bad": "depend in",
+    "badNote": "uses a preposition, but 'depend' takes 'on'",
+    "good": "depend on",
+    "goodNote": "'depend on'"
+   },
+   "others": {
+    "0": "capable: adjective",
+    "1": "of: preposition after 'capable'",
+    "2": "others: pronoun for 'other bacteria'"
+   }
+  }
+ },
+ {
+  "id": "P36-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Mauna Loa in Hawaii is the ",
+    "underline": false
+   },
+   {
+    "text": "larger",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " active volcano ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Earth by ",
+    "underline": false
+   },
+   {
+    "text": "volume",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " and ",
+    "underline": false
+   },
+   {
+    "text": "area",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "larger",
+   "on",
+   "volume",
+   "area"
+  ],
+  "answer": 0,
+  "correction": "larger → largest",
+  "explanation": "\"The ... on Earth\" compares it with every volcano, so the superlative \"largest\" is needed.",
+  "full": "Mauna Loa in Hawaii is the largest active volcano on Earth by volume and area.",
+  "ex": {
+   "hint": "the + superlative + on Earth",
+   "parse": [
+    [
+     "Mauna Loa in Hawaii",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the largest active volcano",
+     "T"
+    ],
+    [
+     "on Earth by volume and area.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Mauna Loa: subject"
+    ],
+    [
+     "T",
+     "the largest: superlative"
+    ]
+   ],
+   "check": "Count how many things are compared",
+   "rule": "two things → comparative (-er); three or more → superlative (-est).",
+   "why": "it is compared with all volcanoes, so 'largest'",
+   "trap": {
+    "bad": "larger",
+    "badNote": "is a comparison form, but for only two things",
+    "good": "largest",
+    "goodNote": "superlative"
+   },
+   "others": {
+    "1": "on: preposition",
+    "2": "volume: noun",
+    "3": "area: noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "The bacteria ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "live",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in our ",
+    "underline": false
+   },
+   {
+    "text": "stomachs",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "they help",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " break down food.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "live",
+   "stomachs",
+   "they help"
+  ],
+  "answer": 3,
+  "correction": "they help → help",
+  "explanation": "The subject is \"The bacteria that live in our stomachs.\" Adding \"they\" repeats the subject, so remove it.",
+  "full": "The bacteria that live in our stomachs help break down food.",
+  "ex": {
+   "hint": "no extra pronoun after the subject",
+   "parse": [
+    [
+     "The bacteria that live in our stomachs",
+     "S"
+    ],
+    [
+     "help",
+     "T"
+    ],
+    [
+     "break down food.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The bacteria: subject"
+    ],
+    [
+     "T",
+     "help: main verb"
+    ]
+   ],
+   "check": "Check for a pronoun that repeats the subject",
+   "rule": "Do not repeat the subject with a pronoun (The man who called he left → The man who called left).",
+   "why": "the subject is already there, so remove 'they'",
+   "trap": {
+    "bad": "they help",
+    "badNote": "looks like a subject, but the subject is already there",
+    "good": "help",
+    "goodNote": "no extra pronoun"
+   },
+   "others": {
+    "0": "that: relative pronoun",
+    "1": "live: verb in the clause",
+    "2": "stomachs: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "When",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " pressure inside the volcano builds up, magma ",
+    "underline": false
+   },
+   {
+    "text": "raises",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "toward",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "surface",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "When",
+   "raises",
+   "toward",
+   "surface"
+  ],
+  "answer": 1,
+  "correction": "raises → rises",
+  "explanation": "\"Raise\" needs an object; \"rise\" does not. Magma moves up by itself, so \"raises\" should be \"rises.\"",
+  "full": "When pressure inside the volcano builds up, magma rises toward the surface.",
+  "ex": {
+   "hint": "rise (no object) vs. raise (+ object)",
+   "parse": [
+    [
+     "When pressure inside the volcano builds up,",
+     "X"
+    ],
+    [
+     "magma",
+     "S"
+    ],
+    [
+     "rises",
+     "T"
+    ],
+    [
+     "toward the surface.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "magma: subject"
+    ],
+    [
+     "T",
+     "rises: no object follows"
+    ]
+   ],
+   "check": "Check whether an object follows the verb",
+   "rule": "rise/rose/risen (no object); raise/raised/raised (+ object).",
+   "why": "no object follows, so 'rises'",
+   "trap": {
+    "bad": "raises",
+    "badNote": "has the right meaning, but it needs an object",
+    "good": "rises",
+    "goodNote": "'rises'"
+   },
+   "others": {
+    "0": "When: time connector",
+    "2": "toward: preposition",
+    "3": "surface: noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The collection of old jazz records ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the museum ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " worth ",
+    "underline": false
+   },
+   {
+    "text": "millions",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of ",
+    "underline": false
+   },
+   {
+    "text": "dollars",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "are",
+   "millions",
+   "dollars"
+  ],
+  "answer": 1,
+  "correction": "are → is",
+  "explanation": "The subject is \"The collection,\" which is singular. \"Of old jazz records in the museum\" is a phrase between the subject and verb, so \"are\" should be \"is.\"",
+  "full": "The collection of old jazz records in the museum is worth millions of dollars.",
+  "ex": {
+   "hint": "ignore the phrase between subject and verb",
+   "parse": [
+    [
+     "The collection of old jazz records in the museum",
+     "S"
+    ],
+    [
+     "is",
+     "T"
+    ],
+    [
+     "worth millions of dollars.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The collection: singular head noun"
+    ],
+    [
+     "T",
+     "is: singular verb"
+    ]
+   ],
+   "check": "Find the head noun before 'of'",
+   "rule": "The verb agrees with the head noun, not with a noun in an of-phrase.",
+   "why": "'collection' is singular, so 'is'",
+   "trap": {
+    "bad": "are",
+    "badNote": "agrees with 'records', but the head noun is 'collection'",
+    "good": "is",
+    "goodNote": "singular 'is'"
+   },
+   "others": {
+    "0": "in: preposition",
+    "2": "millions: number word",
+    "3": "dollars: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P36-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "During",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the eruption, ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " huge ",
+    "underline": false
+   },
+   {
+    "text": "number",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of lava ",
+    "underline": false
+   },
+   {
+    "text": "covered",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " several villages.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "During",
+   "a",
+   "number",
+   "covered"
+  ],
+  "answer": 2,
+  "correction": "number → amount",
+  "explanation": "\"Lava\" is uncountable, so \"a huge number of lava\" should be \"a huge amount of lava.\"",
+  "full": "During the eruption, a huge amount of lava covered several villages.",
+  "ex": {
+   "hint": "amount + uncountable noun",
+   "parse": [
+    [
+     "During the eruption,",
+     "X"
+    ],
+    [
+     "a huge amount of lava",
+     "T"
+    ],
+    [
+     "covered",
+     "V"
+    ],
+    [
+     "several villages.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "a huge amount of lava: uncountable"
+    ],
+    [
+     "V",
+     "covered: verb"
+    ]
+   ],
+   "check": "Check whether the noun can be counted",
+   "rule": "number of + plural noun; amount of + uncountable noun.",
+   "why": "'lava' is uncountable, so 'amount'",
+   "trap": {
+    "bad": "number",
+    "badNote": "means quantity, but it is for countable nouns",
+    "good": "amount",
+    "goodNote": "'amount'"
+   },
+   "others": {
+    "0": "During: preposition",
+    "1": "a: article",
+    "3": "covered: simple past"
+   }
+  }
+ },
+ {
+  "id": "P36-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "Microbiologists",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "largely",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " responsible ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " studying the organisms that cause disease.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Microbiologists",
+   "are",
+   "largely",
+   "of"
+  ],
+  "answer": 3,
+  "correction": "of → for",
+  "explanation": "The fixed expression is \"responsible for,\" so \"responsible of\" should be \"responsible for.\"",
+  "full": "Microbiologists are largely responsible for studying the organisms that cause disease.",
+  "ex": {
+   "hint": "responsible for",
+   "parse": [
+    [
+     "Microbiologists",
+     "S"
+    ],
+    [
+     "are largely responsible",
+     "V"
+    ],
+    [
+     "for studying the organisms",
+     "T"
+    ],
+    [
+     "that cause disease.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are responsible: verb + adjective"
+    ],
+    [
+     "T",
+     "for studying: preposition + gerund"
+    ]
+   ],
+   "check": "Check the preposition after the adjective",
+   "rule": "responsible for, famous for, aware of, interested in.",
+   "why": "the adjective takes 'for'",
+   "trap": {
+    "bad": "of",
+    "badNote": "is a preposition, but not the one 'responsible' takes",
+    "good": "for",
+    "goodNote": "'for'"
+   },
+   "others": {
+    "0": "Microbiologists: plural subject",
+    "1": "are: plural verb",
+    "2": "largely: adverb meaning 'mostly'"
+   }
+  }
+ },
+ {
+  "id": "P36-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "The young pianist was ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "old",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "enough",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to join the band, but she was ",
+    "underline": false
+   },
+   {
+    "text": "enough talented",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "not",
+   "old",
+   "enough",
+   "enough talented"
+  ],
+  "answer": 3,
+  "correction": "enough talented → talented enough",
+  "explanation": "\"Enough\" comes after an adjective, so \"enough talented\" should be \"talented enough,\" as in \"old enough.\"",
+  "full": "The young pianist was not old enough to join the band, but she was talented enough.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "The young pianist was not old enough to join the band,",
+     "X"
+    ],
+    [
+     "but she",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "talented enough.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "she: subject"
+    ],
+    [
+     "T",
+     "talented enough: adjective + enough"
+    ]
+   ],
+   "check": "Check where 'enough' goes",
+   "rule": "adjective + enough (tall enough); enough + noun (enough time).",
+   "why": "'enough' follows the adjective",
+   "trap": {
+    "bad": "enough talented",
+    "badNote": "has the right words, but 'enough' comes after an adjective",
+    "good": "talented enough",
+    "goodNote": "'talented enough'"
+   },
+   "others": {
+    "0": "not: negative",
+    "1": "old: adjective",
+    "2": "enough: after 'old'"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -207503,6 +210961,52 @@ const testPackages = [
    "P35-W23",
    "P35-W24",
    "P35-W25"
+  ]
+ },
+ {
+  "id": 36,
+  "name": "Test 36 — Volcanoes, Jazz & Microbes",
+  "questionIds": [
+   "P36-S01",
+   "P36-S02",
+   "P36-S03",
+   "P36-S04",
+   "P36-S05",
+   "P36-S06",
+   "P36-S07",
+   "P36-S08",
+   "P36-S09",
+   "P36-S10",
+   "P36-S11",
+   "P36-S12",
+   "P36-S13",
+   "P36-S14",
+   "P36-S15",
+   "P36-W01",
+   "P36-W02",
+   "P36-W03",
+   "P36-W04",
+   "P36-W05",
+   "P36-W06",
+   "P36-W07",
+   "P36-W08",
+   "P36-W09",
+   "P36-W10",
+   "P36-W11",
+   "P36-W12",
+   "P36-W13",
+   "P36-W14",
+   "P36-W15",
+   "P36-W16",
+   "P36-W17",
+   "P36-W18",
+   "P36-W19",
+   "P36-W20",
+   "P36-W21",
+   "P36-W22",
+   "P36-W23",
+   "P36-W24",
+   "P36-W25"
   ]
  }
 ];
