@@ -159257,6 +159257,3468 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P39-S01",
+  "part": "Part A: Structure",
+  "topic": "Whether or Not / Whatever / Whoever Clauses",
+  "qtype": "S39",
+  "question": "_______ the weather, weather satellites send new images every few minutes.",
+  "options": [
+   "Whether",
+   "However",
+   "Whatever",
+   "Whenever"
+  ],
+  "answer": 2,
+  "explanation": "\"Whatever + noun\" means \"no matter what the noun is,\" so \"Whatever the weather\" is correct.",
+  "full": "Whatever the weather, weather satellites send new images every few minutes.",
+  "ex": {
+   "hint": "Whatever + noun, main clause",
+   "parse": [
+    [
+     "Whatever the weather,",
+     "T"
+    ],
+    [
+     "weather satellites",
+     "S"
+    ],
+    [
+     "send",
+     "V"
+    ],
+    [
+     "new images every few minutes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whatever the weather: no matter what"
+    ],
+    [
+     "S",
+     "weather satellites: subject"
+    ]
+   ],
+   "check": "Check what follows the blank: a noun, an adjective or a clause",
+   "rule": "Whatever + noun (whatever the cost); however + adjective; whether ... or.",
+   "why": "a noun follows, so 'Whatever'",
+   "trap": {
+    "bad": "Whether",
+    "badNote": "shows choices, but it needs 'or'",
+    "good": "Whatever",
+    "goodNote": "= whatever + noun"
+   },
+   "others": {
+    "0": "Whether = needs 'or' to show two choices",
+    "1": "However = needs an adjective or adverb after it",
+    "3": "Whenever = needs a subject and verb after it"
+   }
+  }
+ },
+ {
+  "id": "P39-S02",
+  "part": "Part A: Structure",
+  "topic": "Concession (no matter how / however + adjective)",
+  "qtype": "S36",
+  "question": "_______ a silk thread looks, it is stronger than a steel wire of the same weight.",
+  "options": [
+   "However delicate",
+   "However delicately",
+   "How delicate",
+   "No matter delicate"
+  ],
+  "answer": 0,
+  "explanation": "\"However + adjective + subject + verb\" means \"no matter how delicate.\" \"Looks\" links to an adjective, so \"However delicate\" is correct.",
+  "full": "However delicate a silk thread looks, it is stronger than a steel wire of the same weight.",
+  "ex": {
+   "hint": "However + adjective + S + linking verb",
+   "parse": [
+    [
+     "However delicate a silk thread looks,",
+     "T"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "is stronger",
+     "V"
+    ],
+    [
+     "than a steel wire of the same weight.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "However delicate: concession"
+    ],
+    [
+     "S",
+     "it: the thread"
+    ],
+    [
+     "V",
+     "is stronger: main verb"
+    ]
+   ],
+   "check": "Check whether the verb in the clause needs an adjective or an adverb",
+   "rule": "However/No matter how + adjective + S + V; look, seem, feel take adjectives.",
+   "why": "'looks' needs an adjective, so 'However delicate'",
+   "trap": {
+    "bad": "However delicately",
+    "badNote": "has the right pattern, but 'looks' takes an adjective",
+    "good": "However delicate",
+    "goodNote": "= However + adjective"
+   },
+   "others": {
+    "1": "However delicately = 'looks' is a linking verb and takes an adjective",
+    "2": "How delicate = an exclamation, not a concession",
+    "3": "No matter delicate = needs 'how' after 'no matter'"
+   }
+  }
+ },
+ {
+  "id": "P39-S03",
+  "part": "Part A: Structure",
+  "topic": "Comparative or Superlative",
+  "qtype": "S15",
+  "question": "The International Space Station is _______ object that people have ever built in space.",
+  "options": [
+   "the largest",
+   "the larger",
+   "the most large",
+   "larger"
+  ],
+  "answer": 0,
+  "explanation": "\"That people have ever built\" compares it with everything, so the superlative \"the largest\" is correct.",
+  "full": "The International Space Station is the largest object that people have ever built in space.",
+  "ex": {
+   "hint": "the + superlative + ever",
+   "parse": [
+    [
+     "The International Space Station",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the largest object",
+     "T"
+    ],
+    [
+     "that people have ever built in space.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The International Space Station: subject"
+    ],
+    [
+     "T",
+     "the largest: superlative"
+    ]
+   ],
+   "check": "Count how many things are compared",
+   "rule": "Short adjectives: -er for two, the -est for three or more.",
+   "why": "it is compared with all objects, so 'the largest'",
+   "trap": {
+    "bad": "the larger",
+    "badNote": "is a comparison form, but it is for two things",
+    "good": "the largest",
+    "goodNote": "= superlative"
+   },
+   "others": {
+    "1": "the larger = used for two things",
+    "2": "the most large = 'large' takes -est",
+    "3": "larger = comparative; 'ever built' compares it with all objects"
+   }
+  }
+ },
+ {
+  "id": "P39-S04",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject",
+  "qtype": "S01",
+  "question": "_______ uses movements of the hands, face and body to express meaning.",
+  "options": [
+   "American Sign Language",
+   "American Sign Language that",
+   "Being American Sign Language",
+   "It is American Sign Language"
+  ],
+  "answer": 0,
+  "explanation": "The verb is \"uses,\" so the sentence needs only a subject: \"American Sign Language.\"",
+  "full": "American Sign Language uses movements of the hands, face and body to express meaning.",
+  "ex": {
+   "hint": "subject + verb",
+   "parse": [
+    [
+     "American Sign Language",
+     "T"
+    ],
+    [
+     "uses",
+     "V"
+    ],
+    [
+     "movements of the hands, face and body to express meaning.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "American Sign Language: the missing subject"
+    ],
+    [
+     "V",
+     "uses: main verb"
+    ]
+   ],
+   "check": "Find the verb and ask what its subject is",
+   "rule": "Every sentence needs a subject; do not add a second verb.",
+   "why": "'uses' needs a subject, so 'American Sign Language'",
+   "trap": {
+    "bad": "It is American Sign Language",
+    "badNote": "contains the subject, but adds a second verb",
+    "good": "American Sign Language",
+    "goodNote": "= subject"
+   },
+   "others": {
+    "1": "American Sign Language that = 'that' needs its own verb",
+    "2": "Being American Sign Language = no subject for 'uses'",
+    "3": "It is American Sign Language = adds a second verb"
+   }
+  }
+ },
+ {
+  "id": "P39-S05",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clause (when/after/once + -ing or V3)",
+  "qtype": "S05",
+  "question": "Once _______ into orbit, the satellite opened its solar panels.",
+  "options": [
+   "launching",
+   "was launched",
+   "it launched",
+   "launched"
+  ],
+  "answer": 3,
+  "explanation": "After \"Once,\" a reduced clause can use the past participle when the subject receives the action: \"Once (it was) launched.\"",
+  "full": "Once launched into orbit, the satellite opened its solar panels.",
+  "ex": {
+   "hint": "Once + V3 (passive meaning)",
+   "parse": [
+    [
+     "Once launched into orbit,",
+     "T"
+    ],
+    [
+     "the satellite",
+     "S"
+    ],
+    [
+     "opened",
+     "V"
+    ],
+    [
+     "its solar panels.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Once launched: reduced passive clause"
+    ],
+    [
+     "S",
+     "the satellite: subject of both parts"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "When/Once/After + -ing (active) or V3 (passive).",
+   "why": "the satellite was launched, so 'launched'",
+   "trap": {
+    "bad": "launching",
+    "badNote": "has the right pattern, but it is active",
+    "good": "launched",
+    "goodNote": "= reduced passive clause"
+   },
+   "others": {
+    "0": "launching = active; the satellite did not launch anything",
+    "1": "was launched = no subject",
+    "2": "it launched = active; changes the meaning"
+   }
+  }
+ },
+ {
+  "id": "P39-S06",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adjective Clause (participial phrase after a noun)",
+  "qtype": "S07",
+  "question": "The cloth _______ from silkworm cocoons is called silk.",
+  "options": [
+   "made",
+   "which made",
+   "making",
+   "is made"
+  ],
+  "answer": 0,
+  "explanation": "A reduced adjective clause, \"made from silkworm cocoons\" (= which is made), describes \"The cloth,\" so \"made\" is correct.",
+  "full": "The cloth made from silkworm cocoons is called silk.",
+  "ex": {
+   "hint": "noun + V3 phrase = reduced 'which is' clause",
+   "parse": [
+    [
+     "The cloth",
+     "S"
+    ],
+    [
+     "made from silkworm cocoons",
+     "T"
+    ],
+    [
+     "is called",
+     "V"
+    ],
+    [
+     "silk.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The cloth: subject"
+    ],
+    [
+     "T",
+     "made from silkworm cocoons: describes the cloth"
+    ],
+    [
+     "V",
+     "is called: main verb"
+    ]
+   ],
+   "check": "Find the main verb first",
+   "rule": "A past participle after a noun shortens a passive clause (cloth which is made → cloth made).",
+   "why": "'is called' is the main verb, so 'made'",
+   "trap": {
+    "bad": "is made",
+    "badNote": "has the right meaning, but adds a second verb",
+    "good": "made",
+    "goodNote": "= reduced adjective clause"
+   },
+   "others": {
+    "1": "which made = 'which' needs 'is'",
+    "2": "making = active; the cloth does not make anything",
+    "3": "is made = gives the sentence two main verbs"
+   }
+  }
+ },
+ {
+  "id": "P39-S07",
+  "part": "Part A: Structure",
+  "topic": "Adverb Placement (only, even, hardly, ever)",
+  "qtype": "S40",
+  "question": "Sputnik 1 was _______ larger than a beach ball.",
+  "options": [
+   "only slight",
+   "slight only",
+   "slightly only",
+   "only slightly"
+  ],
+  "answer": 3,
+  "explanation": "\"Only\" goes before the word it limits, and the adverb \"slightly\" changes the comparative \"larger,\" so \"only slightly larger\" is correct.",
+  "full": "Sputnik 1 was only slightly larger than a beach ball.",
+  "ex": {
+   "hint": "only + adverb + comparative",
+   "parse": [
+    [
+     "Sputnik 1",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "only slightly larger",
+     "T"
+    ],
+    [
+     "than a beach ball.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Sputnik 1: subject"
+    ],
+    [
+     "T",
+     "only slightly larger: adverbs before a comparative"
+    ]
+   ],
+   "check": "Check the order and the form of the words before the comparative",
+   "rule": "only + the word it limits; adverbs (slightly, much) change comparatives.",
+   "why": "'only slightly larger'",
+   "trap": {
+    "bad": "slightly only",
+    "badNote": "has the right words, but the order is wrong",
+    "good": "only slightly",
+    "goodNote": "= only + slightly"
+   },
+   "others": {
+    "0": "only slight = an adjective cannot change 'larger'",
+    "1": "slight only = wrong form and order",
+    "2": "slightly only = 'only' goes before the word it limits"
+   }
+  }
+ },
+ {
+  "id": "P39-S08",
+  "part": "Part A: Structure",
+  "topic": "Conditional Sentence (if-clause tense)",
+  "qtype": "S14",
+  "question": "If the satellite _______ its orbit, it would burn up in the atmosphere.",
+  "options": [
+   "loses",
+   "lost",
+   "has lost",
+   "would lose"
+  ],
+  "answer": 1,
+  "explanation": "The result uses \"would,\" so the condition is unreal and takes the simple past: \"If the satellite lost its orbit.\"",
+  "full": "If the satellite lost its orbit, it would burn up in the atmosphere.",
+  "ex": {
+   "hint": "If + past, would + base verb",
+   "parse": [
+    [
+     "If the satellite lost its orbit,",
+     "T"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "would burn up",
+     "V"
+    ],
+    [
+     "in the atmosphere.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "lost: past in the if-clause"
+    ],
+    [
+     "V",
+     "would burn up: unreal result"
+    ]
+   ],
+   "check": "Match the if-clause to the result verb",
+   "rule": "Second conditional: If + past, would + base verb.",
+   "why": "'would' in the result needs 'lost'",
+   "trap": {
+    "bad": "loses",
+    "badNote": "is a real-condition form, but the result uses 'would'",
+    "good": "lost",
+    "goodNote": "= past in an unreal condition"
+   },
+   "others": {
+    "0": "loses = goes with 'will', not 'would'",
+    "2": "has lost = present perfect does not fit an unreal condition",
+    "3": "would lose = 'would' does not go in the if-clause"
+   }
+  }
+ },
+ {
+  "id": "P39-S09",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "S22",
+  "question": "Sign language is used _______ by deaf people but also by many hearing people.",
+  "options": [
+   "only not",
+   "both",
+   "not only",
+   "not just only"
+  ],
+  "answer": 2,
+  "explanation": "The second part is \"but also,\" so the first must be \"not only.\"",
+  "full": "Sign language is used not only by deaf people but also by many hearing people.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "Sign language",
+     "S"
+    ],
+    [
+     "is used",
+     "V"
+    ],
+    [
+     "not only by deaf people",
+     "T"
+    ],
+    [
+     "but also by many hearing people.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is used: passive"
+    ],
+    [
+     "T",
+     "not only by deaf people: first part of the pair"
+    ]
+   ],
+   "check": "Find the second part of the pair",
+   "rule": "not only ... but also; both ... and; either ... or.",
+   "why": "'but also' needs 'not only'",
+   "trap": {
+    "bad": "both",
+    "badNote": "is a paired word, but it goes with 'and'",
+    "good": "not only",
+    "goodNote": "= not only"
+   },
+   "others": {
+    "0": "only not = wrong order",
+    "1": "both = pairs with 'and', not 'but also'",
+    "3": "not just only = 'just' and 'only' mean the same thing"
+   }
+  }
+ },
+ {
+  "id": "P39-S10",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "The emperor had his servants _______ the silkworm farms day and night.",
+  "options": [
+   "were guarding",
+   "guarded",
+   "guard",
+   "to guard"
+  ],
+  "answer": 2,
+  "explanation": "In the causative \"have + person + base verb,\" the person does the action, so \"guard\" is correct.",
+  "full": "The emperor had his servants guard the silkworm farms day and night.",
+  "ex": {
+   "hint": "have + person + base verb",
+   "parse": [
+    [
+     "The emperor",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "his servants",
+     "O"
+    ],
+    [
+     "guard",
+     "T"
+    ],
+    [
+     "the silkworm farms day and night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: causative verb"
+    ],
+    [
+     "O",
+     "his servants: the people who act"
+    ],
+    [
+     "T",
+     "guard: base verb"
+    ]
+   ],
+   "check": "Ask who does the action after 'have'",
+   "rule": "have/make/let + person + base verb; get + person + to + verb.",
+   "why": "the servants guard, so 'guard'",
+   "trap": {
+    "bad": "to guard",
+    "badNote": "sounds natural, but 'have' + person takes no 'to'",
+    "good": "guard",
+    "goodNote": "= causative base verb"
+   },
+   "others": {
+    "0": "were guarding = a full verb cannot follow the object",
+    "1": "guarded = the servants did the guarding",
+    "3": "to guard = 'have' + person takes the base verb, not 'to'"
+   }
+  }
+ },
+ {
+  "id": "P39-S11",
+  "part": "Part A: Structure",
+  "topic": "Infinitive or Gerund Phrase as Subject",
+  "qtype": "S37",
+  "question": "_______ sign language takes patience and a lot of practice.",
+  "options": [
+   "Learn",
+   "Learned",
+   "Learning",
+   "Learns"
+  ],
+  "answer": 2,
+  "explanation": "The subject of \"takes\" must be a noun phrase, and the gerund phrase \"Learning sign language\" works as the subject.",
+  "full": "Learning sign language takes patience and a lot of practice.",
+  "ex": {
+   "hint": "gerund phrase as subject",
+   "parse": [
+    [
+     "Learning sign language",
+     "T"
+    ],
+    [
+     "takes",
+     "V"
+    ],
+    [
+     "patience and a lot of practice.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Learning sign language: gerund subject"
+    ],
+    [
+     "V",
+     "takes: singular verb"
+    ]
+   ],
+   "check": "Ask what the subject of the main verb is",
+   "rule": "A gerund phrase can be the subject; it takes a singular verb.",
+   "why": "the subject needs a gerund, so 'Learning'",
+   "trap": {
+    "bad": "Learn",
+    "badNote": "is the right verb, but a base verb cannot be the subject",
+    "good": "Learning",
+    "goodNote": "= gerund subject"
+   },
+   "others": {
+    "0": "Learn = a base verb cannot be the subject here",
+    "1": "Learned = a past form cannot be the subject",
+    "3": "Learns = a verb, not a subject"
+   }
+  }
+ },
+ {
+  "id": "P39-S12",
+  "part": "Part A: Structure",
+  "topic": "Appositive",
+  "qtype": "S08",
+  "question": "Laika, _______, was the first animal to orbit the Earth.",
+  "options": [
+   "she was a dog from Moscow",
+   "was a dog from Moscow",
+   "who a dog from Moscow",
+   "a dog from the streets of Moscow"
+  ],
+  "answer": 3,
+  "explanation": "A noun phrase between commas renames \"Laika,\" so \"a dog from the streets of Moscow\" is correct.",
+  "full": "Laika, a dog from the streets of Moscow, was the first animal to orbit the Earth.",
+  "ex": {
+   "hint": "noun, + appositive noun phrase, + verb",
+   "parse": [
+    [
+     "Laika,",
+     "S"
+    ],
+    [
+     "a dog from the streets of Moscow,",
+     "T"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "the first animal to orbit the Earth.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Laika: subject"
+    ],
+    [
+     "T",
+     "a dog from the streets of Moscow: appositive"
+    ],
+    [
+     "V",
+     "was: main verb"
+    ]
+   ],
+   "check": "Find the main verb, then see what the commas hold",
+   "rule": "An appositive is a noun phrase that renames the noun before it.",
+   "why": "'was' is the main verb, so the blank is a noun phrase",
+   "trap": {
+    "bad": "was a dog from Moscow",
+    "badNote": "has the right meaning, but adds a second verb",
+    "good": "a dog from the streets of Moscow",
+    "goodNote": "= appositive"
+   },
+   "others": {
+    "0": "she was a dog from Moscow = a full clause inside commas with no connector",
+    "1": "was a dog from Moscow = gives the sentence two main verbs",
+    "2": "who a dog from Moscow = 'who' needs a verb"
+   }
+  }
+ },
+ {
+  "id": "P39-S13",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "Because of strong winds, the engineers decided _______ the launch until the next morning.",
+  "options": [
+   "postpone",
+   "to postpone",
+   "postponing",
+   "postponed"
+  ],
+  "answer": 1,
+  "explanation": "\"Decide\" is followed by a to-infinitive, so \"to postpone\" is correct.",
+  "full": "Because of strong winds, the engineers decided to postpone the launch until the next morning.",
+  "ex": {
+   "hint": "decide + to + verb",
+   "parse": [
+    [
+     "Because of strong winds,",
+     "X"
+    ],
+    [
+     "the engineers",
+     "S"
+    ],
+    [
+     "decided",
+     "V"
+    ],
+    [
+     "to postpone",
+     "T"
+    ],
+    [
+     "the launch until the next morning.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "decided: main verb"
+    ],
+    [
+     "T",
+     "to postpone: infinitive after 'decide'"
+    ]
+   ],
+   "check": "Check which verb form follows the main verb",
+   "rule": "decide, plan, hope, refuse + to + verb.",
+   "why": "'decided' needs 'to postpone'",
+   "trap": {
+    "bad": "postponing",
+    "badNote": "is a verb form, but 'decide' takes an infinitive",
+    "good": "to postpone",
+    "goodNote": "= to-infinitive"
+   },
+   "others": {
+    "0": "postpone = needs 'to' after 'decided'",
+    "2": "postponing = 'decide' takes an infinitive",
+    "3": "postponed = past form cannot follow 'decided'"
+   }
+  }
+ },
+ {
+  "id": "P39-S14",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "_______, merchants carried silk, spices and new ideas between China and Europe.",
+  "options": [
+   "The Silk Road along",
+   "Along the Silk Road",
+   "Along of the Silk Road",
+   "It was along the Silk Road"
+  ],
+  "answer": 1,
+  "explanation": "A prepositional phrase, \"Along the Silk Road,\" can begin the sentence before the main clause.",
+  "full": "Along the Silk Road, merchants carried silk, spices and new ideas between China and Europe.",
+  "ex": {
+   "hint": "preposition + noun, main clause",
+   "parse": [
+    [
+     "Along the Silk Road,",
+     "T"
+    ],
+    [
+     "merchants",
+     "S"
+    ],
+    [
+     "carried",
+     "V"
+    ],
+    [
+     "silk, spices and new ideas between China and Europe.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Along the Silk Road: prepositional phrase"
+    ],
+    [
+     "S",
+     "merchants: subject"
+    ]
+   ],
+   "check": "If the main clause is complete, the blank adds a phrase",
+   "rule": "A prepositional phrase can come first, followed by a comma.",
+   "why": "the main clause is complete, so a phrase: 'Along the Silk Road'",
+   "trap": {
+    "bad": "It was along the Silk Road",
+    "badNote": "has the right place, but it adds a second clause",
+    "good": "Along the Silk Road",
+    "goodNote": "= prepositional phrase"
+   },
+   "others": {
+    "0": "The Silk Road along = wrong order",
+    "2": "Along of the Silk Road = 'along' takes no 'of'",
+    "3": "It was along the Silk Road = adds a second clause with no connector"
+   }
+  }
+ },
+ {
+  "id": "P39-S15",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "Gallaudet University, _______ most students are deaf or hard of hearing, is in Washington, D.C.",
+  "options": [
+   "which",
+   "where",
+   "there",
+   "that"
+  ],
+  "answer": 1,
+  "explanation": "The clause has its own subject, \"most students,\" and it describes a place, so \"where\" is correct.",
+  "full": "Gallaudet University, where most students are deaf or hard of hearing, is in Washington, D.C.",
+  "ex": {
+   "hint": "place + where + subject + verb",
+   "parse": [
+    [
+     "Gallaudet University,",
+     "S"
+    ],
+    [
+     "where most students are deaf or hard of hearing,",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "in Washington, D.C.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Gallaudet University: subject"
+    ],
+    [
+     "T",
+     "where most students are deaf: adjective clause"
+    ],
+    [
+     "V",
+     "is: main verb"
+    ]
+   ],
+   "check": "Check whether the clause already has a subject",
+   "rule": "where + S + V for places; which + V (or which + S + V + preposition).",
+   "why": "the clause has a subject and describes a place, so 'where'",
+   "trap": {
+    "bad": "which",
+    "badNote": "refers to a thing, but the clause already has a subject",
+    "good": "where",
+    "goodNote": "= where + S + V"
+   },
+   "others": {
+    "0": "which = needs a preposition ('at which') because 'most students' is already the subject",
+    "2": "there = cannot join two clauses",
+    "3": "that = cannot follow a comma"
+   }
+  }
+ },
+ {
+  "id": "P39-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If a satellite ",
+    "underline": false
+   },
+   {
+    "text": "loses",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "power",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "it",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "would fall",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " slowly back toward Earth.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "loses",
+   "power",
+   "it",
+   "would fall"
+  ],
+  "answer": 3,
+  "correction": "would fall → will fall",
+  "explanation": "The if-clause uses the present, \"loses,\" so this is a real condition and the result takes \"will.\"",
+  "full": "If a satellite loses power, it will fall slowly back toward Earth.",
+  "ex": {
+   "hint": "if + present, will + base verb",
+   "parse": [
+    [
+     "If a satellite loses power,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "will fall",
+     "T"
+    ],
+    [
+     "slowly back toward Earth.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the satellite"
+    ],
+    [
+     "T",
+     "will fall: real result"
+    ]
+   ],
+   "check": "Match the result verb to the if-clause",
+   "rule": "Real condition: if + present, will + base verb.",
+   "why": "'loses' is present, so 'will fall'",
+   "trap": {
+    "bad": "would fall",
+    "badNote": "is a result form, but it goes with an unreal past if-clause",
+    "good": "will fall",
+    "goodNote": "'will fall'"
+   },
+   "others": {
+    "0": "loses: present in the if-clause",
+    "1": "power: noun",
+    "2": "it: subject pronoun"
+   }
+  }
+ },
+ {
+  "id": "P39-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "The satellite sends ",
+    "underline": false
+   },
+   {
+    "text": "back",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "huge",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " amounts of ",
+    "underline": false
+   },
+   {
+    "text": "datas",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " hour.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "back",
+   "huge",
+   "datas",
+   "every"
+  ],
+  "answer": 2,
+  "correction": "datas → data",
+  "explanation": "\"Data\" is already plural (one datum, many data), so it never takes -s.",
+  "full": "The satellite sends back huge amounts of data every hour.",
+  "ex": {
+   "hint": "data (no -s)",
+   "parse": [
+    [
+     "The satellite",
+     "S"
+    ],
+    [
+     "sends back huge amounts",
+     "V"
+    ],
+    [
+     "of data",
+     "T"
+    ],
+    [
+     "every hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "sends: verb"
+    ],
+    [
+     "T",
+     "of data: irregular plural"
+    ]
+   ],
+   "check": "Check irregular plural nouns",
+   "rule": "datum/data, criterion/criteria, phenomenon/phenomena.",
+   "why": "'data' has no -s",
+   "trap": {
+    "bad": "datas",
+    "badNote": "looks plural, but 'data' is already plural",
+    "good": "data",
+    "goodNote": "'data'"
+   },
+   "others": {
+    "0": "back: adverb",
+    "1": "huge: adjective",
+    "3": "every: determiner"
+   }
+  }
+ },
+ {
+  "id": "P39-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "Us",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " engineers ",
+    "underline": false
+   },
+   {
+    "text": "tested",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the satellite ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " six ",
+    "underline": false
+   },
+   {
+    "text": "months",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Us",
+   "tested",
+   "for",
+   "months"
+  ],
+  "answer": 0,
+  "correction": "Us → We",
+  "explanation": "The pronoun is part of the subject, so the subject form \"We\" is needed.",
+  "full": "We engineers tested the satellite for six months.",
+  "ex": {
+   "hint": "subject form: we",
+   "parse": [
+    [
+     "We engineers",
+     "T"
+    ],
+    [
+     "tested",
+     "V"
+    ],
+    [
+     "the satellite for six months.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "We engineers: subject"
+    ],
+    [
+     "V",
+     "tested: verb"
+    ]
+   ],
+   "check": "Remove the noun and test the pronoun alone",
+   "rule": "we/us + noun: use 'we' as a subject, 'us' as an object.",
+   "why": "'We tested', so 'We'",
+   "trap": {
+    "bad": "Us",
+    "badNote": "is a pronoun, but it is the object form",
+    "good": "We",
+    "goodNote": "'We'"
+   },
+   "others": {
+    "1": "tested: simple past",
+    "2": "for: before a length of time",
+    "3": "months: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P39-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Merchants",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " traveled the Silk Road ",
+    "underline": false
+   },
+   {
+    "text": "although",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "dangers",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the long journey.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Merchants",
+   "although",
+   "dangers",
+   "of"
+  ],
+  "answer": 1,
+  "correction": "although → despite",
+  "explanation": "A noun phrase follows, \"the dangers of the long journey,\" so \"although\" should be \"despite.\"",
+  "full": "Merchants traveled the Silk Road despite the dangers of the long journey.",
+  "ex": {
+   "hint": "despite + noun",
+   "parse": [
+    [
+     "Merchants",
+     "S"
+    ],
+    [
+     "traveled the Silk Road",
+     "V"
+    ],
+    [
+     "despite the dangers",
+     "T"
+    ],
+    [
+     "of the long journey.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "traveled: verb"
+    ],
+    [
+     "T",
+     "despite the dangers: preposition + noun"
+    ]
+   ],
+   "check": "Check whether a noun or a clause follows",
+   "rule": "although + S + V; despite + noun.",
+   "why": "a noun follows, so 'despite'",
+   "trap": {
+    "bad": "although",
+    "badNote": "has the right meaning, but it needs a clause",
+    "good": "despite",
+    "goodNote": "'despite'"
+   },
+   "others": {
+    "0": "Merchants: plural subject",
+    "2": "dangers: plural noun",
+    "3": "of: preposition"
+   }
+  }
+ },
+ {
+  "id": "P39-W05",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "amazed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " images ",
+    "underline": false
+   },
+   {
+    "text": "sent",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the satellite ",
+    "underline": false
+   },
+   {
+    "text": "showed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a storm forming over the ocean.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "amazed",
+   "sent",
+   "by",
+   "showed"
+  ],
+  "answer": 0,
+  "correction": "amazed → amazing",
+  "explanation": "The images cause the amazement, so the -ing adjective \"amazing\" is needed.",
+  "full": "The amazing images sent by the satellite showed a storm forming over the ocean.",
+  "ex": {
+   "hint": "cause → -ing adjective",
+   "parse": [
+    [
+     "The amazing images",
+     "T"
+    ],
+    [
+     "sent by the satellite",
+     "X"
+    ],
+    [
+     "showed",
+     "V"
+    ],
+    [
+     "a storm forming over the ocean.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "amazing images: -ing adjective"
+    ],
+    [
+     "V",
+     "showed: main verb"
+    ]
+   ],
+   "check": "Ask whether the noun feels it or causes it",
+   "rule": "-ing = causes the feeling; -ed = feels it.",
+   "why": "images cause amazement, so 'amazing'",
+   "trap": {
+    "bad": "amazed",
+    "badNote": "is an adjective, but it describes a feeling",
+    "good": "amazing",
+    "goodNote": "'amazing'"
+   },
+   "others": {
+    "1": "sent: past participle",
+    "2": "by: preposition",
+    "3": "showed: simple past"
+   }
+  }
+ },
+ {
+  "id": "P39-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The length of the thread ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a ",
+    "underline": false
+   },
+   {
+    "text": "single",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " silk ",
+    "underline": false
+   },
+   {
+    "text": "cocoon",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " often almost one kilometer.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "single",
+   "cocoon",
+   "are"
+  ],
+  "answer": 3,
+  "correction": "are → is",
+  "explanation": "The subject is \"The length,\" which is singular. The phrase \"of the thread in a single silk cocoon\" does not change it, so \"are\" should be \"is.\"",
+  "full": "The length of the thread in a single silk cocoon is often almost one kilometer.",
+  "ex": {
+   "hint": "ignore the phrase between subject and verb",
+   "parse": [
+    [
+     "The length of the thread in a single silk cocoon",
+     "S"
+    ],
+    [
+     "is",
+     "T"
+    ],
+    [
+     "often almost one kilometer.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The length: singular head noun"
+    ],
+    [
+     "T",
+     "is: singular verb"
+    ]
+   ],
+   "check": "Find the head noun before 'of'",
+   "rule": "The verb agrees with the head noun.",
+   "why": "'length' is singular, so 'is'",
+   "trap": {
+    "bad": "are",
+    "badNote": "is a verb, but it is plural",
+    "good": "is",
+    "goodNote": "singular 'is'"
+   },
+   "others": {
+    "0": "in: preposition",
+    "1": "single: adjective",
+    "2": "cocoon: noun"
+   }
+  }
+ },
+ {
+  "id": "P39-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "deaf",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " student took a ",
+    "underline": false
+   },
+   {
+    "text": "two-years",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " course ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " American Sign ",
+    "underline": false
+   },
+   {
+    "text": "Language",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "deaf",
+   "two-years",
+   "in",
+   "Language"
+  ],
+  "answer": 1,
+  "correction": "two-years → two-year",
+  "explanation": "A hyphenated number + noun before a noun stays singular, so \"two-years\" should be \"two-year.\"",
+  "full": "The deaf student took a two-year course in American Sign Language.",
+  "ex": {
+   "hint": "number-noun modifier is singular",
+   "parse": [
+    [
+     "The deaf student",
+     "S"
+    ],
+    [
+     "took",
+     "V"
+    ],
+    [
+     "a two-year course",
+     "T"
+    ],
+    [
+     "in American Sign Language.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "took: verb"
+    ],
+    [
+     "T",
+     "a two-year course: compound modifier"
+    ]
+   ],
+   "check": "Check hyphenated modifiers before a noun",
+   "rule": "a two-year course, a five-minute talk (no -s).",
+   "why": "before 'course', 'two-year'",
+   "trap": {
+    "bad": "two-years",
+    "badNote": "looks plural, but a modifier before a noun stays singular",
+    "good": "two-year",
+    "goodNote": "'two-year'"
+   },
+   "others": {
+    "0": "deaf: adjective",
+    "2": "in: preposition",
+    "3": "Language: noun"
+   }
+  }
+ },
+ {
+  "id": "P39-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "In",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " orbit ",
+    "underline": false
+   },
+   {
+    "text": "around",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the Earth ",
+    "underline": false
+   },
+   {
+    "text": "there is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " thousands of active ",
+    "underline": false
+   },
+   {
+    "text": "satellites",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "In",
+   "around",
+   "there is",
+   "satellites"
+  ],
+  "answer": 2,
+  "correction": "there is → there are",
+  "explanation": "After \"there,\" the verb agrees with the noun that follows, \"thousands of active satellites,\" which is plural.",
+  "full": "In orbit around the Earth there are thousands of active satellites.",
+  "ex": {
+   "hint": "there + be + noun: agree with the noun",
+   "parse": [
+    [
+     "In orbit around the Earth",
+     "X"
+    ],
+    [
+     "there are",
+     "T"
+    ],
+    [
+     "thousands of active satellites.",
+     "S"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "there are: plural verb"
+    ],
+    [
+     "S",
+     "thousands of satellites: real subject"
+    ]
+   ],
+   "check": "After 'there', find the noun the verb agrees with",
+   "rule": "There is + singular; there are + plural.",
+   "why": "'thousands of satellites' is plural, so 'are'",
+   "trap": {
+    "bad": "there is",
+    "badNote": "is a correct form, but it is singular",
+    "good": "there are",
+    "goodNote": "'there are'"
+   },
+   "others": {
+    "0": "In: preposition",
+    "1": "around: preposition",
+    "3": "satellites: plural noun"
+   }
+  }
+ },
+ {
+  "id": "P39-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "A modern satellite camera is ",
+    "underline": false
+   },
+   {
+    "text": "more sharp",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " than ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cameras ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "1960s",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "more sharp",
+   "the",
+   "of",
+   "1960s"
+  ],
+  "answer": 0,
+  "correction": "more sharp → sharper",
+  "explanation": "A short adjective like \"sharp\" forms its comparative with -er, so \"more sharp\" should be \"sharper.\"",
+  "full": "A modern satellite camera is sharper than the cameras of the 1960s.",
+  "ex": {
+   "hint": "short adjective + -er",
+   "parse": [
+    [
+     "A modern satellite camera",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "sharper",
+     "T"
+    ],
+    [
+     "than the cameras of the 1960s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A modern satellite camera: subject"
+    ],
+    [
+     "T",
+     "sharper: comparative"
+    ]
+   ],
+   "check": "Count the syllables in the adjective",
+   "rule": "one syllable → -er (sharper); long adjectives → more (more powerful).",
+   "why": "'sharp' takes -er",
+   "trap": {
+    "bad": "more sharp",
+    "badNote": "is a comparative, but short adjectives take -er",
+    "good": "sharper",
+    "goodNote": "'sharper'"
+   },
+   "others": {
+    "1": "the: article",
+    "2": "of: preposition",
+    "3": "1960s: decade"
+   }
+  }
+ },
+ {
+  "id": "P39-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "For centuries, ",
+    "underline": false
+   },
+   {
+    "text": "no one",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " outside China ",
+    "underline": false
+   },
+   {
+    "text": "knew",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " how to make silk; the Chinese ",
+    "underline": false
+   },
+   {
+    "text": "must",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " have ",
+    "underline": false
+   },
+   {
+    "text": "guard",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the secret carefully.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "no one",
+   "knew",
+   "must",
+   "guard"
+  ],
+  "answer": 3,
+  "correction": "guard → guarded",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" so \"must have guard\" should be \"must have guarded.\"",
+  "full": "For centuries, no one outside China knew how to make silk; the Chinese must have guarded the secret carefully.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "For centuries, no one outside China knew how to make silk;",
+     "X"
+    ],
+    [
+     "the Chinese",
+     "S"
+    ],
+    [
+     "must have guarded",
+     "T"
+    ],
+    [
+     "the secret carefully.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Chinese: subject"
+    ],
+    [
+     "T",
+     "must have guarded: conclusion about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "must have + V3 = sure it happened.",
+   "why": "'have' needs 'guarded'",
+   "trap": {
+    "bad": "guard",
+    "badNote": "is the base verb, but 'have' needs the past participle",
+    "good": "guarded",
+    "goodNote": "'guarded'"
+   },
+   "others": {
+    "0": "no one: subject pronoun",
+    "1": "knew: simple past",
+    "2": "must: modal"
+   }
+  }
+ },
+ {
+  "id": "P39-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "The two ",
+    "underline": false
+   },
+   {
+    "text": "satellites",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "share",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the same orbit, but ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " has ",
+    "underline": false
+   },
+   {
+    "text": "it's",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " own antenna.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "satellites",
+   "share",
+   "each",
+   "it's"
+  ],
+  "answer": 3,
+  "correction": "it's → its",
+  "explanation": "\"It's\" means \"it is.\" The possessive form is \"its,\" so \"it's own antenna\" should be \"its own antenna.\"",
+  "full": "The two satellites share the same orbit, but each has its own antenna.",
+  "ex": {
+   "hint": "possessive its (no apostrophe)",
+   "parse": [
+    [
+     "The two satellites share the same orbit,",
+     "X"
+    ],
+    [
+     "but each",
+     "S"
+    ],
+    [
+     "has",
+     "V"
+    ],
+    [
+     "its own antenna.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "each: singular subject"
+    ],
+    [
+     "T",
+     "its own antenna: possessive"
+    ]
+   ],
+   "check": "Ask whether the word means 'it is'",
+   "rule": "its = belonging to it; it's = it is.",
+   "why": "it means 'belonging to it', so 'its'",
+   "trap": {
+    "bad": "it's",
+    "badNote": "sounds the same, but it means 'it is'",
+    "good": "its",
+    "goodNote": "'its'"
+   },
+   "others": {
+    "0": "satellites: plural noun",
+    "1": "share: plural verb",
+    "2": "each: singular pronoun"
+   }
+  }
+ },
+ {
+  "id": "P39-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "robes",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " were ",
+    "underline": false
+   },
+   {
+    "text": "weaved",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the finest silk ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the empire.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "robes",
+   "weaved",
+   "from",
+   "in"
+  ],
+  "answer": 1,
+  "correction": "weaved → woven",
+  "explanation": "The passive needs the past participle, and the past participle of \"weave\" is \"woven.\"",
+  "full": "The robes were woven from the finest silk in the empire.",
+  "ex": {
+   "hint": "were + V3 (weave-wove-woven)",
+   "parse": [
+    [
+     "The robes",
+     "S"
+    ],
+    [
+     "were woven",
+     "T"
+    ],
+    [
+     "from the finest silk in the empire.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The robes: receive the action"
+    ],
+    [
+     "T",
+     "were woven: passive"
+    ]
+   ],
+   "check": "After be in a passive, check for the past participle",
+   "rule": "weave-wove-woven.",
+   "why": "the passive needs 'woven'",
+   "trap": {
+    "bad": "weaved",
+    "badNote": "looks regular, but 'weave' is irregular",
+    "good": "woven",
+    "goodNote": "'woven'"
+   },
+   "others": {
+    "0": "robes: plural noun",
+    "2": "from: preposition",
+    "3": "in: preposition"
+   }
+  }
+ },
+ {
+  "id": "P39-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "engineers",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " were ",
+    "underline": false
+   },
+   {
+    "text": "in charge for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the launch ",
+    "underline": false
+   },
+   {
+    "text": "worked",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " through the night.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "engineers",
+   "who",
+   "in charge for",
+   "worked"
+  ],
+  "answer": 2,
+  "correction": "in charge for → in charge of",
+  "explanation": "The fixed expression is \"in charge of,\" so \"in charge for\" should be \"in charge of.\"",
+  "full": "The engineers who were in charge of the launch worked through the night.",
+  "ex": {
+   "hint": "in charge of",
+   "parse": [
+    [
+     "The engineers",
+     "S"
+    ],
+    [
+     "who were in charge of the launch",
+     "T"
+    ],
+    [
+     "worked",
+     "V"
+    ],
+    [
+     "through the night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "in charge of: fixed expression"
+    ],
+    [
+     "V",
+     "worked: main verb"
+    ]
+   ],
+   "check": "Check the preposition in fixed expressions",
+   "rule": "in charge of, in favor of, on behalf of.",
+   "why": "the expression is 'in charge of'",
+   "trap": {
+    "bad": "in charge for",
+    "badNote": "is a preposition, but not the one in this phrase",
+    "good": "in charge of",
+    "goodNote": "'in charge of'"
+   },
+   "others": {
+    "0": "engineers: plural noun",
+    "1": "who: relative pronoun",
+    "3": "worked: simple past"
+   }
+  }
+ },
+ {
+  "id": "P39-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "Today ",
+    "underline": false
+   },
+   {
+    "text": "Europe",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " has ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " silkworm farms ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " it ",
+    "underline": false
+   },
+   {
+    "text": "did",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a century ago.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Europe",
+   "less",
+   "than",
+   "did"
+  ],
+  "answer": 1,
+  "correction": "less → fewer",
+  "explanation": "\"Farms\" is a countable plural noun, so \"less farms\" should be \"fewer farms.\"",
+  "full": "Today Europe has fewer silkworm farms than it did a century ago.",
+  "ex": {
+   "hint": "fewer + plural countable noun",
+   "parse": [
+    [
+     "Today Europe",
+     "S"
+    ],
+    [
+     "has",
+     "V"
+    ],
+    [
+     "fewer silkworm farms",
+     "T"
+    ],
+    [
+     "than it did a century ago.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "has: verb"
+    ],
+    [
+     "T",
+     "fewer silkworm farms: countable"
+    ]
+   ],
+   "check": "Check whether the noun can be counted",
+   "rule": "fewer + plural noun; less + uncountable noun.",
+   "why": "'farms' can be counted, so 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "means a smaller quantity, but it is for uncountable nouns",
+    "good": "fewer",
+    "goodNote": "'fewer'"
+   },
+   "others": {
+    "0": "Europe: subject",
+    "2": "than: comparison word",
+    "3": "did: stands for 'had'"
+   }
+  }
+ },
+ {
+  "id": "P39-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "signal",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " was ",
+    "underline": false
+   },
+   {
+    "text": "very weak",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " reach the station ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the ground.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "signal",
+   "very weak",
+   "to",
+   "on"
+  ],
+  "answer": 1,
+  "correction": "very weak → too weak",
+  "explanation": "Before \"to + verb,\" \"too\" shows that something is more than enough to stop a result. \"Very weak to reach\" should be \"too weak to reach.\"",
+  "full": "The signal was too weak to reach the station on the ground.",
+  "ex": {
+   "hint": "too + adjective + to + verb",
+   "parse": [
+    [
+     "The signal",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "too weak",
+     "T"
+    ],
+    [
+     "to reach the station on the ground.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The signal: subject"
+    ],
+    [
+     "T",
+     "too weak: too + adjective"
+    ]
+   ],
+   "check": "If 'to + verb' follows, check for 'too' or 'enough'",
+   "rule": "too + adjective + to (it could not); adjective + enough + to (it could).",
+   "why": "the signal could not reach, so 'too weak'",
+   "trap": {
+    "bad": "very weak",
+    "badNote": "makes the adjective stronger, but it cannot take 'to + verb'",
+    "good": "too weak",
+    "goodNote": "'too weak'"
+   },
+   "others": {
+    "0": "signal: noun",
+    "2": "to: infinitive marker",
+    "3": "on: preposition"
+   }
+  }
+ },
+ {
+  "id": "P39-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "students",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "showed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " great ",
+    "underline": false
+   },
+   {
+    "text": "interest for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " learning sign ",
+    "underline": false
+   },
+   {
+    "text": "language",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "students",
+   "showed",
+   "interest for",
+   "language"
+  ],
+  "answer": 2,
+  "correction": "interest for → interest in",
+  "explanation": "The noun \"interest\" takes the preposition \"in,\" so \"interest for\" should be \"interest in.\"",
+  "full": "The students showed great interest in learning sign language.",
+  "ex": {
+   "hint": "interest in",
+   "parse": [
+    [
+     "The students",
+     "S"
+    ],
+    [
+     "showed",
+     "V"
+    ],
+    [
+     "great interest in",
+     "T"
+    ],
+    [
+     "learning sign language.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "showed: verb"
+    ],
+    [
+     "T",
+     "interest in: noun + preposition"
+    ]
+   ],
+   "check": "Check the preposition after the noun",
+   "rule": "interest in, reason for, cause of, solution to.",
+   "why": "the noun takes 'in'",
+   "trap": {
+    "bad": "interest for",
+    "badNote": "is a preposition, but not the one 'interest' takes",
+    "good": "interest in",
+    "goodNote": "'interest in'"
+   },
+   "others": {
+    "0": "students: plural noun",
+    "1": "showed: simple past",
+    "3": "language: noun"
+   }
+  }
+ },
+ {
+  "id": "P39-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "The engineers ",
+    "underline": false
+   },
+   {
+    "text": "carefully",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "sat",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the satellite ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "top",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of the rocket.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "carefully",
+   "sat",
+   "on",
+   "top"
+  ],
+  "answer": 1,
+  "correction": "sat → set",
+  "explanation": "\"Sit\" has no object; \"set\" means \"put\" and takes one. The engineers put the satellite somewhere, so \"sat\" should be \"set.\"",
+  "full": "The engineers carefully set the satellite on top of the rocket.",
+  "ex": {
+   "hint": "set (+ object) vs. sit (no object)",
+   "parse": [
+    [
+     "The engineers",
+     "S"
+    ],
+    [
+     "carefully set",
+     "T"
+    ],
+    [
+     "the satellite",
+     "O"
+    ],
+    [
+     "on top of the rocket.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "set: verb with an object"
+    ],
+    [
+     "O",
+     "the satellite: object"
+    ]
+   ],
+   "check": "Check whether an object follows the verb",
+   "rule": "sit-sat-sat (no object); set-set-set (+ object).",
+   "why": "an object follows, so 'set'",
+   "trap": {
+    "bad": "sat",
+    "badNote": "is a real verb, but it cannot take an object",
+    "good": "set",
+    "goodNote": "'set'"
+   },
+   "others": {
+    "0": "carefully: adverb",
+    "2": "on: preposition",
+    "3": "top: in 'on top of'"
+   }
+  }
+ },
+ {
+  "id": "P39-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "invent",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of new satellites ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "made",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " weather forecasts ",
+    "underline": false
+   },
+   {
+    "text": "more",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " accurate.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "invent",
+   "has",
+   "made",
+   "more"
+  ],
+  "answer": 0,
+  "correction": "invent → invention",
+  "explanation": "After \"The\" and before \"of,\" a noun is needed, so the verb \"invent\" should be \"invention.\"",
+  "full": "The invention of new satellites has made weather forecasts more accurate.",
+  "ex": {
+   "hint": "the + noun + of",
+   "parse": [
+    [
+     "The invention of new satellites",
+     "T"
+    ],
+    [
+     "has made",
+     "V"
+    ],
+    [
+     "weather forecasts more accurate.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The invention: noun subject"
+    ],
+    [
+     "V",
+     "has made: verb"
+    ]
+   ],
+   "check": "Ask what word form goes after 'the'",
+   "rule": "the + noun (the invention, not the invent).",
+   "why": "a noun is needed, so 'invention'",
+   "trap": {
+    "bad": "invent",
+    "badNote": "is a verb, but the subject needs a noun",
+    "good": "invention",
+    "goodNote": "noun 'invention'"
+   },
+   "others": {
+    "1": "has: singular helper",
+    "2": "made: past participle",
+    "3": "more: comparative"
+   }
+  }
+ },
+ {
+  "id": "P39-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "The silkworm, ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " feeds ",
+    "underline": false
+   },
+   {
+    "text": "only",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on mulberry leaves, ",
+    "underline": false
+   },
+   {
+    "text": "spins",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cocoon in about three days.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "only",
+   "spins",
+   "its"
+  ],
+  "answer": 0,
+  "correction": "that → which",
+  "explanation": "A clause between commas adds extra information, and \"that\" cannot be used there. \"That\" should be \"which.\"",
+  "full": "The silkworm, which feeds only on mulberry leaves, spins its cocoon in about three days.",
+  "ex": {
+   "hint": "comma + which (not that)",
+   "parse": [
+    [
+     "The silkworm,",
+     "S"
+    ],
+    [
+     "which feeds only on mulberry leaves,",
+     "T"
+    ],
+    [
+     "spins",
+     "V"
+    ],
+    [
+     "its cocoon in about three days.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "which feeds: non-defining clause"
+    ],
+    [
+     "V",
+     "spins: main verb"
+    ]
+   ],
+   "check": "If the clause is between commas, check the relative pronoun",
+   "rule": "Use which (not that) after a comma.",
+   "why": "the clause is between commas, so 'which'",
+   "trap": {
+    "bad": "that",
+    "badNote": "is a relative pronoun, but it cannot follow a comma",
+    "good": "which",
+    "goodNote": "'which'"
+   },
+   "others": {
+    "1": "only: limiting adverb",
+    "2": "spins: singular verb",
+    "3": "its: possessive"
+   }
+  }
+ },
+ {
+  "id": "P39-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "The deaf ",
+    "underline": false
+   },
+   {
+    "text": "students",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the class ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " signed jokes to ",
+    "underline": false
+   },
+   {
+    "text": "themselves",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " across the room.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "students",
+   "in",
+   "often",
+   "themselves"
+  ],
+  "answer": 3,
+  "correction": "themselves → one another",
+  "explanation": "The students signed jokes to the others, so \"one another\" is needed, not \"themselves.\"",
+  "full": "The deaf students in the class often signed jokes to one another across the room.",
+  "ex": {
+   "hint": "between members → one another",
+   "parse": [
+    [
+     "The deaf students in the class",
+     "S"
+    ],
+    [
+     "often signed jokes",
+     "V"
+    ],
+    [
+     "to one another",
+     "T"
+    ],
+    [
+     "across the room.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "signed: verb"
+    ],
+    [
+     "T",
+     "to one another: reciprocal pronoun"
+    ]
+   ],
+   "check": "Ask whether the action goes back to the subject or between people",
+   "rule": "each other/one another = between people; themselves = back to the subject.",
+   "why": "they signed to one another, so 'one another'",
+   "trap": {
+    "bad": "themselves",
+    "badNote": "is an object pronoun, but it does not show an exchange",
+    "good": "one another",
+    "goodNote": "'one another'"
+   },
+   "others": {
+    "0": "students: plural noun",
+    "1": "in: preposition",
+    "2": "often: adverb"
+   }
+  }
+ },
+ {
+  "id": "P39-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "The satellite's ",
+    "underline": false
+   },
+   {
+    "text": "signal",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "completely and totally",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "lost",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " for an hour.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "signal",
+   "was",
+   "completely and totally",
+   "lost"
+  ],
+  "answer": 2,
+  "correction": "completely and totally → completely",
+  "explanation": "\"Completely\" and \"totally\" mean the same thing, so using both is redundant.",
+  "full": "The satellite's signal was completely lost for an hour.",
+  "ex": {
+   "hint": "no repeated meaning",
+   "parse": [
+    [
+     "The satellite's signal",
+     "S"
+    ],
+    [
+     "was completely lost",
+     "T"
+    ],
+    [
+     "for an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The signal: subject"
+    ],
+    [
+     "T",
+     "completely lost: one adverb"
+    ]
+   ],
+   "check": "Look for two words that mean the same thing",
+   "rule": "Avoid redundancy (completely and totally, return back).",
+   "why": "the two adverbs repeat each other",
+   "trap": {
+    "bad": "completely and totally",
+    "badNote": "sounds strong, but it says the same thing twice",
+    "good": "completely",
+    "goodNote": "one adverb"
+   },
+   "others": {
+    "0": "signal: noun",
+    "1": "was: helper",
+    "3": "lost: past participle"
+   }
+  }
+ },
+ {
+  "id": "P39-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "Neither the ground station ",
+    "underline": false
+   },
+   {
+    "text": "nor",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the satellites ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "reported",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "any",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " problems.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "nor",
+   "has",
+   "reported",
+   "any"
+  ],
+  "answer": 1,
+  "correction": "has → have",
+  "explanation": "With \"neither ... nor,\" the verb agrees with the nearer subject, \"the satellites,\" which is plural, so \"has\" should be \"have.\"",
+  "full": "Neither the ground station nor the satellites have reported any problems.",
+  "ex": {
+   "hint": "neither A nor B + verb agrees with B",
+   "parse": [
+    [
+     "Neither the ground station nor the satellites",
+     "S"
+    ],
+    [
+     "have reported",
+     "T"
+    ],
+    [
+     "any problems.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the satellites: nearer subject, plural"
+    ],
+    [
+     "T",
+     "have reported: plural verb"
+    ]
+   ],
+   "check": "With neither/nor, find the subject nearest the verb",
+   "rule": "Neither A nor B: the verb agrees with B.",
+   "why": "'the satellites' is plural, so 'have'",
+   "trap": {
+    "bad": "has",
+    "badNote": "agrees with 'the ground station', but the nearer subject decides",
+    "good": "have",
+    "goodNote": "plural 'have'"
+   },
+   "others": {
+    "0": "nor: part of the pair",
+    "2": "reported: past participle",
+    "3": "any: determiner"
+   }
+  }
+ },
+ {
+  "id": "P39-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "Sign languages ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "just",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " rich and complex ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " spoken languages.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "just",
+   "as",
+   "than"
+  ],
+  "answer": 3,
+  "correction": "than → as",
+  "explanation": "The pattern is \"as ... as,\" so \"as rich and complex than\" should be \"as rich and complex as.\"",
+  "full": "Sign languages are just as rich and complex as spoken languages.",
+  "ex": {
+   "hint": "as + adjective + as",
+   "parse": [
+    [
+     "Sign languages",
+     "S"
+    ],
+    [
+     "are just as rich and complex",
+     "V"
+    ],
+    [
+     "as spoken languages.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are as rich: equal comparison"
+    ],
+    [
+     "T",
+     "as spoken languages: second 'as'"
+    ]
+   ],
+   "check": "Match the two parts of the comparison",
+   "rule": "as ... as (equal); -er/more ... than (not equal).",
+   "why": "'as rich' needs 'as'",
+   "trap": {
+    "bad": "than",
+    "badNote": "is a comparison word, but it goes with -er or more",
+    "good": "as",
+    "goodNote": "'as'"
+   },
+   "others": {
+    "0": "are: plural verb",
+    "1": "just: adverb meaning 'exactly'",
+    "2": "as: first part of the pair"
+   }
+  }
+ },
+ {
+  "id": "P39-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "Unlike ",
+    "underline": false
+   },
+   {
+    "text": "a weather satellite",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the orbit of a GPS satellite ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "higher",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a weather satellite",
+   "is",
+   "much",
+   "higher"
+  ],
+  "answer": 0,
+  "correction": "a weather satellite → that of a weather satellite",
+  "explanation": "The sentence compares a satellite with an orbit, two unlike things. It should compare orbit with orbit: \"Unlike that of a weather satellite.\"",
+  "full": "Unlike that of a weather satellite, the orbit of a GPS satellite is much higher.",
+  "ex": {
+   "hint": "compare like with like → that of",
+   "parse": [
+    [
+     "Unlike that of a weather satellite,",
+     "T"
+    ],
+    [
+     "the orbit of a GPS satellite",
+     "S"
+    ],
+    [
+     "is much higher.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "that of a weather satellite: its orbit"
+    ],
+    [
+     "S",
+     "the orbit: thing compared"
+    ]
+   ],
+   "check": "Ask what exactly is being compared",
+   "rule": "Compare the same kind of thing (the orbit of X vs. that of Y).",
+   "why": "it compares orbits, so 'that of a weather satellite'",
+   "trap": {
+    "bad": "a weather satellite",
+    "badNote": "names a satellite, but the comparison is about orbits",
+    "good": "that of a weather satellite",
+    "goodNote": "'that of'"
+   },
+   "others": {
+    "1": "is: singular verb",
+    "2": "much: makes the comparison stronger",
+    "3": "higher: comparative"
+   }
+  }
+ },
+ {
+  "id": "P39-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "In the 1800s, deaf ",
+    "underline": false
+   },
+   {
+    "text": "students",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "could",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "not hardly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " use sign language ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " class.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "students",
+   "could",
+   "not hardly",
+   "in"
+  ],
+  "answer": 2,
+  "correction": "not hardly → hardly",
+  "explanation": "\"Hardly\" is already negative, so \"not hardly\" is a double negative. Remove \"not.\"",
+  "full": "In the 1800s, deaf students could hardly use sign language in class.",
+  "ex": {
+   "hint": "hardly is negative; no 'not'",
+   "parse": [
+    [
+     "In the 1800s,",
+     "X"
+    ],
+    [
+     "deaf students",
+     "S"
+    ],
+    [
+     "could hardly use",
+     "T"
+    ],
+    [
+     "sign language in class.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "deaf students: subject"
+    ],
+    [
+     "T",
+     "could hardly use: one negative word"
+    ]
+   ],
+   "check": "Look for two negative words together",
+   "rule": "hardly, scarcely, barely already make a sentence negative.",
+   "why": "'hardly' is negative, so remove 'not'",
+   "trap": {
+    "bad": "not hardly",
+    "badNote": "makes it negative, but 'hardly' already does",
+    "good": "hardly",
+    "goodNote": "one negative"
+   },
+   "others": {
+    "0": "students: plural noun",
+    "1": "could: modal",
+    "3": "in: preposition"
+   }
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -217991,6 +221453,52 @@ const testPackages = [
    "P38-W23",
    "P38-W24",
    "P38-W25"
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Test 39 — Satellites, Silk & Sign Language",
+  "questionIds": [
+   "P39-S01",
+   "P39-S02",
+   "P39-S03",
+   "P39-S04",
+   "P39-S05",
+   "P39-S06",
+   "P39-S07",
+   "P39-S08",
+   "P39-S09",
+   "P39-S10",
+   "P39-S11",
+   "P39-S12",
+   "P39-S13",
+   "P39-S14",
+   "P39-S15",
+   "P39-W01",
+   "P39-W02",
+   "P39-W03",
+   "P39-W04",
+   "P39-W05",
+   "P39-W06",
+   "P39-W07",
+   "P39-W08",
+   "P39-W09",
+   "P39-W10",
+   "P39-W11",
+   "P39-W12",
+   "P39-W13",
+   "P39-W14",
+   "P39-W15",
+   "P39-W16",
+   "P39-W17",
+   "P39-W18",
+   "P39-W19",
+   "P39-W20",
+   "P39-W21",
+   "P39-W22",
+   "P39-W23",
+   "P39-W24",
+   "P39-W25"
   ]
  }
 ];
