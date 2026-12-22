@@ -902,7 +902,7 @@ const ROLE_NAMES = { S: "Subject", V: "Verb", O: "Object", T: "Tested", X: "Extr
 const ROLE_TAGS = { S: "S", V: "V", O: "O", T: "🎯", X: "" };
 const ROLE_CLASS = { S: "rs", V: "rv", O: "ro", T: "rt", X: "rx" };
 const capFirst = s => { s = String(s || "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : s; };
-const endDot = s => (/[.!?)"']$/.test(s) ? s : s + ".");
+const endDot = s => (/[.!?]["')]*$/.test(s) ? s : s + ".");
 const sectionName = q => (isStructure(q) ? "Structure" : "Written Expression");
 
 // Wrong form → right form, from a correction like "make → makes"

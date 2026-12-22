@@ -8,7 +8,9 @@ It currently has **40 tests x 40 questions = 1600 unique questions**, plus **15 
 - **40 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
 - **Slightly harder than the real test.** Sentences are longer and more academic, and the distractors are plausible. Every question still has exactly one correct answer.
 - **Balanced answer keys.** Correct answers are spread evenly across A–D in each part.
-- **Step-by-step explanations.** Every question names the grammar point it tests. The full breakdown marks the subject, verb, object and tested part of the sentence, crosses out the extra words, then gives the rule, the trap, the corrected sentence and why each other option is wrong.
+- **Step-by-step explanations.** After each answer you see the section and topic, whether your answer is right, a one-line answer, and an Identification block: the key rule, a colour sentence map (subject, verb, object, the tested part and crossed-out extra words), short S/V/🎯 notes, what to check first, and a word table with signal words. A Word Signals box shows the words in the sentence that point to the answer, and Other Options says why each other choice is wrong (or, in Written Expression, already correct). Show details opens the full rule, the correct sentence and the trap.
+- **Rule cards.** Every one of the 105 grammar topics has a short rule card (rule, pattern, right and wrong examples, a tip and signal words), opened from any explanation or from the Weak topics screen.
+- **Weak topics.** The 📊 screen tracks every question you submit and shows each topic's accuracy, wrong answers, how many of its questions you have tried and your last five answers, labelled Weak, Improving, Strong or Few answers. Filter by Structure, Written Expression or Tenses, sort by weakest, most wrong or least practised, and practise 10 questions of a topic (the ones you got wrong first). The history syncs to your account with the rest of your progress.
 - **General and Tenses.** The Tests list has two filters: General (the full tests) and Tenses, with fifteen 40-question sets where every question tests a verb tense (present, past and future forms, perfect and progressive aspects, time clauses, reported speech, conditionals, wish, used to, passive tenses and more). Each set has 15 Structure and 25 Written Expression questions with the same step-by-step explanations, and the 30 tense types also appear under Tenses in the topic filter.
 - **Two modes.**
   - Practice Mode gives instant feedback after each question.
@@ -116,6 +118,7 @@ index.html     Page layout
 style.css      Styles
 app.js         App logic: home, test cards, modes, autosave, flags, scoring, review
 questions.js   Question data (masterQuestions + testPackages + tensesPackages)
+rules.js       Rule cards, one per topic (ruleCards)
 config.js      Supabase project URL and publishable key
 sync.js        Sign-in screen and progress sync; starts app.js after sign-in
 auth.css       Styles for the sign-in screen and account button
@@ -127,7 +130,7 @@ supabase-setup.sql  Table and row-level security for synced progress
 
 All content lives in `questions.js`:
 
-- `masterQuestions` is the list of every question. Each question has an `id` (for example `P30-S01`), a `part`, a `topic` (the question type), a `qtype` code, `options`, an `answer` index (0 = A … 3 = D) and an `explanation`.
+- `masterQuestions` is the list of every question. Each question has an `id` (for example `P30-S01`), a `part`, a `topic` (the question type), a `qtype` code, `options`, an `answer` index (0 = A … 3 = D), an `explanation` and an `ex` object for the step-by-step explanation (`hint`, `parse`, `tested`, `check`, `rule`, `why`, `trap`, `others`, plus `trole`, `words`, `signals` and `ws` for the word table, signal words and Word Signals box).
   - Structure questions have a `question` with one `_______` blank.
   - Written Expression questions have `sentenceParts` (four underlined parts labeled A–D) and a `correction`.
 - `testPackages` lists each test as `{ id, name, questionIds }`.
