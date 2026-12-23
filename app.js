@@ -1311,7 +1311,7 @@ function renderExplainLR(q, selected) {
   }
   return `
   <div class="ex2">
-    <div class="ex2-sec"><div class="m">Section</div><b>${sectionName(q)} · ${escHtml(q.part)} · ${escHtml(stripTopic(q.topic))}</b></div>
+    <div class="ex2-sec"><div class="m">Section</div><b>${sectionName(q)} · ${escHtml(q.part.replace(/^Reading: /, ""))} · ${escHtml(stripTopic(q.topic))}</b></div>
     ${yours}
     ${ans}
     <div class="ex2-idn"><div class="ex2-h">🧭 Identification</div>
