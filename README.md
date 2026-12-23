@@ -1,4 +1,4 @@
-# TOEFL ITP Structure & Written Expression Practice
+# TOEFL ITP Practice: Listening, Structure & Reading
 
 A free, static web app for practicing **TOEFL ITP Section 2 (Structure and Written Expression)**.
 It currently has **40 tests x 40 questions = 1600 unique questions**, plus **15 Tenses sets x 40 = 600 questions** where every question tests a verb tense, and an English explanation for every question.
@@ -57,6 +57,14 @@ It currently has **40 tests x 40 questions = 1600 unique questions**, plus **15 
 | | | 38 | Glaciers, Chess & Public Health |
 | | | 39 | Satellites, Silk & Sign Language |
 | | | 40 | Caves, Comics & Climate Policy |
+
+## Listening and Reading
+
+- **Listening 01 — Astronomy & Space** (Section 1, 50 questions): Part A has 30 short conversations, Part B two longer conversations and Part C three talks, 4 questions each. The audio is real MP3 files in `audio/l01/`, made with the open Kokoro text-to-speech model (Apache-2.0) with different voices for the man, the woman, the lecturers and the narrator. In practice mode you can replay and slow down a recording and read the transcript after you answer. In a timed test each recording plays once and the questions are spoken, not printed, like the real test.
+- **Reading 01 — Astronomy & Space** (Section 3, 50 questions): 5 passages with 10 questions each (main idea, vocabulary, detail, NOT/EXCEPT, inference, reference, purpose, organization, tone, following topic). The word a question points to is highlighted in the passage; after you answer, the sentence that proves the answer is marked too.
+- Every question has the same kind of explanation: Identification with the proof sentence from the recording or passage, Word Signals, Other Options, the strategy, the trap and a rule card for each of the 31 question types. The types also appear under Listening and Reading in the topic filter and in Weak topics.
+- Score estimates: Listening on the 31–68 scale, Reading on the 31–67 scale. Timed Reading runs 55 minutes.
+- Data is in `lr.js` (built from the source JSON by `build_lr.py`, not edited by hand).
 
 ## Tenses sets
 

@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#1e40af" />
-  <meta name="description" content="TOEFL ITP Section 2 practice tests: Structure and Written Expression, with step-by-step explanations." />
-  <title>TOEFL ITP Structure &amp; Written Expression Practice Tests</title>
+  <meta name="description" content="TOEFL ITP practice tests: Listening, Structure and Written Expression, and Reading, with step-by-step explanations." />
+  <title>TOEFL ITP Practice Tests: Listening, Structure &amp; Reading</title>
   <script>
     // Apply saved theme and text size before the page paints, so there is no flash.
     (function () {
@@ -25,7 +25,7 @@
   <header class="app-header">
     <button type="button" class="brand" id="brand-btn" aria-label="Go to Home">
       <span class="badge">TOEFL ITP®</span>
-      <span class="brand-title">Practice Tests<span class="brand-sub"> · Structure &amp; Written Expression</span></span>
+      <span class="brand-title">Practice Tests<span class="brand-sub"> · Listening, Structure &amp; Reading</span></span>
     </button>
     <div class="header-tools">
       <div id="timer-box" class="timer" hidden><span class="timer-icon" aria-hidden="true">⏱</span><span id="timer-display">25:00</span></div>
@@ -78,8 +78,10 @@
         <div class="seg" role="group" aria-label="Test type">
           <button type="button" class="seg-btn active" data-group="general" aria-pressed="true">General</button>
           <button type="button" class="seg-btn" data-group="tenses" aria-pressed="false">Tenses</button>
+          <button type="button" class="seg-btn" data-group="listening" aria-pressed="false">Listening</button>
+          <button type="button" class="seg-btn" data-group="reading" aria-pressed="false">Reading</button>
         </div>
-        <p id="group-note" class="panel-sub" hidden>Every question in these sets tests a verb tense, in both Structure and Written Expression.</p>
+        <p id="group-note" class="panel-sub" hidden></p>
         <div class="chips" role="group" aria-label="Filter tests">
           <button type="button" class="chip active" data-filter="all" aria-pressed="true">All</button>
           <button type="button" class="chip" data-filter="new" aria-pressed="false">Not started</button>
@@ -100,7 +102,7 @@
         <div id="weak-list" class="weak-list"></div>
         <button type="button" id="missed-btn" class="btn btn-outline btn-block" hidden>Practice my missed questions</button>
         <div class="topic-picker">
-          <label for="topic-filter">Practice one grammar topic</label>
+          <label for="topic-filter">Practice one topic</label>
           <div class="topic-row">
             <select id="topic-filter"><option value="all" id="all-option">All questions</option></select>
             <button type="button" id="topic-start-btn" class="btn btn-primary">Start</button>
@@ -131,6 +133,8 @@
             <button type="button" class="chip" data-wk-filter="structure" aria-pressed="false">Structure</button>
             <button type="button" class="chip" data-wk-filter="written" aria-pressed="false">Written Expression</button>
             <button type="button" class="chip" data-wk-filter="tenses" aria-pressed="false">Tenses</button>
+            <button type="button" class="chip" data-wk-filter="listening" aria-pressed="false">Listening</button>
+            <button type="button" class="chip" data-wk-filter="reading" aria-pressed="false">Reading</button>
           </div>
           <label class="wk-sort-label">Sort
             <select id="wk-sort">
@@ -166,6 +170,7 @@
         </div>
 
         <p id="q-instruction" class="instruction-text"></p>
+        <div id="q-media" class="q-media" hidden></div>
         <div id="q-prompt" class="question-prompt"></div>
         <div id="options-container" class="options-list" role="group" aria-label="Answer choices"></div>
 
@@ -181,7 +186,7 @@
           <button type="button" id="next-btn" class="btn btn-primary">Next →</button>
           <button type="button" id="finish-btn" class="btn btn-primary" hidden>Finish</button>
         </div>
-        <p class="kbd-hint">Keyboard: <kbd>A</kbd>–<kbd>D</kbd> choose · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>F</kbd> flag</p>
+        <p class="kbd-hint">Keyboard: <kbd>A</kbd>–<kbd>D</kbd> choose · <kbd>←</kbd> <kbd>→</kbd> move · <kbd>F</kbd> flag · <kbd>P</kbd> play</p>
       </div>
 
       <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
@@ -268,6 +273,7 @@
 
   <script src="questions.js"></script>
   <script src="rules.js"></script>
+  <script src="lr.js"></script>
   <script src="config.js"></script>
   <script src="vendor/supabase.js"></script>
   <!-- sync.js signs in, loads progress from the account, then starts app.js -->
