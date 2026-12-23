@@ -1,17 +1,17 @@
 # TOEFL ITP Practice: Listening, Structure & Reading
 
 A free, static web app for practicing **TOEFL ITP Section 2 (Structure and Written Expression)**.
-It currently has **45 tests x 40 questions = 1800 unique questions**, plus **15 Tenses sets x 40 = 600 questions** where every question tests a verb tense, and an English explanation for every question.
+It currently has **50 tests x 40 questions = 2000 unique questions**, plus **20 Tenses sets x 40 = 800 questions** where every question tests a verb tense, and an English explanation for every question.
 
 ## Features
 
-- **45 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
+- **50 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
 - **Slightly harder than the real test.** Sentences are longer and more academic, and the distractors are plausible. Every question still has exactly one correct answer.
 - **Balanced answer keys.** Correct answers are spread evenly across A–D in each part.
 - **Step-by-step explanations.** After each answer you see the section and topic, whether your answer is right, a one-line answer, and an Identification block: the key rule, a colour sentence map (subject, verb, object, the tested part and crossed-out extra words), short S/V/🎯 notes, what to check first, and a word table with signal words. A Word Signals box shows the words in the sentence that point to the answer, and Other Options says why each other choice is wrong (or, in Written Expression, already correct). Show details opens the full rule, the correct sentence and the trap.
 - **Rule cards.** Every one of the 105 grammar topics has a short rule card (rule, pattern, right and wrong examples, a tip and signal words), opened from any explanation or from the Weak topics screen.
 - **Weak topics.** The 📊 screen tracks every question you submit and shows each topic's accuracy, wrong answers, how many of its questions you have tried and your last five answers, labelled Weak, Improving, Strong or Few answers. Filter by Structure, Written Expression or Tenses, sort by weakest, most wrong or least practised, and practise 10 questions of a topic (the ones you got wrong first). The history syncs to your account with the rest of your progress.
-- **General and Tenses.** The Tests list has two filters: General (the full tests) and Tenses, with fifteen 40-question sets where every question tests a verb tense (present, past and future forms, perfect and progressive aspects, time clauses, reported speech, conditionals, wish, used to, passive tenses and more). Each set has 15 Structure and 25 Written Expression questions with the same step-by-step explanations, and the 30 tense types also appear under Tenses in the topic filter.
+- **General and Tenses.** The Tests list has two filters: General (the full tests) and Tenses, with twenty 40-question sets where every question tests a verb tense (present, past and future forms, perfect and progressive aspects, time clauses, reported speech, conditionals, wish, used to, passive tenses and more). Each set has 15 Structure and 25 Written Expression questions with the same step-by-step explanations, and the 30 tense types also appear under Tenses in the topic filter.
 - **Two modes.**
   - Practice Mode gives instant feedback after each question.
   - Timed Test Mode runs for 25 minutes, like the real section.
@@ -62,6 +62,11 @@ It currently has **45 tests x 40 questions = 1800 unique questions**, plus **15 
 | | | 43 | Railways, Rice & Radio Waves |
 | | | 44 | Mapmaking, Mushrooms & Marathons |
 | | | 45 | Glassmaking, Gravity & Gardens |
+| | | 46 | Lighthouses, Lichens & Legal History |
+| | | 47 | Puppets, Pandas & Particle Physics |
+| | | 48 | Salt, Sculpture & Solar Storms |
+| | | 49 | Whales, Weaving & Wind Power |
+| | | 50 | Kites, Kelp & Coastal Cities |
 
 ## Listening and Reading
 
@@ -90,6 +95,11 @@ It currently has **45 tests x 40 questions = 1800 unique questions**, plus **15 
 | 13 | Libraries, Earthquakes & Video Games |
 | 14 | Trains, Theaters & Coral Reefs |
 | 15 | Bakeries, Bridges & Polar Explorers |
+| 16 | Museums, Monsoons & Medical Firsts |
+| 17 | Pilots, Pottery & Planets |
+| 18 | Markets, Mountains & Musicians |
+| 19 | Ferries, Fossils & Film Festivals |
+| 20 | Camps, Comets & Coffeehouses |
 
 ## Run it locally
 
