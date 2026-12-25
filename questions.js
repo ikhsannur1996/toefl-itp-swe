@@ -408917,6 +408917,23271 @@ const masterQuestions = [
     ]
    ]
   }
+ },
+ {
+  "id": "T21-S01",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "question": "If the water in an aquarium gets too warm, most tropical fish _______ less active.",
+  "options": [
+   "would become",
+   "became",
+   "had become",
+   "become"
+  ],
+  "answer": 3,
+  "explanation": "A general cause and effect with \"if\" + present (\"gets\") takes the simple present in the result, so \"become\" is correct.",
+  "full": "If the water in an aquarium gets too warm, most tropical fish become less active.",
+  "ex": {
+   "hint": "if + present (fact) → present result",
+   "parse": [
+    [
+     "If the water in an aquarium gets too warm,",
+     "X"
+    ],
+    [
+     "most tropical fish",
+     "S"
+    ],
+    [
+     "become",
+     "T"
+    ],
+    [
+     "less active.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "most tropical fish: subject of the result"
+    ],
+    [
+     "T",
+     "become: present result of a general fact"
+    ]
+   ],
+   "check": "Look at the tense in the if-clause first",
+   "rule": "Zero conditional for general truths: if + present, present in the result.",
+   "why": "'gets' is present and states a fact, so 'become'",
+   "trap": {
+    "bad": "would become",
+    "badNote": "is a result form, but it goes with an unreal past condition",
+    "good": "become",
+    "goodNote": "= present result of a general fact"
+   },
+   "others": {
+    "0": "would become = goes with an unreal 'if' + past, not 'gets'",
+    "1": "became = past; the if-clause states a general present fact",
+    "2": "had become = past perfect does not fit a general truth"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "gets",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "fish",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "general truth",
+    "zero conditional",
+    "present → present"
+   ],
+   "ws": [
+    [
+     "If the water … gets too warm",
+     "general fact → present result"
+    ],
+    [
+     "most tropical fish",
+     "plural subject → become"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S02",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "question": "The coach asked the young swimmers how many hours they _______ each night.",
+  "options": [
+   "slept",
+   "have they slept",
+   "do they sleep",
+   "did they sleep"
+  ],
+  "answer": 0,
+  "explanation": "A reported question uses statement word order and shifts back after the past verb \"asked,\" so \"they slept\" is correct.",
+  "full": "The coach asked the young swimmers how many hours they slept each night.",
+  "ex": {
+   "hint": "asked + wh-word + subject + past verb",
+   "parse": [
+    [
+     "The coach",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the young swimmers",
+     "O"
+    ],
+    [
+     "how many hours they slept",
+     "T"
+    ],
+    [
+     "each night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "they slept: statement order, past tense"
+    ]
+   ],
+   "check": "After 'asked how/what/why', check the word order",
+   "rule": "Reported questions: no inversion, and the tense shifts back after a past reporting verb.",
+   "why": "reported question, so 'they slept'",
+   "trap": {
+    "bad": "did they sleep",
+    "badNote": "looks like a correct question, but a reported question keeps statement order",
+    "good": "slept",
+    "goodNote": "= statement order, backshifted"
+   },
+   "others": {
+    "1": "have they slept = question word order and the wrong tense",
+    "2": "do they sleep = question order and no backshift after 'asked'",
+    "3": "did they sleep = question word order cannot follow 'asked ... how many hours'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "past reporting verb",
+     "–"
+    ],
+    [
+     "they",
+     "pronoun",
+     "subject of clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "asked how many",
+    "statement order",
+    "no inversion",
+    "past reporting verb → backshift"
+   ],
+   "ws": [
+    [
+     "asked … how many hours",
+     "reported question → they slept"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S03",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "question": "The aquarium's divers _______ the shark tank for about an hour when the power suddenly failed.",
+  "options": [
+   "have been cleaning",
+   "will have cleaned",
+   "had been cleaning",
+   "are cleaning"
+  ],
+  "answer": 2,
+  "explanation": "The cleaning lasted an hour before a past event (\"when the power suddenly failed\"), so the past perfect progressive \"had been cleaning\" is correct.",
+  "full": "The aquarium's divers had been cleaning the shark tank for about an hour when the power suddenly failed.",
+  "ex": {
+   "hint": "for + length ... when + past → had been + -ing",
+   "parse": [
+    [
+     "The aquarium's divers",
+     "S"
+    ],
+    [
+     "had been cleaning",
+     "T"
+    ],
+    [
+     "the shark tank",
+     "O"
+    ],
+    [
+     "for about an hour when the power suddenly failed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The aquarium's divers: subject"
+    ],
+    [
+     "T",
+     "had been cleaning: duration before a past event"
+    ]
+   ],
+   "check": "Look for 'for' + a length of time and a later past event",
+   "rule": "Past perfect progressive: had been + -ing for an action that lasted up to a past moment.",
+   "why": "an hour up to the power failure, so 'had been cleaning'",
+   "trap": {
+    "bad": "have been cleaning",
+    "badNote": "shows duration, but only up to now, not up to a past event",
+    "good": "had been cleaning",
+    "goodNote": "= duration up to a past moment"
+   },
+   "others": {
+    "0": "have been cleaning = reaches up to now, but the story is past",
+    "1": "will have cleaned = future; the sentence is about the past",
+    "3": "are cleaning = present; the power failure is past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "divers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "failed",
+     "verb",
+     "later past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for about an hour",
+    "when + past event",
+    "had been + -ing",
+    "duration before a past point"
+   ],
+   "ws": [
+    [
+     "for about an hour when the power suddenly failed",
+     "past perfect progressive → had been cleaning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S04",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "question": "No sooner _______ the gun than the sprinters exploded out of their blocks.",
+  "options": [
+   "had the starter fired",
+   "has the starter fired",
+   "had fired the starter",
+   "the starter had fired"
+  ],
+  "answer": 0,
+  "explanation": "When \"No sooner\" begins a sentence, the helper verb comes before the subject, and the earlier past event takes the past perfect, so \"had the starter fired\" is correct.",
+  "full": "No sooner had the starter fired the gun than the sprinters exploded out of their blocks.",
+  "ex": {
+   "hint": "No sooner + had + subject + V3 ... than",
+   "parse": [
+    [
+     "No sooner",
+     "X"
+    ],
+    [
+     "had the starter fired",
+     "T"
+    ],
+    [
+     "the gun",
+     "O"
+    ],
+    [
+     "than the sprinters exploded out of their blocks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had the starter fired: inverted past perfect"
+    ],
+    [
+     "S",
+     "the starter: subject after 'had'"
+    ]
+   ],
+   "check": "A negative word at the front of the sentence means inversion",
+   "rule": "No sooner had + subject + V3 ... than + simple past.",
+   "why": "'No sooner' at the front, so 'had the starter fired'",
+   "trap": {
+    "bad": "the starter had fired",
+    "badNote": "has the right tense, but the word order is not inverted",
+    "good": "had the starter fired",
+    "goodNote": "= inverted past perfect"
+   },
+   "others": {
+    "1": "has the starter fired = present perfect does not match the past 'exploded'",
+    "2": "had fired the starter = the subject must come right after 'had'",
+    "3": "the starter had fired = 'No sooner' at the front needs inversion"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "No sooner",
+     "adverb phrase",
+     "negative opener",
+     "–"
+    ],
+    [
+     "starter",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "exploded",
+     "verb",
+     "later past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no sooner … than",
+    "hardly … when",
+    "negative word first",
+    "inversion: had + subject"
+   ],
+   "ws": [
+    [
+     "No sooner … than",
+     "inverted past perfect → had the starter fired"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S05",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "question": "If the city had not built a second runway, the airport _______ so many flights today.",
+  "options": [
+   "cannot handle",
+   "will not handle",
+   "could not handle",
+   "could not have handled"
+  ],
+  "answer": 2,
+  "explanation": "The condition is past (\"had not built\"), but the result is about now (\"today\"), so the mixed conditional takes \"could not handle.\"",
+  "full": "If the city had not built a second runway, the airport could not handle so many flights today.",
+  "ex": {
+   "hint": "If + had + V3, ... today → could + base verb",
+   "parse": [
+    [
+     "If the city had not built a second runway,",
+     "X"
+    ],
+    [
+     "the airport",
+     "S"
+    ],
+    [
+     "could not handle",
+     "T"
+    ],
+    [
+     "so many flights today.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the airport: subject of the result"
+    ],
+    [
+     "T",
+     "could not handle: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and the time of the result separately",
+   "rule": "Mixed conditional: If + past perfect, would/could + base verb + now/today.",
+   "why": "'today' shows a present result, so 'could not handle'",
+   "trap": {
+    "bad": "could not have handled",
+    "badNote": "matches the past condition, but 'today' needs a present result",
+    "good": "could not handle",
+    "goodNote": "= unreal present result"
+   },
+   "others": {
+    "0": "cannot handle = real present; the condition did not happen",
+    "1": "will not handle = real future; the condition is unreal",
+    "3": "could not have handled = past result, but 'today' shows a present result"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had not built",
+     "verb",
+     "past perfect condition",
+     "–"
+    ],
+    [
+     "today",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "today",
+    "now",
+    "mixed conditional"
+   ],
+   "ws": [
+    [
+     "had not built",
+     "past unreal condition"
+    ],
+    [
+     "today",
+     "present result → could not handle"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S06",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "question": "In 1903 the Wright brothers could not have known that their short flight _______ to the crowded airports of today.",
+  "options": [
+   "has led",
+   "would lead",
+   "will lead",
+   "leads"
+  ],
+  "answer": 1,
+  "explanation": "A later event seen from a past point of view (\"could not have known\" in 1903) takes the future in the past, so \"would lead\" is correct.",
+  "full": "In 1903 the Wright brothers could not have known that their short flight would lead to the crowded airports of today.",
+  "ex": {
+   "hint": "past viewpoint + later event → would + base verb",
+   "parse": [
+    [
+     "In 1903",
+     "X"
+    ],
+    [
+     "the Wright brothers",
+     "S"
+    ],
+    [
+     "could not have known",
+     "V"
+    ],
+    [
+     "that their short flight",
+     "S"
+    ],
+    [
+     "would lead",
+     "T"
+    ],
+    [
+     "to the crowded airports of today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "could not have known: past point of view"
+    ],
+    [
+     "T",
+     "would lead: future seen from 1903"
+    ]
+   ],
+   "check": "Ask from which time the future is seen",
+   "rule": "Future in the past: would / was going to after a past main verb.",
+   "why": "seen from 1903, so 'would lead'",
+   "trap": {
+    "bad": "will lead",
+    "badNote": "talks about the future, but from a present point of view",
+    "good": "would lead",
+    "goodNote": "= future in the past"
+   },
+   "others": {
+    "0": "has led = present perfect does not fit the past point of view",
+    "2": "will lead = the main verb is past, so 'will' shifts to 'would'",
+    "3": "leads = present; the view is from 1903"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "could not have known",
+     "verb",
+     "past viewpoint",
+     "–"
+    ],
+    [
+     "flight",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in 1903",
+    "could not have known",
+    "will → would",
+    "future in the past"
+   ],
+   "ws": [
+    [
+     "In 1903 … could not have known",
+     "future seen from the past → would lead"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S07",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "question": "Heavy snow is forecast for tonight, so tomorrow's first flights _______ late.",
+  "options": [
+   "have probably departed",
+   "will probably depart",
+   "will probably departed",
+   "had probably departed"
+  ],
+  "answer": 1,
+  "explanation": "A prediction about \"tomorrow\" based on the forecast takes the simple future, so \"will probably depart\" is correct.",
+  "full": "Heavy snow is forecast for tonight, so tomorrow's first flights will probably depart late.",
+  "ex": {
+   "hint": "tomorrow + prediction → will + base verb",
+   "parse": [
+    [
+     "Heavy snow is forecast for tonight,",
+     "X"
+    ],
+    [
+     "so tomorrow's first flights",
+     "S"
+    ],
+    [
+     "will probably depart",
+     "T"
+    ],
+    [
+     "late.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "tomorrow's first flights: subject"
+    ],
+    [
+     "T",
+     "will probably depart: future prediction"
+    ]
+   ],
+   "check": "Find the time word: 'tomorrow' points to the future",
+   "rule": "Simple future (will + base verb) for predictions.",
+   "why": "'tomorrow' is future, so 'will probably depart'",
+   "trap": {
+    "bad": "have probably departed",
+    "badNote": "sounds like a guess, but a perfect cannot refer to tomorrow",
+    "good": "will probably depart",
+    "goodNote": "= future prediction"
+   },
+   "others": {
+    "0": "have probably departed = present perfect cannot refer to tomorrow",
+    "2": "will probably departed = after 'will' use the base verb, not the past form",
+    "3": "had probably departed = past perfect needs a past reference point"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "tomorrow's",
+     "noun",
+     "time marker",
+     "singular"
+    ],
+    [
+     "flights",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "tomorrow",
+    "is forecast",
+    "probably",
+    "will + base verb"
+   ],
+   "ws": [
+    [
+     "tomorrow's first flights",
+     "future prediction → will probably depart"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S08",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "question": "At this time next Saturday morning, the triathletes _______ across the cold lake while their families cheer from the shore.",
+  "options": [
+   "were swimming",
+   "have been swimming",
+   "will swimming",
+   "will be swimming"
+  ],
+  "answer": 3,
+  "explanation": "An action in progress at a set future moment (\"At this time next Saturday morning\") takes the future progressive, so \"will be swimming\" is correct.",
+  "full": "At this time next Saturday morning, the triathletes will be swimming across the cold lake while their families cheer from the shore.",
+  "ex": {
+   "hint": "At this time + future day → will be + -ing",
+   "parse": [
+    [
+     "At this time next Saturday morning,",
+     "X"
+    ],
+    [
+     "the triathletes",
+     "S"
+    ],
+    [
+     "will be swimming",
+     "T"
+    ],
+    [
+     "across the cold lake while their families cheer from the shore.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the triathletes: subject"
+    ],
+    [
+     "T",
+     "will be swimming: in progress at a future moment"
+    ]
+   ],
+   "check": "Look for a fixed future moment and an action in progress",
+   "rule": "Future progressive: will + be + -ing.",
+   "why": "the swim will be in progress then, so 'will be swimming'",
+   "trap": {
+    "bad": "will swimming",
+    "badNote": "has 'will' and '-ing', but it is missing 'be'",
+    "good": "will be swimming",
+    "goodNote": "= will + be + -ing"
+   },
+   "others": {
+    "0": "were swimming = past; the time is next Saturday",
+    "1": "have been swimming = present perfect progressive cannot refer to Saturday",
+    "2": "will swimming = after 'will' use the base verb 'be' before -ing"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "triathletes",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "At this time next Saturday morning",
+     "phrase",
+     "future time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at this time next saturday",
+    "this time tomorrow",
+    "at noon tomorrow",
+    "will be + -ing"
+   ],
+   "ws": [
+    [
+     "At this time next Saturday morning",
+     "in progress then → will be swimming"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S09",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "question": "By the time the new stadium opened, more than forty thousand season tickets _______ by local fans.",
+  "options": [
+   "had purchased",
+   "were being purchase",
+   "had been purchased",
+   "have been purchased"
+  ],
+  "answer": 2,
+  "explanation": "The tickets received the action before a past event (\"By the time the new stadium opened\"), so the past perfect passive \"had been purchased\" is correct; \"had purchased\" is active and would need an object.",
+  "full": "By the time the new stadium opened, more than forty thousand season tickets had been purchased by local fans.",
+  "ex": {
+   "hint": "By the time + past, object as subject → had been + V3",
+   "parse": [
+    [
+     "By the time the new stadium opened,",
+     "X"
+    ],
+    [
+     "more than forty thousand season tickets",
+     "S"
+    ],
+    [
+     "had been purchased",
+     "T"
+    ],
+    [
+     "by local fans.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "season tickets: receivers of the action"
+    ],
+    [
+     "T",
+     "had been purchased: past perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Past perfect passive: had been + V3 for an earlier past action done to the subject.",
+   "why": "tickets are purchased by fans, earlier, so 'had been purchased'",
+   "trap": {
+    "bad": "had purchased",
+    "badNote": "has the right tense, but it is active, not passive",
+    "good": "had been purchased",
+    "goodNote": "= past perfect passive"
+   },
+   "others": {
+    "0": "had purchased = active; it would need an object, and 'by local fans' shows a passive",
+    "1": "were being purchase = after 'being' use the past participle",
+    "3": "have been purchased = present perfect does not fit before a past event"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "tickets",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "by local fans",
+     "prepositional phrase",
+     "agent",
+     "plural"
+    ],
+    [
+     "opened",
+     "verb",
+     "later past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "by + agent",
+    "had been + V3",
+    "receiver as subject"
+   ],
+   "ws": [
+    [
+     "By the time the new stadium opened",
+     "earlier past → past perfect"
+    ],
+    [
+     "by local fans",
+     "passive → had been purchased"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S10",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "question": "The coral in the reef tank died overnight; the heater _______ during the storm.",
+  "options": [
+   "must had failed",
+   "must have failed",
+   "must fail",
+   "should fail"
+  ],
+  "answer": 1,
+  "explanation": "A confident guess about a past event uses \"must have + past participle,\" so \"must have failed\" is correct.",
+  "full": "The coral in the reef tank died overnight; the heater must have failed during the storm.",
+  "ex": {
+   "hint": "past deduction → must have + V3",
+   "parse": [
+    [
+     "The coral in the reef tank died overnight;",
+     "X"
+    ],
+    [
+     "the heater",
+     "S"
+    ],
+    [
+     "must have failed",
+     "T"
+    ],
+    [
+     "during the storm.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the heater: subject"
+    ],
+    [
+     "T",
+     "must have failed: deduction about the past"
+    ]
+   ],
+   "check": "Ask whether the modal is a guess about now or about the past",
+   "rule": "must have + V3 = I am almost sure it happened.",
+   "why": "the failure was last night, so 'must have failed'",
+   "trap": {
+    "bad": "must fail",
+    "badNote": "uses the right modal of deduction, but it does not refer to the past",
+    "good": "must have failed",
+    "goodNote": "= past deduction"
+   },
+   "others": {
+    "0": "must had failed = after a modal use 'have', not 'had'",
+    "2": "must fail = present or general; the failure was last night",
+    "3": "should fail = advice or expectation, not a deduction about the past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "died overnight",
+     "verb phrase",
+     "past evidence",
+     "–"
+    ],
+    [
+     "heater",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "overnight",
+    "during the storm",
+    "deduction about the past"
+   ],
+   "ws": [
+    [
+     "died overnight",
+     "past evidence → must have failed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S11",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "question": "Once the new air traffic control system _______ fully tested, controllers will be able to guide more aircraft safely through crowded skies.",
+  "options": [
+   "would be",
+   "has been",
+   "will have been",
+   "will be"
+  ],
+  "answer": 1,
+  "explanation": "In a future time clause after \"once,\" the present (or present perfect) replaces \"will,\" so \"has been\" is correct.",
+  "full": "Once the new air traffic control system has been fully tested, controllers will be able to guide more aircraft safely through crowded skies.",
+  "ex": {
+   "hint": "once + present perfect, main clause + will",
+   "parse": [
+    [
+     "Once the new air traffic control system has been fully tested,",
+     "T"
+    ],
+    [
+     "controllers",
+     "S"
+    ],
+    [
+     "will be able to guide",
+     "V"
+    ],
+    [
+     "more aircraft safely through crowded skies.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "has been fully tested: present perfect in a time clause"
+    ],
+    [
+     "V",
+     "will be able to guide: future in the main clause"
+    ]
+   ],
+   "check": "After when, once, as soon as, until, check for a hidden 'will'",
+   "rule": "Future time clauses (when, once, until, as soon as) take the present or present perfect, not will.",
+   "why": "'once' introduces a time clause, so 'has been'",
+   "trap": {
+    "bad": "will be",
+    "badNote": "refers to the future, but 'will' cannot follow 'once'",
+    "good": "has been",
+    "goodNote": "= present perfect in a time clause"
+   },
+   "others": {
+    "0": "would be = conditional form; the main clause is a real future",
+    "2": "will have been = future perfect is not used in the time clause either",
+    "3": "will be = 'will' is not used after 'once' in a future time clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Once",
+     "conjunction",
+     "time linker",
+     "–"
+    ],
+    [
+     "system",
+     "noun",
+     "subject of clause",
+     "singular"
+    ],
+    [
+     "will be able",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "once",
+    "as soon as",
+    "until",
+    "no will in time clause"
+   ],
+   "ws": [
+    [
+     "Once",
+     "time clause → has been, not will be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S12",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "question": "Engineers at several international airports _______ with face-scanning boarding gates, although the technology remains controversial among privacy groups.",
+  "options": [
+   "currently been experimenting",
+   "currently experimenting",
+   "are currently experimenting",
+   "are currently experiment"
+  ],
+  "answer": 2,
+  "explanation": "A temporary action going on now (\"currently\") takes the present progressive, \"are + -ing,\" so \"are currently experimenting\" is correct.",
+  "full": "Engineers at several international airports are currently experimenting with face-scanning boarding gates, although the technology remains controversial among privacy groups.",
+  "ex": {
+   "hint": "currently → am/is/are + -ing",
+   "parse": [
+    [
+     "Engineers at several international airports",
+     "S"
+    ],
+    [
+     "are currently experimenting",
+     "T"
+    ],
+    [
+     "with face-scanning boarding gates,",
+     "O"
+    ],
+    [
+     "although the technology remains controversial among privacy groups.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Engineers: plural subject"
+    ],
+    [
+     "T",
+     "are currently experimenting: present progressive"
+    ]
+   ],
+   "check": "A sentence needs a full verb; check the helper before -ing",
+   "rule": "Present progressive: am/is/are + -ing for actions in progress now.",
+   "why": "'currently' and a plural subject, so 'are currently experimenting'",
+   "trap": {
+    "bad": "currently experimenting",
+    "badNote": "has the -ing form, but it has no helper verb",
+    "good": "are currently experimenting",
+    "goodNote": "= full present progressive"
+   },
+   "others": {
+    "0": "currently been experimenting = 'been' needs 'have' before it",
+    "1": "currently experimenting = an -ing form alone is not a verb; it needs 'are'",
+    "3": "are currently experiment = after 'are' the verb needs -ing"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "currently",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "currently",
+    "now",
+    "at the moment",
+    "am/is/are + -ing"
+   ],
+   "ws": [
+    [
+     "currently",
+     "action in progress → are experimenting"
+    ],
+    [
+     "Engineers",
+     "plural subject → are"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S13",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "question": "While the volunteer divers _______ algae from the acrylic walls of the kelp exhibit, a crowd of schoolchildren pressed against the glass to watch.",
+  "options": [
+   "were scraping",
+   "have been scraping",
+   "are scraping",
+   "were scraped"
+  ],
+  "answer": 0,
+  "explanation": "A longer action in progress in the past (\"While ...\") alongside a past event (\"pressed\") takes the past progressive, so \"were scraping\" is correct.",
+  "full": "While the volunteer divers were scraping algae from the acrylic walls of the kelp exhibit, a crowd of schoolchildren pressed against the glass to watch.",
+  "ex": {
+   "hint": "While + was/were + -ing, simple past",
+   "parse": [
+    [
+     "While the volunteer divers",
+     "S"
+    ],
+    [
+     "were scraping",
+     "T"
+    ],
+    [
+     "algae from the acrylic walls of the kelp exhibit,",
+     "O"
+    ],
+    [
+     "a crowd of schoolchildren pressed against the glass to watch.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the volunteer divers: subject"
+    ],
+    [
+     "T",
+     "were scraping: action in progress in the past"
+    ]
+   ],
+   "check": "With 'while' in a past story, look for was/were + -ing",
+   "rule": "Past progressive (was/were + -ing) for a background action in the past.",
+   "why": "the scraping was in progress, so 'were scraping'",
+   "trap": {
+    "bad": "were scraped",
+    "badNote": "has 'were', but it is passive and the divers do the action",
+    "good": "were scraping",
+    "goodNote": "= past progressive, active"
+   },
+   "others": {
+    "1": "have been scraping = present perfect progressive does not match the past 'pressed'",
+    "2": "are scraping = present; the story is past",
+    "3": "were scraped = passive; the divers do the scraping"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "While",
+     "conjunction",
+     "time linker",
+     "–"
+    ],
+    [
+     "divers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "pressed",
+     "verb",
+     "past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "while",
+    "when + past",
+    "was/were + -ing",
+    "background action"
+   ],
+   "ws": [
+    [
+     "While the volunteer divers",
+     "background past action → were scraping"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S14",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "question": "By the time the Olympic flame reaches the host stadium, it _______ across the country for more than three months.",
+  "options": [
+   "will be traveling",
+   "has been traveling",
+   "would have traveled",
+   "will have been traveling"
+  ],
+  "answer": 3,
+  "explanation": "The journey will have lasted more than three months up to a future moment (\"By the time the Olympic flame reaches\"), so \"will have been traveling\" is correct.",
+  "full": "By the time the Olympic flame reaches the host stadium, it will have been traveling across the country for more than three months.",
+  "ex": {
+   "hint": "By the time + present, for + length → will have been + -ing",
+   "parse": [
+    [
+     "By the time the Olympic flame reaches the host stadium,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "will have been traveling",
+     "T"
+    ],
+    [
+     "across the country for more than three months.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the Olympic flame"
+    ],
+    [
+     "T",
+     "will have been traveling: duration up to a future point"
+    ]
+   ],
+   "check": "Look for 'by the time' + present and 'for' + a length of time",
+   "rule": "Future perfect progressive: will have been + -ing for duration up to a future moment.",
+   "why": "three months up to the arrival, so 'will have been traveling'",
+   "trap": {
+    "bad": "will be traveling",
+    "badNote": "is a future form, but it does not show the length of time",
+    "good": "will have been traveling",
+    "goodNote": "= duration up to a future point"
+   },
+   "others": {
+    "0": "will be traveling = does not show the length of time up to the arrival",
+    "1": "has been traveling = reaches only up to now, not to a future point",
+    "2": "would have traveled = conditional; the arrival is a real future event"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reaches",
+     "verb",
+     "future time clause",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time + present",
+    "for more than three months",
+    "will have been + -ing",
+    "duration up to a future point"
+   ],
+   "ws": [
+    [
+     "By the time the Olympic flame reaches",
+     "future point"
+    ],
+    [
+     "for more than three months",
+     "duration → will have been traveling"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-S15",
+  "part": "Part A: Structure",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "question": "In 1985, it was the busiest holiday weekend that the airport _______ in its forty-year history up to that time.",
+  "options": [
+   "has experienced",
+   "was experiencing",
+   "experiences",
+   "had experienced"
+  ],
+  "answer": 3,
+  "explanation": "The frame is a past point (\"In 1985 ... up to that time\") with a superlative, so the experience counted up to that past moment takes the past perfect \"had experienced\"; \"has experienced\" would count up to now.",
+  "full": "In 1985, it was the busiest holiday weekend that the airport had experienced in its forty-year history up to that time.",
+  "ex": {
+   "hint": "It was the + superlative + that → past perfect",
+   "parse": [
+    [
+     "In 1985, it was the busiest holiday weekend",
+     "X"
+    ],
+    [
+     "that the airport",
+     "S"
+    ],
+    [
+     "had experienced",
+     "T"
+    ],
+    [
+     "in its forty-year history up to that time.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the airport: subject of the clause"
+    ],
+    [
+     "T",
+     "had experienced: past perfect after 'It was the busiest'"
+    ]
+   ],
+   "check": "Check whether the frame is 'It is' or 'It was' + superlative",
+   "rule": "It is the + superlative + present perfect; It was the + superlative + past perfect.",
+   "why": "'It was' needs 'had experienced'",
+   "trap": {
+    "bad": "has experienced",
+    "badNote": "is the usual form after a superlative, but only with 'It is'",
+    "good": "had experienced",
+    "goodNote": "= past perfect after 'It was'"
+   },
+   "others": {
+    "0": "has experienced = counts up to now, but the frame is 1985",
+    "1": "was experiencing = progressive does not sum up a whole history",
+    "2": "experiences = present; the frame is past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "it was the busiest",
+     "phrase",
+     "past superlative frame",
+     "–"
+    ],
+    [
+     "airport",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in 1985",
+    "up to that time",
+    "it was the + superlative",
+    "had + V3"
+   ],
+   "ws": [
+    [
+     "In 1985 … up to that time",
+     "counted up to a past point → past perfect"
+    ],
+    [
+     "it was the busiest",
+     "past frame → had experienced"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "sentenceParts": [
+   {
+    "text": "The city aquarium ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " open to the public ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 1994, and it ",
+    "underline": false
+   },
+   {
+    "text": "still",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " attracts ",
+    "underline": false
+   },
+   {
+    "text": "thousands",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of visitors every week.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "since",
+   "still",
+   "thousands"
+  ],
+  "answer": 0,
+  "correction": "is → has been",
+  "explanation": "With \"since 1994,\" the time reaches up to now, so \"is\" should be the present perfect \"has been.\"",
+  "full": "The city aquarium has been open to the public since 1994, and it still attracts thousands of visitors every week.",
+  "ex": {
+   "hint": "since + starting point → has been",
+   "parse": [
+    [
+     "The city aquarium",
+     "S"
+    ],
+    [
+     "has been",
+     "T"
+    ],
+    [
+     "open to the public since 1994,",
+     "X"
+    ],
+    [
+     "and it still attracts thousands of visitors every week.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The city aquarium: subject"
+    ],
+    [
+     "T",
+     "has been: from 1994 up to now"
+    ]
+   ],
+   "check": "When you see 'since', look for a perfect tense",
+   "rule": "Present perfect with since + a starting point.",
+   "why": "'since 1994' reaches up to now, so 'has been'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is true now, but 'since' needs the present perfect",
+    "good": "has been",
+    "goodNote": "present perfect with 'since'"
+   },
+   "others": {
+    "1": "since: before a starting point",
+    "2": "still: adverb",
+    "3": "thousands: plural noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "aquarium",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since 1994",
+     "prepositional phrase",
+     "starting point",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since 1994",
+    "for + length",
+    "ever since",
+    "has/have + V3"
+   ],
+   "ws": [
+    [
+     "since 1994",
+     "up to now → has been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "sentenceParts": [
+   {
+    "text": "Since January, ",
+    "underline": false
+   },
+   {
+    "text": "all",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the old seats ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the city ",
+    "underline": false
+   },
+   {
+    "text": "stadium",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "have replaced",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " with lighter plastic ones.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "all",
+   "in",
+   "stadium",
+   "have replaced"
+  ],
+  "answer": 3,
+  "correction": "have replaced → have been replaced",
+  "explanation": "The seats receive the action, so the present perfect passive \"have been replaced\" is needed, not the active \"have replaced.\"",
+  "full": "Since January, all the old seats in the city stadium have been replaced with lighter plastic ones.",
+  "ex": {
+   "hint": "subject receives the action → have been + V3",
+   "parse": [
+    [
+     "Since January,",
+     "X"
+    ],
+    [
+     "all the old seats in the city stadium",
+     "S"
+    ],
+    [
+     "have been replaced",
+     "T"
+    ],
+    [
+     "with lighter plastic ones.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the old seats: receivers of the action"
+    ],
+    [
+     "T",
+     "have been replaced: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the seats do the action or receive it",
+   "rule": "Present perfect passive: have/has been + V3.",
+   "why": "seats are replaced by workers, so 'have been replaced'",
+   "trap": {
+    "bad": "have replaced",
+    "badNote": "has the present perfect, but without 'been' the verb is active",
+    "good": "have been replaced",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "all: quantifier",
+    "1": "in: preposition",
+    "2": "stadium: noun after 'the city'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "seats",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "Since January",
+     "prepositional phrase",
+     "starting point",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since january",
+    "receiver as subject",
+    "with + thing",
+    "have been + V3"
+   ],
+   "ws": [
+    [
+     "the old seats",
+     "receive the action → have been replaced"
+    ],
+    [
+     "Since January",
+     "present perfect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "sentenceParts": [
+   {
+    "text": "While",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the plane ",
+    "underline": false
+   },
+   {
+    "text": "was land",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", a flock of geese ",
+    "underline": false
+   },
+   {
+    "text": "flew",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "across",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the runway.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "While",
+   "was land",
+   "flew",
+   "across"
+  ],
+  "answer": 1,
+  "correction": "was land → was landing",
+  "explanation": "An action in progress in the past takes \"was + -ing,\" so \"was land\" should be \"was landing.\"",
+  "full": "While the plane was landing, a flock of geese flew across the runway.",
+  "ex": {
+   "hint": "was/were + -ing",
+   "parse": [
+    [
+     "While the plane",
+     "S"
+    ],
+    [
+     "was landing,",
+     "T"
+    ],
+    [
+     "a flock of geese flew across the runway.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the plane: subject"
+    ],
+    [
+     "T",
+     "was landing: past progressive"
+    ]
+   ],
+   "check": "After 'was' or 'were', check for -ing or a past participle",
+   "rule": "Past progressive: was/were + -ing for an action in progress.",
+   "why": "the landing was in progress, so 'was landing'",
+   "trap": {
+    "bad": "was land",
+    "badNote": "has 'was', but 'was' cannot take a base verb",
+    "good": "was landing",
+    "goodNote": "past progressive"
+   },
+   "others": {
+    "0": "While: time conjunction",
+    "2": "flew: simple past of 'fly'",
+    "3": "across: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "While",
+     "conjunction",
+     "time linker",
+     "–"
+    ],
+    [
+     "plane",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "flew",
+     "verb",
+     "past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "while",
+    "when + past",
+    "was/were + -ing",
+    "action in progress"
+   ],
+   "ws": [
+    [
+     "While the plane was",
+     "past progressive → was landing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "sentenceParts": [
+   {
+    "text": "It is the first time our swimmers ",
+    "underline": false
+   },
+   {
+    "text": "win",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a medal ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " an international meet, so the ",
+    "underline": false
+   },
+   {
+    "text": "whole",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " town ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " celebrating.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "win",
+   "at",
+   "whole",
+   "is"
+  ],
+  "answer": 0,
+  "correction": "win → have won",
+  "explanation": "The pattern \"It is the first time\" is followed by the present perfect, so \"win\" should be \"have won.\"",
+  "full": "It is the first time our swimmers have won a medal at an international meet, so the whole town is celebrating.",
+  "ex": {
+   "hint": "It is the first time → present perfect",
+   "parse": [
+    [
+     "It is the first time",
+     "X"
+    ],
+    [
+     "our swimmers",
+     "S"
+    ],
+    [
+     "have won",
+     "T"
+    ],
+    [
+     "a medal at an international meet,",
+     "O"
+    ],
+    [
+     "so the whole town is celebrating.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "our swimmers: subject"
+    ],
+    [
+     "T",
+     "have won: present perfect after 'It is the first time'"
+    ]
+   ],
+   "check": "After 'It is the first time', look for has/have + V3",
+   "rule": "It is the first time + present perfect; It was the first time + past perfect.",
+   "why": "'It is' needs 'have won'",
+   "trap": {
+    "bad": "win",
+    "badNote": "is a correct present verb, but this frame needs the present perfect",
+    "good": "have won",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "1": "at: preposition before an event",
+    "2": "whole: adjective",
+    "3": "is: helper in 'is celebrating'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "It is the first time",
+     "phrase",
+     "fixed frame",
+     "–"
+    ],
+    [
+     "swimmers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "it is the first time",
+    "it is the second time",
+    "ever",
+    "has/have + V3"
+   ],
+   "ws": [
+    [
+     "It is the first time",
+     "present perfect → have won"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "first",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " modern Olympic Games, which ",
+    "underline": false
+   },
+   {
+    "text": "opened",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in Athens in 1896, ",
+    "underline": false
+   },
+   {
+    "text": "inspired",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the ideas of Pierre de Coubertin.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "first",
+   "opened",
+   "inspired",
+   "by"
+  ],
+  "answer": 2,
+  "correction": "inspired → were inspired",
+  "explanation": "The Games received the action, so the main verb must be the passive \"were inspired,\" not \"inspired.\"",
+  "full": "The first modern Olympic Games, which opened in Athens in 1896, were inspired by the ideas of Pierre de Coubertin.",
+  "ex": {
+   "hint": "subject receives the action → was/were + V3",
+   "parse": [
+    [
+     "The first modern Olympic Games,",
+     "S"
+    ],
+    [
+     "which opened in Athens in 1896,",
+     "X"
+    ],
+    [
+     "were inspired",
+     "T"
+    ],
+    [
+     "by the ideas of Pierre de Coubertin.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The first modern Olympic Games: subject"
+    ],
+    [
+     "T",
+     "were inspired: simple past passive"
+    ]
+   ],
+   "check": "Find the main verb and ask who did the action",
+   "rule": "Simple past passive: was/were + V3 (+ by agent).",
+   "why": "Coubertin's ideas inspired the Games, so 'were inspired'",
+   "trap": {
+    "bad": "inspired",
+    "badNote": "looks like a past verb, but the Games did not inspire anything",
+    "good": "were inspired",
+    "goodNote": "past passive"
+   },
+   "others": {
+    "0": "first: adjective",
+    "1": "opened: simple past in the relative clause",
+    "3": "by: introduces the agent"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Games",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "by the ideas",
+     "prepositional phrase",
+     "agent",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by + agent",
+    "in 1896",
+    "receiver as subject",
+    "was/were + V3"
+   ],
+   "ws": [
+    [
+     "by the ideas of Pierre de Coubertin",
+     "passive → were inspired"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "sentenceParts": [
+   {
+    "text": "Charles Lindbergh ",
+    "underline": false
+   },
+   {
+    "text": "has flown",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " alone across the Atlantic ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 1927, ",
+    "underline": false
+   },
+   {
+    "text": "landing",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " near Paris ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " about thirty-three hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has flown",
+   "in",
+   "landing",
+   "after"
+  ],
+  "answer": 0,
+  "correction": "has flown → flew",
+  "explanation": "A finished event with a past date (\"in 1927\") takes the simple past, so \"has flown\" should be \"flew.\"",
+  "full": "Charles Lindbergh flew alone across the Atlantic in 1927, landing near Paris after about thirty-three hours.",
+  "ex": {
+   "hint": "past date → simple past",
+   "parse": [
+    [
+     "Charles Lindbergh",
+     "S"
+    ],
+    [
+     "flew",
+     "T"
+    ],
+    [
+     "alone across the Atlantic in 1927,",
+     "X"
+    ],
+    [
+     "landing near Paris after about thirty-three hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Charles Lindbergh: subject"
+    ],
+    [
+     "T",
+     "flew: simple past"
+    ]
+   ],
+   "check": "Look for a year or another finished time",
+   "rule": "Simple past for events at a stated past time. fly-flew-flown.",
+   "why": "'in 1927' is finished, so 'flew'",
+   "trap": {
+    "bad": "has flown",
+    "badNote": "describes a completed event, but the present perfect cannot go with a past date",
+    "good": "flew",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "1": "in: preposition before a year",
+    "2": "landing: participle phrase",
+    "3": "after: preposition"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Lindbergh",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "in 1927",
+     "prepositional phrase",
+     "past time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1927",
+    "ago",
+    "last year",
+    "simple past"
+   ],
+   "ws": [
+    [
+     "in 1927",
+     "finished past time → flew"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "sentenceParts": [
+   {
+    "text": "Before yesterday's final, the announcer ",
+    "underline": false
+   },
+   {
+    "text": "told",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the crowd ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the race ",
+    "underline": false
+   },
+   {
+    "text": "would",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " start late because the track ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " still wet.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "told",
+   "that",
+   "would",
+   "is"
+  ],
+  "answer": 3,
+  "correction": "is → was",
+  "explanation": "After the past reporting verb \"told\" about a past situation (\"yesterday's final\"), the reported verb shifts back, so \"is\" should be \"was.\"",
+  "full": "Before yesterday's final, the announcer told the crowd that the race would start late because the track was still wet.",
+  "ex": {
+   "hint": "past reporting verb → backshift",
+   "parse": [
+    [
+     "Before yesterday's final,",
+     "X"
+    ],
+    [
+     "the announcer",
+     "S"
+    ],
+    [
+     "told",
+     "V"
+    ],
+    [
+     "the crowd",
+     "O"
+    ],
+    [
+     "that the race would start late because the track",
+     "X"
+    ],
+    [
+     "was",
+     "T"
+    ],
+    [
+     "still wet.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "told: past reporting verb"
+    ],
+    [
+     "T",
+     "was: backshifted 'is'"
+    ]
+   ],
+   "check": "After a past reporting verb, check every verb in the reported part",
+   "rule": "Sequence of tenses: is → was, will → would.",
+   "why": "'told' is past, so 'was'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is present, but it must shift back",
+    "good": "was",
+    "goodNote": "backshifted 'was'"
+   },
+   "others": {
+    "0": "told: past reporting verb",
+    "1": "that: introduces the reported clause",
+    "2": "would: backshifted 'will'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "told",
+     "verb",
+     "past reporting verb",
+     "–"
+    ],
+    [
+     "track",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "told that",
+    "yesterday's",
+    "would",
+    "is → was"
+   ],
+   "ws": [
+    [
+     "Before yesterday's final … told",
+     "past report → was"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "sentenceParts": [
+   {
+    "text": "We ",
+    "underline": false
+   },
+   {
+    "text": "must miss",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the last airport shuttle; the stop ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " empty, and the screen says that the next bus ",
+    "underline": false
+   },
+   {
+    "text": "leaves",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " six.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must miss",
+   "is",
+   "leaves",
+   "at"
+  ],
+  "answer": 0,
+  "correction": "must miss → must have missed",
+  "explanation": "A confident guess about something that already happened uses \"must have + past participle,\" so \"must miss\" should be \"must have missed.\"",
+  "full": "We must have missed the last airport shuttle; the stop is empty, and the screen says that the next bus leaves at six.",
+  "ex": {
+   "hint": "past deduction → must have + V3",
+   "parse": [
+    [
+     "We",
+     "S"
+    ],
+    [
+     "must have missed",
+     "T"
+    ],
+    [
+     "the last airport shuttle;",
+     "O"
+    ],
+    [
+     "the stop is empty, and the screen says that the next bus leaves at six.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "We: subject"
+    ],
+    [
+     "T",
+     "must have missed: deduction about the past"
+    ]
+   ],
+   "check": "Ask whether the modal is about now or about a past event",
+   "rule": "must have + V3 = a strong guess about the past.",
+   "why": "the bus has already gone, so 'must have missed'",
+   "trap": {
+    "bad": "must miss",
+    "badNote": "uses the right modal, but it does not refer to the past",
+    "good": "must have missed",
+    "goodNote": "modal perfect"
+   },
+   "others": {
+    "1": "is: present state of the stop",
+    "2": "leaves: present for a timetable",
+    "3": "at: preposition before a clock time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the stop is empty",
+     "clause",
+     "present evidence",
+     "–"
+    ],
+    [
+     "We",
+     "pronoun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "already gone",
+    "evidence now",
+    "deduction about the past"
+   ],
+   "ws": [
+    [
+     "the stop is empty",
+     "past event deduced → must have missed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "sentenceParts": [
+   {
+    "text": "The aquarium's biologists ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "been",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "study",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the octopuses' problem-solving ",
+    "underline": false
+   },
+   {
+    "text": "skills",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " for over a decade.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "been",
+   "study",
+   "skills"
+  ],
+  "answer": 2,
+  "correction": "study → studying",
+  "explanation": "The present perfect progressive is \"have been + -ing,\" so \"study\" should be \"studying.\"",
+  "full": "The aquarium's biologists have been studying the octopuses' problem-solving skills for over a decade.",
+  "ex": {
+   "hint": "have been + -ing",
+   "parse": [
+    [
+     "The aquarium's biologists",
+     "S"
+    ],
+    [
+     "have been studying",
+     "T"
+    ],
+    [
+     "the octopuses' problem-solving skills",
+     "O"
+    ],
+    [
+     "for over a decade.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The aquarium's biologists: subject"
+    ],
+    [
+     "T",
+     "have been studying: action continuing up to now"
+    ]
+   ],
+   "check": "After 'have been', check for -ing or a past participle",
+   "rule": "Present perfect progressive: have/has been + -ing.",
+   "why": "'have been' + 'for over a decade', so 'studying'",
+   "trap": {
+    "bad": "study",
+    "badNote": "is the right verb, but 'been' cannot take a base verb",
+    "good": "studying",
+    "goodNote": "-ing form"
+   },
+   "others": {
+    "0": "have: helper",
+    "1": "been: part of the perfect progressive",
+    "3": "skills: plural noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "biologists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "for over a decade",
+     "prepositional phrase",
+     "length of time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for over a decade",
+    "since",
+    "have been + -ing",
+    "duration up to now"
+   ],
+   "ws": [
+    [
+     "for over a decade",
+     "duration up to now → have been studying"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "sentenceParts": [
+   {
+    "text": "Ticket sales ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " strong, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " organizers ",
+    "underline": false
+   },
+   {
+    "text": "expect",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " that the final match ",
+    "underline": false
+   },
+   {
+    "text": "sold",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " out within hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "and",
+   "expect",
+   "sold"
+  ],
+  "answer": 3,
+  "correction": "sold → will sell",
+  "explanation": "The selling out is a prediction about the future, so the simple future \"will sell\" is needed, not the past \"sold.\"",
+  "full": "Ticket sales are strong, and organizers expect that the final match will sell out within hours.",
+  "ex": {
+   "hint": "prediction → will + base verb",
+   "parse": [
+    [
+     "Ticket sales are strong,",
+     "X"
+    ],
+    [
+     "and organizers expect that",
+     "X"
+    ],
+    [
+     "the final match",
+     "S"
+    ],
+    [
+     "will sell",
+     "T"
+    ],
+    [
+     "out within hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the final match: subject"
+    ],
+    [
+     "T",
+     "will sell: future prediction"
+    ]
+   ],
+   "check": "Ask whether the event has happened yet",
+   "rule": "Simple future (will + base verb) for predictions and expectations.",
+   "why": "'expect' points forward, so 'will sell'",
+   "trap": {
+    "bad": "sold",
+    "badNote": "is a correct verb form, but the sale has not happened yet",
+    "good": "will sell",
+    "goodNote": "simple future"
+   },
+   "others": {
+    "0": "are: present verb for 'Ticket sales'",
+    "1": "and: joins two clauses",
+    "2": "expect: present verb for 'organizers'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "expect",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "match",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "expect",
+    "within hours",
+    "predict",
+    "will + base verb"
+   ],
+   "ws": [
+    [
+     "organizers expect that",
+     "future prediction → will sell"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "sentenceParts": [
+   {
+    "text": "Over the past decade, the airline ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "added",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " dozens of routes, ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " last year it ",
+    "underline": false
+   },
+   {
+    "text": "has cancelled",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " several of them.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "added",
+   "but",
+   "has cancelled"
+  ],
+  "answer": 3,
+  "correction": "has cancelled → cancelled",
+  "explanation": "A finished time (\"last year\") takes the simple past, so \"has cancelled\" should be \"cancelled.\"",
+  "full": "Over the past decade, the airline has added dozens of routes, but last year it cancelled several of them.",
+  "ex": {
+   "hint": "finished time → simple past",
+   "parse": [
+    [
+     "Over the past decade, the airline has added dozens of routes,",
+     "X"
+    ],
+    [
+     "but last year",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "cancelled",
+     "T"
+    ],
+    [
+     "several of them.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the airline"
+    ],
+    [
+     "T",
+     "cancelled: simple past with 'last year'"
+    ]
+   ],
+   "check": "Match each verb to its own time phrase",
+   "rule": "Present perfect for an unfinished period (over the past decade); simple past for a finished time (last year).",
+   "why": "'last year' is finished, so 'cancelled'",
+   "trap": {
+    "bad": "has cancelled",
+    "badNote": "copies the tense of the first verb, but 'last year' is a finished time",
+    "good": "cancelled",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "has: helper with 'over the past decade'",
+    "1": "added: past participle",
+    "2": "but: joins two contrasting clauses"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "last year",
+     "noun phrase",
+     "past time marker",
+     "singular"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "last year",
+    "over the past decade",
+    "ago",
+    "simple past"
+   ],
+   "ws": [
+    [
+     "last year",
+     "finished time → cancelled"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "sentenceParts": [
+   {
+    "text": "By the end of ",
+    "underline": false
+   },
+   {
+    "text": "this",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " season, the veteran striker ",
+    "underline": false
+   },
+   {
+    "text": "will score",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " more than three hundred goals ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "professional",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " football.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "this",
+   "will score",
+   "in",
+   "professional"
+  ],
+  "answer": 1,
+  "correction": "will score → will have scored",
+  "explanation": "An action completed before a future point (\"By the end of this season\") takes the future perfect, so \"will score\" should be \"will have scored.\"",
+  "full": "By the end of this season, the veteran striker will have scored more than three hundred goals in professional football.",
+  "ex": {
+   "hint": "By + future time → will have + V3",
+   "parse": [
+    [
+     "By the end of this season,",
+     "X"
+    ],
+    [
+     "the veteran striker",
+     "S"
+    ],
+    [
+     "will have scored",
+     "T"
+    ],
+    [
+     "more than three hundred goals in professional football.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the veteran striker: subject"
+    ],
+    [
+     "T",
+     "will have scored: completed by a future point"
+    ]
+   ],
+   "check": "Look for 'by' + a future time",
+   "rule": "Future perfect: will have + V3.",
+   "why": "the total is reached by the end of the season, so 'will have scored'",
+   "trap": {
+    "bad": "will score",
+    "badNote": "is a future form, but it does not show completion by a future point",
+    "good": "will have scored",
+    "goodNote": "future perfect"
+   },
+   "others": {
+    "0": "this: determiner",
+    "2": "in: preposition",
+    "3": "professional: adjective"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By the end of this season",
+     "phrase",
+     "future deadline",
+     "–"
+    ],
+    [
+     "striker",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the end of",
+    "by + future time",
+    "by then",
+    "will have + V3"
+   ],
+   "ws": [
+    [
+     "By the end of this season",
+     "completed by then → will have scored"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "sentenceParts": [
+   {
+    "text": "When the seahorse exhibit reopens in October, keepers ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the aquarium ",
+    "underline": false
+   },
+   {
+    "text": "will have been raise",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the tiny fish ",
+    "underline": false
+   },
+   {
+    "text": "behind",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the scenes for ",
+    "underline": false
+   },
+   {
+    "text": "almost",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a year.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "at",
+   "will have been raise",
+   "behind",
+   "almost"
+  ],
+  "answer": 1,
+  "correction": "will have been raise → will have been raising",
+  "explanation": "Duration up to a future point (\"When the seahorse exhibit reopens\") takes \"will have been + -ing,\" so \"will have been raise\" should be \"will have been raising.\"",
+  "full": "When the seahorse exhibit reopens in October, keepers at the aquarium will have been raising the tiny fish behind the scenes for almost a year.",
+  "ex": {
+   "hint": "will have been + -ing",
+   "parse": [
+    [
+     "When the seahorse exhibit reopens in October,",
+     "X"
+    ],
+    [
+     "keepers at the aquarium",
+     "S"
+    ],
+    [
+     "will have been raising",
+     "T"
+    ],
+    [
+     "the tiny fish",
+     "O"
+    ],
+    [
+     "behind the scenes for almost a year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "keepers at the aquarium: subject"
+    ],
+    [
+     "T",
+     "will have been raising: duration up to October"
+    ]
+   ],
+   "check": "After 'will have been', check for -ing",
+   "rule": "Future perfect progressive: will have been + -ing.",
+   "why": "'for almost a year' up to the reopening, so 'raising'",
+   "trap": {
+    "bad": "will have been raise",
+    "badNote": "has the right helpers, but 'been' cannot take a base verb",
+    "good": "will have been raising",
+    "goodNote": "-ing form"
+   },
+   "others": {
+    "0": "at: preposition",
+    "2": "behind: in 'behind the scenes'",
+    "3": "almost: adverb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reopens",
+     "verb",
+     "future time clause",
+     "–"
+    ],
+    [
+     "keepers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "when + present",
+    "for almost a year",
+    "will have been + -ing",
+    "duration up to a future point"
+   ],
+   "ws": [
+    [
+     "for almost a year",
+     "duration up to October → will have been raising"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "sentenceParts": [
+   {
+    "text": "The architects ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " planned the old terminal ",
+    "underline": false
+   },
+   {
+    "text": "believed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " that it ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "serve",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the city for a century.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who",
+   "believed",
+   "will",
+   "serve"
+  ],
+  "answer": 2,
+  "correction": "will → would",
+  "explanation": "A later event seen from a past point of view (\"believed\") takes \"would,\" so \"will\" should be \"would.\"",
+  "full": "The architects who planned the old terminal believed that it would serve the city for a century.",
+  "ex": {
+   "hint": "past viewpoint → would + base verb",
+   "parse": [
+    [
+     "The architects who planned the old terminal",
+     "S"
+    ],
+    [
+     "believed",
+     "V"
+    ],
+    [
+     "that it",
+     "X"
+    ],
+    [
+     "would serve",
+     "T"
+    ],
+    [
+     "the city for a century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "believed: past point of view"
+    ],
+    [
+     "T",
+     "would serve: future in the past"
+    ]
+   ],
+   "check": "Ask from which time the future is seen",
+   "rule": "Future in the past: would / was going to after a past main verb.",
+   "why": "'believed' is past, so 'would'",
+   "trap": {
+    "bad": "will",
+    "badNote": "shows the future, but from a present point of view",
+    "good": "would",
+    "goodNote": "future in the past"
+   },
+   "others": {
+    "0": "who: relative pronoun for 'architects'",
+    "1": "believed: simple past",
+    "3": "serve: base verb after a modal"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "believed",
+     "verb",
+     "past viewpoint",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "believed that",
+    "thought that",
+    "will → would",
+    "future in the past"
+   ],
+   "ws": [
+    [
+     "believed that",
+     "future seen from the past → would serve"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "sentenceParts": [
+   {
+    "text": "The reporter ",
+    "underline": false
+   },
+   {
+    "text": "wanted",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to know ",
+    "underline": false
+   },
+   {
+    "text": "how long had the swimmer trained",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "championship",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " and what she usually ate.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "wanted",
+   "how long had the swimmer trained",
+   "before",
+   "championship"
+  ],
+  "answer": 1,
+  "correction": "how long had the swimmer trained → how long the swimmer had trained",
+  "explanation": "A reported question keeps statement word order, so \"how long had the swimmer trained\" should be \"how long the swimmer had trained.\"",
+  "full": "The reporter wanted to know how long the swimmer had trained before the championship and what she usually ate.",
+  "ex": {
+   "hint": "wanted to know + wh-word + subject + verb",
+   "parse": [
+    [
+     "The reporter",
+     "S"
+    ],
+    [
+     "wanted to know",
+     "V"
+    ],
+    [
+     "how long the swimmer had trained",
+     "T"
+    ],
+    [
+     "before the championship and what she usually ate.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wanted to know: past verb that reports a question"
+    ],
+    [
+     "T",
+     "how long the swimmer had trained: statement order"
+    ]
+   ],
+   "check": "After 'wanted to know how/what', check the word order",
+   "rule": "Reported questions: wh-word + subject + verb, no inversion.",
+   "why": "it is reported, so 'the swimmer had trained'",
+   "trap": {
+    "bad": "how long had the swimmer trained",
+    "badNote": "has the right tense, but it keeps question word order",
+    "good": "how long the swimmer had trained",
+    "goodNote": "statement word order"
+   },
+   "others": {
+    "0": "wanted: simple past",
+    "2": "before: preposition",
+    "3": "championship: noun"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wanted to know",
+     "verb phrase",
+     "reports a question",
+     "–"
+    ],
+    [
+     "swimmer",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "wanted to know how",
+    "asked how long",
+    "statement order",
+    "no inversion"
+   ],
+   "ws": [
+    [
+     "wanted to know how long",
+     "reported question → the swimmer had trained"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "sentenceParts": [
+   {
+    "text": "If the volunteers ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " not rescued the stranded turtle ",
+    "underline": false
+   },
+   {
+    "text": "last",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " spring, it ",
+    "underline": false
+   },
+   {
+    "text": "would not have been",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " alive in the aquarium's pool ",
+    "underline": false
+   },
+   {
+    "text": "today",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "last",
+   "would not have been",
+   "today"
+  ],
+  "answer": 2,
+  "correction": "would not have been → would not be",
+  "explanation": "The condition is past (\"had not rescued ... last spring\"), but the result is about now (\"today\"), so \"would not have been\" should be \"would not be.\"",
+  "full": "If the volunteers had not rescued the stranded turtle last spring, it would not be alive in the aquarium's pool today.",
+  "ex": {
+   "hint": "If + had + V3, ... today → would + base verb",
+   "parse": [
+    [
+     "If the volunteers had not rescued the stranded turtle last spring,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "would not be",
+     "T"
+    ],
+    [
+     "alive in the aquarium's pool today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the turtle"
+    ],
+    [
+     "T",
+     "would not be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and the time of the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb + now/today.",
+   "why": "'today' shows a present result, so 'would not be'",
+   "trap": {
+    "bad": "would not have been",
+    "badNote": "matches the past condition, but 'today' needs a present result",
+    "good": "would not be",
+    "goodNote": "mixed conditional"
+   },
+   "others": {
+    "0": "had: helper of the past perfect",
+    "1": "last: in 'last spring'",
+    "3": "today: present time word"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had not rescued",
+     "verb",
+     "past perfect condition",
+     "–"
+    ],
+    [
+     "today",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "today",
+    "now",
+    "mixed conditional"
+   ],
+   "ws": [
+    [
+     "last spring",
+     "past unreal condition"
+    ],
+    [
+     "today",
+     "present result → would not be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "sentenceParts": [
+   {
+    "text": "Look",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": "! The baggage handlers ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the next gate ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "load",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " our suitcases onto the plane.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Look",
+   "at",
+   "are",
+   "load"
+  ],
+  "answer": 3,
+  "correction": "load → loading",
+  "explanation": "An action happening now (\"Look!\") takes the present progressive, so \"are load\" should be \"are loading.\"",
+  "full": "Look! The baggage handlers at the next gate are loading our suitcases onto the plane.",
+  "ex": {
+   "hint": "am/is/are + -ing",
+   "parse": [
+    [
+     "Look!",
+     "X"
+    ],
+    [
+     "The baggage handlers at the next gate",
+     "S"
+    ],
+    [
+     "are loading",
+     "T"
+    ],
+    [
+     "our suitcases onto the plane.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The baggage handlers: plural subject"
+    ],
+    [
+     "T",
+     "are loading: present progressive"
+    ]
+   ],
+   "check": "After am/is/are, check for -ing or a past participle",
+   "rule": "Present progressive: am/is/are + -ing for an action in progress now.",
+   "why": "'Look!' shows it is happening now, so 'loading'",
+   "trap": {
+    "bad": "load",
+    "badNote": "is the right verb, but 'are' cannot take a base verb",
+    "good": "loading",
+    "goodNote": "-ing form"
+   },
+   "others": {
+    "0": "Look: imperative",
+    "1": "at: preposition",
+    "2": "are: helper of the present progressive"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Look!",
+     "verb",
+     "imperative signal",
+     "–"
+    ],
+    [
+     "handlers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "look!",
+    "listen!",
+    "right now",
+    "am/is/are + -ing"
+   ],
+   "ws": [
+    [
+     "Look!",
+     "happening now → are loading"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "sentenceParts": [
+   {
+    "text": "At noon tomorrow, when ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " race leaders are already descending ",
+    "underline": false
+   },
+   {
+    "text": "toward",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the finish, many exhausted riders ",
+    "underline": false
+   },
+   {
+    "text": "farther",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " back ",
+    "underline": false
+   },
+   {
+    "text": "will still climb",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the steep mountain pass.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "toward",
+   "farther",
+   "will still climb"
+  ],
+  "answer": 3,
+  "correction": "will still climb → will still be climbing",
+  "explanation": "An action that will be in progress at a set future moment (\"At noon tomorrow\") takes the future progressive, so \"will still climb\" should be \"will still be climbing.\"",
+  "full": "At noon tomorrow, when the race leaders are already descending toward the finish, many exhausted riders farther back will still be climbing the steep mountain pass.",
+  "ex": {
+   "hint": "future moment + still in progress → will be + -ing",
+   "parse": [
+    [
+     "At noon tomorrow,",
+     "X"
+    ],
+    [
+     "when the race leaders are already descending toward the finish,",
+     "X"
+    ],
+    [
+     "many exhausted riders farther back",
+     "S"
+    ],
+    [
+     "will still be climbing",
+     "T"
+    ],
+    [
+     "the steep mountain pass.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many exhausted riders: subject"
+    ],
+    [
+     "T",
+     "will still be climbing: in progress at noon tomorrow"
+    ]
+   ],
+   "check": "Look for a fixed future moment and an action that will be unfinished then",
+   "rule": "Future progressive: will + be + -ing for an action in progress at a future time.",
+   "why": "the climb will still be going on at noon, so 'will still be climbing'",
+   "trap": {
+    "bad": "will still climb",
+    "badNote": "is a future form, but it does not show an action in progress",
+    "good": "will still be climbing",
+    "goodNote": "future progressive"
+   },
+   "others": {
+    "0": "the: article",
+    "1": "toward: preposition of direction",
+    "2": "farther: comparative adverb of distance"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "At noon tomorrow",
+     "phrase",
+     "future time marker",
+     "–"
+    ],
+    [
+     "riders",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "at noon tomorrow",
+    "still",
+    "at this time next week",
+    "will be + -ing"
+   ],
+   "ws": [
+    [
+     "At noon tomorrow",
+     "future moment"
+    ],
+    [
+     "still",
+     "in progress → will still be climbing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "sentenceParts": [
+   {
+    "text": "Because the airport's two runways are already crowded, frequent flyers feel ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " it is high time the authorities ",
+    "underline": false
+   },
+   {
+    "text": "build",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a third one ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "summer",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " travel season.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "build",
+   "before",
+   "summer"
+  ],
+  "answer": 1,
+  "correction": "build → built",
+  "explanation": "After \"it is high time,\" the verb takes the past form to show that the action is overdue, so \"build\" should be \"built.\"",
+  "full": "Because the airport's two runways are already crowded, frequent flyers feel that it is high time the authorities built a third one before the summer travel season.",
+  "ex": {
+   "hint": "it is (high) time + subject + past verb",
+   "parse": [
+    [
+     "Because the airport's two runways are already crowded, frequent flyers feel that it is high time",
+     "X"
+    ],
+    [
+     "the authorities",
+     "S"
+    ],
+    [
+     "built",
+     "T"
+    ],
+    [
+     "a third one",
+     "O"
+    ],
+    [
+     "before the summer travel season.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the authorities: subject"
+    ],
+    [
+     "T",
+     "built: unreal past after 'it is high time'"
+    ]
+   ],
+   "check": "After 'it is time', 'wish' or 'as if', check for a past form",
+   "rule": "Unreal past: it is (high) time + subject + past verb.",
+   "why": "'it is high time' needs 'built'",
+   "trap": {
+    "bad": "build",
+    "badNote": "agrees with 'the authorities', but this pattern needs the past form",
+    "good": "built",
+    "goodNote": "unreal past"
+   },
+   "others": {
+    "0": "that: introduces the clause",
+    "2": "before: preposition of time",
+    "3": "summer: noun used as an adjective"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "it is high time",
+     "phrase",
+     "fixed frame",
+     "–"
+    ],
+    [
+     "authorities",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "it is high time",
+    "it is time",
+    "wish",
+    "subject + past verb"
+   ],
+   "ws": [
+    [
+     "it is high time",
+     "unreal past → built"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense Consistency in Parallel Verbs",
+  "qtype": "K24",
+  "sentenceParts": [
+   {
+    "text": "During the twelve-hour flight to the world championships, the rowers ",
+    "underline": false
+   },
+   {
+    "text": "stretched",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "regularly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", drank plenty of water, and ",
+    "underline": false
+   },
+   {
+    "text": "try",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " adjust their sleep to the host country's time zone.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "stretched",
+   "regularly",
+   "try",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "try → tried",
+  "explanation": "Verbs joined in a series must share the same tense, so \"try\" should be the past \"tried,\" like \"stretched\" and \"drank.\"",
+  "full": "During the twelve-hour flight to the world championships, the rowers stretched regularly, drank plenty of water, and tried to adjust their sleep to the host country's time zone.",
+  "ex": {
+   "hint": "parallel verbs → same tense",
+   "parse": [
+    [
+     "During the twelve-hour flight to the world championships,",
+     "X"
+    ],
+    [
+     "the rowers",
+     "S"
+    ],
+    [
+     "stretched regularly, drank plenty of water, and",
+     "V"
+    ],
+    [
+     "tried",
+     "T"
+    ],
+    [
+     "to adjust their sleep to the host country's time zone.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "stretched, drank: simple past in the series"
+    ],
+    [
+     "T",
+     "tried: simple past to match"
+    ]
+   ],
+   "check": "In a list of verbs, check that every verb has the same tense",
+   "rule": "Parallel verbs joined by 'and' keep the same tense.",
+   "why": "'stretched' and 'drank' are past, so 'tried'",
+   "trap": {
+    "bad": "try",
+    "badNote": "is a correct verb, but it breaks the past tense of the series",
+    "good": "tried",
+    "goodNote": "simple past to match"
+   },
+   "others": {
+    "0": "stretched: simple past",
+    "1": "regularly: adverb",
+    "3": "to: infinitive marker"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "stretched",
+     "verb",
+     "main verb in series",
+     "–"
+    ],
+    [
+     "drank",
+     "verb",
+     "main verb in series",
+     "–"
+    ],
+    [
+     "rowers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "and",
+    "verbs in a series",
+    "same tense",
+    "simple past"
+   ],
+   "ws": [
+    [
+     "stretched … drank",
+     "parallel past → tried"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "sentenceParts": [
+   {
+    "text": "The aquarium will not release the rescued sea lion ",
+    "underline": false
+   },
+   {
+    "text": "until",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " veterinarians ",
+    "underline": false
+   },
+   {
+    "text": "will confirm",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " that its injured flipper ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "fully",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " healed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "until",
+   "will confirm",
+   "has",
+   "fully"
+  ],
+  "answer": 1,
+  "correction": "will confirm → confirm",
+  "explanation": "In a future time clause after \"until,\" the simple present replaces \"will,\" so \"will confirm\" should be \"confirm.\"",
+  "full": "The aquarium will not release the rescued sea lion until veterinarians confirm that its injured flipper has fully healed.",
+  "ex": {
+   "hint": "until + present, main clause + will",
+   "parse": [
+    [
+     "The aquarium will not release the rescued sea lion",
+     "X"
+    ],
+    [
+     "until veterinarians",
+     "S"
+    ],
+    [
+     "confirm",
+     "T"
+    ],
+    [
+     "that its injured flipper has fully healed.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "veterinarians: subject of the time clause"
+    ],
+    [
+     "T",
+     "confirm: present in a future time clause"
+    ]
+   ],
+   "check": "After when, until, before, as soon as, check for a hidden 'will'",
+   "rule": "Future time clauses take the present or present perfect, not will.",
+   "why": "'until' starts a time clause, so 'confirm'",
+   "trap": {
+    "bad": "will confirm",
+    "badNote": "refers to the future, but 'will' cannot follow 'until'",
+    "good": "confirm",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "0": "until: time conjunction",
+    "2": "has: helper in 'has fully healed'",
+    "3": "fully: adverb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "until",
+     "conjunction",
+     "time linker",
+     "–"
+    ],
+    [
+     "veterinarians",
+     "noun",
+     "subject of clause",
+     "plural"
+    ],
+    [
+     "will not release",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "until",
+    "when",
+    "as soon as",
+    "no will in time clause"
+   ],
+   "ws": [
+    [
+     "until veterinarians",
+     "time clause → confirm"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "sentenceParts": [
+   {
+    "text": "If the underground train linking the terminals ",
+    "underline": false
+   },
+   {
+    "text": "would have opened",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " on schedule, transfer passengers ",
+    "underline": false
+   },
+   {
+    "text": "could have",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " avoided the ",
+    "underline": false
+   },
+   {
+    "text": "lengthy",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " walk ",
+    "underline": false
+   },
+   {
+    "text": "between",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " gates.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "would have opened",
+   "could have",
+   "lengthy",
+   "between"
+  ],
+  "answer": 0,
+  "correction": "would have opened → had opened",
+  "explanation": "In a past unreal condition the if-clause takes the past perfect, not \"would have,\" so \"would have opened\" should be \"had opened.\"",
+  "full": "If the underground train linking the terminals had opened on schedule, transfer passengers could have avoided the lengthy walk between gates.",
+  "ex": {
+   "hint": "If + had + V3, would/could have + V3",
+   "parse": [
+    [
+     "If the underground train linking the terminals",
+     "S"
+    ],
+    [
+     "had opened",
+     "T"
+    ],
+    [
+     "on schedule,",
+     "X"
+    ],
+    [
+     "transfer passengers could have avoided the lengthy walk between gates.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the underground train: subject of the if-clause"
+    ],
+    [
+     "T",
+     "had opened: past perfect in the if-clause"
+    ]
+   ],
+   "check": "Never use 'would' inside the if-clause",
+   "rule": "Third conditional: If + past perfect, would/could have + V3.",
+   "why": "the if-clause needs 'had opened'",
+   "trap": {
+    "bad": "would have opened",
+    "badNote": "matches the result clause, but 'would' does not go in the if-clause",
+    "good": "had opened",
+    "goodNote": "past perfect in the if-clause"
+   },
+   "others": {
+    "1": "could have: modal perfect in the result",
+    "2": "lengthy: adjective",
+    "3": "between: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "condition linker",
+     "–"
+    ],
+    [
+     "could have avoided",
+     "verb",
+     "result verb",
+     "–"
+    ],
+    [
+     "train",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "would have / could have",
+    "no would in if-clause",
+    "third conditional"
+   ],
+   "ws": [
+    [
+     "could have avoided",
+     "past unreal result → had opened"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "sentenceParts": [
+   {
+    "text": "Although the ",
+    "underline": false
+   },
+   {
+    "text": "city's",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " new jellyfish gallery opened ",
+    "underline": false
+   },
+   {
+    "text": "only",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " three months ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", the aquarium ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " already welcomed more visitors than in any previous year.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "city's",
+   "only",
+   "since",
+   "has"
+  ],
+  "answer": 2,
+  "correction": "since → ago",
+  "explanation": "A length of time counted back from now with a simple past verb (\"opened\") takes \"ago,\" so \"since\" should be \"ago.\"",
+  "full": "Although the city's new jellyfish gallery opened only three months ago, the aquarium has already welcomed more visitors than in any previous year.",
+  "ex": {
+   "hint": "simple past + length of time + ago",
+   "parse": [
+    [
+     "Although the city's new jellyfish gallery",
+     "S"
+    ],
+    [
+     "opened",
+     "V"
+    ],
+    [
+     "only three months ago,",
+     "T"
+    ],
+    [
+     "the aquarium has already welcomed more visitors than in any previous year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "opened: simple past"
+    ],
+    [
+     "T",
+     "ago: after a length of time back from now"
+    ]
+   ],
+   "check": "Ask whether the time phrase is a length of time or a starting point",
+   "rule": "length + ago with the simple past; since + starting point with a perfect tense.",
+   "why": "'three months' + 'opened', so 'ago'",
+   "trap": {
+    "bad": "since",
+    "badNote": "is a time word, but 'since' needs a starting point and a perfect tense",
+    "good": "ago",
+    "goodNote": "'ago'"
+   },
+   "others": {
+    "0": "city's: possessive",
+    "1": "only: adverb",
+    "3": "has: helper in 'has already welcomed'"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "opened",
+     "verb",
+     "simple past",
+     "–"
+    ],
+    [
+     "three months",
+     "noun phrase",
+     "length of time",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "length of time + ago",
+    "since + starting point",
+    "for + length",
+    "simple past"
+   ],
+   "ws": [
+    [
+     "opened only three months",
+     "length back from now → ago"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "sentenceParts": [
+   {
+    "text": "Hardly ",
+    "underline": false
+   },
+   {
+    "text": "the plane had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " touched down on the icy runway ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the captain ",
+    "underline": false
+   },
+   {
+    "text": "announced",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " that all ",
+    "underline": false
+   },
+   {
+    "text": "connecting",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " flights had been cancelled.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the plane had",
+   "when",
+   "announced",
+   "connecting"
+  ],
+  "answer": 0,
+  "correction": "the plane had → had the plane",
+  "explanation": "When \"Hardly\" begins a sentence, the helper verb comes before the subject, so \"the plane had\" should be \"had the plane.\"",
+  "full": "Hardly had the plane touched down on the icy runway when the captain announced that all connecting flights had been cancelled.",
+  "ex": {
+   "hint": "Hardly + had + subject + V3 ... when",
+   "parse": [
+    [
+     "Hardly",
+     "X"
+    ],
+    [
+     "had the plane",
+     "T"
+    ],
+    [
+     "touched down on the icy runway",
+     "V"
+    ],
+    [
+     "when the captain announced that all connecting flights had been cancelled.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had the plane: inverted past perfect"
+    ],
+    [
+     "V",
+     "touched down: past participle after 'had'"
+    ]
+   ],
+   "check": "A negative word at the front of the sentence means inversion",
+   "rule": "Hardly/Scarcely had + subject + V3 ... when + simple past.",
+   "why": "'Hardly' at the front, so 'had the plane'",
+   "trap": {
+    "bad": "the plane had",
+    "badNote": "has the right tense, but the word order is not inverted",
+    "good": "had the plane",
+    "goodNote": "inverted word order"
+   },
+   "others": {
+    "1": "when: pairs with 'Hardly'",
+    "2": "announced: simple past",
+    "3": "connecting: adjective"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Hardly",
+     "adverb",
+     "negative opener",
+     "–"
+    ],
+    [
+     "plane",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "announced",
+     "verb",
+     "later past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "hardly … when",
+    "no sooner … than",
+    "scarcely … when",
+    "inversion: had + subject"
+   ],
+   "ws": [
+    [
+     "Hardly … when",
+     "inverted past perfect → had the plane touched"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T21-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "sentenceParts": [
+   {
+    "text": "By the time officials ",
+    "underline": false
+   },
+   {
+    "text": "finally",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " postponed the marathon because of lightning, many of the runners ",
+    "underline": false
+   },
+   {
+    "text": "lined up",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " at the start ",
+    "underline": false
+   },
+   {
+    "text": "have been standing",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in the rain ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " nearly two hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "finally",
+   "lined up",
+   "have been standing",
+   "for"
+  ],
+  "answer": 2,
+  "correction": "have been standing → had been standing",
+  "explanation": "The standing lasted up to a past event (\"By the time officials finally postponed\"), so the past perfect progressive \"had been standing\" is needed.",
+  "full": "By the time officials finally postponed the marathon because of lightning, many of the runners lined up at the start had been standing in the rain for nearly two hours.",
+  "ex": {
+   "hint": "By the time + past, for + length → had been + -ing",
+   "parse": [
+    [
+     "By the time officials finally postponed the marathon because of lightning,",
+     "X"
+    ],
+    [
+     "many of the runners lined up at the start",
+     "S"
+    ],
+    [
+     "had been standing",
+     "T"
+    ],
+    [
+     "in the rain for nearly two hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many of the runners: subject"
+    ],
+    [
+     "T",
+     "had been standing: duration up to a past event"
+    ]
+   ],
+   "check": "In a past story with 'by the time', look for had or had been",
+   "rule": "Past perfect progressive: had been + -ing for duration up to a past moment.",
+   "why": "two hours up to the postponement, so 'had been standing'",
+   "trap": {
+    "bad": "have been standing",
+    "badNote": "shows duration, but only up to now, not up to a past event",
+    "good": "had been standing",
+    "goodNote": "past perfect progressive"
+   },
+   "others": {
+    "0": "finally: adverb",
+    "1": "lined up: past participle used as an adjective",
+    "3": "for: before a length of time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "postponed",
+     "verb",
+     "later past event",
+     "–"
+    ],
+    [
+     "many of the runners",
+     "noun phrase",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "for nearly two hours",
+    "had been + -ing",
+    "duration before a past point"
+   ],
+   "ws": [
+    [
+     "By the time officials finally postponed",
+     "past point"
+    ],
+    [
+     "for nearly two hours",
+     "duration → had been standing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S01",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "question": "The librarian asked the book club members which novel _______ next.",
+  "options": [
+   "did they want to read",
+   "do they want to read",
+   "they wanted to read",
+   "wanted they to read"
+  ],
+  "answer": 2,
+  "explanation": "A reported question after \"asked\" uses statement order (subject + verb) and a past tense, so \"they wanted to read\" is correct.",
+  "full": "The librarian asked the book club members which novel they wanted to read next.",
+  "ex": {
+   "hint": "reported question → subject + verb, no 'did'",
+   "parse": [
+    [
+     "The librarian",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the book club members",
+     "O"
+    ],
+    [
+     "which novel they wanted to read next.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "they wanted to read: statement order, past tense"
+    ]
+   ],
+   "check": "After 'asked' + question word, look for subject + verb with no 'did'",
+   "rule": "Which novel do you want? → She asked which novel they wanted.",
+   "why": "reported question, so 'they wanted to read'",
+   "trap": {
+    "bad": "did they want to read",
+    "badNote": "has the right past tense, but keeps direct question order",
+    "good": "they wanted to read",
+    "goodNote": "= statement order in a reported question"
+   },
+   "others": {
+    "0": "did they want to read = question order; a reported question uses statement order",
+    "1": "do they want to read = question order and no backshift after 'asked'",
+    "3": "wanted they to read = the subject must come before the verb"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "wanted",
+     "verb",
+     "verb of the clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "asked + question word",
+    "wondered",
+    "wanted to know"
+   ],
+   "ws": [
+    [
+     "asked … which novel",
+     "statement order → they wanted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S02",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Perfect and Progressive Verb Forms",
+  "qtype": "K23",
+  "question": "It _______ since early this morning, and several mountain roads are already closed.",
+  "options": [
+   "has been snowed",
+   "has been snowing",
+   "has snowing",
+   "is snowed"
+  ],
+  "answer": 1,
+  "explanation": "An action that started in the past and is still going on takes \"has been + -ing,\" so \"has been snowing\" is correct.",
+  "full": "It has been snowing since early this morning, and several mountain roads are already closed.",
+  "ex": {
+   "hint": "have/has + been + -ing",
+   "parse": [
+    [
+     "It",
+     "S"
+    ],
+    [
+     "has been snowing",
+     "T"
+    ],
+    [
+     "since early this morning,",
+     "X"
+    ],
+    [
+     "and several mountain roads are already closed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "It: weather subject"
+    ],
+    [
+     "T",
+     "has been snowing: has + been + -ing"
+    ]
+   ],
+   "check": "Check each part of the verb: has + been + -ing",
+   "rule": "Present perfect progressive form: has/have + been + verb-ing.",
+   "why": "the form must be 'has been snowing'",
+   "trap": {
+    "bad": "has been snowed",
+    "badNote": "looks like a perfect form, but -ed makes it passive",
+    "good": "has been snowing",
+    "goodNote": "= correct progressive form"
+   },
+   "others": {
+    "0": "has been snowed = 'snow' here takes no passive; use -ing",
+    "2": "has snowing = after 'has' use 'been' + -ing",
+    "3": "is snowed = not a correct form for weather"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been snowing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since early this morning",
+    "for + time",
+    "all day"
+   ],
+   "ws": [
+    [
+     "since early this morning",
+     "present perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S03",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "question": "Oprah Winfrey _______ her televised book club in 1996, and it quickly turned many novels into best sellers.",
+  "options": [
+   "was launching",
+   "launched",
+   "had been launching",
+   "has launched"
+  ],
+  "answer": 1,
+  "explanation": "A finished action at a stated past time (\"in 1996\") takes the simple past, so \"launched\" is correct.",
+  "full": "Oprah Winfrey launched her televised book club in 1996, and it quickly turned many novels into best sellers.",
+  "ex": {
+   "hint": "past year → simple past",
+   "parse": [
+    [
+     "Oprah Winfrey",
+     "S"
+    ],
+    [
+     "launched",
+     "T"
+    ],
+    [
+     "her televised book club",
+     "O"
+    ],
+    [
+     "in 1996,",
+     "X"
+    ],
+    [
+     "and it quickly turned many novels into best sellers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Oprah Winfrey: subject"
+    ],
+    [
+     "T",
+     "launched: simple past with 'in 1996'"
+    ]
+   ],
+   "check": "Look for a year or another finished time marker",
+   "rule": "Simple past for an action at a definite past time.",
+   "why": "'in 1996' is finished time, so 'launched'",
+   "trap": {
+    "bad": "has launched",
+    "badNote": "describes a completed action, but not with a past year",
+    "good": "launched",
+    "goodNote": "= simple past"
+   },
+   "others": {
+    "0": "was launching = progressive; a single launch at a stated past time takes the simple past",
+    "2": "had been launching = no later past event needs it",
+    "3": "has launched = present perfect cannot go with 'in 1996'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Oprah Winfrey",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "launched",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1996",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "in 1996",
+     "past simple → launched"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S04",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "question": "More than two thousand loaves _______ at the bakery since it opened this morning.",
+  "options": [
+   "have been baked",
+   "were baking",
+   "had been baked",
+   "have baked"
+  ],
+  "answer": 0,
+  "explanation": "The loaves receive the action, and \"since\" reaches up to now, so the present perfect passive \"have been baked\" is correct.",
+  "full": "More than two thousand loaves have been baked at the bakery since it opened this morning.",
+  "ex": {
+   "hint": "since + receives the action → have been + V3",
+   "parse": [
+    [
+     "More than two thousand loaves",
+     "S"
+    ],
+    [
+     "have been baked",
+     "T"
+    ],
+    [
+     "at the bakery",
+     "X"
+    ],
+    [
+     "since it opened this morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "More than two thousand loaves: receive the action"
+    ],
+    [
+     "T",
+     "have been baked: present perfect passive"
+    ]
+   ],
+   "check": "Ask who does the action, then look at the time word",
+   "rule": "Present perfect passive: has/have been + V3.",
+   "why": "people baked the loaves up to now, so 'have been baked'",
+   "trap": {
+    "bad": "have baked",
+    "badNote": "has the right tense, but the loaves cannot bake",
+    "good": "have been baked",
+    "goodNote": "= present perfect passive"
+   },
+   "others": {
+    "1": "were baking = past progressive; the loaves receive the action",
+    "2": "had been baked = past perfect; 'since it opened this morning' reaches up to now",
+    "3": "have baked = active; loaves do not bake anything"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "loaves",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been baked",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since it opened",
+    "so far",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "since it opened this morning",
+     "present perfect passive"
+    ],
+    [
+     "loaves",
+     "plural, receives action → have been baked"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S05",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Present for Facts and Habits",
+  "qtype": "K01",
+  "question": "Yeast _______ the sugars in dough and releases carbon dioxide, which makes the dough rise.",
+  "options": [
+   "is consuming",
+   "consume",
+   "has consumed",
+   "consumes"
+  ],
+  "answer": 3,
+  "explanation": "The sentence states a scientific fact, and it is parallel with \"releases,\" so the singular simple present \"consumes\" is correct.",
+  "full": "Yeast consumes the sugars in dough and releases carbon dioxide, which makes the dough rise.",
+  "ex": {
+   "hint": "scientific fact → simple present",
+   "parse": [
+    [
+     "Yeast",
+     "S"
+    ],
+    [
+     "consumes",
+     "T"
+    ],
+    [
+     "the sugars in dough",
+     "O"
+    ],
+    [
+     "and releases carbon dioxide, which makes the dough rise.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Yeast: singular subject"
+    ],
+    [
+     "T",
+     "consumes: simple present for a fact"
+    ]
+   ],
+   "check": "Ask whether the sentence describes a general truth",
+   "rule": "Simple present for facts, laws of nature and processes.",
+   "why": "a fact about yeast, so 'consumes'",
+   "trap": {
+    "bad": "is consuming",
+    "badNote": "sounds active, but facts take the simple present",
+    "good": "consumes",
+    "goodNote": "= simple present for a fact"
+   },
+   "others": {
+    "0": "is consuming = progressive is for an action happening now, not a general fact",
+    "1": "consume = plural form; the mass noun 'Yeast' takes a singular verb",
+    "2": "has consumed = present perfect does not state a general truth"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Yeast",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "releases",
+     "verb",
+     "parallel verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "releases",
+    "always",
+    "in general",
+    "scientific fact"
+   ],
+   "ws": [
+    [
+     "Yeast",
+     "singular verb → consumes"
+    ],
+    [
+     "releases",
+     "simple present fact"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S06",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense Consistency in Parallel Verbs",
+  "qtype": "K24",
+  "question": "During the long winter, the club members met every Thursday, discussed a classic novel, and _______ hot tea by the fireplace.",
+  "options": [
+   "have shared",
+   "share",
+   "shared",
+   "sharing"
+  ],
+  "answer": 2,
+  "explanation": "The verbs \"met\" and \"discussed\" are in the simple past, so the third verb in the series must also be past: \"shared.\"",
+  "full": "During the long winter, the club members met every Thursday, discussed a classic novel, and shared hot tea by the fireplace.",
+  "ex": {
+   "hint": "parallel verbs → same tense",
+   "parse": [
+    [
+     "During the long winter,",
+     "X"
+    ],
+    [
+     "the club members",
+     "S"
+    ],
+    [
+     "met every Thursday, discussed a classic novel,",
+     "V"
+    ],
+    [
+     "and shared",
+     "T"
+    ],
+    [
+     "hot tea by the fireplace.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "met, discussed: simple past"
+    ],
+    [
+     "T",
+     "shared: simple past to match"
+    ]
+   ],
+   "check": "Find the other verbs joined by 'and' and match their tense",
+   "rule": "Verbs joined in a series keep the same tense and form.",
+   "why": "met, discussed, shared: all past",
+   "trap": {
+    "bad": "share",
+    "badNote": "is the base form, but the series is in the past",
+    "good": "shared",
+    "goodNote": "= simple past like 'met' and 'discussed'"
+   },
+   "others": {
+    "0": "have shared = present perfect; the series is simple past",
+    "1": "share = present; the other verbs are past",
+    "3": "sharing = an -ing form breaks the series of past verbs"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "met",
+     "verb",
+     "parallel verb",
+     "–"
+    ],
+    [
+     "discussed",
+     "verb",
+     "parallel verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "met … discussed",
+    "and",
+    "every Thursday"
+   ],
+   "ws": [
+    [
+     "met every Thursday, discussed",
+     "parallel past → shared"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S07",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "question": "If the city had cleared the main roads before the blizzard, the buses _______ normally now.",
+  "options": [
+   "would be running",
+   "will run",
+   "would have run",
+   "had been running"
+  ],
+  "answer": 0,
+  "explanation": "The condition is about the past (\"had cleared\"), but the result is about the present (\"now\"), so the mixed conditional takes \"would be running.\"",
+  "full": "If the city had cleared the main roads before the blizzard, the buses would be running normally now.",
+  "ex": {
+   "hint": "If + had + V3, … now → would + be + -ing",
+   "parse": [
+    [
+     "If the city had cleared the main roads before the blizzard,",
+     "X"
+    ],
+    [
+     "the buses",
+     "S"
+    ],
+    [
+     "would be running",
+     "T"
+    ],
+    [
+     "normally now.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the buses: subject of the result"
+    ],
+    [
+     "T",
+     "would be running: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the if-clause and the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb (+ now).",
+   "why": "'now' shows a present result, so 'would be running'",
+   "trap": {
+    "bad": "would have run",
+    "badNote": "matches the past condition, but the result is about now",
+    "good": "would be running",
+    "goodNote": "= unreal present result"
+   },
+   "others": {
+    "1": "will run = real future; the condition did not happen",
+    "2": "would have run = past result, but 'now' shows a present result",
+    "3": "had been running = not a result form"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had cleared",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "now",
+     "adverb",
+     "time modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "now",
+    "today"
+   ],
+   "ws": [
+    [
+     "had cleared … now",
+     "mixed conditional → would be running"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S08",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "question": "Our neighborhood book club _______ mystery novels for the past six months.",
+  "options": [
+   "has been reading",
+   "is reading",
+   "reads",
+   "had been reading"
+  ],
+  "answer": 0,
+  "explanation": "An activity that began six months ago and continues now takes the present perfect progressive, so \"has been reading\" is correct.",
+  "full": "Our neighborhood book club has been reading mystery novels for the past six months.",
+  "ex": {
+   "hint": "for the past + time → has been + -ing",
+   "parse": [
+    [
+     "Our neighborhood book club",
+     "S"
+    ],
+    [
+     "has been reading",
+     "T"
+    ],
+    [
+     "mystery novels",
+     "O"
+    ],
+    [
+     "for the past six months.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Our neighborhood book club: singular subject"
+    ],
+    [
+     "T",
+     "has been reading: from six months ago up to now"
+    ]
+   ],
+   "check": "Look for 'for the past' or 'since' + an ongoing activity",
+   "rule": "Present perfect progressive: has/have been + -ing for activities continuing up to now.",
+   "why": "six months up to now, so 'has been reading'",
+   "trap": {
+    "bad": "is reading",
+    "badNote": "shows an action in progress, but not its length up to now",
+    "good": "has been reading",
+    "goodNote": "= duration up to now"
+   },
+   "others": {
+    "1": "is reading = present progressive cannot go with 'for the past six months'",
+    "2": "reads = simple present does not show duration up to now",
+    "3": "had been reading = past perfect needs a past reference point"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "book club",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been reading",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for the past six months",
+    "since",
+    "lately"
+   ],
+   "ws": [
+    [
+     "for the past six months",
+     "present perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S09",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "question": "Before electric mixers became common, bakers _______ dough by hand for long periods every morning.",
+  "options": [
+   "are used to kneading",
+   "use to knead",
+   "were used to knead",
+   "used to knead"
+  ],
+  "answer": 3,
+  "explanation": "A past habit that no longer happens is expressed with \"used to + base verb,\" so \"used to knead\" is correct.",
+  "full": "Before electric mixers became common, bakers used to knead dough by hand for long periods every morning.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Before electric mixers became common,",
+     "X"
+    ],
+    [
+     "bakers",
+     "S"
+    ],
+    [
+     "used to knead",
+     "T"
+    ],
+    [
+     "dough",
+     "O"
+    ],
+    [
+     "by hand for long periods every morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "bakers: subject"
+    ],
+    [
+     "T",
+     "used to knead: past habit"
+    ]
+   ],
+   "check": "Decide between a past habit (used to + V) and being accustomed (be used to + -ing)",
+   "rule": "used to + base verb = a past habit; be used to + -ing = be accustomed to.",
+   "why": "a habit in the past, so 'used to knead'",
+   "trap": {
+    "bad": "were used to knead",
+    "badNote": "looks like 'used to', but 'be used to' means something else and needs -ing",
+    "good": "used to knead",
+    "goodNote": "= past habit"
+   },
+   "others": {
+    "0": "are used to kneading = present; the habit is in the past",
+    "1": "use to knead = after a past time, the form is 'used to'",
+    "2": "were used to knead = 'be used to' needs -ing and means 'be accustomed to'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "bakers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "used to knead",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "before … became common",
+    "every morning",
+    "in the past"
+   ],
+   "ws": [
+    [
+     "every morning",
+     "past habit → used to knead"
+    ],
+    [
+     "Before electric mixers became common",
+     "past time frame"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S10",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Stative Verbs (no progressive)",
+  "qtype": "K20",
+  "question": "The head pastry chef _______ that a slow overnight rise gives bread a richer flavor.",
+  "options": [
+   "believes",
+   "believing",
+   "has been believing",
+   "is believing"
+  ],
+  "answer": 0,
+  "explanation": "\"Believe\" describes a mental state, not an action, so it takes the simple form: \"believes.\"",
+  "full": "The head pastry chef believes that a slow overnight rise gives bread a richer flavor.",
+  "ex": {
+   "hint": "stative verb (believe, know, prefer) → no -ing",
+   "parse": [
+    [
+     "The head pastry chef",
+     "S"
+    ],
+    [
+     "believes",
+     "T"
+    ],
+    [
+     "that a slow overnight rise gives bread a richer flavor.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The head pastry chef: singular subject"
+    ],
+    [
+     "T",
+     "believes: stative verb in the simple present"
+    ]
+   ],
+   "check": "Ask whether the verb shows a state of mind",
+   "rule": "Stative verbs (believe, know, seem, own) are not normally used in progressive forms.",
+   "why": "'believe' is stative, so 'believes'",
+   "trap": {
+    "bad": "is believing",
+    "badNote": "looks like 'right now', but stative verbs do not take -ing",
+    "good": "believes",
+    "goodNote": "= simple form of a stative verb"
+   },
+   "others": {
+    "1": "believing = an -ing form cannot be the main verb",
+    "2": "has been believing = stative verbs avoid the progressive",
+    "3": "is believing = 'believe' is a stative verb and is not used in the progressive"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "chef",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "believes",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "believe",
+    "know",
+    "prefer",
+    "think that"
+   ],
+   "ws": [
+    [
+     "believes that",
+     "stative verb, no -ing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S11",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "question": "Since the society was founded in a small café, its members _______ well over two hundred novels, although they managed to finish only twelve last year.",
+  "options": [
+   "had discussed",
+   "discussed",
+   "have discussed",
+   "discuss"
+  ],
+  "answer": 2,
+  "explanation": "The total covers the whole time from the founding up to now (\"Since...\"), so the present perfect \"have discussed\" is correct; \"last year\" in the second clause takes the simple past.",
+  "full": "Since the society was founded in a small café, its members have discussed well over two hundred novels, although they managed to finish only twelve last year.",
+  "ex": {
+   "hint": "since + start → present perfect; last year → simple past",
+   "parse": [
+    [
+     "Since the society was founded in a small café,",
+     "X"
+    ],
+    [
+     "its members",
+     "S"
+    ],
+    [
+     "have discussed",
+     "T"
+    ],
+    [
+     "well over two hundred novels,",
+     "O"
+    ],
+    [
+     "although they managed to finish only twelve last year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its members: subject"
+    ],
+    [
+     "T",
+     "have discussed: total from the founding up to now"
+    ]
+   ],
+   "check": "Find the time marker for each clause separately",
+   "rule": "Present perfect for a period up to now (since, so far); simple past for finished time (last year, ago).",
+   "why": "'Since the society was founded' reaches up to now, so 'have discussed'",
+   "trap": {
+    "bad": "discussed",
+    "badNote": "matches 'managed' in the second clause, but 'since' needs the present perfect",
+    "good": "have discussed",
+    "goodNote": "= present perfect for a total up to now"
+   },
+   "others": {
+    "0": "had discussed = past perfect needs a later past reference point",
+    "1": "discussed = simple past; 'since' + a starting point reaches up to now",
+    "3": "discuss = present does not show a total up to now"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "members",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have discussed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since + past event",
+    "so far",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "Since the society was founded",
+     "present perfect → have discussed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S12",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "question": "By the time the snowplows finally reached the isolated village, its residents _______ through nearly all of their stored firewood.",
+  "options": [
+   "burned",
+   "have burned",
+   "were burning",
+   "had burned"
+  ],
+  "answer": 3,
+  "explanation": "The burning was finished before another past event (\"By the time the snowplows finally reached\"), so the past perfect \"had burned\" is correct.",
+  "full": "By the time the snowplows finally reached the isolated village, its residents had burned through nearly all of their stored firewood.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the snowplows finally reached the isolated village,",
+     "X"
+    ],
+    [
+     "its residents",
+     "S"
+    ],
+    [
+     "had burned",
+     "T"
+    ],
+    [
+     "through nearly all of their stored firewood.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its residents: subject"
+    ],
+    [
+     "T",
+     "had burned: finished before the plows came"
+    ]
+   ],
+   "check": "With 'by the time' + past, check for the past perfect",
+   "rule": "Past perfect: had + V3 for the earlier of two past events.",
+   "why": "the firewood was gone before the plows arrived, so 'had burned'",
+   "trap": {
+    "bad": "burned",
+    "badNote": "is past, but it does not show which event came first",
+    "good": "had burned",
+    "goodNote": "= earlier past action"
+   },
+   "others": {
+    "0": "burned = simple past does not show that it happened first",
+    "1": "have burned = present perfect; the story is in the past",
+    "2": "were burning = progressive does not show a finished result"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "reached",
+     "verb",
+     "verb of time clause",
+     "–"
+    ],
+    [
+     "residents",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "before",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time the snowplows finally reached",
+     "past perfect → had burned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S13",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "question": "Some sourdough starters, carefully fed with flour and water, _______ in continuous use for more than a century and are still passed from one generation of bakers to the next.",
+  "options": [
+   "are",
+   "have been",
+   "had been",
+   "were"
+  ],
+  "answer": 1,
+  "explanation": "The use started over a century ago and continues today (\"are still passed\"), so the present perfect with \"for\" takes \"have been.\"",
+  "full": "Some sourdough starters, carefully fed with flour and water, have been in continuous use for more than a century and are still passed from one generation of bakers to the next.",
+  "ex": {
+   "hint": "for + length up to now → have been",
+   "parse": [
+    [
+     "Some sourdough starters,",
+     "S"
+    ],
+    [
+     "carefully fed with flour and water,",
+     "X"
+    ],
+    [
+     "have been",
+     "T"
+    ],
+    [
+     "in continuous use for more than a century",
+     "X"
+    ],
+    [
+     "and are still passed from one generation of bakers to the next.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Some sourdough starters: plural subject"
+    ],
+    [
+     "T",
+     "have been: from over a century ago up to now"
+    ]
+   ],
+   "check": "Look for 'for' + a length of time and a sign that it continues now",
+   "rule": "Present perfect with for + period / since + starting point.",
+   "why": "'for more than a century' + 'still', so 'have been'",
+   "trap": {
+    "bad": "are",
+    "badNote": "is true now, but 'for more than a century' needs the present perfect",
+    "good": "have been",
+    "goodNote": "= present perfect with 'for'"
+   },
+   "others": {
+    "0": "are = simple present cannot go with 'for more than a century'",
+    "2": "had been = past perfect needs a past reference point",
+    "3": "were = simple past suggests the use has ended, but 'still' shows it continues"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "starters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for more than a century",
+    "since",
+    "still"
+   ],
+   "ws": [
+    [
+     "for more than a century",
+     "present perfect → have been"
+    ],
+    [
+     "are still passed",
+     "situation continues now"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S14",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "question": "Stranded for two days by the storm, several travelers wished that they _______ the weather warnings before setting out.",
+  "options": [
+   "would heed",
+   "had heeded",
+   "have heeded",
+   "heeded"
+  ],
+  "answer": 1,
+  "explanation": "A regret about something in the past (\"before setting out\") uses \"wish + past perfect,\" so \"had heeded\" is correct. \"Heed\" means pay attention to.",
+  "full": "Stranded for two days by the storm, several travelers wished that they had heeded the weather warnings before setting out.",
+  "ex": {
+   "hint": "wish about the past → had + V3",
+   "parse": [
+    [
+     "Stranded for two days by the storm,",
+     "X"
+    ],
+    [
+     "several travelers",
+     "S"
+    ],
+    [
+     "wished",
+     "V"
+    ],
+    [
+     "that they had heeded",
+     "T"
+    ],
+    [
+     "the weather warnings before setting out.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wished: verb of regret"
+    ],
+    [
+     "T",
+     "had heeded: unreal past after 'wish'"
+    ]
+   ],
+   "check": "Ask whether the wish is about now or about an earlier past action",
+   "rule": "wish + past simple = unreal present; wish + past perfect = unreal past.",
+   "why": "the mistake came before setting out, so 'had heeded'",
+   "trap": {
+    "bad": "heeded",
+    "badNote": "looks past, but after 'wish' it refers to the present",
+    "good": "had heeded",
+    "goodNote": "= wish about the past"
+   },
+   "others": {
+    "0": "would heed = 'wish + would' is for a wish about the future or a complaint",
+    "2": "have heeded = present perfect is not used after 'wish'",
+    "3": "heeded = after 'wish', the simple past refers to the present, but the regret is about before setting out"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wished",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "they",
+     "pronoun",
+     "subject of clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "wished that",
+    "if only",
+    "before setting out"
+   ],
+   "ws": [
+    [
+     "wished that … before setting out",
+     "past wish → had heeded"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-S15",
+  "part": "Part A: Structure",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "question": "This is the most ambitious reading list that our book club _______ in its fifteen-year history.",
+  "options": [
+   "is ever attempting",
+   "ever attempts",
+   "has ever attempted",
+   "had ever attempted"
+  ],
+  "answer": 2,
+  "explanation": "The pattern \"This is the + superlative\" is followed by the present perfect, so \"has ever attempted\" is correct.",
+  "full": "This is the most ambitious reading list that our book club has ever attempted in its fifteen-year history.",
+  "ex": {
+   "hint": "This is the + superlative → present perfect",
+   "parse": [
+    [
+     "This is the most ambitious reading list",
+     "X"
+    ],
+    [
+     "that our book club",
+     "S"
+    ],
+    [
+     "has ever attempted",
+     "T"
+    ],
+    [
+     "in its fifteen-year history.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "our book club: subject"
+    ],
+    [
+     "T",
+     "has ever attempted: present perfect after a superlative"
+    ]
+   ],
+   "check": "Check whether the frame is 'This is' or 'That was' + superlative",
+   "rule": "This is the best/first... + present perfect; That was the best/first... + past perfect.",
+   "why": "'This is the most' needs 'has ever attempted'",
+   "trap": {
+    "bad": "had ever attempted",
+    "badNote": "fits 'That was the most...', but this frame is present",
+    "good": "has ever attempted",
+    "goodNote": "= present perfect after 'This is'"
+   },
+   "others": {
+    "0": "is ever attempting = progressive does not fit this pattern",
+    "1": "ever attempts = simple present does not cover the whole history up to now",
+    "3": "had ever attempted = past perfect goes with 'That was the most...'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "the most ambitious",
+     "adjective",
+     "superlative modifier",
+     "–"
+    ],
+    [
+     "book club",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this is the most",
+    "ever",
+    "the first time"
+   ],
+   "ws": [
+    [
+     "the most ambitious … ever",
+     "present perfect → has ever attempted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "sentenceParts": [
+   {
+    "text": "We ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " start the discussion ",
+    "underline": false
+   },
+   {
+    "text": "as soon as",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " everyone ",
+    "underline": false
+   },
+   {
+    "text": "will arrive",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the library.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "can",
+   "as soon as",
+   "will arrive",
+   "at"
+  ],
+  "answer": 2,
+  "correction": "will arrive → arrives",
+  "explanation": "In a time clause beginning with \"as soon as,\" the simple present is used for the future, so \"will arrive\" should be \"arrives.\"",
+  "full": "We can start the discussion as soon as everyone arrives at the library.",
+  "ex": {
+   "hint": "as soon as / when / before + present for future",
+   "parse": [
+    [
+     "We",
+     "S"
+    ],
+    [
+     "can start",
+     "V"
+    ],
+    [
+     "the discussion",
+     "O"
+    ],
+    [
+     "as soon as everyone arrives",
+     "T"
+    ],
+    [
+     "at the library.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can start: main clause about the future"
+    ],
+    [
+     "T",
+     "arrives: simple present in a time clause"
+    ]
+   ],
+   "check": "After when, before, after, until or as soon as, look for 'will'",
+   "rule": "Future time clauses use the simple present, not 'will'.",
+   "why": "a time clause, so 'arrives'",
+   "trap": {
+    "bad": "will arrive",
+    "badNote": "seems right because the arrival is in the future",
+    "good": "arrives",
+    "goodNote": "simple present after 'as soon as'"
+   },
+   "others": {
+    "0": "can: modal for possibility",
+    "1": "as soon as: time connector",
+    "3": "at: preposition of place"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "can start",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "everyone",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "as soon as",
+    "when",
+    "before",
+    "until"
+   ],
+   "ws": [
+    [
+     "as soon as everyone",
+     "present for future → arrives"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "sentenceParts": [
+   {
+    "text": "The first flakes ",
+    "underline": false
+   },
+   {
+    "text": "began",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to fall ",
+    "underline": false
+   },
+   {
+    "text": "over",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the valley ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " three hours ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "began",
+   "over",
+   "nearly",
+   "since"
+  ],
+  "answer": 3,
+  "correction": "since → ago",
+  "explanation": "To count back from now with a simple past verb, English uses \"ago,\" so \"since\" should be \"ago.\"",
+  "full": "The first flakes began to fall over the valley nearly three hours ago.",
+  "ex": {
+   "hint": "length of time + ago with simple past",
+   "parse": [
+    [
+     "The first flakes",
+     "S"
+    ],
+    [
+     "began",
+     "V"
+    ],
+    [
+     "to fall over the valley",
+     "O"
+    ],
+    [
+     "nearly three hours ago.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "began: simple past"
+    ],
+    [
+     "T",
+     "ago: counts back from now"
+    ]
+   ],
+   "check": "After 'three hours' at the end of a past sentence, check for 'ago'",
+   "rule": "ago = back from now (simple past); since = from a starting point (perfect tense).",
+   "why": "'began' is simple past, so 'three hours ago'",
+   "trap": {
+    "bad": "since",
+    "badNote": "is a common time word, but it needs a starting point and a perfect verb",
+    "good": "ago",
+    "goodNote": "'ago' with the simple past"
+   },
+   "others": {
+    "0": "began: simple past",
+    "1": "over: preposition",
+    "2": "nearly: means 'almost'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "began",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "hours",
+     "noun",
+     "time phrase",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "ago",
+    "last",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "began … three hours",
+     "past simple → ago"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "sentenceParts": [
+   {
+    "text": "No sooner ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the baker ",
+    "underline": false
+   },
+   {
+    "text": "opens",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the shop ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a long line formed outside ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " door.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "opens",
+   "than",
+   "the"
+  ],
+  "answer": 1,
+  "correction": "opens → opened",
+  "explanation": "After \"No sooner had,\" the verb must be a past participle, so \"opens\" should be \"opened.\"",
+  "full": "No sooner had the baker opened the shop than a long line formed outside the door.",
+  "ex": {
+   "hint": "No sooner had + subject + V3 … than",
+   "parse": [
+    [
+     "No sooner had",
+     "X"
+    ],
+    [
+     "the baker",
+     "S"
+    ],
+    [
+     "opened",
+     "T"
+    ],
+    [
+     "the shop",
+     "O"
+    ],
+    [
+     "than a long line formed outside the door.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the baker: subject after inversion"
+    ],
+    [
+     "T",
+     "opened: past participle after 'had'"
+    ]
+   ],
+   "check": "After an inverted 'had', check for a past participle",
+   "rule": "No sooner + had + subject + V3 + than + simple past.",
+   "why": "'had' needs 'opened'",
+   "trap": {
+    "bad": "opens",
+    "badNote": "matches 'the baker' as a present verb, but 'had' needs V3",
+    "good": "opened",
+    "goodNote": "past participle after 'had'"
+   },
+   "others": {
+    "0": "had: helper verb after 'No sooner'",
+    "2": "than: pairs with 'No sooner'",
+    "3": "the: article"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "the baker",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "no sooner had",
+    "than",
+    "hardly … when"
+   ],
+   "ws": [
+    [
+     "No sooner had the baker",
+     "had + V3 → opened"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "sentenceParts": [
+   {
+    "text": "When the club meets in March, Mr. Okafor ",
+    "underline": false
+   },
+   {
+    "text": "will have been led",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " its discussions ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " exactly twenty ",
+    "underline": false
+   },
+   {
+    "text": "years",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " without missing ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " single session.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will have been led",
+   "for",
+   "years",
+   "a"
+  ],
+  "answer": 0,
+  "correction": "will have been led → will have been leading",
+  "explanation": "Duration up to a future point (\"When the club meets in March\") takes the future perfect progressive \"will have been + -ing,\" so \"will have been led\" should be \"will have been leading.\"",
+  "full": "When the club meets in March, Mr. Okafor will have been leading its discussions for exactly twenty years without missing a single session.",
+  "ex": {
+   "hint": "future point + for + time → will have been + -ing",
+   "parse": [
+    [
+     "When the club meets in March,",
+     "X"
+    ],
+    [
+     "Mr. Okafor",
+     "S"
+    ],
+    [
+     "will have been leading",
+     "T"
+    ],
+    [
+     "its discussions",
+     "O"
+    ],
+    [
+     "for exactly twenty years without missing a single session.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Mr. Okafor: subject"
+    ],
+    [
+     "T",
+     "will have been leading: duration up to March"
+    ]
+   ],
+   "check": "Look at the last part of a long verb: -ing or -ed?",
+   "rule": "Future perfect progressive: will have been + verb-ing.",
+   "why": "he leads the discussions, so 'will have been leading'",
+   "trap": {
+    "bad": "will have been led",
+    "badNote": "looks like a complete future perfect verb, but 'been led' is passive",
+    "good": "will have been leading",
+    "goodNote": "active -ing form"
+   },
+   "others": {
+    "1": "for: with a length of time",
+    "2": "years: plural after 'twenty'",
+    "3": "a: article in 'a single session'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "will have been leading",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "for",
+     "preposition",
+     "duration",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for exactly twenty years",
+    "when the club meets",
+    "by then"
+   ],
+   "ws": [
+    [
+     "When the club meets … for exactly twenty years",
+     "will have been + -ing → leading"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "sentenceParts": [
+   {
+    "text": "The roads ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " icy again, and many drivers feel ",
+    "underline": false
+   },
+   {
+    "text": "it is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " time the city ",
+    "underline": false
+   },
+   {
+    "text": "buys",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "more",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " salt trucks.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "it is",
+   "buys",
+   "more"
+  ],
+  "answer": 2,
+  "correction": "buys → bought",
+  "explanation": "After \"it is time,\" the verb is in the past form even though the meaning is present, so \"buys\" should be \"bought.\"",
+  "full": "The roads are icy again, and many drivers feel it is time the city bought more salt trucks.",
+  "ex": {
+   "hint": "it is time + subject + past",
+   "parse": [
+    [
+     "The roads are icy again,",
+     "X"
+    ],
+    [
+     "and many drivers",
+     "S"
+    ],
+    [
+     "feel",
+     "V"
+    ],
+    [
+     "it is time the city bought",
+     "T"
+    ],
+    [
+     "more salt trucks.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "feel: main verb"
+    ],
+    [
+     "T",
+     "bought: unreal past after 'it is time'"
+    ]
+   ],
+   "check": "After 'it is (high) time' + subject, check for a past verb",
+   "rule": "It is time + subject + past simple = something should happen now.",
+   "why": "'it is time' needs 'bought'",
+   "trap": {
+    "bad": "buys",
+    "badNote": "is the present, which looks natural, but 'it is time' takes the past",
+    "good": "bought",
+    "goodNote": "past form after 'it is time'"
+   },
+   "others": {
+    "0": "are: present for a current state",
+    "1": "it is: part of 'it is time'",
+    "3": "more: quantity word"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "it is time",
+     "phrase",
+     "frame",
+     "–"
+    ],
+    [
+     "the city",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "it is time",
+    "it is high time",
+    "would rather"
+   ],
+   "ws": [
+    [
+     "it is time the city",
+     "past form → bought"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "sentenceParts": [
+   {
+    "text": "The reporter ",
+    "underline": false
+   },
+   {
+    "text": "asked",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "how early did the bakers start",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " work ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " morning ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the winter.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "asked",
+   "how early did the bakers start",
+   "each",
+   "during"
+  ],
+  "answer": 1,
+  "correction": "how early did the bakers start → how early the bakers started",
+  "explanation": "A reported question uses statement order with no \"did,\" so \"how early did the bakers start\" should be \"how early the bakers started.\"",
+  "full": "The reporter asked how early the bakers started work each morning during the winter.",
+  "ex": {
+   "hint": "reported question → question word + subject + verb",
+   "parse": [
+    [
+     "The reporter",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "how early the bakers started",
+     "T"
+    ],
+    [
+     "work each morning during the winter.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "how early the bakers started: statement order"
+    ]
+   ],
+   "check": "In a reported question, look for 'did' or question order",
+   "rule": "How early do you start? → He asked how early they started.",
+   "why": "reported question, so 'how early the bakers started'",
+   "trap": {
+    "bad": "how early did the bakers start",
+    "badNote": "is correct in a direct question, but not after 'asked'",
+    "good": "how early the bakers started",
+    "goodNote": "statement order with a past verb"
+   },
+   "others": {
+    "0": "asked: past reporting verb",
+    "2": "each: with a singular noun",
+    "3": "during: preposition of time"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "the bakers",
+     "noun",
+     "subject of clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "asked how",
+    "wanted to know",
+    "wondered"
+   ],
+   "ws": [
+    [
+     "asked how early",
+     "statement order → the bakers started"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "sentenceParts": [
+   {
+    "text": "By the end ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " this month, the club ",
+    "underline": false
+   },
+   {
+    "text": "members",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "will finish",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "reading",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " all seven volumes of the saga.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "members",
+   "will finish",
+   "reading"
+  ],
+  "answer": 2,
+  "correction": "will finish → will have finished",
+  "explanation": "The reading will be completed before a future point (\"By the end of this month\"), so the future perfect \"will have finished\" is needed.",
+  "full": "By the end of this month, the club members will have finished reading all seven volumes of the saga.",
+  "ex": {
+   "hint": "By + future time → will have + V3",
+   "parse": [
+    [
+     "By the end of this month,",
+     "X"
+    ],
+    [
+     "the club members",
+     "S"
+    ],
+    [
+     "will have finished",
+     "T"
+    ],
+    [
+     "reading all seven volumes of the saga.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the club members: subject"
+    ],
+    [
+     "T",
+     "will have finished: completed before a future point"
+    ]
+   ],
+   "check": "If 'by' points to a future time, check for the future perfect",
+   "rule": "Future perfect: will have + V3 for an action completed before a future time.",
+   "why": "finished before the end of the month, so 'will have finished'",
+   "trap": {
+    "bad": "will finish",
+    "badNote": "is a future form, but it does not show completion before a deadline",
+    "good": "will have finished",
+    "goodNote": "future perfect"
+   },
+   "others": {
+    "0": "of: preposition",
+    "1": "members: plural noun",
+    "3": "reading: gerund after 'finish'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the end of this month",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "will have finished",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the end of",
+    "by + future time",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By the end of this month",
+     "future perfect → will have finished"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "sentenceParts": [
+   {
+    "text": "Forecasters ",
+    "underline": false
+   },
+   {
+    "text": "say",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " blizzard ",
+    "underline": false
+   },
+   {
+    "text": "will reaches",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the coast ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Friday.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "say",
+   "the",
+   "will reaches",
+   "by"
+  ],
+  "answer": 2,
+  "correction": "will reaches → will reach",
+  "explanation": "After \"will,\" the verb is in the base form, so \"will reaches\" should be \"will reach.\"",
+  "full": "Forecasters say that the blizzard will reach the coast by Friday.",
+  "ex": {
+   "hint": "will + base verb",
+   "parse": [
+    [
+     "Forecasters",
+     "S"
+    ],
+    [
+     "say",
+     "V"
+    ],
+    [
+     "that the blizzard will reach",
+     "T"
+    ],
+    [
+     "the coast by Friday.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "say: main verb"
+    ],
+    [
+     "T",
+     "will reach: will + base verb"
+    ]
+   ],
+   "check": "After 'will', check that the verb has no -s, -ed or -ing",
+   "rule": "Simple future: will + base form of the verb.",
+   "why": "'will' needs 'reach'",
+   "trap": {
+    "bad": "will reaches",
+    "badNote": "agrees with the singular 'blizzard', but 'will' takes the base form",
+    "good": "will reach",
+    "goodNote": "base form after 'will'"
+   },
+   "others": {
+    "0": "say: present for a current statement",
+    "1": "the: article",
+    "3": "by: means 'not later than'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "blizzard",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "will reach",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "will",
+    "by Friday",
+    "tomorrow"
+   ],
+   "ws": [
+    [
+     "will … by Friday",
+     "will + base verb → reach"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Perfect and Progressive Verb Forms",
+  "qtype": "K23",
+  "sentenceParts": [
+   {
+    "text": "The wind ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " been howling ",
+    "underline": false
+   },
+   {
+    "text": "all",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " night, and road crews ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " been ",
+    "underline": false
+   },
+   {
+    "text": "clear",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " snow since midnight.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "all",
+   "have",
+   "clear"
+  ],
+  "answer": 3,
+  "correction": "clear → clearing",
+  "explanation": "The present perfect progressive needs \"been + -ing,\" so \"been clear\" should be \"been clearing.\"",
+  "full": "The wind has been howling all night, and road crews have been clearing snow since midnight.",
+  "ex": {
+   "hint": "have been + -ing",
+   "parse": [
+    [
+     "The wind has been howling all night,",
+     "X"
+    ],
+    [
+     "and road crews",
+     "S"
+    ],
+    [
+     "have been clearing",
+     "T"
+    ],
+    [
+     "snow since midnight.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "road crews: plural subject"
+    ],
+    [
+     "T",
+     "have been clearing: have + been + -ing"
+    ]
+   ],
+   "check": "In a long verb, check the last word after 'been'",
+   "rule": "Present perfect progressive: has/have + been + verb-ing.",
+   "why": "'been' in an active progressive needs 'clearing'",
+   "trap": {
+    "bad": "clear",
+    "badNote": "is the base verb, which looks simple, but 'been' needs -ing",
+    "good": "clearing",
+    "goodNote": "-ing form after 'been'"
+   },
+   "others": {
+    "0": "has: agrees with 'The wind'",
+    "1": "all: in 'all night'",
+    "2": "have: agrees with 'road crews'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "road crews",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been clearing",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since midnight",
+    "all night",
+    "for hours"
+   ],
+   "ws": [
+    [
+     "have been … since midnight",
+     "been + -ing → clearing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "sentenceParts": [
+   {
+    "text": "The bakers were exhausted ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " they ",
+    "underline": false
+   },
+   {
+    "text": "have been kneading",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " dough ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "long",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " before sunrise.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "because",
+   "have been kneading",
+   "since",
+   "long"
+  ],
+  "answer": 1,
+  "correction": "have been kneading → had been kneading",
+  "explanation": "The kneading went on up to a past moment (\"were exhausted\"), so the past perfect progressive \"had been kneading\" is needed.",
+  "full": "The bakers were exhausted because they had been kneading dough since long before sunrise.",
+  "ex": {
+   "hint": "ongoing up to a past moment → had been + -ing",
+   "parse": [
+    [
+     "The bakers",
+     "S"
+    ],
+    [
+     "were",
+     "V"
+    ],
+    [
+     "exhausted",
+     "O"
+    ],
+    [
+     "because they had been kneading",
+     "T"
+    ],
+    [
+     "dough since long before sunrise.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "were: past state"
+    ],
+    [
+     "T",
+     "had been kneading: ongoing before that past state"
+    ]
+   ],
+   "check": "If the main verb is past, check whether 'have been' should be 'had been'",
+   "rule": "Past perfect progressive: had been + -ing for an action continuing up to a past time.",
+   "why": "'were' is past, so 'had been kneading'",
+   "trap": {
+    "bad": "have been kneading",
+    "badNote": "shows duration, but it reaches up to now, not to the past",
+    "good": "had been kneading",
+    "goodNote": "past perfect progressive"
+   },
+   "others": {
+    "0": "because: introduces the reason",
+    "2": "since: with a starting point",
+    "3": "long: in 'long before'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "were",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "had been kneading",
+     "verb",
+     "verb of reason clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "were exhausted because",
+    "since long before",
+    "by then"
+   ],
+   "ws": [
+    [
+     "were exhausted … since long before sunrise",
+     "past perfect progressive → had been kneading"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "sentenceParts": [
+   {
+    "text": "Last spring the organizers ",
+    "underline": false
+   },
+   {
+    "text": "announced",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that the next meeting ",
+    "underline": false
+   },
+   {
+    "text": "will be held",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the old reading room the following week, but it was later ",
+    "underline": false
+   },
+   {
+    "text": "moved",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to the town hall.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "announced",
+   "will be held",
+   "in",
+   "moved"
+  ],
+  "answer": 1,
+  "correction": "will be held → would be held",
+  "explanation": "A future event seen from a past moment (\"Last spring ... announced,\" \"the following week\") takes \"would,\" so \"will be held\" should be \"would be held.\"",
+  "full": "Last spring the organizers announced that the next meeting would be held in the old reading room the following week, but it was later moved to the town hall.",
+  "ex": {
+   "hint": "past verb + future idea → would",
+   "parse": [
+    [
+     "Last spring",
+     "X"
+    ],
+    [
+     "the organizers",
+     "S"
+    ],
+    [
+     "announced",
+     "V"
+    ],
+    [
+     "that the next meeting would be held",
+     "T"
+    ],
+    [
+     "in the old reading room the following week, but it was later moved to the town hall.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "announced: past reporting verb"
+    ],
+    [
+     "T",
+     "would be held: future in the past, passive"
+    ]
+   ],
+   "check": "After a past reporting verb, change 'will' to 'would'",
+   "rule": "Future in the past: would / was going to + base verb.",
+   "why": "'announced' is past, so 'would be held'",
+   "trap": {
+    "bad": "will be held",
+    "badNote": "refers to the future, but it is seen from a past moment",
+    "good": "would be held",
+    "goodNote": "'would' for future in the past"
+   },
+   "others": {
+    "0": "announced: past reporting verb",
+    "2": "in: preposition of place",
+    "3": "moved: past passive with 'was later'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "announced",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "meeting",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "last spring … announced",
+    "the following week",
+    "said that"
+   ],
+   "ws": [
+    [
+     "Last spring the organizers announced",
+     "future in the past → would be held"
+    ],
+    [
+     "the following week",
+     "seen from the past"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "sentenceParts": [
+   {
+    "text": "Jane Austen ",
+    "underline": false
+   },
+   {
+    "text": "has published",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Pride and Prejudice ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 1813, and the novel ",
+    "underline": false
+   },
+   {
+    "text": "remains",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " favorite of book clubs today.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has published",
+   "in",
+   "remains",
+   "a"
+  ],
+  "answer": 0,
+  "correction": "has published → published",
+  "explanation": "An action at a finished past time (\"in 1813\") takes the simple past, so \"has published\" should be \"published.\"",
+  "full": "Jane Austen published Pride and Prejudice in 1813, and the novel remains a favorite of book clubs today.",
+  "ex": {
+   "hint": "past year → simple past",
+   "parse": [
+    [
+     "Jane Austen",
+     "S"
+    ],
+    [
+     "published",
+     "T"
+    ],
+    [
+     "Pride and Prejudice",
+     "O"
+    ],
+    [
+     "in 1813, and the novel remains a favorite of book clubs today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Jane Austen: subject"
+    ],
+    [
+     "T",
+     "published: simple past with 'in 1813'"
+    ]
+   ],
+   "check": "If you see a past year, check for the simple past",
+   "rule": "Do not use the present perfect with a definite past time.",
+   "why": "'in 1813' is finished, so 'published'",
+   "trap": {
+    "bad": "has published",
+    "badNote": "suggests a result that matters now, but a past year needs the simple past",
+    "good": "published",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "1": "in: before a year",
+    "2": "remains: present for a current fact",
+    "3": "a: article before 'favorite'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Jane Austen",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "published",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1813",
+    "ago",
+    "last century"
+   ],
+   "ws": [
+    [
+     "in 1813",
+     "past simple → published"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "sentenceParts": [
+   {
+    "text": "Each morning, the loaves ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " shaped by hand, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " crusts are lightly ",
+    "underline": false
+   },
+   {
+    "text": "brush",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " with egg.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "and",
+   "their",
+   "brush"
+  ],
+  "answer": 3,
+  "correction": "brush → brushed",
+  "explanation": "The passive voice needs \"be + past participle,\" so \"are lightly brush\" should be \"are lightly brushed.\"",
+  "full": "Each morning, the loaves are shaped by hand, and their crusts are lightly brushed with egg.",
+  "ex": {
+   "hint": "passive = be + V3",
+   "parse": [
+    [
+     "Each morning, the loaves are shaped by hand,",
+     "X"
+    ],
+    [
+     "and their crusts",
+     "S"
+    ],
+    [
+     "are lightly brushed",
+     "T"
+    ],
+    [
+     "with egg.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "their crusts: receive the action"
+    ],
+    [
+     "T",
+     "are lightly brushed: present passive"
+    ]
+   ],
+   "check": "If the subject receives the action, look for be + V3",
+   "rule": "Passive voice: am/is/are/was/were + past participle.",
+   "why": "the crusts are brushed by bakers, so 'brushed'",
+   "trap": {
+    "bad": "brush",
+    "badNote": "is the base verb, but after 'are' the passive needs V3",
+    "good": "brushed",
+    "goodNote": "past participle"
+   },
+   "others": {
+    "0": "are: passive helper",
+    "1": "and: joins two clauses",
+    "2": "their: refers to the loaves"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "crusts",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "auxiliary",
+     "–"
+    ]
+   ],
+   "signals": [
+    "are + V3",
+    "by hand",
+    "with"
+   ],
+   "ws": [
+    [
+     "crusts are lightly",
+     "passive → brushed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "sentenceParts": [
+   {
+    "text": "The travelers ",
+    "underline": false
+   },
+   {
+    "text": "should have stay",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " home; ",
+    "underline": false
+   },
+   {
+    "text": "instead",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", they ",
+    "underline": false
+   },
+   {
+    "text": "drove",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " straight ",
+    "underline": false
+   },
+   {
+    "text": "into",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the blizzard.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "should have stay",
+   "instead",
+   "drove",
+   "into"
+  ],
+  "answer": 0,
+  "correction": "should have stay → should have stayed",
+  "explanation": "A modal + \"have\" must be followed by a past participle, so \"should have stay\" should be \"should have stayed.\"",
+  "full": "The travelers should have stayed home; instead, they drove straight into the blizzard.",
+  "ex": {
+   "hint": "modal + have + V3",
+   "parse": [
+    [
+     "The travelers",
+     "S"
+    ],
+    [
+     "should have stayed",
+     "T"
+    ],
+    [
+     "home;",
+     "X"
+    ],
+    [
+     "instead, they drove straight into the blizzard.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The travelers: subject"
+    ],
+    [
+     "T",
+     "should have stayed: advice about the past"
+    ]
+   ],
+   "check": "After 'should have', 'could have' or 'must have', check for V3",
+   "rule": "should have + V3 = it was a good idea, but it did not happen.",
+   "why": "'have' needs 'stayed'",
+   "trap": {
+    "bad": "should have stay",
+    "badNote": "uses the right modal, but 'have' needs the past participle",
+    "good": "should have stayed",
+    "goodNote": "past participle after 'have'"
+   },
+   "others": {
+    "1": "instead: shows the contrast",
+    "2": "drove: simple past",
+    "3": "into: shows movement inside"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "should",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "instead",
+     "adverb",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "should have",
+    "instead",
+    "but they did not"
+   ],
+   "ws": [
+    [
+     "should have … instead, they drove",
+     "have + V3 → stayed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "sentenceParts": [
+   {
+    "text": "If the dough is left in ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " warm place, it ",
+    "underline": false
+   },
+   {
+    "text": "would double",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in ",
+    "underline": false
+   },
+   {
+    "text": "size",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "within",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " an hour.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a",
+   "would double",
+   "size",
+   "within"
+  ],
+  "answer": 1,
+  "correction": "would double → will double",
+  "explanation": "A real condition with \"if\" + present (\"is left\") takes \"will\" in the result, so \"would double\" should be \"will double.\"",
+  "full": "If the dough is left in a warm place, it will double in size within an hour.",
+  "ex": {
+   "hint": "if + present → will + base verb",
+   "parse": [
+    [
+     "If the dough is left in a warm place,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "will double",
+     "T"
+    ],
+    [
+     "in size within an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the dough"
+    ],
+    [
+     "T",
+     "will double: real result"
+    ]
+   ],
+   "check": "Match the result verb to the tense of the if-clause",
+   "rule": "Real conditional: if + present, will + base verb; unreal: if + past, would + base verb.",
+   "why": "'is left' is present, so 'will double'",
+   "trap": {
+    "bad": "would double",
+    "badNote": "is a result form, but it goes with an unreal past condition",
+    "good": "will double",
+    "goodNote": "'will' for a real result"
+   },
+   "others": {
+    "0": "a: article before 'warm place'",
+    "2": "size: noun in 'in size'",
+    "3": "within: means 'in less than'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "is left",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "will",
+    "unless"
+   ],
+   "ws": [
+    [
+     "If the dough is left",
+     "real result → will double"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "sentenceParts": [
+   {
+    "text": "Before the storm ended, nearly every road ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the county ",
+    "underline": false
+   },
+   {
+    "text": "has been closed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the state ",
+    "underline": false
+   },
+   {
+    "text": "police",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "has been closed",
+   "by",
+   "police"
+  ],
+  "answer": 1,
+  "correction": "has been closed → had been closed",
+  "explanation": "The closing happened before another past event (\"Before the storm ended\"), so the past perfect passive \"had been closed\" is needed.",
+  "full": "Before the storm ended, nearly every road in the county had been closed by the state police.",
+  "ex": {
+   "hint": "before + past event → had been + V3",
+   "parse": [
+    [
+     "Before the storm ended,",
+     "X"
+    ],
+    [
+     "nearly every road in the county",
+     "S"
+    ],
+    [
+     "had been closed",
+     "T"
+    ],
+    [
+     "by the state police.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "nearly every road: receives the action"
+    ],
+    [
+     "T",
+     "had been closed: past perfect passive"
+    ]
+   ],
+   "check": "If the time frame is past, check whether 'has been' should be 'had been'",
+   "rule": "Past perfect passive: had been + V3 for an earlier past action.",
+   "why": "the story is past, so 'had been closed'",
+   "trap": {
+    "bad": "has been closed",
+    "badNote": "is a correct passive, but the present perfect does not fit a past story",
+    "good": "had been closed",
+    "goodNote": "past perfect passive"
+   },
+   "others": {
+    "0": "in: preposition",
+    "2": "by: introduces the agent",
+    "3": "police: plural noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "ended",
+     "verb",
+     "verb of time clause",
+     "–"
+    ],
+    [
+     "road",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "before + past event",
+    "by the time",
+    "already"
+   ],
+   "ws": [
+    [
+     "Before the storm ended",
+     "past perfect → had been closed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "sentenceParts": [
+   {
+    "text": "The radio announcer warned that the bridge ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " remain closed ",
+    "underline": false
+   },
+   {
+    "text": "until",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the next morning, ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ice was ",
+    "underline": false
+   },
+   {
+    "text": "too",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " thick to clear at night.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will",
+   "until",
+   "since",
+   "too"
+  ],
+  "answer": 0,
+  "correction": "will → would",
+  "explanation": "After the past reporting verb \"warned,\" \"will\" shifts back to \"would,\" matching \"was\" and \"the next morning.\"",
+  "full": "The radio announcer warned that the bridge would remain closed until the next morning, since the ice was too thick to clear at night.",
+  "ex": {
+   "hint": "past reporting verb → will becomes would",
+   "parse": [
+    [
+     "The radio announcer",
+     "S"
+    ],
+    [
+     "warned",
+     "V"
+    ],
+    [
+     "that the bridge would remain closed",
+     "T"
+    ],
+    [
+     "until the next morning, since the ice was too thick to clear at night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "warned: past reporting verb"
+    ],
+    [
+     "T",
+     "would remain: backshifted 'will'"
+    ]
+   ],
+   "check": "After a past reporting verb, check every verb in the reported part",
+   "rule": "Sequence of tenses: will → would, can → could, is → was.",
+   "why": "'warned' is past and 'the next morning' is backshifted, so 'would'",
+   "trap": {
+    "bad": "will",
+    "badNote": "refers to the future, but after 'warned' it must shift back",
+    "good": "would",
+    "goodNote": "'would' in reported speech"
+   },
+   "others": {
+    "1": "until: with a time point",
+    "2": "since: means 'because'",
+    "3": "too: in 'too thick to'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "warned",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "bridge",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "warned that",
+    "said that",
+    "the next morning"
+   ],
+   "ws": [
+    [
+     "warned that … the next morning",
+     "future in the past → would"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "sentenceParts": [
+   {
+    "text": "At ",
+    "underline": false
+   },
+   {
+    "text": "precisely",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " eight o'clock tomorrow evening, the members of our club, ",
+    "underline": false
+   },
+   {
+    "text": "having",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " gathered at six, ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " almost certainly still ",
+    "underline": false
+   },
+   {
+    "text": "discuss",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the novel's ambiguous ending.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "precisely",
+   "having",
+   "will",
+   "discuss"
+  ],
+  "answer": 3,
+  "correction": "discuss → be discussing",
+  "explanation": "An action in progress at a set future moment (\"At precisely eight o'clock tomorrow evening ... still\") takes the future progressive, so \"will ... discuss\" should be \"will ... be discussing.\"",
+  "full": "At precisely eight o'clock tomorrow evening, the members of our club, having gathered at six, will almost certainly still be discussing the novel's ambiguous ending.",
+  "ex": {
+   "hint": "at + future moment + still → will be + -ing",
+   "parse": [
+    [
+     "At precisely eight o'clock tomorrow evening,",
+     "X"
+    ],
+    [
+     "the members of our club,",
+     "S"
+    ],
+    [
+     "having gathered at six,",
+     "X"
+    ],
+    [
+     "will almost certainly still be discussing",
+     "T"
+    ],
+    [
+     "the novel's ambiguous ending.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the members: subject"
+    ],
+    [
+     "T",
+     "will be discussing: in progress at eight tomorrow"
+    ]
+   ],
+   "check": "With 'at + clock time + tomorrow' and 'still', look for will be + -ing",
+   "rule": "Future progressive: will be + verb-ing for an action in progress at a future time.",
+   "why": "the discussion started at six and is still going at eight, so 'be discussing'",
+   "trap": {
+    "bad": "discuss",
+    "badNote": "is a correct form after 'will', but it does not show an action in progress",
+    "good": "be discussing",
+    "goodNote": "future progressive"
+   },
+   "others": {
+    "0": "precisely: means 'exactly'",
+    "1": "having: perfect participle for the earlier action",
+    "2": "will: future helper"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "will",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "still",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at eight o'clock tomorrow",
+    "still",
+    "at this time tomorrow"
+   ],
+   "ws": [
+    [
+     "At precisely eight o'clock tomorrow evening",
+     "future progressive → be discussing"
+    ],
+    [
+     "still",
+     "action in progress"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Present for Facts and Habits",
+  "qtype": "K01",
+  "sentenceParts": [
+   {
+    "text": "Meteorologists ",
+    "underline": false
+   },
+   {
+    "text": "generally",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " classify a storm as a blizzard ",
+    "underline": false
+   },
+   {
+    "text": "only",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " when sustained winds ",
+    "underline": false
+   },
+   {
+    "text": "are exceeding",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " roughly 35 miles per hour ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " visibility drops below a quarter mile for several hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "generally",
+   "only",
+   "are exceeding",
+   "and"
+  ],
+  "answer": 2,
+  "correction": "are exceeding → exceed",
+  "explanation": "A general definition takes the simple present, parallel with \"drops,\" so \"are exceeding\" should be \"exceed.\"",
+  "full": "Meteorologists generally classify a storm as a blizzard only when sustained winds exceed roughly 35 miles per hour and visibility drops below a quarter mile for several hours.",
+  "ex": {
+   "hint": "definition / general rule → simple present",
+   "parse": [
+    [
+     "Meteorologists",
+     "S"
+    ],
+    [
+     "generally classify",
+     "V"
+    ],
+    [
+     "a storm as a blizzard",
+     "O"
+    ],
+    [
+     "only when sustained winds exceed",
+     "T"
+    ],
+    [
+     "roughly 35 miles per hour and visibility drops below a quarter mile for several hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "classify: simple present for a general practice"
+    ],
+    [
+     "T",
+     "exceed: simple present, parallel with 'drops'"
+    ]
+   ],
+   "check": "In a definition, look for progressive verbs that should be simple",
+   "rule": "Simple present for definitions, rules and general truths.",
+   "why": "a general rule, parallel with 'drops', so 'exceed'",
+   "trap": {
+    "bad": "are exceeding",
+    "badNote": "sounds active, but a definition takes the simple present",
+    "good": "exceed",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "0": "generally: adverb meaning 'usually'",
+    "1": "only: limits the condition",
+    "3": "and: joins two conditions"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "classify",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "winds",
+     "noun",
+     "subject of clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "generally",
+    "only when",
+    "drops"
+   ],
+   "ws": [
+    [
+     "generally classify … drops",
+     "simple present → exceed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "sentenceParts": [
+   {
+    "text": "The lights ",
+    "underline": false
+   },
+   {
+    "text": "flickered",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " and ",
+    "underline": false
+   },
+   {
+    "text": "then",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " went out while the visiting novelist ",
+    "underline": false
+   },
+   {
+    "text": "is reading",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the closing chapter aloud ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a packed room.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "flickered",
+   "then",
+   "is reading",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "is reading → was reading",
+  "explanation": "An action in progress when a past event happened takes the past progressive, so \"is reading\" should be \"was reading.\"",
+  "full": "The lights flickered and then went out while the visiting novelist was reading the closing chapter aloud to a packed room.",
+  "ex": {
+   "hint": "while + action in progress in the past → was/were + -ing",
+   "parse": [
+    [
+     "The lights flickered and then went out",
+     "X"
+    ],
+    [
+     "while the visiting novelist",
+     "S"
+    ],
+    [
+     "was reading",
+     "T"
+    ],
+    [
+     "the closing chapter aloud to a packed room.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the visiting novelist: subject of the while-clause"
+    ],
+    [
+     "T",
+     "was reading: in progress when the lights went out"
+    ]
+   ],
+   "check": "Match the 'while' clause to the past time of the main clause",
+   "rule": "Past progressive: was/were + -ing for an action interrupted by another past event.",
+   "why": "'went out' is past, so 'was reading'",
+   "trap": {
+    "bad": "is reading",
+    "badNote": "shows an action in progress, but in the present",
+    "good": "was reading",
+    "goodNote": "past progressive"
+   },
+   "others": {
+    "0": "flickered: simple past",
+    "1": "then: shows order",
+    "3": "to: in 'aloud to'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "flickered",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "novelist",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "while",
+    "when",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "flickered and then went out while",
+     "past progressive → was reading"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "sentenceParts": [
+   {
+    "text": "According to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " longtime residents, it was the first time ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " living ",
+    "underline": false
+   },
+   {
+    "text": "memory",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " that the harbor ",
+    "underline": false
+   },
+   {
+    "text": "has frozen",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " over completely.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "According to",
+   "in",
+   "memory",
+   "has frozen"
+  ],
+  "answer": 3,
+  "correction": "has frozen → had frozen",
+  "explanation": "The pattern \"it was the first time\" is followed by the past perfect, so \"has frozen\" should be \"had frozen.\"",
+  "full": "According to longtime residents, it was the first time in living memory that the harbor had frozen over completely.",
+  "ex": {
+   "hint": "it was the first time → past perfect",
+   "parse": [
+    [
+     "According to longtime residents,",
+     "X"
+    ],
+    [
+     "it was the first time in living memory",
+     "X"
+    ],
+    [
+     "that the harbor",
+     "S"
+    ],
+    [
+     "had frozen",
+     "T"
+    ],
+    [
+     "over completely.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the harbor: subject"
+    ],
+    [
+     "T",
+     "had frozen: past perfect after 'it was the first time'"
+    ]
+   ],
+   "check": "Check whether the frame is 'It is' or 'It was the first time'",
+   "rule": "It is the first time + present perfect; It was the first time + past perfect.",
+   "why": "'it was' needs 'had frozen'",
+   "trap": {
+    "bad": "has frozen",
+    "badNote": "fits 'It is the first time', but this frame is past",
+    "good": "had frozen",
+    "goodNote": "past perfect"
+   },
+   "others": {
+    "0": "According to: introduces the source",
+    "1": "in: in 'in living memory'",
+    "2": "memory: noun in 'living memory'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "was",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "harbor",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "it was the first time",
+    "it is the first time",
+    "ever"
+   ],
+   "ws": [
+    [
+     "it was the first time",
+     "past perfect → had frozen"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "sentenceParts": [
+   {
+    "text": "Anticipating heavy demand ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the storm, the owners ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the bakery ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hired extra staff, and at this very moment the whole team ",
+    "underline": false
+   },
+   {
+    "text": "bakes",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " twice the usual number of loaves.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "before",
+   "of",
+   "have",
+   "bakes"
+  ],
+  "answer": 3,
+  "correction": "bakes → is baking",
+  "explanation": "An action happening at this moment (\"at this very moment\") takes the present progressive, so \"bakes\" should be \"is baking.\"",
+  "full": "Anticipating heavy demand before the storm, the owners of the bakery have hired extra staff, and at this very moment the whole team is baking twice the usual number of loaves.",
+  "ex": {
+   "hint": "at this moment / right now → am/is/are + -ing",
+   "parse": [
+    [
+     "Anticipating heavy demand before the storm, the owners of the bakery have hired extra staff,",
+     "X"
+    ],
+    [
+     "and at this very moment the whole team",
+     "S"
+    ],
+    [
+     "is baking",
+     "T"
+    ],
+    [
+     "twice the usual number of loaves.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the whole team: singular subject"
+    ],
+    [
+     "T",
+     "is baking: happening now"
+    ]
+   ],
+   "check": "Look for 'now', 'right now' or 'at this moment'",
+   "rule": "Present progressive: am/is/are + -ing for an action in progress now.",
+   "why": "'at this very moment' needs 'is baking'",
+   "trap": {
+    "bad": "bakes",
+    "badNote": "agrees with 'team', but the simple present is for habits and facts",
+    "good": "is baking",
+    "goodNote": "present progressive"
+   },
+   "others": {
+    "0": "before: preposition of time",
+    "1": "of: preposition",
+    "2": "have: present perfect helper for 'owners'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "team",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is baking",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at this very moment",
+    "right now",
+    "now"
+   ],
+   "ws": [
+    [
+     "at this very moment",
+     "present progressive → is baking"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "sentenceParts": [
+   {
+    "text": "Centuries ago, rural households ",
+    "underline": false
+   },
+   {
+    "text": "were used to bake",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " their bread in shared village ovens, a custom that ",
+    "underline": false
+   },
+   {
+    "text": "still",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "survives",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in a few communities ",
+    "underline": false
+   },
+   {
+    "text": "across",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Europe.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were used to bake",
+   "still",
+   "survives",
+   "across"
+  ],
+  "answer": 0,
+  "correction": "were used to bake → used to bake",
+  "explanation": "A past habit is expressed with \"used to + base verb\"; \"were used to\" means \"were accustomed to\" and needs -ing, so \"were used to bake\" should be \"used to bake.\"",
+  "full": "Centuries ago, rural households used to bake their bread in shared village ovens, a custom that still survives in a few communities across Europe.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Centuries ago,",
+     "X"
+    ],
+    [
+     "rural households",
+     "S"
+    ],
+    [
+     "used to bake",
+     "T"
+    ],
+    [
+     "their bread",
+     "O"
+    ],
+    [
+     "in shared village ovens, a custom that still survives in a few communities across Europe.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "rural households: subject"
+    ],
+    [
+     "T",
+     "used to bake: past habit"
+    ]
+   ],
+   "check": "Decide between 'used to + V' (habit) and 'be used to + -ing' (accustomed)",
+   "rule": "used to + base verb = past habit; be/get used to + -ing = be/become accustomed to.",
+   "why": "a habit in the past, so 'used to bake'",
+   "trap": {
+    "bad": "were used to bake",
+    "badNote": "looks like 'used to', but 'be used to' needs -ing and has another meaning",
+    "good": "used to bake",
+    "goodNote": "past habit form"
+   },
+   "others": {
+    "1": "still: shows continuation",
+    "2": "survives: present for a current fact",
+    "3": "across: preposition of place"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "households",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "used to bake",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "centuries ago",
+    "used to",
+    "in the past"
+   ],
+   "ws": [
+    [
+     "Centuries ago",
+     "past habit → used to bake"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "sentenceParts": [
+   {
+    "text": "If the club ",
+    "underline": false
+   },
+   {
+    "text": "had chosen",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a shorter novel last autumn, its members ",
+    "underline": false
+   },
+   {
+    "text": "would have been",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " far less weary ",
+    "underline": false
+   },
+   {
+    "text": "today",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " they struggle through the final three hundred pages.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had chosen",
+   "would have been",
+   "today",
+   "as"
+  ],
+  "answer": 1,
+  "correction": "would have been → would be",
+  "explanation": "The condition is past (\"had chosen ... last autumn\"), but the result is about now (\"today,\" \"struggle\"), so the mixed conditional needs \"would be.\"",
+  "full": "If the club had chosen a shorter novel last autumn, its members would be far less weary today, as they struggle through the final three hundred pages.",
+  "ex": {
+   "hint": "If + had + V3, … today → would + base verb",
+   "parse": [
+    [
+     "If the club had chosen a shorter novel last autumn,",
+     "X"
+    ],
+    [
+     "its members",
+     "S"
+    ],
+    [
+     "would be",
+     "T"
+    ],
+    [
+     "far less weary today,",
+     "O"
+    ],
+    [
+     "as they struggle through the final three hundred pages.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its members: subject of the result"
+    ],
+    [
+     "T",
+     "would be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb (+ now/today).",
+   "why": "'today' shows a present result, so 'would be'",
+   "trap": {
+    "bad": "would have been",
+    "badNote": "matches the past condition, but the result is about today",
+    "good": "would be",
+    "goodNote": "unreal present result"
+   },
+   "others": {
+    "0": "had chosen: past perfect for the unreal past condition",
+    "2": "today: present time marker",
+    "3": "as: means 'while'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "had chosen",
+     "verb",
+     "verb of if-clause",
+     "–"
+    ],
+    [
+     "today",
+     "adverb",
+     "time modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "today",
+    "now"
+   ],
+   "ws": [
+    [
+     "had chosen … today",
+     "mixed conditional → would be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T22-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "sentenceParts": [
+   {
+    "text": "By the time the great blizzard of 1888 finally subsided, ",
+    "underline": false
+   },
+   {
+    "text": "it dropped",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " several feet of snow across the Northeast, ",
+    "underline": false
+   },
+   {
+    "text": "burying",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " houses and ",
+    "underline": false
+   },
+   {
+    "text": "stranding",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " trains ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " days.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "it dropped",
+   "burying",
+   "stranding",
+   "for"
+  ],
+  "answer": 0,
+  "correction": "it dropped → it had dropped",
+  "explanation": "The snowfall was completed before another past event (\"By the time ... finally subsided\"), so the past perfect \"had dropped\" is needed.",
+  "full": "By the time the great blizzard of 1888 finally subsided, it had dropped several feet of snow across the Northeast, burying houses and stranding trains for days.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the great blizzard of 1888 finally subsided,",
+     "X"
+    ],
+    [
+     "it had dropped",
+     "T"
+    ],
+    [
+     "several feet of snow across the Northeast,",
+     "O"
+    ],
+    [
+     "burying houses and stranding trains for days.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "several feet of snow: what fell"
+    ],
+    [
+     "T",
+     "had dropped: finished before it subsided"
+    ]
+   ],
+   "check": "With 'by the time' + past, check for the past perfect",
+   "rule": "Past perfect: had + V3 for the earlier of two past events.",
+   "why": "the snow fell before the storm ended, so 'had dropped'",
+   "trap": {
+    "bad": "it dropped",
+    "badNote": "is past, but it does not show that it happened first",
+    "good": "it had dropped",
+    "goodNote": "past perfect"
+   },
+   "others": {
+    "1": "burying: participle for a result",
+    "2": "stranding: parallel with 'burying'",
+    "3": "for: with a length of time"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "subsided",
+     "verb",
+     "verb of time clause",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "before",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time the great blizzard of 1888 finally subsided",
+     "past perfect → had dropped"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S01",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "question": "No sooner _______ the dentist begun the procedure than the power went out.",
+  "options": [
+   "did",
+   "was",
+   "had",
+   "has"
+  ],
+  "answer": 2,
+  "explanation": "After \"No sooner\" at the front, the sentence is inverted with the past perfect, so \"had the dentist begun\" is correct.",
+  "full": "No sooner had the dentist begun the procedure than the power went out.",
+  "ex": {
+   "hint": "No sooner + had + subject + V3 ... than",
+   "parse": [
+    [
+     "No sooner",
+     "X"
+    ],
+    [
+     "had",
+     "T"
+    ],
+    [
+     "the dentist",
+     "S"
+    ],
+    [
+     "begun",
+     "V"
+    ],
+    [
+     "the procedure",
+     "O"
+    ],
+    [
+     "than the power went out.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had: past perfect auxiliary before the subject"
+    ],
+    [
+     "S",
+     "the dentist: subject after 'had'"
+    ],
+    [
+     "V",
+     "begun: past participle"
+    ]
+   ],
+   "check": "If a sentence starts with No sooner, look for had + subject + V3",
+   "rule": "No sooner had + subject + V3 + than + simple past.",
+   "why": "'begun' is a past participle and the story is past, so 'had'",
+   "trap": {
+    "bad": "has",
+    "badNote": "fits 'begun', but the rest of the sentence is past",
+    "good": "had",
+    "goodNote": "= past perfect in the inverted clause"
+   },
+   "others": {
+    "0": "did = 'did' must be followed by a base verb, not 'begun'",
+    "1": "was = 'was begun' would make the dentist receive the action",
+    "3": "has = present perfect; the story is past ('went out')"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "No sooner",
+     "adverb phrase",
+     "linker",
+     "–"
+    ],
+    [
+     "begun",
+     "participle",
+     "main verb",
+     "–"
+    ],
+    [
+     "went",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no sooner … than",
+    "hardly … when",
+    "scarcely … when"
+   ],
+   "ws": [
+    [
+     "No sooner … begun",
+     "inversion → had + subject + V3"
+    ],
+    [
+     "than the power went out",
+     "earlier past action → past perfect"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S02",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "question": "The patient asked the dentist how long the filling _______.",
+  "options": [
+   "would last",
+   "does it last",
+   "will it last",
+   "would it last"
+  ],
+  "answer": 0,
+  "explanation": "A reported question uses statement order and shifts back after \"asked,\" so \"how long the filling would last\" is correct.",
+  "full": "The patient asked the dentist how long the filling would last.",
+  "ex": {
+   "hint": "reported question → statement order + backshift",
+   "parse": [
+    [
+     "The patient",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the dentist",
+     "O"
+    ],
+    [
+     "how long the filling would last.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "the filling would last: subject + verb, shifted back"
+    ]
+   ],
+   "check": "After 'asked', check that the subject comes before the verb",
+   "rule": "How long will it last? → She asked how long it would last.",
+   "why": "a reported question needs 'would last' after the subject",
+   "trap": {
+    "bad": "would it last",
+    "badNote": "has the right tense, but it keeps question order",
+    "good": "would last",
+    "goodNote": "= statement order, backshifted"
+   },
+   "others": {
+    "1": "does it last = 'does' and question order are not used in reported questions",
+    "2": "will it last = question order and no backshift in a reported question",
+    "3": "would it last = a reported question uses statement order"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "the filling",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "asked how long",
+    "wanted to know",
+    "asked whether / if"
+   ],
+   "ws": [
+    [
+     "asked … how long",
+     "statement order + backshift → would last"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S03",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "question": "Last night the drummer told the crowd that the band _______ too tired to play another encore.",
+  "options": [
+   "was",
+   "will be",
+   "is",
+   "be"
+  ],
+  "answer": 0,
+  "explanation": "After the past verb \"told,\" the words \"The band is too tired\" shift back to \"was,\" and \"Last night\" shows a past situation.",
+  "full": "Last night the drummer told the crowd that the band was too tired to play another encore.",
+  "ex": {
+   "hint": "told + reported speech → backshift",
+   "parse": [
+    [
+     "Last night",
+     "X"
+    ],
+    [
+     "the drummer",
+     "S"
+    ],
+    [
+     "told",
+     "V"
+    ],
+    [
+     "the crowd",
+     "O"
+    ],
+    [
+     "that the band was",
+     "T"
+    ],
+    [
+     "too tired to play another encore.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "told: past reporting verb"
+    ],
+    [
+     "T",
+     "was: backshifted 'is'"
+    ]
+   ],
+   "check": "After a past reporting verb, move the verb one step back",
+   "rule": "Sequence of tenses: is → was, can → could.",
+   "why": "'told' is past, so 'was'",
+   "trap": {
+    "bad": "is",
+    "badNote": "matches the drummer's words, but after 'told' it shifts back",
+    "good": "was",
+    "goodNote": "= backshifted present"
+   },
+   "others": {
+    "1": "will be = changes the meaning to the future",
+    "2": "is = after a past reporting verb, the present shifts back",
+    "3": "be = a base verb cannot follow 'the band' here"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "told",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "the band",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "told … that",
+    "last night",
+    "said that",
+    "admitted that"
+   ],
+   "ws": [
+    [
+     "Last night … told",
+     "past reporting verb → was"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S04",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "question": "If the dam had not been built, this valley _______ a dry desert today.",
+  "options": [
+   "will be",
+   "is",
+   "would be",
+   "would have been"
+  ],
+  "answer": 2,
+  "explanation": "The condition is past (\"had not been built\"), but the result is about now (\"today\"), so the mixed conditional takes \"would be.\"",
+  "full": "If the dam had not been built, this valley would be a dry desert today.",
+  "ex": {
+   "hint": "If + had + V3 ..., today → would + base verb",
+   "parse": [
+    [
+     "If the dam had not been built,",
+     "X"
+    ],
+    [
+     "this valley",
+     "S"
+    ],
+    [
+     "would be",
+     "T"
+    ],
+    [
+     "a dry desert today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "this valley: subject of the result"
+    ],
+    [
+     "T",
+     "would be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and of the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb + now/today.",
+   "why": "'today' shows a present result, so 'would be'",
+   "trap": {
+    "bad": "would have been",
+    "badNote": "matches the past condition, but the result is about today",
+    "good": "would be",
+    "goodNote": "= unreal present result"
+   },
+   "others": {
+    "0": "will be = real future; the dam was in fact built",
+    "1": "is = a real present fact, not an unreal result",
+    "3": "would have been = past result, but 'today' shows a present result"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had not been built",
+     "verb",
+     "condition verb",
+     "–"
+    ],
+    [
+     "today",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "today",
+    "now"
+   ],
+   "ws": [
+    [
+     "had not been built",
+     "past condition"
+    ],
+    [
+     "today",
+     "present result → would be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S05",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "question": "When work on the Hoover Dam began in 1931, few people imagined that it _______ one of the most famous landmarks in the American West.",
+  "options": [
+   "will become",
+   "has become",
+   "would become",
+   "becomes"
+  ],
+  "answer": 2,
+  "explanation": "A later event seen from a past moment (\"When work ... began in 1931, few people imagined\") takes \"would,\" so \"would become\" is correct.",
+  "full": "When work on the Hoover Dam began in 1931, few people imagined that it would become one of the most famous landmarks in the American West.",
+  "ex": {
+   "hint": "future seen from the past → would + base verb",
+   "parse": [
+    [
+     "When work on the Hoover Dam began in 1931,",
+     "X"
+    ],
+    [
+     "few people",
+     "S"
+    ],
+    [
+     "imagined",
+     "V"
+    ],
+    [
+     "that it would become",
+     "T"
+    ],
+    [
+     "one of the most famous landmarks in the American West.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "imagined: past verb"
+    ],
+    [
+     "T",
+     "would become: future in the past"
+    ]
+   ],
+   "check": "If the main verb is past, look at the future verb after 'that'",
+   "rule": "Future in the past: would / was going to + base verb.",
+   "why": "'imagined' is past, so 'would become'",
+   "trap": {
+    "bad": "will become",
+    "badNote": "shows the future, but the point of view is in the past",
+    "good": "would become",
+    "goodNote": "= future in the past"
+   },
+   "others": {
+    "0": "will become = future from now; the point of view is 1931",
+    "1": "has become = present perfect does not fit a past point of view",
+    "3": "becomes = present; the sentence is past"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "began",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "imagined",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "imagined that",
+    "in 1931",
+    "would / was going to"
+   ],
+   "ws": [
+    [
+     "began in 1931 … imagined",
+     "future seen from the past → would become"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S06",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "question": "The drummer _______ a long solo when one of the drumsticks snapped in half.",
+  "options": [
+   "plays",
+   "was playing",
+   "is playing",
+   "was played"
+  ],
+  "answer": 1,
+  "explanation": "A longer action in progress was interrupted by a short one (\"when ... snapped\"), so the past progressive \"was playing\" is correct.",
+  "full": "The drummer was playing a long solo when one of the drumsticks snapped in half.",
+  "ex": {
+   "hint": "action in progress + when + short past action",
+   "parse": [
+    [
+     "The drummer",
+     "S"
+    ],
+    [
+     "was playing",
+     "T"
+    ],
+    [
+     "a long solo",
+     "O"
+    ],
+    [
+     "when one of the drumsticks snapped in half.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The drummer: subject"
+    ],
+    [
+     "T",
+     "was playing: in progress when the stick snapped"
+    ]
+   ],
+   "check": "Find the short action after 'when' and the longer action around it",
+   "rule": "Past progressive (was/were + -ing) for an action interrupted by a simple past.",
+   "why": "the solo was in progress when the stick broke, so 'was playing'",
+   "trap": {
+    "bad": "was played",
+    "badNote": "has 'was', but it makes the drummer receive the action",
+    "good": "was playing",
+    "goodNote": "= past progressive, active"
+   },
+   "others": {
+    "0": "plays = simple present does not fit a past story",
+    "2": "is playing = present; the story is past ('snapped')",
+    "3": "was played = passive; the drummer did the playing"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The drummer",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "snapped",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when",
+    "while",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "when one of the drumsticks snapped",
+     "interruption → was playing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S07",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "question": "Fluoride _______ to public water supplies in many countries since the middle of the twentieth century.",
+  "options": [
+   "is adding",
+   "has been added",
+   "has added",
+   "was added"
+  ],
+  "answer": 1,
+  "explanation": "People add fluoride, so the passive is needed, and \"since\" calls for the present perfect: \"has been added.\"",
+  "full": "Fluoride has been added to public water supplies in many countries since the middle of the twentieth century.",
+  "ex": {
+   "hint": "since + receives the action → has been + V3",
+   "parse": [
+    [
+     "Fluoride",
+     "S"
+    ],
+    [
+     "has been added",
+     "T"
+    ],
+    [
+     "to public water supplies in many countries",
+     "X"
+    ],
+    [
+     "since the middle of the twentieth century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Fluoride: receives the action"
+    ],
+    [
+     "T",
+     "has been added: present perfect passive"
+    ]
+   ],
+   "check": "Ask who does the action, then look for 'since'",
+   "rule": "Present perfect passive: has/have been + V3.",
+   "why": "fluoride is added by people since a past point, so 'has been added'",
+   "trap": {
+    "bad": "was added",
+    "badNote": "is passive, but 'since' needs the present perfect",
+    "good": "has been added",
+    "goodNote": "= present perfect passive"
+   },
+   "others": {
+    "0": "is adding = active progressive and no 'since' meaning",
+    "2": "has added = active; fluoride does not add anything",
+    "3": "was added = simple past cannot go with 'since'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Fluoride",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "so far",
+    "has been + V3"
+   ],
+   "ws": [
+    [
+     "since the middle of the twentieth century",
+     "present perfect"
+    ],
+    [
+     "Fluoride",
+     "receives the action → has been added"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S08",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "question": "The patient can go home after the anesthetic _______ off.",
+  "options": [
+   "will wear",
+   "would wear",
+   "wore",
+   "wears"
+  ],
+  "answer": 3,
+  "explanation": "In a time clause after \"after,\" the simple present is used for the future, so \"wears\" is correct.",
+  "full": "The patient can go home after the anesthetic wears off.",
+  "ex": {
+   "hint": "after + future meaning → simple present",
+   "parse": [
+    [
+     "The patient",
+     "S"
+    ],
+    [
+     "can go home",
+     "V"
+    ],
+    [
+     "after the anesthetic wears off.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can go home: future possibility"
+    ],
+    [
+     "T",
+     "wears off: present in the time clause"
+    ]
+   ],
+   "check": "Check the verb after after, when, before, until or as soon as",
+   "rule": "Future time clauses use the present tense.",
+   "why": "'after' starts a time clause, so 'wears'",
+   "trap": {
+    "bad": "will wear",
+    "badNote": "shows the future, but 'will' does not go in a time clause",
+    "good": "wears",
+    "goodNote": "= present tense with future meaning"
+   },
+   "others": {
+    "0": "will wear = 'will' is not used in a time clause",
+    "1": "would wear = conditional; this is a real future event",
+    "2": "wore = past; the event is still to come"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "can go",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "after",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the anesthetic",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "after",
+    "when",
+    "as soon as",
+    "until"
+   ],
+   "ws": [
+    [
+     "after",
+     "future time clause → present wears"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S09",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "question": "By the time Dr. Okafor, the founder of our town's first dental clinic, retires next spring, the dentist _______ patients here for forty years.",
+  "options": [
+   "will be treating",
+   "had been treating",
+   "has been treating",
+   "will have been treating"
+  ],
+  "answer": 3,
+  "explanation": "The treating will have lasted forty years up to a future moment (\"By the time Dr. Okafor ... retires next spring\"), so \"will have been treating\" is correct.",
+  "full": "By the time Dr. Okafor, the founder of our town's first dental clinic, retires next spring, the dentist will have been treating patients here for forty years.",
+  "ex": {
+   "hint": "future point + for + length → will have been + -ing",
+   "parse": [
+    [
+     "By the time Dr. Okafor, the founder of our town's first dental clinic, retires next spring,",
+     "X"
+    ],
+    [
+     "the dentist",
+     "S"
+    ],
+    [
+     "will have been treating",
+     "T"
+    ],
+    [
+     "patients",
+     "O"
+    ],
+    [
+     "here for forty years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the dentist: subject (Dr. Okafor)"
+    ],
+    [
+     "T",
+     "will have been treating: duration up to the retirement"
+    ]
+   ],
+   "check": "Look for a future moment and 'for' + a length of time",
+   "rule": "Future perfect progressive: will have been + -ing.",
+   "why": "forty years up to 'by the time ... retires next spring', so 'will have been treating'",
+   "trap": {
+    "bad": "will be treating",
+    "badNote": "is a future form, but it does not show the length of time",
+    "good": "will have been treating",
+    "goodNote": "= duration up to a future point"
+   },
+   "others": {
+    "0": "will be treating = does not show the length of time up to the retirement",
+    "1": "had been treating = reaches up to a past point",
+    "2": "has been treating = reaches only up to now"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "retires",
+     "verb",
+     "time-clause verb",
+     "–"
+    ],
+    [
+     "the dentist",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "next spring",
+    "for forty years"
+   ],
+   "ws": [
+    [
+     "By the time … retires next spring",
+     "future point"
+    ],
+    [
+     "for forty years",
+     "duration → will have been treating"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S10",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "question": "Silt _______ behind the old dam for decades before engineers finally removed the structure.",
+  "options": [
+   "had been accumulating",
+   "has been accumulating",
+   "was accumulated",
+   "accumulates"
+  ],
+  "answer": 0,
+  "explanation": "The silt kept collecting for decades up to a past event (\"before engineers finally removed the structure\"), so \"had been accumulating\" is correct.",
+  "full": "Silt had been accumulating behind the old dam for decades before engineers finally removed the structure.",
+  "ex": {
+   "hint": "for + length up to a past event → had been + -ing",
+   "parse": [
+    [
+     "Silt",
+     "S"
+    ],
+    [
+     "had been accumulating",
+     "T"
+    ],
+    [
+     "behind the old dam for decades",
+     "X"
+    ],
+    [
+     "before engineers finally removed the structure.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Silt: subject"
+    ],
+    [
+     "T",
+     "had been accumulating: ongoing up to a past event"
+    ]
+   ],
+   "check": "Look for 'for' + time and a later past event",
+   "rule": "Past perfect progressive for an action continuing up to a past moment.",
+   "why": "decades of build-up until the removal, so 'had been accumulating'",
+   "trap": {
+    "bad": "has been accumulating",
+    "badNote": "shows a long action, but it reaches up to now",
+    "good": "had been accumulating",
+    "goodNote": "= ongoing up to a past event"
+   },
+   "others": {
+    "1": "has been accumulating = reaches up to now, not to a past event",
+    "2": "was accumulated = passive; silt collects by itself",
+    "3": "accumulates = present; the story is past"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Silt",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "removed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for decades",
+    "before",
+    "had been + -ing"
+   ],
+   "ws": [
+    [
+     "for decades before … removed",
+     "duration up to past → had been + -ing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S11",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "question": "At this time next spring, engineers _______ the reservoir behind the new dam, a process that will start in March and continue well into the autumn.",
+  "options": [
+   "have filled",
+   "will be filling",
+   "fill",
+   "will have filled"
+  ],
+  "answer": 1,
+  "explanation": "At a set future moment (\"At this time next spring\") the work will be in progress, since it lasts until autumn, so the future progressive \"will be filling\" is correct.",
+  "full": "At this time next spring, engineers will be filling the reservoir behind the new dam, a process that will start in March and continue well into the autumn.",
+  "ex": {
+   "hint": "At this time + future → will be + -ing",
+   "parse": [
+    [
+     "At this time next spring,",
+     "X"
+    ],
+    [
+     "engineers",
+     "S"
+    ],
+    [
+     "will be filling",
+     "T"
+    ],
+    [
+     "the reservoir behind the new dam,",
+     "O"
+    ],
+    [
+     "a process that will start in March and continue well into the autumn.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "engineers: subject"
+    ],
+    [
+     "T",
+     "will be filling: in progress at that future time"
+    ],
+    [
+     "O",
+     "the reservoir: object"
+    ]
+   ],
+   "check": "Ask whether the action is finished or still going on at the future moment",
+   "rule": "Future progressive (will be + -ing) for an action in progress at a future time.",
+   "why": "the filling continues until autumn, so 'will be filling'",
+   "trap": {
+    "bad": "will have filled",
+    "badNote": "is a future form, but it says the work is already finished",
+    "good": "will be filling",
+    "goodNote": "= in progress at a future moment"
+   },
+   "others": {
+    "0": "have filled = present perfect reaches up to now",
+    "2": "fill = simple present does not fit a set future moment",
+    "3": "will have filled = finished, but the process continues into the autumn"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "At this time next spring",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at this time next spring",
+    "this time tomorrow",
+    "will be + -ing"
+   ],
+   "ws": [
+    [
+     "At this time next spring",
+     "in progress in future → will be filling"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S12",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "question": "Currently, a number of dental researchers _______ ceramic materials that could make crowns both stronger and more natural in appearance.",
+  "options": [
+   "are testing",
+   "is testing",
+   "were testing",
+   "tests"
+  ],
+  "answer": 0,
+  "explanation": "\"Currently\" shows an action in progress now, and \"a number of researchers\" is plural, so \"are testing\" is correct.",
+  "full": "Currently, a number of dental researchers are testing ceramic materials that could make crowns both stronger and more natural in appearance.",
+  "ex": {
+   "hint": "Currently + plural subject → are + -ing",
+   "parse": [
+    [
+     "Currently,",
+     "X"
+    ],
+    [
+     "a number of dental researchers",
+     "S"
+    ],
+    [
+     "are testing",
+     "T"
+    ],
+    [
+     "ceramic materials",
+     "O"
+    ],
+    [
+     "that could make crowns both stronger and more natural in appearance.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a number of dental researchers: plural subject"
+    ],
+    [
+     "T",
+     "are testing: in progress now"
+    ]
+   ],
+   "check": "Look for now words like currently, and check whether the subject is singular or plural",
+   "rule": "Present progressive for actions in progress now; 'a number of' + plural noun takes a plural verb ('the number of' takes a singular one).",
+   "why": "'Currently' and a plural subject, so 'are testing'",
+   "trap": {
+    "bad": "is testing",
+    "badNote": "has the right tense, but 'a number of researchers' is plural",
+    "good": "are testing",
+    "goodNote": "= present progressive, plural"
+   },
+   "others": {
+    "1": "is testing = 'a number of' + plural noun takes a plural verb",
+    "2": "were testing = past; 'Currently' means now",
+    "3": "tests = singular simple present; the subject is plural and 'Currently' needs the progressive"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "a number of",
+     "phrase",
+     "quantifier",
+     "plural"
+    ],
+    [
+     "researchers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "currently",
+    "now",
+    "at present",
+    "a number of"
+   ],
+   "ws": [
+    [
+     "Currently",
+     "action in progress → present progressive"
+    ],
+    [
+     "a number of … researchers",
+     "plural verb → are testing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S13",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "question": "By the time the Aswan High Dam was completed in 1970, many ancient temples, including Abu Simbel, _______ to higher ground.",
+  "options": [
+   "were moving",
+   "have been moved",
+   "had moved",
+   "had been moved"
+  ],
+  "answer": 3,
+  "explanation": "Workers moved the temples before a past time (\"By the time ... was completed in 1970\"), so the past perfect passive \"had been moved\" is correct.",
+  "full": "By the time the Aswan High Dam was completed in 1970, many ancient temples, including Abu Simbel, had been moved to higher ground.",
+  "ex": {
+   "hint": "By the time + past + receives the action → had been + V3",
+   "parse": [
+    [
+     "By the time the Aswan High Dam was completed in 1970,",
+     "X"
+    ],
+    [
+     "many ancient temples, including Abu Simbel,",
+     "S"
+    ],
+    [
+     "had been moved",
+     "T"
+    ],
+    [
+     "to higher ground.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many ancient temples: receive the action"
+    ],
+    [
+     "T",
+     "had been moved: past perfect passive"
+    ]
+   ],
+   "check": "Find the past deadline, then ask who did the action",
+   "rule": "Past perfect passive: had been + V3.",
+   "why": "people moved the temples before 1970, so 'had been moved'",
+   "trap": {
+    "bad": "had moved",
+    "badNote": "has the right tense, but temples cannot move themselves",
+    "good": "had been moved",
+    "goodNote": "= past perfect passive"
+   },
+   "others": {
+    "0": "were moving = active progressive; the temples received the action",
+    "1": "have been moved = present perfect; the story is past",
+    "2": "had moved = active; the temples did not move themselves"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "was completed",
+     "verb",
+     "time-clause verb",
+     "–"
+    ],
+    [
+     "temples",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "before",
+    "had been + V3"
+   ],
+   "ws": [
+    [
+     "By the time … was completed in 1970",
+     "earlier past → past perfect"
+    ],
+    [
+     "temples",
+     "receive the action → had been moved"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S14",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "question": "The drummer's hearing has been damaged; the band's manager says the drummer _______ ear protection during all those years of loud concerts.",
+  "options": [
+   "should have wore",
+   "should have worn",
+   "should wear",
+   "must have worn"
+  ],
+  "answer": 1,
+  "explanation": "Criticism of something that did not happen in the past uses \"should have + past participle,\" so \"should have worn\" is correct.",
+  "full": "The drummer's hearing has been damaged; the band's manager says the drummer should have worn ear protection during all those years of loud concerts.",
+  "ex": {
+   "hint": "past mistake → should have + V3",
+   "parse": [
+    [
+     "The drummer's hearing has been damaged;",
+     "X"
+    ],
+    [
+     "the band's manager says",
+     "X"
+    ],
+    [
+     "the drummer",
+     "S"
+    ],
+    [
+     "should have worn",
+     "T"
+    ],
+    [
+     "ear protection",
+     "O"
+    ],
+    [
+     "during all those years of loud concerts.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the drummer: subject"
+    ],
+    [
+     "T",
+     "should have worn: advice about the past"
+    ],
+    [
+     "O",
+     "ear protection: object"
+    ]
+   ],
+   "check": "Ask whether the modal gives advice about a past mistake or makes a guess",
+   "rule": "should have + V3 = a good idea that did not happen; must have + V3 = a confident guess about the past.",
+   "why": "the protection was not worn in the past, so 'should have worn'",
+   "trap": {
+    "bad": "must have worn",
+    "badNote": "has the right form, but it means the drummer surely did wear it",
+    "good": "should have worn",
+    "goodNote": "= past advice that was not followed"
+   },
+   "others": {
+    "0": "should have wore = after 'have' use the past participle 'worn'",
+    "2": "should wear = advice for now; the years of concerts are past",
+    "3": "must have worn = a guess that the drummer did wear it, which the damage contradicts"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "has been damaged",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the drummer",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "during all those years",
+    "should have",
+    "could have",
+    "must have"
+   ],
+   "ws": [
+    [
+     "has been damaged",
+     "regret about the past → should have worn"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-S15",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "question": "By the time the new dental clinic opens next March, its staff _______ more than a thousand appointments for patients on the waiting list.",
+  "options": [
+   "will schedule",
+   "have scheduled",
+   "will have scheduled",
+   "would have scheduled"
+  ],
+  "answer": 2,
+  "explanation": "The scheduling will be finished before a future moment (\"By the time ... opens next March\"), so the future perfect \"will have scheduled\" is correct.",
+  "full": "By the time the new dental clinic opens next March, its staff will have scheduled more than a thousand appointments for patients on the waiting list.",
+  "ex": {
+   "hint": "By the time + present (future meaning) → will have + V3",
+   "parse": [
+    [
+     "By the time the new dental clinic opens next March,",
+     "X"
+    ],
+    [
+     "its staff",
+     "S"
+    ],
+    [
+     "will have scheduled",
+     "T"
+    ],
+    [
+     "more than a thousand appointments",
+     "O"
+    ],
+    [
+     "for patients on the waiting list.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its staff: subject"
+    ],
+    [
+     "T",
+     "will have scheduled: finished before next March"
+    ]
+   ],
+   "check": "If 'by the time' points to a future event, check for the future perfect",
+   "rule": "Future perfect: will have + V3; the by-the-time clause stays in the present.",
+   "why": "the appointments will be booked before March, so 'will have scheduled'",
+   "trap": {
+    "bad": "will schedule",
+    "badNote": "is a future form, but it does not show completion before March",
+    "good": "will have scheduled",
+    "goodNote": "= future perfect"
+   },
+   "others": {
+    "0": "will schedule = does not show the work finished before March",
+    "1": "have scheduled = present perfect reaches only up to now",
+    "3": "would have scheduled = unreal past result; there is no condition"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "opens",
+     "verb",
+     "time-clause verb",
+     "–"
+    ],
+    [
+     "its staff",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "next March",
+    "by + future time"
+   ],
+   "ws": [
+    [
+     "By the time … opens next March",
+     "completed before future → will have + V3"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Perfect and Progressive Verb Forms",
+  "qtype": "K23",
+  "sentenceParts": [
+   {
+    "text": "The dentist ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "already",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "fill",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " two cavities ",
+    "underline": false
+   },
+   {
+    "text": "this",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " morning.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "already",
+   "fill",
+   "this"
+  ],
+  "answer": 2,
+  "correction": "fill → filled",
+  "explanation": "The present perfect is \"has + past participle,\" so \"has already fill\" should be \"has already filled.\"",
+  "full": "The dentist has already filled two cavities this morning.",
+  "ex": {
+   "hint": "has + V3",
+   "parse": [
+    [
+     "The dentist",
+     "S"
+    ],
+    [
+     "has already filled",
+     "T"
+    ],
+    [
+     "two cavities",
+     "O"
+    ],
+    [
+     "this morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The dentist: subject"
+    ],
+    [
+     "T",
+     "has already filled: present perfect"
+    ]
+   ],
+   "check": "After has or have, check for a past participle",
+   "rule": "Present perfect: has/have + V3 (fill-filled-filled).",
+   "why": "'has' needs 'filled'",
+   "trap": {
+    "bad": "fill",
+    "badNote": "is the base verb, but 'has' needs a past participle",
+    "good": "filled",
+    "goodNote": "past participle after 'has'"
+   },
+   "others": {
+    "0": "has: helper of the present perfect",
+    "1": "already: adverb",
+    "3": "this: in 'this morning'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "has",
+     "verb",
+     "auxiliary",
+     "singular"
+    ],
+    [
+     "already",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "already",
+    "this morning",
+    "has / have + V3"
+   ],
+   "ws": [
+    [
+     "has already",
+     "needs V3 → filled"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "sentenceParts": [
+   {
+    "text": "So far, this is the ",
+    "underline": false
+   },
+   {
+    "text": "loudest",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " concert I ",
+    "underline": false
+   },
+   {
+    "text": "ever attended",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " my ",
+    "underline": false
+   },
+   {
+    "text": "whole",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " life.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "loudest",
+   "ever attended",
+   "in",
+   "whole"
+  ],
+  "answer": 1,
+  "correction": "ever attended → have ever attended",
+  "explanation": "After \"this is the + superlative,\" the present perfect is used for experience up to now (\"So far\"), so \"ever attended\" should be \"have ever attended.\"",
+  "full": "So far, this is the loudest concert I have ever attended in my whole life.",
+  "ex": {
+   "hint": "This is the + superlative → have ever + V3",
+   "parse": [
+    [
+     "So far, this is the loudest concert",
+     "X"
+    ],
+    [
+     "I",
+     "S"
+    ],
+    [
+     "have ever attended",
+     "T"
+    ],
+    [
+     "in my whole life.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "I: subject"
+    ],
+    [
+     "T",
+     "have ever attended: experience up to now"
+    ]
+   ],
+   "check": "After 'This is the' + superlative, look for the present perfect",
+   "rule": "This is the best/loudest... I have ever + V3.",
+   "why": "'This is the loudest' needs 'have ever attended'",
+   "trap": {
+    "bad": "ever attended",
+    "badNote": "is a past form, but this pattern takes the present perfect",
+    "good": "have ever attended",
+    "goodNote": "present perfect after a superlative"
+   },
+   "others": {
+    "0": "loudest: superlative adjective",
+    "2": "in: preposition",
+    "3": "whole: adjective"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the loudest",
+     "adjective",
+     "superlative",
+     "–"
+    ],
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "so far",
+    "this is the + superlative",
+    "ever",
+    "in my life"
+   ],
+   "ws": [
+    [
+     "this is the loudest … ever",
+     "present perfect → have ever attended"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "sentenceParts": [
+   {
+    "text": "The Hoover Dam ",
+    "underline": false
+   },
+   {
+    "text": "has been",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " completed ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 1936, ",
+    "underline": false
+   },
+   {
+    "text": "ahead",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of ",
+    "underline": false
+   },
+   {
+    "text": "schedule",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has been",
+   "in",
+   "ahead",
+   "schedule"
+  ],
+  "answer": 0,
+  "correction": "has been → was",
+  "explanation": "A finished event with a past date (\"in 1936\") takes the simple past, so \"has been completed\" should be \"was completed.\"",
+  "full": "The Hoover Dam was completed in 1936, ahead of schedule.",
+  "ex": {
+   "hint": "past date → simple past",
+   "parse": [
+    [
+     "The Hoover Dam",
+     "S"
+    ],
+    [
+     "was completed",
+     "T"
+    ],
+    [
+     "in 1936, ahead of schedule.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Hoover Dam: receives the action"
+    ],
+    [
+     "T",
+     "was completed: simple past passive"
+    ]
+   ],
+   "check": "Look for a year or another finished time",
+   "rule": "Simple past with a stated past time; the present perfect cannot go with 'in 1936'.",
+   "why": "'in 1936' is finished, so 'was completed'",
+   "trap": {
+    "bad": "has been",
+    "badNote": "shows a completed action, but not with a past date",
+    "good": "was",
+    "goodNote": "simple past passive"
+   },
+   "others": {
+    "1": "in: preposition before a year",
+    "2": "ahead: in 'ahead of schedule'",
+    "3": "schedule: noun"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The Hoover Dam",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "in 1936",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1936",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "in 1936",
+     "finished past time → was completed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "sentenceParts": [
+   {
+    "text": "The patient ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "paid",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the bill ",
+    "underline": false
+   },
+   {
+    "text": "already",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "has",
+   "not",
+   "paid",
+   "already"
+  ],
+  "answer": 3,
+  "correction": "already → yet",
+  "explanation": "In a negative sentence, English uses \"yet,\" not \"already,\" so \"already\" should be \"yet.\"",
+  "full": "The patient has not paid the bill yet.",
+  "ex": {
+   "hint": "negative present perfect → yet",
+   "parse": [
+    [
+     "The patient",
+     "S"
+    ],
+    [
+     "has not paid",
+     "V"
+    ],
+    [
+     "the bill",
+     "O"
+    ],
+    [
+     "yet.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "has not paid: negative present perfect"
+    ],
+    [
+     "T",
+     "yet: time word for negatives and questions"
+    ]
+   ],
+   "check": "In a negative sentence, check the time word at the end",
+   "rule": "already in positive sentences (has already paid); yet in negatives and questions (has not paid yet).",
+   "why": "the sentence is negative, so 'yet'",
+   "trap": {
+    "bad": "already",
+    "badNote": "is a time word for the present perfect, but not in negative sentences",
+    "good": "yet",
+    "goodNote": "'yet'"
+   },
+   "others": {
+    "0": "has: helper",
+    "1": "not: makes it negative",
+    "2": "paid: past participle"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "has not paid",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "yet",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not … yet",
+    "already",
+    "still"
+   ],
+   "ws": [
+    [
+     "has not paid",
+     "negative → yet"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "sentenceParts": [
+   {
+    "text": "When the last song ",
+    "underline": false
+   },
+   {
+    "text": "ends",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " tonight, the drummer ",
+    "underline": false
+   },
+   {
+    "text": "will have been drum",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "nonstop",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " eight o'clock.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ends",
+   "will have been drum",
+   "nonstop",
+   "since"
+  ],
+  "answer": 1,
+  "correction": "will have been drum → will have been drumming",
+  "explanation": "The future perfect progressive is \"will have been + -ing,\" so \"will have been drum\" should be \"will have been drumming.\"",
+  "full": "When the last song ends tonight, the drummer will have been drumming nonstop since eight o'clock.",
+  "ex": {
+   "hint": "will have been + -ing",
+   "parse": [
+    [
+     "When the last song ends tonight,",
+     "X"
+    ],
+    [
+     "the drummer",
+     "S"
+    ],
+    [
+     "will have been drumming",
+     "T"
+    ],
+    [
+     "nonstop since eight o'clock.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the drummer: subject"
+    ],
+    [
+     "T",
+     "will have been drumming: ongoing up to a future moment"
+    ]
+   ],
+   "check": "After 'been', check for an -ing form",
+   "rule": "Future perfect progressive: will have been + -ing.",
+   "why": "'been' needs 'drumming'",
+   "trap": {
+    "bad": "will have been drum",
+    "badNote": "is the base verb, but 'been' needs -ing here",
+    "good": "will have been drumming",
+    "goodNote": "-ing after 'will have been'"
+   },
+   "others": {
+    "0": "ends: present in a future time clause",
+    "2": "nonstop: adverb",
+    "3": "since: before a starting point"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "When",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the drummer",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since eight o'clock",
+    "when … tonight",
+    "nonstop",
+    "will have been + -ing"
+   ],
+   "ws": [
+    [
+     "When the last song ends tonight … since",
+     "duration to future → will have been drumming"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Present for Facts and Habits",
+  "qtype": "K01",
+  "sentenceParts": [
+   {
+    "text": "In most bands, the drummer ",
+    "underline": false
+   },
+   {
+    "text": "is keeping",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the beat ",
+    "underline": false
+   },
+   {
+    "text": "so that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the other musicians ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " stay ",
+    "underline": false
+   },
+   {
+    "text": "together",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is keeping",
+   "so that",
+   "can",
+   "together"
+  ],
+  "answer": 0,
+  "correction": "is keeping → keeps",
+  "explanation": "A general fact about how bands work takes the simple present, so \"is keeping\" should be \"keeps.\"",
+  "full": "In most bands, the drummer keeps the beat so that the other musicians can stay together.",
+  "ex": {
+   "hint": "general fact → simple present",
+   "parse": [
+    [
+     "In most bands,",
+     "X"
+    ],
+    [
+     "the drummer",
+     "S"
+    ],
+    [
+     "keeps",
+     "T"
+    ],
+    [
+     "the beat",
+     "O"
+    ],
+    [
+     "so that the other musicians can stay together.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the drummer: singular subject"
+    ],
+    [
+     "T",
+     "keeps: simple present for a general fact"
+    ]
+   ],
+   "check": "Ask whether the sentence states a general fact",
+   "rule": "Simple present for facts and habits.",
+   "why": "'In most bands' is a general fact, so 'keeps'",
+   "trap": {
+    "bad": "is keeping",
+    "badNote": "describes the drummer, but a general fact takes the simple present",
+    "good": "keeps",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "1": "so that: shows purpose",
+    "2": "can: modal",
+    "3": "together: adverb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "In most bands",
+     "phrase",
+     "modifier",
+     "–"
+    ],
+    [
+     "the drummer",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in most bands",
+    "always",
+    "usually",
+    "every"
+   ],
+   "ws": [
+    [
+     "In most bands",
+     "general fact → keeps"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Stative Verbs (no progressive)",
+  "qtype": "K20",
+  "sentenceParts": [
+   {
+    "text": "The reservoir ",
+    "underline": false
+   },
+   {
+    "text": "behind",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " dam ",
+    "underline": false
+   },
+   {
+    "text": "is containing",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " enough water ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " supply the city for two years.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "behind",
+   "the",
+   "is containing",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "is containing → contains",
+  "explanation": "\"Contain\" is a state verb, so it is not used in the progressive: \"is containing\" should be \"contains.\"",
+  "full": "The reservoir behind the dam contains enough water to supply the city for two years.",
+  "ex": {
+   "hint": "state verb → simple present",
+   "parse": [
+    [
+     "The reservoir behind the dam",
+     "S"
+    ],
+    [
+     "contains",
+     "T"
+    ],
+    [
+     "enough water",
+     "O"
+    ],
+    [
+     "to supply the city for two years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The reservoir: subject"
+    ],
+    [
+     "T",
+     "contains: state verb"
+    ]
+   ],
+   "check": "Ask whether the verb shows a state or an action",
+   "rule": "State verbs (contain, own, know, belong) take simple tenses.",
+   "why": "'contain' is a state verb, so 'contains'",
+   "trap": {
+    "bad": "is containing",
+    "badNote": "sounds like now, but 'contain' is not used in the progressive",
+    "good": "contains",
+    "goodNote": "simple present of a state verb"
+   },
+   "others": {
+    "0": "behind: preposition",
+    "1": "the: article",
+    "3": "to: infinitive marker"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The reservoir",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "contains",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "contain",
+    "own",
+    "belong",
+    "know"
+   ],
+   "ws": [
+    [
+     "contains",
+     "state verb → simple present"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "sentenceParts": [
+   {
+    "text": "The band ",
+    "underline": false
+   },
+   {
+    "text": "members",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "have been rehearse",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " early ",
+    "underline": false
+   },
+   {
+    "text": "morning",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "members",
+   "have been rehearse",
+   "since",
+   "morning"
+  ],
+  "answer": 1,
+  "correction": "have been rehearse → have been rehearsing",
+  "explanation": "The present perfect progressive is \"have been + -ing,\" so \"have been rehearse\" should be \"have been rehearsing.\"",
+  "full": "The band members have been rehearsing since early morning.",
+  "ex": {
+   "hint": "have been + -ing",
+   "parse": [
+    [
+     "The band members",
+     "S"
+    ],
+    [
+     "have been rehearsing",
+     "T"
+    ],
+    [
+     "since early morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The band members: plural subject"
+    ],
+    [
+     "T",
+     "have been rehearsing: ongoing up to now"
+    ]
+   ],
+   "check": "After 'have been', check for an -ing form",
+   "rule": "Present perfect progressive: have/has been + -ing.",
+   "why": "'been' needs 'rehearsing'",
+   "trap": {
+    "bad": "have been rehearse",
+    "badNote": "is the base verb, but 'have been' needs -ing",
+    "good": "have been rehearsing",
+    "goodNote": "-ing after 'have been'"
+   },
+   "others": {
+    "0": "members: plural noun",
+    "2": "since: before a starting point",
+    "3": "morning: noun"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The band members",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since early morning",
+    "for",
+    "all day",
+    "have been + -ing"
+   ],
+   "ws": [
+    [
+     "have been … since",
+     "have been + -ing → rehearsing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense Consistency in Parallel Verbs",
+  "qtype": "K24",
+  "sentenceParts": [
+   {
+    "text": "The dental hygienist cleaned the patient's teeth, ",
+    "underline": false
+   },
+   {
+    "text": "polished",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " them, and ",
+    "underline": false
+   },
+   {
+    "text": "gives",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " advice ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " flossing ",
+    "underline": false
+   },
+   {
+    "text": "correctly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "polished",
+   "gives",
+   "on",
+   "correctly"
+  ],
+  "answer": 1,
+  "correction": "gives → gave",
+  "explanation": "Verbs joined in a series must share the same tense, so \"gives\" should be \"gave\" to match \"cleaned\" and \"polished.\"",
+  "full": "The dental hygienist cleaned the patient's teeth, polished them, and gave advice on flossing correctly.",
+  "ex": {
+   "hint": "parallel verbs → same tense",
+   "parse": [
+    [
+     "The dental hygienist",
+     "S"
+    ],
+    [
+     "cleaned the patient's teeth, polished them,",
+     "V"
+    ],
+    [
+     "and gave",
+     "T"
+    ],
+    [
+     "advice on flossing correctly.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "cleaned, polished: simple past"
+    ],
+    [
+     "T",
+     "gave: simple past to match"
+    ]
+   ],
+   "check": "In a list of verbs, check that every verb has the same tense",
+   "rule": "Parallel verbs in a series share one tense.",
+   "why": "'cleaned' and 'polished' are past, so 'gave'",
+   "trap": {
+    "bad": "gives",
+    "badNote": "is a correct verb, but it breaks the past tense of the series",
+    "good": "gave",
+    "goodNote": "simple past to match"
+   },
+   "others": {
+    "0": "polished: simple past",
+    "2": "on: in 'advice on'",
+    "3": "correctly: adverb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "cleaned",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "polished",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "cleaned … polished … and",
+    "x, y, and z",
+    "series of verbs"
+   ],
+   "ws": [
+    [
+     "cleaned … polished",
+     "parallel past → gave"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "sentenceParts": [
+   {
+    "text": "Since ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " earthquake, the old dam ",
+    "underline": false
+   },
+   {
+    "text": "near",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "town",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " has ",
+    "underline": false
+   },
+   {
+    "text": "inspected",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " three times by engineers.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "near",
+   "town",
+   "inspected"
+  ],
+  "answer": 3,
+  "correction": "inspected → been inspected",
+  "explanation": "Engineers did the inspecting, so the dam receives the action and needs the present perfect passive \"has been inspected.\"",
+  "full": "Since the earthquake, the old dam near the town has been inspected three times by engineers.",
+  "ex": {
+   "hint": "receives the action + since → has been + V3",
+   "parse": [
+    [
+     "Since the earthquake,",
+     "X"
+    ],
+    [
+     "the old dam near the town",
+     "S"
+    ],
+    [
+     "has been inspected",
+     "T"
+    ],
+    [
+     "three times by engineers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the old dam: receives the action"
+    ],
+    [
+     "T",
+     "has been inspected: present perfect passive"
+    ]
+   ],
+   "check": "Look for 'by' + doer: it often signals the passive",
+   "rule": "Present perfect passive: has/have been + V3.",
+   "why": "the engineers inspected the dam, so 'been inspected'",
+   "trap": {
+    "bad": "inspected",
+    "badNote": "has the right tense, but the active voice makes the dam the inspector",
+    "good": "been inspected",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "the: article",
+    "1": "near: preposition",
+    "2": "town: noun"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "the old dam",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "by engineers",
+     "phrase",
+     "agent",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "since the earthquake",
+    "by + agent",
+    "three times",
+    "has been + V3"
+   ],
+   "ws": [
+    [
+     "Since the earthquake",
+     "present perfect"
+    ],
+    [
+     "by engineers",
+     "passive → has been inspected"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "sentenceParts": [
+   {
+    "text": "Listen! The drummer ",
+    "underline": false
+   },
+   {
+    "text": "practices",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " new rhythm ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the room ",
+    "underline": false
+   },
+   {
+    "text": "next",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " door.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "practices",
+   "a",
+   "in",
+   "next"
+  ],
+  "answer": 0,
+  "correction": "practices → is practicing",
+  "explanation": "\"Listen!\" shows something happening at this moment, so the present progressive \"is practicing\" is needed.",
+  "full": "Listen! The drummer is practicing a new rhythm in the room next door.",
+  "ex": {
+   "hint": "Listen! / Look! → is + -ing",
+   "parse": [
+    [
+     "Listen!",
+     "X"
+    ],
+    [
+     "The drummer",
+     "S"
+    ],
+    [
+     "is practicing",
+     "T"
+    ],
+    [
+     "a new rhythm",
+     "O"
+    ],
+    [
+     "in the room next door.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The drummer: subject"
+    ],
+    [
+     "T",
+     "is practicing: happening now"
+    ]
+   ],
+   "check": "Look for now signals like Listen!, Look! or right now",
+   "rule": "Present progressive for actions in progress now.",
+   "why": "'Listen!' means now, so 'is practicing'",
+   "trap": {
+    "bad": "practices",
+    "badNote": "is present, but it shows habits, not this moment",
+    "good": "is practicing",
+    "goodNote": "present progressive"
+   },
+   "others": {
+    "1": "a: article",
+    "2": "in: preposition",
+    "3": "next: in 'next door'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Listen!",
+     "verb",
+     "command",
+     "–"
+    ],
+    [
+     "The drummer",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "listen!",
+    "look!",
+    "now",
+    "right now"
+   ],
+   "ws": [
+    [
+     "Listen!",
+     "in progress now → is practicing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "sentenceParts": [
+   {
+    "text": "After",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the crack appeared, the engineers ",
+    "underline": false
+   },
+   {
+    "text": "should have drain",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the reservoir ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " once ",
+    "underline": false
+   },
+   {
+    "text": "instead",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of waiting.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "After",
+   "should have drain",
+   "at",
+   "instead"
+  ],
+  "answer": 1,
+  "correction": "should have drain → should have drained",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" so \"should have drain\" should be \"should have drained.\"",
+  "full": "After the crack appeared, the engineers should have drained the reservoir at once instead of waiting.",
+  "ex": {
+   "hint": "should have + V3",
+   "parse": [
+    [
+     "After the crack appeared,",
+     "X"
+    ],
+    [
+     "the engineers",
+     "S"
+    ],
+    [
+     "should have drained",
+     "T"
+    ],
+    [
+     "the reservoir",
+     "O"
+    ],
+    [
+     "at once instead of waiting.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the engineers: subject"
+    ],
+    [
+     "T",
+     "should have drained: past advice not followed"
+    ]
+   ],
+   "check": "After 'should have', check for a past participle",
+   "rule": "Modal perfect: should/could/must have + V3.",
+   "why": "'have' needs 'drained'",
+   "trap": {
+    "bad": "should have drain",
+    "badNote": "keeps the base verb, but 'have' needs a past participle",
+    "good": "should have drained",
+    "goodNote": "past participle after 'should have'"
+   },
+   "others": {
+    "0": "After: starts a time clause",
+    "2": "at: in 'at once'",
+    "3": "instead: in 'instead of'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "should",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "have",
+     "verb",
+     "auxiliary",
+     "–"
+    ]
+   ],
+   "signals": [
+    "should have",
+    "could have",
+    "must have",
+    "instead of"
+   ],
+   "ws": [
+    [
+     "should have",
+     "modal perfect → have + V3 drained"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "sentenceParts": [
+   {
+    "text": "The city ",
+    "underline": false
+   },
+   {
+    "text": "council",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "has voted",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " build a new dam ",
+    "underline": false
+   },
+   {
+    "text": "last",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " year.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "council",
+   "has voted",
+   "to",
+   "last"
+  ],
+  "answer": 1,
+  "correction": "has voted → voted",
+  "explanation": "A finished past time (\"last year\") takes the simple past, so \"has voted\" should be \"voted.\"",
+  "full": "The city council voted to build a new dam last year.",
+  "ex": {
+   "hint": "last year → simple past",
+   "parse": [
+    [
+     "The city council",
+     "S"
+    ],
+    [
+     "voted",
+     "T"
+    ],
+    [
+     "to build a new dam",
+     "O"
+    ],
+    [
+     "last year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The city council: subject"
+    ],
+    [
+     "T",
+     "voted: simple past"
+    ]
+   ],
+   "check": "Look for a finished time like last year, ago or yesterday",
+   "rule": "Present perfect for time up to now; simple past for a finished time.",
+   "why": "'last year' is finished, so 'voted'",
+   "trap": {
+    "bad": "has voted",
+    "badNote": "describes a completed action, but not with 'last year'",
+    "good": "voted",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "council: noun",
+    "2": "to: infinitive marker",
+    "3": "last: in 'last year'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The city council",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "last year",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "last year",
+    "ago",
+    "in 2020",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "last year",
+     "finished past time → voted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "sentenceParts": [
+   {
+    "text": "The river is still rising, so the reservoir behind the dam ",
+    "underline": false
+   },
+   {
+    "text": "overflows",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "within",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the next ",
+    "underline": false
+   },
+   {
+    "text": "few",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hours ",
+    "underline": false
+   },
+   {
+    "text": "unless",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " engineers open the gates.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "overflows",
+   "within",
+   "few",
+   "unless"
+  ],
+  "answer": 0,
+  "correction": "overflows → is going to overflow",
+  "explanation": "A prediction about the next few hours needs a future form in the main clause; the simple present \"overflows\" is used for the future only in time or if-clauses. The evidence \"The river is still rising\" makes \"is going to overflow\" the best choice (\"will overflow\" is also possible).",
+  "full": "The river is still rising, so the reservoir behind the dam is going to overflow within the next few hours unless engineers open the gates.",
+  "ex": {
+   "hint": "future prediction in a main clause → be going to / will",
+   "parse": [
+    [
+     "The river is still rising,",
+     "X"
+    ],
+    [
+     "so the reservoir behind the dam",
+     "S"
+    ],
+    [
+     "is going to overflow",
+     "T"
+    ],
+    [
+     "within the next few hours unless engineers open the gates.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the reservoir: subject"
+    ],
+    [
+     "T",
+     "is going to overflow: prediction from present evidence"
+    ]
+   ],
+   "check": "Ask whether the sentence shows signs of the future event now",
+   "rule": "A main-clause prediction needs a future form (be going to / will); the simple present for the future is only for time and if-clauses.",
+   "why": "a prediction in the main clause, and the rising water is evidence, so 'is going to overflow'",
+   "trap": {
+    "bad": "overflows",
+    "badNote": "is a correct verb, but the simple present does not make a prediction",
+    "good": "is going to overflow",
+    "goodNote": "'be going to' for a prediction"
+   },
+   "others": {
+    "1": "within: preposition before a period of time",
+    "2": "few: in 'the next few hours'",
+    "3": "unless: means 'if ... not'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "is still rising",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the reservoir",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "is still rising",
+    "within the next few hours",
+    "be going to",
+    "will"
+   ],
+   "ws": [
+    [
+     "is still rising",
+     "present evidence → is going to"
+    ],
+    [
+     "within the next few hours",
+     "future prediction"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "sentenceParts": [
+   {
+    "text": "By the time the dentist ",
+    "underline": false
+   },
+   {
+    "text": "finally",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "arrived",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " at the clinic, the anxious patient ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the chair ",
+    "underline": false
+   },
+   {
+    "text": "waits",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " for an hour.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "finally",
+   "arrived",
+   "in",
+   "waits"
+  ],
+  "answer": 3,
+  "correction": "waits → had waited",
+  "explanation": "The waiting happened before a past event (\"By the time the dentist finally arrived\"), so the past perfect \"had waited\" is needed.",
+  "full": "By the time the dentist finally arrived at the clinic, the anxious patient in the chair had waited for an hour.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the dentist finally arrived at the clinic,",
+     "X"
+    ],
+    [
+     "the anxious patient in the chair",
+     "S"
+    ],
+    [
+     "had waited",
+     "T"
+    ],
+    [
+     "for an hour.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the anxious patient: subject"
+    ],
+    [
+     "T",
+     "had waited: before the dentist arrived"
+    ]
+   ],
+   "check": "After 'By the time' + past, look for the past perfect",
+   "rule": "Past perfect for the earlier of two past events.",
+   "why": "the hour of waiting came first, so 'had waited'",
+   "trap": {
+    "bad": "waits",
+    "badNote": "is a correct verb form, but the story is past and the waiting came first",
+    "good": "had waited",
+    "goodNote": "past perfect"
+   },
+   "others": {
+    "0": "finally: adverb",
+    "1": "arrived: simple past",
+    "2": "in: preposition"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "arrived",
+     "verb",
+     "time-clause verb",
+     "–"
+    ],
+    [
+     "the anxious patient",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time + past",
+    "before",
+    "for an hour",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time … arrived",
+     "earlier past → had waited"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "sentenceParts": [
+   {
+    "text": "Before the dam ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " built, farmers ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the valley ",
+    "underline": false
+   },
+   {
+    "text": "use to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " lose their crops ",
+    "underline": false
+   },
+   {
+    "text": "almost",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " every spring.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was",
+   "in",
+   "use to",
+   "almost"
+  ],
+  "answer": 2,
+  "correction": "use to → used to",
+  "explanation": "A past habit is told with \"used to + base verb,\" so \"use to\" should be \"used to.\"",
+  "full": "Before the dam was built, farmers in the valley used to lose their crops almost every spring.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Before the dam was built,",
+     "X"
+    ],
+    [
+     "farmers in the valley",
+     "S"
+    ],
+    [
+     "used to lose",
+     "T"
+    ],
+    [
+     "their crops",
+     "O"
+    ],
+    [
+     "almost every spring.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "farmers: subject"
+    ],
+    [
+     "T",
+     "used to lose: past habit"
+    ]
+   ],
+   "check": "In a positive past sentence, check the spelling 'used to'",
+   "rule": "used to + base verb for past habits; 'use to' only after did (didn't use to).",
+   "why": "a past habit, so 'used to'",
+   "trap": {
+    "bad": "use to",
+    "badNote": "sounds the same, but a positive past sentence needs 'used'",
+    "good": "used to",
+    "goodNote": "'used to'"
+   },
+   "others": {
+    "0": "was: helper of the passive",
+    "1": "in: preposition",
+    "3": "almost: adverb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Before the dam was built",
+     "clause",
+     "time clause",
+     "–"
+    ],
+    [
+     "farmers",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "used to",
+    "before … was built",
+    "almost every spring",
+    "would"
+   ],
+   "ws": [
+    [
+     "Before the dam was built",
+     "past habit → used to lose"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "sentenceParts": [
+   {
+    "text": "The inspectors ",
+    "underline": false
+   },
+   {
+    "text": "wanted",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to know",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " how long ",
+    "underline": false
+   },
+   {
+    "text": "had the dam been",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " leaking ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " anyone noticed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "wanted",
+   "to know",
+   "had the dam been",
+   "before"
+  ],
+  "answer": 2,
+  "correction": "had the dam been → the dam had been",
+  "explanation": "A reported question uses statement order, so \"had the dam been\" should be \"the dam had been.\"",
+  "full": "The inspectors wanted to know how long the dam had been leaking before anyone noticed.",
+  "ex": {
+   "hint": "reported question → subject + verb",
+   "parse": [
+    [
+     "The inspectors",
+     "S"
+    ],
+    [
+     "wanted to know",
+     "V"
+    ],
+    [
+     "how long",
+     "X"
+    ],
+    [
+     "the dam had been leaking",
+     "T"
+    ],
+    [
+     "before anyone noticed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wanted to know: introduces the question"
+    ],
+    [
+     "T",
+     "the dam had been leaking: statement order"
+    ]
+   ],
+   "check": "After 'wanted to know' + a question word, check for subject + verb",
+   "rule": "How long had it been leaking? → They wanted to know how long it had been leaking.",
+   "why": "a reported question needs 'the dam had been'",
+   "trap": {
+    "bad": "had the dam been",
+    "badNote": "is correct in a direct question, but not in a reported one",
+    "good": "the dam had been",
+    "goodNote": "statement order"
+   },
+   "others": {
+    "0": "wanted: simple past",
+    "1": "to know: infinitive",
+    "3": "before: starts a time clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wanted to know",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "the dam",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "wanted to know",
+    "asked how long",
+    "statement order"
+   ],
+   "ws": [
+    [
+     "wanted to know how long",
+     "statement order → the dam had been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "sentenceParts": [
+   {
+    "text": "Many of the world's largest dams, ",
+    "underline": false
+   },
+   {
+    "text": "including",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the Three Gorges Dam in China, ",
+    "underline": false
+   },
+   {
+    "text": "have built",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " primarily ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " generate electricity and ",
+    "underline": false
+   },
+   {
+    "text": "control",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " flooding.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "including",
+   "have built",
+   "to",
+   "control"
+  ],
+  "answer": 1,
+  "correction": "have built → have been built",
+  "explanation": "People build dams, so the subject receives the action and the passive \"have been built\" is needed.",
+  "full": "Many of the world's largest dams, including the Three Gorges Dam in China, have been built primarily to generate electricity and control flooding.",
+  "ex": {
+   "hint": "receives the action → have been + V3",
+   "parse": [
+    [
+     "Many of the world's largest dams,",
+     "S"
+    ],
+    [
+     "including the Three Gorges Dam in China,",
+     "X"
+    ],
+    [
+     "have been built",
+     "T"
+    ],
+    [
+     "primarily to generate electricity and control flooding.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many of the world's largest dams: receive the action"
+    ],
+    [
+     "T",
+     "have been built: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "Passive: be (in the right tense) + V3; present perfect passive = have been + V3.",
+   "why": "dams are built by people, so 'have been built'",
+   "trap": {
+    "bad": "have built",
+    "badNote": "has the right tense, but the active voice makes the dams the builders",
+    "good": "have been built",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "including: introduces an example",
+    "2": "to: infinitive of purpose",
+    "3": "control: base verb parallel to 'generate'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "dams",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "to generate",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "have been + V3",
+    "by",
+    "including"
+   ],
+   "ws": [
+    [
+     "Many of the world's largest dams",
+     "receive the action → have been built"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "sentenceParts": [
+   {
+    "text": "If plaque ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " not ",
+    "underline": false
+   },
+   {
+    "text": "removed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " from the surface of the teeth every day, ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " soft deposit ",
+    "underline": false
+   },
+   {
+    "text": "would harden",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " into tartar, which only a dental professional can remove.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "removed",
+   "the",
+   "would harden"
+  ],
+  "answer": 3,
+  "correction": "would harden → will harden",
+  "explanation": "The if-clause is a real condition in the present (\"is not removed\"), so the result takes \"will,\" not \"would.\"",
+  "full": "If plaque is not removed from the surface of the teeth every day, the soft deposit will harden into tartar, which only a dental professional can remove.",
+  "ex": {
+   "hint": "if + present, will + base verb",
+   "parse": [
+    [
+     "If plaque is not removed from the surface of the teeth every day,",
+     "X"
+    ],
+    [
+     "the soft deposit",
+     "S"
+    ],
+    [
+     "will harden",
+     "T"
+    ],
+    [
+     "into tartar, which only a dental professional can remove.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the soft deposit: subject of the result"
+    ],
+    [
+     "T",
+     "will harden: real result"
+    ]
+   ],
+   "check": "Match the result verb to the tense in the if-clause",
+   "rule": "Real condition: if + present, will + base verb; unreal: if + past, would + base verb.",
+   "why": "'is not removed' is present, so 'will harden'",
+   "trap": {
+    "bad": "would harden",
+    "badNote": "is a result form, but it goes with an unreal condition",
+    "good": "will harden",
+    "goodNote": "real future result"
+   },
+   "others": {
+    "0": "is: helper of the passive",
+    "1": "removed: past participle",
+    "2": "the: article"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "is not removed",
+     "verb",
+     "condition verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "every day",
+    "will + base verb",
+    "unless"
+   ],
+   "ws": [
+    [
+     "If plaque is not removed",
+     "real condition → will harden"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "sentenceParts": [
+   {
+    "text": "The young percussionist played ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " such assurance ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the critics felt ",
+    "underline": false
+   },
+   {
+    "text": "as if",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the performer ",
+    "underline": false
+   },
+   {
+    "text": "has spent",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " decades on stage.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "with",
+   "that",
+   "as if",
+   "has spent"
+  ],
+  "answer": 3,
+  "correction": "has spent → had spent",
+  "explanation": "After \"as if\" for an unreal comparison in a past sentence, the past perfect is used, so \"has spent\" should be \"had spent.\"",
+  "full": "The young percussionist played with such assurance that the critics felt as if the performer had spent decades on stage.",
+  "ex": {
+   "hint": "past verb + as if (unreal) → had + V3",
+   "parse": [
+    [
+     "The young percussionist played with such assurance",
+     "X"
+    ],
+    [
+     "that the critics felt as if",
+     "X"
+    ],
+    [
+     "the performer",
+     "S"
+    ],
+    [
+     "had spent",
+     "T"
+    ],
+    [
+     "decades on stage.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the performer: subject"
+    ],
+    [
+     "T",
+     "had spent: unreal past after 'as if'"
+    ]
+   ],
+   "check": "After 'as if' that is not true, move the verb back",
+   "rule": "as if + past for an unreal present; as if + past perfect for an unreal earlier past.",
+   "why": "'felt' is past and the idea is unreal, so 'had spent'",
+   "trap": {
+    "bad": "has spent",
+    "badNote": "is a perfect form, but after 'as if' in a past sentence it moves back",
+    "good": "had spent",
+    "goodNote": "past perfect after 'as if'"
+   },
+   "others": {
+    "0": "with: in 'with such assurance'",
+    "1": "that: in 'such ... that'",
+    "2": "as if: introduces an unreal comparison"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "felt",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "as if",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "as if",
+    "as though",
+    "wish",
+    "felt as if"
+   ],
+   "ws": [
+    [
+     "felt as if",
+     "unreal earlier past → had spent"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "sentenceParts": [
+   {
+    "text": "If the earthen dam ",
+    "underline": false
+   },
+   {
+    "text": "was reinforced",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " last year, the residents ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the town below it ",
+    "underline": false
+   },
+   {
+    "text": "would not be",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " preparing to evacuate ",
+    "underline": false
+   },
+   {
+    "text": "now",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was reinforced",
+   "of",
+   "would not be",
+   "now"
+  ],
+  "answer": 0,
+  "correction": "was reinforced → had been reinforced",
+  "explanation": "The condition is about the past (\"last year\") and did not happen, so the if-clause needs the past perfect \"had been reinforced,\" while the result about \"now\" keeps \"would not be.\"",
+  "full": "If the earthen dam had been reinforced last year, the residents of the town below it would not be preparing to evacuate now.",
+  "ex": {
+   "hint": "If + had + V3 (past), would + base verb (now)",
+   "parse": [
+    [
+     "If the earthen dam had been reinforced last year,",
+     "T"
+    ],
+    [
+     "the residents of the town below it",
+     "S"
+    ],
+    [
+     "would not be preparing",
+     "V"
+    ],
+    [
+     "to evacuate now.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had been reinforced: unreal past condition"
+    ],
+    [
+     "V",
+     "would not be preparing: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and of the result separately",
+   "rule": "Mixed conditional: If + past perfect (past), would + base verb (now).",
+   "why": "'last year' is an unreal past condition, so 'had been reinforced'",
+   "trap": {
+    "bad": "was reinforced",
+    "badNote": "is a past form, but an unreal past condition needs the past perfect",
+    "good": "had been reinforced",
+    "goodNote": "past perfect in the if-clause"
+   },
+   "others": {
+    "1": "of: preposition",
+    "2": "would not be: unreal present result",
+    "3": "now: time word"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "last year",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "would not be preparing",
+     "verb",
+     "result verb",
+     "–"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "last year",
+    "now",
+    "would + be + -ing"
+   ],
+   "ws": [
+    [
+     "last year",
+     "past condition → had been reinforced"
+    ],
+    [
+     "now",
+     "present result"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "sentenceParts": [
+   {
+    "text": "The orchestra ",
+    "underline": false
+   },
+   {
+    "text": "will not begin",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the second ",
+    "underline": false
+   },
+   {
+    "text": "movement",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "until",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the timpanist ",
+    "underline": false
+   },
+   {
+    "text": "will have tuned",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the drums.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will not begin",
+   "movement",
+   "until",
+   "will have tuned"
+  ],
+  "answer": 3,
+  "correction": "will have tuned → has tuned",
+  "explanation": "In a time clause after \"until,\" the present or present perfect is used for the future, so \"will have tuned\" should be \"has tuned.\"",
+  "full": "The orchestra will not begin the second movement until the timpanist has tuned the drums.",
+  "ex": {
+   "hint": "until + future meaning → present perfect, no 'will'",
+   "parse": [
+    [
+     "The orchestra",
+     "S"
+    ],
+    [
+     "will not begin",
+     "V"
+    ],
+    [
+     "the second movement",
+     "O"
+    ],
+    [
+     "until the timpanist has tuned",
+     "T"
+    ],
+    [
+     "the drums.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "will not begin: future in the main clause"
+    ],
+    [
+     "T",
+     "has tuned: present perfect in the time clause"
+    ]
+   ],
+   "check": "If the main clause uses 'will', check that the time clause does not",
+   "rule": "Future time clauses use the present or present perfect, never will.",
+   "why": "'until' starts a time clause, so 'has tuned'",
+   "trap": {
+    "bad": "will have tuned",
+    "badNote": "shows completion in the future, but 'will' does not go in a time clause",
+    "good": "has tuned",
+    "goodNote": "present perfect in the time clause"
+   },
+   "others": {
+    "0": "will not begin: future in the main clause",
+    "1": "movement: noun (part of a piece of music)",
+    "2": "until: starts a time clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "will not begin",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "until",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "until",
+    "before",
+    "as soon as",
+    "after"
+   ],
+   "ws": [
+    [
+     "until",
+     "future time clause → has tuned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "sentenceParts": [
+   {
+    "text": "The hygienist ",
+    "underline": false
+   },
+   {
+    "text": "cleaned",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the patient's teeth when the power ",
+    "underline": false
+   },
+   {
+    "text": "suddenly",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "went",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " out ",
+    "underline": false
+   },
+   {
+    "text": "halfway",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " through the procedure.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "cleaned",
+   "suddenly",
+   "went",
+   "halfway"
+  ],
+  "answer": 0,
+  "correction": "cleaned → was cleaning",
+  "explanation": "The cleaning was already in progress when a short event interrupted it (\"when the power suddenly went out halfway through the procedure\"), so the past progressive \"was cleaning\" is needed. Simple past + when + simple past would mean the cleaning started after the power went out.",
+  "full": "The hygienist was cleaning the patient's teeth when the power suddenly went out halfway through the procedure.",
+  "ex": {
+   "hint": "action in progress + when + interruption → was + -ing",
+   "parse": [
+    [
+     "The hygienist",
+     "S"
+    ],
+    [
+     "was cleaning",
+     "T"
+    ],
+    [
+     "the patient's teeth",
+     "O"
+    ],
+    [
+     "when the power suddenly went out halfway through the procedure.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the hygienist: subject"
+    ],
+    [
+     "T",
+     "was cleaning: in progress"
+    ],
+    [
+     "O",
+     "the patient's teeth: object"
+    ]
+   ],
+   "check": "If 'when' + a short past event interrupts the main action, check for the past progressive",
+   "rule": "Past progressive for the longer action in progress; when + simple past for the interruption.",
+   "why": "the cleaning was in progress, so 'was cleaning'",
+   "trap": {
+    "bad": "cleaned",
+    "badNote": "is past, but it does not show an action in progress",
+    "good": "was cleaning",
+    "goodNote": "past progressive"
+   },
+   "others": {
+    "1": "suddenly: adverb",
+    "2": "went: simple past (the short interrupting event)",
+    "3": "halfway: adverb, 'halfway through' = in the middle of"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The hygienist",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "when",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "went",
+     "verb",
+     "interrupting verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when",
+    "while",
+    "halfway through",
+    "suddenly"
+   ],
+   "ws": [
+    [
+     "when the power suddenly went out",
+     "interruption → was cleaning"
+    ],
+    [
+     "halfway through the procedure",
+     "action in progress"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "sentenceParts": [
+   {
+    "text": "During the press conference, the chief engineer ",
+    "underline": false
+   },
+   {
+    "text": "admitted",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that the spillway ",
+    "underline": false
+   },
+   {
+    "text": "gates",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "are not working",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " properly ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the time of the flood.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "admitted",
+   "gates",
+   "are not working",
+   "at"
+  ],
+  "answer": 2,
+  "correction": "are not working → were not working",
+  "explanation": "After the past verb \"admitted,\" and with a past time (\"at the time of the flood\"), \"are not working\" must shift back to \"were not working.\"",
+  "full": "During the press conference, the chief engineer admitted that the spillway gates were not working properly at the time of the flood.",
+  "ex": {
+   "hint": "admitted + reported speech → backshift",
+   "parse": [
+    [
+     "During the press conference,",
+     "X"
+    ],
+    [
+     "the chief engineer",
+     "S"
+    ],
+    [
+     "admitted",
+     "V"
+    ],
+    [
+     "that the spillway gates were not working properly",
+     "T"
+    ],
+    [
+     "at the time of the flood.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "admitted: past reporting verb"
+    ],
+    [
+     "T",
+     "were not working: backshifted progressive"
+    ]
+   ],
+   "check": "After a past reporting verb, check every verb in the reported part",
+   "rule": "Sequence of tenses: are not working → were not working.",
+   "why": "'admitted' is past and the flood is past, so 'were not working'",
+   "trap": {
+    "bad": "are not working",
+    "badNote": "is present, but it must shift back to the past",
+    "good": "were not working",
+    "goodNote": "backshifted past progressive"
+   },
+   "others": {
+    "0": "admitted: past reporting verb",
+    "1": "gates: plural noun",
+    "3": "at: in 'at the time of'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "admitted",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "gates",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "admitted that",
+    "at the time of",
+    "said that",
+    "told"
+   ],
+   "ws": [
+    [
+     "admitted that",
+     "past reporting verb → were not working"
+    ],
+    [
+     "at the time of the flood",
+     "past time"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T23-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "sentenceParts": [
+   {
+    "text": "Historians ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "known",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " more than a century that ancient Egyptian physicians ",
+    "underline": false
+   },
+   {
+    "text": "treated",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " dental problems.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "known",
+   "since",
+   "treated"
+  ],
+  "answer": 2,
+  "correction": "since → for",
+  "explanation": "\"More than a century\" is a length of time, so it needs \"for,\" not \"since.\"",
+  "full": "Historians have known for more than a century that ancient Egyptian physicians treated dental problems.",
+  "ex": {
+   "hint": "length of time → for",
+   "parse": [
+    [
+     "Historians",
+     "S"
+    ],
+    [
+     "have known",
+     "V"
+    ],
+    [
+     "for more than a century",
+     "T"
+    ],
+    [
+     "that ancient Egyptian physicians treated dental problems.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have known: present perfect"
+    ],
+    [
+     "T",
+     "for more than a century: length of time"
+    ]
+   ],
+   "check": "Ask whether the time is a starting point or a length",
+   "rule": "for + length of time (for a century); since + starting point (since 1900).",
+   "why": "'more than a century' is a length, so 'for'",
+   "trap": {
+    "bad": "since",
+    "badNote": "goes with the present perfect, but it needs a starting point",
+    "good": "for",
+    "goodNote": "'for' + length of time"
+   },
+   "others": {
+    "0": "have: helper",
+    "1": "known: past participle",
+    "3": "treated: simple past"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "have known",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "a century",
+     "noun",
+     "length of time",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "for + length",
+    "since + start point",
+    "have known"
+   ],
+   "ws": [
+    [
+     "more than a century",
+     "length of time → for"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S01",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "question": "The ranger says that the mountain trail _______ once the snow melts.",
+  "options": [
+   "reopened",
+   "has reopened",
+   "will reopen",
+   "reopening"
+  ],
+  "answer": 2,
+  "explanation": "The reopening is a prediction about a time still to come (\"once the snow melts\"), so the simple future \"will reopen\" is correct.",
+  "full": "The ranger says that the mountain trail will reopen once the snow melts.",
+  "ex": {
+   "hint": "prediction about later → will + base verb",
+   "parse": [
+    [
+     "The ranger",
+     "S"
+    ],
+    [
+     "says",
+     "V"
+    ],
+    [
+     "that the mountain trail",
+     "X"
+    ],
+    [
+     "will reopen",
+     "T"
+    ],
+    [
+     "once the snow melts.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the mountain trail: subject of the reported clause"
+    ],
+    [
+     "T",
+     "will reopen: prediction about the future"
+    ]
+   ],
+   "check": "Ask whether the clause talks about now, the past or a prediction",
+   "rule": "Simple future: will + base verb; the time clause after 'once' stays present.",
+   "why": "the snow has not melted yet, so 'will reopen'",
+   "trap": {
+    "bad": "has reopened",
+    "badNote": "is a common news form, but it says the trail is already open",
+    "good": "will reopen",
+    "goodNote": "= future prediction"
+   },
+   "others": {
+    "0": "reopened = past; the snow has not melted yet",
+    "1": "has reopened = says it is already open now",
+    "3": "reopening = an -ing form alone is not a finite verb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the mountain trail",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "once the snow melts",
+     "clause",
+     "time clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "once",
+    "when",
+    "soon",
+    "tomorrow"
+   ],
+   "ws": [
+    [
+     "once the snow melts",
+     "future event → will reopen"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S02",
+  "part": "Part A: Structure",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "question": "This is the hottest summer that the harbor town _______ in more than a century.",
+  "options": [
+   "has experienced",
+   "experiences",
+   "is experiencing",
+   "had experienced"
+  ],
+  "answer": 0,
+  "explanation": "The pattern \"This is the + superlative\" is followed by the present perfect, so \"has experienced\" is correct.",
+  "full": "This is the hottest summer that the harbor town has experienced in more than a century.",
+  "ex": {
+   "hint": "This is the + superlative → present perfect",
+   "parse": [
+    [
+     "This is the hottest summer",
+     "X"
+    ],
+    [
+     "that",
+     "X"
+    ],
+    [
+     "the harbor town",
+     "S"
+    ],
+    [
+     "has experienced",
+     "T"
+    ],
+    [
+     "in more than a century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the harbor town: subject of the relative clause"
+    ],
+    [
+     "T",
+     "has experienced: present perfect after 'This is the hottest'"
+    ]
+   ],
+   "check": "Check whether the frame is 'This is' or 'That was' + superlative",
+   "rule": "This is the + superlative + present perfect; That was the + superlative + past perfect.",
+   "why": "'This is' needs 'has experienced'",
+   "trap": {
+    "bad": "had experienced",
+    "badNote": "is a perfect form, but it fits only a past frame",
+    "good": "has experienced",
+    "goodNote": "= present perfect"
+   },
+   "others": {
+    "1": "experiences = simple present does not count experiences up to now",
+    "2": "is experiencing = progressive does not fit the superlative pattern",
+    "3": "had experienced = past perfect goes with 'That was the hottest'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "This is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "hottest",
+     "adjective",
+     "superlative",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this is the first",
+    "this is the + -est",
+    "ever"
+   ],
+   "ws": [
+    [
+     "This is the hottest",
+     "present perfect → has experienced"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S03",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "question": "Before the bridge was built, fishermen _______ their boats across the harbor every morning.",
+  "options": [
+   "use to row",
+   "used to rowing",
+   "used to row",
+   "were used to row"
+  ],
+  "answer": 2,
+  "explanation": "A repeated past habit that no longer happens takes \"used to + base verb,\" so \"used to row\" is correct.",
+  "full": "Before the bridge was built, fishermen used to row their boats across the harbor every morning.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Before the bridge was built,",
+     "X"
+    ],
+    [
+     "fishermen",
+     "S"
+    ],
+    [
+     "used to row",
+     "T"
+    ],
+    [
+     "their boats",
+     "O"
+    ],
+    [
+     "across the harbor every morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "fishermen: subject"
+    ],
+    [
+     "T",
+     "used to row: past habit"
+    ]
+   ],
+   "check": "Look for 'every morning' in a past that has ended",
+   "rule": "used to + base verb = a past habit; be used to + -ing = be familiar with.",
+   "why": "a habit before the bridge existed, so 'used to row'",
+   "trap": {
+    "bad": "used to rowing",
+    "badNote": "looks like 'be used to + -ing', but there is no 'be'",
+    "good": "used to row",
+    "goodNote": "= past habit"
+   },
+   "others": {
+    "0": "use to row = needs the past form 'used'",
+    "1": "used to rowing = past habit 'used to' takes the base verb",
+    "3": "were used to row = 'be used to' means 'be familiar with' and needs -ing"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "fishermen",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "every morning",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "before … was built",
+    "every morning",
+    "in the past"
+   ],
+   "ws": [
+    [
+     "Before the bridge was built",
+     "past habit → used to row"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S04",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "question": "The trail to the summit was closed three days _______ because of a rockslide.",
+  "options": [
+   "ago",
+   "for",
+   "since",
+   "yet"
+  ],
+  "answer": 0,
+  "explanation": "A length of time counted back from now before a simple past verb takes \"ago,\" so \"three days ago\" is correct.",
+  "full": "The trail to the summit was closed three days ago because of a rockslide.",
+  "ex": {
+   "hint": "simple past + length of time back from now → ago",
+   "parse": [
+    [
+     "The trail to the summit",
+     "S"
+    ],
+    [
+     "was closed",
+     "V"
+    ],
+    [
+     "three days ago",
+     "T"
+    ],
+    [
+     "because of a rockslide.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The trail to the summit: subject"
+    ],
+    [
+     "V",
+     "was closed: simple past passive"
+    ],
+    [
+     "T",
+     "three days ago: time counted back from now"
+    ]
+   ],
+   "check": "Notice where the time word must stand: after the number",
+   "rule": "ago follows a length of time and goes with the simple past.",
+   "why": "the word comes after 'three days', so 'ago'",
+   "trap": {
+    "bad": "since",
+    "badNote": "is a common time marker, but it needs a starting point, not a length",
+    "good": "ago",
+    "goodNote": "= counted back from now"
+   },
+   "others": {
+    "1": "for = shows length, but 'was closed for three days' would need 'for' before the number",
+    "2": "since = needs a starting point and a perfect tense",
+    "3": "yet = goes with negatives and questions"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "was closed",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "three days",
+     "noun phrase",
+     "length of time",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "ago",
+    "three days",
+    "last week"
+   ],
+   "ws": [
+    [
+     "was closed three days",
+     "simple past + length → ago"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S05",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "question": "The hiker asked the ranger where _______.",
+  "options": [
+   "the nearest spring was",
+   "did the nearest spring be",
+   "was the nearest spring",
+   "is the nearest spring"
+  ],
+  "answer": 0,
+  "explanation": "A reported question uses statement order (subject + verb), and after the past verb \"asked\" the tense shifts back, so \"the nearest spring was\" is correct.",
+  "full": "The hiker asked the ranger where the nearest spring was.",
+  "ex": {
+   "hint": "reported question → wh-word + subject + verb",
+   "parse": [
+    [
+     "The hiker",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the ranger",
+     "O"
+    ],
+    [
+     "where the nearest spring was.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "where the nearest spring was: statement order, past"
+    ]
+   ],
+   "check": "After 'asked', check for subject before verb",
+   "rule": "Where is the spring? → He asked where the spring was.",
+   "why": "statement order and past tense, so 'the nearest spring was'",
+   "trap": {
+    "bad": "was the nearest spring",
+    "badNote": "has the right tense, but it keeps question order",
+    "good": "the nearest spring was",
+    "goodNote": "= statement order"
+   },
+   "others": {
+    "1": "did the nearest spring be = 'did' cannot go with 'be'",
+    "2": "was the nearest spring = question order is wrong in a reported question",
+    "3": "is the nearest spring = question order and no backshift"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "where",
+     "adverb",
+     "question word",
+     "–"
+    ]
+   ],
+   "signals": [
+    "asked",
+    "wanted to know",
+    "where",
+    "whether"
+   ],
+   "ws": [
+    [
+     "asked the ranger where",
+     "statement order + past → was"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S06",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "question": "Since the new seawall was finished, the harbor _______ no serious flooding.",
+  "options": [
+   "suffered",
+   "has suffered",
+   "suffers",
+   "was suffering"
+  ],
+  "answer": 1,
+  "explanation": "A \"since\" clause marks a period that runs from a past point up to now, so the main verb takes the present perfect \"has suffered.\"",
+  "full": "Since the new seawall was finished, the harbor has suffered no serious flooding.",
+  "ex": {
+   "hint": "Since + past clause, main clause → has + V3",
+   "parse": [
+    [
+     "Since the new seawall was finished,",
+     "X"
+    ],
+    [
+     "the harbor",
+     "S"
+    ],
+    [
+     "has suffered",
+     "T"
+    ],
+    [
+     "no serious flooding.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the harbor: subject"
+    ],
+    [
+     "T",
+     "has suffered: from the seawall's completion up to now"
+    ]
+   ],
+   "check": "When a sentence opens with 'Since + past event', check the main verb",
+   "rule": "Present perfect vs simple past: since + past point → present perfect.",
+   "why": "the period runs up to now, so 'has suffered'",
+   "trap": {
+    "bad": "suffered",
+    "badNote": "matches 'was finished', but the main clause covers time up to now",
+    "good": "has suffered",
+    "goodNote": "= present perfect"
+   },
+   "others": {
+    "0": "suffered = simple past cuts the time off before now",
+    "2": "suffers = simple present cannot go with 'since'",
+    "3": "was suffering = past progressive does not reach up to now"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the harbor",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "Since",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "so far",
+    "up to now",
+    "ever since"
+   ],
+   "ws": [
+    [
+     "Since the new seawall was finished",
+     "present perfect → has suffered"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S07",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Present for Facts and Habits",
+  "qtype": "K01",
+  "question": "Asphalt _______ more heat than grass does, which is one reason cities feel hotter during a heat wave.",
+  "options": [
+   "absorbed",
+   "has been absorbing",
+   "is absorbing",
+   "absorbs"
+  ],
+  "answer": 3,
+  "explanation": "A general scientific fact takes the simple present, matching \"does\" and \"feel,\" so \"absorbs\" is correct.",
+  "full": "Asphalt absorbs more heat than grass does, which is one reason cities feel hotter during a heat wave.",
+  "ex": {
+   "hint": "general fact → simple present",
+   "parse": [
+    [
+     "Asphalt",
+     "S"
+    ],
+    [
+     "absorbs",
+     "T"
+    ],
+    [
+     "more heat",
+     "O"
+    ],
+    [
+     "than grass does, which is one reason cities feel hotter during a heat wave.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Asphalt: subject"
+    ],
+    [
+     "T",
+     "absorbs: simple present for a fact"
+    ]
+   ],
+   "check": "Look at the other verbs: 'does' and 'feel' are present",
+   "rule": "Simple present for facts and general truths.",
+   "why": "it is always true, so 'absorbs'",
+   "trap": {
+    "bad": "is absorbing",
+    "badNote": "sounds lively, but a general property takes the simple present",
+    "good": "absorbs",
+    "goodNote": "= simple present fact"
+   },
+   "others": {
+    "0": "absorbed = past; the sentence states a lasting fact",
+    "1": "has been absorbing = shows a duration, not a general truth",
+    "2": "is absorbing = progressive for a general property is wrong"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Asphalt",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "more heat",
+     "noun phrase",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "general fact",
+    "always",
+    "usually"
+   ],
+   "ws": [
+    [
+     "Asphalt",
+     "general fact → absorbs"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S08",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "question": "If the city had planted more trees decades ago, its streets _______ much cooler now.",
+  "options": [
+   "would have been",
+   "will be",
+   "would be",
+   "had been"
+  ],
+  "answer": 2,
+  "explanation": "The condition is past and unreal (\"had planted ... decades ago\"), but the result is about the present (\"now\"), so the mixed conditional takes \"would be.\"",
+  "full": "If the city had planted more trees decades ago, its streets would be much cooler now.",
+  "ex": {
+   "hint": "If + had + V3 ... now → would + base verb",
+   "parse": [
+    [
+     "If the city had planted more trees decades ago,",
+     "X"
+    ],
+    [
+     "its streets",
+     "S"
+    ],
+    [
+     "would be",
+     "T"
+    ],
+    [
+     "much cooler now.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its streets: subject of the result"
+    ],
+    [
+     "T",
+     "would be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and of the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb + now.",
+   "why": "'now' shows a present result, so 'would be'",
+   "trap": {
+    "bad": "would have been",
+    "badNote": "matches the past condition, but the result is about now",
+    "good": "would be",
+    "goodNote": "= unreal present result"
+   },
+   "others": {
+    "0": "would have been = past result, but 'now' shows a present result",
+    "1": "will be = real future; the condition did not happen",
+    "3": "had been = not a result form"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "its streets",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "now",
+    "today",
+    "if … had"
+   ],
+   "ws": [
+    [
+     "had planted … now",
+     "mixed conditional → would be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S09",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "question": "The hikers wish they _______ more water before they set out this morning.",
+  "options": [
+   "brought",
+   "have brought",
+   "had brought",
+   "will bring"
+  ],
+  "answer": 2,
+  "explanation": "A wish about something that did not happen in the past (\"this morning\") takes the past perfect, so \"had brought\" is correct.",
+  "full": "The hikers wish they had brought more water before they set out this morning.",
+  "ex": {
+   "hint": "wish + past regret → had + V3",
+   "parse": [
+    [
+     "The hikers",
+     "S"
+    ],
+    [
+     "wish",
+     "V"
+    ],
+    [
+     "they had brought",
+     "T"
+    ],
+    [
+     "more water",
+     "O"
+    ],
+    [
+     "before they set out this morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wish: expresses regret"
+    ],
+    [
+     "T",
+     "had brought: unreal past"
+    ]
+   ],
+   "check": "After 'wish', ask whether the regret is about now or about the past",
+   "rule": "wish + past simple = unreal present; wish + past perfect = unreal past.",
+   "why": "the mistake was this morning, so 'had brought'",
+   "trap": {
+    "bad": "brought",
+    "badNote": "is a past form, but after 'wish' it means the present",
+    "good": "had brought",
+    "goodNote": "= unreal past"
+   },
+   "others": {
+    "0": "brought = after 'wish' it refers to an unreal present, not to this morning",
+    "1": "have brought = 'wish' does not take the present perfect",
+    "3": "will bring = 'wish' does not take 'will'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "wish",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "this morning",
+     "phrase",
+     "past time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "wish",
+    "if only",
+    "this morning"
+   ],
+   "ws": [
+    [
+     "wish … before they set out",
+     "unreal past → had brought"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S10",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "question": "In 1914, the Panama Canal _______ to shipping, linking the Atlantic and Pacific Oceans for vessels.",
+  "options": [
+   "has opened",
+   "opened",
+   "had opened",
+   "opens"
+  ],
+  "answer": 1,
+  "explanation": "A finished event at a stated past time (\"In 1914\") takes the simple past, so \"opened\" is correct.",
+  "full": "In 1914, the Panama Canal opened to shipping, linking the Atlantic and Pacific Oceans for vessels.",
+  "ex": {
+   "hint": "past date → simple past",
+   "parse": [
+    [
+     "In 1914,",
+     "X"
+    ],
+    [
+     "the Panama Canal",
+     "S"
+    ],
+    [
+     "opened",
+     "T"
+    ],
+    [
+     "to shipping, linking the Atlantic and Pacific Oceans for vessels.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the Panama Canal: subject"
+    ],
+    [
+     "T",
+     "opened: simple past"
+    ]
+   ],
+   "check": "Look for a year at the start of the sentence",
+   "rule": "Simple past for events at a stated past time.",
+   "why": "'In 1914' is finished, so 'opened'",
+   "trap": {
+    "bad": "has opened",
+    "badNote": "describes a lasting result, but a past date blocks the present perfect",
+    "good": "opened",
+    "goodNote": "= simple past"
+   },
+   "others": {
+    "0": "has opened = present perfect cannot go with 'In 1914'",
+    "2": "had opened = needs a later past event to compare with",
+    "3": "opens = present; this is a historical event"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "In 1914",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "the Panama Canal",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in 1914",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "In 1914",
+     "simple past → opened"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S11",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "question": "Unless the harbor authority _______ the dredging work this spring, larger cargo ships will be unable to dock there.",
+  "options": [
+   "completed",
+   "completes",
+   "will complete",
+   "would complete"
+  ],
+  "answer": 1,
+  "explanation": "A real condition with \"unless\" takes the simple present even for future time, because the result uses \"will,\" so \"completes\" is correct.",
+  "full": "Unless the harbor authority completes the dredging work this spring, larger cargo ships will be unable to dock there.",
+  "ex": {
+   "hint": "unless + present, will + base verb",
+   "parse": [
+    [
+     "Unless",
+     "X"
+    ],
+    [
+     "the harbor authority",
+     "S"
+    ],
+    [
+     "completes",
+     "T"
+    ],
+    [
+     "the dredging work",
+     "O"
+    ],
+    [
+     "this spring, larger cargo ships will be unable to dock there.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the harbor authority: singular subject"
+    ],
+    [
+     "T",
+     "completes: present in a real condition"
+    ]
+   ],
+   "check": "Treat 'unless' like 'if not' and check the result verb",
+   "rule": "Real condition: if/unless + present, will + base verb.",
+   "why": "the result has 'will', so 'completes'",
+   "trap": {
+    "bad": "will complete",
+    "badNote": "refers to the future, but 'will' does not go after 'unless'",
+    "good": "completes",
+    "goodNote": "= present in the condition"
+   },
+   "others": {
+    "0": "completed = past form signals an unreal condition, but the result uses 'will'",
+    "2": "will complete = 'will' is not used after 'unless' for a real condition",
+    "3": "would complete = 'would' does not go in the condition clause"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Unless",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the harbor authority",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "unless",
+    "if",
+    "will be unable"
+   ],
+   "ws": [
+    [
+     "Unless … will be unable",
+     "present in condition → completes"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S12",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense Consistency in Parallel Verbs",
+  "qtype": "K24",
+  "question": "During last summer's heat wave, hospitals extended their hours, cities opened cooling centers, and volunteers _______ on elderly people living alone.",
+  "options": [
+   "have checked",
+   "check",
+   "checking",
+   "checked"
+  ],
+  "answer": 3,
+  "explanation": "The three actions are parallel and in the simple past (\"extended,\" \"opened\"), so \"checked\" is correct.",
+  "full": "During last summer's heat wave, hospitals extended their hours, cities opened cooling centers, and volunteers checked on elderly people living alone.",
+  "ex": {
+   "hint": "series of actions → same tense",
+   "parse": [
+    [
+     "During last summer's heat wave, hospitals extended their hours, cities opened cooling centers, and",
+     "X"
+    ],
+    [
+     "volunteers",
+     "S"
+    ],
+    [
+     "checked",
+     "T"
+    ],
+    [
+     "on elderly people living alone.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "volunteers: subject of the third clause"
+    ],
+    [
+     "T",
+     "checked: simple past, parallel with 'extended' and 'opened'"
+    ]
+   ],
+   "check": "In a list joined by 'and', match the last verb to the first ones",
+   "rule": "Tense consistency: verbs in a series share the same tense.",
+   "why": "'extended' and 'opened' are past, so 'checked'",
+   "trap": {
+    "bad": "checking",
+    "badNote": "sits next to 'living', but the clause needs a finite past verb",
+    "good": "checked",
+    "goodNote": "= parallel simple past"
+   },
+   "others": {
+    "0": "have checked = breaks the simple past series",
+    "1": "check = present; the other verbs are past",
+    "2": "checking = not a finite verb; the series needs past verbs"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "extended",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "opened",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and",
+    "last summer",
+    "a, b, and c"
+   ],
+   "ws": [
+    [
+     "extended … opened",
+     "parallel past → checked"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S13",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Perfect and Progressive Verb Forms",
+  "qtype": "K23",
+  "question": "Over the past decade, sea levels in many harbors _______ steadily, forcing engineers to raise docks and seawalls.",
+  "options": [
+   "have been rise",
+   "have been rising",
+   "have being rising",
+   "are been rising"
+  ],
+  "answer": 1,
+  "explanation": "An action continuing up to now (\"Over the past decade\") takes the present perfect progressive, built as have + been + -ing, so \"have been rising\" is correct.",
+  "full": "Over the past decade, sea levels in many harbors have been rising steadily, forcing engineers to raise docks and seawalls.",
+  "ex": {
+   "hint": "have + been + -ing",
+   "parse": [
+    [
+     "Over the past decade,",
+     "X"
+    ],
+    [
+     "sea levels in many harbors",
+     "S"
+    ],
+    [
+     "have been rising",
+     "T"
+    ],
+    [
+     "steadily, forcing engineers to raise docks and seawalls.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "sea levels: plural subject"
+    ],
+    [
+     "T",
+     "have been rising: have + been + -ing"
+    ]
+   ],
+   "check": "Check each part of the verb: auxiliary, participle, main verb",
+   "rule": "Present perfect progressive: have/has + been + V-ing.",
+   "why": "the correct build is have + been + -ing",
+   "trap": {
+    "bad": "have been rise",
+    "badNote": "has the right auxiliaries, but the main verb lacks -ing",
+    "good": "have been rising",
+    "goodNote": "= correctly built form"
+   },
+   "others": {
+    "0": "have been rise = after 'been' use the -ing form",
+    "2": "have being rising = after 'have' use 'been', not 'being'",
+    "3": "are been rising = 'are' cannot go with 'been'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "sea levels",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "Over the past decade",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "over the past decade",
+    "steadily",
+    "for",
+    "since"
+   ],
+   "ws": [
+    [
+     "Over the past decade",
+     "present perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S14",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "question": "By the time the heat advisory was lifted, temperatures in the valley _______ above forty degrees Celsius on six consecutive afternoons.",
+  "options": [
+   "had climbed",
+   "have climbed",
+   "climbed",
+   "were climbing"
+  ],
+  "answer": 0,
+  "explanation": "The six hot afternoons came before a past event (\"By the time the heat advisory was lifted\"), so the past perfect \"had climbed\" is correct.",
+  "full": "By the time the heat advisory was lifted, temperatures in the valley had climbed above forty degrees Celsius on six consecutive afternoons.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the heat advisory was lifted,",
+     "X"
+    ],
+    [
+     "temperatures in the valley",
+     "S"
+    ],
+    [
+     "had climbed",
+     "T"
+    ],
+    [
+     "above forty degrees Celsius on six consecutive afternoons.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "temperatures: plural subject"
+    ],
+    [
+     "T",
+     "had climbed: earlier past"
+    ]
+   ],
+   "check": "With 'by the time' + past, look for the past perfect",
+   "rule": "Past perfect for the earlier of two past events.",
+   "why": "the hot days came before the lifting, so 'had climbed'",
+   "trap": {
+    "bad": "climbed",
+    "badNote": "is past, but it does not show the earlier event",
+    "good": "had climbed",
+    "goodNote": "= earlier past"
+   },
+   "others": {
+    "1": "have climbed = present perfect; the story is past",
+    "2": "climbed = simple past hides that this came before the advisory ended",
+    "3": "were climbing = past progressive does not show completed repetitions"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "was lifted",
+     "verb",
+     "past event",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time … was lifted",
+     "earlier past → had climbed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-S15",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "question": "Archaeologists announced that the remains of a Roman harbor _______ beneath the modern port during routine construction work.",
+  "options": [
+   "had discovered",
+   "has discovered",
+   "had been discovering",
+   "had been discovered"
+  ],
+  "answer": 3,
+  "explanation": "The remains were found before the announcement and they receive the action, so the past perfect passive \"had been discovered\" is correct.",
+  "full": "Archaeologists announced that the remains of a Roman harbor had been discovered beneath the modern port during routine construction work.",
+  "ex": {
+   "hint": "announced + earlier past + receives the action → had been + V3",
+   "parse": [
+    [
+     "Archaeologists",
+     "S"
+    ],
+    [
+     "announced",
+     "V"
+    ],
+    [
+     "that the remains of a Roman harbor",
+     "X"
+    ],
+    [
+     "had been discovered",
+     "T"
+    ],
+    [
+     "beneath the modern port during routine construction work.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "announced: past reporting verb"
+    ],
+    [
+     "T",
+     "had been discovered: past perfect passive"
+    ]
+   ],
+   "check": "Ask who did the action, then which event came first",
+   "rule": "Past perfect passive: had been + V3.",
+   "why": "workers found the remains before the announcement, so 'had been discovered'",
+   "trap": {
+    "bad": "had discovered",
+    "badNote": "has the right tense, but remains cannot discover anything",
+    "good": "had been discovered",
+    "goodNote": "= past perfect passive"
+   },
+   "others": {
+    "0": "had discovered = active; the remains did not discover anything",
+    "1": "has discovered = active and present perfect after the past verb 'announced'",
+    "2": "had been discovering = active progressive; the remains receive the action"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "announced",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "the remains",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "announced",
+    "reported",
+    "by",
+    "earlier past"
+   ],
+   "ws": [
+    [
+     "announced",
+     "earlier past passive → had been discovered"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "sentenceParts": [
+   {
+    "text": "The hikers ",
+    "underline": false
+   },
+   {
+    "text": "were climb",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ridge ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a sudden storm ",
+    "underline": false
+   },
+   {
+    "text": "rolled",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the sea.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "were climb",
+   "when",
+   "rolled",
+   "from"
+  ],
+  "answer": 0,
+  "correction": "were climb → were climbing",
+  "explanation": "An action in progress when another past event happened takes the past progressive, was/were + -ing, so \"were climb\" should be \"were climbing.\"",
+  "full": "The hikers were climbing the ridge when a sudden storm rolled in from the sea.",
+  "ex": {
+   "hint": "were + V-ing when + past",
+   "parse": [
+    [
+     "The hikers",
+     "S"
+    ],
+    [
+     "were climbing",
+     "T"
+    ],
+    [
+     "the ridge",
+     "O"
+    ],
+    [
+     "when a sudden storm rolled in from the sea.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The hikers: subject"
+    ],
+    [
+     "T",
+     "were climbing: action in progress"
+    ]
+   ],
+   "check": "After 'was/were', check for the -ing form",
+   "rule": "Past progressive: was/were + V-ing for an interrupted action.",
+   "why": "the climb was in progress, so 'were climbing'",
+   "trap": {
+    "bad": "were climb",
+    "badNote": "has the right auxiliary, but the verb needs -ing",
+    "good": "were climbing",
+    "goodNote": "past progressive"
+   },
+   "others": {
+    "1": "when: introduces the interrupting event",
+    "2": "rolled: simple past",
+    "3": "from: preposition of origin"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The hikers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "when",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when",
+    "while",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "when a sudden storm rolled in",
+     "past progressive → were climbing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "sentenceParts": [
+   {
+    "text": "If it ",
+    "underline": false
+   },
+   {
+    "text": "will rain",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " tomorrow, the ferries ",
+    "underline": false
+   },
+   {
+    "text": "leaving",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the harbor ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " probably ",
+    "underline": false
+   },
+   {
+    "text": "be",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " delayed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will rain",
+   "leaving",
+   "will",
+   "be"
+  ],
+  "answer": 0,
+  "correction": "will rain → rains",
+  "explanation": "In a real condition, the if-clause takes the simple present even for future time, so \"will rain\" should be \"rains.\"",
+  "full": "If it rains tomorrow, the ferries leaving the harbor will probably be delayed.",
+  "ex": {
+   "hint": "if + present, will + base verb",
+   "parse": [
+    [
+     "If it rains tomorrow,",
+     "T"
+    ],
+    [
+     "the ferries leaving the harbor",
+     "S"
+    ],
+    [
+     "will probably be delayed.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "rains: present in the if-clause"
+    ],
+    [
+     "V",
+     "will probably be delayed: future result"
+    ]
+   ],
+   "check": "Never put 'will' in a real if-clause",
+   "rule": "Real condition: if + present, will + base verb.",
+   "why": "'tomorrow' is future, but the if-clause still takes 'rains'",
+   "trap": {
+    "bad": "will rain",
+    "badNote": "refers to tomorrow, but 'will' does not go after 'if'",
+    "good": "rains",
+    "goodNote": "simple present in the condition"
+   },
+   "others": {
+    "1": "leaving: describes the ferries",
+    "2": "will: future auxiliary in the result",
+    "3": "be: passive with 'delayed'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "If",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "tomorrow",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if",
+    "tomorrow",
+    "will probably"
+   ],
+   "ws": [
+    [
+     "If it … tomorrow",
+     "present in if-clause → rains"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "sentenceParts": [
+   {
+    "text": "This time tomorrow, while you are sitting at your desk, ",
+    "underline": false
+   },
+   {
+    "text": "our",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " hiking club ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "probably",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "walk",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " along the coastal trail.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "our",
+   "will",
+   "probably",
+   "walk"
+  ],
+  "answer": 3,
+  "correction": "walk → be walking",
+  "explanation": "An action in progress at a set future time (\"This time tomorrow\") takes the future progressive, so \"will probably walk\" should be \"will probably be walking.\"",
+  "full": "This time tomorrow, while you are sitting at your desk, our hiking club will probably be walking along the coastal trail.",
+  "ex": {
+   "hint": "This time tomorrow → will be + -ing",
+   "parse": [
+    [
+     "This time tomorrow, while you are sitting at your desk,",
+     "X"
+    ],
+    [
+     "our hiking club",
+     "S"
+    ],
+    [
+     "will probably be walking",
+     "T"
+    ],
+    [
+     "along the coastal trail.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "our hiking club: subject"
+    ],
+    [
+     "T",
+     "will be walking: in progress at a future time"
+    ]
+   ],
+   "check": "Look for a set future moment such as 'this time tomorrow'",
+   "rule": "Future progressive: will be + V-ing.",
+   "why": "in progress tomorrow at this time, so 'be walking'",
+   "trap": {
+    "bad": "walk",
+    "badNote": "is a possible future verb, but it does not show an action in progress",
+    "good": "be walking",
+    "goodNote": "future progressive"
+   },
+   "others": {
+    "0": "our: possessive",
+    "1": "will: future auxiliary",
+    "2": "probably: adverb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "This time tomorrow",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "our hiking club",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "this time tomorrow",
+    "at this time next week",
+    "while"
+   ],
+   "ws": [
+    [
+     "This time tomorrow",
+     "future progressive → be walking"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "sentenceParts": [
+   {
+    "text": "Last summer, the ",
+    "underline": false
+   },
+   {
+    "text": "city",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "has opened",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "several",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " cooling centers ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " older residents.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "city",
+   "has opened",
+   "several",
+   "for"
+  ],
+  "answer": 1,
+  "correction": "has opened → opened",
+  "explanation": "A finished past time (\"Last summer\") takes the simple past, so \"has opened\" should be \"opened.\"",
+  "full": "Last summer, the city opened several cooling centers for older residents.",
+  "ex": {
+   "hint": "finished time → simple past",
+   "parse": [
+    [
+     "Last summer,",
+     "X"
+    ],
+    [
+     "the city",
+     "S"
+    ],
+    [
+     "opened",
+     "T"
+    ],
+    [
+     "several cooling centers",
+     "O"
+    ],
+    [
+     "for older residents.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the city: subject"
+    ],
+    [
+     "T",
+     "opened: simple past"
+    ]
+   ],
+   "check": "If a finished time is named, the present perfect is wrong",
+   "rule": "Present perfect vs simple past: 'last summer' needs the simple past.",
+   "why": "'Last summer' is over, so 'opened'",
+   "trap": {
+    "bad": "has opened",
+    "badNote": "sounds like news, but it cannot go with 'last summer'",
+    "good": "opened",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "city: noun, subject of the sentence",
+    "2": "several: quantity word",
+    "3": "for: preposition of purpose"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Last summer",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "the city",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "last summer",
+    "ago",
+    "in 2020",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "Last summer",
+     "simple past → opened"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "sentenceParts": [
+   {
+    "text": "When the hikers ",
+    "underline": false
+   },
+   {
+    "text": "reached",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the hut, they ",
+    "underline": false
+   },
+   {
+    "text": "have been walking",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " nine hours ",
+    "underline": false
+   },
+   {
+    "text": "without",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a break.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "reached",
+   "have been walking",
+   "for",
+   "without"
+  ],
+  "answer": 1,
+  "correction": "have been walking → had been walking",
+  "explanation": "The walking continued up to a past moment (\"When the hikers reached the hut\"), so the past perfect progressive \"had been walking\" is needed.",
+  "full": "When the hikers reached the hut, they had been walking for nine hours without a break.",
+  "ex": {
+   "hint": "for + length up to a past event → had been + -ing",
+   "parse": [
+    [
+     "When the hikers reached the hut,",
+     "X"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "had been walking",
+     "T"
+    ],
+    [
+     "for nine hours without a break.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: the hikers"
+    ],
+    [
+     "T",
+     "had been walking: ongoing up to a past moment"
+    ]
+   ],
+   "check": "Match the perfect tense to the time frame: past story → had",
+   "rule": "Past perfect progressive: had been + V-ing.",
+   "why": "nine hours up to reaching the hut, so 'had been walking'",
+   "trap": {
+    "bad": "have been walking",
+    "badNote": "shows a long action, but it reaches up to now",
+    "good": "had been walking",
+    "goodNote": "past perfect progressive"
+   },
+   "others": {
+    "0": "reached: simple past",
+    "2": "for: length of time",
+    "3": "without: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reached",
+     "verb",
+     "past event",
+     "–"
+    ],
+    [
+     "for nine hours",
+     "phrase",
+     "length of time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when",
+    "for",
+    "by the time",
+    "before"
+   ],
+   "ws": [
+    [
+     "reached … for nine hours",
+     "past perfect progressive → had"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "sentenceParts": [
+   {
+    "text": "By next Friday, residents ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "coastal",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " town ",
+    "underline": false
+   },
+   {
+    "text": "will be enduring",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "extreme",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " heat for two full weeks.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "coastal",
+   "will be enduring",
+   "extreme"
+  ],
+  "answer": 2,
+  "correction": "will be enduring → will have been enduring",
+  "explanation": "A duration measured up to a future point (\"By next Friday ... for two full weeks\") takes the future perfect progressive, so \"will have been enduring\" is needed.",
+  "full": "By next Friday, residents of the coastal town will have been enduring extreme heat for two full weeks.",
+  "ex": {
+   "hint": "By + future time + for + length → will have been + -ing",
+   "parse": [
+    [
+     "By next Friday,",
+     "X"
+    ],
+    [
+     "residents of the coastal town",
+     "S"
+    ],
+    [
+     "will have been enduring",
+     "T"
+    ],
+    [
+     "extreme heat for two full weeks.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "residents: plural subject"
+    ],
+    [
+     "T",
+     "will have been enduring: duration up to a future point"
+    ]
+   ],
+   "check": "Look for 'by' + future time together with 'for' + a length",
+   "rule": "Future perfect progressive: will have been + V-ing.",
+   "why": "two weeks up to next Friday, so 'will have been enduring'",
+   "trap": {
+    "bad": "will be enduring",
+    "badNote": "is a future form, but it does not measure the length up to a point",
+    "good": "will have been enduring",
+    "goodNote": "future perfect progressive"
+   },
+   "others": {
+    "0": "of: preposition",
+    "1": "coastal: adjective",
+    "3": "extreme: adjective"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By next Friday",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "for two full weeks",
+     "phrase",
+     "length of time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by next friday",
+    "for",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By next Friday … for two full weeks",
+     "future perfect progressive → will have been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Perfect and Progressive Verb Forms",
+  "qtype": "K23",
+  "sentenceParts": [
+   {
+    "text": "Engineers ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the port ",
+    "underline": false
+   },
+   {
+    "text": "have been study",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the effects ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " rising tides ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the old piers.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "at",
+   "have been study",
+   "of",
+   "on"
+  ],
+  "answer": 1,
+  "correction": "have been study → have been studying",
+  "explanation": "The present perfect progressive is built as have + been + -ing, so \"have been study\" should be \"have been studying.\"",
+  "full": "Engineers at the port have been studying the effects of rising tides on the old piers.",
+  "ex": {
+   "hint": "have + been + V-ing",
+   "parse": [
+    [
+     "Engineers at the port",
+     "S"
+    ],
+    [
+     "have been studying",
+     "T"
+    ],
+    [
+     "the effects of rising tides on the old piers.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Engineers: plural subject"
+    ],
+    [
+     "T",
+     "have been studying: have + been + -ing"
+    ]
+   ],
+   "check": "After 'been', the main verb needs -ing or a past participle",
+   "rule": "Present perfect progressive: have/has + been + V-ing.",
+   "why": "the build needs -ing, so 'have been studying'",
+   "trap": {
+    "bad": "have been study",
+    "badNote": "has the right auxiliaries, but the verb is missing -ing",
+    "good": "have been studying",
+    "goodNote": "correct verb form"
+   },
+   "others": {
+    "0": "at: preposition of place",
+    "2": "of: preposition",
+    "3": "on: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Engineers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have been",
+     "verb",
+     "auxiliary",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "have been",
+    "is",
+    "are",
+    "was"
+   ],
+   "ws": [
+    [
+     "have been",
+     "be + -ing → studying"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Stative Verbs (no progressive)",
+  "qtype": "K20",
+  "sentenceParts": [
+   {
+    "text": "The guide ",
+    "underline": false
+   },
+   {
+    "text": "is knowing",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " every trail ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the park and ",
+    "underline": false
+   },
+   {
+    "text": "rarely",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "needs",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a map.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is knowing",
+   "in",
+   "rarely",
+   "needs"
+  ],
+  "answer": 0,
+  "correction": "is knowing → knows",
+  "explanation": "The verb \"know\" describes a state, and stative verbs are not normally used in the progressive, so \"is knowing\" should be \"knows.\"",
+  "full": "The guide knows every trail in the park and rarely needs a map.",
+  "ex": {
+   "hint": "stative verb → simple form",
+   "parse": [
+    [
+     "The guide",
+     "S"
+    ],
+    [
+     "knows",
+     "T"
+    ],
+    [
+     "every trail in the park",
+     "O"
+    ],
+    [
+     "and rarely needs a map.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The guide: subject"
+    ],
+    [
+     "T",
+     "knows: stative verb in the simple present"
+    ]
+   ],
+   "check": "Ask whether the verb is an action or a state",
+   "rule": "Stative verbs (know, believe, own) do not take the progressive.",
+   "why": "knowing is a state, so 'knows'",
+   "trap": {
+    "bad": "is knowing",
+    "badNote": "looks like it describes now, but 'know' is stative",
+    "good": "knows",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "1": "in: preposition of place",
+    "2": "rarely: adverb of frequency",
+    "3": "needs: simple present, parallel"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The guide",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "knows",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "know",
+    "believe",
+    "own",
+    "understand"
+   ],
+   "ws": [
+    [
+     "every trail",
+     "stative verb → knows"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "sentenceParts": [
+   {
+    "text": "No sooner ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ferry ",
+    "underline": false
+   },
+   {
+    "text": "left",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the harbor ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the wind ",
+    "underline": false
+   },
+   {
+    "text": "has changed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " direction.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "left",
+   "than",
+   "has changed"
+  ],
+  "answer": 3,
+  "correction": "has changed → changed",
+  "explanation": "In the pattern \"No sooner had ... than,\" the clause after \"than\" takes the simple past, so \"has changed\" should be \"changed.\"",
+  "full": "No sooner had the ferry left the harbor than the wind changed direction.",
+  "ex": {
+   "hint": "No sooner had + V3 ... than + simple past",
+   "parse": [
+    [
+     "No sooner had the ferry left the harbor",
+     "X"
+    ],
+    [
+     "than",
+     "X"
+    ],
+    [
+     "the wind",
+     "S"
+    ],
+    [
+     "changed",
+     "T"
+    ],
+    [
+     "direction.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the wind: subject after 'than'"
+    ],
+    [
+     "T",
+     "changed: simple past"
+    ]
+   ],
+   "check": "After 'No sooner had', check the verb after 'than'",
+   "rule": "No sooner had + subject + V3 + than + simple past.",
+   "why": "the story is past, so 'changed'",
+   "trap": {
+    "bad": "has changed",
+    "badNote": "is a perfect form, but the pattern needs the simple past after 'than'",
+    "good": "changed",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "had: inverted auxiliary",
+    "1": "left: past participle",
+    "2": "than: completes 'no sooner'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "No sooner had",
+     "phrase",
+     "inversion",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "no sooner … than",
+    "hardly … when",
+    "scarcely"
+   ],
+   "ws": [
+    [
+     "No sooner had … than",
+     "simple past → changed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "sentenceParts": [
+   {
+    "text": "Last July, the forecasters ",
+    "underline": false
+   },
+   {
+    "text": "warned",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the heat wave ",
+    "underline": false
+   },
+   {
+    "text": "will last",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "until",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the following Monday.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "warned",
+   "that",
+   "will last",
+   "until"
+  ],
+  "answer": 2,
+  "correction": "will last → would last",
+  "explanation": "A future seen from a past moment (\"warned ... the following Monday\") takes \"would,\" so \"will last\" should be \"would last.\"",
+  "full": "Last July, the forecasters warned that the heat wave would last until the following Monday.",
+  "ex": {
+   "hint": "past reporting verb + later event → would + base verb",
+   "parse": [
+    [
+     "Last July,",
+     "X"
+    ],
+    [
+     "the forecasters",
+     "S"
+    ],
+    [
+     "warned",
+     "V"
+    ],
+    [
+     "that the heat wave would last",
+     "T"
+    ],
+    [
+     "until the following Monday.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "warned: past verb"
+    ],
+    [
+     "T",
+     "would last: future in the past"
+    ]
+   ],
+   "check": "When a past speaker predicts something, look for 'would'",
+   "rule": "Future in the past: will → would, is going to → was going to.",
+   "why": "'the following Monday' is future from last July, so 'would last'",
+   "trap": {
+    "bad": "will last",
+    "badNote": "is a prediction, but from a past viewpoint it shifts to 'would'",
+    "good": "would last",
+    "goodNote": "future in the past"
+   },
+   "others": {
+    "0": "warned: simple past",
+    "1": "that: introduces the reported clause",
+    "3": "until: preposition of time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "warned",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "Last July",
+     "phrase",
+     "past time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "warned",
+    "said",
+    "the following monday"
+   ],
+   "ws": [
+    [
+     "Last July, the forecasters warned",
+     "future in the past → would last"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "sentenceParts": [
+   {
+    "text": "The harbor ",
+    "underline": false
+   },
+   {
+    "text": "museum",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "closed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " last October, when a storm damaged its roof.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "museum",
+   "is",
+   "closed",
+   "since"
+  ],
+  "answer": 1,
+  "correction": "is → has been",
+  "explanation": "A state that began at a past point and continues now (\"since last October\") takes the present perfect, so \"is closed\" should be \"has been closed.\"",
+  "full": "The harbor museum has been closed since last October, when a storm damaged its roof.",
+  "ex": {
+   "hint": "since + past event → has been",
+   "parse": [
+    [
+     "The harbor museum",
+     "S"
+    ],
+    [
+     "has been",
+     "T"
+    ],
+    [
+     "closed",
+     "O"
+    ],
+    [
+     "since last October, when a storm damaged its roof.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The harbor museum: subject"
+    ],
+    [
+     "T",
+     "has been: from last October up to now"
+    ]
+   ],
+   "check": "When you see 'since', look for a perfect tense",
+   "rule": "Present perfect with since + a starting point.",
+   "why": "closed from last October until now, so 'has been'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is true now, but 'since' needs the present perfect",
+    "good": "has been",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "0": "museum: noun",
+    "2": "closed: adjective",
+    "3": "since: marks the starting point"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The harbor museum",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since",
+     "preposition",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "ever since",
+    "so far"
+   ],
+   "ws": [
+    [
+     "since last October",
+     "present perfect → has been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "sentenceParts": [
+   {
+    "text": "If the engineers ",
+    "underline": false
+   },
+   {
+    "text": "had raised",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "old",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " pier last year, the ferry ",
+    "underline": false
+   },
+   {
+    "text": "would have been",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " able to dock there now ",
+    "underline": false
+   },
+   {
+    "text": "without",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " delays.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had raised",
+   "old",
+   "would have been",
+   "without"
+  ],
+  "answer": 2,
+  "correction": "would have been → would be",
+  "explanation": "The condition is past (\"had raised ... last year\"), but the result is about the present (\"now\"), so the mixed conditional needs \"would be.\"",
+  "full": "If the engineers had raised the old pier last year, the ferry would be able to dock there now without delays.",
+  "ex": {
+   "hint": "If + had + V3, result now → would + base verb",
+   "parse": [
+    [
+     "If the engineers had raised the old pier last year,",
+     "X"
+    ],
+    [
+     "the ferry",
+     "S"
+    ],
+    [
+     "would be",
+     "T"
+    ],
+    [
+     "able to dock there now without delays.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the ferry: subject of the result"
+    ],
+    [
+     "T",
+     "would be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the result separately from the condition",
+   "rule": "Mixed conditional: If + past perfect, would + base verb + now.",
+   "why": "'now' shows a present result, so 'would be'",
+   "trap": {
+    "bad": "would have been",
+    "badNote": "matches the past condition, but the result is about now",
+    "good": "would be",
+    "goodNote": "unreal present result"
+   },
+   "others": {
+    "0": "had raised: past perfect, unreal past condition",
+    "1": "old: adjective describing the pier",
+    "3": "without: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the ferry",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "now",
+    "today",
+    "if … had"
+   ],
+   "ws": [
+    [
+     "had raised … now",
+     "mixed conditional → would be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "sentenceParts": [
+   {
+    "text": "In",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " 1948, Earl Shaffer ",
+    "underline": false
+   },
+   {
+    "text": "has become",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the first person ",
+    "underline": false
+   },
+   {
+    "text": "to report",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hiking the entire Appalachian Trail ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " a single season.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "In",
+   "has become",
+   "to report",
+   "during"
+  ],
+  "answer": 1,
+  "correction": "has become → became",
+  "explanation": "A finished event at a stated past time (\"In 1948\") takes the simple past, so \"has become\" should be \"became.\"",
+  "full": "In 1948, Earl Shaffer became the first person to report hiking the entire Appalachian Trail during a single season.",
+  "ex": {
+   "hint": "past date → simple past",
+   "parse": [
+    [
+     "In 1948,",
+     "X"
+    ],
+    [
+     "Earl Shaffer",
+     "S"
+    ],
+    [
+     "became",
+     "T"
+    ],
+    [
+     "the first person to report hiking the entire Appalachian Trail during a single season.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Earl Shaffer: subject"
+    ],
+    [
+     "T",
+     "became: simple past"
+    ]
+   ],
+   "check": "Look for a year with the verb",
+   "rule": "Simple past for events at a stated past time.",
+   "why": "'In 1948' is finished, so 'became'",
+   "trap": {
+    "bad": "has become",
+    "badNote": "describes a first achievement, but not with a past date",
+    "good": "became",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "In: before a year",
+    "2": "to report: infinitive after 'the first person'",
+    "3": "during: preposition of time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "In 1948",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "Earl Shaffer",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "in 1948",
+    "ago",
+    "last year",
+    "yesterday"
+   ],
+   "ws": [
+    [
+     "In 1948",
+     "simple past → became"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "sentenceParts": [
+   {
+    "text": "Residents ",
+    "underline": false
+   },
+   {
+    "text": "are waiting",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " for rain ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " more than a month, ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the reservoirs are ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " empty.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are waiting",
+   "for",
+   "and",
+   "nearly"
+  ],
+  "answer": 0,
+  "correction": "are waiting → have been waiting",
+  "explanation": "An action that started in the past and is still going on, with \"for more than a month,\" takes the present perfect progressive, so \"have been waiting\" is needed.",
+  "full": "Residents have been waiting for rain for more than a month, and the reservoirs are nearly empty.",
+  "ex": {
+   "hint": "for + length up to now → have been + -ing",
+   "parse": [
+    [
+     "Residents",
+     "S"
+    ],
+    [
+     "have been waiting",
+     "T"
+    ],
+    [
+     "for rain for more than a month,",
+     "X"
+    ],
+    [
+     "and the reservoirs are nearly empty.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Residents: plural subject"
+    ],
+    [
+     "T",
+     "have been waiting: from a month ago up to now"
+    ]
+   ],
+   "check": "With 'for' + a length up to now, check for have been + -ing",
+   "rule": "Present perfect progressive: have/has been + V-ing.",
+   "why": "a month of waiting up to now, so 'have been waiting'",
+   "trap": {
+    "bad": "are waiting",
+    "badNote": "is happening now, but it does not show the length of time",
+    "good": "have been waiting",
+    "goodNote": "present perfect progressive"
+   },
+   "others": {
+    "1": "for: length of time",
+    "2": "and: joins the clauses",
+    "3": "nearly: means 'almost'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Residents",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "for more than a month",
+     "phrase",
+     "length of time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for",
+    "since",
+    "all week",
+    "so far"
+   ],
+   "ws": [
+    [
+     "for more than a month",
+     "up to now → have been waiting"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "sentenceParts": [
+   {
+    "text": "By the time the rescue helicopter ",
+    "underline": false
+   },
+   {
+    "text": "arrived",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the ",
+    "underline": false
+   },
+   {
+    "text": "injured",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " hiker ",
+    "underline": false
+   },
+   {
+    "text": "has waited",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the ledge for hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "arrived",
+   "injured",
+   "has waited",
+   "on"
+  ],
+  "answer": 2,
+  "correction": "has waited → had waited",
+  "explanation": "The waiting happened before a past event (\"By the time the rescue helicopter arrived\"), so the past perfect \"had waited\" is needed.",
+  "full": "By the time the rescue helicopter arrived, the injured hiker had waited on the ledge for hours.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the rescue helicopter arrived,",
+     "X"
+    ],
+    [
+     "the injured hiker",
+     "S"
+    ],
+    [
+     "had waited",
+     "T"
+    ],
+    [
+     "on the ledge for hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the injured hiker: subject"
+    ],
+    [
+     "T",
+     "had waited: earlier past"
+    ]
+   ],
+   "check": "With 'by the time' + past, check for 'had'",
+   "rule": "Past perfect for the earlier of two past events.",
+   "why": "the waiting came first, so 'had waited'",
+   "trap": {
+    "bad": "has waited",
+    "badNote": "is a perfect form, but the story is past",
+    "good": "had waited",
+    "goodNote": "past perfect"
+   },
+   "others": {
+    "0": "arrived: simple past",
+    "1": "injured: adjective",
+    "3": "on: preposition of place"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "arrived",
+     "verb",
+     "past event",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time the rescue helicopter arrived",
+     "earlier past → had waited"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "sentenceParts": [
+   {
+    "text": "The new marina opened in May, but ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of its berths ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " not ",
+    "underline": false
+   },
+   {
+    "text": "been",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " rented ",
+    "underline": false
+   },
+   {
+    "text": "already",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "most",
+   "have",
+   "been",
+   "already"
+  ],
+  "answer": 3,
+  "correction": "already → yet",
+  "explanation": "In a negative sentence with the present perfect, the time marker is \"yet,\" not \"already,\" so \"not been rented already\" should be \"not been rented yet.\"",
+  "full": "The new marina opened in May, but most of its berths have not been rented yet.",
+  "ex": {
+   "hint": "negative + present perfect → yet",
+   "parse": [
+    [
+     "The new marina opened in May, but",
+     "X"
+    ],
+    [
+     "most of its berths",
+     "S"
+    ],
+    [
+     "have not been rented",
+     "V"
+    ],
+    [
+     "yet.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "most of its berths: subject"
+    ],
+    [
+     "V",
+     "have not been rented: negative present perfect"
+    ],
+    [
+     "T",
+     "yet: time marker for negatives"
+    ]
+   ],
+   "check": "In negatives and questions, check 'already' versus 'yet'",
+   "rule": "already = affirmative; yet = negative and question.",
+   "why": "the sentence is negative, so 'yet'",
+   "trap": {
+    "bad": "already",
+    "badNote": "is a perfect-tense marker, but it fits affirmative sentences",
+    "good": "yet",
+    "goodNote": "yet"
+   },
+   "others": {
+    "0": "most: quantity word",
+    "1": "have: present perfect auxiliary",
+    "2": "been: passive participle"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "have",
+     "verb",
+     "auxiliary",
+     "plural"
+    ],
+    [
+     "not",
+     "adverb",
+     "negative",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not … yet",
+    "still",
+    "already",
+    "ago"
+   ],
+   "ws": [
+    [
+     "have not been rented",
+     "negative perfect → yet"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "sentenceParts": [
+   {
+    "text": "The ranger ",
+    "underline": false
+   },
+   {
+    "text": "asked",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "hikers",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "how long",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "had they been",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " on the trail.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "asked",
+   "hikers",
+   "how long",
+   "had they been"
+  ],
+  "answer": 3,
+  "correction": "had they been → they had been",
+  "explanation": "A reported question uses statement order, so \"how long had they been\" should be \"how long they had been.\"",
+  "full": "The ranger asked the hikers how long they had been on the trail.",
+  "ex": {
+   "hint": "reported question → wh-word + subject + verb",
+   "parse": [
+    [
+     "The ranger",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the hikers",
+     "O"
+    ],
+    [
+     "how long they had been",
+     "T"
+    ],
+    [
+     "on the trail.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "they had been: statement order"
+    ]
+   ],
+   "check": "After 'asked', put the subject before the verb",
+   "rule": "How long have you been...? → He asked how long they had been...",
+   "why": "a reported question needs 'they had been'",
+   "trap": {
+    "bad": "had they been",
+    "badNote": "is correct in a direct question, but not in a reported one",
+    "good": "they had been",
+    "goodNote": "statement order"
+   },
+   "others": {
+    "0": "asked: past reporting verb",
+    "1": "hikers: object",
+    "2": "how long: question phrase"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "reporting verb",
+     "–"
+    ],
+    [
+     "how long",
+     "phrase",
+     "question word",
+     "–"
+    ]
+   ],
+   "signals": [
+    "asked",
+    "wanted to know",
+    "how long",
+    "whether"
+   ],
+   "ws": [
+    [
+     "asked the hikers how long",
+     "statement order → they had been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "sentenceParts": [
+   {
+    "text": "Sailors ",
+    "underline": false
+   },
+   {
+    "text": "used to navigating",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " by the stars, ",
+    "underline": false
+   },
+   {
+    "text": "relying",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on careful observation ",
+    "underline": false
+   },
+   {
+    "text": "rather than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " on the instruments that now ",
+    "underline": false
+   },
+   {
+    "text": "guide",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " ships into crowded harbors.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "used to navigating",
+   "relying",
+   "rather than",
+   "guide"
+  ],
+  "answer": 0,
+  "correction": "used to navigating → used to navigate",
+  "explanation": "A past habit that has ended takes \"used to + base verb\"; \"used to + -ing\" is possible only after \"be\" or \"get,\" so \"used to navigating\" should be \"used to navigate.\"",
+  "full": "Sailors used to navigate by the stars, relying on careful observation rather than on the instruments that now guide ships into crowded harbors.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Sailors",
+     "S"
+    ],
+    [
+     "used to navigate",
+     "T"
+    ],
+    [
+     "by the stars, relying on careful observation rather than on the instruments that now guide ships into crowded harbors.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Sailors: subject"
+    ],
+    [
+     "T",
+     "used to navigate: past habit"
+    ]
+   ],
+   "check": "Is there a 'be' before 'used to'? If not, use the base verb",
+   "rule": "used to + base verb = past habit; be used to + -ing = be familiar with.",
+   "why": "there is no 'be', so 'used to navigate'",
+   "trap": {
+    "bad": "used to navigating",
+    "badNote": "looks like 'be used to + -ing', but the 'be' is missing",
+    "good": "used to navigate",
+    "goodNote": "past habit"
+   },
+   "others": {
+    "1": "relying: participle phrase",
+    "2": "rather than: compares the two methods",
+    "3": "guide: simple present for a current fact"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Sailors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "used to",
+     "verb",
+     "past habit",
+     "–"
+    ]
+   ],
+   "signals": [
+    "used to",
+    "in the past",
+    "no longer",
+    "now"
+   ],
+   "ws": [
+    [
+     "Sailors … now",
+     "past habit → used to navigate"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "sentenceParts": [
+   {
+    "text": "Right now, meteorologists ",
+    "underline": false
+   },
+   {
+    "text": "monitor",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a dome of stagnant, unusually hot air ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " is drifting ",
+    "underline": false
+   },
+   {
+    "text": "slowly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " northward ",
+    "underline": false
+   },
+   {
+    "text": "across",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the interior plains.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "monitor",
+   "that",
+   "slowly",
+   "across"
+  ],
+  "answer": 0,
+  "correction": "monitor → are monitoring",
+  "explanation": "An action happening at this moment (\"Right now\") takes the present progressive, so \"monitor\" should be \"are monitoring.\"",
+  "full": "Right now, meteorologists are monitoring a dome of stagnant, unusually hot air that is drifting slowly northward across the interior plains.",
+  "ex": {
+   "hint": "Right now → am/is/are + -ing",
+   "parse": [
+    [
+     "Right now,",
+     "X"
+    ],
+    [
+     "meteorologists",
+     "S"
+    ],
+    [
+     "are monitoring",
+     "T"
+    ],
+    [
+     "a dome of stagnant, unusually hot air that is drifting slowly northward across the interior plains.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "meteorologists: plural subject"
+    ],
+    [
+     "T",
+     "are monitoring: in progress now"
+    ]
+   ],
+   "check": "Look for 'right now', 'at the moment' or 'currently'",
+   "rule": "Present progressive: am/is/are + V-ing for actions in progress.",
+   "why": "it is happening right now, so 'are monitoring'",
+   "trap": {
+    "bad": "monitor",
+    "badNote": "is a present form, but it describes routines, not this moment",
+    "good": "are monitoring",
+    "goodNote": "present progressive"
+   },
+   "others": {
+    "1": "that: relative pronoun for 'air'",
+    "2": "slowly: adverb",
+    "3": "across: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Right now",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "meteorologists",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "right now",
+    "currently",
+    "at the moment",
+    "is drifting"
+   ],
+   "ws": [
+    [
+     "Right now",
+     "present progressive → are monitoring"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense Consistency in Parallel Verbs",
+  "qtype": "K24",
+  "sentenceParts": [
+   {
+    "text": "During the storm, the harbor master ",
+    "underline": false
+   },
+   {
+    "text": "inspected",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the moorings, ",
+    "underline": false
+   },
+   {
+    "text": "warns",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the fishing crews, and ",
+    "underline": false
+   },
+   {
+    "text": "closed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the outer channel ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " all traffic.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "inspected",
+   "warns",
+   "closed",
+   "to"
+  ],
+  "answer": 1,
+  "correction": "warns → warned",
+  "explanation": "The three actions form a series in the simple past (\"inspected,\" \"closed\"), so \"warns\" should be \"warned.\"",
+  "full": "During the storm, the harbor master inspected the moorings, warned the fishing crews, and closed the outer channel to all traffic.",
+  "ex": {
+   "hint": "series of actions → same tense",
+   "parse": [
+    [
+     "During the storm,",
+     "X"
+    ],
+    [
+     "the harbor master",
+     "S"
+    ],
+    [
+     "inspected the moorings, warned",
+     "T"
+    ],
+    [
+     "the fishing crews, and closed the outer channel to all traffic.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the harbor master: subject of all three verbs"
+    ],
+    [
+     "T",
+     "warned: simple past, parallel"
+    ]
+   ],
+   "check": "In a list of verbs, check that every verb shares one tense",
+   "rule": "Tense consistency: verbs in a series share the same tense.",
+   "why": "'inspected' and 'closed' are past, so 'warned'",
+   "trap": {
+    "bad": "warns",
+    "badNote": "agrees with a singular subject, but it breaks the past series",
+    "good": "warned",
+    "goodNote": "parallel simple past"
+   },
+   "others": {
+    "0": "inspected: simple past",
+    "2": "closed: simple past",
+    "3": "to: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "inspected",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "closed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and",
+    "during the storm",
+    "a, b, and c"
+   ],
+   "ws": [
+    [
+     "inspected … closed",
+     "parallel past → warned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "sentenceParts": [
+   {
+    "text": "The hikers who got lost ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the glacier ",
+    "underline": false
+   },
+   {
+    "text": "last",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " week ",
+    "underline": false
+   },
+   {
+    "text": "must follow",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the wrong cairns ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the fog came in.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "on",
+   "last",
+   "must follow",
+   "after"
+  ],
+  "answer": 2,
+  "correction": "must follow → must have followed",
+  "explanation": "A confident guess about a past event (\"last week ... the fog came in\") takes \"must have + past participle,\" so \"must follow\" should be \"must have followed.\" A cairn is a pile of stones that marks a trail.",
+  "full": "The hikers who got lost on the glacier last week must have followed the wrong cairns after the fog came in.",
+  "ex": {
+   "hint": "deduction about the past → must have + V3",
+   "parse": [
+    [
+     "The hikers who got lost on the glacier last week",
+     "S"
+    ],
+    [
+     "must have followed",
+     "T"
+    ],
+    [
+     "the wrong cairns",
+     "O"
+    ],
+    [
+     "after the fog came in.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The hikers: subject"
+    ],
+    [
+     "T",
+     "must have followed: deduction about the past"
+    ]
+   ],
+   "check": "Ask whether the modal refers to now or to a past event",
+   "rule": "must have + V3 = it is almost certain that it happened.",
+   "why": "the event was last week, so 'must have followed'",
+   "trap": {
+    "bad": "must follow",
+    "badNote": "uses the right modal, but it refers to the present",
+    "good": "must have followed",
+    "goodNote": "modal + perfect"
+   },
+   "others": {
+    "0": "on: preposition of place",
+    "1": "last: time word",
+    "3": "after: introduces a time clause"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "last week",
+     "phrase",
+     "past time",
+     "–"
+    ],
+    [
+     "must",
+     "verb",
+     "modal",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "last week",
+    "probably",
+    "after"
+   ],
+   "ws": [
+    [
+     "last week",
+     "past deduction → must have followed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "sentenceParts": [
+   {
+    "text": "According to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the oldest residents, this is the ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " severe drought the ",
+    "underline": false
+   },
+   {
+    "text": "region",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "had endured",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " in living memory, and it shows no sign of ending.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "According to",
+   "most",
+   "region",
+   "had endured"
+  ],
+  "answer": 3,
+  "correction": "had endured → has endured",
+  "explanation": "The pattern \"this is the + superlative\" is followed by the present perfect, so \"had endured\" should be \"has endured.\"",
+  "full": "According to the oldest residents, this is the most severe drought the region has endured in living memory, and it shows no sign of ending.",
+  "ex": {
+   "hint": "This is the + superlative → present perfect",
+   "parse": [
+    [
+     "According to the oldest residents,",
+     "X"
+    ],
+    [
+     "this",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the most severe drought",
+     "O"
+    ],
+    [
+     "the region has endured",
+     "T"
+    ],
+    [
+     "in living memory, and it shows no sign of ending.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: present frame"
+    ],
+    [
+     "T",
+     "has endured: present perfect after the superlative"
+    ]
+   ],
+   "check": "Match the perfect tense to 'is' or 'was' in the frame",
+   "rule": "This is the + superlative + present perfect; That was the + superlative + past perfect.",
+   "why": "the frame is 'this is', so 'has endured'",
+   "trap": {
+    "bad": "had endured",
+    "badNote": "is a perfect form, but it fits only a past frame",
+    "good": "has endured",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "0": "According to: shows the source",
+    "1": "most: forms the superlative",
+    "2": "region: noun, subject of the relative clause"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "this is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "most severe",
+     "adjective",
+     "superlative",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this is the first",
+    "this is the + -est",
+    "ever"
+   ],
+   "ws": [
+    [
+     "this is the most severe",
+     "present perfect → has endured"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "sentenceParts": [
+   {
+    "text": "Many residents ",
+    "underline": false
+   },
+   {
+    "text": "feel",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that it is high time the council ",
+    "underline": false
+   },
+   {
+    "text": "takes",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "serious",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " measures ",
+    "underline": false
+   },
+   {
+    "text": "against",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " urban heat.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "feel",
+   "takes",
+   "serious",
+   "against"
+  ],
+  "answer": 1,
+  "correction": "takes → took",
+  "explanation": "After \"it is high time,\" the verb takes a past form even though the meaning is present, so \"takes\" should be \"took.\"",
+  "full": "Many residents feel that it is high time the council took serious measures against urban heat.",
+  "ex": {
+   "hint": "it is high time + past form",
+   "parse": [
+    [
+     "Many residents",
+     "S"
+    ],
+    [
+     "feel",
+     "V"
+    ],
+    [
+     "that it is high time",
+     "X"
+    ],
+    [
+     "the council took",
+     "T"
+    ],
+    [
+     "serious measures against urban heat.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "feel: present"
+    ],
+    [
+     "T",
+     "took: unreal past after 'it is high time'"
+    ]
+   ],
+   "check": "After 'it is time' or 'it is high time', expect a past form",
+   "rule": "Unreal past: it is (high) time + subject + past verb.",
+   "why": "'it is high time' needs 'took'",
+   "trap": {
+    "bad": "takes",
+    "badNote": "matches the present meaning, but the pattern needs a past form",
+    "good": "took",
+    "goodNote": "unreal past"
+   },
+   "others": {
+    "0": "feel: simple present",
+    "2": "serious: adjective",
+    "3": "against: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "it is high time",
+     "phrase",
+     "unreal past",
+     "–"
+    ],
+    [
+     "the council",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "it is high time",
+    "it is time",
+    "wish",
+    "as if"
+   ],
+   "ws": [
+    [
+     "it is high time",
+     "unreal past → took"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "sentenceParts": [
+   {
+    "text": "Although",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the old harbor ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " once ",
+    "underline": false
+   },
+   {
+    "text": "the busiest",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " on the coast, most of its warehouses ",
+    "underline": false
+   },
+   {
+    "text": "have demolished",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " since the 1970s.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Although",
+   "was",
+   "the busiest",
+   "have demolished"
+  ],
+  "answer": 3,
+  "correction": "have demolished → have been demolished",
+  "explanation": "The warehouses receive the action, and \"since the 1970s\" needs the present perfect, so the passive \"have been demolished\" is required.",
+  "full": "Although the old harbor was once the busiest on the coast, most of its warehouses have been demolished since the 1970s.",
+  "ex": {
+   "hint": "since + receives the action → have been + V3",
+   "parse": [
+    [
+     "Although the old harbor was once the busiest on the coast,",
+     "X"
+    ],
+    [
+     "most of its warehouses",
+     "S"
+    ],
+    [
+     "have been demolished",
+     "T"
+    ],
+    [
+     "since the 1970s.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "most of its warehouses: receive the action"
+    ],
+    [
+     "T",
+     "have been demolished: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Present perfect passive: have/has been + V3.",
+   "why": "someone demolished the warehouses, so 'have been demolished'",
+   "trap": {
+    "bad": "have demolished",
+    "badNote": "has the right tense, but warehouses cannot demolish anything",
+    "good": "have been demolished",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "Although: shows contrast",
+    "1": "was: simple past",
+    "2": "the busiest: superlative"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "most of its warehouses",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "since the 1970s",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "by",
+    "have been",
+    "were"
+   ],
+   "ws": [
+    [
+     "warehouses … since the 1970s",
+     "perfect passive → have been demolished"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T24-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "sentenceParts": [
+   {
+    "text": "By the time the restoration ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " complete next year, volunteers ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the trail crew ",
+    "underline": false
+   },
+   {
+    "text": "will rebuild",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "more than",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " forty kilometers of eroded path.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "on",
+   "will rebuild",
+   "more than"
+  ],
+  "answer": 2,
+  "correction": "will rebuild → will have rebuilt",
+  "explanation": "The rebuilding will be finished before a future moment (\"By the time the restoration is complete next year\"), so the future perfect \"will have rebuilt\" is needed.",
+  "full": "By the time the restoration is complete next year, volunteers on the trail crew will have rebuilt more than forty kilometers of eroded path.",
+  "ex": {
+   "hint": "By the time + future → will have + V3",
+   "parse": [
+    [
+     "By the time the restoration is complete next year,",
+     "X"
+    ],
+    [
+     "volunteers on the trail crew",
+     "S"
+    ],
+    [
+     "will have rebuilt",
+     "T"
+    ],
+    [
+     "more than forty kilometers of eroded path.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "volunteers: plural subject"
+    ],
+    [
+     "T",
+     "will have rebuilt: finished before a future point"
+    ]
+   ],
+   "check": "If 'by the time' points to the future, check for the future perfect",
+   "rule": "Future perfect: will have + V3; the time clause stays in the present.",
+   "why": "the work will be finished by then, so 'will have rebuilt'",
+   "trap": {
+    "bad": "will rebuild",
+    "badNote": "is a future form, but it does not show completion",
+    "good": "will have rebuilt",
+    "goodNote": "future perfect"
+   },
+   "others": {
+    "0": "is: present in a future time clause",
+    "1": "on: preposition",
+    "3": "more than: comparison of quantity"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "next year",
+     "phrase",
+     "future time",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "by next year",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By the time … next year",
+     "future perfect → will have rebuilt"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S01",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "question": "By the time the hurricane reached the coast, every window of the school _______ with plywood.",
+  "options": [
+   "has been covered",
+   "had been covered",
+   "had covered",
+   "was covering"
+  ],
+  "answer": 1,
+  "explanation": "Workers covered the windows before a past event (\"By the time the hurricane reached the coast\"), so the past perfect passive \"had been covered\" is correct.",
+  "full": "By the time the hurricane reached the coast, every window of the school had been covered with plywood.",
+  "ex": {
+   "hint": "By the time + past, receives the action → had been + V3",
+   "parse": [
+    [
+     "By the time the hurricane reached the coast,",
+     "X"
+    ],
+    [
+     "every window of the school",
+     "S"
+    ],
+    [
+     "had been covered",
+     "T"
+    ],
+    [
+     "with plywood.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "every window of the school: receives the action"
+    ],
+    [
+     "T",
+     "had been covered: past perfect passive"
+    ]
+   ],
+   "check": "Find the past deadline, then ask who did the action",
+   "rule": "Past perfect passive: had been + V3.",
+   "why": "people covered the windows before the storm arrived, so 'had been covered'",
+   "trap": {
+    "bad": "had covered",
+    "badNote": "has the right tense, but a window cannot cover anything",
+    "good": "had been covered",
+    "goodNote": "= past perfect passive"
+   },
+   "others": {
+    "0": "has been covered = present perfect; the story is past",
+    "2": "had covered = active; the windows did not cover anything",
+    "3": "was covering = active progressive; the windows received the action"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "every window",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "had been + V3"
+   ],
+   "ws": [
+    [
+     "By the time the hurricane reached",
+     "past perfect passive → had been covered"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S02",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "question": "On her first day at the school, the new student asked the teacher where _______.",
+  "options": [
+   "the chemistry lab was",
+   "was the chemistry lab",
+   "the chemistry lab has been",
+   "the chemistry lab is being"
+  ],
+  "answer": 0,
+  "explanation": "After the past verb \"asked,\" the simple present \"is\" in the question shifts back to the simple past, and a reported question uses statement order, so \"the chemistry lab was\" is correct.",
+  "full": "On her first day at the school, the new student asked the teacher where the chemistry lab was.",
+  "ex": {
+   "hint": "asked + reported question → subject + backshifted verb",
+   "parse": [
+    [
+     "On her first day at the school,",
+     "X"
+    ],
+    [
+     "the new student",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "the teacher",
+     "O"
+    ],
+    [
+     "where the chemistry lab was.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "where the chemistry lab was: backshifted 'is', statement order"
+    ]
+   ],
+   "check": "After a past reporting verb, shift the tense back and use statement order",
+   "rule": "Where is the lab? → She asked where the lab was (is → was).",
+   "why": "'asked' is past, so 'is' shifts back to 'was' in statement order",
+   "trap": {
+    "bad": "was the chemistry lab",
+    "badNote": "has the right past tense, but it keeps question order",
+    "good": "the chemistry lab was",
+    "goodNote": "= backshifted simple past in statement order"
+   },
+   "others": {
+    "1": "was the chemistry lab = question order; a reported question uses statement order",
+    "2": "the chemistry lab has been = present perfect; after the past verb 'asked' the simple present shifts back to the simple past",
+    "3": "the chemistry lab is being = 'be' for a location is not progressive, and it does not shift back"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "where",
+     "adverb",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "asked where",
+    "asked if",
+    "wanted to know",
+    "told"
+   ],
+   "ws": [
+    [
+     "asked the teacher where",
+     "backshift, statement order → the lab was"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S03",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "question": "Ms. Okafor _______ chemistry at this high school since 2014.",
+  "options": [
+   "has teach",
+   "taught",
+   "has taught",
+   "teaches"
+  ],
+  "answer": 2,
+  "explanation": "With \"since 2014,\" the time reaches from a starting point up to now, so the present perfect \"has taught\" is correct.",
+  "full": "Ms. Okafor has taught chemistry at this high school since 2014.",
+  "ex": {
+   "hint": "since + starting point → has + V3",
+   "parse": [
+    [
+     "Ms. Okafor",
+     "S"
+    ],
+    [
+     "has taught",
+     "T"
+    ],
+    [
+     "chemistry",
+     "O"
+    ],
+    [
+     "at this high school since 2014.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Ms. Okafor: subject"
+    ],
+    [
+     "T",
+     "has taught: from 2014 up to now"
+    ]
+   ],
+   "check": "When you see 'since', look for a perfect tense",
+   "rule": "Present perfect with since + a starting point. teach-taught-taught.",
+   "why": "'since 2014' reaches up to now, so 'has taught'",
+   "trap": {
+    "bad": "teaches",
+    "badNote": "is true now, but 'since' needs the present perfect",
+    "good": "has taught",
+    "goodNote": "= present perfect with 'since'"
+   },
+   "others": {
+    "0": "has teach = after 'has' use the past participle 'taught'",
+    "1": "taught = simple past does not reach up to now",
+    "3": "teaches = simple present cannot be used with 'since'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Ms. Okafor",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since 2014",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "so far",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "since 2014",
+     "present perfect → has taught"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S04",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Tense in Future Time Clauses",
+  "qtype": "K14",
+  "question": "Students must stay inside the gym until the thunderstorm _______.",
+  "options": [
+   "passing",
+   "would pass",
+   "passes",
+   "will pass"
+  ],
+  "answer": 2,
+  "explanation": "In a time clause after \"until,\" the simple present is used for the future, so \"passes\" is correct.",
+  "full": "Students must stay inside the gym until the thunderstorm passes.",
+  "ex": {
+   "hint": "until + future meaning → simple present",
+   "parse": [
+    [
+     "Students",
+     "S"
+    ],
+    [
+     "must stay",
+     "V"
+    ],
+    [
+     "inside the gym",
+     "X"
+    ],
+    [
+     "until the thunderstorm passes.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "must stay: main clause about the future"
+    ],
+    [
+     "T",
+     "passes: present in the time clause"
+    ]
+   ],
+   "check": "Check the verb after until, when, before or as soon as",
+   "rule": "Future time clauses use the present tense (I will wait until it stops).",
+   "why": "'until' starts a time clause, so 'passes'",
+   "trap": {
+    "bad": "will pass",
+    "badNote": "shows the future, but 'will' does not go in a time clause",
+    "good": "passes",
+    "goodNote": "= present tense with future meaning"
+   },
+   "others": {
+    "0": "passing = an -ing form gives the clause no verb",
+    "1": "would pass = conditional; this is a real future event",
+    "3": "will pass = 'will' is not used in a time clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "until",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the thunderstorm",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "until",
+    "when",
+    "before",
+    "as soon as"
+   ],
+   "ws": [
+    [
+     "until the thunderstorm",
+     "present for future → passes"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S05",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "question": "Don't call me at noon tomorrow; I _______ a lecture on tornadoes then.",
+  "options": [
+   "will be giving",
+   "was giving",
+   "will be give",
+   "would be giving"
+  ],
+  "answer": 0,
+  "explanation": "An action in progress at a set future moment (\"at noon tomorrow\") takes the future progressive, so \"will be giving\" is correct.",
+  "full": "Don't call me at noon tomorrow; I will be giving a lecture on tornadoes then.",
+  "ex": {
+   "hint": "future moment + in progress → will be + -ing",
+   "parse": [
+    [
+     "Don't call me at noon tomorrow;",
+     "X"
+    ],
+    [
+     "I",
+     "S"
+    ],
+    [
+     "will be giving",
+     "T"
+    ],
+    [
+     "a lecture on tornadoes",
+     "O"
+    ],
+    [
+     "then.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "I: subject"
+    ],
+    [
+     "T",
+     "will be giving: in progress at noon tomorrow"
+    ]
+   ],
+   "check": "Look for a future clock time and an action in progress",
+   "rule": "Future progressive: will be + -ing.",
+   "why": "the lecture will be in progress at noon, so 'will be giving'",
+   "trap": {
+    "bad": "will be give",
+    "badNote": "has the right helpers, but 'be' needs -ing after it",
+    "good": "will be giving",
+    "goodNote": "= future progressive"
+   },
+   "others": {
+    "1": "was giving = past; the time is tomorrow",
+    "2": "will be give = after 'will be' use the -ing form",
+    "3": "would be giving = conditional; this is a real plan"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "at noon tomorrow",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "at noon tomorrow",
+    "then",
+    "at this time tomorrow"
+   ],
+   "ws": [
+    [
+     "at noon tomorrow … then",
+     "future progressive → will be giving"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S06",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "question": "The meteorologists _______ the tropical storm for six days before it finally made landfall.",
+  "options": [
+   "have been tracking",
+   "are tracking",
+   "were tracked",
+   "had been tracking"
+  ],
+  "answer": 3,
+  "explanation": "The tracking went on for six days up to a past event (\"before it finally made landfall\"), so the past perfect progressive \"had been tracking\" is correct.",
+  "full": "The meteorologists had been tracking the tropical storm for six days before it finally made landfall.",
+  "ex": {
+   "hint": "for + length up to a past event → had been + -ing",
+   "parse": [
+    [
+     "The meteorologists",
+     "S"
+    ],
+    [
+     "had been tracking",
+     "T"
+    ],
+    [
+     "the tropical storm",
+     "O"
+    ],
+    [
+     "for six days before it finally made landfall.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The meteorologists: subject"
+    ],
+    [
+     "T",
+     "had been tracking: ongoing up to a past event"
+    ]
+   ],
+   "check": "Look for 'for' + time and a later past event",
+   "rule": "Past perfect progressive for an action continuing up to a past moment.",
+   "why": "six days of tracking until landfall, so 'had been tracking'",
+   "trap": {
+    "bad": "have been tracking",
+    "badNote": "shows a long action, but it reaches up to now",
+    "good": "had been tracking",
+    "goodNote": "= ongoing up to a past event"
+   },
+   "others": {
+    "0": "have been tracking = reaches up to now, not to a past event",
+    "1": "are tracking = present; the story is past",
+    "2": "were tracked = passive; the meteorologists did the tracking"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The meteorologists",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "for six days",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for six days before",
+    "before",
+    "had been + -ing"
+   ],
+   "ws": [
+    [
+     "for six days before it finally made",
+     "past perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S07",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Stative Verbs (no progressive)",
+  "qtype": "K20",
+  "question": "This old microscope _______ to the biology department, not to the physics lab.",
+  "options": [
+   "belongs",
+   "was belonging",
+   "is belonged",
+   "is belonging"
+  ],
+  "answer": 0,
+  "explanation": "\"Belong\" is a state verb, so it takes the simple present, and the singular subject needs \"belongs.\"",
+  "full": "This old microscope belongs to the biology department, not to the physics lab.",
+  "ex": {
+   "hint": "state verb → simple present",
+   "parse": [
+    [
+     "This old microscope",
+     "S"
+    ],
+    [
+     "belongs",
+     "T"
+    ],
+    [
+     "to the biology department,",
+     "O"
+    ],
+    [
+     "not to the physics lab.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "This old microscope: singular subject"
+    ],
+    [
+     "T",
+     "belongs: state verb"
+    ]
+   ],
+   "check": "Ask whether the verb describes a state or an action",
+   "rule": "State verbs (belong, own, know, contain) take simple tenses, not the progressive.",
+   "why": "ownership is a state, so 'belongs'",
+   "trap": {
+    "bad": "is belonging",
+    "badNote": "sounds like now, but 'belong' is never progressive",
+    "good": "belongs",
+    "goodNote": "= simple present of a state verb"
+   },
+   "others": {
+    "1": "was belonging = past progressive; a state verb is not progressive, and the fact is true now",
+    "2": "is belonged = passive; 'belong' has no object, so it cannot be passive",
+    "3": "is belonging = 'belong' is a state verb and is not used in the progressive"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "This old microscope",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "belongs",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "belong",
+    "own",
+    "contain",
+    "know"
+   ],
+   "ws": [
+    [
+     "belongs to",
+     "state verb, simple present → belongs"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S08",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "question": "By the time the final bell rings at four, the students _______ in the physics lab for five hours.",
+  "options": [
+   "will be working",
+   "have been working",
+   "had been working",
+   "will have been working"
+  ],
+  "answer": 3,
+  "explanation": "The work will have lasted five hours up to a future moment (\"By the time the final bell rings\"), so \"will have been working\" is correct.",
+  "full": "By the time the final bell rings at four, the students will have been working in the physics lab for five hours.",
+  "ex": {
+   "hint": "By the time + future + for + length → will have been + -ing",
+   "parse": [
+    [
+     "By the time the final bell rings at four,",
+     "X"
+    ],
+    [
+     "the students",
+     "S"
+    ],
+    [
+     "will have been working",
+     "T"
+    ],
+    [
+     "in the physics lab for five hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the students: subject"
+    ],
+    [
+     "T",
+     "will have been working: duration up to four o'clock"
+    ]
+   ],
+   "check": "Look for 'by' + a future time and 'for' + a length of time",
+   "rule": "Future perfect progressive: will have been + -ing.",
+   "why": "five hours up to the bell, so 'will have been working'",
+   "trap": {
+    "bad": "will be working",
+    "badNote": "is a future form, but it does not show the length of time",
+    "good": "will have been working",
+    "goodNote": "= duration up to a future point"
+   },
+   "others": {
+    "0": "will be working = does not show the length of time up to four o'clock",
+    "1": "have been working = reaches only up to now",
+    "2": "had been working = reaches a past point; the time is future"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the students",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "for five hours",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "for five hours",
+    "will have been + -ing"
+   ],
+   "ws": [
+    [
+     "By the time the final bell rings … for five hours",
+     "future perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S09",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "question": "By the end of this semester, the school _______ a new weather station on the roof of its library.",
+  "options": [
+   "has installed",
+   "installs",
+   "will have installed",
+   "will have been installed"
+  ],
+  "answer": 2,
+  "explanation": "The installation will be finished before a future deadline (\"By the end of this semester\"), so the future perfect \"will have installed\" is correct.",
+  "full": "By the end of this semester, the school will have installed a new weather station on the roof of its library.",
+  "ex": {
+   "hint": "By + future time → will have + V3",
+   "parse": [
+    [
+     "By the end of this semester,",
+     "X"
+    ],
+    [
+     "the school",
+     "S"
+    ],
+    [
+     "will have installed",
+     "T"
+    ],
+    [
+     "a new weather station",
+     "O"
+    ],
+    [
+     "on the roof of its library.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the school: does the action"
+    ],
+    [
+     "T",
+     "will have installed: finished before the deadline"
+    ]
+   ],
+   "check": "If 'by' points to a future time, check for the future perfect",
+   "rule": "Future perfect: will have + V3.",
+   "why": "the job will be done by the end of the semester, so 'will have installed'",
+   "trap": {
+    "bad": "will have been installed",
+    "badNote": "has the right tense, but the passive leaves no room for the object",
+    "good": "will have installed",
+    "goodNote": "= future perfect active"
+   },
+   "others": {
+    "0": "has installed = present perfect cannot reach a future deadline",
+    "1": "installs = present does not show completion by a future time",
+    "3": "will have been installed = passive; the school does the installing and there is an object"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the school",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "By the end of this semester",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the end of",
+    "by next",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By the end of this semester",
+     "future perfect → will have installed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S10",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Future in the Past (would, was going to)",
+  "qtype": "K22",
+  "question": "On Tuesday evening, the forecasters said that the hurricane _______ the islands the following night.",
+  "options": [
+   "will hit",
+   "hits",
+   "would hit",
+   "has hit"
+  ],
+  "answer": 2,
+  "explanation": "A later event seen from a past moment (\"said ... the following night\") is expressed with \"would,\" so \"would hit\" is correct.",
+  "full": "On Tuesday evening, the forecasters said that the hurricane would hit the islands the following night.",
+  "ex": {
+   "hint": "past viewpoint + later event → would",
+   "parse": [
+    [
+     "On Tuesday evening,",
+     "X"
+    ],
+    [
+     "the forecasters",
+     "S"
+    ],
+    [
+     "said",
+     "V"
+    ],
+    [
+     "that the hurricane would hit",
+     "T"
+    ],
+    [
+     "the islands the following night.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "said: past reporting verb"
+    ],
+    [
+     "T",
+     "would hit: future seen from the past"
+    ]
+   ],
+   "check": "If a past verb looks ahead, check for 'would'",
+   "rule": "Future in the past: past verb + would + base verb; 'the following night' signals it.",
+   "why": "'said' is past and 'the following night' looks ahead, so 'would hit'",
+   "trap": {
+    "bad": "will hit",
+    "badNote": "is a future form, but the viewpoint is past",
+    "good": "would hit",
+    "goodNote": "= future in the past"
+   },
+   "others": {
+    "0": "will hit = after a past reporting verb, 'will' shifts to 'would'",
+    "1": "hits = present; the viewpoint is past",
+    "3": "has hit = shows a finished event, not a later one"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "said",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the following night",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "said that",
+    "the following night",
+    "the next day"
+   ],
+   "ws": [
+    [
+     "said that … the following night",
+     "future in the past → would hit"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S11",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "question": "The chemistry teacher _______ the violent reaction between sodium and water when a sudden power cut plunged the laboratory into darkness.",
+  "options": [
+   "was demonstrate",
+   "was demonstrating",
+   "were demonstrating",
+   "is demonstrating"
+  ],
+  "answer": 1,
+  "explanation": "The demonstration was in progress when the power cut happened, so the past progressive \"was demonstrating\" is correct, with a singular helper.",
+  "full": "The chemistry teacher was demonstrating the violent reaction between sodium and water when a sudden power cut plunged the laboratory into darkness.",
+  "ex": {
+   "hint": "in progress + when + interruption → was/were + -ing",
+   "parse": [
+    [
+     "The chemistry teacher",
+     "S"
+    ],
+    [
+     "was demonstrating",
+     "T"
+    ],
+    [
+     "the violent reaction between sodium and water",
+     "O"
+    ],
+    [
+     "when a sudden power cut plunged the laboratory into darkness.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The chemistry teacher: singular subject"
+    ],
+    [
+     "T",
+     "was demonstrating: in progress at that moment"
+    ]
+   ],
+   "check": "Ask which action was already in progress, then check agreement",
+   "rule": "Past progressive for the action in progress; simple past for the interruption.",
+   "why": "the demonstration was going on when the lights went out, so 'was demonstrating'",
+   "trap": {
+    "bad": "were demonstrating",
+    "badNote": "shows an action in progress, but it is plural",
+    "good": "was demonstrating",
+    "goodNote": "= singular past progressive"
+   },
+   "others": {
+    "0": "was demonstrate = after 'was' use the -ing form",
+    "2": "were demonstrating = plural; 'The chemistry teacher' is singular",
+    "3": "is demonstrating = present; the story is past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The chemistry teacher",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "when",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "when",
+    "while",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "when a sudden power cut plunged",
+     "past progressive → was demonstrating"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S12",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "question": "The strength of a tornado _______ from the damage it leaves behind, because its winds are rarely measured directly.",
+  "options": [
+   "is usually estimating",
+   "is usually estimated",
+   "usually estimates",
+   "has usually estimate"
+  ],
+  "answer": 1,
+  "explanation": "Scientists estimate the strength, so the subject receives the action and the simple present passive \"is usually estimated\" is correct, matching \"are rarely measured.\"",
+  "full": "The strength of a tornado is usually estimated from the damage it leaves behind, because its winds are rarely measured directly.",
+  "ex": {
+   "hint": "receives the action + general fact → is + V3",
+   "parse": [
+    [
+     "The strength of a tornado",
+     "S"
+    ],
+    [
+     "is usually estimated",
+     "T"
+    ],
+    [
+     "from the damage it leaves behind,",
+     "X"
+    ],
+    [
+     "because its winds are rarely measured directly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The strength of a tornado: receives the action"
+    ],
+    [
+     "T",
+     "is usually estimated: simple present passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Simple present passive: am/is/are + V3 for general facts.",
+   "why": "experts estimate the strength, so 'is usually estimated'",
+   "trap": {
+    "bad": "usually estimates",
+    "badNote": "is simple present, but the strength cannot estimate anything",
+    "good": "is usually estimated",
+    "goodNote": "= simple present passive"
+   },
+   "others": {
+    "0": "is usually estimating = active progressive; the strength receives the action",
+    "2": "usually estimates = active; the strength does not estimate anything",
+    "3": "has usually estimate = after 'has' use a past participle, and the passive needs 'been'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The strength",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "from the damage",
+     "phrase",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "usually",
+    "is + V3",
+    "are rarely measured"
+   ],
+   "ws": [
+    [
+     "The strength of a tornado … from the damage",
+     "present passive → is estimated"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S13",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "question": "When I phoned the school last night, the secretary told me that the principal _______ an emergency meeting about the flood and could not come to the phone.",
+  "options": [
+   "was attending",
+   "will attend",
+   "attends",
+   "is attending"
+  ],
+  "answer": 0,
+  "explanation": "After the past verb \"told,\" the words \"She is attending\" shift back to \"was attending,\" which matches \"could not.\"",
+  "full": "When I phoned the school last night, the secretary told me that the principal was attending an emergency meeting about the flood and could not come to the phone.",
+  "ex": {
+   "hint": "told + reported speech → backshift",
+   "parse": [
+    [
+     "When I phoned the school last night,",
+     "X"
+    ],
+    [
+     "the secretary",
+     "S"
+    ],
+    [
+     "told",
+     "V"
+    ],
+    [
+     "me",
+     "O"
+    ],
+    [
+     "that the principal was attending",
+     "T"
+    ],
+    [
+     "an emergency meeting about the flood and could not come to the phone.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "told: past reporting verb"
+    ],
+    [
+     "T",
+     "was attending: backshifted present progressive"
+    ]
+   ],
+   "check": "After a past reporting verb, move the verb one step back",
+   "rule": "Sequence of tenses: is attending → was attending; can → could.",
+   "why": "'told' and 'could not' are past, so 'was attending'",
+   "trap": {
+    "bad": "is attending",
+    "badNote": "matches the secretary's words, but after 'told' it shifts back",
+    "good": "was attending",
+    "goodNote": "= backshifted present progressive"
+   },
+   "others": {
+    "1": "will attend = future; the meeting was going on then",
+    "2": "attends = present habit; it does not shift back",
+    "3": "is attending = after the past verb 'told', the present shifts back"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "told",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the principal",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "told me that",
+    "said that",
+    "could not"
+   ],
+   "ws": [
+    [
+     "told me that",
+     "backshift → was attending"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S14",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "question": "The graduate students in the atmospheric physics lab look exhausted because they _______ radar data from the supercell since early this morning.",
+  "options": [
+   "analyzed",
+   "had been analyzing",
+   "are analyzing",
+   "have been analyzing"
+  ],
+  "answer": 3,
+  "explanation": "The analysis started early this morning and is still going on, with a visible result now (\"look exhausted\"), so the present perfect progressive \"have been analyzing\" is correct.",
+  "full": "The graduate students in the atmospheric physics lab look exhausted because they have been analyzing radar data from the supercell since early this morning.",
+  "ex": {
+   "hint": "since + ongoing up to now → have been + -ing",
+   "parse": [
+    [
+     "The graduate students in the atmospheric physics lab look exhausted because",
+     "X"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "have been analyzing",
+     "T"
+    ],
+    [
+     "radar data from the supercell",
+     "O"
+    ],
+    [
+     "since early this morning.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: the graduate students"
+    ],
+    [
+     "T",
+     "have been analyzing: ongoing up to now"
+    ]
+   ],
+   "check": "Look for 'since' and a present result",
+   "rule": "Present perfect progressive: have/has been + -ing for an action continuing up to now.",
+   "why": "the work began this morning and goes on now, so 'have been analyzing'",
+   "trap": {
+    "bad": "had been analyzing",
+    "badNote": "shows a long action, but it ends at a past point",
+    "good": "have been analyzing",
+    "goodNote": "= ongoing up to now"
+   },
+   "others": {
+    "0": "analyzed = simple past does not reach up to now",
+    "1": "had been analyzing = reaches a past point; 'look' and 'since' reach up to now",
+    "2": "are analyzing = present progressive cannot go with 'since'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "since early this morning",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "look exhausted",
+    "all morning",
+    "for"
+   ],
+   "ws": [
+    [
+     "since early this morning",
+     "present perfect progressive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-S15",
+  "part": "Part A: Structure",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "question": "Hardly _______ the titration experiment when the fire alarm in the science building went off.",
+  "options": [
+   "did the students begun",
+   "the students had begun",
+   "had the students began",
+   "had the students begun"
+  ],
+  "answer": 3,
+  "explanation": "When \"Hardly\" begins the sentence, the past perfect is inverted (had + subject + V3), so \"had the students begun\" is correct.",
+  "full": "Hardly had the students begun the titration experiment when the fire alarm in the science building went off.",
+  "ex": {
+   "hint": "Hardly ... when → had + subject + V3",
+   "parse": [
+    [
+     "Hardly",
+     "X"
+    ],
+    [
+     "had the students begun",
+     "T"
+    ],
+    [
+     "the titration experiment",
+     "O"
+    ],
+    [
+     "when the fire alarm in the science building went off.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had the students begun: inverted past perfect"
+    ],
+    [
+     "S",
+     "the students: subject after 'had'"
+    ]
+   ],
+   "check": "If a sentence starts with Hardly, Scarcely or No sooner, check for inversion",
+   "rule": "Hardly/Scarcely + had + subject + V3 + when + simple past. begin-began-begun.",
+   "why": "'Hardly' at the front needs 'had the students begun'",
+   "trap": {
+    "bad": "had the students began",
+    "badNote": "has the right word order, but 'had' needs the past participle",
+    "good": "had the students begun",
+    "goodNote": "= inverted past perfect"
+   },
+   "others": {
+    "0": "did the students begun = 'did' takes a base verb, and 'Hardly ... when' takes the past perfect",
+    "1": "the students had begun = 'Hardly' at the front needs inversion",
+    "2": "had the students began = after 'had' use the past participle 'begun'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Hardly",
+     "adverb",
+     "negative opener",
+     "–"
+    ],
+    [
+     "when",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "hardly … when",
+    "no sooner … than",
+    "scarcely"
+   ],
+   "ws": [
+    [
+     "Hardly … when",
+     "inversion + past perfect → had the students begun"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Progressive (when, while)",
+  "qtype": "K07",
+  "sentenceParts": [
+   {
+    "text": "A loud clap of thunder ",
+    "underline": false
+   },
+   {
+    "text": "shook",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the windows ",
+    "underline": false
+   },
+   {
+    "text": "while",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the students ",
+    "underline": false
+   },
+   {
+    "text": "in Room 4",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "are taking",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " their history exam.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "shook",
+   "while",
+   "in Room 4",
+   "are taking"
+  ],
+  "answer": 3,
+  "correction": "are taking → were taking",
+  "explanation": "The exam was in progress in the past when the thunder shook the windows, so the helper must be past: \"are taking\" should be the past progressive \"were taking.\"",
+  "full": "A loud clap of thunder shook the windows while the students in Room 4 were taking their history exam.",
+  "ex": {
+   "hint": "past interruption + action in progress → were + -ing",
+   "parse": [
+    [
+     "A loud clap of thunder",
+     "X"
+    ],
+    [
+     "shook the windows",
+     "V"
+    ],
+    [
+     "while the students in Room 4",
+     "S"
+    ],
+    [
+     "were taking",
+     "T"
+    ],
+    [
+     "their history exam.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "shook: the past interruption"
+    ],
+    [
+     "T",
+     "were taking: in progress at that past moment"
+    ]
+   ],
+   "check": "Check that both clauses are in the past",
+   "rule": "Past progressive (was/were + -ing) for the longer past action; simple past for the short one.",
+   "why": "'shook' is past and the exam was going on, so 'were taking'",
+   "trap": {
+    "bad": "are taking",
+    "badNote": "shows an action in progress, but its helper is present",
+    "good": "were taking",
+    "goodNote": "past progressive"
+   },
+   "others": {
+    "0": "shook: simple past of shake",
+    "1": "while: links the two actions",
+    "2": "in Room 4: tells which students"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the students",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "shook",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "while",
+    "when",
+    "at that moment"
+   ],
+   "ws": [
+    [
+     "shook the windows while",
+     "past progressive → were taking"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense in Reported Questions",
+  "qtype": "K27",
+  "sentenceParts": [
+   {
+    "text": "The teacher ",
+    "underline": false
+   },
+   {
+    "text": "asked",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " us what we ",
+    "underline": false
+   },
+   {
+    "text": "have learned",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "about",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "clouds",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " in the previous lesson.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "asked",
+   "have learned",
+   "about",
+   "clouds"
+  ],
+  "answer": 1,
+  "correction": "have learned → had learned",
+  "explanation": "After the past verb \"asked,\" an earlier past action in the reported question shifts back to the past perfect, so \"have learned\" should be \"had learned.\"",
+  "full": "The teacher asked us what we had learned about clouds in the previous lesson.",
+  "ex": {
+   "hint": "asked + earlier past action → had + V3",
+   "parse": [
+    [
+     "The teacher",
+     "S"
+    ],
+    [
+     "asked",
+     "V"
+    ],
+    [
+     "us",
+     "O"
+    ],
+    [
+     "what we",
+     "X"
+    ],
+    [
+     "had learned",
+     "T"
+    ],
+    [
+     "about clouds in the previous lesson.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "asked: past reporting verb"
+    ],
+    [
+     "T",
+     "had learned: backshifted, earlier than the asking"
+    ]
+   ],
+   "check": "After a past reporting verb, check the tense inside the reported question",
+   "rule": "What did you learn? → She asked what we had learned (did learn → had learned).",
+   "why": "'asked' is past and the lesson came before it, so 'had learned'",
+   "trap": {
+    "bad": "have learned",
+    "badNote": "is a perfect form, but it does not shift back after 'asked'",
+    "good": "had learned",
+    "goodNote": "backshifted past perfect"
+   },
+   "others": {
+    "0": "asked: past reporting verb",
+    "2": "about: preposition",
+    "3": "clouds: plural noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "asked",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "we",
+     "pronoun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "asked what",
+    "in the previous lesson",
+    "wanted to know"
+   ],
+   "ws": [
+    [
+     "asked us what we",
+     "backshift → had learned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect and Past Perfect Passive",
+  "qtype": "K28",
+  "sentenceParts": [
+   {
+    "text": "Several ",
+    "underline": false
+   },
+   {
+    "text": "historic",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " classrooms ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " campus ",
+    "underline": false
+   },
+   {
+    "text": "have restored",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " donations from former pupils.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "historic",
+   "on",
+   "have restored",
+   "with"
+  ],
+  "answer": 2,
+  "correction": "have restored → have been restored",
+  "explanation": "Workers restored the classrooms, so they receive the action and the present perfect passive \"have been restored\" is needed.",
+  "full": "Several historic classrooms on campus have been restored with donations from former pupils.",
+  "ex": {
+   "hint": "receives the action → have been + V3",
+   "parse": [
+    [
+     "Several historic classrooms on campus",
+     "S"
+    ],
+    [
+     "have been restored",
+     "T"
+    ],
+    [
+     "with donations from former pupils.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Several historic classrooms: receive the action"
+    ],
+    [
+     "T",
+     "have been restored: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "Present perfect passive: have/has been + V3.",
+   "why": "someone restored the rooms, so 'have been restored'",
+   "trap": {
+    "bad": "have restored",
+    "badNote": "has the right tense, but active voice makes the rooms the workers",
+    "good": "have been restored",
+    "goodNote": "present perfect passive"
+   },
+   "others": {
+    "0": "historic: adjective",
+    "1": "on: in 'on campus'",
+    "3": "with: shows the means"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Several historic classrooms",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "with donations",
+     "phrase",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "have been + V3",
+    "by",
+    "with donations"
+   ],
+   "ws": [
+    [
+     "classrooms … have been restored",
+     "present perfect passive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Progressive (now, currently)",
+  "qtype": "K02",
+  "sentenceParts": [
+   {
+    "text": "Look outside! ",
+    "underline": false
+   },
+   {
+    "text": "The",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " wind ",
+    "underline": false
+   },
+   {
+    "text": "blows",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the leaves ",
+    "underline": false
+   },
+   {
+    "text": "off",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the trees ",
+    "underline": false
+   },
+   {
+    "text": "right now",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "The",
+   "blows",
+   "off",
+   "right now"
+  ],
+  "answer": 1,
+  "correction": "blows → is blowing",
+  "explanation": "An action happening at this moment (\"right now\") takes the present progressive, so \"blows\" should be \"is blowing.\"",
+  "full": "Look outside! The wind is blowing the leaves off the trees right now.",
+  "ex": {
+   "hint": "right now → is + -ing",
+   "parse": [
+    [
+     "Look outside!",
+     "X"
+    ],
+    [
+     "The wind",
+     "S"
+    ],
+    [
+     "is blowing",
+     "T"
+    ],
+    [
+     "the leaves",
+     "O"
+    ],
+    [
+     "off the trees right now.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The wind: subject"
+    ],
+    [
+     "T",
+     "is blowing: happening now"
+    ]
+   ],
+   "check": "Look for now, right now or Look!",
+   "rule": "Present progressive for actions in progress now.",
+   "why": "it is happening now, so 'is blowing'",
+   "trap": {
+    "bad": "blows",
+    "badNote": "is present, but it shows habits, not this moment",
+    "good": "is blowing",
+    "goodNote": "present progressive"
+   },
+   "others": {
+    "0": "The: article",
+    "2": "off: preposition",
+    "3": "right now: time marker"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The wind",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "right now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "right now",
+    "look!",
+    "at the moment",
+    "currently"
+   ],
+   "ws": [
+    [
+     "Look outside! … right now",
+     "present progressive → is blowing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect (by + future time)",
+  "qtype": "K12",
+  "sentenceParts": [
+   {
+    "text": "By next June, Dr. Lee ",
+    "underline": false
+   },
+   {
+    "text": "will work",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "her",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " study of hail formation ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " five years.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will work",
+   "on",
+   "her",
+   "for"
+  ],
+  "answer": 0,
+  "correction": "will work → will have worked",
+  "explanation": "A length of time (\"for five years\") measured up to a future deadline (\"By next June\") takes the future perfect, so \"will work\" should be \"will have worked.\"",
+  "full": "By next June, Dr. Lee will have worked on her study of hail formation for five years.",
+  "ex": {
+   "hint": "By + future time + for + length → will have + V3",
+   "parse": [
+    [
+     "By next June,",
+     "X"
+    ],
+    [
+     "Dr. Lee",
+     "S"
+    ],
+    [
+     "will have worked",
+     "T"
+    ],
+    [
+     "on her study of hail formation",
+     "O"
+    ],
+    [
+     "for five years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Dr. Lee: subject"
+    ],
+    [
+     "T",
+     "will have worked: five years counted up to next June"
+    ]
+   ],
+   "check": "If 'by' points to a future time and 'for' gives a length, check for the future perfect",
+   "rule": "Future perfect: will have + V3.",
+   "why": "five years will be complete by June, so 'will have worked'",
+   "trap": {
+    "bad": "will work",
+    "badNote": "is a future form, but it does not count time up to the deadline",
+    "good": "will have worked",
+    "goodNote": "future perfect"
+   },
+   "others": {
+    "1": "on: in 'work on'",
+    "2": "her: possessive",
+    "3": "for: gives the length of time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Dr. Lee",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "for five years",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by next june",
+    "for five years",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By next June … for five years",
+     "future perfect → will have worked"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect (before, by the time)",
+  "qtype": "K08",
+  "sentenceParts": [
+   {
+    "text": "By the time the firefighters ",
+    "underline": false
+   },
+   {
+    "text": "arrived",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the science teacher ",
+    "underline": false
+   },
+   {
+    "text": "on duty",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "has led",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the students ",
+    "underline": false
+   },
+   {
+    "text": "out of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the smoky lab.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "arrived",
+   "on duty",
+   "has led",
+   "out of"
+  ],
+  "answer": 2,
+  "correction": "has led → had led",
+  "explanation": "The teacher led the students out before a past event (\"By the time the firefighters arrived\"), so the past perfect \"had led\" is needed.",
+  "full": "By the time the firefighters arrived, the science teacher on duty had led the students out of the smoky lab.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the firefighters arrived,",
+     "X"
+    ],
+    [
+     "the science teacher on duty",
+     "S"
+    ],
+    [
+     "had led",
+     "T"
+    ],
+    [
+     "the students",
+     "O"
+    ],
+    [
+     "out of the smoky lab.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the science teacher: subject"
+    ],
+    [
+     "T",
+     "had led: finished before they arrived"
+    ]
+   ],
+   "check": "In a past story, find which event came first",
+   "rule": "Past perfect for the earlier of two past events.",
+   "why": "the students were out first, so 'had led'",
+   "trap": {
+    "bad": "has led",
+    "badNote": "is a perfect form, but the story is past",
+    "good": "had led",
+    "goodNote": "past perfect"
+   },
+   "others": {
+    "0": "arrived: simple past",
+    "1": "on duty: tells which teacher",
+    "3": "out of: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the science teacher",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "By the time",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before",
+    "already"
+   ],
+   "ws": [
+    [
+     "By the time the firefighters arrived",
+     "past perfect → had led"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Present for Facts and Habits",
+  "qtype": "K01",
+  "sentenceParts": [
+   {
+    "text": "The school librarian ",
+    "underline": false
+   },
+   {
+    "text": "is unlocking",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the reading room ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " seven every morning, ",
+    "underline": false
+   },
+   {
+    "text": "long",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " before ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " pupils arrive.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is unlocking",
+   "at",
+   "long",
+   "most"
+  ],
+  "answer": 0,
+  "correction": "is unlocking → unlocks",
+  "explanation": "A regular habit (\"every morning\") takes the simple present, so \"is unlocking\" should be \"unlocks.\"",
+  "full": "The school librarian unlocks the reading room at seven every morning, long before most pupils arrive.",
+  "ex": {
+   "hint": "habit + every morning → simple present",
+   "parse": [
+    [
+     "The school librarian",
+     "S"
+    ],
+    [
+     "unlocks",
+     "T"
+    ],
+    [
+     "the reading room",
+     "O"
+    ],
+    [
+     "at seven every morning, long before most pupils arrive.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The school librarian: singular subject"
+    ],
+    [
+     "T",
+     "unlocks: simple present for a habit"
+    ]
+   ],
+   "check": "Look for every day, every morning, usually or always",
+   "rule": "Simple present for habits and routines.",
+   "why": "it happens every morning, so 'unlocks'",
+   "trap": {
+    "bad": "is unlocking",
+    "badNote": "describes the action, but a routine takes the simple present",
+    "good": "unlocks",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "1": "at: preposition before a clock time",
+    "2": "long: in 'long before'",
+    "3": "most: quantifier"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The school librarian",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "every morning",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "every morning",
+    "always",
+    "usually",
+    "at seven"
+   ],
+   "ws": [
+    [
+     "at seven every morning",
+     "habit, simple present → unlocks"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Future (will, be going to)",
+  "qtype": "K10",
+  "sentenceParts": [
+   {
+    "text": "The radio says it ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " snow tomorrow, so I ",
+    "underline": false
+   },
+   {
+    "text": "am",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " going ",
+    "underline": false
+   },
+   {
+    "text": "take",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " warm coat to school.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "will",
+   "am",
+   "take",
+   "a"
+  ],
+  "answer": 2,
+  "correction": "take → to take",
+  "explanation": "The plan form is \"be going to + base verb,\" so \"going take\" should be \"going to take.\"",
+  "full": "The radio says it will snow tomorrow, so I am going to take a warm coat to school.",
+  "ex": {
+   "hint": "be going to + base verb",
+   "parse": [
+    [
+     "The radio says it will snow tomorrow, so",
+     "X"
+    ],
+    [
+     "I",
+     "S"
+    ],
+    [
+     "am going to take",
+     "T"
+    ],
+    [
+     "a warm coat",
+     "O"
+    ],
+    [
+     "to school.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "I: subject"
+    ],
+    [
+     "T",
+     "am going to take: a plan"
+    ]
+   ],
+   "check": "After 'going', check for 'to' before the verb",
+   "rule": "Future plans: am/is/are going to + base verb; will + base verb for predictions.",
+   "why": "'going' needs 'to take'",
+   "trap": {
+    "bad": "take",
+    "badNote": "has the base verb, but 'going' needs 'to' before it",
+    "good": "to take",
+    "goodNote": "'going to take'"
+   },
+   "others": {
+    "0": "will: future prediction",
+    "1": "am: helper",
+    "3": "a: article"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "I",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "so",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "going to",
+    "tomorrow",
+    "so I",
+    "plan"
+   ],
+   "ws": [
+    [
+     "so I am going to take",
+     "be going to + base verb → take"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Mixed-Time Conditionals",
+  "qtype": "K30",
+  "sentenceParts": [
+   {
+    "text": "If the school ",
+    "underline": false
+   },
+   {
+    "text": "had installed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " storm shutters last year, its classrooms ",
+    "underline": false
+   },
+   {
+    "text": "will not be",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "so",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " badly damaged ",
+    "underline": false
+   },
+   {
+    "text": "now",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had installed",
+   "will not be",
+   "so",
+   "now"
+  ],
+  "answer": 1,
+  "correction": "will not be → would not be",
+  "explanation": "The condition is past (\"had installed ... last year\"), but the result is about now, so the mixed conditional needs \"would not be.\"",
+  "full": "If the school had installed storm shutters last year, its classrooms would not be so badly damaged now.",
+  "ex": {
+   "hint": "If + had + V3, now → would + base verb",
+   "parse": [
+    [
+     "If the school had installed storm shutters last year,",
+     "X"
+    ],
+    [
+     "its classrooms",
+     "S"
+    ],
+    [
+     "would not be",
+     "T"
+    ],
+    [
+     "so badly damaged now.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its classrooms: subject"
+    ],
+    [
+     "T",
+     "would not be: unreal present result"
+    ]
+   ],
+   "check": "Check the time of the condition and the result separately",
+   "rule": "Mixed conditional: If + past perfect, would + base verb + now.",
+   "why": "the result is unreal and about now, so 'would not be'",
+   "trap": {
+    "bad": "will not be",
+    "badNote": "is a result form, but it goes with a real condition",
+    "good": "would not be",
+    "goodNote": "'would not be'"
+   },
+   "others": {
+    "0": "had installed: past perfect in the condition",
+    "2": "so: adverb before 'badly'",
+    "3": "now: present time marker"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had installed",
+     "verb",
+     "verb in if-clause",
+     "–"
+    ],
+    [
+     "now",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if … had",
+    "now",
+    "last year"
+   ],
+   "ws": [
+    [
+     "had installed … last year … now",
+     "mixed conditional → would not be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect Progressive",
+  "qtype": "K05",
+  "sentenceParts": [
+   {
+    "text": "The chemistry students ",
+    "underline": false
+   },
+   {
+    "text": "have been measure",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the acidity ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " rainwater samples ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "start",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of the term.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have been measure",
+   "of",
+   "since",
+   "start"
+  ],
+  "answer": 0,
+  "correction": "have been measure → have been measuring",
+  "explanation": "The present perfect progressive is \"have been + -ing,\" so \"have been measure\" should be \"have been measuring.\"",
+  "full": "The chemistry students have been measuring the acidity of rainwater samples since the start of the term.",
+  "ex": {
+   "hint": "have been + -ing",
+   "parse": [
+    [
+     "The chemistry students",
+     "S"
+    ],
+    [
+     "have been measuring",
+     "T"
+    ],
+    [
+     "the acidity of rainwater samples",
+     "O"
+    ],
+    [
+     "since the start of the term.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The chemistry students: subject"
+    ],
+    [
+     "T",
+     "have been measuring: ongoing up to now"
+    ]
+   ],
+   "check": "After 'been' with an object, check for -ing",
+   "rule": "Present perfect progressive: have/has been + -ing.",
+   "why": "'been' needs 'measuring'",
+   "trap": {
+    "bad": "have been measure",
+    "badNote": "is the base verb, but 'been' needs -ing",
+    "good": "have been measuring",
+    "goodNote": "-ing after 'have been'"
+   },
+   "others": {
+    "1": "of: preposition",
+    "2": "since: before a starting point",
+    "3": "start: noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The chemistry students",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "since the start of the term",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "have been + -ing"
+   ],
+   "ws": [
+    [
+     "have been … since the start",
+     "present perfect progressive → measuring"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Sequence of Tenses (past reporting verb)",
+  "qtype": "K15",
+  "sentenceParts": [
+   {
+    "text": "The geography teacher ",
+    "underline": false
+   },
+   {
+    "text": "told",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " us that a cyclone ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " forming ",
+    "underline": false
+   },
+   {
+    "text": "over",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ocean and that it ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " reach land the following evening.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "told",
+   "was",
+   "over",
+   "will"
+  ],
+  "answer": 3,
+  "correction": "will → would",
+  "explanation": "After the past verb \"told,\" a future seen from that past moment (\"the following evening\") shifts \"will\" back to \"would,\" matching \"was forming.\"",
+  "full": "The geography teacher told us that a cyclone was forming over the ocean and that it would reach land the following evening.",
+  "ex": {
+   "hint": "told + future in reported speech → will becomes would",
+   "parse": [
+    [
+     "The geography teacher",
+     "S"
+    ],
+    [
+     "told",
+     "V"
+    ],
+    [
+     "us",
+     "O"
+    ],
+    [
+     "that a cyclone was forming over the ocean and that it",
+     "X"
+    ],
+    [
+     "would reach",
+     "T"
+    ],
+    [
+     "land the following evening.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "told: past reporting verb"
+    ],
+    [
+     "T",
+     "would reach: backshifted 'will'"
+    ]
+   ],
+   "check": "After a past reporting verb, check every verb and modal in the reported part",
+   "rule": "Sequence of tenses: is → was, may → might, can → could, will → would.",
+   "why": "'told' is past and 'the following evening' is seen from then, so 'would'",
+   "trap": {
+    "bad": "will",
+    "badNote": "shows the future, but it must shift back after 'told'",
+    "good": "would",
+    "goodNote": "backshifted 'would' (future in the past)"
+   },
+   "others": {
+    "0": "told: past reporting verb",
+    "1": "was: backshifted 'is'",
+    "2": "over: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "told",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the following evening",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "told us that",
+    "the following evening",
+    "said that"
+   ],
+   "ws": [
+    [
+     "told us that … the following evening",
+     "future in the past → would reach"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Tense after Inversion (no sooner, hardly)",
+  "qtype": "K21",
+  "sentenceParts": [
+   {
+    "text": "Not until the storm ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " passed ",
+    "underline": false
+   },
+   {
+    "text": "did",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "principal",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "allowed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the students to go home.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had",
+   "did",
+   "principal",
+   "allowed"
+  ],
+  "answer": 3,
+  "correction": "allowed → allow",
+  "explanation": "After the inverted helper \"did,\" the main verb must be the base form, so \"allowed\" should be \"allow.\"",
+  "full": "Not until the storm had passed did the principal allow the students to go home.",
+  "ex": {
+   "hint": "Not until ... did + subject + base verb",
+   "parse": [
+    [
+     "Not until the storm had passed",
+     "X"
+    ],
+    [
+     "did the principal allow",
+     "T"
+    ],
+    [
+     "the students",
+     "O"
+    ],
+    [
+     "to go home.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "did the principal allow: inverted 'did' + base verb"
+    ],
+    [
+     "S",
+     "the principal: subject"
+    ]
+   ],
+   "check": "After an inverted 'did', check for the base verb",
+   "rule": "Not until + clause, then did + subject + base verb (Not until noon did he call).",
+   "why": "'did' needs the base verb 'allow'",
+   "trap": {
+    "bad": "allowed",
+    "badNote": "shows the past, but after 'did' the verb must be the base form",
+    "good": "allow",
+    "goodNote": "base verb after 'did'"
+   },
+   "others": {
+    "0": "had: helper of the past perfect",
+    "1": "did: inverted helper",
+    "2": "principal: noun, the head of the school"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Not until",
+     "adverb",
+     "negative opener",
+     "–"
+    ],
+    [
+     "did",
+     "verb",
+     "helper",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not until",
+    "only after",
+    "did + subject + base verb"
+   ],
+   "ws": [
+    [
+     "Not until … did the principal",
+     "base verb after did → allow"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Passive Voice across Tenses",
+  "qtype": "K16",
+  "sentenceParts": [
+   {
+    "text": "Hundreds of weather balloons ",
+    "underline": false
+   },
+   {
+    "text": "release",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "around",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the world ",
+    "underline": false
+   },
+   {
+    "text": "twice",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a day ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " collect data on the upper atmosphere.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "release",
+   "around",
+   "twice",
+   "to"
+  ],
+  "answer": 0,
+  "correction": "release → are released",
+  "explanation": "Meteorologists release the balloons, so the balloons receive the action and the passive \"are released\" is needed.",
+  "full": "Hundreds of weather balloons are released around the world twice a day to collect data on the upper atmosphere.",
+  "ex": {
+   "hint": "receives the action + routine → are + V3",
+   "parse": [
+    [
+     "Hundreds of weather balloons",
+     "S"
+    ],
+    [
+     "are released",
+     "T"
+    ],
+    [
+     "around the world twice a day",
+     "X"
+    ],
+    [
+     "to collect data on the upper atmosphere.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Hundreds of weather balloons: receive the action"
+    ],
+    [
+     "T",
+     "are released: simple present passive"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "Simple present passive: am/is/are + V3.",
+   "why": "people release the balloons, so 'are released'",
+   "trap": {
+    "bad": "release",
+    "badNote": "is simple present, but active voice makes the balloons the actors",
+    "good": "are released",
+    "goodNote": "simple present passive"
+   },
+   "others": {
+    "1": "around: preposition",
+    "2": "twice: adverb of frequency",
+    "3": "to: shows purpose"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "weather balloons",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "twice a day",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "are + V3",
+    "twice a day",
+    "by"
+   ],
+   "ws": [
+    [
+     "Hundreds of weather balloons … twice a day",
+     "present passive → are released"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Perfect Progressive",
+  "qtype": "K13",
+  "sentenceParts": [
+   {
+    "text": "By next September, ",
+    "underline": false
+   },
+   {
+    "text": "our",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " school ",
+    "underline": false
+   },
+   {
+    "text": "will have been run",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " own weather station ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " ten years.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "our",
+   "will have been run",
+   "its",
+   "for"
+  ],
+  "answer": 1,
+  "correction": "will have been run → will have been running",
+  "explanation": "The future perfect progressive is \"will have been + -ing,\" so \"will have been run\" should be \"will have been running.\"",
+  "full": "By next September, our school will have been running its own weather station for ten years.",
+  "ex": {
+   "hint": "will have been + -ing",
+   "parse": [
+    [
+     "By next September,",
+     "X"
+    ],
+    [
+     "our school",
+     "S"
+    ],
+    [
+     "will have been running",
+     "T"
+    ],
+    [
+     "its own weather station",
+     "O"
+    ],
+    [
+     "for ten years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "our school: subject"
+    ],
+    [
+     "T",
+     "will have been running: duration up to a future point"
+    ]
+   ],
+   "check": "After 'been' with an object, check for -ing",
+   "rule": "Future perfect progressive: will have been + -ing.",
+   "why": "'been' with an object needs 'running'",
+   "trap": {
+    "bad": "will have been run",
+    "badNote": "looks like a passive, but the school is the one running the station",
+    "good": "will have been running",
+    "goodNote": "-ing after 'will have been'"
+   },
+   "others": {
+    "0": "our: possessive",
+    "2": "its: possessive",
+    "3": "for: before a length of time"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "our school",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "for ten years",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by next september",
+    "for ten years",
+    "will have been + -ing"
+   ],
+   "ws": [
+    [
+     "will have been … for ten years",
+     "-ing form → running"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Time Markers (ago, since, for, already, yet)",
+  "qtype": "K25",
+  "sentenceParts": [
+   {
+    "text": "The students ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " not ",
+    "underline": false
+   },
+   {
+    "text": "finished",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " report on last month's hurricane ",
+    "underline": false
+   },
+   {
+    "text": "already",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "finished",
+   "their",
+   "already"
+  ],
+  "answer": 3,
+  "correction": "already → yet",
+  "explanation": "In a negative sentence, the time marker is \"yet,\" not \"already,\" so \"already\" should be \"yet.\"",
+  "full": "The students have not finished their report on last month's hurricane yet.",
+  "ex": {
+   "hint": "negative perfect → yet",
+   "parse": [
+    [
+     "The students",
+     "S"
+    ],
+    [
+     "have not finished",
+     "V"
+    ],
+    [
+     "their report on last month's hurricane",
+     "O"
+    ],
+    [
+     "yet.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have not finished: negative present perfect"
+    ],
+    [
+     "T",
+     "yet: time marker for negatives"
+    ]
+   ],
+   "check": "In a negative or question, check already and yet",
+   "rule": "already in positive sentences; yet in negatives and questions (I haven't finished yet).",
+   "why": "the sentence is negative, so 'yet'",
+   "trap": {
+    "bad": "already",
+    "badNote": "goes with the present perfect, but not in a negative sentence",
+    "good": "yet",
+    "goodNote": "'yet'"
+   },
+   "others": {
+    "0": "have: helper",
+    "1": "finished: past participle",
+    "2": "their: possessive"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "have not finished",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "yet",
+     "adverb",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not … yet",
+    "already",
+    "so far"
+   ],
+   "ws": [
+    [
+     "have not finished",
+     "negative → yet, not already"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Simple Past with a Past Time Marker",
+  "qtype": "K06",
+  "sentenceParts": [
+   {
+    "text": "Dmitri Mendeleev ",
+    "underline": false
+   },
+   {
+    "text": "presented",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "his",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " first periodic table in 1869, and two years later ",
+    "underline": false
+   },
+   {
+    "text": "he",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "has published",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " an improved version.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "presented",
+   "his",
+   "he",
+   "has published"
+  ],
+  "answer": 3,
+  "correction": "has published → published",
+  "explanation": "The phrase \"two years later\" points to a finished past time, so the simple past \"published\" is needed, not the present perfect.",
+  "full": "Dmitri Mendeleev presented his first periodic table in 1869, and two years later he published an improved version.",
+  "ex": {
+   "hint": "finished past time → simple past",
+   "parse": [
+    [
+     "Dmitri Mendeleev presented his first periodic table in 1869, and two years later",
+     "X"
+    ],
+    [
+     "he",
+     "S"
+    ],
+    [
+     "published",
+     "T"
+    ],
+    [
+     "an improved version.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "he: Mendeleev"
+    ],
+    [
+     "T",
+     "published: simple past"
+    ]
+   ],
+   "check": "Look for a year or another finished time",
+   "rule": "Simple past for events at a stated past time; never the present perfect with a past date.",
+   "why": "'two years later' is a past time, so 'published'",
+   "trap": {
+    "bad": "has published",
+    "badNote": "shows a finished action, but not with a past time marker",
+    "good": "published",
+    "goodNote": "simple past"
+   },
+   "others": {
+    "0": "presented: simple past",
+    "1": "his: possessive",
+    "2": "he: subject pronoun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "two years later",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1869",
+    "two years later",
+    "ago",
+    "last year"
+   ],
+   "ws": [
+    [
+     "two years later",
+     "finished past time → published"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Unreal Past (wish, as if, it is time)",
+  "qtype": "K18",
+  "sentenceParts": [
+   {
+    "text": "The exhausted students ",
+    "underline": false
+   },
+   {
+    "text": "wished",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that the exam ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " over, but ",
+    "underline": false
+   },
+   {
+    "text": "they",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " still had ",
+    "underline": false
+   },
+   {
+    "text": "two",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " hours to go.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "wished",
+   "is",
+   "they",
+   "two"
+  ],
+  "answer": 1,
+  "correction": "is → were",
+  "explanation": "After \"wish,\" an unreal present situation takes a past form, so \"is\" should be \"were.\"",
+  "full": "The exhausted students wished that the exam were over, but they still had two hours to go.",
+  "ex": {
+   "hint": "wish + past form",
+   "parse": [
+    [
+     "The exhausted students",
+     "S"
+    ],
+    [
+     "wished",
+     "V"
+    ],
+    [
+     "that the exam were over,",
+     "T"
+    ],
+    [
+     "but they still had two hours to go.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "wished: wish about an unreal situation"
+    ],
+    [
+     "T",
+     "were: unreal past form"
+    ]
+   ],
+   "check": "After wish, check for a past form",
+   "rule": "wish + past simple (or were) for an unreal present (I wish it were over).",
+   "why": "the exam was not over, so 'were'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is present, but after 'wish' the verb moves back",
+    "good": "were",
+    "goodNote": "'were' after 'wish'"
+   },
+   "others": {
+    "0": "wished: simple past",
+    "2": "they: subject pronoun",
+    "3": "two: number"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "wished",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "the exam",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "wish",
+    "as if",
+    "if only"
+   ],
+   "ws": [
+    [
+     "wished that the exam",
+     "unreal past → were over"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Habits (used to, would, be used to)",
+  "qtype": "K19",
+  "sentenceParts": [
+   {
+    "text": "Before the advent of weather satellites, forecasters ",
+    "underline": false
+   },
+   {
+    "text": "use to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " rely ",
+    "underline": false
+   },
+   {
+    "text": "heavily",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on scattered ground observations ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " on reports radioed ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " ships at sea.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "use to",
+   "heavily",
+   "and",
+   "from"
+  ],
+  "answer": 0,
+  "correction": "use to → used to",
+  "explanation": "A past habit that no longer exists takes \"used to + base verb,\" so \"use to rely\" should be \"used to rely.\"",
+  "full": "Before the advent of weather satellites, forecasters used to rely heavily on scattered ground observations and on reports radioed from ships at sea.",
+  "ex": {
+   "hint": "past habit → used to + base verb",
+   "parse": [
+    [
+     "Before the advent of weather satellites,",
+     "X"
+    ],
+    [
+     "forecasters",
+     "S"
+    ],
+    [
+     "used to rely",
+     "T"
+    ],
+    [
+     "heavily on scattered ground observations and on reports radioed from ships at sea.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "forecasters: subject"
+    ],
+    [
+     "T",
+     "used to rely: past habit"
+    ]
+   ],
+   "check": "In a positive sentence about the past, check for 'used', not 'use'",
+   "rule": "used to + base verb = past habit; 'use to' appears only after did/didn't.",
+   "why": "it is a past habit in a positive sentence, so 'used to'",
+   "trap": {
+    "bad": "use to",
+    "badNote": "sounds the same, but only 'did' or 'didn't' takes 'use to'",
+    "good": "used to",
+    "goodNote": "'used to'"
+   },
+   "others": {
+    "1": "heavily: adverb",
+    "2": "and: joins the two sources",
+    "3": "from: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "forecasters",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "Before the advent",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "used to",
+    "before",
+    "in the past",
+    "no longer"
+   ],
+   "ws": [
+    [
+     "Before the advent of weather satellites",
+     "past habit → used to rely"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Modal + Perfect for Past Events",
+  "qtype": "K26",
+  "sentenceParts": [
+   {
+    "text": "Judging by the broken glassware ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the puddles on the floor, the ceiling sprinklers ",
+    "underline": false
+   },
+   {
+    "text": "must",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "have went",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " off ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the night.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "and",
+   "must",
+   "have went",
+   "during"
+  ],
+  "answer": 2,
+  "correction": "have went → have gone",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" so \"have went\" should be \"have gone.\"",
+  "full": "Judging by the broken glassware and the puddles on the floor, the ceiling sprinklers must have gone off during the night.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "Judging by the broken glassware and the puddles on the floor,",
+     "X"
+    ],
+    [
+     "the ceiling sprinklers",
+     "S"
+    ],
+    [
+     "must have gone",
+     "T"
+    ],
+    [
+     "off during the night.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the ceiling sprinklers: subject"
+    ],
+    [
+     "T",
+     "must have gone: logical guess about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "must have + V3 = a confident guess about the past. go-went-gone.",
+   "why": "'have' needs 'gone'",
+   "trap": {
+    "bad": "have went",
+    "badNote": "is a past form, but 'have' needs the past participle",
+    "good": "have gone",
+    "goodNote": "past participle"
+   },
+   "others": {
+    "0": "and: joins the two clues",
+    "1": "must: modal of deduction",
+    "3": "during: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the ceiling sprinklers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must",
+     "verb",
+     "modal",
+     "–"
+    ]
+   ],
+   "signals": [
+    "judging by",
+    "must have",
+    "during the night"
+   ],
+   "ws": [
+    [
+     "must have",
+     "past participle → gone"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect vs. Simple Past",
+  "qtype": "K04",
+  "sentenceParts": [
+   {
+    "text": "Since the school ",
+    "underline": false
+   },
+   {
+    "text": "opened",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " new observatory ",
+    "underline": false
+   },
+   {
+    "text": "last",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " spring, more than a thousand students ",
+    "underline": false
+   },
+   {
+    "text": "looked",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " through its telescope.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "opened",
+   "its",
+   "last",
+   "looked"
+  ],
+  "answer": 3,
+  "correction": "looked → have looked",
+  "explanation": "The main clause covers the time from \"Since ... last spring\" up to now, so the present perfect \"have looked\" is needed.",
+  "full": "Since the school opened its new observatory last spring, more than a thousand students have looked through its telescope.",
+  "ex": {
+   "hint": "Since + past event, main clause → present perfect",
+   "parse": [
+    [
+     "Since the school opened its new observatory last spring,",
+     "X"
+    ],
+    [
+     "more than a thousand students",
+     "S"
+    ],
+    [
+     "have looked",
+     "T"
+    ],
+    [
+     "through its telescope.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "more than a thousand students: subject"
+    ],
+    [
+     "T",
+     "have looked: from last spring up to now"
+    ]
+   ],
+   "check": "With 'since', the since-clause is past but the main clause is perfect",
+   "rule": "Since + simple past, main clause in the present perfect (Since she arrived, she has made friends).",
+   "why": "the time reaches up to now, so 'have looked'",
+   "trap": {
+    "bad": "looked",
+    "badNote": "is past, but the main clause after 'since' reaches up to now",
+    "good": "have looked",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "0": "opened: simple past in the since-clause",
+    "1": "its: possessive",
+    "2": "last: in 'last spring'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "more than a thousand students",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "Since",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "so far",
+    "up to now"
+   ],
+   "ws": [
+    [
+     "Since the school opened",
+     "present perfect → have looked"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Future Progressive",
+  "qtype": "K11",
+  "sentenceParts": [
+   {
+    "text": "When you ",
+    "underline": false
+   },
+   {
+    "text": "reach",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the lab at five tomorrow, ",
+    "underline": false
+   },
+   {
+    "text": "please",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " wait in the hall, because Dr. Ito ",
+    "underline": false
+   },
+   {
+    "text": "will still analyze",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " soil samples ",
+    "underline": false
+   },
+   {
+    "text": "under",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the electron microscope.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "reach",
+   "please",
+   "will still analyze",
+   "under"
+  ],
+  "answer": 2,
+  "correction": "will still analyze → will still be analyzing",
+  "explanation": "The analysis will already be in progress at the future moment you arrive (\"still\"), so the future progressive \"will still be analyzing\" is needed; \"will still analyze\" does not show an action in progress.",
+  "full": "When you reach the lab at five tomorrow, please wait in the hall, because Dr. Ito will still be analyzing soil samples under the electron microscope.",
+  "ex": {
+   "hint": "future moment + still in progress → will (still) be + -ing",
+   "parse": [
+    [
+     "When you reach the lab at five tomorrow, please wait in the hall, because",
+     "X"
+    ],
+    [
+     "Dr. Ito",
+     "S"
+    ],
+    [
+     "will still be analyzing",
+     "T"
+    ],
+    [
+     "soil samples",
+     "O"
+    ],
+    [
+     "under the electron microscope.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Dr. Ito: subject"
+    ],
+    [
+     "T",
+     "will still be analyzing: in progress when you arrive"
+    ]
+   ],
+   "check": "Look for a future moment and 'still' (an action already going on)",
+   "rule": "Future progressive: will be + -ing for an action in progress at a future time.",
+   "why": "the work will be going on when you arrive, so 'will still be analyzing'",
+   "trap": {
+    "bad": "will still analyze",
+    "badNote": "is a future form, but it does not show an action in progress",
+    "good": "will still be analyzing",
+    "goodNote": "future progressive"
+   },
+   "others": {
+    "0": "reach: present tense in a future time clause after 'When'",
+    "1": "please: polite word before the command 'wait'",
+    "3": "under: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Dr. Ito",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "still",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "still",
+    "at five tomorrow",
+    "when you reach"
+   ],
+   "ws": [
+    [
+     "When you reach the lab at five tomorrow … still",
+     "future progressive → will still be analyzing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Conditional Tenses (if-clauses)",
+  "qtype": "K17",
+  "sentenceParts": [
+   {
+    "text": "Unless the lab ",
+    "underline": false
+   },
+   {
+    "text": "temperature",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "will stay",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " below twenty degrees, the bacterial cultures ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " grow ",
+    "underline": false
+   },
+   {
+    "text": "too",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " quickly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "temperature",
+   "will stay",
+   "will",
+   "too"
+  ],
+  "answer": 1,
+  "correction": "will stay → stays",
+  "explanation": "In the condition clause after \"unless,\" the simple present is used for the future, so \"will stay\" should be \"stays.\"",
+  "full": "Unless the lab temperature stays below twenty degrees, the bacterial cultures will grow too quickly.",
+  "ex": {
+   "hint": "unless + present, will + base verb",
+   "parse": [
+    [
+     "Unless the lab temperature stays",
+     "T"
+    ],
+    [
+     "below twenty degrees,",
+     "X"
+    ],
+    [
+     "the bacterial cultures",
+     "S"
+    ],
+    [
+     "will grow",
+     "V"
+    ],
+    [
+     "too quickly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "stays: present in the condition"
+    ],
+    [
+     "S",
+     "the bacterial cultures: subject of the result"
+    ]
+   ],
+   "check": "Check the verb after if or unless",
+   "rule": "Real condition: if/unless + present, will + base verb.",
+   "why": "'unless' starts the condition, so 'stays'",
+   "trap": {
+    "bad": "will stay",
+    "badNote": "shows the future, but 'will' does not go after 'unless'",
+    "good": "stays",
+    "goodNote": "simple present"
+   },
+   "others": {
+    "0": "temperature: noun",
+    "2": "will: future in the result",
+    "3": "too: adverb"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Unless",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the lab temperature",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "unless",
+    "if",
+    "as long as"
+   ],
+   "ws": [
+    [
+     "Unless the lab temperature",
+     "present in condition → stays"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Past Perfect Progressive",
+  "qtype": "K09",
+  "sentenceParts": [
+   {
+    "text": "Ms. Varga ",
+    "underline": false
+   },
+   {
+    "text": "had been grade",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " lab reports for nearly three hours ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the gale outside ",
+    "underline": false
+   },
+   {
+    "text": "abruptly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " knocked down the power lines ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " supplied the campus.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had been grade",
+   "when",
+   "abruptly",
+   "that"
+  ],
+  "answer": 0,
+  "correction": "had been grade → had been grading",
+  "explanation": "The past perfect progressive is \"had been + -ing,\" so \"had been grade\" should be \"had been grading.\"",
+  "full": "Ms. Varga had been grading lab reports for nearly three hours when the gale outside abruptly knocked down the power lines that supplied the campus.",
+  "ex": {
+   "hint": "had been + -ing",
+   "parse": [
+    [
+     "Ms. Varga",
+     "S"
+    ],
+    [
+     "had been grading",
+     "T"
+    ],
+    [
+     "lab reports",
+     "O"
+    ],
+    [
+     "for nearly three hours when the gale outside abruptly knocked down the power lines that supplied the campus.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Ms. Varga: subject"
+    ],
+    [
+     "T",
+     "had been grading: ongoing up to a past event"
+    ]
+   ],
+   "check": "After 'been' with an object, check for -ing",
+   "rule": "Past perfect progressive: had been + -ing for an action continuing up to a past moment.",
+   "why": "'been' needs 'grading'",
+   "trap": {
+    "bad": "had been grade",
+    "badNote": "is the base verb, but 'been' needs -ing",
+    "good": "had been grading",
+    "goodNote": "-ing after 'had been'"
+   },
+   "others": {
+    "1": "when: links the two events",
+    "2": "abruptly: adverb meaning 'suddenly'",
+    "3": "that: relative pronoun for 'power lines'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Ms. Varga",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "for nearly three hours",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "for … when",
+    "had been + -ing",
+    "before"
+   ],
+   "ws": [
+    [
+     "had been … for nearly three hours when",
+     "-ing form → grading"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: It is the first time / This is the + superlative + perfect",
+  "qtype": "K29",
+  "sentenceParts": [
+   {
+    "text": "This is ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " most powerful microscope ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " our biology department ",
+    "underline": false
+   },
+   {
+    "text": "ever buys",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the students are eager to use it.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "that",
+   "ever buys",
+   "and"
+  ],
+  "answer": 2,
+  "correction": "ever buys → has ever bought",
+  "explanation": "After \"This is the + superlative,\" the relative clause takes the present perfect, so \"ever buys\" should be \"has ever bought.\"",
+  "full": "This is the most powerful microscope that our biology department has ever bought, and the students are eager to use it.",
+  "ex": {
+   "hint": "This is the + superlative + present perfect",
+   "parse": [
+    [
+     "This is the most powerful microscope that",
+     "X"
+    ],
+    [
+     "our biology department",
+     "S"
+    ],
+    [
+     "has ever bought,",
+     "T"
+    ],
+    [
+     "and the students are eager to use it.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "our biology department: subject"
+    ],
+    [
+     "T",
+     "has ever bought: present perfect after a superlative"
+    ]
+   ],
+   "check": "After 'the most ... that', look for has/have ever + V3",
+   "rule": "This/It is the + superlative + that + present perfect (the best film I have ever seen).",
+   "why": "the superlative pattern needs 'has ever bought'",
+   "trap": {
+    "bad": "ever buys",
+    "badNote": "is present, but this pattern needs the present perfect",
+    "good": "has ever bought",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "0": "the: article in 'the most'",
+    "1": "that: relative pronoun",
+    "3": "and: conjunction"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the most powerful microscope",
+     "noun",
+     "complement",
+     "singular"
+    ],
+    [
+     "ever",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "this is the most",
+    "ever",
+    "the first time"
+   ],
+   "ws": [
+    [
+     "This is the most powerful … ever",
+     "present perfect → has ever bought"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "T25-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Tenses: Present Perfect with Since or For",
+  "qtype": "K03",
+  "sentenceParts": [
+   {
+    "text": "The federal weather service of the United States ",
+    "underline": false
+   },
+   {
+    "text": "underwent",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " several reorganizations ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " changes of name ",
+    "underline": false
+   },
+   {
+    "text": "since",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " establishment in 1870.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "underwent",
+   "and",
+   "since",
+   "its"
+  ],
+  "answer": 0,
+  "correction": "underwent → has undergone",
+  "explanation": "\"Since + starting point\" measures time from 1870 up to now, so the simple past \"underwent\" should be the present perfect \"has undergone.\"",
+  "full": "The federal weather service of the United States has undergone several reorganizations and changes of name since its establishment in 1870.",
+  "ex": {
+   "hint": "since + starting point → has + V3",
+   "parse": [
+    [
+     "The federal weather service of the United States",
+     "S"
+    ],
+    [
+     "has undergone",
+     "T"
+    ],
+    [
+     "several reorganizations and changes of name",
+     "O"
+    ],
+    [
+     "since its establishment in 1870.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The federal weather service: singular subject"
+    ],
+    [
+     "T",
+     "has undergone: from 1870 up to now"
+    ]
+   ],
+   "check": "When 'since' comes late in the sentence, go back and check the main verb",
+   "rule": "Present perfect with since + a starting point. undergo-underwent-undergone.",
+   "why": "'since its establishment' reaches up to now, so 'has undergone'",
+   "trap": {
+    "bad": "underwent",
+    "badNote": "is a past form and 1870 is past, but 'since' needs the present perfect",
+    "good": "has undergone",
+    "goodNote": "present perfect"
+   },
+   "others": {
+    "1": "and: joins the two nouns",
+    "2": "since: before a starting point",
+    "3": "its: possessive"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "The federal weather service",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "since its establishment",
+     "phrase",
+     "time marker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "since",
+    "for",
+    "up to now",
+    "so far"
+   ],
+   "ws": [
+    [
+     "since its establishment in 1870",
+     "present perfect → has undergone"
+    ]
+   ]
+  }
  }
 ];
 
@@ -412623,6 +435888,241 @@ const tensesPackages = [
    "T20-W23",
    "T20-W24",
    "T20-W25"
+  ]
+ },
+ {
+  "id": 121,
+  "label": "Tenses 21",
+  "name": "Tenses 21 — Airports, Aquariums & Athletes",
+  "questionIds": [
+   "T21-S01",
+   "T21-S02",
+   "T21-S03",
+   "T21-S04",
+   "T21-S05",
+   "T21-S06",
+   "T21-S07",
+   "T21-S08",
+   "T21-S09",
+   "T21-S10",
+   "T21-S11",
+   "T21-S12",
+   "T21-S13",
+   "T21-S14",
+   "T21-S15",
+   "T21-W01",
+   "T21-W02",
+   "T21-W03",
+   "T21-W04",
+   "T21-W05",
+   "T21-W06",
+   "T21-W07",
+   "T21-W08",
+   "T21-W09",
+   "T21-W10",
+   "T21-W11",
+   "T21-W12",
+   "T21-W13",
+   "T21-W14",
+   "T21-W15",
+   "T21-W16",
+   "T21-W17",
+   "T21-W18",
+   "T21-W19",
+   "T21-W20",
+   "T21-W21",
+   "T21-W22",
+   "T21-W23",
+   "T21-W24",
+   "T21-W25"
+  ]
+ },
+ {
+  "id": 122,
+  "label": "Tenses 22",
+  "name": "Tenses 22 — Bakers, Blizzards & Book Clubs",
+  "questionIds": [
+   "T22-S01",
+   "T22-S02",
+   "T22-S03",
+   "T22-S04",
+   "T22-S05",
+   "T22-S06",
+   "T22-S07",
+   "T22-S08",
+   "T22-S09",
+   "T22-S10",
+   "T22-S11",
+   "T22-S12",
+   "T22-S13",
+   "T22-S14",
+   "T22-S15",
+   "T22-W01",
+   "T22-W02",
+   "T22-W03",
+   "T22-W04",
+   "T22-W05",
+   "T22-W06",
+   "T22-W07",
+   "T22-W08",
+   "T22-W09",
+   "T22-W10",
+   "T22-W11",
+   "T22-W12",
+   "T22-W13",
+   "T22-W14",
+   "T22-W15",
+   "T22-W16",
+   "T22-W17",
+   "T22-W18",
+   "T22-W19",
+   "T22-W20",
+   "T22-W21",
+   "T22-W22",
+   "T22-W23",
+   "T22-W24",
+   "T22-W25"
+  ]
+ },
+ {
+  "id": 123,
+  "label": "Tenses 23",
+  "name": "Tenses 23 — Dentists, Dams & Drummers",
+  "questionIds": [
+   "T23-S01",
+   "T23-S02",
+   "T23-S03",
+   "T23-S04",
+   "T23-S05",
+   "T23-S06",
+   "T23-S07",
+   "T23-S08",
+   "T23-S09",
+   "T23-S10",
+   "T23-S11",
+   "T23-S12",
+   "T23-S13",
+   "T23-S14",
+   "T23-S15",
+   "T23-W01",
+   "T23-W02",
+   "T23-W03",
+   "T23-W04",
+   "T23-W05",
+   "T23-W06",
+   "T23-W07",
+   "T23-W08",
+   "T23-W09",
+   "T23-W10",
+   "T23-W11",
+   "T23-W12",
+   "T23-W13",
+   "T23-W14",
+   "T23-W15",
+   "T23-W16",
+   "T23-W17",
+   "T23-W18",
+   "T23-W19",
+   "T23-W20",
+   "T23-W21",
+   "T23-W22",
+   "T23-W23",
+   "T23-W24",
+   "T23-W25"
+  ]
+ },
+ {
+  "id": 124,
+  "label": "Tenses 24",
+  "name": "Tenses 24 — Harbors, Hikers & Heat Waves",
+  "questionIds": [
+   "T24-S01",
+   "T24-S02",
+   "T24-S03",
+   "T24-S04",
+   "T24-S05",
+   "T24-S06",
+   "T24-S07",
+   "T24-S08",
+   "T24-S09",
+   "T24-S10",
+   "T24-S11",
+   "T24-S12",
+   "T24-S13",
+   "T24-S14",
+   "T24-S15",
+   "T24-W01",
+   "T24-W02",
+   "T24-W03",
+   "T24-W04",
+   "T24-W05",
+   "T24-W06",
+   "T24-W07",
+   "T24-W08",
+   "T24-W09",
+   "T24-W10",
+   "T24-W11",
+   "T24-W12",
+   "T24-W13",
+   "T24-W14",
+   "T24-W15",
+   "T24-W16",
+   "T24-W17",
+   "T24-W18",
+   "T24-W19",
+   "T24-W20",
+   "T24-W21",
+   "T24-W22",
+   "T24-W23",
+   "T24-W24",
+   "T24-W25"
+  ]
+ },
+ {
+  "id": 125,
+  "label": "Tenses 25",
+  "name": "Tenses 25 — Schools, Storms & Science Labs",
+  "questionIds": [
+   "T25-S01",
+   "T25-S02",
+   "T25-S03",
+   "T25-S04",
+   "T25-S05",
+   "T25-S06",
+   "T25-S07",
+   "T25-S08",
+   "T25-S09",
+   "T25-S10",
+   "T25-S11",
+   "T25-S12",
+   "T25-S13",
+   "T25-S14",
+   "T25-S15",
+   "T25-W01",
+   "T25-W02",
+   "T25-W03",
+   "T25-W04",
+   "T25-W05",
+   "T25-W06",
+   "T25-W07",
+   "T25-W08",
+   "T25-W09",
+   "T25-W10",
+   "T25-W11",
+   "T25-W12",
+   "T25-W13",
+   "T25-W14",
+   "T25-W15",
+   "T25-W16",
+   "T25-W17",
+   "T25-W18",
+   "T25-W19",
+   "T25-W20",
+   "T25-W21",
+   "T25-W22",
+   "T25-W23",
+   "T25-W24",
+   "T25-W25"
   ]
  }
 ];
