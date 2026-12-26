@@ -1,11 +1,11 @@
 # TOEFL ITP Practice: Listening, Structure & Reading
 
 A free, static web app for practicing **TOEFL ITP Section 2 (Structure and Written Expression)**.
-It currently has **75 tests x 40 questions = 3000 unique questions**, plus **30 Tenses sets x 40 = 1200 questions** where every question tests a verb tense, and an English explanation for every question.
+It currently has **80 tests x 40 questions = 3200 unique questions**, plus **30 Tenses sets x 40 = 1200 questions** where every question tests a verb tense, and an English explanation for every question.
 
 ## Features
 
-- **75 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
+- **80 full-length tests.** Each one follows the real Section 2 layout: 15 Part A (Structure) questions and 25 Part B (Written Expression) questions. No question is repeated across tests.
 - **Slightly harder than the real test.** Sentences are longer and more academic, and the distractors are plausible. Every question still has exactly one correct answer.
 - **Balanced answer keys.** Correct answers are spread evenly across A–D in each part.
 - **Step-by-step explanations.** After each answer you see the section and topic, whether your answer is right, a one-line answer, and an Identification block: the key rule, a colour sentence map (subject, verb, object, the tested part and crossed-out extra words), short S/V/🎯 notes, what to check first, and a word table with signal words. A Word Signals box shows the words in the sentence that point to the answer, and Other Options says why each other choice is wrong (or, in Written Expression, already correct). Show details opens the full rule, the correct sentence and the trap.
@@ -92,6 +92,11 @@ It currently has **75 tests x 40 questions = 3000 unique questions**, plus **30 
 | | | 73 | Quilts, Quasars & Quarantine History |
 | | | 74 | Ants, Accordions & Aqueducts |
 | | | 75 | Jellyfish, Jewelry & Jet Streams |
+| | | 76 | Rubber, Ravens & Rock Art |
+| | | 77 | Saffron, Sharks & Skyscrapers |
+| | | 78 | Violins, Vaccines & Vikings |
+| | | 79 | Ice Cores, Ink & Insurance |
+| | | 80 | Nomads, Nebulae & Neon Signs |
 
 ## Listening and Reading
 
