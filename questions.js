@@ -401121,6 +401121,23321 @@ const masterQuestions = [
   }
  },
  {
+  "id": "P81-S01",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "Zoologists have measured _______ while hopping at high speed.",
+  "options": [
+   "how much energy does a kangaroo use",
+   "how much energy a kangaroo uses",
+   "how much energy uses a kangaroo",
+   "how much a kangaroo energy uses"
+  ],
+  "answer": 1,
+  "explanation": "A question used as the object of \"have measured\" takes statement word order, so \"how much energy a kangaroo uses\" is correct.",
+  "full": "Zoologists have measured how much energy a kangaroo uses while hopping at high speed.",
+  "ex": {
+   "hint": "question word + subject + verb",
+   "parse": [
+    [
+     "Zoologists",
+     "S"
+    ],
+    [
+     "have measured",
+     "V"
+    ],
+    [
+     "how much energy a kangaroo uses",
+     "T"
+    ],
+    [
+     "while hopping at high speed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have measured: main verb"
+    ],
+    [
+     "T",
+     "how much energy a kangaroo uses: noun clause as object"
+    ]
+   ],
+   "check": "If a question word follows the main verb, check the word order",
+   "rule": "Embedded question = question word + subject + verb (no do/does).",
+   "why": "inside a sentence, 'a kangaroo uses'",
+   "trap": {
+    "bad": "how much energy does a kangaroo use",
+    "badNote": "is a correct direct question, but here it sits inside a statement",
+    "good": "how much energy a kangaroo uses",
+    "goodNote": "= statement word order"
+   },
+   "others": {
+    "0": "does a kangaroo use = question word order inside a statement",
+    "2": "uses a kangaroo = the verb comes before its subject",
+    "3": "a kangaroo energy uses = 'how much' must stay next to 'energy'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "have measured",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "a kangaroo",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "have measured + how much",
+    "noun clause as object",
+    "statement word order"
+   ],
+   "ws": [
+    [
+     "have measured how much energy",
+     "noun clause → subject + verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S02",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Subject",
+  "qtype": "S09",
+  "question": "_______ is one reason pottery from ancient kilns has survived for thousands of years.",
+  "options": [
+   "That fired clay resists water",
+   "Because fired clay resists water",
+   "Fired clay resists water",
+   "What fired clay resists water"
+  ],
+  "answer": 0,
+  "explanation": "The blank is the subject of \"is,\" and a full clause can be a subject only when it starts with a word like \"That,\" so \"That fired clay resists water\" is correct.",
+  "full": "That fired clay resists water is one reason pottery from ancient kilns has survived for thousands of years.",
+  "ex": {
+   "hint": "That + S + V + is ...",
+   "parse": [
+    [
+     "That fired clay resists water",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one reason pottery from ancient kilns has survived for thousands of years.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "That fired clay resists water: noun clause as subject"
+    ],
+    [
+     "V",
+     "is: main verb"
+    ]
+   ],
+   "check": "If the blank comes before the main verb, it must work as a subject",
+   "rule": "A clause used as a subject begins with that, what, whether or a wh-word.",
+   "why": "a clause subject needs 'That'",
+   "trap": {
+    "bad": "Because fired clay resists water",
+    "badNote": "gives a reason, but a 'because' clause cannot be a subject",
+    "good": "That fired clay resists water",
+    "goodNote": "= noun clause with 'That'"
+   },
+   "others": {
+    "1": "Because fired clay resists water = an adverb clause cannot be a subject",
+    "2": "Fired clay resists water = a full clause cannot be a subject without 'That'",
+    "3": "What fired clay resists water = 'what' needs a missing object, but 'water' fills it"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "That",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "… is one reason",
+    "that + clause as subject",
+    "noun clause subject"
+   ],
+   "ws": [
+    [
+     "is one reason",
+     "needs a subject → that-clause"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S03",
+  "part": "Part A: Structure",
+  "topic": "Verb + Object + Infinitive (enable / allow / require ... to)",
+  "qtype": "S27",
+  "question": "The pouch of a female kangaroo allows a newborn joey _______ safely for several months.",
+  "options": [
+   "developing",
+   "develop",
+   "to develop",
+   "developed"
+  ],
+  "answer": 2,
+  "explanation": "The pattern is \"allow + object + to-infinitive,\" so \"allows a newborn joey to develop\" is correct.",
+  "full": "The pouch of a female kangaroo allows a newborn joey to develop safely for several months.",
+  "ex": {
+   "hint": "allow + object + to + verb",
+   "parse": [
+    [
+     "The pouch of a female kangaroo",
+     "S"
+    ],
+    [
+     "allows",
+     "V"
+    ],
+    [
+     "a newborn joey",
+     "O"
+    ],
+    [
+     "to develop",
+     "T"
+    ],
+    [
+     "safely for several months.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "a newborn joey: object"
+    ],
+    [
+     "T",
+     "to develop: infinitive after the object"
+    ]
+   ],
+   "check": "After allow, enable or require + object, look for 'to'",
+   "rule": "allow/enable/require/permit + object + to + verb.",
+   "why": "'allows a newborn joey' needs 'to develop'",
+   "trap": {
+    "bad": "develop",
+    "badNote": "is the right verb, but 'allow' needs 'to' before it",
+    "good": "to develop",
+    "goodNote": "= object + to-infinitive"
+   },
+   "others": {
+    "0": "developing = 'allow' + object takes an infinitive",
+    "1": "develop = 'allow' + object needs 'to'",
+    "3": "developed = a past form cannot follow the object here"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "allows",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "a newborn joey",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "allows + object",
+    "allow someone to",
+    "enable / permit + to"
+   ],
+   "ws": [
+    [
+     "allows a newborn joey",
+     "allow + object → to develop"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S04",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "It takes many hours _______ a large wood-fired kiln to the temperature needed for stoneware.",
+  "options": [
+   "for heating",
+   "heated",
+   "to heat",
+   "heat"
+  ],
+  "answer": 2,
+  "explanation": "The pattern \"It takes + time + to-infinitive\" tells how long something needs, so \"to heat\" is correct.",
+  "full": "It takes many hours to heat a large wood-fired kiln to the temperature needed for stoneware.",
+  "ex": {
+   "hint": "It takes + time + to + verb",
+   "parse": [
+    [
+     "It",
+     "S"
+    ],
+    [
+     "takes",
+     "V"
+    ],
+    [
+     "many hours",
+     "O"
+    ],
+    [
+     "to heat",
+     "T"
+    ],
+    [
+     "a large wood-fired kiln to the temperature needed for stoneware.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "It: anticipatory subject"
+    ],
+    [
+     "T",
+     "to heat: the real subject, an infinitive"
+    ]
+   ],
+   "check": "After 'It takes + time', look for 'to'",
+   "rule": "It takes + time + (for someone) + to + verb.",
+   "why": "'It takes many hours' needs 'to heat'",
+   "trap": {
+    "bad": "for heating",
+    "badNote": "sounds like purpose, but this pattern needs the infinitive",
+    "good": "to heat",
+    "goodNote": "= to-infinitive"
+   },
+   "others": {
+    "0": "for heating = 'It takes + time' is followed by an infinitive",
+    "1": "heated = a past participle does not complete the pattern",
+    "3": "heat = a bare verb cannot follow 'It takes many hours'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "takes",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "many hours",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "it takes + time",
+    "it takes … to",
+    "time + to-infinitive"
+   ],
+   "ws": [
+    [
+     "It takes many hours",
+     "it takes + time → to heat"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S05",
+  "part": "Part A: Structure",
+  "topic": "Inverted Conditional (Had / Were / Should)",
+  "qtype": "S12",
+  "question": "_______ the ball been dropped from a greater height, it would have hit the ground with more kinetic energy.",
+  "options": [
+   "Has",
+   "Had",
+   "If",
+   "Were"
+  ],
+  "answer": 1,
+  "explanation": "An inverted past condition uses \"Had + subject + V3,\" so \"Had the ball been dropped\" (= If the ball had been dropped) is correct.",
+  "full": "Had the ball been dropped from a greater height, it would have hit the ground with more kinetic energy.",
+  "ex": {
+   "hint": "Had + S + been + V3, would have + V3",
+   "parse": [
+    [
+     "Had the ball been dropped from a greater height,",
+     "T"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "would have hit",
+     "V"
+    ],
+    [
+     "the ground",
+     "O"
+    ],
+    [
+     "with more kinetic energy.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had the ball been dropped: inverted past condition"
+    ],
+    [
+     "V",
+     "would have hit: past result"
+    ]
+   ],
+   "check": "If the result has 'would have', look for a past condition",
+   "rule": "Had + subject + V3 = If + subject + had + V3.",
+   "why": "'been' and 'would have' point to 'Had'",
+   "trap": {
+    "bad": "If",
+    "badNote": "starts a condition, but then the verb would need 'had'",
+    "good": "Had",
+    "goodNote": "= inverted 'Had'"
+   },
+   "others": {
+    "0": "Has = present perfect cannot start a condition",
+    "2": "If = would need 'had been dropped', not 'been dropped'",
+    "3": "Were = needs 'to have been dropped'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "would have hit",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "Had",
+     "verb",
+     "helper verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "would have + V3",
+    "had + subject + V3",
+    "inverted if-clause"
+   ],
+   "ws": [
+    [
+     "would have hit",
+     "past unreal → Had the ball been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S06",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Negative or Limiting Expression",
+  "qtype": "S11",
+  "question": "Only at slow speeds _______ on their tail as a fifth limb.",
+  "options": [
+   "do kangaroos rely",
+   "relying kangaroos",
+   "kangaroos rely",
+   "kangaroos do rely"
+  ],
+  "answer": 0,
+  "explanation": "When \"Only + phrase\" begins a sentence, the helper verb comes before the subject, so \"do kangaroos rely\" is correct.",
+  "full": "Only at slow speeds do kangaroos rely on their tail as a fifth limb.",
+  "ex": {
+   "hint": "Only + phrase + do + S + V",
+   "parse": [
+    [
+     "Only at slow speeds",
+     "X"
+    ],
+    [
+     "do kangaroos rely",
+     "T"
+    ],
+    [
+     "on their tail as a fifth limb.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "do kangaroos rely: helper + subject + verb"
+    ],
+    [
+     "S",
+     "kangaroos: subject after 'do'"
+    ]
+   ],
+   "check": "If the sentence starts with Only, Never or Rarely, check for inversion",
+   "rule": "Only + phrase at the front → helper + subject + verb (Only then did he see).",
+   "why": "'Only at slow speeds' needs 'do kangaroos rely'",
+   "trap": {
+    "bad": "kangaroos rely",
+    "badNote": "is normal order, but the fronted 'Only' needs inversion",
+    "good": "do kangaroos rely",
+    "goodNote": "= inverted 'do' + subject"
+   },
+   "others": {
+    "1": "relying kangaroos = no main verb",
+    "2": "kangaroos rely = 'Only' + phrase at the front needs inversion",
+    "3": "kangaroos do rely = 'do' must come before the subject"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Only at slow speeds",
+     "phrase",
+     "fronted modifier",
+     "–"
+    ],
+    [
+     "kangaroos",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "only at …",
+    "only + phrase at the start",
+    "helper before subject"
+   ],
+   "ws": [
+    [
+     "Only at slow speeds",
+     "inversion → do kangaroos rely"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S07",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clause (when/after/once + -ing or V3)",
+  "qtype": "S05",
+  "question": "Once _______ in a kiln, clay can no longer be softened with water.",
+  "options": [
+   "is fired",
+   "it fired",
+   "fired",
+   "firing"
+  ],
+  "answer": 2,
+  "explanation": "The clay receives the action, and a reduced adverb clause keeps only the past participle, so \"Once fired\" (= Once it is fired) is correct.",
+  "full": "Once fired in a kiln, clay can no longer be softened with water.",
+  "ex": {
+   "hint": "Once + V3 (passive meaning)",
+   "parse": [
+    [
+     "Once fired in a kiln,",
+     "T"
+    ],
+    [
+     "clay",
+     "S"
+    ],
+    [
+     "can no longer be softened",
+     "V"
+    ],
+    [
+     "with water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Once fired: reduced passive clause"
+    ],
+    [
+     "S",
+     "clay: the thing that is fired"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Reduced clause: once/when/after + V3 for passive, + -ing for active.",
+   "why": "clay is fired, so 'fired'",
+   "trap": {
+    "bad": "firing",
+    "badNote": "keeps the verb, but it makes the clay do the firing",
+    "good": "fired",
+    "goodNote": "= passive 'fired'"
+   },
+   "others": {
+    "0": "is fired = a reduced clause drops both subject and 'is'",
+    "1": "it fired = active verb and an extra subject",
+    "3": "firing = active; the clay does not fire anything"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "clay",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "can no longer be softened",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "once + V3",
+    "reduced clause",
+    "when / once / if + participle"
+   ],
+   "ws": [
+    [
+     "Once … clay",
+     "clay is fired → past participle fired"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S08",
+  "part": "Part A: Structure",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "S20",
+  "question": "Safety guidelines require that a kiln _______ only after its temperature has dropped below a safe level.",
+  "options": [
+   "opens",
+   "be opened",
+   "is opened",
+   "will be opened"
+  ],
+  "answer": 1,
+  "explanation": "After \"require that,\" the verb is in the base form (subjunctive), and the kiln receives the action, so \"be opened\" is correct.",
+  "full": "Safety guidelines require that a kiln be opened only after its temperature has dropped below a safe level.",
+  "ex": {
+   "hint": "require that + S + be + V3",
+   "parse": [
+    [
+     "Safety guidelines",
+     "S"
+    ],
+    [
+     "require",
+     "V"
+    ],
+    [
+     "that a kiln be opened",
+     "T"
+    ],
+    [
+     "only after its temperature has dropped below a safe level.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "require: verb that takes the subjunctive"
+    ],
+    [
+     "T",
+     "be opened: base-form passive"
+    ]
+   ],
+   "check": "After require, demand or insist that, check for the base verb",
+   "rule": "require/demand/insist that + S + base verb (that it be opened).",
+   "why": "after 'require that', 'be opened'",
+   "trap": {
+    "bad": "is opened",
+    "badNote": "is common in speech, but formal English uses 'be'",
+    "good": "be opened",
+    "goodNote": "= subjunctive"
+   },
+   "others": {
+    "0": "opens = active; the kiln does not open itself",
+    "2": "is opened = after 'require that', formal English uses the base form",
+    "3": "will be opened = a future form does not fit the subjunctive"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "require",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "a kiln",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "require that",
+    "insist / demand that",
+    "subjunctive base verb"
+   ],
+   "ws": [
+    [
+     "require that a kiln",
+     "base form → be opened"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S09",
+  "part": "Part A: Structure",
+  "topic": "Perfect Tense with Time Marker",
+  "qtype": "S32",
+  "question": "By the time the ball reached the ground, most of its potential energy _______ into kinetic energy.",
+  "options": [
+   "converts",
+   "has been converted",
+   "had been converted",
+   "is converted"
+  ],
+  "answer": 2,
+  "explanation": "\"By the time\" + simple past (\"reached\") shows an earlier past action, so the past perfect \"had been converted\" is correct.",
+  "full": "By the time the ball reached the ground, most of its potential energy had been converted into kinetic energy.",
+  "ex": {
+   "hint": "By the time + past → had + V3",
+   "parse": [
+    [
+     "By the time the ball reached the ground,",
+     "X"
+    ],
+    [
+     "most of its potential energy",
+     "S"
+    ],
+    [
+     "had been converted",
+     "T"
+    ],
+    [
+     "into kinetic energy.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "most of its potential energy: subject"
+    ],
+    [
+     "T",
+     "had been converted: finished before 'reached'"
+    ]
+   ],
+   "check": "If 'By the time' has a past verb, look for 'had'",
+   "rule": "By the time + simple past, + past perfect.",
+   "why": "'reached' is past, so 'had been converted'",
+   "trap": {
+    "bad": "has been converted",
+    "badNote": "is a perfect form, but it is present, not past",
+    "good": "had been converted",
+    "goodNote": "= past perfect"
+   },
+   "others": {
+    "0": "converts = simple present does not fit the past",
+    "1": "has been converted = present perfect does not fit a past time frame",
+    "3": "is converted = present passive does not fit the past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "reached",
+     "verb",
+     "verb of time clause",
+     "–"
+    ],
+    [
+     "energy",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "by the time",
+    "before + past",
+    "past perfect"
+   ],
+   "ws": [
+    [
+     "By the time the ball reached",
+     "earlier past → had been converted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S10",
+  "part": "Part A: Structure",
+  "topic": "Whether or Not / Whatever / Whoever Clauses",
+  "qtype": "S39",
+  "question": "_______ the kiln is fueled by wood, gas, or electricity, the clay inside goes through the same chemical changes.",
+  "options": [
+   "Despite",
+   "Whether",
+   "Either",
+   "Whatever"
+  ],
+  "answer": 1,
+  "explanation": "\"Whether ... or\" means \"it does not matter which,\" and it introduces a full clause with choices, so \"Whether\" is correct.",
+  "full": "Whether the kiln is fueled by wood, gas, or electricity, the clay inside goes through the same chemical changes.",
+  "ex": {
+   "hint": "Whether + S + V + A or B, main clause",
+   "parse": [
+    [
+     "Whether the kiln is fueled by wood, gas, or electricity,",
+     "T"
+    ],
+    [
+     "the clay inside",
+     "S"
+    ],
+    [
+     "goes through",
+     "V"
+    ],
+    [
+     "the same chemical changes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whether ... or electricity: it does not matter which fuel"
+    ],
+    [
+     "S",
+     "the clay inside: subject"
+    ]
+   ],
+   "check": "If the clause lists choices with 'or', think of 'Whether'",
+   "rule": "Whether A or B, + main clause = no matter which.",
+   "why": "a list with 'or' needs 'Whether'",
+   "trap": {
+    "bad": "Either",
+    "badNote": "goes with 'or', but it cannot start this kind of clause",
+    "good": "Whether",
+    "goodNote": "= Whether ... or"
+   },
+   "others": {
+    "0": "Despite = needs a noun, not a clause",
+    "2": "Either = cannot begin a clause that leads into a main clause",
+    "3": "Whatever = cannot be followed by a complete clause here"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "goes",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "or",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "whether … or",
+    "no matter whether",
+    "either way"
+   ],
+   "ws": [
+    [
+     "Whether … or",
+     "whether + clause → is fueled"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S11",
+  "part": "Part A: Structure",
+  "topic": "Parallel Structure",
+  "qtype": "S23",
+  "question": "Kangaroos travel long distances cheaply because their leg tendons store elastic energy on landing, release it during takeoff, and _______ the amount of work their muscles must perform.",
+  "options": [
+   "the reduction of",
+   "to reduce",
+   "reducing",
+   "reduce"
+  ],
+  "answer": 3,
+  "explanation": "The tendons \"store,\" \"release,\" and ___ ; all three must be present-tense verbs, so \"reduce\" is correct.",
+  "full": "Kangaroos travel long distances cheaply because their leg tendons store elastic energy on landing, release it during takeoff, and reduce the amount of work their muscles must perform.",
+  "ex": {
+   "hint": "store, release, and reduce",
+   "parse": [
+    [
+     "Kangaroos",
+     "S"
+    ],
+    [
+     "travel",
+     "V"
+    ],
+    [
+     "long distances cheaply",
+     "O"
+    ],
+    [
+     "because their leg tendons store elastic energy on landing, release it during takeoff, and",
+     "X"
+    ],
+    [
+     "reduce",
+     "T"
+    ],
+    [
+     "the amount of work their muscles must perform.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "their leg tendons: subject of all three verbs"
+    ],
+    [
+     "T",
+     "reduce: third verb in the series"
+    ]
+   ],
+   "check": "In a list joined by 'and', match the form of the first item",
+   "rule": "Items joined by and/or must have the same form (verb, verb, and verb).",
+   "why": "'store' and 'release' need 'reduce'",
+   "trap": {
+    "bad": "to reduce",
+    "badNote": "shows purpose, but it breaks the series of verbs",
+    "good": "reduce",
+    "goodNote": "= same verb form"
+   },
+   "others": {
+    "0": "the reduction of = a noun phrase breaks the series of verbs",
+    "1": "to reduce = an infinitive breaks the series of present verbs",
+    "2": "reducing = the other two verbs are 'store' and 'release'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "store",
+     "verb",
+     "first verb in series",
+     "plural"
+    ],
+    [
+     "release",
+     "verb",
+     "second verb in series",
+     "plural"
+    ],
+    [
+     "tendons",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "store, release, and",
+    "x, y, and z",
+    "parallel verbs"
+   ],
+   "ws": [
+    [
+     "store … release",
+     "parallel verb → reduce"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S12",
+  "part": "Part A: Structure",
+  "topic": "Comparative or Superlative",
+  "qtype": "S15",
+  "question": "The faster a moving object travels, _______ its kinetic energy becomes, since that energy depends on the square of its speed.",
+  "options": [
+   "greater",
+   "more greater",
+   "the greatest",
+   "the greater"
+  ],
+  "answer": 3,
+  "explanation": "The pattern \"The + comparative ..., the + comparative ...\" needs \"the\" in both halves, so \"the greater\" is correct.",
+  "full": "The faster a moving object travels, the greater its kinetic energy becomes, since that energy depends on the square of its speed.",
+  "ex": {
+   "hint": "The -er ..., the -er ...",
+   "parse": [
+    [
+     "The faster a moving object travels,",
+     "X"
+    ],
+    [
+     "the greater",
+     "T"
+    ],
+    [
+     "its kinetic energy",
+     "S"
+    ],
+    [
+     "becomes,",
+     "V"
+    ],
+    [
+     "since that energy depends on the square of its speed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the greater: second half of the double comparative"
+    ],
+    [
+     "S",
+     "its kinetic energy: subject"
+    ]
+   ],
+   "check": "If the sentence starts with 'The + -er', the second half needs 'the + -er' too",
+   "rule": "The more ..., the more ... (The faster it goes, the greater its energy).",
+   "why": "'The faster' needs 'the greater'",
+   "trap": {
+    "bad": "greater",
+    "badNote": "is the right comparative, but it needs 'the'",
+    "good": "the greater",
+    "goodNote": "= the + comparative"
+   },
+   "others": {
+    "0": "greater = the double comparative needs 'the' in both parts",
+    "1": "more greater = a double comparative form is wrong",
+    "2": "the greatest = a superlative does not fit 'The faster ..., the ...'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The faster",
+     "adjective",
+     "comparative",
+     "–"
+    ],
+    [
+     "becomes",
+     "verb",
+     "linking verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the faster …",
+    "the + -er …, the + -er",
+    "the more …, the more"
+   ],
+   "ws": [
+    [
+     "The faster",
+     "second half → the greater"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S13",
+  "part": "Part A: Structure",
+  "topic": "Passive Voice",
+  "qtype": "S18",
+  "question": "Porcelain, which _______ in China more than a thousand years ago, requires kiln temperatures far higher than those used for earthenware.",
+  "options": [
+   "was first produced",
+   "first produced",
+   "had first produced",
+   "was first producing"
+  ],
+  "answer": 0,
+  "explanation": "Porcelain is the thing that was made, so the passive \"was first produced\" is correct.",
+  "full": "Porcelain, which was first produced in China more than a thousand years ago, requires kiln temperatures far higher than those used for earthenware.",
+  "ex": {
+   "hint": "thing made → was + V3",
+   "parse": [
+    [
+     "Porcelain,",
+     "S"
+    ],
+    [
+     "which was first produced",
+     "T"
+    ],
+    [
+     "in China more than a thousand years ago,",
+     "X"
+    ],
+    [
+     "requires",
+     "V"
+    ],
+    [
+     "kiln temperatures far higher than those used for earthenware.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Porcelain: subject, the thing produced"
+    ],
+    [
+     "T",
+     "which was first produced: passive relative clause"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Passive = be + V3 when the subject receives the action.",
+   "why": "porcelain is made by people, so passive",
+   "trap": {
+    "bad": "first produced",
+    "badNote": "has the right verb, but it is active",
+    "good": "was first produced",
+    "goodNote": "= passive 'was first produced'"
+   },
+   "others": {
+    "1": "first produced = active; porcelain did not produce anything",
+    "2": "had first produced = active past perfect with no object",
+    "3": "was first producing = active progressive; porcelain is the thing made"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Porcelain",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "requires",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "which + verb",
+    "more than … years ago",
+    "passive past"
+   ],
+   "ws": [
+    [
+     "Porcelain, which",
+     "relative clause → was first produced"
+    ],
+    [
+     "ago",
+     "past simple"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S14",
+  "part": "Part A: Structure",
+  "topic": "Absolute Phrase (with + noun + participle)",
+  "qtype": "S34",
+  "question": "_______, a red kangaroo can cover several meters in a single bound.",
+  "options": [
+   "Its powerful hind legs are fully extended",
+   "With its powerful hind legs fully extend",
+   "With its powerful hind legs are fully extended",
+   "With its powerful hind legs fully extended"
+  ],
+  "answer": 3,
+  "explanation": "An absolute phrase is \"with + noun + participle,\" and the legs are extended, so \"With its powerful hind legs fully extended\" is correct.",
+  "full": "With its powerful hind legs fully extended, a red kangaroo can cover several meters in a single bound.",
+  "ex": {
+   "hint": "with + noun + V3/-ing",
+   "parse": [
+    [
+     "With its powerful hind legs fully extended,",
+     "T"
+    ],
+    [
+     "a red kangaroo",
+     "S"
+    ],
+    [
+     "can cover",
+     "V"
+    ],
+    [
+     "several meters",
+     "O"
+    ],
+    [
+     "in a single bound.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "With its hind legs fully extended: absolute phrase"
+    ],
+    [
+     "S",
+     "a red kangaroo: subject"
+    ],
+    [
+     "V",
+     "can cover: main verb"
+    ]
+   ],
+   "check": "Check that the opening phrase has no finite verb",
+   "rule": "Absolute phrase = (with) + noun + participle, no full verb.",
+   "why": "the legs are extended, so 'extended'",
+   "trap": {
+    "bad": "Its powerful hind legs are fully extended",
+    "badNote": "is a correct sentence alone, but it cannot be joined with a comma",
+    "good": "With its powerful hind legs fully extended",
+    "goodNote": "= absolute phrase"
+   },
+   "others": {
+    "0": "Its powerful hind legs are fully extended = a full clause creates a comma splice",
+    "1": "fully extend = after 'with + noun', a participle is needed",
+    "2": "With its powerful hind legs are fully extended = 'with' cannot be followed by a full verb"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "a red kangaroo",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "can cover",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "with + noun + participle",
+    "absolute phrase",
+    "comma before subject"
+   ],
+   "ws": [
+    [
+     "a red kangaroo can cover",
+     "full clause → opening phrase"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-S15",
+  "part": "Part A: Structure",
+  "topic": "Fronted Adjective Inversion (So rare is ... that)",
+  "qtype": "S35",
+  "question": "So intense _______ inside an anagama kiln that ash from the burning wood melts onto the pots and forms a natural glaze.",
+  "options": [
+   "is the heat",
+   "being the heat",
+   "the heat",
+   "the heat is"
+  ],
+  "answer": 0,
+  "explanation": "When \"So + adjective\" begins the sentence, \"be\" comes before the subject, so \"is the heat\" is correct.",
+  "full": "So intense is the heat inside an anagama kiln that ash from the burning wood melts onto the pots and forms a natural glaze.",
+  "ex": {
+   "hint": "So + adjective + be + subject + that",
+   "parse": [
+    [
+     "So intense",
+     "X"
+    ],
+    [
+     "is the heat",
+     "T"
+    ],
+    [
+     "inside an anagama kiln",
+     "X"
+    ],
+    [
+     "that ash from the burning wood melts onto the pots and forms a natural glaze.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "is the heat: inverted verb + subject"
+    ],
+    [
+     "S",
+     "the heat: subject"
+    ]
+   ],
+   "check": "If the sentence starts with So + adjective, check for inversion",
+   "rule": "So + adjective + be + subject + that.",
+   "why": "'So intense' at the front needs 'is the heat'",
+   "trap": {
+    "bad": "the heat is",
+    "badNote": "is normal order, but the fronted 'So' needs inversion",
+    "good": "is the heat",
+    "goodNote": "= inverted 'is' + subject"
+   },
+   "others": {
+    "1": "being the heat = no finite verb",
+    "2": "the heat = no verb",
+    "3": "the heat is = 'So + adjective' at the front needs inversion"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "So intense",
+     "adjective",
+     "fronted complement",
+     "–"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "so + adjective at the start",
+    "so … that",
+    "inversion"
+   ],
+   "ws": [
+    [
+     "So intense … that",
+     "inversion → is the heat"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Despite",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " kangaroos are large animals, they ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " reach high speeds ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "little",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " effort.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Despite",
+   "can",
+   "with",
+   "little"
+  ],
+  "answer": 0,
+  "correction": "Despite → Although",
+  "explanation": "\"Despite\" must be followed by a noun, but a full clause follows here (\"kangaroos are large animals\"), so \"Despite\" should be \"Although.\"",
+  "full": "Although kangaroos are large animals, they can reach high speeds with little effort.",
+  "ex": {
+   "hint": "Although + clause",
+   "parse": [
+    [
+     "Although kangaroos are large animals,",
+     "T"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "can reach",
+     "V"
+    ],
+    [
+     "high speeds",
+     "O"
+    ],
+    [
+     "with little effort.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Although + clause: contrast"
+    ],
+    [
+     "S",
+     "they: subject"
+    ]
+   ],
+   "check": "Check whether a clause or a noun follows",
+   "rule": "although + S + V; despite + noun.",
+   "why": "a clause follows, so 'Although'",
+   "trap": {
+    "bad": "Despite",
+    "badNote": "has the right meaning, but it needs a noun",
+    "good": "Although",
+    "goodNote": "conjunction 'Although'"
+   },
+   "others": {
+    "1": "can: modal before a base verb",
+    "2": "with: preposition",
+    "3": "little: used with the uncountable 'effort'"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "kangaroos",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "verb of clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "despite + noun",
+    "although + clause",
+    "though / even though"
+   ],
+   "ws": [
+    [
+     "kangaroos are large animals",
+     "full clause → Although"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "amount",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of kangaroos ",
+    "underline": false
+   },
+   {
+    "text": "living",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in Australia ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "estimated",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " in the tens of millions.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "amount",
+   "living",
+   "is",
+   "estimated"
+  ],
+  "answer": 0,
+  "correction": "amount → number",
+  "explanation": "\"Kangaroos\" can be counted, so \"amount\" should be \"number.\"",
+  "full": "The number of kangaroos living in Australia is estimated in the tens of millions.",
+  "ex": {
+   "hint": "number of + plural noun",
+   "parse": [
+    [
+     "The number of kangaroos",
+     "T"
+    ],
+    [
+     "living in Australia",
+     "X"
+    ],
+    [
+     "is estimated",
+     "V"
+    ],
+    [
+     "in the tens of millions.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The number of kangaroos: countable noun"
+    ],
+    [
+     "V",
+     "is estimated: singular verb for 'The number'"
+    ]
+   ],
+   "check": "Ask whether the noun after 'of' can be counted",
+   "rule": "number of + countable; amount of + uncountable.",
+   "why": "kangaroos can be counted, so 'number'",
+   "trap": {
+    "bad": "amount",
+    "badNote": "sounds like a quantity, but it is for uncountable nouns",
+    "good": "number",
+    "goodNote": "'number'"
+   },
+   "others": {
+    "1": "living: participle describing kangaroos",
+    "2": "is: singular, agrees with 'The number'",
+    "3": "estimated: passive participle"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "kangaroos",
+     "noun",
+     "object of of",
+     "plural"
+    ],
+    [
+     "number",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "amount of + uncountable",
+    "number of + plural",
+    "countable nouns"
+   ],
+   "ws": [
+    [
+     "of kangaroos",
+     "countable → number"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "Near",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the old kiln ",
+    "underline": false
+   },
+   {
+    "text": "site",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " there ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " dozens of broken pots ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " were never sold.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Near",
+   "site",
+   "is",
+   "that"
+  ],
+  "answer": 2,
+  "correction": "is → are",
+  "explanation": "After \"there,\" the verb agrees with the noun that follows, \"dozens of broken pots,\" which is plural, so \"is\" should be \"are.\"",
+  "full": "Near the old kiln site there are dozens of broken pots that were never sold.",
+  "ex": {
+   "hint": "there + be + real subject",
+   "parse": [
+    [
+     "Near the old kiln site",
+     "X"
+    ],
+    [
+     "there are",
+     "T"
+    ],
+    [
+     "dozens of broken pots",
+     "S"
+    ],
+    [
+     "that were never sold.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "there are: plural verb"
+    ],
+    [
+     "S",
+     "dozens of broken pots: real subject, plural"
+    ]
+   ],
+   "check": "After 'there', look for the real subject after the verb",
+   "rule": "there is + singular; there are + plural.",
+   "why": "'dozens of pots' is plural, so 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "follows 'there' and looks singular, but the real subject is plural",
+    "good": "are",
+    "goodNote": "plural 'are'"
+   },
+   "others": {
+    "0": "Near: preposition of place",
+    "1": "site: singular noun",
+    "3": "that: relative pronoun for pots"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "dozens",
+     "noun",
+     "real subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "there is / there are",
+    "dozens of",
+    "noun after verb"
+   ],
+   "ws": [
+    [
+     "there are dozens",
+     "plural subject → are"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "Potters ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " add sand to clay ",
+    "underline": false
+   },
+   {
+    "text": "for prevent",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cracking ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "firing",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "often",
+   "for prevent",
+   "during",
+   "firing"
+  ],
+  "answer": 1,
+  "correction": "for prevent → to prevent",
+  "explanation": "To show purpose before a verb, English uses the infinitive, so \"for prevent\" should be \"to prevent.\"",
+  "full": "Potters often add sand to clay to prevent cracking during the firing.",
+  "ex": {
+   "hint": "to + verb = purpose",
+   "parse": [
+    [
+     "Potters",
+     "S"
+    ],
+    [
+     "often add",
+     "V"
+    ],
+    [
+     "sand",
+     "O"
+    ],
+    [
+     "to clay",
+     "X"
+    ],
+    [
+     "to prevent cracking",
+     "T"
+    ],
+    [
+     "during the firing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "often add: verb"
+    ],
+    [
+     "T",
+     "to prevent cracking: infinitive of purpose"
+    ]
+   ],
+   "check": "If a purpose comes before a verb, look for 'to'",
+   "rule": "to + verb shows purpose (for + noun or -ing).",
+   "why": "before the verb 'prevent', use 'to'",
+   "trap": {
+    "bad": "for prevent",
+    "badNote": "shows purpose, but 'for' cannot come before a base verb",
+    "good": "to prevent",
+    "goodNote": "'to prevent'"
+   },
+   "others": {
+    "0": "often: adverb of frequency",
+    "2": "during: preposition",
+    "3": "firing: noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "add",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to prevent",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "to + verb for purpose",
+    "in order to",
+    "so as to"
+   ],
+   "ws": [
+    [
+     "add sand to clay",
+     "purpose → to prevent"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "ancient",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " kiln ",
+    "underline": false
+   },
+   {
+    "text": "has kept",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "it's",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " original brick walls ",
+    "underline": false
+   },
+   {
+    "text": "despite",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " centuries of use.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ancient",
+   "has kept",
+   "it's",
+   "despite"
+  ],
+  "answer": 2,
+  "correction": "it's → its",
+  "explanation": "\"It's\" means \"it is\" or \"it has,\" but a possessive is needed before \"original brick walls,\" so \"it's\" should be \"its.\"",
+  "full": "The ancient kiln has kept its original brick walls despite centuries of use.",
+  "ex": {
+   "hint": "its = possessive",
+   "parse": [
+    [
+     "The ancient kiln",
+     "S"
+    ],
+    [
+     "has kept",
+     "V"
+    ],
+    [
+     "its original brick walls",
+     "T"
+    ],
+    [
+     "despite centuries of use.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The ancient kiln: subject"
+    ],
+    [
+     "T",
+     "its original brick walls: possessive + noun"
+    ]
+   ],
+   "check": "Ask whether 'it is' fits; if not, use 'its'",
+   "rule": "its = belonging to it; it's = it is / it has.",
+   "why": "the walls belong to the kiln, so 'its'",
+   "trap": {
+    "bad": "it's",
+    "badNote": "sounds the same, but it means 'it is'",
+    "good": "its",
+    "goodNote": "possessive 'its'"
+   },
+   "others": {
+    "0": "ancient: adjective",
+    "1": "has kept: present perfect",
+    "3": "despite: preposition + noun"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "kiln",
+     "noun",
+     "owner",
+     "singular"
+    ],
+    [
+     "walls",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "it's = it is",
+    "its + noun",
+    "possessive pronoun"
+   ],
+   "ws": [
+    [
+     "its original brick walls",
+     "possessive → its"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "Before the pots ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "loaded",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", the old ash ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the kiln must ",
+    "underline": false
+   },
+   {
+    "text": "remove",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " completely.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "loaded",
+   "in",
+   "remove"
+  ],
+  "answer": 3,
+  "correction": "remove → be removed",
+  "explanation": "The ash does not remove anything; it is removed by people, so \"must remove\" should be the passive \"must be removed.\"",
+  "full": "Before the pots are loaded, the old ash in the kiln must be removed completely.",
+  "ex": {
+   "hint": "must be + V3",
+   "parse": [
+    [
+     "Before the pots are loaded,",
+     "X"
+    ],
+    [
+     "the old ash in the kiln",
+     "S"
+    ],
+    [
+     "must be removed",
+     "T"
+    ],
+    [
+     "completely.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the old ash in the kiln: receives the action"
+    ],
+    [
+     "T",
+     "must be removed: passive after a modal"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "modal + be + V3 for passive (must be removed).",
+   "why": "ash is removed, so passive",
+   "trap": {
+    "bad": "remove",
+    "badNote": "is the right verb, but it is active",
+    "good": "be removed",
+    "goodNote": "passive 'be removed'"
+   },
+   "others": {
+    "0": "are: helper of the passive 'are loaded'",
+    "1": "loaded: passive participle",
+    "2": "in: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "ash",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "must be removed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must be + V3",
+    "receiver as subject",
+    "passive voice"
+   ],
+   "ws": [
+    [
+     "the old ash … must",
+     "ash is removed → be removed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "Neither the ",
+    "underline": false
+   },
+   {
+    "text": "clay",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " nor the glazes ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "damaged",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the sudden drop in temperature.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "clay",
+   "was",
+   "damaged",
+   "by"
+  ],
+  "answer": 1,
+  "correction": "was → were",
+  "explanation": "With \"neither ... nor,\" the verb agrees with the nearer subject, \"the glazes,\" which is plural, so \"was\" should be \"were.\"",
+  "full": "Neither the clay nor the glazes were damaged by the sudden drop in temperature.",
+  "ex": {
+   "hint": "neither A nor B + verb agrees with B",
+   "parse": [
+    [
+     "Neither the clay nor the glazes",
+     "S"
+    ],
+    [
+     "were damaged",
+     "T"
+    ],
+    [
+     "by the sudden drop in temperature.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the glazes: nearer subject, plural"
+    ],
+    [
+     "T",
+     "were damaged: plural verb"
+    ]
+   ],
+   "check": "With neither/nor, find the subject nearest the verb",
+   "rule": "Neither A nor B: the verb agrees with B.",
+   "why": "'the glazes' is plural, so 'were'",
+   "trap": {
+    "bad": "was",
+    "badNote": "agrees with 'the clay', but the nearer subject decides",
+    "good": "were",
+    "goodNote": "plural 'were'"
+   },
+   "others": {
+    "0": "clay: uncountable noun",
+    "2": "damaged: passive participle",
+    "3": "by: preposition for the cause"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "glazes",
+     "noun",
+     "nearer subject",
+     "plural"
+    ],
+    [
+     "were",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "neither … nor",
+    "either … or",
+    "nearer subject"
+   ],
+   "ws": [
+    [
+     "nor the glazes",
+     "plural → were"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "It is essential that a ",
+    "underline": false
+   },
+   {
+    "text": "new",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " kiln ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "heated",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " slowly ",
+    "underline": false
+   },
+   {
+    "text": "during",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " its first firing.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "new",
+   "is",
+   "heated",
+   "during"
+  ],
+  "answer": 1,
+  "correction": "is → be",
+  "explanation": "After \"It is essential that,\" formal English uses the base form (subjunctive), so \"is\" should be \"be.\"",
+  "full": "It is essential that a new kiln be heated slowly during its first firing.",
+  "ex": {
+   "hint": "essential that + S + base verb",
+   "parse": [
+    [
+     "It is essential",
+     "X"
+    ],
+    [
+     "that a new kiln be heated",
+     "T"
+    ],
+    [
+     "slowly during its first firing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "that a new kiln be heated: subjunctive"
+    ],
+    [
+     "S",
+     "a new kiln: subject of the clause"
+    ]
+   ],
+   "check": "After essential, vital or important that, check for the base verb",
+   "rule": "essential/vital/important that + S + base verb.",
+   "why": "'essential that' needs 'be'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is common in speech, but formal English uses 'be'",
+    "good": "be",
+    "goodNote": "subjunctive 'be'"
+   },
+   "others": {
+    "0": "new: adjective describing kiln",
+    "2": "heated: past participle in the passive 'be heated'",
+    "3": "during: preposition before a time phrase"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "essential",
+     "adjective",
+     "trigger word",
+     "–"
+    ],
+    [
+     "kiln",
+     "noun",
+     "subject of clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "essential that",
+    "vital / important that",
+    "base verb"
+   ],
+   "ws": [
+    [
+     "It is essential that",
+     "subjunctive → be"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "Physicists ",
+    "underline": false
+   },
+   {
+    "text": "enjoy to demonstrate",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " kinetic energy ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " simple pendulums ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "rolling",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " balls.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "enjoy to demonstrate",
+   "with",
+   "and",
+   "rolling"
+  ],
+  "answer": 0,
+  "correction": "enjoy to demonstrate → enjoy demonstrating",
+  "explanation": "\"Enjoy\" is followed by a gerund, not an infinitive, so \"enjoy to demonstrate\" should be \"enjoy demonstrating.\"",
+  "full": "Physicists enjoy demonstrating kinetic energy with simple pendulums and rolling balls.",
+  "ex": {
+   "hint": "enjoy + -ing",
+   "parse": [
+    [
+     "Physicists",
+     "S"
+    ],
+    [
+     "enjoy demonstrating",
+     "T"
+    ],
+    [
+     "kinetic energy",
+     "O"
+    ],
+    [
+     "with simple pendulums and rolling balls.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Physicists: subject"
+    ],
+    [
+     "T",
+     "enjoy demonstrating: verb + gerund"
+    ]
+   ],
+   "check": "After enjoy, avoid, finish or consider, look for -ing",
+   "rule": "enjoy/avoid/finish/consider + -ing.",
+   "why": "'enjoy' needs 'demonstrating'",
+   "trap": {
+    "bad": "enjoy to demonstrate",
+    "badNote": "looks like 'like to', but 'enjoy' takes only -ing",
+    "good": "enjoy demonstrating",
+    "goodNote": "'enjoy demonstrating'"
+   },
+   "others": {
+    "1": "with: preposition",
+    "2": "and: joins two nouns",
+    "3": "rolling: participle describing balls"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "enjoy",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "demonstrating",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "enjoy + -ing",
+    "avoid / finish + -ing",
+    "gerund object"
+   ],
+   "ws": [
+    [
+     "enjoy",
+     "gerund → demonstrating"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "As the kiln ",
+    "underline": false
+   },
+   {
+    "text": "heats up",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", the temperature ",
+    "underline": false
+   },
+   {
+    "text": "inside",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " it ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "raise",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " by hundreds of degrees in a few hours.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "heats up",
+   "inside",
+   "can",
+   "raise"
+  ],
+  "answer": 3,
+  "correction": "raise → rise",
+  "explanation": "\"Raise\" needs an object, but the temperature goes up by itself, so \"raise\" should be \"rise.\"",
+  "full": "As the kiln heats up, the temperature inside it can rise by hundreds of degrees in a few hours.",
+  "ex": {
+   "hint": "rise = no object",
+   "parse": [
+    [
+     "As the kiln heats up,",
+     "X"
+    ],
+    [
+     "the temperature inside it",
+     "S"
+    ],
+    [
+     "can rise",
+     "T"
+    ],
+    [
+     "by hundreds of degrees in a few hours.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the temperature: goes up by itself"
+    ],
+    [
+     "T",
+     "can rise: intransitive verb"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "rise (no object); raise + object (raise a flag).",
+   "why": "no object, so 'rise'",
+   "trap": {
+    "bad": "raise",
+    "badNote": "means 'go up', but it needs an object",
+    "good": "rise",
+    "goodNote": "intransitive 'rise'"
+   },
+   "others": {
+    "0": "heats up: verb agreeing with 'the kiln'",
+    "1": "inside: preposition",
+    "2": "can: modal before a base verb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "temperature",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "can rise",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "rise (no object)",
+    "raise + object",
+    "by + amount"
+   ],
+   "ws": [
+    [
+     "can rise by hundreds",
+     "no object → rise"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "The kangaroo's tail acts ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a ",
+    "underline": false
+   },
+   {
+    "text": "powerful",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "fifth",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " limb that gives it ",
+    "underline": false
+   },
+   {
+    "text": "stable",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " when it walks slowly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "as",
+   "powerful",
+   "fifth",
+   "stable"
+  ],
+  "answer": 3,
+  "correction": "stable → stability",
+  "explanation": "After \"gives it,\" a noun is needed as the thing given, so the adjective \"stable\" should be the noun \"stability.\"",
+  "full": "The kangaroo's tail acts as a powerful fifth limb that gives it stability when it walks slowly.",
+  "ex": {
+   "hint": "give + someone + noun",
+   "parse": [
+    [
+     "The kangaroo's tail",
+     "S"
+    ],
+    [
+     "acts",
+     "V"
+    ],
+    [
+     "as a powerful fifth limb",
+     "X"
+    ],
+    [
+     "that gives it stability",
+     "T"
+    ],
+    [
+     "when it walks slowly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The kangaroo's tail: subject"
+    ],
+    [
+     "T",
+     "gives it stability: verb + noun object"
+    ]
+   ],
+   "check": "Ask what job the word does: noun, verb, adjective or adverb",
+   "rule": "After give + person, use a noun (give it strength).",
+   "why": "the thing given is a noun, 'stability'",
+   "trap": {
+    "bad": "stable",
+    "badNote": "has the right meaning, but it is an adjective",
+    "good": "stability",
+    "goodNote": "noun 'stability'"
+   },
+   "others": {
+    "0": "as: preposition meaning 'in the role of'",
+    "1": "powerful: adjective before a noun",
+    "2": "fifth: ordinal number"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "gives",
+     "verb",
+     "verb of clause",
+     "singular"
+    ],
+    [
+     "it",
+     "pronoun",
+     "indirect object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "gives it + noun",
+    "verb + object + noun",
+    "noun as object"
+   ],
+   "ws": [
+    [
+     "gives it",
+     "needs a noun → stability"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Form after Modal or Auxiliary",
+  "qtype": "W11",
+  "sentenceParts": [
+   {
+    "text": "A heavy truck ",
+    "underline": false
+   },
+   {
+    "text": "can to transfer",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a great deal of kinetic energy ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a ",
+    "underline": false
+   },
+   {
+    "text": "collision",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "even",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " at low speed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "can to transfer",
+   "in",
+   "collision",
+   "even"
+  ],
+  "answer": 0,
+  "correction": "can to transfer → can transfer",
+  "explanation": "A modal is followed by the base verb without \"to,\" so \"can to transfer\" should be \"can transfer.\"",
+  "full": "A heavy truck can transfer a great deal of kinetic energy in a collision, even at low speed.",
+  "ex": {
+   "hint": "modal + base verb",
+   "parse": [
+    [
+     "A heavy truck",
+     "S"
+    ],
+    [
+     "can transfer",
+     "T"
+    ],
+    [
+     "a great deal of kinetic energy",
+     "O"
+    ],
+    [
+     "in a collision, even at low speed.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A heavy truck: subject"
+    ],
+    [
+     "T",
+     "can transfer: modal + base verb"
+    ]
+   ],
+   "check": "After can, may, must or will, check for the base verb",
+   "rule": "modal + base verb (no 'to').",
+   "why": "'can' needs 'transfer'",
+   "trap": {
+    "bad": "can to transfer",
+    "badNote": "looks like 'be able to', but a modal never takes 'to'",
+    "good": "can transfer",
+    "goodNote": "'can transfer'"
+   },
+   "others": {
+    "1": "in: preposition",
+    "2": "collision: noun",
+    "3": "even: adverb for emphasis"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "can",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "transfer",
+     "verb",
+     "base verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "can + base verb",
+    "will / may / must + base verb",
+    "no to after modals"
+   ],
+   "ws": [
+    [
+     "can",
+     "modal → base verb transfer"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "Red kangaroos ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "maintain",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " a ",
+    "underline": false
+   },
+   {
+    "text": "remarkable",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " fast pace for long distances ",
+    "underline": false
+   },
+   {
+    "text": "across",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " open plains.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "can",
+   "maintain",
+   "remarkable",
+   "across"
+  ],
+  "answer": 2,
+  "correction": "remarkable → remarkably",
+  "explanation": "The word describes the adjective \"fast,\" so it must be an adverb: \"remarkably fast.\"",
+  "full": "Red kangaroos can maintain a remarkably fast pace for long distances across open plains.",
+  "ex": {
+   "hint": "adverb + adjective",
+   "parse": [
+    [
+     "Red kangaroos",
+     "S"
+    ],
+    [
+     "can maintain",
+     "V"
+    ],
+    [
+     "a remarkably fast pace",
+     "T"
+    ],
+    [
+     "for long distances across open plains.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can maintain: verb"
+    ],
+    [
+     "T",
+     "a remarkably fast pace: adverb before an adjective"
+    ]
+   ],
+   "check": "Ask what the word describes",
+   "rule": "Adverbs describe adjectives (remarkably fast); adjectives describe nouns.",
+   "why": "it describes 'fast', so 'remarkably'",
+   "trap": {
+    "bad": "remarkable",
+    "badNote": "seems to describe 'pace', but it describes 'fast'",
+    "good": "remarkably",
+    "goodNote": "adverb 'remarkably'"
+   },
+   "others": {
+    "0": "can: modal",
+    "1": "maintain: base verb after a modal",
+    "3": "across: preposition"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "fast",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "pace",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "adverb + adjective",
+    "-ly before an adjective",
+    "remarkably fast"
+   ],
+   "ws": [
+    [
+     "fast pace",
+     "modifies adjective → remarkably"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "The kiln ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "not enough hot",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to melt the glaze, ",
+    "underline": false
+   },
+   {
+    "text": "so",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the pots ",
+    "underline": false
+   },
+   {
+    "text": "came",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " out dull.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "was",
+   "not enough hot",
+   "so",
+   "came"
+  ],
+  "answer": 1,
+  "correction": "not enough hot → not hot enough",
+  "explanation": "\"Enough\" comes after an adjective, so \"not enough hot\" should be \"not hot enough.\"",
+  "full": "The kiln was not hot enough to melt the glaze, so the pots came out dull.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "The kiln",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "not hot enough",
+     "T"
+    ],
+    [
+     "to melt the glaze, so the pots came out dull.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: linking verb"
+    ],
+    [
+     "T",
+     "not hot enough: adjective + enough"
+    ]
+   ],
+   "check": "Check where 'enough' sits",
+   "rule": "adjective + enough (hot enough); enough + noun (enough heat).",
+   "why": "'hot' is an adjective, so 'hot enough'",
+   "trap": {
+    "bad": "not enough hot",
+    "badNote": "uses the right words, but in the wrong order",
+    "good": "not hot enough",
+    "goodNote": "'hot enough'"
+   },
+   "others": {
+    "0": "was: past linking verb",
+    "2": "so: shows the result",
+    "3": "came: simple past"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "hot",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "to melt",
+     "infinitive",
+     "result",
+     "–"
+    ]
+   ],
+   "signals": [
+    "adjective + enough",
+    "enough + noun",
+    "too / enough + to"
+   ],
+   "ws": [
+    [
+     "hot enough to melt",
+     "adjective first → hot enough"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "During the breeding season, two rival males ",
+    "underline": false
+   },
+   {
+    "text": "may",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "box",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "themselves",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the right to mate with females.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "may",
+   "box",
+   "themselves",
+   "for"
+  ],
+  "answer": 2,
+  "correction": "themselves → each other",
+  "explanation": "Each male fights the other, so the reciprocal \"each other\" is needed, not the reflexive \"themselves.\"",
+  "full": "During the breeding season, two rival males may box each other for the right to mate with females.",
+  "ex": {
+   "hint": "between two → each other",
+   "parse": [
+    [
+     "During the breeding season,",
+     "X"
+    ],
+    [
+     "two rival males",
+     "S"
+    ],
+    [
+     "may box each other",
+     "T"
+    ],
+    [
+     "for the right to mate with females.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "two rival males: subject"
+    ],
+    [
+     "T",
+     "may box each other: reciprocal action"
+    ]
+   ],
+   "check": "Ask whether the action goes back to the subject or between the two",
+   "rule": "each other = between two; themselves = back to the subject.",
+   "why": "they box one another, so 'each other'",
+   "trap": {
+    "bad": "themselves",
+    "badNote": "is a pronoun for 'males', but it means each male boxes himself",
+    "good": "each other",
+    "goodNote": "'each other'"
+   },
+   "others": {
+    "0": "may: modal of possibility",
+    "1": "box: base verb after 'may'",
+    "3": "for: preposition of purpose"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "two rival males",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "box",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "each other",
+    "one another",
+    "two people acting on both"
+   ],
+   "ws": [
+    [
+     "two rival males may box",
+     "mutual action → each other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "guide",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " at the pottery ",
+    "underline": false
+   },
+   {
+    "text": "museum",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " explained to ",
+    "underline": false
+   },
+   {
+    "text": "we",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " visitors how the kiln ",
+    "underline": false
+   },
+   {
+    "text": "worked",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "guide",
+   "museum",
+   "we",
+   "worked"
+  ],
+  "answer": 2,
+  "correction": "we → us",
+  "explanation": "After the preposition \"to,\" an object pronoun is needed, so \"we\" should be \"us.\"",
+  "full": "The guide at the pottery museum explained to us visitors how the kiln worked.",
+  "ex": {
+   "hint": "preposition + object pronoun",
+   "parse": [
+    [
+     "The guide at the pottery museum",
+     "S"
+    ],
+    [
+     "explained",
+     "V"
+    ],
+    [
+     "to us visitors",
+     "T"
+    ],
+    [
+     "how the kiln worked.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "explained: verb"
+    ],
+    [
+     "T",
+     "to us visitors: object pronoun after 'to'"
+    ]
+   ],
+   "check": "Remove the noun after the pronoun and test it ('to us')",
+   "rule": "After a preposition: me, us, him, her, them.",
+   "why": "'to we' is wrong, so 'to us'",
+   "trap": {
+    "bad": "we",
+    "badNote": "sounds natural before 'visitors', but it is a subject pronoun",
+    "good": "us",
+    "goodNote": "object 'us'"
+   },
+   "others": {
+    "0": "guide: singular noun",
+    "1": "museum: noun",
+    "3": "worked: simple past"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "to",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "visitors",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "preposition + object pronoun",
+    "us / them / me",
+    "to us"
+   ],
+   "ws": [
+    [
+     "explained to",
+     "object pronoun → us"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Either",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the potter nor her apprentice ",
+    "underline": false
+   },
+   {
+    "text": "noticed",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " that the ",
+    "underline": false
+   },
+   {
+    "text": "kiln's",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " chimney ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " blocked.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Either",
+   "noticed",
+   "kiln's",
+   "was"
+  ],
+  "answer": 0,
+  "correction": "Either → Neither",
+  "explanation": "\"Nor\" pairs only with \"neither,\" so \"Either\" should be \"Neither.\"",
+  "full": "Neither the potter nor her apprentice noticed that the kiln's chimney was blocked.",
+  "ex": {
+   "hint": "neither ... nor",
+   "parse": [
+    [
+     "Neither the potter nor her apprentice",
+     "T"
+    ],
+    [
+     "noticed",
+     "V"
+    ],
+    [
+     "that the kiln's chimney was blocked.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Neither the potter nor her apprentice: paired subject"
+    ],
+    [
+     "V",
+     "noticed: main verb"
+    ]
+   ],
+   "check": "Check that both halves of the pair match",
+   "rule": "neither ... nor; either ... or; both ... and.",
+   "why": "'nor' needs 'Neither'",
+   "trap": {
+    "bad": "Either",
+    "badNote": "is a paired word, but it goes with 'or'",
+    "good": "Neither",
+    "goodNote": "'Neither'"
+   },
+   "others": {
+    "1": "noticed: simple past",
+    "2": "kiln's: possessive noun",
+    "3": "was: past verb for the chimney"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "nor",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "noticed",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "neither … nor",
+    "either … or",
+    "paired conjunctions"
+   ],
+   "ws": [
+    [
+     "nor her apprentice",
+     "pair with nor → Neither"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "The kinetic energy of a rifle bullet, ",
+    "underline": false
+   },
+   {
+    "text": "despite",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " its tiny mass, is ",
+    "underline": false
+   },
+   {
+    "text": "far",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "greater",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " than ",
+    "underline": false
+   },
+   {
+    "text": "a bowling ball",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " rolling slowly down a lane.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "despite",
+   "far",
+   "greater",
+   "a bowling ball"
+  ],
+  "answer": 3,
+  "correction": "a bowling ball → that of a bowling ball",
+  "explanation": "The sentence compares the energy of a bullet with a bowling ball itself. Energy must be compared with energy, so \"a bowling ball\" should be \"that of a bowling ball.\"",
+  "full": "The kinetic energy of a rifle bullet, despite its tiny mass, is far greater than that of a bowling ball rolling slowly down a lane.",
+  "ex": {
+   "hint": "energy of A than that of B",
+   "parse": [
+    [
+     "The kinetic energy of a rifle bullet,",
+     "S"
+    ],
+    [
+     "despite its tiny mass,",
+     "X"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "far greater",
+     "O"
+    ],
+    [
+     "than that of a bowling ball",
+     "T"
+    ],
+    [
+     "rolling slowly down a lane.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The kinetic energy: the thing compared"
+    ],
+    [
+     "T",
+     "that of a bowling ball: the energy of the ball"
+    ]
+   ],
+   "check": "Ask what is being compared: the energy or the object",
+   "rule": "Compare like with like: X of A than that of B.",
+   "why": "energy is compared with energy, so 'that of'",
+   "trap": {
+    "bad": "a bowling ball",
+    "badNote": "names the other object, but an object is not energy",
+    "good": "that of a bowling ball",
+    "goodNote": "'that of a bowling ball'"
+   },
+   "others": {
+    "0": "despite: preposition + noun 'its tiny mass'",
+    "1": "far: adverb that strengthens a comparative",
+    "2": "greater: comparative before 'than'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "kinetic energy",
+     "noun",
+     "thing compared",
+     "uncountable"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "than that of",
+    "those of for plurals",
+    "compare like with like"
+   ],
+   "ws": [
+    [
+     "The kinetic energy … than",
+     "same thing → that of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The elastic energy stored in the long tendons of a kangaroo's hind legs ",
+    "underline": false
+   },
+   {
+    "text": "account",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " for ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of the ",
+    "underline": false
+   },
+   {
+    "text": "remarkable",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " efficiency of its hopping, ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " studies of its gait have shown.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "account",
+   "much",
+   "remarkable",
+   "as"
+  ],
+  "answer": 0,
+  "correction": "account → accounts",
+  "explanation": "The subject is \"The elastic energy,\" which is singular; \"stored in the long tendons of a kangaroo's hind legs\" only describes it, so \"account\" should be \"accounts.\"",
+  "full": "The elastic energy stored in the long tendons of a kangaroo's hind legs accounts for much of the remarkable efficiency of its hopping, as studies of its gait have shown.",
+  "ex": {
+   "hint": "singular subject + verb-s",
+   "parse": [
+    [
+     "The elastic energy",
+     "S"
+    ],
+    [
+     "stored in the long tendons of a kangaroo's hind legs",
+     "X"
+    ],
+    [
+     "accounts for",
+     "T"
+    ],
+    [
+     "much of the remarkable efficiency of its hopping,",
+     "O"
+    ],
+    [
+     "as studies of its gait have shown.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The elastic energy: singular subject"
+    ],
+    [
+     "T",
+     "accounts for: singular verb"
+    ]
+   ],
+   "check": "Cross out the phrase between the subject and the verb",
+   "rule": "The verb agrees with the head noun, not with a noun in a phrase.",
+   "why": "'energy' is singular, so 'accounts'",
+   "trap": {
+    "bad": "account",
+    "badNote": "seems to agree with 'legs', but the subject is 'energy'",
+    "good": "accounts",
+    "goodNote": "singular 'accounts'"
+   },
+   "others": {
+    "1": "much: used with the uncountable 'efficiency'",
+    "2": "remarkable: adjective before a noun",
+    "3": "as: introduces a clause of comparison"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "energy",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "accounts for",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "noun + stored in …",
+    "phrase between subject and verb",
+    "singular subject"
+   ],
+   "ws": [
+    [
+     "The elastic energy",
+     "singular verb → accounts"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "Archaeologists ",
+    "underline": false
+   },
+   {
+    "text": "working",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " along an ancient river valley have ",
+    "underline": false
+   },
+   {
+    "text": "identified",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "buried",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " remains of several large ",
+    "underline": false
+   },
+   {
+    "text": "kiln",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " that once supplied pottery to nearby cities.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "working",
+   "identified",
+   "buried",
+   "kiln"
+  ],
+  "answer": 3,
+  "correction": "kiln → kilns",
+  "explanation": "After \"several,\" a plural noun is needed, so \"kiln\" should be \"kilns.\"",
+  "full": "Archaeologists working along an ancient river valley have identified the buried remains of several large kilns that once supplied pottery to nearby cities.",
+  "ex": {
+   "hint": "several + plural noun",
+   "parse": [
+    [
+     "Archaeologists working along an ancient river valley",
+     "S"
+    ],
+    [
+     "have identified",
+     "V"
+    ],
+    [
+     "the buried remains of",
+     "O"
+    ],
+    [
+     "several large kilns",
+     "T"
+    ],
+    [
+     "that once supplied pottery to nearby cities.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have identified: present perfect"
+    ],
+    [
+     "T",
+     "several large kilns: plural after 'several'"
+    ]
+   ],
+   "check": "After several, many or a few, check for a plural noun",
+   "rule": "several/many/a few + plural noun.",
+   "why": "'several' needs 'kilns'",
+   "trap": {
+    "bad": "kiln",
+    "badNote": "is the right noun, but it must be plural",
+    "good": "kilns",
+    "goodNote": "plural 'kilns'"
+   },
+   "others": {
+    "0": "working: participle describing archaeologists",
+    "1": "identified: past participle after 'have'",
+    "2": "buried: participle describing remains"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "several",
+     "adjective",
+     "quantifier",
+     "plural"
+    ],
+    [
+     "kilns",
+     "noun",
+     "object of of",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "several + plural",
+    "many / few + plural",
+    "quantifier + noun"
+   ],
+   "ws": [
+    [
+     "several large",
+     "plural noun → kilns"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W21",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "At birth, a joey, which ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " roughly the size of a jellybean, has ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " fur, ",
+    "underline": false
+   },
+   {
+    "text": "cannot",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "see",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ", and must crawl unaided into its mother's pouch.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "is",
+   "not",
+   "cannot",
+   "see"
+  ],
+  "answer": 1,
+  "correction": "not → no",
+  "explanation": "\"Not\" makes a verb negative, but here a word is needed before the noun \"fur,\" so \"not\" should be \"no.\"",
+  "full": "At birth, a joey, which is roughly the size of a jellybean, has no fur, cannot see, and must crawl unaided into its mother's pouch.",
+  "ex": {
+   "hint": "no + noun",
+   "parse": [
+    [
+     "At birth,",
+     "X"
+    ],
+    [
+     "a joey,",
+     "S"
+    ],
+    [
+     "which is roughly the size of a jellybean,",
+     "X"
+    ],
+    [
+     "has",
+     "V"
+    ],
+    [
+     "no fur,",
+     "T"
+    ],
+    [
+     "cannot see, and must crawl unaided into its mother's pouch.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "has: main verb"
+    ],
+    [
+     "T",
+     "no fur: no + noun"
+    ]
+   ],
+   "check": "Check whether a noun or a verb follows the negative",
+   "rule": "no + noun (no fur); not + verb or adjective (does not have).",
+   "why": "'fur' is a noun, so 'no'",
+   "trap": {
+    "bad": "not",
+    "badNote": "is a negative word, but it does not go before a noun",
+    "good": "no",
+    "goodNote": "'no fur'"
+   },
+   "others": {
+    "0": "is: singular verb for 'which' (the joey)",
+    "2": "cannot: negative modal",
+    "3": "see: base verb after 'cannot'"
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "fur",
+     "noun",
+     "object",
+     "uncountable"
+    ],
+    [
+     "has",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "no + noun",
+    "not + verb or adjective",
+    "has no"
+   ],
+   "ws": [
+    [
+     "has … fur",
+     "before a noun → no"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "Detailed ",
+    "underline": false
+   },
+   {
+    "text": "studies",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of kangaroo ",
+    "underline": false
+   },
+   {
+    "text": "locomotion",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " have ",
+    "underline": false
+   },
+   {
+    "text": "renewed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " engineers' interest ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " building legged robots that recycle energy with each stride.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "studies",
+   "locomotion",
+   "renewed",
+   "for"
+  ],
+  "answer": 3,
+  "correction": "for → in",
+  "explanation": "The noun \"interest\" is followed by \"in,\" so \"interest for\" should be \"interest in.\"",
+  "full": "Detailed studies of kangaroo locomotion have renewed engineers' interest in building legged robots that recycle energy with each stride.",
+  "ex": {
+   "hint": "interest in",
+   "parse": [
+    [
+     "Detailed studies of kangaroo locomotion",
+     "S"
+    ],
+    [
+     "have renewed",
+     "V"
+    ],
+    [
+     "engineers' interest in",
+     "T"
+    ],
+    [
+     "building legged robots that recycle energy with each stride.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have renewed: present perfect"
+    ],
+    [
+     "T",
+     "interest in: noun + its fixed preposition"
+    ]
+   ],
+   "check": "Check the preposition that goes with the noun",
+   "rule": "interest in, depend on, capable of, responsible for.",
+   "why": "'interest' takes 'in'",
+   "trap": {
+    "bad": "for",
+    "badNote": "sounds like purpose, but 'interest' always takes 'in'",
+    "good": "in",
+    "goodNote": "'interest in'"
+   },
+   "others": {
+    "0": "studies: plural subject",
+    "1": "locomotion: noun after 'of kangaroo'",
+    "2": "renewed: past participle after 'have'"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "interest",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "building",
+     "gerund",
+     "object of preposition",
+     "–"
+    ]
+   ],
+   "signals": [
+    "interest in",
+    "depend on",
+    "capable of"
+   ],
+   "ws": [
+    [
+     "engineers' interest",
+     "fixed preposition → in"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Among the many types of kilns ",
+    "underline": false
+   },
+   {
+    "text": "developed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " over the centuries, the anagama is ",
+    "underline": false
+   },
+   {
+    "text": "one of the most oldest",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " designs still ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "use",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "developed",
+   "one of the most oldest",
+   "in",
+   "use"
+  ],
+  "answer": 1,
+  "correction": "one of the most oldest → one of the oldest",
+  "explanation": "\"Oldest\" is already a superlative, so \"most\" must not be added; \"one of the most oldest\" should be \"one of the oldest.\"",
+  "full": "Among the many types of kilns developed over the centuries, the anagama is one of the oldest designs still in use.",
+  "ex": {
+   "hint": "no double superlative",
+   "parse": [
+    [
+     "Among the many types of kilns developed over the centuries,",
+     "X"
+    ],
+    [
+     "the anagama",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one of the oldest designs",
+     "T"
+    ],
+    [
+     "still in use.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the anagama: subject"
+    ],
+    [
+     "T",
+     "one of the oldest designs: superlative in a group"
+    ]
+   ],
+   "check": "Check that a superlative uses -est or most, never both",
+   "rule": "one of the + -est OR most + plural noun, never most + -est.",
+   "why": "'old' takes -est, so no 'most'",
+   "trap": {
+    "bad": "one of the most oldest",
+    "badNote": "'most' sounds stronger, but 'oldest' is already a superlative",
+    "good": "one of the oldest",
+    "goodNote": "'one of the oldest'"
+   },
+   "others": {
+    "0": "developed: participle describing kilns",
+    "2": "in: preposition",
+    "3": "use: noun in 'in use'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "oldest",
+     "adjective",
+     "superlative",
+     "–"
+    ],
+    [
+     "designs",
+     "noun",
+     "complement",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "one of the + -est",
+    "most or -est, not both",
+    "the most + long adjective"
+   ],
+   "ws": [
+    [
+     "one of the oldest",
+     "no most + -est → oldest"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "A swinging pendulum ",
+    "underline": false
+   },
+   {
+    "text": "reaches",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " top speed at ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " lowest point of its arc, where nearly all of its energy ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " kinetic.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "reaches",
+   "its",
+   "a",
+   "is"
+  ],
+  "answer": 2,
+  "correction": "a → the",
+  "explanation": "A superlative such as \"lowest\" names one single point, so it takes \"the,\" not \"a.\"",
+  "full": "A swinging pendulum reaches its top speed at the lowest point of its arc, where nearly all of its energy is kinetic.",
+  "ex": {
+   "hint": "the + superlative",
+   "parse": [
+    [
+     "A swinging pendulum",
+     "S"
+    ],
+    [
+     "reaches",
+     "V"
+    ],
+    [
+     "its top speed",
+     "O"
+    ],
+    [
+     "at the lowest point of its arc,",
+     "T"
+    ],
+    [
+     "where nearly all of its energy is kinetic.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "reaches: verb"
+    ],
+    [
+     "T",
+     "the lowest point: 'the' before a superlative"
+    ]
+   ],
+   "check": "Look at the article before a superlative",
+   "rule": "Use 'the' before a superlative (the lowest, the most).",
+   "why": "'lowest' needs 'the'",
+   "trap": {
+    "bad": "a",
+    "badNote": "looks like a normal article, but a superlative is always specific",
+    "good": "the",
+    "goodNote": "'the'"
+   },
+   "others": {
+    "0": "reaches: singular verb",
+    "1": "its: possessive for the pendulum",
+    "3": "is: singular verb for 'all of its energy'"
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "lowest",
+     "adjective",
+     "superlative",
+     "–"
+    ],
+    [
+     "point",
+     "noun",
+     "object of at",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the + superlative",
+    "the most / the -est",
+    "the lowest"
+   ],
+   "ws": [
+    [
+     "lowest point",
+     "superlative → the"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P81-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "Although kangaroos and wallabies ",
+    "underline": false
+   },
+   {
+    "text": "belong",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to the same family and ",
+    "underline": false
+   },
+   {
+    "text": "look",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " rather ",
+    "underline": false
+   },
+   {
+    "text": "similar",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", they differ in size, habitat, and ",
+    "underline": false
+   },
+   {
+    "text": "another",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " features.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "belong",
+   "look",
+   "similar",
+   "another"
+  ],
+  "answer": 3,
+  "correction": "another → other",
+  "explanation": "\"Another\" goes only with a singular noun, but \"features\" is plural, so \"another\" should be \"other.\"",
+  "full": "Although kangaroos and wallabies belong to the same family and look rather similar, they differ in size, habitat, and other features.",
+  "ex": {
+   "hint": "other + plural noun",
+   "parse": [
+    [
+     "Although kangaroos and wallabies belong to the same family and look rather similar,",
+     "X"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "differ",
+     "V"
+    ],
+    [
+     "in size, habitat, and other features.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "they: subject"
+    ],
+    [
+     "T",
+     "other features: 'other' before a plural noun"
+    ]
+   ],
+   "check": "Check whether the noun after other/another is singular or plural",
+   "rule": "another + singular noun; other + plural noun.",
+   "why": "'features' is plural, so 'other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means 'more', but it needs a singular noun",
+    "good": "other",
+    "goodNote": "'other'"
+   },
+   "others": {
+    "0": "belong: plural verb for the two animals",
+    "1": "look: linking verb",
+    "2": "similar: adjective after 'look'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "features",
+     "noun",
+     "object of in",
+     "plural"
+    ],
+    [
+     "other",
+     "adjective",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "other + plural",
+    "another + singular",
+    "and other …"
+   ],
+   "ws": [
+    [
+     "other features",
+     "plural noun → other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S01",
+  "part": "Part A: Structure",
+  "topic": "Missing Main Verb",
+  "qtype": "S02",
+  "question": "The California Gold Rush, which began after a discovery at Sutter's Mill, _______ thousands of fortune seekers to the West in 1849.",
+  "options": [
+   "it drew",
+   "which drew",
+   "drew",
+   "drawing"
+  ],
+  "answer": 2,
+  "explanation": "The subject \"The California Gold Rush\" is followed by a relative clause between commas, so the sentence still needs its main verb, and \"drew\" supplies it. \"It drew\" repeats the subject, and \"which drew\" adds another clause with no main verb.",
+  "full": "The California Gold Rush, which began after a discovery at Sutter's Mill, drew thousands of fortune seekers to the West in 1849.",
+  "ex": {
+   "hint": "subject + (relative clause) + main verb",
+   "parse": [
+    [
+     "The California Gold Rush,",
+     "S"
+    ],
+    [
+     "which began after a discovery at Sutter's Mill,",
+     "X"
+    ],
+    [
+     "drew",
+     "T"
+    ],
+    [
+     "thousands of fortune seekers",
+     "O"
+    ],
+    [
+     "to the West in 1849.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The California Gold Rush: subject"
+    ],
+    [
+     "T",
+     "drew: main verb (simple past)"
+    ]
+   ],
+   "check": "Cross out the clause between commas, then check that a main verb follows the subject",
+   "rule": "Every sentence needs a finite main verb; a relative clause does not count as one.",
+   "why": "'which began' is inside commas, so the main verb is 'drew'",
+   "trap": {
+    "bad": "which drew",
+    "badNote": "looks like it continues the relative clause, but then the sentence has no main verb",
+    "good": "drew",
+    "goodNote": "= finite past main verb"
+   },
+   "others": {
+    "0": "it drew = repeats the subject that is already there",
+    "1": "which drew = a second relative clause, still no main verb",
+    "3": "drawing = an -ing form cannot be the main verb alone"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The California Gold Rush",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "which began",
+     "relative clause",
+     "modifier",
+     "–"
+    ],
+    [
+     "drew",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "which … ,",
+    "clause between commas",
+    "subject + verb"
+   ],
+   "ws": [
+    [
+     "The California Gold Rush, which began",
+     "needs main verb → drew"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S02",
+  "part": "Part A: Structure",
+  "topic": "Cleft Sentence (It is / was ... that)",
+  "qtype": "S21",
+  "question": "It was in 1848 _______ gold was discovered at Sutter's Mill in California.",
+  "options": [
+   "which",
+   "when it",
+   "that",
+   "so"
+  ],
+  "answer": 2,
+  "explanation": "This is a cleft sentence that stresses the time: \"It was + focus + that + clause,\" so \"that\" is correct.",
+  "full": "It was in 1848 that gold was discovered at Sutter's Mill in California.",
+  "ex": {
+   "hint": "It was ... that ...",
+   "parse": [
+    [
+     "It was in 1848 that",
+     "T"
+    ],
+    [
+     "gold",
+     "S"
+    ],
+    [
+     "was discovered",
+     "V"
+    ],
+    [
+     "at Sutter's Mill in California.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It was in 1848 that: cleft frame"
+    ],
+    [
+     "S",
+     "gold: subject of the clause"
+    ],
+    [
+     "V",
+     "was discovered: passive verb"
+    ]
+   ],
+   "check": "If the sentence starts with 'It was + phrase', look for 'that'",
+   "rule": "It is/was + focused part + that + rest of the sentence.",
+   "why": "the cleft frame needs 'that'",
+   "trap": {
+    "bad": "which",
+    "badNote": "is a relative word, but a cleft sentence uses 'that'",
+    "good": "that",
+    "goodNote": "= cleft 'that'"
+   },
+   "others": {
+    "0": "which = does not complete the 'It was ... that' pattern",
+    "1": "when it = 'it' adds a second subject before 'gold'",
+    "3": "so = shows result, not the cleft pattern"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It was",
+     "verb",
+     "cleft opener",
+     "singular"
+    ],
+    [
+     "1848",
+     "noun",
+     "focus",
+     "–"
+    ],
+    [
+     "gold",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "it was … that",
+    "it is … that",
+    "cleft sentence"
+   ],
+   "ws": [
+    [
+     "It was in 1848",
+     "cleft → that"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S03",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Place Expression or so/neither",
+  "qtype": "S13",
+  "question": "Old Faithful attracts large crowds every summer, and so _______ the nearby Grand Prismatic Spring.",
+  "options": [
+   "is",
+   "do",
+   "has",
+   "does"
+  ],
+  "answer": 3,
+  "explanation": "After \"and so,\" the helper verb comes before the subject and matches the first verb. \"Attracts\" is simple present and \"the Grand Prismatic Spring\" is singular, so \"does\" is correct.",
+  "full": "Old Faithful attracts large crowds every summer, and so does the nearby Grand Prismatic Spring.",
+  "ex": {
+   "hint": "and so + helper + subject",
+   "parse": [
+    [
+     "Old Faithful",
+     "S"
+    ],
+    [
+     "attracts",
+     "V"
+    ],
+    [
+     "large crowds every summer,",
+     "O"
+    ],
+    [
+     "and so does the nearby Grand Prismatic Spring.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "attracts: simple present, singular"
+    ],
+    [
+     "T",
+     "so does the Spring: inverted helper + singular subject"
+    ]
+   ],
+   "check": "Match the helper after 'so' to the first verb",
+   "rule": "and so + do/does/did/is/has + subject (She sings, and so does he).",
+   "why": "'attracts' + singular subject, so 'does'",
+   "trap": {
+    "bad": "do",
+    "badNote": "is the right helper, but the subject is singular",
+    "good": "does",
+    "goodNote": "= singular 'does'"
+   },
+   "others": {
+    "0": "is = the first verb 'attracts' is not a form of 'be'",
+    "1": "do = the subject 'Spring' is singular",
+    "2": "has = the first verb is not a perfect tense"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "attracts",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "and so",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "Spring",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "and so",
+    "so + auxiliary + subject",
+    "neither + auxiliary"
+   ],
+   "ws": [
+    [
+     "attracts … and so",
+     "so + does + subject"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S04",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adjective Clause (participial phrase after a noun)",
+  "qtype": "S07",
+  "question": "Gold _______ in streams was often collected by miners with simple pans.",
+  "options": [
+   "it found",
+   "finding",
+   "was found",
+   "found"
+  ],
+  "answer": 3,
+  "explanation": "\"Found in streams\" is a reduced form of \"that was found in streams,\" and it describes \"Gold,\" so \"found\" is correct.",
+  "full": "Gold found in streams was often collected by miners with simple pans.",
+  "ex": {
+   "hint": "noun + V3 phrase",
+   "parse": [
+    [
+     "Gold",
+     "S"
+    ],
+    [
+     "found in streams",
+     "T"
+    ],
+    [
+     "was often collected",
+     "V"
+    ],
+    [
+     "by miners with simple pans.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Gold: subject"
+    ],
+    [
+     "T",
+     "found in streams: reduced passive clause"
+    ],
+    [
+     "V",
+     "was often collected: main verb"
+    ]
+   ],
+   "check": "If the sentence already has a main verb, the blank describes the noun",
+   "rule": "noun + V3 (= that was + V3): the gold found in streams.",
+   "why": "the gold was found, so 'found'",
+   "trap": {
+    "bad": "was found",
+    "badNote": "is passive, but the sentence already has a main verb",
+    "good": "found",
+    "goodNote": "= reduced clause"
+   },
+   "others": {
+    "0": "it found = adds a new subject and an active verb",
+    "1": "finding = active; the gold did not find anything",
+    "2": "was found = adds a second main verb before 'was collected'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Gold",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "found",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "was",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "noun + past participle",
+    "was collected",
+    "reduced clause"
+   ],
+   "ws": [
+    [
+     "Gold … was often collected",
+     "reduced clause → found"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S05",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ most geckos have no eyelids, they clean their eyes by licking them with their tongues.",
+  "options": [
+   "Despite",
+   "Because of",
+   "Because",
+   "Due to"
+  ],
+  "answer": 2,
+  "explanation": "A full clause follows the blank, \"most geckos have no eyelids,\" and it gives a reason, so the conjunction \"Because\" is correct.",
+  "full": "Because most geckos have no eyelids, they clean their eyes by licking them with their tongues.",
+  "ex": {
+   "hint": "Because + S + V",
+   "parse": [
+    [
+     "Because most geckos have no eyelids,",
+     "T"
+    ],
+    [
+     "they",
+     "S"
+    ],
+    [
+     "clean",
+     "V"
+    ],
+    [
+     "their eyes",
+     "O"
+    ],
+    [
+     "by licking them with their tongues.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Because + clause: reason"
+    ],
+    [
+     "S",
+     "they: the geckos"
+    ],
+    [
+     "V",
+     "clean: main verb"
+    ]
+   ],
+   "check": "Check whether a clause or a noun follows",
+   "rule": "because + S + V; because of/due to + noun.",
+   "why": "a clause follows, so 'Because'",
+   "trap": {
+    "bad": "Because of",
+    "badNote": "has the right meaning, but it needs a noun",
+    "good": "Because",
+    "goodNote": "= conjunction + clause"
+   },
+   "others": {
+    "0": "Despite = needs a noun and shows contrast",
+    "1": "Because of = needs a noun, not a clause",
+    "3": "Due to = needs a noun, not a clause"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "geckos",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "have",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "they clean",
+     "clause",
+     "main clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "because",
+    "since",
+    "as"
+   ],
+   "ws": [
+    [
+     "they clean their eyes",
+     "reason clause → because"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S06",
+  "part": "Part A: Structure",
+  "topic": "Concession (no matter how / however + adjective)",
+  "qtype": "S36",
+  "question": "_______ a prospector worked, there was no guarantee of finding gold.",
+  "options": [
+   "However hard",
+   "How hard",
+   "No matter hard",
+   "However hardly"
+  ],
+  "answer": 0,
+  "explanation": "\"However + adverb + subject + verb\" means \"no matter how hard,\" so \"However hard\" is correct.",
+  "full": "However hard a prospector worked, there was no guarantee of finding gold.",
+  "ex": {
+   "hint": "However + adverb + S + V",
+   "parse": [
+    [
+     "However hard a prospector worked,",
+     "T"
+    ],
+    [
+     "there was",
+     "V"
+    ],
+    [
+     "no guarantee of finding gold.",
+     "S"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "However hard: concession"
+    ],
+    [
+     "S",
+     "no guarantee: subject after 'there was'"
+    ]
+   ],
+   "check": "If 'however' starts a clause, check the word after it",
+   "rule": "However/No matter how + adjective or adverb + S + V.",
+   "why": "'hard' is the adverb of 'worked', so 'However hard'",
+   "trap": {
+    "bad": "However hardly",
+    "badNote": "looks like an adverb form, but 'hardly' means almost not",
+    "good": "However hard",
+    "goodNote": "= However + hard"
+   },
+   "others": {
+    "1": "How hard = a question or exclamation, not a concession",
+    "2": "No matter hard = needs 'how' after 'no matter'",
+    "3": "However hardly = 'hardly' means 'almost not'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "However hard",
+     "adverb",
+     "linker",
+     "–"
+    ],
+    [
+     "worked",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "there was",
+     "verb",
+     "main clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "however + adjective",
+    "no matter how",
+    "whatever"
+   ],
+   "ws": [
+    [
+     "no guarantee",
+     "however hard + clause"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S07",
+  "part": "Part A: Structure",
+  "topic": "Adverb Placement (only, even, hardly, ever)",
+  "qtype": "S40",
+  "question": "Old Faithful _______ fails to erupt within two hours of its last eruption.",
+  "options": [
+   "hardly ever",
+   "hardly never",
+   "ever hardly",
+   "never hardly"
+  ],
+  "answer": 0,
+  "explanation": "\"Hardly ever\" means \"almost never\" and goes before the main verb, so \"hardly ever fails\" is correct.",
+  "full": "Old Faithful hardly ever fails to erupt within two hours of its last eruption.",
+  "ex": {
+   "hint": "hardly ever + verb",
+   "parse": [
+    [
+     "Old Faithful",
+     "S"
+    ],
+    [
+     "hardly ever",
+     "T"
+    ],
+    [
+     "fails",
+     "V"
+    ],
+    [
+     "to erupt within two hours of its last eruption.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Old Faithful: subject"
+    ],
+    [
+     "T",
+     "hardly ever: frequency adverb before the verb"
+    ],
+    [
+     "V",
+     "fails: main verb"
+    ]
+   ],
+   "check": "With hardly, check for a second negative word",
+   "rule": "hardly ever = almost never; never use hardly + never.",
+   "why": "'hardly' is already negative, so 'ever'",
+   "trap": {
+    "bad": "hardly never",
+    "badNote": "sounds strong, but it is a double negative",
+    "good": "hardly ever",
+    "goodNote": "= hardly ever"
+   },
+   "others": {
+    "1": "hardly never = double negative",
+    "2": "ever hardly = wrong order; 'hardly' comes first",
+    "3": "never hardly = double negative and wrong order"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "hardly ever",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "fails",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "hardly ever",
+    "seldom",
+    "rarely"
+   ],
+   "ws": [
+    [
+     "Old Faithful … fails",
+     "adverb before verb → hardly ever"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S08",
+  "part": "Part A: Structure",
+  "topic": "Conditional Sentence (if-clause tense)",
+  "qtype": "S14",
+  "question": "If gold _______ been discovered at Sutter's Mill, San Francisco might have remained a small town for many more years.",
+  "options": [
+   "did not",
+   "has not",
+   "would not have",
+   "had not"
+  ],
+  "answer": 3,
+  "explanation": "The result \"might have remained\" is past unreal, so the if-clause needs the past perfect: \"had not been discovered.\"",
+  "full": "If gold had not been discovered at Sutter's Mill, San Francisco might have remained a small town for many more years.",
+  "ex": {
+   "hint": "If + had + V3, might have + V3",
+   "parse": [
+    [
+     "If gold had not been discovered at Sutter's Mill,",
+     "T"
+    ],
+    [
+     "San Francisco",
+     "S"
+    ],
+    [
+     "might have remained",
+     "V"
+    ],
+    [
+     "a small town for many more years.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "had not been discovered: past perfect condition"
+    ],
+    [
+     "V",
+     "might have remained: past unreal result"
+    ]
+   ],
+   "check": "If the result has 'might have' or 'would have', look for 'had' in the if-clause",
+   "rule": "Third conditional: If + had + V3, would/might/could have + V3.",
+   "why": "past unreal result, so 'had not'",
+   "trap": {
+    "bad": "would not have",
+    "badNote": "is a past unreal form, but it goes in the result clause",
+    "good": "had not",
+    "goodNote": "= past perfect"
+   },
+   "others": {
+    "0": "did not = 'did' cannot go before 'been'",
+    "1": "has not = present perfect cannot follow 'If' in a past unreal condition",
+    "2": "would not have = 'would' belongs in the result, not the if-clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "had not been",
+     "verb",
+     "verb (if-clause)",
+     "–"
+    ],
+    [
+     "might have remained",
+     "verb",
+     "result verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "might have + past participle",
+    "if + had + past participle",
+    "would have"
+   ],
+   "ws": [
+    [
+     "might have remained",
+     "past unreal → had not been"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S09",
+  "part": "Part A: Structure",
+  "topic": "So / Such ... That",
+  "qtype": "S19",
+  "question": "Inside a geyser, the pressure of the superheated water becomes _______ it forces a column of water high into the air.",
+  "options": [
+   "such great that",
+   "so great as",
+   "so great that",
+   "too great that"
+  ],
+  "answer": 2,
+  "explanation": "\"So + adjective + that + clause\" shows a result, and \"great\" is an adjective with no noun after it, so \"so great that\" is correct.",
+  "full": "Inside a geyser, the pressure of the superheated water becomes so great that it forces a column of water high into the air.",
+  "ex": {
+   "hint": "so + adjective + that",
+   "parse": [
+    [
+     "Inside a geyser,",
+     "X"
+    ],
+    [
+     "the pressure of the superheated water",
+     "S"
+    ],
+    [
+     "becomes",
+     "V"
+    ],
+    [
+     "so great that",
+     "T"
+    ],
+    [
+     "it forces a column of water high into the air.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the pressure: subject"
+    ],
+    [
+     "V",
+     "becomes: linking verb"
+    ],
+    [
+     "T",
+     "so great that: result"
+    ]
+   ],
+   "check": "Check whether a noun follows the adjective",
+   "rule": "so + adjective + that; such + (a) + adjective + noun + that.",
+   "why": "no noun after 'great', so 'so ... that'",
+   "trap": {
+    "bad": "such great that",
+    "badNote": "has the result idea, but 'such' needs a noun",
+    "good": "so great that",
+    "goodNote": "= so + adjective"
+   },
+   "others": {
+    "0": "such great that = 'such' needs a noun ('such great force')",
+    "1": "so great as = 'so ... as' does not introduce a result clause",
+    "3": "too great that = 'too' takes 'to + verb', not 'that'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "becomes",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "so great",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "that it forces",
+     "clause",
+     "result clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "so + adjective + that",
+    "such + noun + that",
+    "too … to"
+   ],
+   "ws": [
+    [
+     "becomes … it forces",
+     "so + adjective + that"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S10",
+  "part": "Part A: Structure",
+  "topic": "Elliptical Comparison (than do / than that of)",
+  "qtype": "S38",
+  "question": "The sticking force of a gecko's foot is far greater than _______ of a human fingertip.",
+  "options": [
+   "those",
+   "that",
+   "it",
+   "one"
+  ],
+  "answer": 1,
+  "explanation": "The sentence compares one force with another force. \"Force\" is singular, so \"that of a human fingertip\" is correct.",
+  "full": "The sticking force of a gecko's foot is far greater than that of a human fingertip.",
+  "ex": {
+   "hint": "singular noun → that of",
+   "parse": [
+    [
+     "The sticking force of a gecko's foot",
+     "S"
+    ],
+    [
+     "is far greater",
+     "V"
+    ],
+    [
+     "than that of a human fingertip.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The sticking force: singular, thing compared"
+    ],
+    [
+     "T",
+     "that of a human fingertip: the force of a fingertip"
+    ]
+   ],
+   "check": "Ask what is compared, and whether it is singular or plural",
+   "rule": "Use that of for a singular noun and those of for a plural noun.",
+   "why": "'force' is singular, so 'that'",
+   "trap": {
+    "bad": "those",
+    "badNote": "has the right idea, but 'those' is plural",
+    "good": "that",
+    "goodNote": "= that of"
+   },
+   "others": {
+    "0": "those = 'force' is singular",
+    "2": "it = cannot be followed by 'of' here",
+    "3": "one = would need 'the one'; 'that of' is the standard form"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "force",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "greater than",
+     "adjective",
+     "comparison",
+     "–"
+    ],
+    [
+     "that",
+     "pronoun",
+     "replaces force",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "greater than",
+    "that of",
+    "those of"
+   ],
+   "ws": [
+    [
+     "The sticking force … greater than",
+     "singular noun → that of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S11",
+  "part": "Part A: Structure",
+  "topic": "Equality Comparison (as ... as, the same ... as)",
+  "qtype": "S17",
+  "question": "Although Iceland's Strokkur erupts every few minutes, its columns of water seldom climb _______ those of Steamboat Geyser, the tallest active geyser in the world.",
+  "options": [
+   "as high as",
+   "as higher as",
+   "as high than",
+   "so high that"
+  ],
+  "answer": 0,
+  "explanation": "An equal comparison uses \"as + plain form + as,\" so \"as high as those of Steamboat Geyser\" is correct.",
+  "full": "Although Iceland's Strokkur erupts every few minutes, its columns of water seldom climb as high as those of Steamboat Geyser, the tallest active geyser in the world.",
+  "ex": {
+   "hint": "as + adjective + as",
+   "parse": [
+    [
+     "Although Iceland's Strokkur erupts every few minutes,",
+     "X"
+    ],
+    [
+     "its columns of water",
+     "S"
+    ],
+    [
+     "seldom climb",
+     "V"
+    ],
+    [
+     "as high as those of Steamboat Geyser,",
+     "T"
+    ],
+    [
+     "the tallest active geyser in the world.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its columns of water: subject"
+    ],
+    [
+     "V",
+     "seldom climb: verb"
+    ],
+    [
+     "T",
+     "as high as: equal comparison"
+    ]
+   ],
+   "check": "If you see 'as' before an adjective or adverb, look for a second 'as'",
+   "rule": "as + adjective/adverb + as; never as ... than.",
+   "why": "'as high' must end with 'as'",
+   "trap": {
+    "bad": "as high than",
+    "badNote": "mixes two patterns, 'as ... as' and '-er than'",
+    "good": "as high as",
+    "goodNote": "= as ... as"
+   },
+   "others": {
+    "1": "as higher as = 'as ... as' takes the plain form",
+    "2": "as high than = 'as' must pair with 'as', not 'than'",
+    "3": "so high that = needs a clause after 'that', not 'those of'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "columns",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "climb",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "those",
+     "pronoun",
+     "replaces columns",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "as high as",
+    "as … as",
+    "those of"
+   ],
+   "ws": [
+    [
+     "seldom climb",
+     "as + adverb + as"
+    ],
+    [
+     "columns … those",
+     "plural → those of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S12",
+  "part": "Part A: Structure",
+  "topic": "Double Comparative (the more ..., the more ...)",
+  "qtype": "S16",
+  "question": "The deeper the miners had to tunnel to reach the gold-bearing quartz, _______ and more dangerous their work became.",
+  "options": [
+   "costlier",
+   "the costlier",
+   "the most costly",
+   "the more costlier"
+  ],
+  "answer": 1,
+  "explanation": "A double comparative uses \"the + comparative ..., the + comparative ...,\" so \"the costlier and more dangerous\" is correct.",
+  "full": "The deeper the miners had to tunnel to reach the gold-bearing quartz, the costlier and more dangerous their work became.",
+  "ex": {
+   "hint": "the -er ..., the -er ...",
+   "parse": [
+    [
+     "The deeper the miners had to tunnel to reach the gold-bearing quartz,",
+     "X"
+    ],
+    [
+     "the costlier and more dangerous",
+     "T"
+    ],
+    [
+     "their work",
+     "S"
+    ],
+    [
+     "became.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the costlier and more dangerous: second comparative"
+    ],
+    [
+     "S",
+     "their work: subject"
+    ],
+    [
+     "V",
+     "became: verb"
+    ]
+   ],
+   "check": "If the sentence starts with 'The + comparative', match it in the second part",
+   "rule": "The + comparative ..., the + comparative ... (The longer, the better).",
+   "why": "the second part needs 'the costlier'",
+   "trap": {
+    "bad": "the more costlier",
+    "badNote": "has 'the', but it uses 'more' and -er together",
+    "good": "the costlier",
+    "goodNote": "= the + one comparative form"
+   },
+   "others": {
+    "0": "costlier = the second part needs 'the'",
+    "2": "the most costly = superlative does not fit this pattern",
+    "3": "the more costlier = double comparative ('more' + -er)"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The deeper",
+     "adjective",
+     "comparative",
+     "–"
+    ],
+    [
+     "the costlier",
+     "adjective",
+     "comparative",
+     "–"
+    ],
+    [
+     "became",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "the deeper",
+    "the + comparative … the + comparative",
+    "the more … the more"
+   ],
+   "ws": [
+    [
+     "The deeper",
+     "the + comparative → the costlier"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S13",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "Inspired by the microscopic hairs on gecko toes, engineers have succeeded in _______ dry adhesive tapes that can be peeled off without leaving any residue.",
+  "options": [
+   "develop",
+   "to develop",
+   "developed",
+   "developing"
+  ],
+  "answer": 3,
+  "explanation": "\"Succeed in\" ends with a preposition, and a preposition is followed by a gerund, so \"developing\" is correct.",
+  "full": "Inspired by the microscopic hairs on gecko toes, engineers have succeeded in developing dry adhesive tapes that can be peeled off without leaving any residue.",
+  "ex": {
+   "hint": "preposition + V-ing",
+   "parse": [
+    [
+     "Inspired by the microscopic hairs on gecko toes,",
+     "X"
+    ],
+    [
+     "engineers",
+     "S"
+    ],
+    [
+     "have succeeded",
+     "V"
+    ],
+    [
+     "in developing",
+     "T"
+    ],
+    [
+     "dry adhesive tapes that can be peeled off without leaving any residue.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have succeeded: verb that takes 'in'"
+    ],
+    [
+     "T",
+     "in developing: preposition + gerund"
+    ]
+   ],
+   "check": "Check the word before the blank: is it a preposition?",
+   "rule": "succeed in / insist on / be capable of + V-ing.",
+   "why": "'in' is a preposition, so 'developing'",
+   "trap": {
+    "bad": "to develop",
+    "badNote": "sounds natural after many verbs, but 'succeed' takes 'in + -ing'",
+    "good": "developing",
+    "goodNote": "= gerund after a preposition"
+   },
+   "others": {
+    "0": "develop = a base verb cannot follow 'in'",
+    "1": "to develop = a preposition cannot be followed by an infinitive",
+    "2": "developed = a past form cannot follow 'in'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "succeeded",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "in",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "developing",
+     "gerund",
+     "object of preposition",
+     "–"
+    ]
+   ],
+   "signals": [
+    "succeed in",
+    "in + -ing",
+    "interested in"
+   ],
+   "ws": [
+    [
+     "succeeded in",
+     "preposition + gerund → developing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S14",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "Klondike prospectors, _______ had to haul about a ton of supplies over the Chilkoot Pass, often made the climb dozens of times.",
+  "options": [
+   "whom most",
+   "most of whom",
+   "most of them",
+   "most of who"
+  ],
+  "answer": 1,
+  "explanation": "The clause needs a relative pronoun after \"most of,\" and an object form follows a preposition, so \"most of whom\" is correct.",
+  "full": "Klondike prospectors, most of whom had to haul about a ton of supplies over the Chilkoot Pass, often made the climb dozens of times.",
+  "ex": {
+   "hint": "quantifier + of + whom/which",
+   "parse": [
+    [
+     "Klondike prospectors,",
+     "S"
+    ],
+    [
+     "most of whom had to haul about a ton of supplies over the Chilkoot Pass,",
+     "T"
+    ],
+    [
+     "often made",
+     "V"
+    ],
+    [
+     "the climb dozens of times.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Klondike prospectors: subject"
+    ],
+    [
+     "T",
+     "most of whom ...: non-defining relative clause"
+    ],
+    [
+     "V",
+     "often made: main verb"
+    ]
+   ],
+   "check": "If a quantifier like most, some or all comes before the blank, look for 'of whom' or 'of which'",
+   "rule": "most/some/all/many of + whom (people) / which (things).",
+   "why": "after 'of', use 'whom', not 'them'",
+   "trap": {
+    "bad": "most of them",
+    "badNote": "has the right meaning, but 'them' cannot join two clauses",
+    "good": "most of whom",
+    "goodNote": "= most of whom"
+   },
+   "others": {
+    "0": "whom most = wrong order; the pattern is 'most of whom'",
+    "2": "most of them = 'them' makes a second clause with no connector",
+    "3": "most of who = after a preposition, use 'whom'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "prospectors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "whom",
+     "pronoun",
+     "object of of",
+     "plural"
+    ],
+    [
+     "made",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "most of whom",
+    "some of which",
+    "of + whom/which"
+   ],
+   "ws": [
+    [
+     "Klondike prospectors, … often made",
+     "relative clause → most of whom"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-S15",
+  "part": "Part A: Structure",
+  "topic": "Appositive",
+  "qtype": "S08",
+  "question": "Geyserite, _______, builds up around the vents of geysers as dissolved silica settles out of the cooling water.",
+  "options": [
+   "a form of opaline silica",
+   "it is a form of opaline silica",
+   "is a form of opaline silica",
+   "which a form of opaline silica"
+  ],
+  "answer": 0,
+  "explanation": "Between the commas, a noun phrase can rename \"Geyserite.\" The appositive \"a form of opaline silica\" is correct because the sentence already has its verb, \"builds up.\"",
+  "full": "Geyserite, a form of opaline silica, builds up around the vents of geysers as dissolved silica settles out of the cooling water.",
+  "ex": {
+   "hint": "noun, + noun phrase, + verb",
+   "parse": [
+    [
+     "Geyserite,",
+     "S"
+    ],
+    [
+     "a form of opaline silica,",
+     "T"
+    ],
+    [
+     "builds up",
+     "V"
+    ],
+    [
+     "around the vents of geysers as dissolved silica settles out of the cooling water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Geyserite: subject"
+    ],
+    [
+     "T",
+     "a form of opaline silica: appositive"
+    ],
+    [
+     "V",
+     "builds up: main verb"
+    ]
+   ],
+   "check": "If the sentence already has a main verb, the part between commas is often an appositive",
+   "rule": "An appositive is a noun phrase that renames the noun before it, with no verb.",
+   "why": "the main verb is 'builds up', so the blank has no verb",
+   "trap": {
+    "bad": "is a form of opaline silica",
+    "badNote": "gives the right fact, but it adds a second verb",
+    "good": "a form of opaline silica",
+    "goodNote": "= appositive"
+   },
+   "others": {
+    "1": "it is a form of opaline silica = a full clause cannot sit between commas without a connector",
+    "2": "is a form of opaline silica = adds a second main verb",
+    "3": "which a form of opaline silica = 'which' needs a verb ('which is')"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Geyserite",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "a form",
+     "noun",
+     "appositive",
+     "singular"
+    ],
+    [
+     "builds",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "noun, noun phrase,",
+    "appositive",
+    "between commas"
+   ],
+   "ws": [
+    [
+     "Geyserite, … builds",
+     "appositive noun phrase"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If a geyser's ",
+    "underline": false
+   },
+   {
+    "text": "vent",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " is blocked ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " rocks, pressure ",
+    "underline": false
+   },
+   {
+    "text": "would build",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "up",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " underground.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "vent",
+   "by",
+   "would build",
+   "up"
+  ],
+  "answer": 2,
+  "correction": "would build → will build",
+  "explanation": "The if-clause is a real present condition, \"is blocked,\" so the result takes \"will\": \"will build.\"",
+  "full": "If a geyser's vent is blocked by rocks, pressure will build up underground.",
+  "ex": {
+   "hint": "If + present, will + base verb",
+   "parse": [
+    [
+     "If a geyser's vent is blocked by rocks,",
+     "X"
+    ],
+    [
+     "pressure",
+     "S"
+    ],
+    [
+     "will build",
+     "T"
+    ],
+    [
+     "up underground.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "pressure: subject"
+    ],
+    [
+     "T",
+     "will build: real future result"
+    ]
+   ],
+   "check": "Match the result verb to the tense of the if-clause",
+   "rule": "First conditional: If + present, will + base verb.",
+   "why": "'is blocked' is present, so 'will build'",
+   "trap": {
+    "bad": "would build",
+    "badNote": "is a result form, but it goes with an unreal if-clause",
+    "good": "will build",
+    "goodNote": "'will build'"
+   },
+   "others": {
+    "0": "vent: noun",
+    "1": "by: preposition (agent)",
+    "3": "up: particle of 'build up'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "is blocked",
+     "verb",
+     "verb (if-clause)",
+     "singular"
+    ],
+    [
+     "pressure",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "will build",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + present",
+    "will + base verb",
+    "unless"
+   ],
+   "ws": [
+    [
+     "If … is blocked",
+     "real condition → will build"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "Neither",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the miners nor ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " families ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "prepared",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " for the long Klondike winter.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Neither",
+   "their",
+   "was",
+   "prepared"
+  ],
+  "answer": 2,
+  "correction": "was → were",
+  "explanation": "With \"neither ... nor,\" the verb agrees with the nearer subject, \"their families,\" which is plural, so \"was\" should be \"were.\"",
+  "full": "Neither the miners nor their families were prepared for the long Klondike winter.",
+  "ex": {
+   "hint": "neither A nor B + verb agrees with B",
+   "parse": [
+    [
+     "Neither the miners nor their families",
+     "S"
+    ],
+    [
+     "were",
+     "T"
+    ],
+    [
+     "prepared for the long Klondike winter.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "their families: nearer subject, plural"
+    ],
+    [
+     "T",
+     "were: plural verb"
+    ]
+   ],
+   "check": "With neither/nor, find the subject nearest the verb",
+   "rule": "Neither A nor B: the verb agrees with B.",
+   "why": "'families' is plural, so 'were'",
+   "trap": {
+    "bad": "was",
+    "badNote": "looks right after 'Neither', but the nearer subject decides",
+    "good": "were",
+    "goodNote": "plural 'were'"
+   },
+   "others": {
+    "0": "Neither: pairs with 'nor'",
+    "1": "their: possessive for 'the miners'",
+    "3": "prepared: past participle used as an adjective"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Neither",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "families",
+     "noun",
+     "nearer subject",
+     "plural"
+    ],
+    [
+     "were",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "neither … nor",
+    "either … or",
+    "not only … but also"
+   ],
+   "ws": [
+    [
+     "Neither the miners nor their families",
+     "nearer plural → were"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun-Antecedent Agreement",
+  "qtype": "W03",
+  "sentenceParts": [
+   {
+    "text": "Most geckos shed ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " skin ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " few weeks and often ",
+    "underline": false
+   },
+   {
+    "text": "eat",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "it",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " afterward.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "its",
+   "every",
+   "eat",
+   "it"
+  ],
+  "answer": 0,
+  "correction": "its → their",
+  "explanation": "The pronoun refers to \"Most geckos,\" which is plural, so \"its\" should be \"their.\"",
+  "full": "Most geckos shed their skin every few weeks and often eat it afterward.",
+  "ex": {
+   "hint": "plural noun → their",
+   "parse": [
+    [
+     "Most geckos",
+     "S"
+    ],
+    [
+     "shed",
+     "V"
+    ],
+    [
+     "their skin",
+     "T"
+    ],
+    [
+     "every few weeks and often eat it afterward.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Most geckos: plural subject"
+    ],
+    [
+     "T",
+     "their skin: plural possessive"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to",
+   "rule": "A pronoun agrees with its antecedent in number.",
+   "why": "'geckos' is plural, so 'their'",
+   "trap": {
+    "bad": "its",
+    "badNote": "sounds natural next to 'skin', but it refers to plural 'geckos'",
+    "good": "their",
+    "goodNote": "'their'"
+   },
+   "others": {
+    "1": "every: 'every few weeks'",
+    "2": "eat: plural verb with 'geckos'",
+    "3": "it: refers to the skin"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "geckos",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "their",
+     "pronoun",
+     "possessive",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "most + plural noun",
+    "their",
+    "its"
+   ],
+   "ws": [
+    [
+     "Most geckos",
+     "plural → their"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "Hot water ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " steam ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the geyser ",
+    "underline": false
+   },
+   {
+    "text": "rise",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "among",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the two rocky ridges.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "and",
+   "from",
+   "rise",
+   "among"
+  ],
+  "answer": 3,
+  "correction": "among → between",
+  "explanation": "\"Between\" is used for two things and \"among\" for three or more. There are two ridges, so \"among\" should be \"between.\"",
+  "full": "Hot water and steam from the geyser rise between the two rocky ridges.",
+  "ex": {
+   "hint": "two → between",
+   "parse": [
+    [
+     "Hot water and steam from the geyser",
+     "S"
+    ],
+    [
+     "rise",
+     "V"
+    ],
+    [
+     "between the two rocky ridges.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Hot water and steam: plural subject"
+    ],
+    [
+     "T",
+     "between the two ridges: two things"
+    ]
+   ],
+   "check": "Count the things after the preposition",
+   "rule": "between two; among three or more.",
+   "why": "'two ridges' needs 'between'",
+   "trap": {
+    "bad": "among",
+    "badNote": "is a real preposition of place, but it is for three or more",
+    "good": "between",
+    "goodNote": "'between'"
+   },
+   "others": {
+    "0": "and: joins two nouns",
+    "1": "from: preposition",
+    "2": "rise: plural verb for 'water and steam'"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "the two",
+     "number",
+     "modifier",
+     "plural"
+    ],
+    [
+     "ridges",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "between",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the two",
+    "between … and",
+    "among three or more"
+   ],
+   "ws": [
+    [
+     "the two rocky ridges",
+     "two things → between"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W05",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "Visitors ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Yellowstone ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "find",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the eruptions of Old Faithful ",
+    "underline": false
+   },
+   {
+    "text": "amazed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "to",
+   "often",
+   "find",
+   "amazed"
+  ],
+  "answer": 3,
+  "correction": "amazed → amazing",
+  "explanation": "The eruptions cause the feeling of amazement; they do not feel it, so the -ing adjective \"amazing\" is needed.",
+  "full": "Visitors to Yellowstone often find the eruptions of Old Faithful amazing.",
+  "ex": {
+   "hint": "causes the feeling → -ing",
+   "parse": [
+    [
+     "Visitors to Yellowstone",
+     "S"
+    ],
+    [
+     "often find",
+     "V"
+    ],
+    [
+     "the eruptions of Old Faithful",
+     "O"
+    ],
+    [
+     "amazing.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "the eruptions: the thing that causes the feeling"
+    ],
+    [
+     "T",
+     "amazing: -ing adjective"
+    ]
+   ],
+   "check": "Ask who feels it and what causes it",
+   "rule": "-ing = causes the feeling; -ed = feels it (amazing show, amazed visitors).",
+   "why": "the eruptions cause it, so 'amazing'",
+   "trap": {
+    "bad": "amazed",
+    "badNote": "is the right word family, but it describes the person who feels",
+    "good": "amazing",
+    "goodNote": "'amazing'"
+   },
+   "others": {
+    "0": "to: preposition",
+    "1": "often: adverb",
+    "2": "find: plural verb"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "find",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "eruptions",
+     "noun",
+     "object",
+     "plural"
+    ],
+    [
+     "amazing",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "find + object + adjective",
+    "-ing = causes the feeling",
+    "-ed = feels it"
+   ],
+   "ws": [
+    [
+     "find the eruptions",
+     "cause of feeling → amazing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "miners",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "returned back",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to San Francisco ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " gold.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "miners",
+   "returned back",
+   "with",
+   "their"
+  ],
+  "answer": 1,
+  "correction": "returned back → returned",
+  "explanation": "\"Return\" already means \"go back,\" so \"returned back\" is redundant.",
+  "full": "The miners returned to San Francisco with their gold.",
+  "ex": {
+   "hint": "no repeated meaning",
+   "parse": [
+    [
+     "The miners",
+     "S"
+    ],
+    [
+     "returned",
+     "T"
+    ],
+    [
+     "to San Francisco with their gold.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The miners: subject"
+    ],
+    [
+     "T",
+     "returned: no extra 'back'"
+    ]
+   ],
+   "check": "Look for words that repeat the meaning of another",
+   "rule": "Avoid redundancy (return back, repeat again).",
+   "why": "'return' already means go back",
+   "trap": {
+    "bad": "returned back",
+    "badNote": "sounds natural in speech, but it says the same thing twice",
+    "good": "returned",
+    "goodNote": "'returned'"
+   },
+   "others": {
+    "0": "miners: plural noun",
+    "2": "with: preposition",
+    "3": "their: possessive for 'miners'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "returned",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "return back",
+    "repeat back",
+    "redundancy"
+   ],
+   "ws": [
+    [
+     "returned … to San Francisco",
+     "no back → returned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "Thousands of ",
+    "underline": false
+   },
+   {
+    "text": "people",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "traveled",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " north ",
+    "underline": false
+   },
+   {
+    "text": "on search",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " gold in 1897.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "people",
+   "traveled",
+   "on search",
+   "of"
+  ],
+  "answer": 2,
+  "correction": "on search → in search",
+  "explanation": "The fixed expression is \"in search of,\" so \"on search of\" should be \"in search of.\"",
+  "full": "Thousands of people traveled north in search of gold in 1897.",
+  "ex": {
+   "hint": "in search of",
+   "parse": [
+    [
+     "Thousands of people",
+     "S"
+    ],
+    [
+     "traveled",
+     "V"
+    ],
+    [
+     "north",
+     "X"
+    ],
+    [
+     "in search of gold in 1897.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "traveled: verb"
+    ],
+    [
+     "T",
+     "in search of: fixed expression"
+    ]
+   ],
+   "check": "Check the preposition in common fixed phrases",
+   "rule": "in search of, in charge of, by accident, on purpose.",
+   "why": "the phrase is 'in search of'",
+   "trap": {
+    "bad": "on search",
+    "badNote": "is a common preposition, but the fixed phrase uses 'in'",
+    "good": "in search",
+    "goodNote": "'in search'"
+   },
+   "others": {
+    "0": "people: plural noun",
+    "1": "traveled: simple past",
+    "3": "of: part of 'in search of'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "traveled",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "search",
+     "noun",
+     "fixed phrase",
+     "singular"
+    ],
+    [
+     "gold",
+     "noun",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "in search of",
+    "in charge of",
+    "in favor of"
+   ],
+   "ws": [
+    [
+     "search of gold",
+     "fixed phrase → in search of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "Old Faithful it",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "erupts",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "roughly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " ninety minutes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Old Faithful it",
+   "erupts",
+   "roughly",
+   "every"
+  ],
+  "answer": 0,
+  "correction": "Old Faithful it → Old Faithful",
+  "explanation": "\"Old Faithful\" is already the subject, so the extra pronoun \"it\" must go.",
+  "full": "Old Faithful erupts roughly every ninety minutes.",
+  "ex": {
+   "hint": "one subject only",
+   "parse": [
+    [
+     "Old Faithful",
+     "T"
+    ],
+    [
+     "erupts",
+     "V"
+    ],
+    [
+     "roughly every ninety minutes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Old Faithful: the only subject"
+    ],
+    [
+     "V",
+     "erupts: main verb"
+    ]
+   ],
+   "check": "Check whether the subject is repeated by a pronoun",
+   "rule": "A clause has one subject; do not repeat it with he, she, it or they.",
+   "why": "'it' repeats 'Old Faithful'",
+   "trap": {
+    "bad": "Old Faithful it",
+    "badNote": "is common in speech, but it gives the verb two subjects",
+    "good": "Old Faithful",
+    "goodNote": "'Old Faithful'"
+   },
+   "others": {
+    "1": "erupts: singular verb",
+    "2": "roughly: adverb (about)",
+    "3": "every: 'every ninety minutes'"
+   },
+   "trole": "S",
+   "words": [
+    [
+     "Old Faithful",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "erupts",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "noun + pronoun",
+    "double subject",
+    "one subject only"
+   ],
+   "ws": [
+    [
+     "Old Faithful … erupts",
+     "one subject → Old Faithful"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "When threatened, many geckos ",
+    "underline": false
+   },
+   {
+    "text": "dropping",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " their tails, ",
+    "underline": false
+   },
+   {
+    "text": "freeze",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in place, or ",
+    "underline": false
+   },
+   {
+    "text": "flee",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "quickly",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " into a crack.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "dropping",
+   "freeze",
+   "flee",
+   "quickly"
+  ],
+  "answer": 0,
+  "correction": "dropping → drop",
+  "explanation": "The three verbs in the list must be parallel: \"drop,\" \"freeze,\" and \"flee.\"",
+  "full": "When threatened, many geckos drop their tails, freeze in place, or flee quickly into a crack.",
+  "ex": {
+   "hint": "parallel verbs",
+   "parse": [
+    [
+     "When threatened,",
+     "X"
+    ],
+    [
+     "many geckos",
+     "S"
+    ],
+    [
+     "drop their tails, freeze in place, or flee",
+     "T"
+    ],
+    [
+     "quickly into a crack.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many geckos: subject"
+    ],
+    [
+     "T",
+     "drop, freeze, or flee: three parallel present verbs"
+    ]
+   ],
+   "check": "In a list, check that every item has the same form",
+   "rule": "Items joined by and/or must have the same grammatical form.",
+   "why": "'freeze' and 'flee' need 'drop'",
+   "trap": {
+    "bad": "dropping",
+    "badNote": "is a verb form, but it does not match 'freeze' and 'flee'",
+    "good": "drop",
+    "goodNote": "'drop'"
+   },
+   "others": {
+    "1": "freeze: present verb",
+    "2": "flee: present verb",
+    "3": "quickly: adverb for 'flee'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "geckos",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "freeze",
+     "verb",
+     "parallel verb",
+     "plural"
+    ],
+    [
+     "flee",
+     "verb",
+     "parallel verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "a, b, or c",
+    "parallel verbs",
+    "and/or"
+   ],
+   "ws": [
+    [
+     "freeze in place, or flee",
+     "parallel verb → drop"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "In 1849 ",
+    "underline": false
+   },
+   {
+    "text": "alone",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "hundred of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ships ",
+    "underline": false
+   },
+   {
+    "text": "arrived",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " in San Francisco ",
+    "underline": false
+   },
+   {
+    "text": "harbor",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "alone",
+   "hundred of",
+   "arrived",
+   "harbor"
+  ],
+  "answer": 1,
+  "correction": "hundred of → hundreds of",
+  "explanation": "An unspecified large number uses the plural \"hundreds of,\" so \"hundred of\" should be \"hundreds of.\"",
+  "full": "In 1849 alone, hundreds of ships arrived in San Francisco harbor.",
+  "ex": {
+   "hint": "hundreds of + plural noun",
+   "parse": [
+    [
+     "In 1849 alone,",
+     "X"
+    ],
+    [
+     "hundreds of ships",
+     "T"
+    ],
+    [
+     "arrived",
+     "V"
+    ],
+    [
+     "in San Francisco harbor.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "hundreds of ships: plural subject"
+    ],
+    [
+     "V",
+     "arrived: main verb"
+    ]
+   ],
+   "check": "With hundred, thousand or dozen, check for a number before it",
+   "rule": "two hundred ships; hundreds of ships.",
+   "why": "no number before it, so 'hundreds of'",
+   "trap": {
+    "bad": "hundred of",
+    "badNote": "looks like the number word, but without a number it must be plural",
+    "good": "hundreds of",
+    "goodNote": "'hundreds of'"
+   },
+   "others": {
+    "0": "alone: 'in 1849 alone' = only in 1849",
+    "2": "arrived: simple past",
+    "3": "harbor: noun"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "hundreds",
+     "noun",
+     "quantity",
+     "plural"
+    ],
+    [
+     "ships",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "hundreds of",
+    "thousands of",
+    "millions of"
+   ],
+   "ws": [
+    [
+     "of ships",
+     "no number before → hundreds of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "eruptions",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of Strokkur are far more frequent ",
+    "underline": false
+   },
+   {
+    "text": "than Old Faithful",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " they are ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " shorter.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "eruptions",
+   "than Old Faithful",
+   "but",
+   "much"
+  ],
+  "answer": 1,
+  "correction": "than Old Faithful → than those of Old Faithful",
+  "explanation": "The sentence compares eruptions with eruptions, not with a geyser, so \"than Old Faithful\" should be \"than those of Old Faithful.\"",
+  "full": "The eruptions of Strokkur are far more frequent than those of Old Faithful, but they are much shorter.",
+  "ex": {
+   "hint": "compare like with like",
+   "parse": [
+    [
+     "The eruptions of Strokkur",
+     "S"
+    ],
+    [
+     "are far more frequent",
+     "V"
+    ],
+    [
+     "than those of Old Faithful,",
+     "T"
+    ],
+    [
+     "but they are much shorter.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The eruptions: plural, thing compared"
+    ],
+    [
+     "T",
+     "those of Old Faithful: the eruptions of Old Faithful"
+    ]
+   ],
+   "check": "Ask what two things are compared",
+   "rule": "Compare the same kinds of things: those of / that of.",
+   "why": "eruptions vs. eruptions, so 'those of'",
+   "trap": {
+    "bad": "than Old Faithful",
+    "badNote": "is short and natural, but it compares eruptions with a geyser",
+    "good": "than those of Old Faithful",
+    "goodNote": "'than those of Old Faithful'"
+   },
+   "others": {
+    "0": "eruptions: plural noun",
+    "2": "but: shows contrast",
+    "3": "much: makes the comparative stronger"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "eruptions",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "more frequent than",
+     "adjective",
+     "comparison",
+     "–"
+    ],
+    [
+     "those",
+     "pronoun",
+     "replaces eruptions",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "more … than",
+    "those of",
+    "that of"
+   ],
+   "ws": [
+    [
+     "The eruptions of Strokkur",
+     "compare eruptions → those of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "Public ",
+    "underline": false
+   },
+   {
+    "text": "interest for",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " geckos ",
+    "underline": false
+   },
+   {
+    "text": "has grown",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " since engineers ",
+    "underline": false
+   },
+   {
+    "text": "began",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " copying ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " sticky feet.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "interest for",
+   "has grown",
+   "began",
+   "their"
+  ],
+  "answer": 0,
+  "correction": "interest for → interest in",
+  "explanation": "The noun \"interest\" takes the preposition \"in,\" so \"interest for\" should be \"interest in.\"",
+  "full": "Public interest in geckos has grown since engineers began copying their sticky feet.",
+  "ex": {
+   "hint": "interest in",
+   "parse": [
+    [
+     "Public interest in geckos",
+     "T"
+    ],
+    [
+     "has grown",
+     "V"
+    ],
+    [
+     "since engineers began copying their sticky feet.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "interest in geckos: noun + preposition"
+    ],
+    [
+     "V",
+     "has grown: present perfect with 'since'"
+    ]
+   ],
+   "check": "Check the preposition after the noun",
+   "rule": "interest in, reason for, effect on, demand for.",
+   "why": "'interest' takes 'in'",
+   "trap": {
+    "bad": "interest for",
+    "badNote": "is a preposition, but not the one 'interest' takes",
+    "good": "interest in",
+    "goodNote": "'interest in'"
+   },
+   "others": {
+    "1": "has grown: present perfect with 'since'",
+    "2": "began: simple past in the since-clause",
+    "3": "their: possessive for 'geckos'"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "interest",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "in",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "geckos",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "interest in",
+    "interested in",
+    "belief in"
+   ],
+   "ws": [
+    [
+     "interest … geckos",
+     "noun + preposition → interest in"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "Coloma, ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " village ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the American River ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " gold was first found in 1848, ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " now part of a state historic park.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "the",
+   "on",
+   "which",
+   "is"
+  ],
+  "answer": 2,
+  "correction": "which → where",
+  "explanation": "The clause \"gold was first found\" is complete and tells about a place, so the relative adverb \"where\" is needed, not \"which.\"",
+  "full": "Coloma, the village on the American River where gold was first found in 1848, is now part of a state historic park.",
+  "ex": {
+   "hint": "place + where + complete clause",
+   "parse": [
+    [
+     "Coloma,",
+     "S"
+    ],
+    [
+     "the village on the American River where gold was first found in 1848,",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "now part of a state historic park.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Coloma: subject"
+    ],
+    [
+     "T",
+     "where gold was first found: clause about a place"
+    ],
+    [
+     "V",
+     "is: main verb"
+    ]
+   ],
+   "check": "Check whether the clause after the relative word is complete",
+   "rule": "place + where + S + V; which + clause missing a subject or object.",
+   "why": "the clause is complete, so 'where'",
+   "trap": {
+    "bad": "which",
+    "badNote": "often follows a place noun, but it needs a clause with a missing subject or object",
+    "good": "where",
+    "goodNote": "'where'"
+   },
+   "others": {
+    "0": "the: article",
+    "1": "on: preposition",
+    "3": "is: singular verb for 'Coloma'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "village",
+     "noun",
+     "place",
+     "singular"
+    ],
+    [
+     "where",
+     "adverb",
+     "relative linker",
+     "–"
+    ],
+    [
+     "gold was first found",
+     "clause",
+     "full clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "where + full clause",
+    "in which",
+    "which + missing part"
+   ],
+   "ws": [
+    [
+     "the village … gold was first found",
+     "place + full clause → where"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "Most of the tourists ",
+    "underline": false
+   },
+   {
+    "text": "had never saw",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a geyser before, so ",
+    "underline": false
+   },
+   {
+    "text": "they",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " gasped ",
+    "underline": false
+   },
+   {
+    "text": "when",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " Old Faithful ",
+    "underline": false
+   },
+   {
+    "text": "erupted",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "had never saw",
+   "they",
+   "when",
+   "erupted"
+  ],
+  "answer": 0,
+  "correction": "had never saw → had never seen",
+  "explanation": "The past perfect is \"had + past participle,\" and the past participle of \"see\" is \"seen,\" so \"had never saw\" should be \"had never seen.\"",
+  "full": "Most of the tourists had never seen a geyser before, so they gasped when Old Faithful erupted.",
+  "ex": {
+   "hint": "had + V3 (see-saw-seen)",
+   "parse": [
+    [
+     "Most of the tourists",
+     "S"
+    ],
+    [
+     "had never seen",
+     "T"
+    ],
+    [
+     "a geyser before,",
+     "O"
+    ],
+    [
+     "so they gasped when Old Faithful erupted.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Most of the tourists: subject"
+    ],
+    [
+     "T",
+     "had never seen: past perfect"
+    ]
+   ],
+   "check": "After had, has or have, check for the past participle",
+   "rule": "see-saw-seen; go-went-gone; take-took-taken.",
+   "why": "'had' needs 'seen'",
+   "trap": {
+    "bad": "had never saw",
+    "badNote": "is a past form, but 'had' needs the past participle",
+    "good": "had never seen",
+    "goodNote": "'had never seen'"
+   },
+   "others": {
+    "1": "they: refers to 'the tourists'",
+    "2": "when: time conjunction",
+    "3": "erupted: simple past"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "seen",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + past participle",
+    "never",
+    "before"
+   ],
+   "ws": [
+    [
+     "had never",
+     "past perfect → seen"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "Many of the ",
+    "underline": false
+   },
+   {
+    "text": "thermal",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " pools ",
+    "underline": false
+   },
+   {
+    "text": "near",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Old Faithful are ",
+    "underline": false
+   },
+   {
+    "text": "enough hot",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cause severe burns, so visitors must stay on the boardwalks.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "thermal",
+   "near",
+   "enough hot",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "enough hot → hot enough",
+  "explanation": "\"Enough\" comes after an adjective, so \"enough hot\" should be \"hot enough.\"",
+  "full": "Many of the thermal pools near Old Faithful are hot enough to cause severe burns, so visitors must stay on the boardwalks.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "Many of the thermal pools near Old Faithful",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "hot enough",
+     "T"
+    ],
+    [
+     "to cause severe burns, so visitors must stay on the boardwalks.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many of the thermal pools: subject"
+    ],
+    [
+     "T",
+     "hot enough: adjective + enough"
+    ]
+   ],
+   "check": "With 'enough', check whether it describes an adjective or a noun",
+   "rule": "adjective + enough (hot enough); enough + noun (enough heat).",
+   "why": "'enough' goes after the adjective",
+   "trap": {
+    "bad": "enough hot",
+    "badNote": "uses the right words, but the order is wrong",
+    "good": "hot enough",
+    "goodNote": "'hot enough'"
+   },
+   "others": {
+    "0": "thermal: adjective (heated by the earth)",
+    "1": "near: preposition",
+    "3": "to: infinitive after 'enough'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "pools",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "hot",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "enough",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "adjective + enough",
+    "enough + noun",
+    "to + verb"
+   ],
+   "ws": [
+    [
+     "hot … to cause",
+     "adjective + enough → hot enough"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "Because so few exist worldwide, geysers ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "among",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "rarest",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " natural ",
+    "underline": false
+   },
+   {
+    "text": "phenomenon",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " on Earth.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "are",
+   "among",
+   "rarest",
+   "phenomenon"
+  ],
+  "answer": 3,
+  "correction": "phenomenon → phenomena",
+  "explanation": "After \"among the rarest,\" a plural noun is needed, and the plural of \"phenomenon\" is \"phenomena.\"",
+  "full": "Because so few exist worldwide, geysers are among the rarest natural phenomena on Earth.",
+  "ex": {
+   "hint": "among + plural (phenomenon → phenomena)",
+   "parse": [
+    [
+     "Because so few exist worldwide,",
+     "X"
+    ],
+    [
+     "geysers",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "among the rarest natural phenomena",
+     "T"
+    ],
+    [
+     "on Earth.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are: plural verb"
+    ],
+    [
+     "T",
+     "natural phenomena: irregular plural"
+    ]
+   ],
+   "check": "After among or many, check for the plural form",
+   "rule": "phenomenon/phenomena, criterion/criteria, nucleus/nuclei.",
+   "why": "'among' needs 'phenomena'",
+   "trap": {
+    "bad": "phenomenon",
+    "badNote": "is the right word, but it is singular",
+    "good": "phenomena",
+    "goodNote": "plural 'phenomena'"
+   },
+   "others": {
+    "0": "are: plural verb for 'geysers'",
+    "1": "among: preposition for a group",
+    "2": "rarest: superlative"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "geysers",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "among",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "phenomena",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "among the",
+    "one of the",
+    "phenomenon/phenomena"
+   ],
+   "ws": [
+    [
+     "among the rarest",
+     "plural noun → phenomena"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "As the easy gold ",
+    "underline": false
+   },
+   {
+    "text": "ran",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " out, ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " miners ",
+    "underline": false
+   },
+   {
+    "text": "could",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " earn ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " living by panning alone.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "ran",
+   "less",
+   "could",
+   "a"
+  ],
+  "answer": 1,
+  "correction": "less → fewer",
+  "explanation": "\"Miners\" is a countable plural noun, so \"fewer\" is needed, not \"less.\"",
+  "full": "As the easy gold ran out, fewer miners could earn a living by panning alone.",
+  "ex": {
+   "hint": "fewer + countable plural",
+   "parse": [
+    [
+     "As the easy gold ran out,",
+     "X"
+    ],
+    [
+     "fewer miners",
+     "T"
+    ],
+    [
+     "could earn",
+     "V"
+    ],
+    [
+     "a living by panning alone.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "fewer miners: countable plural subject"
+    ],
+    [
+     "V",
+     "could earn: modal + verb"
+    ]
+   ],
+   "check": "Ask whether the noun can be counted",
+   "rule": "fewer + countable plural; less + uncountable (fewer miners, less gold).",
+   "why": "'miners' can be counted, so 'fewer'",
+   "trap": {
+    "bad": "less",
+    "badNote": "means a smaller amount, but it is for uncountable nouns",
+    "good": "fewer",
+    "goodNote": "'fewer'"
+   },
+   "others": {
+    "0": "ran: past of 'run out'",
+    "2": "could: modal",
+    "3": "a: 'earn a living'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "fewer",
+     "adjective",
+     "quantifier",
+     "–"
+    ],
+    [
+     "miners",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "fewer + plural noun",
+    "less + uncountable noun",
+    "many/much"
+   ],
+   "ws": [
+    [
+     "miners",
+     "countable plural → fewer"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "The gecko's ",
+    "underline": false
+   },
+   {
+    "text": "remarkable",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " grip depends not only on millions of microscopic hairs ",
+    "underline": false
+   },
+   {
+    "text": "and also",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on the weak attractive forces ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " act between molecules ",
+    "underline": false
+   },
+   {
+    "text": "at",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " very close range.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "remarkable",
+   "and also",
+   "that",
+   "at"
+  ],
+  "answer": 1,
+  "correction": "and also → but also",
+  "explanation": "\"Not only\" pairs with \"but also,\" so \"and also\" should be \"but also.\"",
+  "full": "The gecko's remarkable grip depends not only on millions of microscopic hairs but also on the weak attractive forces that act between molecules at very close range.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "The gecko's remarkable grip",
+     "S"
+    ],
+    [
+     "depends",
+     "V"
+    ],
+    [
+     "not only on millions of microscopic hairs but also on the weak attractive forces",
+     "T"
+    ],
+    [
+     "that act between molecules at very close range.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "depends: main verb"
+    ],
+    [
+     "T",
+     "not only ... but also: paired conjunction"
+    ]
+   ],
+   "check": "If you see 'not only', look for 'but also'",
+   "rule": "not only ... but also; both ... and; either ... or.",
+   "why": "'not only' needs 'but also'",
+   "trap": {
+    "bad": "and also",
+    "badNote": "sounds natural for adding ideas, but 'not only' pairs with 'but'",
+    "good": "but also",
+    "goodNote": "'but also'"
+   },
+   "others": {
+    "0": "remarkable: adjective",
+    "2": "that: relative pronoun for 'forces'",
+    "3": "at: 'at close range'"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "not only",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "but also",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "depends",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "not only … but also",
+    "both … and",
+    "either … or"
+   ],
+   "ws": [
+    [
+     "not only",
+     "paired linker → but also"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "Two mining partners often relied on ",
+    "underline": false
+   },
+   {
+    "text": "each another",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " for everything, ",
+    "underline": false
+   },
+   {
+    "text": "taking",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " turns digging and washing gravel and ",
+    "underline": false
+   },
+   {
+    "text": "dividing",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " equally whatever gold ",
+    "underline": false
+   },
+   {
+    "text": "they",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " found.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "each another",
+   "taking",
+   "dividing",
+   "they"
+  ],
+  "answer": 0,
+  "correction": "each another → each other",
+  "explanation": "The reciprocal pronoun is \"each other\" or \"one another\"; \"each another\" mixes the two forms and is not standard English.",
+  "full": "Two mining partners often relied on each other for everything, taking turns digging and washing gravel and dividing equally whatever gold they found.",
+  "ex": {
+   "hint": "each other / one another, never each another",
+   "parse": [
+    [
+     "Two mining partners",
+     "S"
+    ],
+    [
+     "often relied on",
+     "V"
+    ],
+    [
+     "each other",
+     "T"
+    ],
+    [
+     "for everything, taking turns digging and washing gravel and dividing equally whatever gold they found.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Two mining partners: subject"
+    ],
+    [
+     "T",
+     "each other: reciprocal pronoun, object of 'relied on'"
+    ]
+   ],
+   "check": "Check that the reciprocal pronoun has one of its two fixed forms",
+   "rule": "Reciprocal pronouns: each other or one another (two fixed forms).",
+   "why": "'each another' blends two forms, so 'each other'",
+   "trap": {
+    "bad": "each another",
+    "badNote": "sounds close to 'one another', but 'each' must be followed by 'other'",
+    "good": "each other",
+    "goodNote": "'each other'"
+   },
+   "others": {
+    "1": "taking: participle ('taking turns')",
+    "2": "dividing: parallel with 'taking'",
+    "3": "they: refers to the partners"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "partners",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "relied on",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "each other",
+     "pronoun",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "each other",
+    "one another",
+    "reciprocal pronoun"
+   ],
+   "ws": [
+    [
+     "relied on",
+     "reciprocal → each other"
+    ],
+    [
+     "Two mining partners",
+     "two people → each other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "Because this ",
+    "underline": false
+   },
+   {
+    "text": "tiny",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " gecko ",
+    "underline": false
+   },
+   {
+    "text": "lives",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " only on a remote island, ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ancestors ",
+    "underline": false
+   },
+   {
+    "text": "may have float",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " there on drifting vegetation.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "tiny",
+   "lives",
+   "its",
+   "may have float"
+  ],
+  "answer": 3,
+  "correction": "may have float → may have floated",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" so \"may have float\" should be \"may have floated.\"",
+  "full": "Because this tiny gecko lives only on a remote island, its ancestors may have floated there on drifting vegetation.",
+  "ex": {
+   "hint": "may have + V3",
+   "parse": [
+    [
+     "Because this tiny gecko lives only on a remote island,",
+     "X"
+    ],
+    [
+     "its ancestors",
+     "S"
+    ],
+    [
+     "may have floated",
+     "T"
+    ],
+    [
+     "there on drifting vegetation.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its ancestors: subject"
+    ],
+    [
+     "T",
+     "may have floated: possibility about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "may/might/must have + V3 = a guess about the past.",
+   "why": "'have' needs 'floated'",
+   "trap": {
+    "bad": "may have float",
+    "badNote": "is the base verb, but 'have' needs the past participle",
+    "good": "may have floated",
+    "goodNote": "'may have floated'"
+   },
+   "others": {
+    "0": "tiny: adjective",
+    "1": "lives: singular present verb",
+    "2": "its: possessive for 'this gecko'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "may",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "have",
+     "verb",
+     "auxiliary",
+     "–"
+    ],
+    [
+     "floated",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "may have + past participle",
+    "must have",
+    "could have"
+   ],
+   "ws": [
+    [
+     "may have",
+     "past participle → floated"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "In the ",
+    "underline": false
+   },
+   {
+    "text": "first",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " months of the rush, prospectors ",
+    "underline": false
+   },
+   {
+    "text": "scarcely never",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "needed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " to dig deep, because flakes of gold ",
+    "underline": false
+   },
+   {
+    "text": "lay",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " exposed in the gravel of the streambeds.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "first",
+   "scarcely never",
+   "needed",
+   "lay"
+  ],
+  "answer": 1,
+  "correction": "scarcely never → scarcely ever",
+  "explanation": "\"Scarcely\" is already negative, so it cannot be used with \"never\"; the correct form is \"scarcely ever.\"",
+  "full": "In the first months of the rush, prospectors scarcely ever needed to dig deep, because flakes of gold lay exposed in the gravel of the streambeds.",
+  "ex": {
+   "hint": "no double negative",
+   "parse": [
+    [
+     "In the first months of the rush,",
+     "X"
+    ],
+    [
+     "prospectors",
+     "S"
+    ],
+    [
+     "scarcely ever",
+     "T"
+    ],
+    [
+     "needed",
+     "V"
+    ],
+    [
+     "to dig deep, because flakes of gold lay exposed in the gravel of the streambeds.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "prospectors: subject"
+    ],
+    [
+     "T",
+     "scarcely ever: one negative only"
+    ],
+    [
+     "V",
+     "needed: main verb"
+    ]
+   ],
+   "check": "With scarcely, hardly or barely, check for a second negative",
+   "rule": "scarcely/hardly/barely + ever/any, not + never/no.",
+   "why": "'scarcely' is negative, so 'ever'",
+   "trap": {
+    "bad": "scarcely never",
+    "badNote": "sounds emphatic, but it is a double negative",
+    "good": "scarcely ever",
+    "goodNote": "'scarcely ever'"
+   },
+   "others": {
+    "0": "first: ordinal",
+    "2": "needed: simple past",
+    "3": "lay: past of 'lie' (to rest)"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "scarcely",
+     "adverb",
+     "negative modifier",
+     "–"
+    ],
+    [
+     "ever",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "needed",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "scarcely ever",
+    "hardly any",
+    "no double negative"
+   ],
+   "ws": [
+    [
+     "scarcely",
+     "negative word → ever"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "Gold seekers who ",
+    "underline": false
+   },
+   {
+    "text": "sailed",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " from New York around Cape Horn ",
+    "underline": false
+   },
+   {
+    "text": "faced",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "six-months",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " voyage to San Francisco.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "sailed",
+   "faced",
+   "a",
+   "six-months"
+  ],
+  "answer": 3,
+  "correction": "six-months → six-month",
+  "explanation": "When a number + noun is used as an adjective before a noun, the noun stays singular: \"a six-month voyage.\"",
+  "full": "Gold seekers who sailed from New York around Cape Horn faced a six-month voyage to San Francisco.",
+  "ex": {
+   "hint": "number-noun adjective is singular",
+   "parse": [
+    [
+     "Gold seekers who sailed from New York around Cape Horn",
+     "S"
+    ],
+    [
+     "faced",
+     "V"
+    ],
+    [
+     "a six-month voyage",
+     "T"
+    ],
+    [
+     "to San Francisco.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "faced: main verb"
+    ],
+    [
+     "T",
+     "six-month: compound adjective, singular"
+    ]
+   ],
+   "check": "If a number + noun comes before another noun, check for -s",
+   "rule": "a five-year plan, a ten-dollar bill, a six-month voyage.",
+   "why": "before 'voyage', 'six-month'",
+   "trap": {
+    "bad": "six-months",
+    "badNote": "looks logical because there are six months, but compound adjectives take no -s",
+    "good": "six-month",
+    "goodNote": "'six-month'"
+   },
+   "others": {
+    "0": "sailed: simple past",
+    "1": "faced: main verb, simple past",
+    "2": "a: article for 'voyage'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "a",
+     "article",
+     "determiner",
+     "singular"
+    ],
+    [
+     "six-month",
+     "adjective",
+     "modifier",
+     "singular"
+    ],
+    [
+     "voyage",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "number-noun adjective",
+    "a ten-year plan",
+    "no -s before a noun"
+   ],
+   "ws": [
+    [
+     "a … voyage",
+     "compound adjective → six-month"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "A gecko's ",
+    "underline": false
+   },
+   {
+    "text": "regenerated",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " tail is usually not ",
+    "underline": false
+   },
+   {
+    "text": "as flexible than",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the original, because ",
+    "underline": false
+   },
+   {
+    "text": "it",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " contains a rod of cartilage ",
+    "underline": false
+   },
+   {
+    "text": "rather",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " than true vertebrae.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "regenerated",
+   "as flexible than",
+   "it",
+   "rather"
+  ],
+  "answer": 1,
+  "correction": "as flexible than → as flexible as",
+  "explanation": "An equal comparison uses \"as ... as,\" so \"as flexible than\" should be \"as flexible as.\"",
+  "full": "A gecko's regenerated tail is usually not as flexible as the original, because it contains a rod of cartilage rather than true vertebrae.",
+  "ex": {
+   "hint": "as + adjective + as",
+   "parse": [
+    [
+     "A gecko's regenerated tail",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "usually not as flexible as the original,",
+     "T"
+    ],
+    [
+     "because it contains a rod of cartilage rather than true vertebrae.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "A gecko's regenerated tail: subject"
+    ],
+    [
+     "T",
+     "as flexible as: equal comparison"
+    ]
+   ],
+   "check": "If you see 'as' before an adjective, check the word after it",
+   "rule": "as ... as; -er ... than; different from.",
+   "why": "'as flexible' must end with 'as'",
+   "trap": {
+    "bad": "as flexible than",
+    "badNote": "looks like a comparison, but it mixes 'as ... as' with 'than'",
+    "good": "as flexible as",
+    "goodNote": "'as flexible as'"
+   },
+   "others": {
+    "0": "regenerated: past participle as adjective",
+    "2": "it: refers to the tail",
+    "3": "rather: 'rather than' = instead of"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "tail",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "as flexible as",
+     "adjective",
+     "comparison",
+     "–"
+    ],
+    [
+     "the original",
+     "noun",
+     "compared noun",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "as … as",
+    "not as … as",
+    "more … than"
+   ],
+   "ws": [
+    [
+     "not as flexible",
+     "as … as → as"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W24",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "Although tens of thousands of stampeders ",
+    "underline": false
+   },
+   {
+    "text": "set out",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " for the Klondike, ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " arrived after the richest claims ",
+    "underline": false
+   },
+   {
+    "text": "had been",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " staked, and many of them found ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " gold at all.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "set out",
+   "most",
+   "had been",
+   "not"
+  ],
+  "answer": 3,
+  "correction": "not → no",
+  "explanation": "Before a noun, the negative word is \"no,\" so \"found not gold\" should be \"found no gold.\"",
+  "full": "Although tens of thousands of stampeders set out for the Klondike, most arrived after the richest claims had been staked, and many of them found no gold at all.",
+  "ex": {
+   "hint": "no + noun",
+   "parse": [
+    [
+     "Although tens of thousands of stampeders set out for the Klondike, most arrived after the richest claims had been staked, and",
+     "X"
+    ],
+    [
+     "many of them",
+     "S"
+    ],
+    [
+     "found",
+     "V"
+    ],
+    [
+     "no gold at all.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "many of them: subject"
+    ],
+    [
+     "T",
+     "no gold: 'no' before a noun"
+    ]
+   ],
+   "check": "Check whether the negative word goes before a noun or a verb",
+   "rule": "no + noun; not + verb/adjective; none = pronoun (none of them).",
+   "why": "'gold' is a noun, so 'no'",
+   "trap": {
+    "bad": "not",
+    "badNote": "is a negative word, but 'not' does not go directly before a noun",
+    "good": "no",
+    "goodNote": "'no'"
+   },
+   "others": {
+    "0": "set out: past of 'set out' (began a journey)",
+    "1": "most: 'most of them'",
+    "2": "had been: past perfect passive"
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "found",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "no",
+     "determiner",
+     "modifier",
+     "–"
+    ],
+    [
+     "gold",
+     "noun",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "no + noun",
+    "at all",
+    "not + verb"
+   ],
+   "ws": [
+    [
+     "found … gold at all",
+     "negative before noun → no"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P82-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Tense with Time Marker",
+  "qtype": "W24",
+  "sentenceParts": [
+   {
+    "text": "Ever since ",
+    "underline": false
+   },
+   {
+    "text": "members",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of the Washburn expedition ",
+    "underline": false
+   },
+   {
+    "text": "gave",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " it its name in 1870, Old Faithful ",
+    "underline": false
+   },
+   {
+    "text": "became",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " one of the most closely watched geysers ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Earth.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "members",
+   "gave",
+   "became",
+   "on"
+  ],
+  "answer": 2,
+  "correction": "became → has become",
+  "explanation": "\"Ever since\" + a past point reaches up to now, so the main clause needs the present perfect: \"has become.\"",
+  "full": "Ever since members of the Washburn expedition gave it its name in 1870, Old Faithful has become one of the most closely watched geysers on Earth.",
+  "ex": {
+   "hint": "since + past point → has + V3",
+   "parse": [
+    [
+     "Ever since members of the Washburn expedition gave it its name in 1870,",
+     "X"
+    ],
+    [
+     "Old Faithful",
+     "S"
+    ],
+    [
+     "has become",
+     "T"
+    ],
+    [
+     "one of the most closely watched geysers on Earth.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Old Faithful: subject"
+    ],
+    [
+     "T",
+     "has become: present perfect with 'ever since'"
+    ]
+   ],
+   "check": "When you see 'since', look for a perfect tense in the main clause",
+   "rule": "Main clause: present perfect; since-clause: simple past (since he left, I have waited).",
+   "why": "'Ever since 1870' reaches now, so 'has become'",
+   "trap": {
+    "bad": "became",
+    "badNote": "matches the past date, but 'since' needs the present perfect in the main clause",
+    "good": "has become",
+    "goodNote": "'has become'"
+   },
+   "others": {
+    "0": "members: plural noun",
+    "1": "gave: simple past in the since-clause",
+    "3": "on: 'on Earth'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Ever since",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "has become",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "Old Faithful",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "ever since",
+    "since + past time",
+    "for + period"
+   ],
+   "ws": [
+    [
+     "Ever since",
+     "present perfect → has become"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S01",
+  "part": "Part A: Structure",
+  "topic": "Whether or Not / Whatever / Whoever Clauses",
+  "qtype": "S39",
+  "question": "_______ studies frogs in the wild must learn to recognize each species by its call.",
+  "options": [
+   "Anyone",
+   "Those",
+   "Whoever",
+   "Whomever"
+  ],
+  "answer": 2,
+  "explanation": "The blank must begin a noun clause that is the subject of \"must learn,\" and it is also the subject of \"studies,\" so \"Whoever\" is correct.",
+  "full": "Whoever studies frogs in the wild must learn to recognize each species by its call.",
+  "ex": {
+   "hint": "Whoever + verb = the person who",
+   "parse": [
+    [
+     "Whoever studies frogs in the wild",
+     "T"
+    ],
+    [
+     "must learn",
+     "V"
+    ],
+    [
+     "to recognize each species by its call.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Whoever studies frogs in the wild: noun clause subject"
+    ],
+    [
+     "V",
+     "must learn: main verb"
+    ]
+   ],
+   "check": "Count the verbs: 'studies' and 'must learn' need a word that joins them",
+   "rule": "Whoever (subject form) + verb = anyone who; whomever is the object form.",
+   "why": "the blank is a subject, so 'Whoever'",
+   "trap": {
+    "bad": "Anyone",
+    "badNote": "has the right meaning, but it needs 'who' after it",
+    "good": "Whoever",
+    "goodNote": "= subject-form -ever word"
+   },
+   "others": {
+    "0": "Anyone = needs 'who' to begin a clause (anyone who studies)",
+    "1": "Those = plural, and it needs 'who' (those who study)",
+    "3": "Whomever = object form; the blank is the subject of 'studies'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Whoever",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "studies",
+     "verb",
+     "verb of the noun clause",
+     "singular"
+    ],
+    [
+     "must learn",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "whoever",
+    "anyone who",
+    "whomever",
+    "noun clause subject"
+   ],
+   "ws": [
+    [
+     "Whoever studies",
+     "subject form → whoever"
+    ],
+    [
+     "must learn",
+     "noun clause is the subject"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S02",
+  "part": "Part A: Structure",
+  "topic": "Causative (have / make / let / get)",
+  "qtype": "S24",
+  "question": "The museum had a trained restorer _______ the cracks in the old fresco.",
+  "options": [
+   "repairs",
+   "to repair",
+   "repaired",
+   "repair"
+  ],
+  "answer": 3,
+  "explanation": "In the causative \"have + person + base verb,\" the person does the action, so \"had a trained restorer repair\" is correct.",
+  "full": "The museum had a trained restorer repair the cracks in the old fresco.",
+  "ex": {
+   "hint": "have + person + base verb",
+   "parse": [
+    [
+     "The museum",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "a trained restorer",
+     "O"
+    ],
+    [
+     "repair",
+     "T"
+    ],
+    [
+     "the cracks in the old fresco.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "a trained restorer: the person who does the work"
+    ],
+    [
+     "T",
+     "repair: base verb after the person"
+    ]
+   ],
+   "check": "After have/make/let + person, look for the base verb",
+   "rule": "have/make/let + person + base verb; have + thing + V3.",
+   "why": "a person follows 'had', so 'repair'",
+   "trap": {
+    "bad": "to repair",
+    "badNote": "looks like a normal infinitive, but causative 'have' drops 'to'",
+    "good": "repair",
+    "goodNote": "= base verb"
+   },
+   "others": {
+    "0": "repairs = a full verb cannot follow the object here",
+    "1": "to repair = 'have' + person takes the base verb without 'to'",
+    "2": "repaired = used when the object is the thing (have the cracks repaired)"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "a trained restorer",
+     "noun",
+     "object",
+     "singular"
+    ],
+    [
+     "repair",
+     "verb",
+     "base verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had someone",
+    "make someone",
+    "let someone",
+    "have + person"
+   ],
+   "ws": [
+    [
+     "had a trained restorer",
+     "have + person → base verb repair"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S03",
+  "part": "Part A: Structure",
+  "topic": "Absolute Phrase (with + noun + participle)",
+  "qtype": "S34",
+  "question": "The tree frog sat motionless on the leaf, _______ half closed against the sun.",
+  "options": [
+   "with its eyes",
+   "its eyes were",
+   "with eyes its",
+   "with it's eyes"
+  ],
+  "answer": 0,
+  "explanation": "An absolute phrase can be \"with + noun + participle,\" so \"with its eyes half closed\" correctly adds a detail to the main clause.",
+  "full": "The tree frog sat motionless on the leaf, with its eyes half closed against the sun.",
+  "ex": {
+   "hint": "with + noun + participle",
+   "parse": [
+    [
+     "The tree frog",
+     "S"
+    ],
+    [
+     "sat",
+     "V"
+    ],
+    [
+     "motionless on the leaf,",
+     "X"
+    ],
+    [
+     "with its eyes half closed against the sun.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "sat: main verb"
+    ],
+    [
+     "T",
+     "with its eyes half closed: absolute phrase"
+    ]
+   ],
+   "check": "After a comma, check whether the sentence already has its main verb",
+   "rule": "Absolute phrase: (with) + noun + participle, added to a full clause.",
+   "why": "the main clause is complete, so 'with its eyes'",
+   "trap": {
+    "bad": "its eyes were",
+    "badNote": "makes sense, but it joins two clauses with only a comma",
+    "good": "with its eyes",
+    "goodNote": "= absolute phrase"
+   },
+   "others": {
+    "1": "its eyes were = makes a second clause with no connector",
+    "2": "with eyes its = wrong word order",
+    "3": "with it's eyes = 'it's' means 'it is'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "sat",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "eyes",
+     "noun",
+     "noun in absolute phrase",
+     "plural"
+    ],
+    [
+     "closed",
+     "participle",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "with + noun + participle",
+    "comma + noun phrase",
+    "eyes half closed"
+   ],
+   "ws": [
+    [
+     "with its eyes half closed",
+     "absolute phrase → with + noun + V3"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S04",
+  "part": "Part A: Structure",
+  "topic": "Comparative or Superlative",
+  "qtype": "S15",
+  "question": "The golden poison frog of Colombia is one of _______ animals on Earth.",
+  "options": [
+   "the most toxic",
+   "most of the toxic",
+   "the toxic most",
+   "the toxicest"
+  ],
+  "answer": 0,
+  "explanation": "\"One of the ...\" is followed by a superlative, and \"toxic\" is a long adjective, so \"the most toxic\" is correct.",
+  "full": "The golden poison frog of Colombia is one of the most toxic animals on Earth.",
+  "ex": {
+   "hint": "one of + the most + adjective",
+   "parse": [
+    [
+     "The golden poison frog of Colombia",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "one of the most toxic animals on Earth.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The golden poison frog: subject"
+    ],
+    [
+     "T",
+     "the most toxic: superlative after 'one of'"
+    ]
+   ],
+   "check": "After 'one of', look for a superlative",
+   "rule": "one of the + superlative + plural noun; long adjectives take most.",
+   "why": "'one of' needs 'the most toxic'",
+   "trap": {
+    "bad": "the toxicest",
+    "badNote": "follows the -est pattern, but long adjectives like 'toxic' take 'most'",
+    "good": "the most toxic",
+    "goodNote": "= the most + long adjective"
+   },
+   "others": {
+    "1": "most of the toxic = 'one of most of' is not a phrase; 'one of' needs 'the' + superlative",
+    "2": "the toxic most = 'most' must come before the adjective",
+    "3": "the toxicest = long adjectives like 'toxic' use 'most', not -est"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "one of",
+     "pronoun",
+     "complement",
+     "singular"
+    ],
+    [
+     "toxic",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "animals",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "one of the",
+    "most + long adjective",
+    "-est",
+    "on earth"
+   ],
+   "ws": [
+    [
+     "one of … animals",
+     "superlative → the most toxic"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S05",
+  "part": "Part A: Structure",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "S33",
+  "question": "Giotto must _______ very quickly on each section, because fresh plaster dries within about a day.",
+  "options": [
+   "have work",
+   "had worked",
+   "has worked",
+   "have worked"
+  ],
+  "answer": 3,
+  "explanation": "A conclusion about the past uses \"must have + past participle,\" so \"must have worked\" is correct.",
+  "full": "Giotto must have worked very quickly on each section, because fresh plaster dries within about a day.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "Giotto",
+     "S"
+    ],
+    [
+     "must have worked",
+     "T"
+    ],
+    [
+     "very quickly on each section,",
+     "X"
+    ],
+    [
+     "because fresh plaster dries within about a day.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Giotto: subject"
+    ],
+    [
+     "T",
+     "must have worked: sure guess about the past"
+    ]
+   ],
+   "check": "After a modal, check for 'have' + past participle",
+   "rule": "must/should/could have + V3 talks about the past.",
+   "why": "a modal needs 'have worked'",
+   "trap": {
+    "bad": "has worked",
+    "badNote": "is a perfect form, but modals never take 'has'",
+    "good": "have worked",
+    "goodNote": "= modal perfect"
+   },
+   "others": {
+    "0": "have work = 'have' needs the past participle",
+    "1": "had worked = a modal cannot take 'had'",
+    "2": "has worked = a modal is followed by 'have', not 'has'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "must",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "worked",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "should have",
+    "could have",
+    "about the past"
+   ],
+   "ws": [
+    [
+     "must … dries within about a day",
+     "past guess → must have worked"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S06",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "_______ fiber-optic endoscopes, doctors can look inside the body without major surgery.",
+  "options": [
+   "The help of which",
+   "By the help of",
+   "With the help of",
+   "With helping of"
+  ],
+  "answer": 2,
+  "explanation": "The fixed prepositional phrase is \"with the help of + noun,\" so \"With the help of\" is correct.",
+  "full": "With the help of fiber-optic endoscopes, doctors can look inside the body without major surgery.",
+  "ex": {
+   "hint": "with the help of + noun",
+   "parse": [
+    [
+     "With the help of fiber-optic endoscopes,",
+     "T"
+    ],
+    [
+     "doctors",
+     "S"
+    ],
+    [
+     "can look",
+     "V"
+    ],
+    [
+     "inside the body without major surgery.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "With the help of: prepositional phrase"
+    ],
+    [
+     "S",
+     "doctors: subject"
+    ],
+    [
+     "V",
+     "can look: main verb"
+    ]
+   ],
+   "check": "Check which preposition the fixed phrase needs",
+   "rule": "Fixed phrases: with the help of, in spite of, on behalf of, by means of.",
+   "why": "the fixed phrase is 'with the help of'",
+   "trap": {
+    "bad": "By the help of",
+    "badNote": "sounds like 'by means of', but the phrase uses 'with'",
+    "good": "With the help of",
+    "goodNote": "= fixed phrase"
+   },
+   "others": {
+    "0": "The help of which = a relative 'which' with no verb leaves the opening unattached to the clause",
+    "1": "By the help of = the fixed phrase uses 'with'",
+    "3": "With helping of = the phrase needs the noun 'the help', not 'helping'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "With",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "help",
+     "noun",
+     "object of preposition",
+     "singular"
+    ],
+    [
+     "doctors",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "with the help of",
+    "by means of",
+    "in spite of",
+    "on behalf of"
+   ],
+   "ws": [
+    [
+     "With the help of",
+     "fixed phrase → with the help of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S07",
+  "part": "Part A: Structure",
+  "topic": "Quantifiers and Articles",
+  "qtype": "S30",
+  "question": "A single fiber-optic cable can carry _______ information than a copper wire of the same size.",
+  "options": [
+   "a far more",
+   "many more",
+   "far more",
+   "far many"
+  ],
+  "answer": 2,
+  "explanation": "\"Information\" is uncountable, so it takes \"more,\" and \"far\" makes the comparison stronger: \"far more information.\"",
+  "full": "A single fiber-optic cable can carry far more information than a copper wire of the same size.",
+  "ex": {
+   "hint": "uncountable noun → much/far more",
+   "parse": [
+    [
+     "A single fiber-optic cable",
+     "S"
+    ],
+    [
+     "can carry",
+     "V"
+    ],
+    [
+     "far more information",
+     "T"
+    ],
+    [
+     "than a copper wire of the same size.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can carry: verb"
+    ],
+    [
+     "T",
+     "far more information: comparative with an uncountable noun"
+    ]
+   ],
+   "check": "Ask whether the noun is countable",
+   "rule": "many more + plural noun; much/far more + uncountable noun.",
+   "why": "'information' is uncountable, so 'far more'",
+   "trap": {
+    "bad": "many more",
+    "badNote": "is a real comparative, but it goes with plural nouns",
+    "good": "far more",
+    "goodNote": "= far more"
+   },
+   "others": {
+    "0": "a far more = no article before an uncountable noun here",
+    "1": "many more = 'information' is uncountable",
+    "3": "far many = 'many' is not a comparative"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "information",
+     "noun",
+     "object",
+     "uncountable"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "than",
+    "far more",
+    "much more",
+    "uncountable noun"
+   ],
+   "ws": [
+    [
+     "information than",
+     "uncountable → far more"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S08",
+  "part": "Part A: Structure",
+  "topic": "Word Order (adjectives, enough, such a)",
+  "qtype": "S31",
+  "question": "Wet lime plaster dries in _______ that fresco painters divide each wall into daily sections.",
+  "options": [
+   "so a short time",
+   "such a short time",
+   "such short a time",
+   "a such short time"
+  ],
+  "answer": 1,
+  "explanation": "The pattern is \"such + a + adjective + noun + that,\" so \"such a short time\" is correct.",
+  "full": "Wet lime plaster dries in such a short time that fresco painters divide each wall into daily sections.",
+  "ex": {
+   "hint": "such + a + adjective + noun",
+   "parse": [
+    [
+     "Wet lime plaster",
+     "S"
+    ],
+    [
+     "dries",
+     "V"
+    ],
+    [
+     "in such a short time",
+     "T"
+    ],
+    [
+     "that fresco painters divide each wall into daily sections.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "dries: verb"
+    ],
+    [
+     "T",
+     "such a short time: such + a + adjective + noun"
+    ]
+   ],
+   "check": "When 'that' follows, check the order of such, a and the adjective",
+   "rule": "such a + adjective + noun + that; so + adjective + a + noun + that.",
+   "why": "the order is 'such a short time'",
+   "trap": {
+    "bad": "so a short time",
+    "badNote": "starts like 'so ... that', but 'so' cannot come right before 'a'",
+    "good": "such a short time",
+    "goodNote": "= such a + adjective + noun"
+   },
+   "others": {
+    "0": "so a short time = 'so' + a noun phrase needs 'so short a time'",
+    "2": "such short a time = 'a' must come after 'such'",
+    "3": "a such short time = 'such' comes before 'a'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "such",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "time",
+     "noun",
+     "object of preposition",
+     "singular"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "such a … that",
+    "so … that",
+    "such + a + adjective + noun"
+   ],
+   "ws": [
+    [
+     "such a short time that",
+     "such + a + adjective + noun"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S09",
+  "part": "Part A: Structure",
+  "topic": "Introductory Participial Phrase (correct agent)",
+  "qtype": "S25",
+  "question": "Painted on wet plaster more than seven hundred years ago, _______.",
+  "options": [
+   "there is still a freshness in Giotto's frescoes in Padua",
+   "visitors still admire Giotto's frescoes in Padua",
+   "Giotto created his frescoes in Padua with great care",
+   "Giotto's frescoes in Padua still look remarkably fresh"
+  ],
+  "answer": 3,
+  "explanation": "The subject after the comma must be the thing that was \"painted on wet plaster.\" That is the frescoes, so \"Giotto's frescoes in Padua still look remarkably fresh\" is correct.",
+  "full": "Painted on wet plaster more than seven hundred years ago, Giotto's frescoes in Padua still look remarkably fresh.",
+  "ex": {
+   "hint": "Opening participle phrase, + the thing it describes",
+   "parse": [
+    [
+     "Painted on wet plaster more than seven hundred years ago,",
+     "X"
+    ],
+    [
+     "Giotto's frescoes in Padua still look remarkably fresh.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Giotto's frescoes in Padua still look remarkably fresh: clause whose subject is the frescoes"
+    ],
+    [
+     "S",
+     "Giotto's frescoes: the things that were painted"
+    ]
+   ],
+   "check": "Ask who or what the opening phrase describes",
+   "rule": "An opening participle phrase describes the subject right after the comma.",
+   "why": "the frescoes were painted, so they come right after the comma",
+   "trap": {
+    "bad": "visitors still admire Giotto's frescoes in Padua",
+    "badNote": "is a good sentence alone, but it says the visitors were painted",
+    "good": "Giotto's frescoes in Padua still look remarkably fresh",
+    "goodNote": "= correct subject"
+   },
+   "others": {
+    "0": "there is still a freshness = 'there' cannot be the thing that was painted",
+    "1": "visitors still admire = the visitors were not painted",
+    "2": "Giotto created = Giotto himself was not painted"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Painted",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "frescoes",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "look",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "opening -ed phrase",
+    "comma + subject",
+    "painted"
+   ],
+   "ws": [
+    [
+     "Painted on wet plaster",
+     "subject must be the frescoes"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S10",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "S22",
+  "question": "When its body freezes in winter, the wood frog stops _______ its heartbeat but also its breathing.",
+  "options": [
+   "not",
+   "not only",
+   "either",
+   "both"
+  ],
+  "answer": 1,
+  "explanation": "\"But also\" later in the sentence pairs with \"not only,\" so \"not only its heartbeat but also its breathing\" is correct.",
+  "full": "When its body freezes in winter, the wood frog stops not only its heartbeat but also its breathing.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "When its body freezes in winter,",
+     "X"
+    ],
+    [
+     "the wood frog",
+     "S"
+    ],
+    [
+     "stops",
+     "V"
+    ],
+    [
+     "not only its heartbeat but also its breathing.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "stops: verb"
+    ],
+    [
+     "T",
+     "not only ... but also: paired conjunction"
+    ]
+   ],
+   "check": "Find the second half of the pair first",
+   "rule": "not only/but also, both/and, either/or, neither/nor.",
+   "why": "'but also' needs 'not only'",
+   "trap": {
+    "bad": "both",
+    "badNote": "is a paired word, but it goes with 'and'",
+    "good": "not only",
+    "goodNote": "= not only"
+   },
+   "others": {
+    "0": "not = 'but also' needs 'not only'",
+    "2": "either = pairs with 'or'",
+    "3": "both = pairs with 'and', not 'but also'"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "not only",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "but also",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "heartbeat",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "not only",
+    "but also",
+    "both … and",
+    "either … or"
+   ],
+   "ws": [
+    [
+     "not only … but also",
+     "paired linker → but also"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S11",
+  "part": "Part A: Structure",
+  "topic": "Parallel Structure",
+  "qtype": "S23",
+  "question": "Engineers prize optical fibers because they are lightweight, immune to electrical interference, and _______.",
+  "options": [
+   "capable of carrying signals over long distances",
+   "they can carry signals over long distances",
+   "the carrying of signals over long distances",
+   "carry signals over long distances"
+  ],
+  "answer": 0,
+  "explanation": "The list after \"they are\" has adjectives: \"lightweight\" and \"immune.\" The third item must also be an adjective phrase, so \"capable of carrying signals over long distances\" is correct.",
+  "full": "Engineers prize optical fibers because they are lightweight, immune to electrical interference, and capable of carrying signals over long distances.",
+  "ex": {
+   "hint": "adjective, adjective, and adjective",
+   "parse": [
+    [
+     "Engineers",
+     "S"
+    ],
+    [
+     "prize",
+     "V"
+    ],
+    [
+     "optical fibers",
+     "O"
+    ],
+    [
+     "because they are lightweight, immune to electrical interference,",
+     "X"
+    ],
+    [
+     "and capable of carrying signals over long distances.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "optical fibers: object"
+    ],
+    [
+     "T",
+     "capable of carrying: adjective phrase, parallel to 'lightweight' and 'immune'"
+    ]
+   ],
+   "check": "Look at the form of the other items in the list",
+   "rule": "Items joined by 'and' must have the same form (adjective, adjective, and adjective).",
+   "why": "the list is adjectives, so 'capable of'",
+   "trap": {
+    "bad": "they can carry signals over long distances",
+    "badNote": "has the right meaning, but it is a clause in a list of adjectives",
+    "good": "capable of carrying signals over long distances",
+    "goodNote": "= parallel adjective phrase"
+   },
+   "others": {
+    "1": "they can carry = a full clause breaks the list of adjectives",
+    "2": "the carrying of signals = a noun phrase does not match the adjectives",
+    "3": "carry signals = a verb does not match the adjectives"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "lightweight",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "immune",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "capable",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and",
+    "commas in a list",
+    "adjective, adjective, and adjective"
+   ],
+   "ws": [
+    [
+     "lightweight, immune",
+     "parallel adjective → capable"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S12",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject",
+  "qtype": "S01",
+  "question": "Because each section had to be painted before its plaster dried, _______ took Michelangelo about four years to cover the Sistine Chapel ceiling.",
+  "options": [
+   "he",
+   "there",
+   "which",
+   "it"
+  ],
+  "answer": 3,
+  "explanation": "The main clause needs a subject, and the pattern is \"it takes + person + time + to + verb,\" so \"it\" is correct.",
+  "full": "Because each section had to be painted before its plaster dried, it took Michelangelo about four years to cover the Sistine Chapel ceiling.",
+  "ex": {
+   "hint": "it takes + person + time + to + verb",
+   "parse": [
+    [
+     "Because each section had to be painted before its plaster dried,",
+     "X"
+    ],
+    [
+     "it",
+     "T"
+    ],
+    [
+     "took",
+     "V"
+    ],
+    [
+     "Michelangelo",
+     "O"
+    ],
+    [
+     "about four years to cover the Sistine Chapel ceiling.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "it: empty subject of 'took'"
+    ],
+    [
+     "V",
+     "took: main verb"
+    ],
+    [
+     "O",
+     "Michelangelo: the person"
+    ]
+   ],
+   "check": "After a long opening clause, check that the main clause has a subject",
+   "rule": "It takes (someone) (time) to (verb): 'it' is the subject.",
+   "why": "'took' needs the subject 'it'",
+   "trap": {
+    "bad": "he",
+    "badNote": "refers to a person, but Michelangelo is already named after 'took'",
+    "good": "it",
+    "goodNote": "= empty subject 'it'"
+   },
+   "others": {
+    "0": "he = 'Michelangelo' is already the object; 'he took Michelangelo' makes no sense",
+    "1": "there = cannot be the subject of 'took'",
+    "2": "which = makes the main clause a relative clause with no main verb"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "took",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "to cover",
+     "infinitive",
+     "real subject",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it takes",
+    "it took",
+    "time + to + verb"
+   ],
+   "ws": [
+    [
+     "took Michelangelo about four years to cover",
+     "it takes + time + to"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S13",
+  "part": "Part A: Structure",
+  "topic": "Infinitive or Gerund Phrase as Subject",
+  "qtype": "S37",
+  "question": "_______ molten glass into strands thinner than a human hair, without letting impurities weaken them, demands precise control of temperature and tension.",
+  "options": [
+   "Draws",
+   "Drawn",
+   "Drawing",
+   "It draws"
+  ],
+  "answer": 2,
+  "explanation": "The subject of \"demands\" must be a noun phrase. A gerund phrase, \"Drawing molten glass into strands thinner than a human hair,\" can be the subject.",
+  "full": "Drawing molten glass into strands thinner than a human hair, without letting impurities weaken them, demands precise control of temperature and tension.",
+  "ex": {
+   "hint": "gerund phrase as subject",
+   "parse": [
+    [
+     "Drawing molten glass into strands thinner than a human hair,",
+     "T"
+    ],
+    [
+     "without letting impurities weaken them,",
+     "X"
+    ],
+    [
+     "demands",
+     "V"
+    ],
+    [
+     "precise control of temperature and tension.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Drawing molten glass: gerund subject"
+    ],
+    [
+     "V",
+     "demands: singular main verb"
+    ]
+   ],
+   "check": "Find the main verb, then ask what its subject is",
+   "rule": "A gerund phrase (verb + -ing) or an infinitive phrase can be the subject; it takes a singular verb.",
+   "why": "'demands' needs a noun subject, so 'Drawing'",
+   "trap": {
+    "bad": "Drawn",
+    "badNote": "looks like a description of the glass, but it leaves 'demands' with no subject",
+    "good": "Drawing",
+    "goodNote": "= gerund subject"
+   },
+   "others": {
+    "0": "Draws = a verb, not a subject",
+    "1": "Drawn = a past participle cannot be the subject",
+    "3": "It draws = adds a second main verb before 'demands'"
+   },
+   "trole": "S",
+   "words": [
+    [
+     "Drawing",
+     "gerund",
+     "subject",
+     "singular"
+    ],
+    [
+     "demands",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "-ing subject",
+    "singular verb",
+    "demands"
+   ],
+   "ws": [
+    [
+     "Drawing … demands",
+     "gerund subject + singular verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S14",
+  "part": "Part A: Structure",
+  "topic": "Inverted Conditional (Had / Were / Should)",
+  "qtype": "S12",
+  "question": "_______ the chytrid fungus not spread so widely, many frog species might still be thriving today.",
+  "options": [
+   "Has",
+   "Had",
+   "Did",
+   "If"
+  ],
+  "answer": 1,
+  "explanation": "An inverted past condition uses \"Had + subject + V3,\" so \"Had the chytrid fungus not spread\" (= If the chytrid fungus had not spread) is correct.",
+  "full": "Had the chytrid fungus not spread so widely, many frog species might still be thriving today.",
+  "ex": {
+   "hint": "Had + S + not + V3, might + verb",
+   "parse": [
+    [
+     "Had the chytrid fungus not spread so widely,",
+     "T"
+    ],
+    [
+     "many frog species",
+     "S"
+    ],
+    [
+     "might still be thriving",
+     "V"
+    ],
+    [
+     "today.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Had the chytrid fungus not spread: inverted past condition"
+    ],
+    [
+     "V",
+     "might still be thriving: present result"
+    ]
+   ],
+   "check": "If the condition has no 'if', look for an inverted helper verb",
+   "rule": "Had + subject + (not) + V3 = If + subject + had (not) + V3.",
+   "why": "the spread is past, so 'Had'",
+   "trap": {
+    "bad": "If",
+    "badNote": "starts a condition, but then it would need 'had not spread'",
+    "good": "Had",
+    "goodNote": "= inverted 'Had'"
+   },
+   "others": {
+    "0": "Has = present perfect cannot start an inverted condition",
+    "2": "Did = makes a question, not a condition",
+    "3": "If = would need 'had not spread' after the subject"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Had",
+     "verb",
+     "helper in inverted condition",
+     "–"
+    ],
+    [
+     "spread",
+     "participle",
+     "verb of the condition",
+     "–"
+    ],
+    [
+     "might",
+     "verb",
+     "modal of the result",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + subject + V3",
+    "no if",
+    "might",
+    "would have"
+   ],
+   "ws": [
+    [
+     "Had … not spread",
+     "inverted past condition → Had"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-S15",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject + Verb",
+  "qtype": "S03",
+  "question": "When light strikes the boundary between the core and the cladding at a shallow angle, _______ back into the core instead of escaping.",
+  "options": [
+   "it is reflected",
+   "which is reflected",
+   "being reflected",
+   "reflected"
+  ],
+  "answer": 0,
+  "explanation": "The opening \"When\" clause needs a main clause with its own subject and verb, so \"it is reflected\" is correct.",
+  "full": "When light strikes the boundary between the core and the cladding at a shallow angle, it is reflected back into the core instead of escaping.",
+  "ex": {
+   "hint": "When-clause, + subject + verb",
+   "parse": [
+    [
+     "When light strikes the boundary between the core and the cladding at a shallow angle,",
+     "X"
+    ],
+    [
+     "it is reflected",
+     "T"
+    ],
+    [
+     "back into the core instead of escaping.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "it is reflected: subject + passive main verb"
+    ],
+    [
+     "S",
+     "it: the light"
+    ]
+   ],
+   "check": "After a long 'When' clause, check for a main subject and verb",
+   "rule": "A dependent clause (When/Because/If ...) needs a main clause: subject + verb.",
+   "why": "the main clause needs 'it is reflected'",
+   "trap": {
+    "bad": "reflected",
+    "badNote": "has the right meaning, but it has no subject and no helper",
+    "good": "it is reflected",
+    "goodNote": "= subject + verb"
+   },
+   "others": {
+    "1": "which is reflected = a relative clause cannot be the main clause",
+    "2": "being reflected = no finite verb",
+    "3": "reflected = no subject and no full verb"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "When",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "is reflected",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "when",
+    "because",
+    "if",
+    "comma + main clause"
+   ],
+   "ws": [
+    [
+     "When light strikes",
+     "needs main clause → it is reflected"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "Frogs ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "lay",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on warm rocks ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "gain",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " heat from the sun.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "often",
+   "lay",
+   "to",
+   "gain"
+  ],
+  "answer": 1,
+  "correction": "lay → lie",
+  "explanation": "\"Lie\" (no object) means to rest; \"lay\" needs an object. Frogs rest on rocks, so \"lay\" should be \"lie.\"",
+  "full": "Frogs often lie on warm rocks to gain heat from the sun.",
+  "ex": {
+   "hint": "lie (rest) vs. lay (put something)",
+   "parse": [
+    [
+     "Frogs",
+     "S"
+    ],
+    [
+     "often lie",
+     "T"
+    ],
+    [
+     "on warm rocks to gain heat from the sun.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Frogs: subject"
+    ],
+    [
+     "T",
+     "lie: verb with no object"
+    ]
+   ],
+   "check": "Ask whether the verb has an object",
+   "rule": "lie-lay-lain (rest); lay-laid-laid (put something down).",
+   "why": "no object, so 'lie'",
+   "trap": {
+    "bad": "lay",
+    "badNote": "looks like the past of 'lie', but here the present is needed and 'lay' takes an object",
+    "good": "lie",
+    "goodNote": "'lie'"
+   },
+   "others": {
+    "0": "often: adverb",
+    "2": "to: infinitive of purpose",
+    "3": "gain: base verb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Frogs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "lie",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "lie on",
+    "rest",
+    "lay + object"
+   ],
+   "ws": [
+    [
+     "lie on warm rocks",
+     "no object → lie"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W02",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "Visitors are ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "amazing",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the bright ",
+    "underline": false
+   },
+   {
+    "text": "colors",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of the frescoes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "often",
+   "amazing",
+   "by",
+   "colors"
+  ],
+  "answer": 1,
+  "correction": "amazing → amazed",
+  "explanation": "The visitors feel the amazement, so the -ed adjective \"amazed\" is needed.",
+  "full": "Visitors are often amazed by the bright colors of the frescoes.",
+  "ex": {
+   "hint": "person who feels it → -ed",
+   "parse": [
+    [
+     "Visitors",
+     "S"
+    ],
+    [
+     "are often amazed",
+     "T"
+    ],
+    [
+     "by the bright colors of the frescoes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Visitors: the people who feel it"
+    ],
+    [
+     "T",
+     "amazed: -ed adjective for the feeling"
+    ]
+   ],
+   "check": "Ask who feels the emotion",
+   "rule": "-ed = the person feels it; -ing = the thing causes it.",
+   "why": "the visitors feel it, so 'amazed'",
+   "trap": {
+    "bad": "amazing",
+    "badNote": "is a real adjective, but it describes the thing that amazes",
+    "good": "amazed",
+    "goodNote": "'amazed'"
+   },
+   "others": {
+    "0": "often: adverb",
+    "2": "by: preposition",
+    "3": "colors: plural noun"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "Visitors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "amazed",
+     "participle",
+     "complement",
+     "–"
+    ],
+    [
+     "by",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "by",
+    "feel",
+    "-ed adjective",
+    "-ing adjective"
+   ],
+   "ws": [
+    [
+     "Visitors are often amazed by",
+     "people feel it → amazed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "A",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " optical fiber ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "usually",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " about as thin as a ",
+    "underline": false
+   },
+   {
+    "text": "human",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " hair.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "A",
+   "is",
+   "usually",
+   "human"
+  ],
+  "answer": 0,
+  "correction": "A → An",
+  "explanation": "\"Optical\" begins with a vowel sound, so the article must be \"An,\" not \"A.\"",
+  "full": "An optical fiber is usually about as thin as a human hair.",
+  "ex": {
+   "hint": "vowel sound → an",
+   "parse": [
+    [
+     "An optical fiber",
+     "T"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "usually about as thin as a human hair.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "An optical fiber: 'an' before a vowel sound"
+    ],
+    [
+     "V",
+     "is: singular verb"
+    ]
+   ],
+   "check": "Say the next word aloud and listen to its first sound",
+   "rule": "Use 'an' before a vowel sound (an optical, an hour) and 'a' before a consonant sound.",
+   "why": "'optical' starts with a vowel sound, so 'An'",
+   "trap": {
+    "bad": "A",
+    "badNote": "is an article, but 'a' goes before consonant sounds",
+    "good": "An",
+    "goodNote": "'An'"
+   },
+   "others": {
+    "1": "is: singular verb",
+    "2": "usually: adverb of frequency",
+    "3": "human: adjective before 'hair'"
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "An",
+     "article",
+     "modifier",
+     "–"
+    ],
+    [
+     "optical",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "fiber",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "vowel sound",
+    "an",
+    "a"
+   ],
+   "ws": [
+    [
+     "An optical",
+     "vowel sound → an"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "When the internet failed, a ship ",
+    "underline": false
+   },
+   {
+    "text": "must",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "drag",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " its anchor ",
+    "underline": false
+   },
+   {
+    "text": "across",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the undersea cable.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "must",
+   "have",
+   "drag",
+   "across"
+  ],
+  "answer": 2,
+  "correction": "drag → dragged",
+  "explanation": "A modal perfect is \"modal + have + past participle,\" so \"must have drag\" should be \"must have dragged.\"",
+  "full": "When the internet failed, a ship must have dragged its anchor across the undersea cable.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "When the internet failed,",
+     "X"
+    ],
+    [
+     "a ship",
+     "S"
+    ],
+    [
+     "must have dragged",
+     "T"
+    ],
+    [
+     "its anchor across the undersea cable.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a ship: subject"
+    ],
+    [
+     "T",
+     "must have dragged: guess about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "must have + V3 = sure it happened.",
+   "why": "'have' needs 'dragged'",
+   "trap": {
+    "bad": "drag",
+    "badNote": "is the base verb, but 'have' needs the past participle",
+    "good": "dragged",
+    "goodNote": "'dragged'"
+   },
+   "others": {
+    "0": "must: modal",
+    "1": "have: perfect helper",
+    "3": "across: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "must",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "dragged",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have",
+    "failed",
+    "past guess"
+   ],
+   "ws": [
+    [
+     "When the internet failed … must",
+     "past guess → must have dragged"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W05",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "No",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " all frogs ",
+    "underline": false
+   },
+   {
+    "text": "live",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " water ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " adults.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "No",
+   "live",
+   "in",
+   "as"
+  ],
+  "answer": 0,
+  "correction": "No → Not",
+  "explanation": "\"All\" is a determiner, and it is made negative with \"not,\" so \"No all\" should be \"Not all.\"",
+  "full": "Not all frogs live in water as adults.",
+  "ex": {
+   "hint": "not all, not every",
+   "parse": [
+    [
+     "Not all frogs",
+     "T"
+    ],
+    [
+     "live",
+     "V"
+    ],
+    [
+     "in water as adults.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Not all frogs: 'not' before 'all'"
+    ],
+    [
+     "V",
+     "live: plural verb"
+    ]
+   ],
+   "check": "Check the word before all, every or a verb",
+   "rule": "not + all/every/verb; no + noun (no water).",
+   "why": "before 'all', use 'Not'",
+   "trap": {
+    "bad": "No",
+    "badNote": "looks negative, but 'no' goes directly before a noun",
+    "good": "Not",
+    "goodNote": "'Not'"
+   },
+   "others": {
+    "1": "live: plural verb",
+    "2": "in: preposition",
+    "3": "as: means 'in the role of'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "Not",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "all",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "frogs",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "not all",
+    "not every",
+    "no + noun"
+   ],
+   "ws": [
+    [
+     "Not all frogs",
+     "before all → not"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "conservator",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " insisted that no one ",
+    "underline": false
+   },
+   {
+    "text": "touches",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the fresco ",
+    "underline": false
+   },
+   {
+    "text": "while",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the plaster ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " still drying.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "conservator",
+   "touches",
+   "while",
+   "was"
+  ],
+  "answer": 1,
+  "correction": "touches → touch",
+  "explanation": "After \"insisted that,\" formal English uses the base form of the verb, so \"touches\" should be \"touch.\"",
+  "full": "The conservator insisted that no one touch the fresco while the plaster was still drying.",
+  "ex": {
+   "hint": "insist that + S + base verb",
+   "parse": [
+    [
+     "The conservator",
+     "S"
+    ],
+    [
+     "insisted",
+     "V"
+    ],
+    [
+     "that no one touch",
+     "T"
+    ],
+    [
+     "the fresco while the plaster was still drying.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "insisted: verb that takes the subjunctive"
+    ],
+    [
+     "T",
+     "touch: base form"
+    ]
+   ],
+   "check": "After insist, demand or recommend that, check for the base verb",
+   "rule": "insist/demand/recommend that + S + base verb (that he go, that it be).",
+   "why": "after 'insisted that', 'touch'",
+   "trap": {
+    "bad": "touches",
+    "badNote": "agrees with 'no one', but the subjunctive uses the base form",
+    "good": "touch",
+    "goodNote": "base verb 'touch'"
+   },
+   "others": {
+    "0": "conservator: noun",
+    "2": "while: connector of time",
+    "3": "was: past verb in the time clause"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "insisted",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "no one",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "touch",
+     "verb",
+     "base verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "insist that",
+    "demand that",
+    "recommend that",
+    "base verb"
+   ],
+   "ws": [
+    [
+     "insisted that no one",
+     "subjunctive → touch"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "Giotto planned the scenes, and ",
+    "underline": false
+   },
+   {
+    "text": "him",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " and his assistants ",
+    "underline": false
+   },
+   {
+    "text": "applied",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " fresh plaster ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " morning ",
+    "underline": false
+   },
+   {
+    "text": "before",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " painting.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "him",
+   "applied",
+   "each",
+   "before"
+  ],
+  "answer": 0,
+  "correction": "him → he",
+  "explanation": "The pronoun is part of the subject of \"applied,\" so the subject form \"he\" is needed.",
+  "full": "Giotto planned the scenes, and he and his assistants applied fresh plaster each morning before painting.",
+  "ex": {
+   "hint": "subject → he",
+   "parse": [
+    [
+     "Giotto planned the scenes,",
+     "X"
+    ],
+    [
+     "and he and his assistants",
+     "T"
+    ],
+    [
+     "applied",
+     "V"
+    ],
+    [
+     "fresh plaster each morning before painting.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "he and his assistants: subject"
+    ],
+    [
+     "V",
+     "applied: verb"
+    ]
+   ],
+   "check": "Ask whether the pronoun is a subject or an object",
+   "rule": "Subject: I, he, she, we, they; object: me, him, her, us, them.",
+   "why": "it is a subject, so 'he'",
+   "trap": {
+    "bad": "him",
+    "badNote": "sounds natural in speech, but it is an object form",
+    "good": "he",
+    "goodNote": "subject 'he'"
+   },
+   "others": {
+    "1": "applied: simple past",
+    "2": "each: singular quantifier",
+    "3": "before: preposition + gerund"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "he",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "applied",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "and he",
+    "subject pronoun",
+    "he, she, they"
+   ],
+   "ws": [
+    [
+     "he and his assistants applied",
+     "subject → he"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "During mating season, male frogs ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "compete",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "with",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "themselves",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " by calling loudly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "often",
+   "compete",
+   "with",
+   "themselves"
+  ],
+  "answer": 3,
+  "correction": "themselves → one another",
+  "explanation": "The males compete against the other males, so the reciprocal \"one another\" is needed, not the reflexive \"themselves.\"",
+  "full": "During mating season, male frogs often compete with one another by calling loudly.",
+  "ex": {
+   "hint": "between several → one another",
+   "parse": [
+    [
+     "During mating season,",
+     "X"
+    ],
+    [
+     "male frogs",
+     "S"
+    ],
+    [
+     "often compete with one another",
+     "T"
+    ],
+    [
+     "by calling loudly.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "male frogs: subject"
+    ],
+    [
+     "T",
+     "one another: reciprocal pronoun"
+    ]
+   ],
+   "check": "Ask whether the action goes back to the subject or between them",
+   "rule": "each other/one another = between them; themselves = back to the subject.",
+   "why": "they compete against others, so 'one another'",
+   "trap": {
+    "bad": "themselves",
+    "badNote": "is a pronoun, but it means each frog competes with itself",
+    "good": "one another",
+    "goodNote": "'one another'"
+   },
+   "others": {
+    "0": "often: adverb",
+    "1": "compete: plural verb",
+    "2": "with: preposition after 'compete'"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "frogs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "compete",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "one another",
+     "pronoun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "compete with",
+    "each other",
+    "one another"
+   ],
+   "ws": [
+    [
+     "compete with one another",
+     "between them → one another"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "The colors of a true fresco last far longer than ",
+    "underline": false
+   },
+   {
+    "text": "a painting",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "done",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on dry plaster, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " tends to ",
+    "underline": false
+   },
+   {
+    "text": "flake",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " over time.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a painting",
+   "done",
+   "which",
+   "flake"
+  ],
+  "answer": 0,
+  "correction": "a painting → those of a painting",
+  "explanation": "The sentence compares colors with colors, so \"a painting\" should be \"those of a painting.\"",
+  "full": "The colors of a true fresco last far longer than those of a painting done on dry plaster, which tends to flake over time.",
+  "ex": {
+   "hint": "plural noun compared → those of",
+   "parse": [
+    [
+     "The colors of a true fresco",
+     "S"
+    ],
+    [
+     "last",
+     "V"
+    ],
+    [
+     "far longer than those of a painting",
+     "T"
+    ],
+    [
+     "done on dry plaster, which tends to flake over time.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The colors: plural, thing compared"
+    ],
+    [
+     "T",
+     "those of a painting: the colors of a painting"
+    ]
+   ],
+   "check": "Ask what is compared with what",
+   "rule": "Compare like with like: that of (singular), those of (plural).",
+   "why": "colors are compared with colors, so 'those of'",
+   "trap": {
+    "bad": "a painting",
+    "badNote": "sounds natural, but it compares colors with a painting",
+    "good": "those of a painting",
+    "goodNote": "'those of a painting'"
+   },
+   "others": {
+    "1": "done: past participle",
+    "2": "which: relative pronoun",
+    "3": "flake: base verb after 'tends to'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "colors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "those",
+     "pronoun",
+     "thing compared",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "than",
+    "those of",
+    "that of",
+    "compare like with like"
+   ],
+   "ws": [
+    [
+     "The colors … than",
+     "plural colors → those of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "Each of the ",
+    "underline": false
+   },
+   {
+    "text": "tiny",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " poison frogs ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the exhibit ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " its ",
+    "underline": false
+   },
+   {
+    "text": "own",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " glass tank.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "tiny",
+   "in",
+   "have",
+   "own"
+  ],
+  "answer": 2,
+  "correction": "have → has",
+  "explanation": "The subject is \"Each,\" which is singular, so the verb must be \"has.\"",
+  "full": "Each of the tiny poison frogs in the exhibit has its own glass tank.",
+  "ex": {
+   "hint": "each of + plural noun + singular verb",
+   "parse": [
+    [
+     "Each of the tiny poison frogs in the exhibit",
+     "S"
+    ],
+    [
+     "has",
+     "T"
+    ],
+    [
+     "its own glass tank.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Each: singular subject"
+    ],
+    [
+     "T",
+     "has: singular verb"
+    ]
+   ],
+   "check": "With each of, find the real subject",
+   "rule": "Each/Every/One of the + plural noun + singular verb.",
+   "why": "'Each' is singular, so 'has'",
+   "trap": {
+    "bad": "have",
+    "badNote": "agrees with 'frogs', but the subject is 'Each'",
+    "good": "has",
+    "goodNote": "singular 'has'"
+   },
+   "others": {
+    "0": "tiny: adjective",
+    "1": "in: preposition",
+    "3": "own: adjective after 'its'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Each",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "each of",
+    "every",
+    "one of the",
+    "singular verb"
+   ],
+   "ws": [
+    [
+     "Each of the tiny poison frogs",
+     "singular verb → has"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "Doctors ",
+    "underline": false
+   },
+   {
+    "text": "insert",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a thin bundle of ",
+    "underline": false
+   },
+   {
+    "text": "optical",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " fibers ",
+    "underline": false
+   },
+   {
+    "text": "into",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " a patient's stomach ",
+    "underline": false
+   },
+   {
+    "text": "for examine",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " its lining.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "insert",
+   "optical",
+   "into",
+   "for examine"
+  ],
+  "answer": 3,
+  "correction": "for examine → to examine",
+  "explanation": "Purpose is shown with the to-infinitive, so \"for examine\" should be \"to examine.\"",
+  "full": "Doctors insert a thin bundle of optical fibers into a patient's stomach to examine its lining.",
+  "ex": {
+   "hint": "purpose → to + verb",
+   "parse": [
+    [
+     "Doctors",
+     "S"
+    ],
+    [
+     "insert",
+     "V"
+    ],
+    [
+     "a thin bundle of optical fibers into a patient's stomach",
+     "O"
+    ],
+    [
+     "to examine its lining.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "insert: verb"
+    ],
+    [
+     "T",
+     "to examine: infinitive of purpose"
+    ]
+   ],
+   "check": "Ask whether the phrase tells why",
+   "rule": "Purpose: to + verb (not for + verb).",
+   "why": "it tells why, so 'to examine'",
+   "trap": {
+    "bad": "for examine",
+    "badNote": "seems to show purpose, but 'for' cannot go before a base verb",
+    "good": "to examine",
+    "goodNote": "'to examine'"
+   },
+   "others": {
+    "0": "insert: plural verb",
+    "1": "optical: adjective",
+    "2": "into: preposition of movement"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "insert",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to examine",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "to + verb",
+    "in order to",
+    "purpose"
+   ],
+   "ws": [
+    [
+     "to examine",
+     "purpose → to examine"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "Over the centuries, the fresco lost some of ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " brightness, but restorers ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " brought back ",
+    "underline": false
+   },
+   {
+    "text": "much",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of ",
+    "underline": false
+   },
+   {
+    "text": "it's",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " original color.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "its",
+   "have",
+   "much",
+   "it's"
+  ],
+  "answer": 3,
+  "correction": "it's → its",
+  "explanation": "\"It's\" means \"it is.\" The color belongs to the fresco, so the possessive \"its\" is needed.",
+  "full": "Over the centuries, the fresco lost some of its brightness, but restorers have brought back much of its original color.",
+  "ex": {
+   "hint": "possessive → its",
+   "parse": [
+    [
+     "Over the centuries, the fresco lost some of its brightness,",
+     "X"
+    ],
+    [
+     "but restorers",
+     "S"
+    ],
+    [
+     "have brought back",
+     "V"
+    ],
+    [
+     "much of its original color.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have brought back: verb"
+    ],
+    [
+     "T",
+     "its original color: possessive"
+    ]
+   ],
+   "check": "Read 'it's' as 'it is' and see if it fits",
+   "rule": "its = belonging to it; it's = it is.",
+   "why": "'it is original color' makes no sense, so 'its'",
+   "trap": {
+    "bad": "it's",
+    "badNote": "looks like a possessive, but it means 'it is'",
+    "good": "its",
+    "goodNote": "possessive 'its'"
+   },
+   "others": {
+    "0": "its: possessive",
+    "1": "have: present perfect helper",
+    "2": "much: quantifier for uncountable 'color'"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "fresco",
+     "noun",
+     "owner",
+     "singular"
+    ],
+    [
+     "its",
+     "pronoun",
+     "modifier",
+     "singular"
+    ],
+    [
+     "color",
+     "noun",
+     "object of preposition",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "its",
+    "it's = it is",
+    "possessive"
+   ],
+   "ws": [
+    [
+     "its original color",
+     "possessive → its"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "A female frog ",
+    "underline": false
+   },
+   {
+    "text": "may",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " lay thousands of eggs, but only a few ",
+    "underline": false
+   },
+   {
+    "text": "tadpole",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "survive",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "long",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " enough to become adults.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "may",
+   "tadpole",
+   "survive",
+   "long"
+  ],
+  "answer": 1,
+  "correction": "tadpole → tadpoles",
+  "explanation": "After \"a few,\" a plural noun is needed, so \"tadpole\" should be \"tadpoles.\"",
+  "full": "A female frog may lay thousands of eggs, but only a few tadpoles survive long enough to become adults.",
+  "ex": {
+   "hint": "a few + plural noun",
+   "parse": [
+    [
+     "A female frog may lay thousands of eggs,",
+     "X"
+    ],
+    [
+     "but only a few tadpoles",
+     "T"
+    ],
+    [
+     "survive",
+     "V"
+    ],
+    [
+     "long enough to become adults.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "a few tadpoles: plural after 'a few'"
+    ],
+    [
+     "V",
+     "survive: plural verb"
+    ]
+   ],
+   "check": "After a few, many or several, check for a plural noun",
+   "rule": "a few/many/several + plural countable noun.",
+   "why": "'a few' needs 'tadpoles'",
+   "trap": {
+    "bad": "tadpole",
+    "badNote": "is the right noun, but it is singular",
+    "good": "tadpoles",
+    "goodNote": "plural 'tadpoles'"
+   },
+   "others": {
+    "0": "may: modal",
+    "2": "survive: plural verb",
+    "3": "long: adverb before 'enough'"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "a few",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "tadpoles",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "survive",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "a few",
+    "many",
+    "several",
+    "plural noun"
+   ],
+   "ws": [
+    [
+     "a few tadpoles",
+     "plural noun → tadpoles"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "Fiber-optic cables ",
+    "underline": false
+   },
+   {
+    "text": "laid",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " across the ocean floor ",
+    "underline": false
+   },
+   {
+    "text": "carry",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "most",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " international internet traffic ",
+    "underline": false
+   },
+   {
+    "text": "remarkable",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " quickly.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "laid",
+   "carry",
+   "most",
+   "remarkable"
+  ],
+  "answer": 3,
+  "correction": "remarkable → remarkably",
+  "explanation": "The word describes the adverb \"quickly,\" so it must also be an adverb: \"remarkably quickly.\"",
+  "full": "Fiber-optic cables laid across the ocean floor carry most international internet traffic remarkably quickly.",
+  "ex": {
+   "hint": "adverb + adverb",
+   "parse": [
+    [
+     "Fiber-optic cables laid across the ocean floor",
+     "S"
+    ],
+    [
+     "carry",
+     "V"
+    ],
+    [
+     "most international internet traffic",
+     "O"
+    ],
+    [
+     "remarkably quickly.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "carry: verb"
+    ],
+    [
+     "T",
+     "remarkably quickly: adverb before an adverb"
+    ]
+   ],
+   "check": "Ask what the word describes",
+   "rule": "Adverbs describe verbs, adjectives and other adverbs (remarkably quickly).",
+   "why": "it describes 'quickly', so 'remarkably'",
+   "trap": {
+    "bad": "remarkable",
+    "badNote": "has the right meaning, but it is an adjective",
+    "good": "remarkably",
+    "goodNote": "adverb 'remarkably'"
+   },
+   "others": {
+    "0": "laid: past participle",
+    "1": "carry: plural verb",
+    "2": "most: quantifier"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "remarkably",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "quickly",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "-ly",
+    "adverb + adverb",
+    "remarkably quickly"
+   ],
+   "ws": [
+    [
+     "remarkably quickly",
+     "adverb before adverb → remarkably"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Form after Modal or Auxiliary",
+  "qtype": "W11",
+  "sentenceParts": [
+   {
+    "text": "The wood frog can ",
+    "underline": false
+   },
+   {
+    "text": "survived",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "even",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " when much of the water in ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " body ",
+    "underline": false
+   },
+   {
+    "text": "has",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " turned to ice.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "survived",
+   "even",
+   "its",
+   "has"
+  ],
+  "answer": 0,
+  "correction": "survived → survive",
+  "explanation": "After a modal like \"can,\" the verb is in the base form, so \"survived\" should be \"survive.\"",
+  "full": "The wood frog can survive even when much of the water in its body has turned to ice.",
+  "ex": {
+   "hint": "modal + base verb",
+   "parse": [
+    [
+     "The wood frog",
+     "S"
+    ],
+    [
+     "can survive",
+     "T"
+    ],
+    [
+     "even when much of the water in its body has turned to ice.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The wood frog: subject"
+    ],
+    [
+     "T",
+     "can survive: modal + base verb"
+    ]
+   ],
+   "check": "After can, will, must or should, check for the base verb",
+   "rule": "modal + base verb (can swim, must go).",
+   "why": "'can' needs 'survive'",
+   "trap": {
+    "bad": "survived",
+    "badNote": "is the right verb, but a modal never takes the past form",
+    "good": "survive",
+    "goodNote": "base verb 'survive'"
+   },
+   "others": {
+    "1": "even: adverb",
+    "2": "its: possessive",
+    "3": "has: present perfect helper for 'much'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "can",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "survive",
+     "verb",
+     "base verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "can",
+    "must",
+    "should",
+    "base verb"
+   ],
+   "ws": [
+    [
+     "can survive",
+     "modal + base verb → survive"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "Plaster that is ",
+    "underline": false
+   },
+   {
+    "text": "too",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " dry ",
+    "underline": false
+   },
+   {
+    "text": "will",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " not absorb the pigments, so painters must work ",
+    "underline": false
+   },
+   {
+    "text": "only",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " on areas that are ",
+    "underline": false
+   },
+   {
+    "text": "enough wet",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "too",
+   "will",
+   "only",
+   "enough wet"
+  ],
+  "answer": 3,
+  "correction": "enough wet → wet enough",
+  "explanation": "\"Enough\" comes after an adjective, so \"enough wet\" should be \"wet enough.\"",
+  "full": "Plaster that is too dry will not absorb the pigments, so painters must work only on areas that are wet enough.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "Plaster that is too dry will not absorb the pigments,",
+     "X"
+    ],
+    [
+     "so painters",
+     "S"
+    ],
+    [
+     "must work",
+     "V"
+    ],
+    [
+     "only on areas that are wet enough.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "must work: modal + verb"
+    ],
+    [
+     "T",
+     "wet enough: adjective + enough"
+    ]
+   ],
+   "check": "Check the order of enough and the adjective",
+   "rule": "adjective + enough (wet enough); enough + noun (enough time).",
+   "why": "after an adjective, 'wet enough'",
+   "trap": {
+    "bad": "enough wet",
+    "badNote": "has the right words, but the order is wrong",
+    "good": "wet enough",
+    "goodNote": "'wet enough'"
+   },
+   "others": {
+    "0": "too: before the adjective",
+    "1": "will: future helper",
+    "2": "only: limits 'on areas'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "wet",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "enough",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "enough",
+    "adjective + enough",
+    "enough + noun"
+   ],
+   "ws": [
+    [
+     "wet enough",
+     "adjective + enough"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "Because many frog species ",
+    "underline": false
+   },
+   {
+    "text": "have",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "already",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "vanished",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", conservationists hope ",
+    "underline": false
+   },
+   {
+    "text": "saving",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the survivors by breeding them in captivity.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "have",
+   "already",
+   "vanished",
+   "saving"
+  ],
+  "answer": 3,
+  "correction": "saving → to save",
+  "explanation": "The verb \"hope\" is followed by a to-infinitive, so \"hope saving\" should be \"hope to save.\"",
+  "full": "Because many frog species have already vanished, conservationists hope to save the survivors by breeding them in captivity.",
+  "ex": {
+   "hint": "hope + to + verb",
+   "parse": [
+    [
+     "Because many frog species have already vanished,",
+     "X"
+    ],
+    [
+     "conservationists",
+     "S"
+    ],
+    [
+     "hope to save",
+     "T"
+    ],
+    [
+     "the survivors by breeding them in captivity.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "conservationists: subject"
+    ],
+    [
+     "T",
+     "hope to save: verb + infinitive"
+    ]
+   ],
+   "check": "Check what form follows the main verb",
+   "rule": "hope/want/plan/decide + to + verb; enjoy/avoid/finish + -ing.",
+   "why": "'hope' takes 'to save'",
+   "trap": {
+    "bad": "saving",
+    "badNote": "looks like a normal object, but 'hope' takes an infinitive",
+    "good": "to save",
+    "goodNote": "'to save'"
+   },
+   "others": {
+    "0": "have: present perfect helper",
+    "1": "already: adverb",
+    "2": "vanished: past participle"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "hope",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "to save",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "hope to",
+    "want to",
+    "plan to",
+    "decide to"
+   ],
+   "ws": [
+    [
+     "hope to save",
+     "hope + to + verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Charles Kao ",
+    "underline": false
+   },
+   {
+    "text": "argued",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " in 1966 that glass fibers ",
+    "underline": false
+   },
+   {
+    "text": "could",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " one day carry telephone signals across great distances, ",
+    "underline": false
+   },
+   {
+    "text": "despite",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " most experts at the time believed that glass was far too impure ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " such a purpose.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "argued",
+   "could",
+   "despite",
+   "for"
+  ],
+  "answer": 2,
+  "correction": "despite → although",
+  "explanation": "A full clause follows, \"most experts at the time believed,\" so the conjunction \"although\" is needed, not the preposition \"despite.\"",
+  "full": "Charles Kao argued in 1966 that glass fibers could one day carry telephone signals across great distances, although most experts at the time believed that glass was far too impure for such a purpose.",
+  "ex": {
+   "hint": "although + clause; despite + noun",
+   "parse": [
+    [
+     "Charles Kao",
+     "S"
+    ],
+    [
+     "argued",
+     "V"
+    ],
+    [
+     "in 1966 that glass fibers could one day carry telephone signals across great distances,",
+     "O"
+    ],
+    [
+     "although most experts at the time believed",
+     "T"
+    ],
+    [
+     "that glass was far too impure for such a purpose.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "argued: main verb"
+    ],
+    [
+     "T",
+     "although + clause: contrast"
+    ]
+   ],
+   "check": "Check whether a clause or a noun follows",
+   "rule": "although/though + S + V; despite/in spite of + noun or -ing.",
+   "why": "a clause follows, so 'although'",
+   "trap": {
+    "bad": "despite",
+    "badNote": "has the right meaning, but it must be followed by a noun",
+    "good": "although",
+    "goodNote": "'although'"
+   },
+   "others": {
+    "0": "argued: simple past",
+    "1": "could: modal for possibility",
+    "3": "for: preposition of purpose"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "although",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "experts",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "believed",
+     "verb",
+     "verb of the clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "although + clause",
+    "despite + noun",
+    "though",
+    "in spite of"
+   ],
+   "ws": [
+    [
+     "although most experts at the time believed",
+     "clause → although"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "The ceiling of the Sistine Chapel, ",
+    "underline": false
+   },
+   {
+    "text": "damaged",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " by centuries of candle smoke, ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cleaned in the 1980s and 1990s, and its bright colors ",
+    "underline": false
+   },
+   {
+    "text": "revealed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " once again ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " visitors.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "damaged",
+   "was",
+   "revealed",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "revealed → were revealed",
+  "explanation": "The colors did not reveal anything; they received the action, so the passive \"were revealed\" is needed.",
+  "full": "The ceiling of the Sistine Chapel, damaged by centuries of candle smoke, was cleaned in the 1980s and 1990s, and its bright colors were revealed once again to visitors.",
+  "ex": {
+   "hint": "receives the action → were + V3",
+   "parse": [
+    [
+     "The ceiling of the Sistine Chapel, damaged by centuries of candle smoke, was cleaned in the 1980s and 1990s,",
+     "X"
+    ],
+    [
+     "and its bright colors",
+     "S"
+    ],
+    [
+     "were revealed",
+     "T"
+    ],
+    [
+     "once again to visitors.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "its bright colors: the things shown"
+    ],
+    [
+     "T",
+     "were revealed: passive"
+    ]
+   ],
+   "check": "Ask whether the subject did the action or received it",
+   "rule": "Passive: be + V3 (were revealed).",
+   "why": "the colors were shown, so 'were revealed'",
+   "trap": {
+    "bad": "revealed",
+    "badNote": "matches the past time, but it makes the colors the ones who reveal",
+    "good": "were revealed",
+    "goodNote": "passive 'were revealed'"
+   },
+   "others": {
+    "0": "damaged: past participle",
+    "1": "was: passive helper",
+    "3": "to: preposition"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "colors",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "were revealed",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "were + V3",
+    "passive",
+    "was cleaned"
+   ],
+   "ws": [
+    [
+     "were revealed",
+     "passive → be + V3"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "Although frogs and toads ",
+    "underline": false
+   },
+   {
+    "text": "look",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "alike",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to the casual observer, toads, ",
+    "underline": false
+   },
+   {
+    "text": "unlike",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " most ",
+    "underline": false
+   },
+   {
+    "text": "another",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " members of their order, usually have dry, warty skin and short hind legs suited to walking.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "look",
+   "alike",
+   "unlike",
+   "another"
+  ],
+  "answer": 3,
+  "correction": "another → other",
+  "explanation": "\"Another\" goes with a singular noun; \"members\" is plural, so \"another\" should be \"other.\"",
+  "full": "Although frogs and toads look alike to the casual observer, toads, unlike most other members of their order, usually have dry, warty skin and short hind legs suited to walking.",
+  "ex": {
+   "hint": "other + plural noun",
+   "parse": [
+    [
+     "Although frogs and toads look alike to the casual observer,",
+     "X"
+    ],
+    [
+     "toads,",
+     "S"
+    ],
+    [
+     "unlike most other members of their order,",
+     "T"
+    ],
+    [
+     "usually have",
+     "V"
+    ],
+    [
+     "dry, warty skin and short hind legs suited to walking.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "toads: subject"
+    ],
+    [
+     "T",
+     "most other members: 'other' + plural noun"
+    ],
+    [
+     "V",
+     "usually have: main verb"
+    ]
+   ],
+   "check": "Check whether the noun after other/another is singular or plural",
+   "rule": "another + singular noun; other + plural noun.",
+   "why": "'members' is plural, so 'other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means 'more', but it goes only with a singular noun",
+    "good": "other",
+    "goodNote": "'other'"
+   },
+   "others": {
+    "0": "look: plural verb",
+    "1": "alike: adjective after 'look'",
+    "2": "unlike: preposition of contrast"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "other",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "members",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "other + plural",
+    "another + singular",
+    "unlike"
+   ],
+   "ws": [
+    [
+     "other members",
+     "plural noun → other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The vast network of fiber-optic cables ",
+    "underline": false
+   },
+   {
+    "text": "lying",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " on the floors of the world's oceans ",
+    "underline": false
+   },
+   {
+    "text": "carry",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " all of the internet data sent ",
+    "underline": false
+   },
+   {
+    "text": "between",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " continents.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "lying",
+   "carry",
+   "nearly",
+   "between"
+  ],
+  "answer": 1,
+  "correction": "carry → carries",
+  "explanation": "The subject is \"network,\" which is singular; \"of fiber-optic cables\" only describes it, so \"carry\" should be \"carries.\"",
+  "full": "The vast network of fiber-optic cables lying on the floors of the world's oceans carries nearly all of the internet data sent between continents.",
+  "ex": {
+   "hint": "subject + of phrase + verb",
+   "parse": [
+    [
+     "The vast network of fiber-optic cables lying on the floors of the world's oceans",
+     "S"
+    ],
+    [
+     "carries",
+     "T"
+    ],
+    [
+     "nearly all of the internet data sent between continents.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The vast network: singular subject"
+    ],
+    [
+     "T",
+     "carries: singular verb"
+    ]
+   ],
+   "check": "Cross out the phrase after 'of' and find the real subject",
+   "rule": "The verb agrees with the head noun, not the noun in the phrase after it.",
+   "why": "'network' is singular, so 'carries'",
+   "trap": {
+    "bad": "carry",
+    "badNote": "agrees with 'cables', but the subject is 'network'",
+    "good": "carries",
+    "goodNote": "singular 'carries'"
+   },
+   "others": {
+    "0": "lying: present participle",
+    "2": "nearly: adverb",
+    "3": "between: preposition for two or more places"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "network",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "carries",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + noun",
+    "head noun",
+    "lying on"
+   ],
+   "ws": [
+    [
+     "The vast network … carries",
+     "singular head noun → carries"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "Because frogs absorb water and oxygen through their skin, the health of a frog population ",
+    "underline": false
+   },
+   {
+    "text": "depends of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the purity of ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " surroundings, ",
+    "underline": false
+   },
+   {
+    "text": "making",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " frogs useful ",
+    "underline": false
+   },
+   {
+    "text": "indicators",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of environmental damage.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "depends of",
+   "its",
+   "making",
+   "indicators"
+  ],
+  "answer": 0,
+  "correction": "depends of → depends on",
+  "explanation": "The verb \"depend\" takes the preposition \"on,\" so \"depends of\" should be \"depends on.\"",
+  "full": "Because frogs absorb water and oxygen through their skin, the health of a frog population depends on the purity of its surroundings, making frogs useful indicators of environmental damage.",
+  "ex": {
+   "hint": "depend on",
+   "parse": [
+    [
+     "Because frogs absorb water and oxygen through their skin,",
+     "X"
+    ],
+    [
+     "the health of a frog population",
+     "S"
+    ],
+    [
+     "depends on",
+     "T"
+    ],
+    [
+     "the purity of its surroundings, making frogs useful indicators of environmental damage.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the health: singular subject"
+    ],
+    [
+     "T",
+     "depends on: verb + preposition"
+    ]
+   ],
+   "check": "Check the preposition after the verb",
+   "rule": "depend on, rely on, consist of, result in.",
+   "why": "'depend' takes 'on'",
+   "trap": {
+    "bad": "depends of",
+    "badNote": "is a preposition, but not the one 'depend' takes",
+    "good": "depends on",
+    "goodNote": "'depends on'"
+   },
+   "others": {
+    "1": "its: possessive for 'population'",
+    "2": "making: participle showing a result",
+    "3": "indicators: plural noun"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "depends",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "on",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "depend on",
+    "rely on",
+    "consist of",
+    "result in"
+   ],
+   "ws": [
+    [
+     "depends on",
+     "depend → on"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "Michelangelo, who regarded himself ",
+    "underline": false
+   },
+   {
+    "text": "primarily",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " as a sculptor, ",
+    "underline": false
+   },
+   {
+    "text": "accepted",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the papal commission with reluctance, and the ",
+    "underline": false
+   },
+   {
+    "text": "complete",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of the Sistine ceiling ",
+    "underline": false
+   },
+   {
+    "text": "took",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " him about four years.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "primarily",
+   "accepted",
+   "complete",
+   "took"
+  ],
+  "answer": 2,
+  "correction": "complete → completion",
+  "explanation": "After \"the\" and before \"of,\" a noun is needed, so the adjective or verb \"complete\" should be the noun \"completion.\"",
+  "full": "Michelangelo, who regarded himself primarily as a sculptor, accepted the papal commission with reluctance, and the completion of the Sistine ceiling took him about four years.",
+  "ex": {
+   "hint": "the + noun + of",
+   "parse": [
+    [
+     "Michelangelo, who regarded himself primarily as a sculptor, accepted the papal commission with reluctance,",
+     "X"
+    ],
+    [
+     "and the completion of the Sistine ceiling",
+     "T"
+    ],
+    [
+     "took",
+     "V"
+    ],
+    [
+     "him about four years.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the completion: noun subject"
+    ],
+    [
+     "V",
+     "took: main verb"
+    ]
+   ],
+   "check": "Check the word form after 'the'",
+   "rule": "the + noun + of (the completion of, the discovery of).",
+   "why": "'the ... of' needs the noun 'completion'",
+   "trap": {
+    "bad": "complete",
+    "badNote": "is the right idea, but it is not a noun",
+    "good": "completion",
+    "goodNote": "noun 'completion'"
+   },
+   "others": {
+    "0": "primarily: adverb",
+    "1": "accepted: simple past",
+    "3": "took: past verb, agrees with 'completion'"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "the",
+     "article",
+     "modifier",
+     "–"
+    ],
+    [
+     "completion",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "of",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the + noun + of",
+    "the completion of",
+    "the discovery of"
+   ],
+   "ws": [
+    [
+     "the completion of",
+     "the … of → noun completion"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "In a well-made fresco, neither the ",
+    "underline": false
+   },
+   {
+    "text": "original",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " lime plaster nor the mineral pigments ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "easily",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " damaged by ordinary sunlight, which is why such paintings ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " survive for centuries.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "original",
+   "is",
+   "easily",
+   "can"
+  ],
+  "answer": 1,
+  "correction": "is → are",
+  "explanation": "With \"neither ... nor,\" the verb agrees with the nearer subject, \"the mineral pigments,\" which is plural, so \"is\" should be \"are.\"",
+  "full": "In a well-made fresco, neither the original lime plaster nor the mineral pigments are easily damaged by ordinary sunlight, which is why such paintings can survive for centuries.",
+  "ex": {
+   "hint": "neither A nor B + verb agrees with B",
+   "parse": [
+    [
+     "In a well-made fresco,",
+     "X"
+    ],
+    [
+     "neither the original lime plaster nor the mineral pigments",
+     "S"
+    ],
+    [
+     "are",
+     "T"
+    ],
+    [
+     "easily damaged by ordinary sunlight, which is why such paintings can survive for centuries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the mineral pigments: nearer subject, plural"
+    ],
+    [
+     "T",
+     "are: plural verb"
+    ]
+   ],
+   "check": "With neither/nor, find the subject nearest the verb",
+   "rule": "Neither A nor B: the verb agrees with B.",
+   "why": "'pigments' is plural, so 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "agrees with 'plaster', but the nearer subject decides",
+    "good": "are",
+    "goodNote": "plural 'are'"
+   },
+   "others": {
+    "0": "original: adjective",
+    "2": "easily: adverb",
+    "3": "can: modal + base verb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "neither",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "pigments",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "neither … nor",
+    "either … or",
+    "nearer subject"
+   ],
+   "ws": [
+    [
+     "nor the mineral pigments are",
+     "plural nearer noun → are"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P83-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Of all the materials tested for long-distance transmission, ultrapure silica glass ",
+    "underline": false
+   },
+   {
+    "text": "proved",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " to be ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "more",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " transparent, ",
+    "underline": false
+   },
+   {
+    "text": "allowing",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " light to travel many kilometers with little loss.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "proved",
+   "the",
+   "more",
+   "allowing"
+  ],
+  "answer": 2,
+  "correction": "more → most",
+  "explanation": "\"Of all the materials\" compares more than two things, so the superlative \"most\" is needed.",
+  "full": "Of all the materials tested for long-distance transmission, ultrapure silica glass proved to be the most transparent, allowing light to travel many kilometers with little loss.",
+  "ex": {
+   "hint": "of all + superlative",
+   "parse": [
+    [
+     "Of all the materials tested for long-distance transmission,",
+     "X"
+    ],
+    [
+     "ultrapure silica glass",
+     "S"
+    ],
+    [
+     "proved",
+     "V"
+    ],
+    [
+     "to be the most transparent,",
+     "T"
+    ],
+    [
+     "allowing light to travel many kilometers with little loss.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "ultrapure silica glass: subject"
+    ],
+    [
+     "T",
+     "the most transparent: superlative"
+    ]
+   ],
+   "check": "Count how many things are compared",
+   "rule": "Two things → more/-er; three or more → most/-est.",
+   "why": "'of all' needs 'most'",
+   "trap": {
+    "bad": "more",
+    "badNote": "looks like a comparison, but 'of all' compares many things",
+    "good": "most",
+    "goodNote": "superlative 'most'"
+   },
+   "others": {
+    "0": "proved: simple past",
+    "1": "the: article before the superlative",
+    "3": "allowing: participle showing a result"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "Of all",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "most",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "transparent",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "of all",
+    "the most",
+    "-est",
+    "three or more"
+   ],
+   "ws": [
+    [
+     "Of all the materials",
+     "three or more → the most"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S01",
+  "part": "Part A: Structure",
+  "topic": "Appositive",
+  "qtype": "S08",
+  "question": "The Nile Delta, _______, has been farmed for thousands of years.",
+  "options": [
+   "it is a wide fan of farmland in northern Egypt",
+   "which a wide fan of farmland in northern Egypt",
+   "is a wide fan of farmland in northern Egypt",
+   "a wide fan of farmland in northern Egypt"
+  ],
+  "answer": 3,
+  "explanation": "The phrase between the commas renames \"The Nile Delta,\" so it must be a noun phrase with no verb. \"A wide fan of farmland in northern Egypt\" is that appositive.",
+  "full": "The Nile Delta, a wide fan of farmland in northern Egypt, has been farmed for thousands of years.",
+  "ex": {
+   "hint": "noun, + noun phrase, + verb",
+   "parse": [
+    [
+     "The Nile Delta,",
+     "S"
+    ],
+    [
+     "a wide fan of farmland in northern Egypt,",
+     "T"
+    ],
+    [
+     "has been farmed",
+     "V"
+    ],
+    [
+     "for thousands of years.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Nile Delta: subject"
+    ],
+    [
+     "T",
+     "a wide fan of farmland: appositive that renames the subject"
+    ],
+    [
+     "V",
+     "has been farmed: main verb"
+    ]
+   ],
+   "check": "If the sentence already has a main verb, the part between commas needs no verb",
+   "rule": "An appositive is a noun phrase that renames the noun before it (Paris, the capital of France, ...).",
+   "why": "the main verb is 'has been farmed', so only a noun phrase fits",
+   "trap": {
+    "bad": "which a wide fan of farmland in northern Egypt",
+    "badNote": "looks like a describing clause, but it has no verb",
+    "good": "a wide fan of farmland in northern Egypt",
+    "goodNote": "= appositive noun phrase"
+   },
+   "others": {
+    "0": "it is a wide fan = adds a second subject and verb between commas",
+    "1": "which a wide fan = 'which' starts a clause that has no verb",
+    "2": "is a wide fan = adds a second verb; the sentence already has 'has been farmed'"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "The Nile Delta",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been farmed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "noun + comma + noun phrase + comma",
+    "a/an/the + noun between commas"
+   ],
+   "ws": [
+    [
+     "The Nile Delta, … has been farmed",
+     "appositive → noun phrase, no verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S02",
+  "part": "Part A: Structure",
+  "topic": "Verb + Object + Infinitive (enable / allow / require ... to)",
+  "qtype": "S27",
+  "question": "Copper rivets at the pocket corners allowed miners _______ heavy tools without tearing their trousers.",
+  "options": [
+   "carried",
+   "carrying",
+   "to carry",
+   "carry"
+  ],
+  "answer": 2,
+  "explanation": "The pattern is \"allow + object + to-infinitive,\" so \"allowed miners to carry\" is correct.",
+  "full": "Copper rivets at the pocket corners allowed miners to carry heavy tools without tearing their trousers.",
+  "ex": {
+   "hint": "allow + object + to + verb",
+   "parse": [
+    [
+     "Copper rivets at the pocket corners",
+     "S"
+    ],
+    [
+     "allowed",
+     "V"
+    ],
+    [
+     "miners",
+     "O"
+    ],
+    [
+     "to carry",
+     "T"
+    ],
+    [
+     "heavy tools without tearing their trousers.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "allowed: verb that takes object + infinitive"
+    ],
+    [
+     "O",
+     "miners: object"
+    ],
+    [
+     "T",
+     "to carry: infinitive after the object"
+    ]
+   ],
+   "check": "After allow, enable or permit + object, look for 'to'",
+   "rule": "allow/enable/permit/require + object + to + verb.",
+   "why": "'allowed miners' needs 'to carry'",
+   "trap": {
+    "bad": "carry",
+    "badNote": "is the right verb, but it needs 'to'",
+    "good": "to carry",
+    "goodNote": "= object + to-infinitive"
+   },
+   "others": {
+    "0": "carried = a past form cannot follow the object here",
+    "1": "carrying = 'allow' + object takes an infinitive, not an -ing form",
+    "3": "carry = 'allow' + object needs 'to' before the verb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "allowed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "miners",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "allowed + object",
+    "enable / permit / require + object",
+    "+ to + verb"
+   ],
+   "ws": [
+    [
+     "allowed miners",
+     "object + to + verb → to carry"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S03",
+  "part": "Part A: Structure",
+  "topic": "Double Comparative (the more ..., the more ...)",
+  "qtype": "S16",
+  "question": "The more sediment a river carries, _______ its delta can grow.",
+  "options": [
+   "the faster",
+   "the fastest",
+   "faster",
+   "the more fast"
+  ],
+  "answer": 0,
+  "explanation": "A double comparative uses \"the + comparative ..., the + comparative ...,\" so \"the faster\" is correct.",
+  "full": "The more sediment a river carries, the faster its delta can grow.",
+  "ex": {
+   "hint": "the more ..., the -er ...",
+   "parse": [
+    [
+     "The more sediment a river carries,",
+     "X"
+    ],
+    [
+     "the faster",
+     "T"
+    ],
+    [
+     "its delta",
+     "S"
+    ],
+    [
+     "can grow.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "the faster: second comparative"
+    ],
+    [
+     "S",
+     "its delta: subject"
+    ],
+    [
+     "V",
+     "can grow: verb"
+    ]
+   ],
+   "check": "If the sentence starts with 'The more', match it with 'the + comparative'",
+   "rule": "The more ..., the more/-er ... (The more you read, the faster you learn).",
+   "why": "the second half needs 'the faster'",
+   "trap": {
+    "bad": "faster",
+    "badNote": "is the right comparative, but it needs 'the'",
+    "good": "the faster",
+    "goodNote": "= the + comparative"
+   },
+   "others": {
+    "1": "the fastest = a superlative does not fit this pattern",
+    "2": "faster = the second part also needs 'the'",
+    "3": "the more fast = 'fast' takes -er, not 'more'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The more",
+     "adjective",
+     "comparative",
+     "–"
+    ],
+    [
+     "can grow",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "the more …, the …",
+    "the + comparative",
+    "-er"
+   ],
+   "ws": [
+    [
+     "The more sediment",
+     "second half → the faster"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S04",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Subject",
+  "qtype": "S09",
+  "question": "_______ is still debated by neuroscientists.",
+  "options": [
+   "That why people dream",
+   "Why people dream",
+   "People dream",
+   "Why do people dream"
+  ],
+  "answer": 1,
+  "explanation": "The subject of \"is debated\" must be a noun clause, and a noun clause uses statement order: \"Why people dream.\"",
+  "full": "Why people dream is still debated by neuroscientists.",
+  "ex": {
+   "hint": "Wh-word + S + V as subject",
+   "parse": [
+    [
+     "Why people dream",
+     "T"
+    ],
+    [
+     "is still debated",
+     "V"
+    ],
+    [
+     "by neuroscientists.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Why people dream: noun clause as subject"
+    ],
+    [
+     "V",
+     "is still debated: main verb"
+    ]
+   ],
+   "check": "If the blank is the subject, check for statement word order",
+   "rule": "A noun clause (what/why/how + S + V) can be a subject; it never uses question order.",
+   "why": "a noun clause in statement order is the subject",
+   "trap": {
+    "bad": "Why do people dream",
+    "badNote": "looks natural as a question, but a subject clause needs statement order",
+    "good": "Why people dream",
+    "goodNote": "= noun clause subject"
+   },
+   "others": {
+    "0": "That why people dream = 'That' and 'why' cannot both start the clause",
+    "2": "People dream = a full sentence cannot be the subject of 'is'",
+    "3": "Why do people dream = question order cannot be a subject"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "debated",
+     "participle",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "why / what / how + subject + verb",
+    "no question order",
+    "is (missing subject)"
+   ],
+   "ws": [
+    [
+     "is still debated",
+     "needs a subject → noun clause"
+    ],
+    [
+     "Why people dream",
+     "statement order, not 'why do'"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S05",
+  "part": "Part A: Structure",
+  "topic": "Equality Comparison (as ... as, the same ... as)",
+  "qtype": "S17",
+  "question": "A pair of heavy denim jeans can last _______ leather work clothes.",
+  "options": [
+   "as long as",
+   "long as",
+   "so long as",
+   "as long than"
+  ],
+  "answer": 0,
+  "explanation": "An equality comparison uses \"as + adverb + as,\" so \"last as long as\" is correct. \"So long as\" means \"provided that,\" and \"as ... than\" mixes two patterns.",
+  "full": "A pair of heavy denim jeans can last as long as leather work clothes.",
+  "ex": {
+   "hint": "as + adverb + as",
+   "parse": [
+    [
+     "A pair of heavy denim jeans",
+     "S"
+    ],
+    [
+     "can last",
+     "V"
+    ],
+    [
+     "as long as",
+     "T"
+    ],
+    [
+     "leather work clothes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can last: main verb"
+    ],
+    [
+     "T",
+     "as long as: equality comparison"
+    ]
+   ],
+   "check": "If you see an equality comparison, look for 'as ... as' with nothing else mixed in",
+   "rule": "as + adjective/adverb + as (as long as, as strong as).",
+   "why": "an equality comparison needs 'as long as'",
+   "trap": {
+    "bad": "so long as",
+    "badNote": "looks like 'as long as', but it means 'provided that'",
+    "good": "as long as",
+    "goodNote": "= as ... as"
+   },
+   "others": {
+    "1": "long as = the first 'as' is missing",
+    "2": "so long as = means 'provided that' and must introduce a clause",
+    "3": "as long than = mixes 'as ... as' with 'than'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "can last",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "long",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "as … as",
+    "as long as",
+    "the same … as"
+   ],
+   "ws": [
+    [
+     "can last … leather work clothes",
+     "equality → as long as"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S06",
+  "part": "Part A: Structure",
+  "topic": "So / Such ... That",
+  "qtype": "S19",
+  "question": "The Ganges-Brahmaputra Delta is _______ that it covers parts of two countries.",
+  "options": [
+   "so large",
+   "too large",
+   "such large",
+   "so large as"
+  ],
+  "answer": 0,
+  "explanation": "Before an adjective with no noun, the pattern is \"so + adjective + that,\" so \"so large\" is correct.",
+  "full": "The Ganges-Brahmaputra Delta is so large that it covers parts of two countries.",
+  "ex": {
+   "hint": "so + adjective + that",
+   "parse": [
+    [
+     "The Ganges-Brahmaputra Delta",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "so large",
+     "T"
+    ],
+    [
+     "that it covers parts of two countries.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is: linking verb"
+    ],
+    [
+     "T",
+     "so large: so + adjective before 'that'"
+    ]
+   ],
+   "check": "Check whether a noun follows: adjective alone → so; adjective + noun → such",
+   "rule": "so + adjective + that; such + (a) + adjective + noun + that.",
+   "why": "only an adjective follows, so 'so large'",
+   "trap": {
+    "bad": "such large",
+    "badNote": "has the right meaning, but 'such' needs a noun",
+    "good": "so large",
+    "goodNote": "= so + adjective"
+   },
+   "others": {
+    "1": "too large = 'too' does not go with 'that' in this pattern",
+    "2": "such large = 'such' needs a noun (such a large area)",
+    "3": "so large as = 'as' does not belong before 'that'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "large",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "that",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "so + adjective + that",
+    "such + noun + that",
+    "too … to"
+   ],
+   "ws": [
+    [
+     "that it covers",
+     "adjective with no noun → so large"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S07",
+  "part": "Part A: Structure",
+  "topic": "Perfect Tense with Time Marker",
+  "qtype": "S32",
+  "question": "By the end of the nineteenth century, Levi Strauss & Co. _______ thousands of riveted work pants.",
+  "options": [
+   "has sold",
+   "had sold",
+   "was selling since",
+   "have sold"
+  ],
+  "answer": 1,
+  "explanation": "The phrase \"By the end of the nineteenth century\" marks a deadline in the past, so the past perfect \"had sold\" is correct.",
+  "full": "By the end of the nineteenth century, Levi Strauss & Co. had sold thousands of riveted work pants.",
+  "ex": {
+   "hint": "by + past time → had + V3",
+   "parse": [
+    [
+     "By the end of the nineteenth century,",
+     "X"
+    ],
+    [
+     "Levi Strauss & Co.",
+     "S"
+    ],
+    [
+     "had sold",
+     "T"
+    ],
+    [
+     "thousands of riveted work pants.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Levi Strauss & Co.: subject"
+    ],
+    [
+     "T",
+     "had sold: past perfect before a past deadline"
+    ]
+   ],
+   "check": "When 'By + a past time' starts the sentence, look for the past perfect",
+   "rule": "By + past time → past perfect (By 1900, they had sold ...).",
+   "why": "a past deadline needs 'had sold'",
+   "trap": {
+    "bad": "has sold",
+    "badNote": "is a perfect tense, but it connects to the present, not the past",
+    "good": "had sold",
+    "goodNote": "= past perfect"
+   },
+   "others": {
+    "0": "has sold = present perfect cannot reach a point in the past",
+    "2": "was selling since = 'since' does not fit with 'by the end of'",
+    "3": "have sold = plural form and present perfect; the company is singular and the time is past"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "By the end of the nineteenth century",
+     "preposition",
+     "modifier",
+     "–"
+    ],
+    [
+     "Levi Strauss & Co.",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "by + past time",
+    "by the end of",
+    "by then"
+   ],
+   "ws": [
+    [
+     "By the end of the nineteenth century",
+     "past perfect → had sold"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S08",
+  "part": "Part A: Structure",
+  "topic": "Conditional Sentence (if-clause tense)",
+  "qtype": "S14",
+  "question": "If the cotton had been dipped in the indigo vat more times, the denim _______ a darker blue.",
+  "options": [
+   "would have turned",
+   "had turned",
+   "has turned",
+   "will turn"
+  ],
+  "answer": 0,
+  "explanation": "The if-clause uses the past perfect, \"had been dipped,\" which is an unreal past condition, so the result takes \"would have + past participle.\"",
+  "full": "If the cotton had been dipped in the indigo vat more times, the denim would have turned a darker blue.",
+  "ex": {
+   "hint": "If + had + V3, would have + V3",
+   "parse": [
+    [
+     "If the cotton had been dipped in the indigo vat more times,",
+     "X"
+    ],
+    [
+     "the denim",
+     "S"
+    ],
+    [
+     "would have turned",
+     "T"
+    ],
+    [
+     "a darker blue.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the denim: subject"
+    ],
+    [
+     "T",
+     "would have turned: unreal past result"
+    ]
+   ],
+   "check": "Look at the tense of the if-clause first",
+   "rule": "If + had + V3, ... would/could have + V3 (If I had known, I would have come).",
+   "why": "'had been dipped' needs 'would have turned'",
+   "trap": {
+    "bad": "had turned",
+    "badNote": "copies the past perfect of the if-clause, but the result needs 'would have'",
+    "good": "would have turned",
+    "goodNote": "= past unreal result"
+   },
+   "others": {
+    "1": "had turned = past perfect cannot be the result clause",
+    "2": "has turned = present perfect is not a conditional result",
+    "3": "will turn = a real future result does not match a past condition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had been dipped",
+     "verb",
+     "conditional verb",
+     "–"
+    ],
+    [
+     "the denim",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "would have + V3",
+    "unreal past"
+   ],
+   "ws": [
+    [
+     "If the cotton had been dipped",
+     "result → would have turned"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S09",
+  "part": "Part A: Structure",
+  "topic": "Anticipatory It (it + adjective + infinitive, it takes)",
+  "qtype": "S28",
+  "question": "_______ to remember a dream clearly unless you write it down soon after waking.",
+  "options": [
+   "It difficult",
+   "Is difficult",
+   "Difficult is",
+   "It is difficult"
+  ],
+  "answer": 3,
+  "explanation": "The pattern \"It + be + adjective + to-infinitive\" uses \"It\" as an empty subject, so \"It is difficult\" is correct.",
+  "full": "It is difficult to remember a dream clearly unless you write it down soon after waking.",
+  "ex": {
+   "hint": "It is + adjective + to + verb",
+   "parse": [
+    [
+     "It is difficult",
+     "T"
+    ],
+    [
+     "to remember a dream clearly",
+     "S"
+    ],
+    [
+     "unless you write it down soon after waking.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "It is difficult: anticipatory 'It' + verb + adjective"
+    ],
+    [
+     "S",
+     "to remember a dream: the real subject"
+    ]
+   ],
+   "check": "Check that the clause has both a subject and a verb",
+   "rule": "It is + adjective + to + verb (It is easy to forget).",
+   "why": "the clause needs 'It' and 'is'",
+   "trap": {
+    "bad": "Is difficult",
+    "badNote": "has the verb, but it has no subject",
+    "good": "It is difficult",
+    "goodNote": "= It + is + adjective"
+   },
+   "others": {
+    "0": "It difficult = has no verb",
+    "1": "Is difficult = has no subject",
+    "2": "Difficult is = wrong word order; there is no subject"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "It",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "to remember",
+     "infinitive",
+     "real subject",
+     "–"
+    ]
+   ],
+   "signals": [
+    "it is + adjective + to",
+    "it is difficult to",
+    "it is easy to"
+   ],
+   "ws": [
+    [
+     "to remember",
+     "needs a front subject → It is difficult"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S10",
+  "part": "Part A: Structure",
+  "topic": "Adjective Clause (relative pronoun)",
+  "qtype": "S06",
+  "question": "Distributaries are the smaller channels _______ a river splits as it approaches the sea.",
+  "options": [
+   "where into",
+   "which",
+   "into which",
+   "into that"
+  ],
+  "answer": 2,
+  "explanation": "A river splits into channels, so the preposition \"into\" must go with the relative pronoun: \"into which.\"",
+  "full": "Distributaries are the smaller channels into which a river splits as it approaches the sea.",
+  "ex": {
+   "hint": "noun + preposition + which",
+   "parse": [
+    [
+     "Distributaries",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "the smaller channels",
+     "O"
+    ],
+    [
+     "into which a river splits",
+     "T"
+    ],
+    [
+     "as it approaches the sea.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "the smaller channels: noun described"
+    ],
+    [
+     "T",
+     "into which a river splits: relative clause with a preposition"
+    ]
+   ],
+   "check": "Put the clause back as a sentence: a river splits INTO the channels",
+   "rule": "preposition + which/whom (the box in which ...); never preposition + that.",
+   "why": "'split into' needs 'into which'",
+   "trap": {
+    "bad": "which",
+    "badNote": "is a relative pronoun for things, but the preposition 'into' is missing",
+    "good": "into which",
+    "goodNote": "= preposition + which"
+   },
+   "others": {
+    "0": "where into = wrong order; 'where' does not take 'into' after it",
+    "1": "which = a river splits into channels, so a preposition is needed",
+    "3": "into that = 'that' cannot follow a preposition"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "channels",
+     "noun",
+     "complement",
+     "plural"
+    ],
+    [
+     "splits",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "split into",
+    "preposition + which",
+    "into which"
+   ],
+   "ws": [
+    [
+     "channels … splits",
+     "split into → into which"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S11",
+  "part": "Part A: Structure",
+  "topic": "Gerund or Infinitive",
+  "qtype": "S26",
+  "question": "To save water, several denim manufacturers have chosen to avoid _______ pumice stones and now soften their fabric with enzymes instead.",
+  "options": [
+   "to use",
+   "using",
+   "to using",
+   "use"
+  ],
+  "answer": 1,
+  "explanation": "The verb \"avoid\" is always followed by a gerund, so \"avoid using\" is correct.",
+  "full": "To save water, several denim manufacturers have chosen to avoid using pumice stones and now soften their fabric with enzymes instead.",
+  "ex": {
+   "hint": "avoid + V-ing",
+   "parse": [
+    [
+     "To save water,",
+     "X"
+    ],
+    [
+     "several denim manufacturers",
+     "S"
+    ],
+    [
+     "have chosen to avoid",
+     "V"
+    ],
+    [
+     "using",
+     "T"
+    ],
+    [
+     "pumice stones and now soften their fabric with enzymes instead.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have chosen to avoid: 'avoid' needs a gerund"
+    ],
+    [
+     "T",
+     "using: gerund object of 'avoid'"
+    ]
+   ],
+   "check": "Find the verb just before the blank and recall what it takes",
+   "rule": "avoid, enjoy, finish, consider, suggest + V-ing.",
+   "why": "'avoid' takes 'using'",
+   "trap": {
+    "bad": "to use",
+    "badNote": "follows 'chosen to', but 'avoid' needs a gerund",
+    "good": "using",
+    "goodNote": "= gerund after avoid"
+   },
+   "others": {
+    "0": "to use = 'avoid' is followed by a gerund, not an infinitive",
+    "2": "to using = 'avoid' takes no 'to'",
+    "3": "use = a base verb cannot follow 'avoid'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "avoid",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "using",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "avoid",
+    "enjoy / finish / consider",
+    "+ V-ing"
+   ],
+   "ws": [
+    [
+     "to avoid",
+     "gerund → using"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S12",
+  "part": "Part A: Structure",
+  "topic": "Elliptical Comparison (than do / than that of)",
+  "qtype": "S38",
+  "question": "People woken during REM sleep report dreams far more often than _______ woken during other stages of sleep.",
+  "options": [
+   "them",
+   "they are",
+   "that",
+   "those"
+  ],
+  "answer": 3,
+  "explanation": "The sentence compares one group of people with another group of people. \"Those woken during other stages\" stands for \"the people woken,\" so \"those\" is correct.",
+  "full": "People woken during REM sleep report dreams far more often than those woken during other stages of sleep.",
+  "ex": {
+   "hint": "plural noun → those + participle",
+   "parse": [
+    [
+     "People woken during REM sleep",
+     "S"
+    ],
+    [
+     "report",
+     "V"
+    ],
+    [
+     "dreams far more often",
+     "O"
+    ],
+    [
+     "than those woken during other stages of sleep.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "People woken during REM sleep: first group"
+    ],
+    [
+     "T",
+     "those woken during other stages: second group"
+    ]
+   ],
+   "check": "Ask what is compared, and whether it is singular or plural",
+   "rule": "Use that for a singular noun and those for a plural noun in a comparison.",
+   "why": "'people' is plural, so 'those'",
+   "trap": {
+    "bad": "that",
+    "badNote": "fills a comparison, but it is singular",
+    "good": "those",
+    "goodNote": "= those (plural)"
+   },
+   "others": {
+    "0": "them = an object pronoun cannot be followed by 'woken' here",
+    "1": "they are = 'they are woken' does not compare the two groups correctly",
+    "2": "that = singular; it cannot stand for 'people'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "People",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "those",
+     "pronoun",
+     "compared item",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "than those",
+    "than that of",
+    "plural noun → those"
+   ],
+   "ws": [
+    [
+     "People woken … than",
+     "plural → those woken"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S13",
+  "part": "Part A: Structure",
+  "topic": "Concession (no matter how / however + adjective)",
+  "qtype": "S36",
+  "question": "_______ vivid a dream may seem at the moment of waking, most of its details fade within minutes.",
+  "options": [
+   "No matter",
+   "Even",
+   "Although",
+   "However"
+  ],
+  "answer": 3,
+  "explanation": "The pattern \"However + adjective + subject + verb\" means \"no matter how,\" so \"However vivid a dream may seem\" is correct.",
+  "full": "However vivid a dream may seem at the moment of waking, most of its details fade within minutes.",
+  "ex": {
+   "hint": "However + adjective + S + V",
+   "parse": [
+    [
+     "However vivid a dream may seem at the moment of waking,",
+     "T"
+    ],
+    [
+     "most of its details",
+     "S"
+    ],
+    [
+     "fade",
+     "V"
+    ],
+    [
+     "within minutes.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "However vivid a dream may seem: concession"
+    ],
+    [
+     "S",
+     "most of its details: subject"
+    ],
+    [
+     "V",
+     "fade: main verb"
+    ]
+   ],
+   "check": "If an adjective comes right after the blank, think of 'However' or 'No matter how'",
+   "rule": "However/No matter how + adjective + S + V.",
+   "why": "the adjective follows directly, so 'However'",
+   "trap": {
+    "bad": "No matter",
+    "badNote": "has the right meaning, but it needs 'how'",
+    "good": "However",
+    "goodNote": "= However + adjective"
+   },
+   "others": {
+    "0": "No matter = needs 'how' (no matter how vivid)",
+    "1": "Even = cannot start this concession pattern",
+    "2": "Although = needs a full clause, not 'vivid a dream'"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "vivid",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "fade",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "however + adjective",
+    "no matter how",
+    "+ subject + verb"
+   ],
+   "ws": [
+    [
+     "However vivid a dream may seem",
+     "concession → however + adjective"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S14",
+  "part": "Part A: Structure",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "S20",
+  "question": "Coastal planners in Louisiana have proposed that sediment from the Mississippi _______ into the sinking wetlands of the delta.",
+  "options": [
+   "is diverted",
+   "diverts",
+   "be diverted",
+   "to be diverted"
+  ],
+  "answer": 2,
+  "explanation": "After \"proposed that,\" the verb is in the base form (subjunctive), and the sediment receives the action, so \"be diverted\" is correct.",
+  "full": "Coastal planners in Louisiana have proposed that sediment from the Mississippi be diverted into the sinking wetlands of the delta.",
+  "ex": {
+   "hint": "propose that + S + be + V3",
+   "parse": [
+    [
+     "Coastal planners in Louisiana",
+     "S"
+    ],
+    [
+     "have proposed",
+     "V"
+    ],
+    [
+     "that sediment from the Mississippi be diverted",
+     "T"
+    ],
+    [
+     "into the sinking wetlands of the delta.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "have proposed: verb that takes the subjunctive"
+    ],
+    [
+     "T",
+     "be diverted: base-form passive"
+    ]
+   ],
+   "check": "After propose, insist or recommend that, check for the base verb",
+   "rule": "propose/insist/recommend that + S + base verb (that it be done).",
+   "why": "after 'proposed that', 'be diverted'",
+   "trap": {
+    "bad": "is diverted",
+    "badNote": "is common in speech, but formal English uses 'be'",
+    "good": "be diverted",
+    "goodNote": "= subjunctive"
+   },
+   "others": {
+    "0": "is diverted = after 'propose that', formal English uses the base form",
+    "1": "diverts = active; sediment does not divert anything",
+    "3": "to be diverted = an infinitive cannot be the verb of the 'that' clause"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "have proposed",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "sediment",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "propose that",
+    "insist / recommend / demand that",
+    "+ base verb"
+   ],
+   "ws": [
+    [
+     "have proposed that",
+     "base verb → be diverted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-S15",
+  "part": "Part A: Structure",
+  "topic": "Adverb Placement (only, even, hardly, ever)",
+  "qtype": "S40",
+  "question": "Although people have wondered about dreams for thousands of years, scientists have _______ to study them in the laboratory.",
+  "options": [
+   "recently only beginning",
+   "only recently begun",
+   "only recent begun",
+   "begun recently only"
+  ],
+  "answer": 1,
+  "explanation": "The adverb phrase \"only recently\" goes between \"have\" and the past participle \"begun,\" so \"have only recently begun\" is correct.",
+  "full": "Although people have wondered about dreams for thousands of years, scientists have only recently begun to study them in the laboratory.",
+  "ex": {
+   "hint": "have + only recently + V3",
+   "parse": [
+    [
+     "Although people have wondered about dreams for thousands of years,",
+     "X"
+    ],
+    [
+     "scientists",
+     "S"
+    ],
+    [
+     "have only recently begun",
+     "T"
+    ],
+    [
+     "to study them in the laboratory.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "scientists: subject"
+    ],
+    [
+     "T",
+     "have only recently begun: adverb between the helper and the participle"
+    ]
+   ],
+   "check": "Check the adverb form and its place next to the helper verb",
+   "rule": "Adverbs like only, recently, even, ever go after the helper verb (have only recently begun).",
+   "why": "'only recently' sits between 'have' and 'begun'",
+   "trap": {
+    "bad": "begun recently only",
+    "badNote": "has the right words, but 'only' is misplaced",
+    "good": "only recently begun",
+    "goodNote": "= only recently + past participle"
+   },
+   "others": {
+    "0": "recently only beginning = 'have' needs a past participle, not an -ing form",
+    "2": "only recent begun = 'recent' is an adjective; an adverb is needed",
+    "3": "begun recently only = 'only' at the end is misplaced and unclear"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "have",
+     "verb",
+     "helper verb",
+     "–"
+    ],
+    [
+     "begun",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "only",
+    "only recently",
+    "helper + adverb + verb"
+   ],
+   "ws": [
+    [
+     "have only recently begun",
+     "adverb after the helper verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Parallel Structure",
+  "qtype": "W15",
+  "sentenceParts": [
+   {
+    "text": "Denim is ",
+    "underline": false
+   },
+   {
+    "text": "valued",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " for its ",
+    "underline": false
+   },
+   {
+    "text": "strength",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", its ",
+    "underline": false
+   },
+   {
+    "text": "comfortable",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": ", and its ",
+    "underline": false
+   },
+   {
+    "text": "low",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cost.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "valued",
+   "strength",
+   "comfortable",
+   "low"
+  ],
+  "answer": 2,
+  "correction": "comfortable → comfort",
+  "explanation": "The list after \"its\" is a series of nouns, \"strength\" and \"cost,\" so the adjective \"comfortable\" should be the noun \"comfort.\"",
+  "full": "Denim is valued for its strength, its comfort, and its low cost.",
+  "ex": {
+   "hint": "parallel nouns in a list",
+   "parse": [
+    [
+     "Denim",
+     "S"
+    ],
+    [
+     "is valued",
+     "V"
+    ],
+    [
+     "for its strength,",
+     "X"
+    ],
+    [
+     "its comfort,",
+     "T"
+    ],
+    [
+     "and its low cost.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is valued: verb"
+    ],
+    [
+     "T",
+     "its comfort: noun, parallel with 'strength' and 'cost'"
+    ]
+   ],
+   "check": "In a list, check that every item has the same form",
+   "rule": "Items joined by and/or must be parallel (noun, noun, noun).",
+   "why": "'its' + noun, so 'comfort'",
+   "trap": {
+    "bad": "comfortable",
+    "badNote": "describes denim well, but it is an adjective among nouns",
+    "good": "comfort",
+    "goodNote": "noun 'comfort'"
+   },
+   "others": {
+    "0": "valued: past participle in the passive",
+    "1": "strength: noun",
+    "3": "low: adjective before 'cost'"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "its strength",
+     "noun",
+     "object",
+     "uncountable"
+    ],
+    [
+     "its low cost",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "and",
+    ", , and",
+    "noun, noun, noun"
+   ],
+   "ws": [
+    [
+     "its strength, … and its low cost",
+     "parallel noun → its comfort"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Countable vs. Uncountable (amount/number, less/fewer)",
+  "qtype": "W10",
+  "sentenceParts": [
+   {
+    "text": "Rivers ",
+    "underline": false
+   },
+   {
+    "text": "carry",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "a huge",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "number",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " sediment to their deltas every year.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "carry",
+   "a huge",
+   "number",
+   "of"
+  ],
+  "answer": 2,
+  "correction": "number → amount",
+  "explanation": "\"Sediment\" is an uncountable noun, so \"a huge number of\" should be \"a huge amount of.\"",
+  "full": "Rivers carry a huge amount of sediment to their deltas every year.",
+  "ex": {
+   "hint": "uncountable noun → amount",
+   "parse": [
+    [
+     "Rivers",
+     "S"
+    ],
+    [
+     "carry",
+     "V"
+    ],
+    [
+     "a huge amount of sediment",
+     "T"
+    ],
+    [
+     "to their deltas every year.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "carry: verb"
+    ],
+    [
+     "T",
+     "a huge amount of sediment: amount + uncountable noun"
+    ]
+   ],
+   "check": "Ask whether the noun after 'of' can be counted",
+   "rule": "a number of + plural noun; an amount of + uncountable noun.",
+   "why": "'sediment' is uncountable, so 'amount'",
+   "trap": {
+    "bad": "number",
+    "badNote": "is a common quantity word, but it goes with countable nouns",
+    "good": "amount",
+    "goodNote": "'amount'"
+   },
+   "others": {
+    "0": "carry: plural verb",
+    "1": "a huge: article + adjective",
+    "3": "of: preposition"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "sediment",
+     "noun",
+     "object",
+     "uncountable"
+    ],
+    [
+     "carry",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "amount of",
+    "number of",
+    "uncountable noun"
+   ],
+   "ws": [
+    [
+     "sediment",
+     "uncountable → amount"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "Many people ",
+    "underline": false
+   },
+   {
+    "text": "who",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "study",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " dreams are ",
+    "underline": false
+   },
+   {
+    "text": "especially",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " interested ",
+    "underline": false
+   },
+   {
+    "text": "about",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " lucid dreaming.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "who",
+   "study",
+   "especially",
+   "about"
+  ],
+  "answer": 3,
+  "correction": "about → in",
+  "explanation": "The adjective \"interested\" takes the preposition \"in,\" so \"interested about\" should be \"interested in.\"",
+  "full": "Many people who study dreams are especially interested in lucid dreaming.",
+  "ex": {
+   "hint": "interested in",
+   "parse": [
+    [
+     "Many people who study dreams",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "especially interested in",
+     "T"
+    ],
+    [
+     "lucid dreaming.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Many people who study dreams: subject"
+    ],
+    [
+     "T",
+     "interested in: adjective + preposition"
+    ]
+   ],
+   "check": "Check the preposition after the adjective",
+   "rule": "interested in, aware of, famous for, similar to.",
+   "why": "'interested' takes 'in'",
+   "trap": {
+    "bad": "about",
+    "badNote": "fits the meaning of a topic, but 'interested' takes 'in'",
+    "good": "in",
+    "goodNote": "'in'"
+   },
+   "others": {
+    "0": "who: relative pronoun for people",
+    "1": "study: plural verb",
+    "2": "especially: adverb before an adjective"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "interested",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "lucid dreaming",
+     "gerund",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "interested in",
+    "aware of",
+    "similar to"
+   ],
+   "ws": [
+    [
+     "interested",
+     "fixed preposition → in"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "Early denim was ",
+    "underline": false
+   },
+   {
+    "text": "enough strong",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " survive ",
+    "underline": false
+   },
+   {
+    "text": "months",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " of ",
+    "underline": false
+   },
+   {
+    "text": "hard",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " work in the mines.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "enough strong",
+   "to",
+   "months",
+   "hard"
+  ],
+  "answer": 0,
+  "correction": "enough strong → strong enough",
+  "explanation": "With an adjective, \"enough\" comes after it, so \"enough strong\" should be \"strong enough.\"",
+  "full": "Early denim was strong enough to survive months of hard work in the mines.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "Early denim",
+     "S"
+    ],
+    [
+     "was",
+     "V"
+    ],
+    [
+     "strong enough",
+     "T"
+    ],
+    [
+     "to survive months of hard work in the mines.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "was: linking verb"
+    ],
+    [
+     "T",
+     "strong enough: adjective + enough"
+    ]
+   ],
+   "check": "Check where 'enough' sits: after an adjective, before a noun",
+   "rule": "adjective + enough (strong enough); enough + noun (enough money).",
+   "why": "'enough' follows 'strong'",
+   "trap": {
+    "bad": "enough strong",
+    "badNote": "has the right words, but in the wrong order",
+    "good": "strong enough",
+    "goodNote": "'strong enough'"
+   },
+   "others": {
+    "1": "to: infinitive marker",
+    "2": "months: plural noun",
+    "3": "hard: adjective"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "strong",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "to survive",
+     "infinitive",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "adjective + enough",
+    "enough + noun",
+    "too … to"
+   ],
+   "ws": [
+    [
+     "strong enough to survive",
+     "adjective first → strong enough"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W05",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "Some",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " dreams are vivid, but ",
+    "underline": false
+   },
+   {
+    "text": "no",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " all dreams are ",
+    "underline": false
+   },
+   {
+    "text": "remembered",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "after",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " waking.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Some",
+   "no",
+   "remembered",
+   "after"
+  ],
+  "answer": 1,
+  "correction": "no → not",
+  "explanation": "Before \"all,\" the negative word is \"not,\" so \"no all dreams\" should be \"not all dreams.\"",
+  "full": "Some dreams are vivid, but not all dreams are remembered after waking.",
+  "ex": {
+   "hint": "not all",
+   "parse": [
+    [
+     "Some dreams are vivid,",
+     "X"
+    ],
+    [
+     "but",
+     "X"
+    ],
+    [
+     "not all dreams",
+     "T"
+    ],
+    [
+     "are remembered after waking.",
+     "V"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "not all dreams: 'not' before 'all'"
+    ],
+    [
+     "V",
+     "are remembered: passive verb"
+    ]
+   ],
+   "check": "Check the word before all, every, a or many",
+   "rule": "not + all/every/a/many; no + noun alone.",
+   "why": "'all' needs 'not'",
+   "trap": {
+    "bad": "no",
+    "badNote": "is a negative word, but 'no' does not go before 'all'",
+    "good": "not",
+    "goodNote": "'not'"
+   },
+   "others": {
+    "0": "Some: quantifier",
+    "2": "remembered: past participle",
+    "3": "after: preposition before a gerund"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "all",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "dreams",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "not all",
+    "not every",
+    "no + noun"
+   ],
+   "ws": [
+    [
+     "not all dreams",
+     "not + all"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W06",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Plurals (criteria, phenomena, data)",
+  "qtype": "W09",
+  "sentenceParts": [
+   {
+    "text": "Sleep researchers use ",
+    "underline": false
+   },
+   {
+    "text": "several",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "criterion",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " to ",
+    "underline": false
+   },
+   {
+    "text": "identify",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " REM sleep, ",
+    "underline": false
+   },
+   {
+    "text": "including",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " rapid eye movements.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "several",
+   "criterion",
+   "identify",
+   "including"
+  ],
+  "answer": 1,
+  "correction": "criterion → criteria",
+  "explanation": "After \"several,\" a plural noun is needed, and the plural of \"criterion\" is \"criteria.\"",
+  "full": "Sleep researchers use several criteria to identify REM sleep, including rapid eye movements.",
+  "ex": {
+   "hint": "several + plural (criterion → criteria)",
+   "parse": [
+    [
+     "Sleep researchers",
+     "S"
+    ],
+    [
+     "use",
+     "V"
+    ],
+    [
+     "several criteria",
+     "T"
+    ],
+    [
+     "to identify REM sleep, including rapid eye movements.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "use: verb"
+    ],
+    [
+     "T",
+     "several criteria: irregular plural"
+    ]
+   ],
+   "check": "After several or many, check for the plural form",
+   "rule": "criterion/criteria, phenomenon/phenomena, datum/data.",
+   "why": "'several' needs 'criteria'",
+   "trap": {
+    "bad": "criterion",
+    "badNote": "is the right word, but it is singular",
+    "good": "criteria",
+    "goodNote": "plural 'criteria'"
+   },
+   "others": {
+    "0": "several: quantifier",
+    "2": "identify: base verb after 'to'",
+    "3": "including: preposition"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "several",
+     "adjective",
+     "modifier",
+     "plural"
+    ],
+    [
+     "criteria",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "several",
+    "criteria",
+    "phenomena / data"
+   ],
+   "ws": [
+    [
+     "several criteria",
+     "plural → criteria"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison of Unlike Items (than that of, than those of)",
+  "qtype": "W40",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "area",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of the Ganges-Brahmaputra Delta ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " several times larger than ",
+    "underline": false
+   },
+   {
+    "text": "the Nile Delta",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " Egypt.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "area",
+   "is",
+   "the Nile Delta",
+   "in"
+  ],
+  "answer": 2,
+  "correction": "the Nile Delta → that of the Nile Delta",
+  "explanation": "The sentence compares the area of one delta with the area of another, not with the delta itself, so \"the Nile Delta\" should be \"that of the Nile Delta.\"",
+  "full": "The area of the Ganges-Brahmaputra Delta is several times larger than that of the Nile Delta in Egypt.",
+  "ex": {
+   "hint": "area vs. area → that of",
+   "parse": [
+    [
+     "The area of the Ganges-Brahmaputra Delta",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "several times larger",
+     "X"
+    ],
+    [
+     "than that of the Nile Delta",
+     "T"
+    ],
+    [
+     "in Egypt.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The area: the thing compared, singular"
+    ],
+    [
+     "T",
+     "that of the Nile Delta: the area of the Nile Delta"
+    ]
+   ],
+   "check": "Ask what is really being compared",
+   "rule": "Compare like with like: the area of X ... than that of Y.",
+   "why": "area must be compared with area",
+   "trap": {
+    "bad": "the Nile Delta",
+    "badNote": "names the right delta, but it compares an area with a place",
+    "good": "that of the Nile Delta",
+    "goodNote": "'that of the Nile Delta'"
+   },
+   "others": {
+    "0": "area: singular noun",
+    "1": "is: singular verb",
+    "3": "in: preposition"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "The area",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "that",
+     "pronoun",
+     "compared item",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "than that of",
+    "than those of",
+    "the area of"
+   ],
+   "ws": [
+    [
+     "The area of … than that of",
+     "area vs area → that of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W08",
+  "part": "Part B: Written Expression",
+  "topic": "Double Negative (hardly, scarcely, no/not)",
+  "qtype": "W23",
+  "sentenceParts": [
+   {
+    "text": "After",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the flood, ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " delta ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "hardly no",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " dry land left.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "After",
+   "the",
+   "had",
+   "hardly no"
+  ],
+  "answer": 3,
+  "correction": "hardly no → hardly any",
+  "explanation": "\"Hardly\" is already negative, so it cannot be used with \"no.\" The correct form is \"hardly any.\"",
+  "full": "After the flood, the delta had hardly any dry land left.",
+  "ex": {
+   "hint": "hardly + any",
+   "parse": [
+    [
+     "After the flood,",
+     "X"
+    ],
+    [
+     "the delta",
+     "S"
+    ],
+    [
+     "had",
+     "V"
+    ],
+    [
+     "hardly any dry land",
+     "T"
+    ],
+    [
+     "left.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "had: verb"
+    ],
+    [
+     "T",
+     "hardly any dry land: one negative only"
+    ]
+   ],
+   "check": "If you see hardly, scarcely or barely, look for a second negative",
+   "rule": "hardly/scarcely/barely + any/ever (never + no).",
+   "why": "'hardly' already negates, so 'any'",
+   "trap": {
+    "bad": "hardly no",
+    "badNote": "sounds strong, but it is a double negative",
+    "good": "hardly any",
+    "goodNote": "'hardly any'"
+   },
+   "others": {
+    "0": "After: preposition",
+    "1": "the: article",
+    "2": "had: simple past verb"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "hardly",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "dry land",
+     "noun",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "hardly",
+    "scarcely / barely",
+    "+ any"
+   ],
+   "ws": [
+    [
+     "hardly any",
+     "no double negative → any"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Adjective vs. Adverb",
+  "qtype": "W06",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "blue",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " color of indigo dye ",
+    "underline": false
+   },
+   {
+    "text": "fades",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "slowly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " with each wash, so old jeans look ",
+    "underline": false
+   },
+   {
+    "text": "differently",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " from new ones.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "blue",
+   "fades",
+   "slowly",
+   "differently"
+  ],
+  "answer": 3,
+  "correction": "differently → different",
+  "explanation": "The verb \"look\" here is a linking verb that describes the jeans, so it takes an adjective: \"look different.\"",
+  "full": "The blue color of indigo dye fades slowly with each wash, so old jeans look different from new ones.",
+  "ex": {
+   "hint": "linking verb + adjective",
+   "parse": [
+    [
+     "The blue color of indigo dye fades slowly with each wash,",
+     "X"
+    ],
+    [
+     "so",
+     "X"
+    ],
+    [
+     "old jeans",
+     "S"
+    ],
+    [
+     "look different",
+     "T"
+    ],
+    [
+     "from new ones.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "old jeans: subject"
+    ],
+    [
+     "T",
+     "look different: linking verb + adjective"
+    ]
+   ],
+   "check": "After look, seem, feel or become, check for an adjective",
+   "rule": "Linking verbs (look, seem, become) take adjectives, not adverbs.",
+   "why": "'look' describes the jeans, so 'different'",
+   "trap": {
+    "bad": "differently",
+    "badNote": "looks like it describes the verb, but 'look' links to the subject",
+    "good": "different",
+    "goodNote": "adjective 'different'"
+   },
+   "others": {
+    "0": "blue: adjective",
+    "1": "fades: singular verb",
+    "2": "slowly: adverb describing 'fades'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "look",
+     "verb",
+     "linking verb",
+     "plural"
+    ],
+    [
+     "old jeans",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "look",
+    "seem / become / feel",
+    "linking verb + adjective"
+   ],
+   "ws": [
+    [
+     "look different",
+     "linking verb → adjective"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "The Austrian ",
+    "underline": false
+   },
+   {
+    "text": "neurologist",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " Sigmund Freud, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " wrote The Interpretation of Dreams, ",
+    "underline": false
+   },
+   {
+    "text": "believed",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " that dreams express ",
+    "underline": false
+   },
+   {
+    "text": "hidden",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " wishes.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "neurologist",
+   "which",
+   "believed",
+   "hidden"
+  ],
+  "answer": 1,
+  "correction": "which → who",
+  "explanation": "Freud is a person, so the relative pronoun must be \"who,\" not \"which.\"",
+  "full": "The Austrian neurologist Sigmund Freud, who wrote The Interpretation of Dreams, believed that dreams express hidden wishes.",
+  "ex": {
+   "hint": "person → who",
+   "parse": [
+    [
+     "The Austrian neurologist Sigmund Freud,",
+     "S"
+    ],
+    [
+     "who wrote The Interpretation of Dreams,",
+     "T"
+    ],
+    [
+     "believed",
+     "V"
+    ],
+    [
+     "that dreams express hidden wishes.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Sigmund Freud: a person"
+    ],
+    [
+     "T",
+     "who wrote: relative clause for a person"
+    ],
+    [
+     "V",
+     "believed: main verb"
+    ]
+   ],
+   "check": "Ask whether the noun before the relative pronoun is a person or a thing",
+   "rule": "who = people; which = things.",
+   "why": "Freud is a person, so 'who'",
+   "trap": {
+    "bad": "which",
+    "badNote": "introduces a clause, but it is used for things",
+    "good": "who",
+    "goodNote": "'who'"
+   },
+   "others": {
+    "0": "neurologist: noun naming his profession",
+    "2": "believed: main verb in the simple past",
+    "3": "hidden: adjective"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "Sigmund Freud",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "wrote",
+     "verb",
+     "clause verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "who",
+    "person + who",
+    "which = things"
+   ],
+   "ws": [
+    [
+     "Sigmund Freud, who",
+     "person → who"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "W28",
+  "sentenceParts": [
+   {
+    "text": "Denim jeans were worn ",
+    "underline": false
+   },
+   {
+    "text": "not only",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " miners ",
+    "underline": false
+   },
+   {
+    "text": "but",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "as well",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " by cowboys and farmers.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "not only",
+   "by",
+   "but",
+   "as well"
+  ],
+  "answer": 3,
+  "correction": "as well → also",
+  "explanation": "The paired conjunction is \"not only ... but also,\" so \"but as well\" should be \"but also.\"",
+  "full": "Denim jeans were worn not only by miners but also by cowboys and farmers.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "Denim jeans",
+     "S"
+    ],
+    [
+     "were worn",
+     "V"
+    ],
+    [
+     "not only by miners",
+     "X"
+    ],
+    [
+     "but also by cowboys and farmers.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "were worn: passive verb"
+    ],
+    [
+     "T",
+     "but also: second half of the pair"
+    ]
+   ],
+   "check": "If you see 'not only', look for 'but also'",
+   "rule": "not only ... but also; both ... and; either ... or; neither ... nor.",
+   "why": "'not only' needs 'but also'",
+   "trap": {
+    "bad": "as well",
+    "badNote": "means the same as 'also', but it does not complete this pair",
+    "good": "also",
+    "goodNote": "'also'"
+   },
+   "others": {
+    "0": "not only: first half of the pair",
+    "1": "by: preposition",
+    "2": "but: part of the pair"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "not only",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "but also",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not only … but also",
+    "both … and",
+    "either … or"
+   ],
+   "ws": [
+    [
+     "not only by miners … but also",
+     "paired → but also"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun-Antecedent Agreement",
+  "qtype": "W03",
+  "sentenceParts": [
+   {
+    "text": "Every river delta changes ",
+    "underline": false
+   },
+   {
+    "text": "their",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " shape ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " sediment ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " deposited ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " washed away.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "their",
+   "as",
+   "is",
+   "and"
+  ],
+  "answer": 0,
+  "correction": "their → its",
+  "explanation": "The antecedent \"Every river delta\" is singular and is a thing, so the pronoun should be \"its.\"",
+  "full": "Every river delta changes its shape as sediment is deposited and washed away.",
+  "ex": {
+   "hint": "singular thing → its",
+   "parse": [
+    [
+     "Every river delta",
+     "S"
+    ],
+    [
+     "changes",
+     "V"
+    ],
+    [
+     "its shape",
+     "T"
+    ],
+    [
+     "as sediment is deposited and washed away.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Every river delta: singular"
+    ],
+    [
+     "T",
+     "its shape: singular pronoun"
+    ]
+   ],
+   "check": "Find the noun the pronoun refers to and check its number",
+   "rule": "A pronoun agrees with its antecedent (every delta → its).",
+   "why": "'Every river delta' is singular, so 'its'",
+   "trap": {
+    "bad": "their",
+    "badNote": "is possessive, but it is plural",
+    "good": "its",
+    "goodNote": "'its'"
+   },
+   "others": {
+    "1": "as: conjunction",
+    "2": "is: singular helper for 'sediment'",
+    "3": "and: joins 'deposited' and 'washed'"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "Every river delta",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "its",
+     "pronoun",
+     "modifier",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "every",
+    "each",
+    "singular pronoun → its"
+   ],
+   "ws": [
+    [
+     "Every river delta changes its",
+     "singular → its"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Conditional Verb Forms",
+  "qtype": "W26",
+  "sentenceParts": [
+   {
+    "text": "If ",
+    "underline": false
+   },
+   {
+    "text": "engineers",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " had not ",
+    "underline": false
+   },
+   {
+    "text": "built",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " levees ",
+    "underline": false
+   },
+   {
+    "text": "along",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the river, the delta ",
+    "underline": false
+   },
+   {
+    "text": "would grow",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " much larger over the last century.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "engineers",
+   "built",
+   "along",
+   "would grow"
+  ],
+  "answer": 3,
+  "correction": "would grow → would have grown",
+  "explanation": "The if-clause \"had not built\" is an unreal past condition, so the result must be \"would have grown.\"",
+  "full": "If engineers had not built levees along the river, the delta would have grown much larger over the last century.",
+  "ex": {
+   "hint": "had not + V3 → would have + V3",
+   "parse": [
+    [
+     "If engineers had not built levees along the river,",
+     "X"
+    ],
+    [
+     "the delta",
+     "S"
+    ],
+    [
+     "would have grown",
+     "T"
+    ],
+    [
+     "much larger over the last century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the delta: subject"
+    ],
+    [
+     "T",
+     "would have grown: unreal past result"
+    ]
+   ],
+   "check": "Match the result to the tense of the if-clause",
+   "rule": "If + had + V3, would have + V3.",
+   "why": "'had not built' needs 'would have grown'",
+   "trap": {
+    "bad": "would grow",
+    "badNote": "is a result form, but it goes with an unreal present condition",
+    "good": "would have grown",
+    "goodNote": "'would have grown'"
+   },
+   "others": {
+    "0": "engineers: plural noun",
+    "1": "built: past participle after 'had not'",
+    "2": "along: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had not built",
+     "verb",
+     "conditional verb",
+     "–"
+    ],
+    [
+     "would have grown",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "if + had + V3",
+    "would have + V3",
+    "over the last century"
+   ],
+   "ws": [
+    [
+     "If engineers had not built",
+     "result → would have grown"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "Lucid dreamers ",
+    "underline": false
+   },
+   {
+    "text": "know",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " they are dreaming and can sometimes guide ",
+    "underline": false
+   },
+   {
+    "text": "theirselves",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "through",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the dream.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "know",
+   "that",
+   "theirselves",
+   "through"
+  ],
+  "answer": 2,
+  "correction": "theirselves → themselves",
+  "explanation": "\"Theirselves\" is not a standard English word. The reflexive pronoun for \"they\" is \"themselves.\"",
+  "full": "Lucid dreamers know that they are dreaming and can sometimes guide themselves through the dream.",
+  "ex": {
+   "hint": "they → themselves",
+   "parse": [
+    [
+     "Lucid dreamers",
+     "S"
+    ],
+    [
+     "know that they are dreaming",
+     "V"
+    ],
+    [
+     "and can sometimes guide themselves",
+     "T"
+    ],
+    [
+     "through the dream.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Lucid dreamers: subject"
+    ],
+    [
+     "T",
+     "themselves: correct reflexive pronoun"
+    ]
+   ],
+   "check": "Check the spelling of reflexive pronouns",
+   "rule": "myself, yourself, himself, herself, itself, ourselves, themselves.",
+   "why": "the reflexive form is 'themselves'",
+   "trap": {
+    "bad": "theirselves",
+    "badNote": "sounds like 'their', but it is not a real word",
+    "good": "themselves",
+    "goodNote": "'themselves'"
+   },
+   "others": {
+    "0": "know: plural verb",
+    "1": "that: conjunction",
+    "3": "through: preposition"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "they",
+     "pronoun",
+     "subject",
+     "plural"
+    ],
+    [
+     "themselves",
+     "pronoun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "themselves",
+    "-selves",
+    "they … themselves"
+   ],
+   "ws": [
+    [
+     "they … guide themselves",
+     "reflexive → themselves"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Tense with Time Marker",
+  "qtype": "W24",
+  "sentenceParts": [
+   {
+    "text": "In 1873, Levi Strauss and Jacob Davis ",
+    "underline": false
+   },
+   {
+    "text": "receive",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a patent ",
+    "underline": false
+   },
+   {
+    "text": "for",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "work",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " pants ",
+    "underline": false
+   },
+   {
+    "text": "strengthened",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " with copper rivets.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "receive",
+   "for",
+   "work",
+   "strengthened"
+  ],
+  "answer": 0,
+  "correction": "receive → received",
+  "explanation": "The time marker \"In 1873\" refers to a finished past time, so \"receive\" should be the simple past \"received.\"",
+  "full": "In 1873, Levi Strauss and Jacob Davis received a patent for work pants strengthened with copper rivets.",
+  "ex": {
+   "hint": "past year → simple past",
+   "parse": [
+    [
+     "In 1873,",
+     "X"
+    ],
+    [
+     "Levi Strauss and Jacob Davis",
+     "S"
+    ],
+    [
+     "received",
+     "T"
+    ],
+    [
+     "a patent for work pants strengthened with copper rivets.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Levi Strauss and Jacob Davis: subject"
+    ],
+    [
+     "T",
+     "received: simple past"
+    ]
+   ],
+   "check": "Match the verb to the time marker",
+   "rule": "In + past year, last year, ago → simple past.",
+   "why": "'In 1873' needs 'received'",
+   "trap": {
+    "bad": "receive",
+    "badNote": "is the right verb, but it is present",
+    "good": "received",
+    "goodNote": "'received'"
+   },
+   "others": {
+    "1": "for: preposition",
+    "2": "work: noun used as a modifier",
+    "3": "strengthened: past participle describing the pants"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "In 1873",
+     "preposition",
+     "modifier",
+     "–"
+    ],
+    [
+     "received",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1873",
+    "ago",
+    "last year"
+   ],
+   "ws": [
+    [
+     "In 1873",
+     "simple past → received"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "In the past, the Mississippi Delta ",
+    "underline": false
+   },
+   {
+    "text": "gained",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " land faster ",
+    "underline": false
+   },
+   {
+    "text": "then",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " it lost land, but ",
+    "underline": false
+   },
+   {
+    "text": "today",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "reverse",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " is true.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "gained",
+   "then",
+   "today",
+   "reverse"
+  ],
+  "answer": 1,
+  "correction": "then → than",
+  "explanation": "After the comparative \"faster,\" the word is \"than,\" not \"then,\" which refers to time.",
+  "full": "In the past, the Mississippi Delta gained land faster than it lost land, but today the reverse is true.",
+  "ex": {
+   "hint": "comparative + than",
+   "parse": [
+    [
+     "In the past,",
+     "X"
+    ],
+    [
+     "the Mississippi Delta",
+     "S"
+    ],
+    [
+     "gained",
+     "V"
+    ],
+    [
+     "land",
+     "O"
+    ],
+    [
+     "faster than it lost land,",
+     "T"
+    ],
+    [
+     "but today the reverse is true.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "gained: simple past verb"
+    ],
+    [
+     "T",
+     "faster than: comparative + than"
+    ]
+   ],
+   "check": "After a comparative, check for 'than'",
+   "rule": "than = comparison; then = next in time.",
+   "why": "'faster' needs 'than'",
+   "trap": {
+    "bad": "then",
+    "badNote": "sounds like 'than', but it means 'next'",
+    "good": "than",
+    "goodNote": "'than'"
+   },
+   "others": {
+    "0": "gained: simple past with 'In the past'",
+    "2": "today: time word contrasting with the past",
+    "3": "reverse: noun meaning the opposite"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "faster",
+     "adverb",
+     "comparative",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "faster than",
+    "-er + than",
+    "than / then"
+   ],
+   "ws": [
+    [
+     "faster than",
+     "comparison → than"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "By the 1950s, ",
+    "underline": false
+   },
+   {
+    "text": "blue",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " jeans ",
+    "underline": false
+   },
+   {
+    "text": "worn",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " by film stars had ",
+    "underline": false
+   },
+   {
+    "text": "began",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " attract teenagers.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "blue",
+   "worn",
+   "began",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "began → begun",
+  "explanation": "After \"had,\" the past participle is needed, and the past participle of \"begin\" is \"begun.\"",
+  "full": "By the 1950s, blue jeans worn by film stars had begun to attract teenagers.",
+  "ex": {
+   "hint": "had + V3 (begin-began-begun)",
+   "parse": [
+    [
+     "By the 1950s,",
+     "X"
+    ],
+    [
+     "blue jeans worn by film stars",
+     "S"
+    ],
+    [
+     "had begun",
+     "T"
+    ],
+    [
+     "to attract teenagers.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "blue jeans worn by film stars: subject"
+    ],
+    [
+     "T",
+     "had begun: past perfect"
+    ]
+   ],
+   "check": "After have/has/had, check for the past participle",
+   "rule": "begin-began-begun, swim-swam-swum, drink-drank-drunk.",
+   "why": "'had' needs 'begun'",
+   "trap": {
+    "bad": "began",
+    "badNote": "is a past form, but it is the simple past, not the participle",
+    "good": "begun",
+    "goodNote": "'begun'"
+   },
+   "others": {
+    "0": "blue: adjective",
+    "1": "worn: past participle describing the jeans",
+    "3": "to: infinitive marker"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had",
+     "verb",
+     "helper verb",
+     "–"
+    ],
+    [
+     "begun",
+     "participle",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + V3",
+    "by the 1950s",
+    "begin-began-begun"
+   ],
+   "ws": [
+    [
+     "By the 1950s … had begun",
+     "past participle → begun"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Prepositions in Fixed Expressions",
+  "qtype": "W19",
+  "sentenceParts": [
+   {
+    "text": "In",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " average, adults ",
+    "underline": false
+   },
+   {
+    "text": "spend",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " roughly two hours ",
+    "underline": false
+   },
+   {
+    "text": "each",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " night in REM sleep, the stage most closely ",
+    "underline": false
+   },
+   {
+    "text": "linked",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " to vivid dreaming.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "In",
+   "spend",
+   "each",
+   "linked"
+  ],
+  "answer": 0,
+  "correction": "In → On",
+  "explanation": "The fixed expression is \"on average,\" so \"In average\" should be \"On average.\"",
+  "full": "On average, adults spend roughly two hours each night in REM sleep, the stage most closely linked to vivid dreaming.",
+  "ex": {
+   "hint": "on average",
+   "parse": [
+    [
+     "On average,",
+     "T"
+    ],
+    [
+     "adults",
+     "S"
+    ],
+    [
+     "spend",
+     "V"
+    ],
+    [
+     "roughly two hours each night in REM sleep,",
+     "O"
+    ],
+    [
+     "the stage most closely linked to vivid dreaming.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "On average: fixed expression"
+    ],
+    [
+     "S",
+     "adults: subject"
+    ],
+    [
+     "V",
+     "spend: verb"
+    ]
+   ],
+   "check": "Check the preposition in common fixed phrases",
+   "rule": "on average, in general, by chance, at least, in fact.",
+   "why": "the phrase is 'on average'",
+   "trap": {
+    "bad": "In",
+    "badNote": "is a common preposition, but the fixed phrase uses 'on'",
+    "good": "On",
+    "goodNote": "'On'"
+   },
+   "others": {
+    "1": "spend: plural verb",
+    "2": "each: before a singular noun",
+    "3": "linked: past participle; linked to"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "On average",
+     "preposition",
+     "modifier",
+     "–"
+    ],
+    [
+     "spend",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "on average",
+    "in general",
+    "at least / in fact"
+   ],
+   "ws": [
+    [
+     "On average",
+     "fixed phrase → on average"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Number and Ordinal Words (first, twice, dozen, hundreds of)",
+  "qtype": "W34",
+  "sentenceParts": [
+   {
+    "text": "Million",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of people living in the Ganges-Brahmaputra Delta ",
+    "underline": false
+   },
+   {
+    "text": "depend",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on rice farming and fishing, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " are threatened by ",
+    "underline": false
+   },
+   {
+    "text": "rising",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " seas.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "Million",
+   "depend",
+   "which",
+   "rising"
+  ],
+  "answer": 0,
+  "correction": "Million → Millions",
+  "explanation": "Without a number before it, \"million\" must be plural and followed by \"of\": \"Millions of people.\"",
+  "full": "Millions of people living in the Ganges-Brahmaputra Delta depend on rice farming and fishing, which are threatened by rising seas.",
+  "ex": {
+   "hint": "millions of + noun",
+   "parse": [
+    [
+     "Millions of people living in the Ganges-Brahmaputra Delta",
+     "T"
+    ],
+    [
+     "depend",
+     "V"
+    ],
+    [
+     "on rice farming and fishing,",
+     "O"
+    ],
+    [
+     "which are threatened by rising seas.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Millions of people: plural with 'of'"
+    ],
+    [
+     "V",
+     "depend: plural verb"
+    ]
+   ],
+   "check": "Check number words: is there a number before them?",
+   "rule": "two million people; millions of people.",
+   "why": "no number before it, so 'Millions of'",
+   "trap": {
+    "bad": "Million",
+    "badNote": "is a number word, but without a number it must be plural",
+    "good": "Millions",
+    "goodNote": "'Millions'"
+   },
+   "others": {
+    "1": "depend: plural verb",
+    "2": "which: relative pronoun for things",
+    "3": "rising: present participle used as an adjective"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "Millions",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "depend",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "millions of",
+    "hundreds of",
+    "two million"
+   ],
+   "ws": [
+    [
+     "Millions of people",
+     "no number before → Millions of"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Noun as Adjective and Compound Modifiers (a five-year plan)",
+  "qtype": "W30",
+  "sentenceParts": [
+   {
+    "text": "Many ",
+    "underline": false
+   },
+   {
+    "text": "premium",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " jeans ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cut from ",
+    "underline": false
+   },
+   {
+    "text": "fourteen-ounces",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " denim, a heavy fabric that ",
+    "underline": false
+   },
+   {
+    "text": "softens",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " only after months of wear.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "premium",
+   "are",
+   "fourteen-ounces",
+   "softens"
+  ],
+  "answer": 2,
+  "correction": "fourteen-ounces → fourteen-ounce",
+  "explanation": "When a number + noun is used as a modifier before another noun, the noun stays singular, so \"fourteen-ounces denim\" should be \"fourteen-ounce denim.\"",
+  "full": "Many premium jeans are cut from fourteen-ounce denim, a heavy fabric that softens only after months of wear.",
+  "ex": {
+   "hint": "number-noun modifier is singular",
+   "parse": [
+    [
+     "Many premium jeans",
+     "S"
+    ],
+    [
+     "are cut",
+     "V"
+    ],
+    [
+     "from fourteen-ounce denim,",
+     "T"
+    ],
+    [
+     "a heavy fabric that softens only after months of wear.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "are cut: passive verb"
+    ],
+    [
+     "T",
+     "fourteen-ounce denim: compound modifier, singular noun"
+    ]
+   ],
+   "check": "If a hyphenated number-noun comes before a noun, check that it is singular",
+   "rule": "a five-year plan, a ten-dollar bill, fourteen-ounce denim.",
+   "why": "a modifier takes no -s, so 'fourteen-ounce'",
+   "trap": {
+    "bad": "fourteen-ounces",
+    "badNote": "looks plural because of 'fourteen', but a modifier stays singular",
+    "good": "fourteen-ounce",
+    "goodNote": "'fourteen-ounce'"
+   },
+   "others": {
+    "0": "premium: adjective",
+    "1": "are: plural helper",
+    "3": "softens: singular verb for 'fabric'"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "fourteen-ounce",
+     "adjective",
+     "modifier",
+     "–"
+    ],
+    [
+     "denim",
+     "noun",
+     "object",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "number-noun before a noun",
+    "a five-year plan",
+    "no -s in the modifier"
+   ],
+   "ws": [
+    [
+     "fourteen-ounce denim",
+     "modifier noun → singular ounce"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Gerund or Infinitive",
+  "qtype": "W14",
+  "sentenceParts": [
+   {
+    "text": "Some people can learn ",
+    "underline": false
+   },
+   {
+    "text": "controlling",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the events of their dreams ",
+    "underline": false
+   },
+   {
+    "text": "by",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " practicing ",
+    "underline": false
+   },
+   {
+    "text": "simple",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " techniques, ",
+    "underline": false
+   },
+   {
+    "text": "such as",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " reality checks during the day.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "controlling",
+   "by",
+   "simple",
+   "such as"
+  ],
+  "answer": 0,
+  "correction": "controlling → to control",
+  "explanation": "The verb \"learn\" is followed by an infinitive, so \"learn controlling\" should be \"learn to control.\"",
+  "full": "Some people can learn to control the events of their dreams by practicing simple techniques, such as reality checks during the day.",
+  "ex": {
+   "hint": "learn + to + verb",
+   "parse": [
+    [
+     "Some people",
+     "S"
+    ],
+    [
+     "can learn",
+     "V"
+    ],
+    [
+     "to control",
+     "T"
+    ],
+    [
+     "the events of their dreams by practicing simple techniques, such as reality checks during the day.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can learn: verb that takes an infinitive"
+    ],
+    [
+     "T",
+     "to control: infinitive"
+    ]
+   ],
+   "check": "Find the verb before the -ing form and recall what it takes",
+   "rule": "learn, decide, hope, plan, want + to + verb.",
+   "why": "'learn' takes 'to control'",
+   "trap": {
+    "bad": "controlling",
+    "badNote": "matches 'practicing', but 'learn' needs an infinitive",
+    "good": "to control",
+    "goodNote": "'to control'"
+   },
+   "others": {
+    "1": "by: preposition before a gerund",
+    "2": "simple: adjective",
+    "3": "such as: introduces an example"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "learn",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "to control",
+     "infinitive",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "learn to",
+    "decide / hope / plan + to",
+    "+ base verb"
+   ],
+   "ws": [
+    [
+     "learn to control",
+     "learn → to + verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Agreement with Correlative Subjects (neither ... nor, either ... or)",
+  "qtype": "W42",
+  "sentenceParts": [
+   {
+    "text": "Neither the ",
+    "underline": false
+   },
+   {
+    "text": "upstream",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " dams nor the coastal wall ",
+    "underline": false
+   },
+   {
+    "text": "built",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in recent decades ",
+    "underline": false
+   },
+   {
+    "text": "fully",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "protect",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the delta from flooding.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "upstream",
+   "built",
+   "fully",
+   "protect"
+  ],
+  "answer": 3,
+  "correction": "protect → protects",
+  "explanation": "With \"neither ... nor,\" the verb agrees with the nearer subject, \"the coastal wall,\" which is singular, so \"protect\" should be \"protects.\"",
+  "full": "Neither the upstream dams nor the coastal wall built in recent decades fully protects the delta from flooding.",
+  "ex": {
+   "hint": "neither A nor B + verb agrees with B",
+   "parse": [
+    [
+     "Neither the upstream dams nor the coastal wall built in recent decades",
+     "S"
+    ],
+    [
+     "fully protects",
+     "T"
+    ],
+    [
+     "the delta from flooding.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the coastal wall: nearer subject, singular"
+    ],
+    [
+     "T",
+     "protects: singular verb"
+    ]
+   ],
+   "check": "With neither/nor, find the subject nearest the verb",
+   "rule": "Neither A nor B: the verb agrees with B.",
+   "why": "'the coastal wall' is singular, so 'protects'",
+   "trap": {
+    "bad": "protect",
+    "badNote": "agrees with 'dams', but the nearer subject decides",
+    "good": "protects",
+    "goodNote": "singular 'protects'"
+   },
+   "others": {
+    "0": "upstream: adjective",
+    "1": "built: past participle describing the wall",
+    "2": "fully: adverb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Neither",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "the coastal wall",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "protects",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "neither … nor",
+    "either … or",
+    "verb agrees with the nearer noun"
+   ],
+   "ws": [
+    [
+     "nor the coastal wall … protects",
+     "nearer noun singular → protects"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Commonly Confused Words (affect/effect, among/between, most/almost)",
+  "qtype": "W36",
+  "sentenceParts": [
+   {
+    "text": "Geologists ",
+    "underline": false
+   },
+   {
+    "text": "warn",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " that land subsidence, often worsened by groundwater pumping, ",
+    "underline": false
+   },
+   {
+    "text": "effects",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " every major delta, ",
+    "underline": false
+   },
+   {
+    "text": "including",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the Mississippi Delta.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "warn",
+   "effects",
+   "nearly",
+   "including"
+  ],
+  "answer": 1,
+  "correction": "effects → affects",
+  "explanation": "A verb is needed after the subject \"land subsidence.\" \"Effect\" is usually a noun; the verb meaning \"to influence\" is \"affect.\"",
+  "full": "Geologists warn that land subsidence, often worsened by groundwater pumping, affects nearly every major delta, including the Mississippi Delta.",
+  "ex": {
+   "hint": "affect = verb; effect = noun",
+   "parse": [
+    [
+     "Geologists",
+     "S"
+    ],
+    [
+     "warn",
+     "V"
+    ],
+    [
+     "that land subsidence, often worsened by groundwater pumping, affects",
+     "T"
+    ],
+    [
+     "nearly every major delta, including the Mississippi Delta.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "warn: main verb"
+    ],
+    [
+     "T",
+     "affects: verb of the 'that' clause"
+    ]
+   ],
+   "check": "Check whether the clause needs a verb or a noun",
+   "rule": "affect (verb) = influence; effect (noun) = result.",
+   "why": "the clause needs a verb, so 'affects'",
+   "trap": {
+    "bad": "effects",
+    "badNote": "looks right because it ends in -s, but it is a noun",
+    "good": "affects",
+    "goodNote": "verb 'affects'"
+   },
+   "others": {
+    "0": "warn: plural verb",
+    "2": "nearly: adverb meaning 'almost'",
+    "3": "including: preposition"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "land subsidence",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "affects",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "affect / effect",
+    "effect = noun",
+    "affect = verb"
+   ],
+   "ws": [
+    [
+     "land subsidence, … affects",
+     "verb needed → affects"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Redundancy",
+  "qtype": "W22",
+  "sentenceParts": [
+   {
+    "text": "Dreams that ",
+    "underline": false
+   },
+   {
+    "text": "recur again",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " over many years often ",
+    "underline": false
+   },
+   {
+    "text": "reflect",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " worries ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the dreamer has never ",
+    "underline": false
+   },
+   {
+    "text": "fully",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " resolved.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "recur again",
+   "reflect",
+   "that",
+   "fully"
+  ],
+  "answer": 0,
+  "correction": "recur again → recur",
+  "explanation": "\"Recur\" already means \"happen again,\" so \"recur again\" is redundant.",
+  "full": "Dreams that recur over many years often reflect worries that the dreamer has never fully resolved.",
+  "ex": {
+   "hint": "no repeated meaning",
+   "parse": [
+    [
+     "Dreams",
+     "S"
+    ],
+    [
+     "that recur",
+     "T"
+    ],
+    [
+     "over many years",
+     "X"
+    ],
+    [
+     "often reflect",
+     "V"
+    ],
+    [
+     "worries that the dreamer has never fully resolved.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Dreams: subject"
+    ],
+    [
+     "T",
+     "that recur: no extra 'again'"
+    ],
+    [
+     "V",
+     "often reflect: plural verb"
+    ]
+   ],
+   "check": "Look for words that repeat the meaning of another",
+   "rule": "Avoid redundancy (recur again, return back, repeat again).",
+   "why": "'recur' already means 'again'",
+   "trap": {
+    "bad": "recur again",
+    "badNote": "sounds emphatic, but it says the same thing twice",
+    "good": "recur",
+    "goodNote": "'recur'"
+   },
+   "others": {
+    "1": "reflect: plural verb",
+    "2": "that: relative pronoun",
+    "3": "fully: adverb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "recur",
+     "verb",
+     "clause verb",
+     "plural"
+    ],
+    [
+     "Dreams",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "recur again",
+    "return back",
+    "repeat again"
+   ],
+   "ws": [
+    [
+     "recur",
+     "already means again → recur"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P84-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Unneeded Pronoun or Extra Word (the river it flows)",
+  "qtype": "W33",
+  "sentenceParts": [
+   {
+    "text": "Natural indigo, ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " blue dye ",
+    "underline": false
+   },
+   {
+    "text": "that it was",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " once traded across Asia and Europe at ",
+    "underline": false
+   },
+   {
+    "text": "great",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " cost, ",
+    "underline": false
+   },
+   {
+    "text": "was",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " largely replaced by synthetic indigo in the early twentieth century.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a",
+   "that it was",
+   "great",
+   "was"
+  ],
+  "answer": 1,
+  "correction": "that it was → that was",
+  "explanation": "The relative pronoun \"that\" is already the subject of its clause, so the extra subject \"it\" is not needed: \"that was once traded.\"",
+  "full": "Natural indigo, a blue dye that was once traded across Asia and Europe at great cost, was largely replaced by synthetic indigo in the early twentieth century.",
+  "ex": {
+   "hint": "no extra subject after that",
+   "parse": [
+    [
+     "Natural indigo,",
+     "S"
+    ],
+    [
+     "a blue dye that was once traded across Asia and Europe at great cost,",
+     "T"
+    ],
+    [
+     "was largely replaced",
+     "V"
+    ],
+    [
+     "by synthetic indigo in the early twentieth century.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Natural indigo: subject"
+    ],
+    [
+     "T",
+     "that was once traded: 'that' is the only subject"
+    ],
+    [
+     "V",
+     "was largely replaced: main verb"
+    ]
+   ],
+   "check": "In a relative clause, check that there is only one subject",
+   "rule": "who/which/that + verb (no extra he, she, it, they).",
+   "why": "'that' is already the subject",
+   "trap": {
+    "bad": "that it was",
+    "badNote": "sounds natural in speech, but 'it' repeats the subject",
+    "good": "that was",
+    "goodNote": "'that was'"
+   },
+   "others": {
+    "0": "a: article",
+    "2": "great: adjective",
+    "3": "was: main verb of the sentence"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "that",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "was",
+     "verb",
+     "clause verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "that it was",
+    "which it",
+    "who he"
+   ],
+   "ws": [
+    [
+     "that was once traded",
+     "'that' is the subject → no 'it'"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S01",
+  "part": "Part A: Structure",
+  "topic": "Fronted Adjective Inversion (So rare is ... that)",
+  "qtype": "S35",
+  "question": "So hard _______ that it can scratch almost any other natural material.",
+  "options": [
+   "a diamond",
+   "is a diamond",
+   "a diamond is",
+   "being a diamond"
+  ],
+  "answer": 1,
+  "explanation": "When \"So + adjective\" begins the sentence, the verb \"be\" comes before the subject, so \"is a diamond\" is correct.",
+  "full": "So hard is a diamond that it can scratch almost any other natural material.",
+  "ex": {
+   "hint": "So + adjective + be + subject + that",
+   "parse": [
+    [
+     "So hard",
+     "X"
+    ],
+    [
+     "is a diamond",
+     "T"
+    ],
+    [
+     "that it can scratch almost any other natural material.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "is a diamond: inverted verb + subject"
+    ],
+    [
+     "S",
+     "a diamond: subject"
+    ]
+   ],
+   "check": "If the sentence starts with So + adjective, check for inversion",
+   "rule": "So + adjective + be + subject + that.",
+   "why": "'So hard' at the front needs 'is a diamond'",
+   "trap": {
+    "bad": "a diamond is",
+    "badNote": "is normal order, but the fronted 'So' needs inversion",
+    "good": "is a diamond",
+    "goodNote": "= inverted 'is' + subject"
+   },
+   "others": {
+    "0": "a diamond = no verb",
+    "2": "a diamond is = 'So + adjective' at the front needs inversion",
+    "3": "being a diamond = no finite verb"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "So hard",
+     "adjective phrase",
+     "fronted complement",
+     "–"
+    ],
+    [
+     "is",
+     "verb",
+     "main verb",
+     "singular"
+    ],
+    [
+     "a diamond",
+     "noun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "so + adjective first",
+    "such",
+    "so … that",
+    "inversion"
+   ],
+   "ws": [
+    [
+     "So hard",
+     "inversion → is a diamond"
+    ],
+    [
+     "So hard … that",
+     "so + adj + be + subject + that"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S02",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adjective Clause (participial phrase after a noun)",
+  "qtype": "S07",
+  "question": "Cacao beans _______ to ferment for several days develop a deeper, richer flavor.",
+  "options": [
+   "they are left",
+   "are left",
+   "leaving",
+   "left"
+  ],
+  "answer": 3,
+  "explanation": "The main verb is \"develop,\" so the blank must shorten a clause: \"beans (that are) left to ferment.\" The past participle \"left\" is correct.",
+  "full": "Cacao beans left to ferment for several days develop a deeper, richer flavor.",
+  "ex": {
+   "hint": "noun + V3 phrase + main verb",
+   "parse": [
+    [
+     "Cacao beans",
+     "S"
+    ],
+    [
+     "left to ferment for several days",
+     "T"
+    ],
+    [
+     "develop",
+     "V"
+    ],
+    [
+     "a deeper, richer flavor.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Cacao beans: subject"
+    ],
+    [
+     "T",
+     "left to ferment: reduced adjective clause"
+    ],
+    [
+     "V",
+     "develop: main verb"
+    ]
+   ],
+   "check": "If the sentence already has a main verb, the blank cannot be another one",
+   "rule": "A reduced adjective clause uses V3 (passive) or -ing (active) after the noun.",
+   "why": "'develop' is the verb, so 'left'",
+   "trap": {
+    "bad": "are left",
+    "badNote": "looks like a full passive verb, but the sentence already has 'develop'",
+    "good": "left",
+    "goodNote": "= reduced passive clause"
+   },
+   "others": {
+    "0": "they are left = adds a new clause with no connector",
+    "1": "are left = adds a second main verb before 'develop'",
+    "2": "leaving = active; the beans do not leave anything"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "Cacao beans",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "left",
+     "participle",
+     "modifier",
+     "–"
+    ],
+    [
+     "develop",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "noun + V3 phrase",
+    "noun + -ing phrase",
+    "(that are) left",
+    "main verb later"
+   ],
+   "ws": [
+    [
+     "develop",
+     "main verb already there → no second verb"
+    ],
+    [
+     "Cacao beans … left",
+     "passive reduced clause → left"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S03",
+  "part": "Part A: Structure",
+  "topic": "Introductory Participial Phrase (correct agent)",
+  "qtype": "S25",
+  "question": "Found mainly in Africa and Madagascar, _______.",
+  "options": [
+   "scientists have studied chameleons for centuries",
+   "chameleons can move each of their eyes independently",
+   "there are chameleons whose eyes move independently",
+   "each eye of a chameleon can move independently"
+  ],
+  "answer": 1,
+  "explanation": "The opening phrase describes the subject right after the comma. Chameleons are found in Africa and Madagascar, so \"chameleons can move each of their eyes independently\" is correct.",
+  "full": "Found mainly in Africa and Madagascar, chameleons can move each of their eyes independently.",
+  "ex": {
+   "hint": "Participle phrase, + its own subject",
+   "parse": [
+    [
+     "Found mainly in Africa and Madagascar,",
+     "X"
+    ],
+    [
+     "chameleons can move each of their eyes independently.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "chameleons can move...: clause whose subject is chameleons"
+    ],
+    [
+     "S",
+     "chameleons: the animals that are found there"
+    ]
+   ],
+   "check": "Ask who or what the opening phrase describes",
+   "rule": "An opening participle phrase describes the subject right after the comma.",
+   "why": "chameleons are found there, so they come right after the comma",
+   "trap": {
+    "bad": "each eye of a chameleon can move independently",
+    "badNote": "is grammatical, but it says the eye is found in Africa",
+    "good": "chameleons can move each of their eyes independently",
+    "goodNote": "= correct subject"
+   },
+   "others": {
+    "0": "scientists have studied chameleons for centuries = says the scientists are found there",
+    "2": "there are chameleons whose eyes move independently = 'there' cannot be the thing that is found",
+    "3": "each eye of a chameleon can move independently = says the eye is found in Africa"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "Found",
+     "participle",
+     "opening modifier",
+     "–"
+    ],
+    [
+     "chameleons",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "can move",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "V3 phrase + comma",
+    "-ing phrase + comma",
+    "subject right after comma"
+   ],
+   "ws": [
+    [
+     "Found mainly in Africa and Madagascar,",
+     "describes subject → chameleons"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S04",
+  "part": "Part A: Structure",
+  "topic": "Missing Main Verb",
+  "qtype": "S02",
+  "question": "The Aztecs _______ cacao beans so highly that they used them as a form of money.",
+  "options": [
+   "valuing",
+   "to value",
+   "valued",
+   "who valued"
+  ],
+  "answer": 2,
+  "explanation": "The subject \"The Aztecs\" needs a main verb, and the past tense fits the history, so \"valued\" is correct.",
+  "full": "The Aztecs valued cacao beans so highly that they used them as a form of money.",
+  "ex": {
+   "hint": "subject + main verb",
+   "parse": [
+    [
+     "The Aztecs",
+     "S"
+    ],
+    [
+     "valued",
+     "T"
+    ],
+    [
+     "cacao beans",
+     "O"
+    ],
+    [
+     "so highly that they used them as a form of money.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The Aztecs: subject"
+    ],
+    [
+     "T",
+     "valued: main verb"
+    ],
+    [
+     "O",
+     "cacao beans: object"
+    ]
+   ],
+   "check": "Find the subject, then check whether it has a main verb",
+   "rule": "Every sentence needs a finite main verb (not -ing or to + verb alone).",
+   "why": "the subject needs a verb, so 'valued'",
+   "trap": {
+    "bad": "who valued",
+    "badNote": "contains a verb, but 'who' turns it into a clause inside the subject",
+    "good": "valued",
+    "goodNote": "= finite main verb"
+   },
+   "others": {
+    "0": "valuing = an -ing form cannot be the main verb alone",
+    "1": "to value = an infinitive cannot be the main verb",
+    "3": "who valued = makes a relative clause, leaving no main verb"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The Aztecs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "valued",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "cacao beans",
+     "noun",
+     "object",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "subject + blank + object",
+    "no other main verb",
+    "past history"
+   ],
+   "ws": [
+    [
+     "The Aztecs … cacao beans",
+     "needs a finite main verb → valued"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S05",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject + Verb",
+  "qtype": "S03",
+  "question": "In 1880, Pierre and Jacques Curie found that _______ an electric charge when it is squeezed.",
+  "options": [
+   "quartz produces",
+   "producing",
+   "quartz that produces",
+   "quartz producing"
+  ],
+  "answer": 0,
+  "explanation": "The that-clause needs its own subject and verb, so \"quartz produces\" is correct.",
+  "full": "In 1880, Pierre and Jacques Curie found that quartz produces an electric charge when it is squeezed.",
+  "ex": {
+   "hint": "that + subject + verb",
+   "parse": [
+    [
+     "In 1880,",
+     "X"
+    ],
+    [
+     "Pierre and Jacques Curie",
+     "S"
+    ],
+    [
+     "found",
+     "V"
+    ],
+    [
+     "that quartz produces",
+     "T"
+    ],
+    [
+     "an electric charge when it is squeezed.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "found: main verb"
+    ],
+    [
+     "T",
+     "quartz produces: subject + verb of the that-clause"
+    ]
+   ],
+   "check": "After 'that', check for both a subject and a verb",
+   "rule": "A noun clause after that needs its own subject + verb.",
+   "why": "the clause needs 'quartz produces'",
+   "trap": {
+    "bad": "quartz that produces",
+    "badNote": "has a noun and a verb, but 'that' turns it into a phrase with no main verb",
+    "good": "quartz produces",
+    "goodNote": "= subject + verb"
+   },
+   "others": {
+    "1": "producing = no subject and no finite verb",
+    "2": "quartz that produces = the second 'that' leaves the clause without a main verb",
+    "3": "quartz producing = no finite verb in the that-clause"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "found",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "quartz",
+     "noun",
+     "subject of that-clause",
+     "uncountable"
+    ],
+    [
+     "produces",
+     "verb",
+     "verb of that-clause",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "found that",
+    "said that",
+    "that + subject + verb"
+   ],
+   "ws": [
+    [
+     "found that",
+     "clause needs subject + verb → quartz produces"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S06",
+  "part": "Part A: Structure",
+  "topic": "Noun Clause as Object (embedded question word order)",
+  "qtype": "S10",
+  "question": "For a long time, biologists could not explain _______ their color so quickly.",
+  "options": [
+   "chameleons how change",
+   "how do chameleons change",
+   "how chameleons changing",
+   "how chameleons change"
+  ],
+  "answer": 3,
+  "explanation": "Inside a sentence, a question word is followed by statement order, subject + verb, so \"how chameleons change\" is correct.",
+  "full": "For a long time, biologists could not explain how chameleons change their color so quickly.",
+  "ex": {
+   "hint": "explain + how + S + V",
+   "parse": [
+    [
+     "For a long time,",
+     "X"
+    ],
+    [
+     "biologists",
+     "S"
+    ],
+    [
+     "could not explain",
+     "V"
+    ],
+    [
+     "how chameleons change their color so quickly.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "could not explain: main verb"
+    ],
+    [
+     "T",
+     "how chameleons change: noun clause, statement order"
+    ]
+   ],
+   "check": "After explain, know or ask, check the word order after the question word",
+   "rule": "Embedded question: question word + subject + verb (no do/does).",
+   "why": "inside a sentence, 'how chameleons change'",
+   "trap": {
+    "bad": "how do chameleons change",
+    "badNote": "is a correct direct question, but not inside a sentence",
+    "good": "how chameleons change",
+    "goodNote": "= statement word order"
+   },
+   "others": {
+    "0": "chameleons how change = wrong word order",
+    "1": "how do chameleons change = question word order is not used inside a sentence",
+    "2": "how chameleons changing = no finite verb"
+   },
+   "trole": "Clause",
+   "words": [
+    [
+     "explain",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "how",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "chameleons",
+     "noun",
+     "subject of noun clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "explain how",
+    "know why",
+    "wonder what",
+    "question word + subject + verb"
+   ],
+   "ws": [
+    [
+     "could not explain",
+     "noun clause, statement order → how chameleons change"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S07",
+  "part": "Part A: Structure",
+  "topic": "Paired Conjunctions (both/and, either/or, not only/but also)",
+  "qtype": "S22",
+  "question": "Cocoa butter is used not only in chocolate _______ in many skin creams and soaps.",
+  "options": [
+   "but it is also",
+   "as well as",
+   "but also",
+   "and also"
+  ],
+  "answer": 2,
+  "explanation": "\"Not only\" is paired with \"but also,\" and \"not only in chocolate\" is a prepositional phrase, so the second half must be one too: \"but also in many skin creams and soaps.\"",
+  "full": "Cocoa butter is used not only in chocolate but also in many skin creams and soaps.",
+  "ex": {
+   "hint": "not only ... but also",
+   "parse": [
+    [
+     "Cocoa butter",
+     "S"
+    ],
+    [
+     "is used",
+     "V"
+    ],
+    [
+     "not only in chocolate but also in many skin creams and soaps.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is used: passive verb"
+    ],
+    [
+     "T",
+     "not only ... but also: paired conjunction"
+    ]
+   ],
+   "check": "If you see 'not only', look for 'but also' and make both halves the same shape",
+   "rule": "not only A but also B (A and B parallel); either A or B; both A and B.",
+   "why": "'not only in...' needs 'but also in...'",
+   "trap": {
+    "bad": "and also",
+    "badNote": "joins ideas, but it does not pair with 'not only'",
+    "good": "but also",
+    "goodNote": "= correct pair, parallel 'in' phrases"
+   },
+   "others": {
+    "0": "but it is also = adds a new clause, so the two halves are no longer parallel prepositional phrases",
+    "1": "as well as = formal English does not pair 'not only' with 'as well as'",
+    "3": "and also = 'not only' pairs with 'but also', not 'and also'"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "not only",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "in chocolate",
+     "preposition",
+     "modifier",
+     "–"
+    ],
+    [
+     "but also",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "not only",
+    "but also",
+    "either … or",
+    "both … and"
+   ],
+   "ws": [
+    [
+     "not only in chocolate",
+     "pair → but also in"
+    ],
+    [
+     "not only … in many skin creams",
+     "parallel prepositional phrases"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S08",
+  "part": "Part A: Structure",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "S04",
+  "question": "_______ their slow, careful movements, chameleons are effective hunters thanks to their fast tongues.",
+  "options": [
+   "Even though",
+   "Because",
+   "Despite",
+   "Although"
+  ],
+  "answer": 2,
+  "explanation": "A noun phrase, \"their slow, careful movements,\" follows the blank, and the meaning is contrast, so the preposition \"Despite\" is correct.",
+  "full": "Despite their slow, careful movements, chameleons are effective hunters thanks to their fast tongues.",
+  "ex": {
+   "hint": "Despite + noun phrase",
+   "parse": [
+    [
+     "Despite their slow, careful movements,",
+     "T"
+    ],
+    [
+     "chameleons",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "effective hunters thanks to their fast tongues.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Despite + noun phrase: contrast"
+    ],
+    [
+     "S",
+     "chameleons: subject"
+    ]
+   ],
+   "check": "Check whether a clause or a noun phrase follows",
+   "rule": "despite/in spite of + noun; although/even though + S + V.",
+   "why": "a noun phrase follows, so 'Despite'",
+   "trap": {
+    "bad": "Although",
+    "badNote": "has the right meaning, but it needs a subject and verb",
+    "good": "Despite",
+    "goodNote": "= preposition + noun phrase"
+   },
+   "others": {
+    "0": "Even though = needs a clause, but a noun phrase follows",
+    "1": "Because = needs a clause and shows cause, not contrast",
+    "3": "Although = needs a clause, but a noun phrase follows"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "Despite",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "movements",
+     "noun",
+     "object of preposition",
+     "plural"
+    ],
+    [
+     "chameleons are",
+     "clause",
+     "main clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "despite + noun",
+    "although + clause",
+    "in spite of",
+    "because of"
+   ],
+   "ws": [
+    [
+     "their slow, careful movements",
+     "noun phrase, no verb → despite"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S09",
+  "part": "Part A: Structure",
+  "topic": "Infinitive or Gerund Phrase as Subject",
+  "qtype": "S37",
+  "question": "_______ chocolate properly requires heating and cooling it to precise temperatures.",
+  "options": [
+   "Tempering",
+   "Temper",
+   "Tempered",
+   "It tempers"
+  ],
+  "answer": 0,
+  "explanation": "The subject of \"requires\" must be a noun phrase. The gerund phrase \"Tempering chocolate properly\" can be the subject.",
+  "full": "Tempering chocolate properly requires heating and cooling it to precise temperatures.",
+  "ex": {
+   "hint": "gerund phrase as subject",
+   "parse": [
+    [
+     "Tempering chocolate properly",
+     "T"
+    ],
+    [
+     "requires",
+     "V"
+    ],
+    [
+     "heating and cooling it to precise temperatures.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Tempering chocolate properly: gerund subject"
+    ],
+    [
+     "V",
+     "requires: singular main verb"
+    ]
+   ],
+   "check": "Ask what the subject of the main verb is",
+   "rule": "A gerund phrase (verb + -ing) or an infinitive phrase can be the subject.",
+   "why": "the subject needs a noun phrase, so 'Tempering'",
+   "trap": {
+    "bad": "Temper",
+    "badNote": "is the right verb, but a base verb cannot be the subject",
+    "good": "Tempering",
+    "goodNote": "= gerund subject"
+   },
+   "others": {
+    "1": "Temper = a base verb cannot be the subject",
+    "2": "Tempered = a past form cannot be the subject here",
+    "3": "It tempers = adds a second verb before 'requires'"
+   },
+   "trole": "S",
+   "words": [
+    [
+     "Tempering",
+     "gerund",
+     "subject",
+     "singular"
+    ],
+    [
+     "requires",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "-ing subject",
+    "to + verb subject",
+    "singular verb after gerund"
+   ],
+   "ws": [
+    [
+     "requires",
+     "needs a gerund subject → Tempering"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S10",
+  "part": "Part A: Structure",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "S33",
+  "question": "The giant gypsum crystals of Mexico's Naica cave _______ slowly while the cave was filled with hot, mineral-rich water.",
+  "options": [
+   "must had grown",
+   "must have grown",
+   "must have grew",
+   "must grow"
+  ],
+  "answer": 1,
+  "explanation": "\"Must have + past participle\" expresses a confident conclusion about the past. \"Grow\" is irregular (grow-grew-grown), so \"must have grown\" is correct.",
+  "full": "The giant gypsum crystals of Mexico's Naica cave must have grown slowly while the cave was filled with hot, mineral-rich water.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "The giant gypsum crystals of Mexico's Naica cave",
+     "S"
+    ],
+    [
+     "must have grown",
+     "T"
+    ],
+    [
+     "slowly while the cave was filled with hot, mineral-rich water.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The giant gypsum crystals: subject"
+    ],
+    [
+     "T",
+     "must have grown: conclusion about the past"
+    ]
+   ],
+   "check": "If the time is past, look for modal + have + V3",
+   "rule": "must/should/could have + past participle.",
+   "why": "past conclusion, so 'must have grown'",
+   "trap": {
+    "bad": "must have grew",
+    "badNote": "has 'must have', but 'grew' is the simple past",
+    "good": "must have grown",
+    "goodNote": "= modal + have + V3"
+   },
+   "others": {
+    "0": "must had grown = after a modal, use 'have', not 'had'",
+    "2": "must have grew = after 'have', use the past participle 'grown'",
+    "3": "must grow = a present form does not fit the past 'was filled'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "crystals",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "must have grown",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "was filled",
+     "verb",
+     "past verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "must have + V3",
+    "should have",
+    "while … was",
+    "logical conclusion about past"
+   ],
+   "ws": [
+    [
+     "while the cave was filled",
+     "past conclusion → must have grown"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S11",
+  "part": "Part A: Structure",
+  "topic": "Missing Subject",
+  "qtype": "S01",
+  "question": "Long before it was sweetened with sugar in Europe, _______ was consumed as a bitter, frothy drink in Mesoamerica.",
+  "options": [
+   "chocolate, which",
+   "chocolate",
+   "it was chocolate",
+   "the fact that chocolate"
+  ],
+  "answer": 1,
+  "explanation": "The main clause needs a subject for \"was consumed.\" The noun \"chocolate\" fills that place, and \"it\" in the opening clause refers forward to it; \"the fact that chocolate was consumed...\" would be only a noun phrase with no main verb.",
+  "full": "Long before it was sweetened with sugar in Europe, chocolate was consumed as a bitter, frothy drink in Mesoamerica.",
+  "ex": {
+   "hint": "main clause needs a subject",
+   "parse": [
+    [
+     "Long before it was sweetened with sugar in Europe,",
+     "X"
+    ],
+    [
+     "chocolate",
+     "T"
+    ],
+    [
+     "was consumed",
+     "V"
+    ],
+    [
+     "as a bitter, frothy drink in Mesoamerica.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "chocolate: subject of the main clause"
+    ],
+    [
+     "V",
+     "was consumed: passive main verb"
+    ]
+   ],
+   "check": "After the comma, check whether the main verb has a subject",
+   "rule": "Every main clause needs its own subject; an opening clause does not supply it.",
+   "why": "'was consumed' needs the subject 'chocolate'",
+   "trap": {
+    "bad": "chocolate, which",
+    "badNote": "has the noun, but 'which' leaves the sentence without a main verb",
+    "good": "chocolate",
+    "goodNote": "= simple subject"
+   },
+   "others": {
+    "0": "chocolate, which = puts 'was consumed' inside a relative clause, leaving no main verb",
+    "2": "it was chocolate = adds a second subject and verb before 'was consumed'",
+    "3": "the fact that chocolate = 'the fact that chocolate was consumed...' is only a noun phrase, so the sentence has no main verb"
+   },
+   "trole": "S",
+   "words": [
+    [
+     "chocolate",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "was consumed",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "comma + blank + verb",
+    "opening clause",
+    "main clause needs subject"
+   ],
+   "ws": [
+    [
+     "was consumed",
+     "needs a subject → chocolate"
+    ],
+    [
+     "Long before it was sweetened",
+     "opening clause, not the subject"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S12",
+  "part": "Part A: Structure",
+  "topic": "Reduced Adverb Clause (when/after/once + -ing or V3)",
+  "qtype": "S05",
+  "question": "When _______ under polarized light, many crystals display bands of brilliant color.",
+  "options": [
+   "they viewed",
+   "are viewed",
+   "viewing",
+   "viewed"
+  ],
+  "answer": 3,
+  "explanation": "The subject of the main clause, \"many crystals,\" receives the action of viewing. The reduced passive clause \"When (they are) viewed\" is correct.",
+  "full": "When viewed under polarized light, many crystals display bands of brilliant color.",
+  "ex": {
+   "hint": "When + V3 (passive meaning)",
+   "parse": [
+    [
+     "When viewed under polarized light,",
+     "T"
+    ],
+    [
+     "many crystals",
+     "S"
+    ],
+    [
+     "display",
+     "V"
+    ],
+    [
+     "bands of brilliant color.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "When viewed: reduced passive clause"
+    ],
+    [
+     "S",
+     "many crystals: the things that are viewed"
+    ],
+    [
+     "V",
+     "display: main verb"
+    ]
+   ],
+   "check": "Ask whether the main subject does the action or receives it",
+   "rule": "when/once/after + V3 when the subject receives the action; + -ing when it acts.",
+   "why": "crystals are viewed, so 'viewed'",
+   "trap": {
+    "bad": "viewing",
+    "badNote": "shortens the clause, but it makes the crystals do the viewing",
+    "good": "viewed",
+    "goodNote": "= reduced passive"
+   },
+   "others": {
+    "0": "they viewed = active; the crystals do not view anything",
+    "1": "are viewed = 'when' + a verb with no subject",
+    "2": "viewing = active; the crystals do not view anything"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "When",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "viewed",
+     "participle",
+     "verb of reduced clause",
+     "–"
+    ],
+    [
+     "crystals",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "when + V3",
+    "after + -ing",
+    "once + V3",
+    "while + -ing"
+   ],
+   "ws": [
+    [
+     "When … many crystals display",
+     "crystals are viewed → viewed"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S13",
+  "part": "Part A: Structure",
+  "topic": "Passive Voice",
+  "qtype": "S18",
+  "question": "Since the early twentieth century, the arrangement of atoms inside crystals _______ by means of X-ray diffraction.",
+  "options": [
+   "has been determined",
+   "determining",
+   "has determined",
+   "was determining"
+  ],
+  "answer": 0,
+  "explanation": "Scientists determine the arrangement, so the subject receives the action and needs the passive. \"Since\" points to the present perfect, so \"has been determined\" is correct.",
+  "full": "Since the early twentieth century, the arrangement of atoms inside crystals has been determined by means of X-ray diffraction.",
+  "ex": {
+   "hint": "since + has been + V3",
+   "parse": [
+    [
+     "Since the early twentieth century,",
+     "X"
+    ],
+    [
+     "the arrangement of atoms inside crystals",
+     "S"
+    ],
+    [
+     "has been determined",
+     "T"
+    ],
+    [
+     "by means of X-ray diffraction.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the arrangement: singular subject that receives the action"
+    ],
+    [
+     "T",
+     "has been determined: present perfect passive"
+    ]
+   ],
+   "check": "Ask whether the subject acts or is acted on, then check the time",
+   "rule": "Passive: be + V3 (present perfect passive: has/have been + V3).",
+   "why": "the arrangement is determined, so passive",
+   "trap": {
+    "bad": "has determined",
+    "badNote": "has the right tense, but it is active",
+    "good": "has been determined",
+    "goodNote": "= present perfect passive"
+   },
+   "others": {
+    "1": "determining = no finite verb",
+    "2": "has determined = active; the arrangement does not determine anything",
+    "3": "was determining = active, and the past progressive does not fit 'since'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "the arrangement",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "has been determined",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "since",
+    "by means of",
+    "by + agent",
+    "has been + V3"
+   ],
+   "ws": [
+    [
+     "Since the early twentieth century",
+     "present perfect → has been"
+    ],
+    [
+     "by means of X-ray diffraction",
+     "passive → determined"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S14",
+  "part": "Part A: Structure",
+  "topic": "Inversion after Place Expression or so/neither",
+  "qtype": "S13",
+  "question": "Beneath the outer layer of a chameleon's skin _______ cells that contain a lattice of tiny guanine crystals.",
+  "options": [
+   "lies",
+   "lying",
+   "they lie",
+   "lie"
+  ],
+  "answer": 3,
+  "explanation": "When a place phrase begins the sentence, the verb can come before the subject. The subject \"cells\" is plural, so \"lie\" is correct.",
+  "full": "Beneath the outer layer of a chameleon's skin lie cells that contain a lattice of tiny guanine crystals.",
+  "ex": {
+   "hint": "place phrase + verb + subject",
+   "parse": [
+    [
+     "Beneath the outer layer of a chameleon's skin",
+     "X"
+    ],
+    [
+     "lie",
+     "T"
+    ],
+    [
+     "cells",
+     "S"
+    ],
+    [
+     "that contain a lattice of tiny guanine crystals.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "lie: plural verb before the subject"
+    ],
+    [
+     "S",
+     "cells: plural subject after the verb"
+    ]
+   ],
+   "check": "In an inverted sentence, find the subject after the verb",
+   "rule": "Place phrase + verb + subject; the verb agrees with the subject that follows.",
+   "why": "'cells' is plural, so 'lie'",
+   "trap": {
+    "bad": "lies",
+    "badNote": "agrees with 'skin', but the subject comes after the verb",
+    "good": "lie",
+    "goodNote": "= plural verb"
+   },
+   "others": {
+    "0": "lies = singular; the subject 'cells' is plural",
+    "1": "lying = no finite verb",
+    "2": "they lie = adds an extra subject before the real subject 'cells'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "Beneath",
+     "preposition",
+     "place expression",
+     "–"
+    ],
+    [
+     "lie",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "cells",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "beneath",
+    "on the hill",
+    "here / there",
+    "place phrase + verb + subject"
+   ],
+   "ws": [
+    [
+     "Beneath the outer layer of a chameleon's skin",
+     "inversion → lie cells"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-S15",
+  "part": "Part A: Structure",
+  "topic": "Prepositional Phrase",
+  "qtype": "S29",
+  "question": "Cocoa butter can crystallize _______, but only one of them gives chocolate its glossy shine and clean snap.",
+  "options": [
+   "in six different forms",
+   "into six different form",
+   "in six forms differently",
+   "six different forms"
+  ],
+  "answer": 0,
+  "explanation": "\"Crystallize\" does not take an object, so the forms must be introduced by a preposition. \"In six different forms\" is a complete prepositional phrase.",
+  "full": "Cocoa butter can crystallize in six different forms, but only one of them gives chocolate its glossy shine and clean snap.",
+  "ex": {
+   "hint": "verb + preposition + plural noun",
+   "parse": [
+    [
+     "Cocoa butter",
+     "S"
+    ],
+    [
+     "can crystallize",
+     "V"
+    ],
+    [
+     "in six different forms,",
+     "T"
+    ],
+    [
+     "but only one of them gives chocolate its glossy shine and clean snap.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can crystallize: verb with no object"
+    ],
+    [
+     "T",
+     "in six different forms: prepositional phrase"
+    ]
+   ],
+   "check": "Check whether the verb can take an object",
+   "rule": "An intransitive verb needs a preposition before a following noun (crystallize in, consist of).",
+   "why": "'crystallize' needs 'in'",
+   "trap": {
+    "bad": "six different forms",
+    "badNote": "names the forms, but 'crystallize' cannot take them as an object",
+    "good": "in six different forms",
+    "goodNote": "= preposition + plural noun"
+   },
+   "others": {
+    "1": "into six different form = 'six' needs a plural noun",
+    "2": "in six forms differently = the adverb 'differently' does not fit after the noun",
+    "3": "six different forms = 'crystallize' does not take a direct object"
+   },
+   "trole": "Phrase",
+   "words": [
+    [
+     "crystallize",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "in",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "forms",
+     "noun",
+     "object of preposition",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "in … forms",
+    "in different ways",
+    "only one of them"
+   ],
+   "ws": [
+    [
+     "only one of them",
+     "needs a plural group → in six different forms"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W01",
+  "part": "Part B: Written Expression",
+  "topic": "Comparative or Superlative",
+  "qtype": "W16",
+  "sentenceParts": [
+   {
+    "text": "Dark chocolate is ",
+    "underline": false
+   },
+   {
+    "text": "more bitterer",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " milk chocolate ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " it contains ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " sugar.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "more bitterer",
+   "than",
+   "because",
+   "less"
+  ],
+  "answer": 0,
+  "correction": "more bitterer → more bitter",
+  "explanation": "A comparative uses either \"-er\" or \"more,\" not both, so \"more bitterer\" should be \"more bitter.\"",
+  "full": "Dark chocolate is more bitter than milk chocolate because it contains less sugar.",
+  "ex": {
+   "hint": "more + adjective OR adjective + -er",
+   "parse": [
+    [
+     "Dark chocolate",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "more bitter",
+     "T"
+    ],
+    [
+     "than milk chocolate because it contains less sugar.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Dark chocolate: subject"
+    ],
+    [
+     "T",
+     "more bitter: one comparative form"
+    ]
+   ],
+   "check": "Look for a double comparative",
+   "rule": "Never use more with -er (more bitter or bitterer, not more bitterer).",
+   "why": "'more' and '-er' together is a double comparative",
+   "trap": {
+    "bad": "more bitterer",
+    "badNote": "looks extra strong, but it uses two comparative forms",
+    "good": "more bitter",
+    "goodNote": "'more bitter'"
+   },
+   "others": {
+    "1": "than: comparison word",
+    "2": "because: connector + clause",
+    "3": "less: comparative for uncountable 'sugar'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "bitter",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "than",
+    "more + adjective",
+    "-er + than"
+   ],
+   "ws": [
+    [
+     "more bitter than",
+     "no double comparative → more bitter"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W02",
+  "part": "Part B: Written Expression",
+  "topic": "Modal + Perfect (must have / should have)",
+  "qtype": "W32",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "chocolate",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the box ",
+    "underline": false
+   },
+   {
+    "text": "had",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " turned white, so it ",
+    "underline": false
+   },
+   {
+    "text": "must have melt",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " at some point.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "chocolate",
+   "in",
+   "had",
+   "must have melt"
+  ],
+  "answer": 3,
+  "correction": "must have melt → must have melted",
+  "explanation": "\"Must have\" is followed by a past participle, so \"must have melt\" should be \"must have melted.\"",
+  "full": "The chocolate in the box had turned white, so it must have melted at some point.",
+  "ex": {
+   "hint": "must have + V3",
+   "parse": [
+    [
+     "The chocolate in the box had turned white, so",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "must have melted",
+     "T"
+    ],
+    [
+     "at some point.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "it: the chocolate"
+    ],
+    [
+     "T",
+     "must have melted: conclusion about the past"
+    ]
+   ],
+   "check": "After modal + have, check for the past participle",
+   "rule": "must have + V3 = sure it happened.",
+   "why": "'have' needs 'melted'",
+   "trap": {
+    "bad": "must have melt",
+    "badNote": "is the base verb, but 'have' needs the past participle",
+    "good": "must have melted",
+    "goodNote": "'must have melted'"
+   },
+   "others": {
+    "0": "chocolate: noun",
+    "1": "in: preposition",
+    "2": "had: helper of the past perfect 'had turned'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "must have melted",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "had turned",
+     "verb",
+     "past verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "must have + V3",
+    "should have",
+    "could have",
+    "past evidence"
+   ],
+   "ws": [
+    [
+     "had turned white",
+     "past conclusion → must have melted"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W03",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Words (like/alike, other/another, make/do, so/such)",
+  "qtype": "W21",
+  "sentenceParts": [
+   {
+    "text": "One",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "eye",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " of a chameleon ",
+    "underline": false
+   },
+   {
+    "text": "can",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " look forward while the ",
+    "underline": false
+   },
+   {
+    "text": "another",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " looks backward.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "One",
+   "eye",
+   "can",
+   "another"
+  ],
+  "answer": 3,
+  "correction": "another → other",
+  "explanation": "\"Another\" means \"one more\" and cannot follow \"the.\" For the second of two, use \"the other.\"",
+  "full": "One eye of a chameleon can look forward while the other looks backward.",
+  "ex": {
+   "hint": "the other (of two)",
+   "parse": [
+    [
+     "One eye of a chameleon",
+     "S"
+    ],
+    [
+     "can look",
+     "V"
+    ],
+    [
+     "forward while",
+     "X"
+    ],
+    [
+     "the other",
+     "T"
+    ],
+    [
+     "looks backward.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "One eye: first of two"
+    ],
+    [
+     "T",
+     "the other: the second of two"
+    ]
+   ],
+   "check": "Check the word before 'another' or 'other'",
+   "rule": "the other = the remaining one of two; another = one more (an + other).",
+   "why": "two eyes, so 'the other'",
+   "trap": {
+    "bad": "another",
+    "badNote": "means one more, but it never follows 'the'",
+    "good": "other",
+    "goodNote": "'other'"
+   },
+   "others": {
+    "0": "One: first of two",
+    "1": "eye: singular noun",
+    "2": "can: modal"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "One eye",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "the other",
+     "pronoun",
+     "subject",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "one … the other",
+    "another",
+    "the others",
+    "two things"
+   ],
+   "ws": [
+    [
+     "One eye … the other",
+     "second of two → the other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W04",
+  "part": "Part B: Written Expression",
+  "topic": "Singular or Plural after Quantifier",
+  "qtype": "W08",
+  "sentenceParts": [
+   {
+    "text": "Each ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "crystal",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " in a geode ",
+    "underline": false
+   },
+   {
+    "text": "grew",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the wall inward.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "crystal",
+   "grew",
+   "from"
+  ],
+  "answer": 1,
+  "correction": "crystal → crystals",
+  "explanation": "\"Each of the\" is followed by a plural noun, so \"crystal\" should be \"crystals.\"",
+  "full": "Each of the crystals in a geode grew from the wall inward.",
+  "ex": {
+   "hint": "each of the + plural noun",
+   "parse": [
+    [
+     "Each of the crystals",
+     "T"
+    ],
+    [
+     "in a geode",
+     "X"
+    ],
+    [
+     "grew",
+     "V"
+    ],
+    [
+     "from the wall inward.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "Each of the crystals: plural after 'each of the'"
+    ],
+    [
+     "V",
+     "grew: past verb"
+    ]
+   ],
+   "check": "After each of, one of or some of, check for a plural noun",
+   "rule": "each of the + plural noun + singular verb.",
+   "why": "'Each of the' needs 'crystals'",
+   "trap": {
+    "bad": "crystal",
+    "badNote": "matches 'Each', but 'of the' needs a plural noun",
+    "good": "crystals",
+    "goodNote": "plural 'crystals'"
+   },
+   "others": {
+    "0": "of: part of 'each of the'",
+    "2": "grew: simple past of 'grow'",
+    "3": "from: preposition"
+   },
+   "trole": "Noun",
+   "words": [
+    [
+     "Each",
+     "pronoun",
+     "subject",
+     "singular"
+    ],
+    [
+     "crystals",
+     "noun",
+     "object of of",
+     "plural"
+    ],
+    [
+     "grew",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "each of the",
+    "one of the",
+    "none of the",
+    "of + plural noun"
+   ],
+   "ws": [
+    [
+     "Each of the",
+     "plural noun → crystals"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W05",
+  "part": "Part B: Written Expression",
+  "topic": "Pronoun Case (subject, object, possessive, reflexive)",
+  "qtype": "W04",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "guide",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " at the factory ",
+    "underline": false
+   },
+   {
+    "text": "explained",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the process of tempering ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " my sister and ",
+    "underline": false
+   },
+   {
+    "text": "I",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "guide",
+   "explained",
+   "to",
+   "I"
+  ],
+  "answer": 3,
+  "correction": "I → me",
+  "explanation": "After the preposition \"to,\" an object pronoun is needed, so \"I\" should be \"me.\"",
+  "full": "The guide at the factory explained the process of tempering to my sister and me.",
+  "ex": {
+   "hint": "preposition + object pronoun",
+   "parse": [
+    [
+     "The guide at the factory",
+     "S"
+    ],
+    [
+     "explained",
+     "V"
+    ],
+    [
+     "the process of tempering",
+     "O"
+    ],
+    [
+     "to my sister and me.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "explained: verb"
+    ],
+    [
+     "T",
+     "to my sister and me: object of 'to'"
+    ]
+   ],
+   "check": "Remove 'my sister and' and test the pronoun alone",
+   "rule": "Use object pronouns (me, him, her, us, them) after prepositions.",
+   "why": "'to' needs 'me'",
+   "trap": {
+    "bad": "I",
+    "badNote": "sounds polite, but 'I' is a subject pronoun",
+    "good": "me",
+    "goodNote": "object 'me'"
+   },
+   "others": {
+    "0": "guide: noun",
+    "1": "explained: simple past",
+    "2": "to: preposition"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "to",
+     "preposition",
+     "linker",
+     "–"
+    ],
+    [
+     "me",
+     "pronoun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "to + pronoun",
+    "between you and me",
+    "for him and me",
+    "object case"
+   ],
+   "ws": [
+    [
+     "to my sister and me",
+     "object of preposition → me"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W06",
+  "part": "Part B: Written Expression",
+  "topic": "-ing vs. -ed Adjectives",
+  "qtype": "W13",
+  "sentenceParts": [
+   {
+    "text": "Photographs ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the giant crystals ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " Naica ",
+    "underline": false
+   },
+   {
+    "text": "are",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " truly ",
+    "underline": false
+   },
+   {
+    "text": "amazed",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "of",
+   "in",
+   "are",
+   "amazed"
+  ],
+  "answer": 3,
+  "correction": "amazed → amazing",
+  "explanation": "The photographs cause the feeling of amazement, so the -ing adjective \"amazing\" is needed. \"Amazed\" describes a person who feels it.",
+  "full": "Photographs of the giant crystals in Naica are truly amazing.",
+  "ex": {
+   "hint": "thing causing a feeling → -ing",
+   "parse": [
+    [
+     "Photographs of the giant crystals in Naica",
+     "S"
+    ],
+    [
+     "are",
+     "V"
+    ],
+    [
+     "truly amazing.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Photographs: the things that cause the feeling"
+    ],
+    [
+     "T",
+     "amazing: -ing adjective"
+    ]
+   ],
+   "check": "Ask whether the noun feels the emotion or causes it",
+   "rule": "-ing = causes the feeling (amazing photos); -ed = feels it (amazed visitors).",
+   "why": "photos cause amazement, so 'amazing'",
+   "trap": {
+    "bad": "amazed",
+    "badNote": "is a real adjective, but it describes a person who feels amazement",
+    "good": "amazing",
+    "goodNote": "'amazing'"
+   },
+   "others": {
+    "0": "of: preposition",
+    "1": "in: preposition",
+    "2": "are: plural verb"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "Photographs",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "amazing",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "-ing = causes the feeling",
+    "-ed = feels it",
+    "truly",
+    "very"
+   ],
+   "ws": [
+    [
+     "Photographs … are truly",
+     "the thing causes feeling → amazing"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W07",
+  "part": "Part B: Written Expression",
+  "topic": "Comparison Structure (than/then, as ... as, different from)",
+  "qtype": "W17",
+  "sentenceParts": [
+   {
+    "text": "A chameleon's tongue can extend ",
+    "underline": false
+   },
+   {
+    "text": "farther then",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "the",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " length of ",
+    "underline": false
+   },
+   {
+    "text": "its",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "own",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " body.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "farther then",
+   "the",
+   "its",
+   "own"
+  ],
+  "answer": 0,
+  "correction": "farther then → farther than",
+  "explanation": "\"Farther\" is a comparative, and a comparative is followed by \"than,\" not \"then.\"",
+  "full": "A chameleon's tongue can extend farther than the length of its own body.",
+  "ex": {
+   "hint": "comparative + than",
+   "parse": [
+    [
+     "A chameleon's tongue",
+     "S"
+    ],
+    [
+     "can extend",
+     "V"
+    ],
+    [
+     "farther than",
+     "T"
+    ],
+    [
+     "the length of its own body.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "can extend: modal + verb"
+    ],
+    [
+     "T",
+     "farther than: comparison"
+    ]
+   ],
+   "check": "After a comparative, look for 'than', not 'then'",
+   "rule": "than = comparison; then = next in time.",
+   "why": "a comparison needs 'than'",
+   "trap": {
+    "bad": "farther then",
+    "badNote": "sounds the same, but 'then' is about time",
+    "good": "farther than",
+    "goodNote": "'than'"
+   },
+   "others": {
+    "1": "the: article",
+    "2": "its: possessive",
+    "3": "own: adds emphasis to 'its'"
+   },
+   "trole": "Comparison",
+   "words": [
+    [
+     "farther",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "than",
+     "conjunction",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "farther than",
+    "more … than",
+    "-er than",
+    "then = time"
+   ],
+   "ws": [
+    [
+     "farther than",
+     "comparison → than, not then"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W08",
+  "part": "Part B: Written Expression",
+  "topic": "No / Not / None Confusion",
+  "qtype": "W38",
+  "sentenceParts": [
+   {
+    "text": "There is ",
+    "underline": false
+   },
+   {
+    "text": "almost",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "not",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " sugar ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "raw",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " cacao beans.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "almost",
+   "not",
+   "in",
+   "raw"
+  ],
+  "answer": 1,
+  "correction": "not → no",
+  "explanation": "\"Not\" negates verbs and adjectives; before a noun such as \"sugar,\" use \"no.\" \"Almost no sugar\" is correct.",
+  "full": "There is almost no sugar in raw cacao beans.",
+  "ex": {
+   "hint": "no + noun",
+   "parse": [
+    [
+     "There is",
+     "V"
+    ],
+    [
+     "almost no sugar",
+     "T"
+    ],
+    [
+     "in raw cacao beans.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "There is: verb"
+    ],
+    [
+     "T",
+     "almost no sugar: no + noun"
+    ]
+   ],
+   "check": "Check what follows the negative word",
+   "rule": "no + noun (no sugar); not + verb/adjective (is not sweet).",
+   "why": "a noun follows, so 'no'",
+   "trap": {
+    "bad": "not",
+    "badNote": "is negative, but it does not go before a noun",
+    "good": "no",
+    "goodNote": "'no'"
+   },
+   "others": {
+    "0": "almost: adverb before 'no'",
+    "2": "in: preposition",
+    "3": "raw: adjective"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "almost no",
+     "adjective",
+     "determiner",
+     "–"
+    ],
+    [
+     "sugar",
+     "noun",
+     "subject",
+     "uncountable"
+    ]
+   ],
+   "signals": [
+    "no + noun",
+    "not + verb",
+    "almost no",
+    "none of"
+   ],
+   "ws": [
+    [
+     "almost no sugar",
+     "before a noun → no"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W09",
+  "part": "Part B: Written Expression",
+  "topic": "Word Form (noun, verb, adjective)",
+  "qtype": "W07",
+  "sentenceParts": [
+   {
+    "text": "In the seventeenth century, hot chocolate ",
+    "underline": false
+   },
+   {
+    "text": "became",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "extremely",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "popularity",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "among",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " wealthy Europeans.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "became",
+   "extremely",
+   "popularity",
+   "among"
+  ],
+  "answer": 2,
+  "correction": "popularity → popular",
+  "explanation": "After \"became\" and the adverb \"extremely,\" an adjective is needed, so \"popularity\" should be \"popular.\"",
+  "full": "In the seventeenth century, hot chocolate became extremely popular among wealthy Europeans.",
+  "ex": {
+   "hint": "became + adverb + adjective",
+   "parse": [
+    [
+     "In the seventeenth century,",
+     "X"
+    ],
+    [
+     "hot chocolate",
+     "S"
+    ],
+    [
+     "became",
+     "V"
+    ],
+    [
+     "extremely popular",
+     "T"
+    ],
+    [
+     "among wealthy Europeans.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "became: linking verb"
+    ],
+    [
+     "T",
+     "extremely popular: adverb + adjective"
+    ]
+   ],
+   "check": "Ask what word form follows a linking verb",
+   "rule": "Linking verbs (be, become, seem) take adjectives; adverbs describe adjectives.",
+   "why": "'extremely' needs an adjective, 'popular'",
+   "trap": {
+    "bad": "popularity",
+    "badNote": "is the right idea, but it is a noun",
+    "good": "popular",
+    "goodNote": "adjective 'popular'"
+   },
+   "others": {
+    "0": "became: linking verb",
+    "1": "extremely: adverb",
+    "3": "among: preposition"
+   },
+   "trole": "Adj",
+   "words": [
+    [
+     "became",
+     "verb",
+     "linking verb",
+     "–"
+    ],
+    [
+     "extremely",
+     "adverb",
+     "modifier",
+     "–"
+    ],
+    [
+     "popular",
+     "adjective",
+     "complement",
+     "–"
+    ]
+   ],
+   "signals": [
+    "became",
+    "extremely + adjective",
+    "very + adjective",
+    "linking verb"
+   ],
+   "ws": [
+    [
+     "became extremely",
+     "adjective needed → popular"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W10",
+  "part": "Part B: Written Expression",
+  "topic": "Relative Pronoun (who / which / whose / where)",
+  "qtype": "W05",
+  "sentenceParts": [
+   {
+    "text": "Madagascar, ",
+    "underline": false
+   },
+   {
+    "text": "an",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " island ",
+    "underline": false
+   },
+   {
+    "text": "off",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " the coast of Africa, is the place ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " about half of the world's chameleon ",
+    "underline": false
+   },
+   {
+    "text": "species",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " live.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "an",
+   "off",
+   "which",
+   "species"
+  ],
+  "answer": 2,
+  "correction": "which → where",
+  "explanation": "The clause \"about half of the world's chameleon species live\" has no preposition and refers to a place, so \"which\" should be \"where.\"",
+  "full": "Madagascar, an island off the coast of Africa, is the place where about half of the world's chameleon species live.",
+  "ex": {
+   "hint": "place + where + S + V",
+   "parse": [
+    [
+     "Madagascar, an island off the coast of Africa,",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "the place",
+     "O"
+    ],
+    [
+     "where about half of the world's chameleon species live.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "the place: a location"
+    ],
+    [
+     "T",
+     "where ... live: relative clause about a place"
+    ]
+   ],
+   "check": "Check whether the clause is complete without the relative word",
+   "rule": "where = in which (the place where they live); which needs a preposition (in which).",
+   "why": "'live' has no object, so 'where'",
+   "trap": {
+    "bad": "which",
+    "badNote": "can refer to a place, but only with a preposition (in which)",
+    "good": "where",
+    "goodNote": "'where'"
+   },
+   "others": {
+    "0": "an: article before a vowel sound",
+    "1": "off: preposition (near the coast)",
+    "3": "species: plural noun (same form as the singular)"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "the place",
+     "noun",
+     "complement",
+     "singular"
+    ],
+    [
+     "where",
+     "adverb",
+     "linker",
+     "–"
+    ],
+    [
+     "species live",
+     "clause",
+     "relative clause",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "the place where",
+    "in which",
+    "the time when",
+    "complete clause after"
+   ],
+   "ws": [
+    [
+     "the place where",
+     "place + full clause → where"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W11",
+  "part": "Part B: Written Expression",
+  "topic": "Connector vs. Preposition (although/despite, because/because of)",
+  "qtype": "W29",
+  "sentenceParts": [
+   {
+    "text": "Chocolate melts easily ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the mouth ",
+    "underline": false
+   },
+   {
+    "text": "because of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " cocoa butter melts ",
+    "underline": false
+   },
+   {
+    "text": "just",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " below body ",
+    "underline": false
+   },
+   {
+    "text": "temperature",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "in",
+   "because of",
+   "just",
+   "temperature"
+  ],
+  "answer": 1,
+  "correction": "because of → because",
+  "explanation": "A full clause, \"cocoa butter melts,\" follows, so the conjunction \"because\" is needed, not the preposition \"because of.\"",
+  "full": "Chocolate melts easily in the mouth because cocoa butter melts just below body temperature.",
+  "ex": {
+   "hint": "because + S + V",
+   "parse": [
+    [
+     "Chocolate",
+     "S"
+    ],
+    [
+     "melts easily in the mouth",
+     "V"
+    ],
+    [
+     "because cocoa butter melts",
+     "T"
+    ],
+    [
+     "just below body temperature.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "melts: main verb"
+    ],
+    [
+     "T",
+     "because + clause: reason"
+    ]
+   ],
+   "check": "Check whether a clause or a noun follows",
+   "rule": "because + S + V; because of + noun.",
+   "why": "a clause follows, so 'because'",
+   "trap": {
+    "bad": "because of",
+    "badNote": "shows reason, but it needs a noun, not a clause",
+    "good": "because",
+    "goodNote": "'because'"
+   },
+   "others": {
+    "0": "in: preposition",
+    "2": "just: adverb meaning slightly",
+    "3": "temperature: noun"
+   },
+   "trole": "Linker",
+   "words": [
+    [
+     "because",
+     "conjunction",
+     "linker",
+     "–"
+    ],
+    [
+     "cocoa butter",
+     "noun",
+     "subject",
+     "uncountable"
+    ],
+    [
+     "melts",
+     "verb",
+     "verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "because + clause",
+    "because of + noun",
+    "although",
+    "despite"
+   ],
+   "ws": [
+    [
+     "because cocoa butter melts",
+     "clause follows → because"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W12",
+  "part": "Part B: Written Expression",
+  "topic": "Active vs. Passive Voice",
+  "qtype": "W25",
+  "sentenceParts": [
+   {
+    "text": "Quartz crystals ",
+    "underline": false
+   },
+   {
+    "text": "use",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " watches ",
+    "underline": false
+   },
+   {
+    "text": "because",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " they vibrate at a very ",
+    "underline": false
+   },
+   {
+    "text": "steady",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " rate.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "use",
+   "in",
+   "because",
+   "steady"
+  ],
+  "answer": 0,
+  "correction": "use → are used",
+  "explanation": "People use quartz crystals; the crystals receive the action, so the passive \"are used\" is needed.",
+  "full": "Quartz crystals are used in watches because they vibrate at a very steady rate.",
+  "ex": {
+   "hint": "receives the action → be + V3",
+   "parse": [
+    [
+     "Quartz crystals",
+     "S"
+    ],
+    [
+     "are used",
+     "T"
+    ],
+    [
+     "in watches because they vibrate at a very steady rate.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Quartz crystals: things that receive the action"
+    ],
+    [
+     "T",
+     "are used: passive"
+    ]
+   ],
+   "check": "Ask whether the subject does the action or receives it",
+   "rule": "Passive: be + V3.",
+   "why": "crystals are used, so passive",
+   "trap": {
+    "bad": "use",
+    "badNote": "is a real verb, but the crystals do not use anything",
+    "good": "are used",
+    "goodNote": "passive 'are used'"
+   },
+   "others": {
+    "1": "in: preposition",
+    "2": "because: connector + clause",
+    "3": "steady: adjective"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "Quartz crystals",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "are used",
+     "verb",
+     "main verb",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "are used in",
+    "is made",
+    "by + agent",
+    "thing cannot use"
+   ],
+   "ws": [
+    [
+     "Quartz crystals are used",
+     "crystals receive action → are used"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W13",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Tense with Time Marker",
+  "qtype": "W24",
+  "sentenceParts": [
+   {
+    "text": "In 1828, a Dutch chemist ",
+    "underline": false
+   },
+   {
+    "text": "invents",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " a press ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " separated cocoa butter ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " the ",
+    "underline": false
+   },
+   {
+    "text": "solids",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of the bean.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "invents",
+   "that",
+   "from",
+   "solids"
+  ],
+  "answer": 0,
+  "correction": "invents → invented",
+  "explanation": "The time marker \"In 1828\" calls for the simple past, so \"invents\" should be \"invented.\"",
+  "full": "In 1828, a Dutch chemist invented a press that separated cocoa butter from the solids of the bean.",
+  "ex": {
+   "hint": "past date → simple past",
+   "parse": [
+    [
+     "In 1828,",
+     "X"
+    ],
+    [
+     "a Dutch chemist",
+     "S"
+    ],
+    [
+     "invented",
+     "T"
+    ],
+    [
+     "a press that separated cocoa butter from the solids of the bean.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a Dutch chemist: subject"
+    ],
+    [
+     "T",
+     "invented: simple past"
+    ]
+   ],
+   "check": "Match the verb to the time marker",
+   "rule": "in 1828, last year, yesterday → simple past.",
+   "why": "'In 1828' needs 'invented'",
+   "trap": {
+    "bad": "invents",
+    "badNote": "is a real verb, but it is present",
+    "good": "invented",
+    "goodNote": "'invented'"
+   },
+   "others": {
+    "1": "that: relative pronoun for 'a press'",
+    "2": "from: separate ... from",
+    "3": "solids: plural noun"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "In 1828",
+     "phrase",
+     "time marker",
+     "–"
+    ],
+    [
+     "invented",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "separated",
+     "verb",
+     "past verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "in 1828",
+    "ago",
+    "last year",
+    "past simple"
+   ],
+   "ws": [
+    [
+     "In 1828",
+     "past simple → invented"
+    ],
+    [
+     "separated",
+     "past simple"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W14",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (there is, inverted, each/every, collective)",
+  "qtype": "W02",
+  "sentenceParts": [
+   {
+    "text": "Inside ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " hollow geode ",
+    "underline": false
+   },
+   {
+    "text": "there",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " often dozens ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " sparkling crystals.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "a",
+   "there",
+   "is",
+   "of"
+  ],
+  "answer": 2,
+  "correction": "is → are",
+  "explanation": "After \"there,\" the verb agrees with the noun that follows. \"Dozens of crystals\" is plural, so \"is\" should be \"are.\"",
+  "full": "Inside a hollow geode there are often dozens of sparkling crystals.",
+  "ex": {
+   "hint": "there + be + noun: agree with the noun",
+   "parse": [
+    [
+     "Inside a hollow geode",
+     "X"
+    ],
+    [
+     "there are",
+     "T"
+    ],
+    [
+     "often",
+     "X"
+    ],
+    [
+     "dozens of sparkling crystals.",
+     "S"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "there are: plural verb"
+    ],
+    [
+     "S",
+     "dozens of sparkling crystals: real subject"
+    ]
+   ],
+   "check": "After 'there is/are', look at the noun that follows",
+   "rule": "there is + singular; there are + plural.",
+   "why": "'dozens of crystals' is plural, so 'are'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is common in speech, but the noun after it is plural",
+    "good": "are",
+    "goodNote": "plural 'are'"
+   },
+   "others": {
+    "0": "a: article",
+    "1": "there: introductory word",
+    "3": "of: preposition"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "there are",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "dozens",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "there is / there are",
+    "dozens of",
+    "many",
+    "noun after there"
+   ],
+   "ws": [
+    [
+     "there are often dozens",
+     "plural subject → are"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W15",
+  "part": "Part B: Written Expression",
+  "topic": "Confused Verbs (rise/raise, lie/lay, sit/set)",
+  "qtype": "W20",
+  "sentenceParts": [
+   {
+    "text": "After the ",
+    "underline": false
+   },
+   {
+    "text": "temperature",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " of melted chocolate ",
+    "underline": false
+   },
+   {
+    "text": "has fallen",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": ", the chocolatier must ",
+    "underline": false
+   },
+   {
+    "text": "carefully",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "rise",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " it a few degrees.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "temperature",
+   "has fallen",
+   "carefully",
+   "rise"
+  ],
+  "answer": 3,
+  "correction": "rise → raise",
+  "explanation": "\"Rise\" has no object; \"raise\" takes one. Here the chocolatier acts on \"it,\" so \"rise\" should be \"raise.\"",
+  "full": "After the temperature of melted chocolate has fallen, the chocolatier must carefully raise it a few degrees.",
+  "ex": {
+   "hint": "raise + object; rise (no object)",
+   "parse": [
+    [
+     "After the temperature of melted chocolate has fallen,",
+     "X"
+    ],
+    [
+     "the chocolatier",
+     "S"
+    ],
+    [
+     "must carefully raise",
+     "T"
+    ],
+    [
+     "it",
+     "O"
+    ],
+    [
+     "a few degrees.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "the chocolatier: the one acting"
+    ],
+    [
+     "T",
+     "raise: verb that takes an object"
+    ],
+    [
+     "O",
+     "it: the temperature"
+    ]
+   ],
+   "check": "Check whether the verb has an object",
+   "rule": "raise (raised) + object; rise (rose, risen) without an object.",
+   "why": "'it' is an object, so 'raise'",
+   "trap": {
+    "bad": "rise",
+    "badNote": "means go up, but it cannot take an object",
+    "good": "raise",
+    "goodNote": "'raise'"
+   },
+   "others": {
+    "0": "temperature: noun",
+    "1": "has fallen: present perfect of 'fall'",
+    "2": "carefully: adverb"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "raise",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "it",
+     "pronoun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "raise + object",
+    "rise (no object)",
+    "lay + object",
+    "lie"
+   ],
+   "ws": [
+    [
+     "raise it",
+     "takes an object → raise"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W16",
+  "part": "Part B: Written Expression",
+  "topic": "Each Other, One Another and Reflexive Pronouns",
+  "qtype": "W41",
+  "sentenceParts": [
+   {
+    "text": "Two male chameleons ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "meet",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " on a branch ",
+    "underline": false
+   },
+   {
+    "text": "often",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " flash bright colors at ",
+    "underline": false
+   },
+   {
+    "text": "themselves",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "that",
+   "meet",
+   "often",
+   "themselves"
+  ],
+  "answer": 3,
+  "correction": "themselves → each other",
+  "explanation": "Each male displays to the other, so the reciprocal pronoun \"each other\" is needed, not the reflexive \"themselves.\"",
+  "full": "Two male chameleons that meet on a branch often flash bright colors at each other.",
+  "ex": {
+   "hint": "between two → each other",
+   "parse": [
+    [
+     "Two male chameleons that meet on a branch",
+     "S"
+    ],
+    [
+     "often flash",
+     "V"
+    ],
+    [
+     "bright colors",
+     "O"
+    ],
+    [
+     "at each other.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "Two male chameleons: two individuals"
+    ],
+    [
+     "T",
+     "each other: reciprocal pronoun"
+    ]
+   ],
+   "check": "Ask whether the action goes back to the subject or between two animals",
+   "rule": "each other = between two; themselves = back to the subject.",
+   "why": "they display to one another, so 'each other'",
+   "trap": {
+    "bad": "themselves",
+    "badNote": "is a pronoun, but it means each male flashes colors at himself",
+    "good": "each other",
+    "goodNote": "'each other'"
+   },
+   "others": {
+    "0": "that: relative pronoun",
+    "1": "meet: plural verb",
+    "2": "often: adverb"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "Two male chameleons",
+     "noun",
+     "subject",
+     "plural"
+    ],
+    [
+     "each other",
+     "pronoun",
+     "object",
+     "–"
+    ]
+   ],
+   "signals": [
+    "each other",
+    "one another",
+    "two people",
+    "themselves"
+   ],
+   "ws": [
+    [
+     "Two male chameleons … at each other",
+     "action between two → each other"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W17",
+  "part": "Part B: Written Expression",
+  "topic": "Subjunctive (demand / insist / essential that)",
+  "qtype": "W27",
+  "sentenceParts": [
+   {
+    "text": "To prevent bloom, it is ",
+    "underline": false
+   },
+   {
+    "text": "essential",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "that",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " chocolate ",
+    "underline": false
+   },
+   {
+    "text": "is",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " kept away ",
+    "underline": false
+   },
+   {
+    "text": "from",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " heat and moisture.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "essential",
+   "that",
+   "is",
+   "from"
+  ],
+  "answer": 2,
+  "correction": "is → be",
+  "explanation": "After \"it is essential that,\" formal American English (the standard on the TOEFL) uses the base form of the verb for every subject, so \"is\" should be \"be\": \"that chocolate be kept.\"",
+  "full": "To prevent bloom, it is essential that chocolate be kept away from heat and moisture.",
+  "ex": {
+   "hint": "essential that + S + base verb",
+   "parse": [
+    [
+     "To prevent bloom,",
+     "X"
+    ],
+    [
+     "it",
+     "S"
+    ],
+    [
+     "is essential",
+     "V"
+    ],
+    [
+     "that chocolate be kept",
+     "T"
+    ],
+    [
+     "away from heat and moisture.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "V",
+     "is essential: expression that takes the subjunctive"
+    ],
+    [
+     "T",
+     "be kept: base-form passive"
+    ]
+   ],
+   "check": "After essential, important or necessary that, check for the base verb",
+   "rule": "It is essential/important/necessary that + S + base verb.",
+   "why": "after 'essential that', 'be'",
+   "trap": {
+    "bad": "is",
+    "badNote": "is common in speech and in British English, but formal American English (TOEFL) uses the base form",
+    "good": "be",
+    "goodNote": "subjunctive 'be'"
+   },
+   "others": {
+    "0": "essential: adjective",
+    "1": "that: introduces the clause",
+    "3": "from: away from"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "essential",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "chocolate",
+     "noun",
+     "subject of that-clause",
+     "uncountable"
+    ],
+    [
+     "be kept",
+     "verb",
+     "verb of that-clause",
+     "–"
+    ]
+   ],
+   "signals": [
+    "essential that",
+    "important that",
+    "insist that",
+    "recommend that"
+   ],
+   "ws": [
+    [
+     "it is essential that",
+     "base verb → be kept"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W18",
+  "part": "Part B: Written Expression",
+  "topic": "Preposition after Verb, Noun or Adjective (depend on, interest in)",
+  "qtype": "W37",
+  "sentenceParts": [
+   {
+    "text": "The brilliant colors of the panther chameleon depend ",
+    "underline": false
+   },
+   {
+    "text": "less",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "of",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " pigments ",
+    "underline": false
+   },
+   {
+    "text": "than",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " the spacing of tiny crystals in its skin.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "less",
+   "of",
+   "than",
+   "on"
+  ],
+  "answer": 1,
+  "correction": "of → on",
+  "explanation": "The verb \"depend\" takes \"on,\" and the parallel \"than on\" confirms it, so \"of\" should be \"on.\"",
+  "full": "The brilliant colors of the panther chameleon depend less on pigments than on the spacing of tiny crystals in its skin.",
+  "ex": {
+   "hint": "depend on",
+   "parse": [
+    [
+     "The brilliant colors of the panther chameleon",
+     "S"
+    ],
+    [
+     "depend",
+     "V"
+    ],
+    [
+     "less on pigments",
+     "T"
+    ],
+    [
+     "than on the spacing of tiny crystals in its skin.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The brilliant colors: subject"
+    ],
+    [
+     "T",
+     "depend less on: verb + preposition"
+    ]
+   ],
+   "check": "Check the preposition after the verb",
+   "rule": "depend on, rely on, consist of, result in.",
+   "why": "'depend' takes 'on'",
+   "trap": {
+    "bad": "of",
+    "badNote": "is a preposition, but not the one 'depend' takes",
+    "good": "on",
+    "goodNote": "'on'"
+   },
+   "others": {
+    "0": "less: comparative before the first 'on'",
+    "2": "than: comparison word",
+    "3": "on: second 'depend on'"
+   },
+   "trole": "Prep",
+   "words": [
+    [
+     "depend",
+     "verb",
+     "main verb",
+     "plural"
+    ],
+    [
+     "on",
+     "preposition",
+     "linker",
+     "–"
+    ]
+   ],
+   "signals": [
+    "depend on",
+    "rely on",
+    "less … than on",
+    "interest in"
+   ],
+   "ws": [
+    [
+     "depend less on … than on",
+     "depend takes on → on"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W19",
+  "part": "Part B: Written Expression",
+  "topic": "Enough, Too and Very Placement",
+  "qtype": "W39",
+  "sentenceParts": [
+   {
+    "text": "On the Mohs scale, corundum is ",
+    "underline": false
+   },
+   {
+    "text": "enough hard",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " scratch quartz but not ",
+    "underline": false
+   },
+   {
+    "text": "nearly",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " hard enough to scratch ",
+    "underline": false
+   },
+   {
+    "text": "a",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " diamond.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "enough hard",
+   "to",
+   "nearly",
+   "a"
+  ],
+  "answer": 0,
+  "correction": "enough hard → hard enough",
+  "explanation": "\"Enough\" follows an adjective, so \"enough hard\" should be \"hard enough,\" as it is later in the sentence.",
+  "full": "On the Mohs scale, corundum is hard enough to scratch quartz but not nearly hard enough to scratch a diamond.",
+  "ex": {
+   "hint": "adjective + enough",
+   "parse": [
+    [
+     "On the Mohs scale,",
+     "X"
+    ],
+    [
+     "corundum",
+     "S"
+    ],
+    [
+     "is",
+     "V"
+    ],
+    [
+     "hard enough",
+     "T"
+    ],
+    [
+     "to scratch quartz but not nearly hard enough to scratch a diamond.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "corundum: subject"
+    ],
+    [
+     "T",
+     "hard enough: adjective + enough"
+    ]
+   ],
+   "check": "Check the position of 'enough'",
+   "rule": "adjective/adverb + enough (hard enough); enough + noun (enough time).",
+   "why": "an adjective comes before 'enough'",
+   "trap": {
+    "bad": "enough hard",
+    "badNote": "puts 'enough' first, but 'enough' follows an adjective",
+    "good": "hard enough",
+    "goodNote": "'hard enough'"
+   },
+   "others": {
+    "1": "to: infinitive marker",
+    "2": "nearly: adverb before 'hard enough'",
+    "3": "a: article"
+   },
+   "trole": "Adv",
+   "words": [
+    [
+     "hard",
+     "adjective",
+     "complement",
+     "–"
+    ],
+    [
+     "enough",
+     "adverb",
+     "modifier",
+     "–"
+    ]
+   ],
+   "signals": [
+    "adjective + enough",
+    "enough + noun",
+    "too + adjective",
+    "hard enough to"
+   ],
+   "ws": [
+    [
+     "hard enough to scratch",
+     "adjective before enough → hard enough"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W20",
+  "part": "Part B: Written Expression",
+  "topic": "Verb Form after Modal or Auxiliary",
+  "qtype": "W11",
+  "sentenceParts": [
+   {
+    "text": "Contrary ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " popular belief, a chameleon cannot ",
+    "underline": false
+   },
+   {
+    "text": "matches",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "every",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " background ",
+    "underline": false
+   },
+   {
+    "text": "on",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " which it is placed.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "to",
+   "matches",
+   "every",
+   "on"
+  ],
+  "answer": 1,
+  "correction": "matches → match",
+  "explanation": "After the modal \"cannot,\" the base form of the verb is needed, so \"matches\" should be \"match.\"",
+  "full": "Contrary to popular belief, a chameleon cannot match every background on which it is placed.",
+  "ex": {
+   "hint": "modal + base verb",
+   "parse": [
+    [
+     "Contrary to popular belief,",
+     "X"
+    ],
+    [
+     "a chameleon",
+     "S"
+    ],
+    [
+     "cannot match",
+     "T"
+    ],
+    [
+     "every background on which it is placed.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "a chameleon: subject"
+    ],
+    [
+     "T",
+     "cannot match: modal + base verb"
+    ]
+   ],
+   "check": "After a modal, check for the base form",
+   "rule": "can/cannot/must/will + base verb (no -s, -ed or -ing).",
+   "why": "'cannot' needs 'match'",
+   "trap": {
+    "bad": "matches",
+    "badNote": "agrees with 'a chameleon', but modals take the base form",
+    "good": "match",
+    "goodNote": "'match'"
+   },
+   "others": {
+    "0": "to: contrary to",
+    "2": "every: + singular noun",
+    "3": "on: on which"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "cannot",
+     "verb",
+     "modal",
+     "–"
+    ],
+    [
+     "match",
+     "verb",
+     "main verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "can / cannot",
+    "must",
+    "will",
+    "modal + base verb"
+   ],
+   "ws": [
+    [
+     "cannot match",
+     "modal + base verb → match"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W21",
+  "part": "Part B: Written Expression",
+  "topic": "Articles (a / an / the)",
+  "qtype": "W18",
+  "sentenceParts": [
+   {
+    "text": "A",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " oldest known traces of cacao use ",
+    "underline": false
+   },
+   {
+    "text": "have been",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " identified ",
+    "underline": false
+   },
+   {
+    "text": "as",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " chemical residues ",
+    "underline": false
+   },
+   {
+    "text": "inside",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " pottery made thousands of years ago in South America.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "A",
+   "have been",
+   "as",
+   "inside"
+  ],
+  "answer": 0,
+  "correction": "A → The",
+  "explanation": "A superlative such as \"oldest\" takes \"the,\" so \"A\" should be \"The.\"",
+  "full": "The oldest known traces of cacao use have been identified as chemical residues inside pottery made thousands of years ago in South America.",
+  "ex": {
+   "hint": "the + superlative",
+   "parse": [
+    [
+     "The oldest known traces of cacao use",
+     "T"
+    ],
+    [
+     "have been identified",
+     "V"
+    ],
+    [
+     "as chemical residues inside pottery made thousands of years ago in South America.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "T",
+     "The oldest known traces: the + superlative"
+    ],
+    [
+     "V",
+     "have been identified: present perfect passive"
+    ]
+   ],
+   "check": "Before a superlative, check for 'the'",
+   "rule": "Use the before superlatives (the oldest, the most famous).",
+   "why": "'oldest' needs 'the'",
+   "trap": {
+    "bad": "A",
+    "badNote": "is an article, but superlatives take 'the'",
+    "good": "The",
+    "goodNote": "'The'"
+   },
+   "others": {
+    "1": "have been: present perfect passive with plural 'traces'",
+    "2": "as: identified as",
+    "3": "inside: preposition"
+   },
+   "trole": "Article",
+   "words": [
+    [
+     "The",
+     "article",
+     "determiner",
+     "–"
+    ],
+    [
+     "oldest",
+     "adjective",
+     "superlative",
+     "–"
+    ],
+    [
+     "traces",
+     "noun",
+     "subject",
+     "plural"
+    ]
+   ],
+   "signals": [
+    "the + superlative",
+    "the oldest",
+    "the most",
+    "the first"
+   ],
+   "ws": [
+    [
+     "The oldest",
+     "superlative → the"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W22",
+  "part": "Part B: Written Expression",
+  "topic": "Infinitive of Purpose (to study, not for study)",
+  "qtype": "W35",
+  "sentenceParts": [
+   {
+    "text": "Many chameleons have prehensile tails, ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " they wrap around twigs ",
+    "underline": false
+   },
+   {
+    "text": "and",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "use",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "for steady",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " themselves while climbing.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "which",
+   "and",
+   "use",
+   "for steady"
+  ],
+  "answer": 3,
+  "correction": "for steady → to steady",
+  "explanation": "Purpose is shown with a to-infinitive, so \"for steady\" should be \"to steady.\"",
+  "full": "Many chameleons have prehensile tails, which they wrap around twigs and use to steady themselves while climbing.",
+  "ex": {
+   "hint": "purpose → to + verb",
+   "parse": [
+    [
+     "Many chameleons",
+     "S"
+    ],
+    [
+     "have",
+     "V"
+    ],
+    [
+     "prehensile tails,",
+     "O"
+    ],
+    [
+     "which they wrap around twigs and use to steady themselves",
+     "T"
+    ],
+    [
+     "while climbing.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "O",
+     "prehensile tails: what they use"
+    ],
+    [
+     "T",
+     "use to steady: infinitive of purpose"
+    ]
+   ],
+   "check": "When the phrase gives a purpose, look for 'to + verb'",
+   "rule": "use something to + verb; for + noun or -ing only (for climbing).",
+   "why": "purpose with a verb, so 'to steady'",
+   "trap": {
+    "bad": "for steady",
+    "badNote": "shows purpose, but 'for' cannot go before a base verb",
+    "good": "to steady",
+    "goodNote": "'to steady'"
+   },
+   "others": {
+    "0": "which: refers to 'tails'",
+    "1": "and: joins 'wrap' and 'use'",
+    "2": "use: verb parallel to 'wrap'"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "use",
+     "verb",
+     "verb",
+     "–"
+    ],
+    [
+     "to steady",
+     "infinitive",
+     "purpose",
+     "–"
+    ]
+   ],
+   "signals": [
+    "use … to",
+    "in order to",
+    "so as to",
+    "to + verb for purpose"
+   ],
+   "ws": [
+    [
+     "use to steady",
+     "purpose → to + base verb"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W23",
+  "part": "Part B: Written Expression",
+  "topic": "Irregular Past Participle",
+  "qtype": "W12",
+  "sentenceParts": [
+   {
+    "text": "When miners ",
+    "underline": false
+   },
+   {
+    "text": "discovered",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " the Cave of the Crystals ",
+    "underline": false
+   },
+   {
+    "text": "in",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " 2000, some of its gypsum beams ",
+    "underline": false
+   },
+   {
+    "text": "had grew",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "to",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " more than ten meters long.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "discovered",
+   "in",
+   "had grew",
+   "to"
+  ],
+  "answer": 2,
+  "correction": "had grew → had grown",
+  "explanation": "The past perfect uses \"had + past participle,\" and the participle of \"grow\" is \"grown,\" so \"had grew\" should be \"had grown.\"",
+  "full": "When miners discovered the Cave of the Crystals in 2000, some of its gypsum beams had grown to more than ten meters long.",
+  "ex": {
+   "hint": "had + V3 (grow-grew-grown)",
+   "parse": [
+    [
+     "When miners discovered the Cave of the Crystals in 2000,",
+     "X"
+    ],
+    [
+     "some of its gypsum beams",
+     "S"
+    ],
+    [
+     "had grown",
+     "T"
+    ],
+    [
+     "to more than ten meters long.",
+     "X"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "some of its gypsum beams: subject"
+    ],
+    [
+     "T",
+     "had grown: past perfect"
+    ]
+   ],
+   "check": "After 'had', check for the past participle",
+   "rule": "had + V3; grow-grew-grown, fall-fell-fallen.",
+   "why": "'had' needs 'grown'",
+   "trap": {
+    "bad": "had grew",
+    "badNote": "is the past of 'grow', but 'had' needs the participle",
+    "good": "had grown",
+    "goodNote": "'had grown'"
+   },
+   "others": {
+    "0": "discovered: simple past",
+    "1": "in: preposition before a year",
+    "3": "to: reaching a size"
+   },
+   "trole": "Verb form",
+   "words": [
+    [
+     "had grown",
+     "verb",
+     "main verb",
+     "–"
+    ],
+    [
+     "discovered",
+     "verb",
+     "past verb",
+     "–"
+    ]
+   ],
+   "signals": [
+    "had + V3",
+    "has + V3",
+    "by the time",
+    "when … discovered"
+   ],
+   "ws": [
+    [
+     "had grown",
+     "past participle → grown"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W24",
+  "part": "Part B: Written Expression",
+  "topic": "Subject-Verb Agreement (intervening phrase)",
+  "qtype": "W01",
+  "sentenceParts": [
+   {
+    "text": "The ",
+    "underline": false
+   },
+   {
+    "text": "regular",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " spacing of the tiny crystals inside a chameleon's skin cells ",
+    "underline": false
+   },
+   {
+    "text": "determine",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " ",
+    "underline": false
+   },
+   {
+    "text": "which",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " colors of light ",
+    "underline": false
+   },
+   {
+    "text": "are reflected",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": ".",
+    "underline": false
+   }
+  ],
+  "options": [
+   "regular",
+   "determine",
+   "which",
+   "are reflected"
+  ],
+  "answer": 1,
+  "correction": "determine → determines",
+  "explanation": "The head noun of the subject is \"spacing,\" which is singular. The phrase \"of the tiny crystals inside a chameleon's skin cells\" does not change that, so \"determine\" should be \"determines.\"",
+  "full": "The regular spacing of the tiny crystals inside a chameleon's skin cells determines which colors of light are reflected.",
+  "ex": {
+   "hint": "ignore the phrase between subject and verb",
+   "parse": [
+    [
+     "The regular spacing of the tiny crystals inside a chameleon's skin cells",
+     "S"
+    ],
+    [
+     "determines",
+     "T"
+    ],
+    [
+     "which colors of light are reflected.",
+     "O"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "The regular spacing: singular head noun"
+    ],
+    [
+     "T",
+     "determines: singular verb"
+    ]
+   ],
+   "check": "Find the head noun before the of-phrase",
+   "rule": "The verb agrees with the head noun, not with nouns in a prepositional phrase.",
+   "why": "'spacing' is singular, so 'determines'",
+   "trap": {
+    "bad": "determine",
+    "badNote": "agrees with 'crystals' or 'cells', but the head noun is 'spacing'",
+    "good": "determines",
+    "goodNote": "singular 'determines'"
+   },
+   "others": {
+    "0": "regular: adjective",
+    "2": "which: introduces the noun clause",
+    "3": "are reflected: plural passive for 'colors'"
+   },
+   "trole": "V",
+   "words": [
+    [
+     "The regular spacing",
+     "noun",
+     "subject",
+     "singular"
+    ],
+    [
+     "determines",
+     "verb",
+     "main verb",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "of + noun",
+    "along with",
+    "as well as",
+    "head noun decides"
+   ],
+   "ws": [
+    [
+     "The regular spacing … determines",
+     "singular subject → determines"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P85-W25",
+  "part": "Part B: Written Expression",
+  "topic": "Possessive Pronoun Forms (their/theirs, her/hers, it/its)",
+  "qtype": "W31",
+  "sentenceParts": [
+   {
+    "text": "Although two minerals ",
+    "underline": false
+   },
+   {
+    "text": "may",
+    "underline": true,
+    "label": "A"
+   },
+   {
+    "text": " share the same chemical formula, each ",
+    "underline": false
+   },
+   {
+    "text": "develops",
+    "underline": true,
+    "label": "B"
+   },
+   {
+    "text": " crystals whose shape reflects ",
+    "underline": false
+   },
+   {
+    "text": "it's",
+    "underline": true,
+    "label": "C"
+   },
+   {
+    "text": " own internal ",
+    "underline": false
+   },
+   {
+    "text": "arrangement",
+    "underline": true,
+    "label": "D"
+   },
+   {
+    "text": " of atoms.",
+    "underline": false
+   }
+  ],
+  "options": [
+   "may",
+   "develops",
+   "it's",
+   "arrangement"
+  ],
+  "answer": 2,
+  "correction": "it's → its",
+  "explanation": "\"It's\" means \"it is.\" Before the noun phrase \"own internal arrangement,\" the possessive \"its\" is needed.",
+  "full": "Although two minerals may share the same chemical formula, each develops crystals whose shape reflects its own internal arrangement of atoms.",
+  "ex": {
+   "hint": "its = possessive; it's = it is",
+   "parse": [
+    [
+     "Although two minerals may share the same chemical formula,",
+     "X"
+    ],
+    [
+     "each",
+     "S"
+    ],
+    [
+     "develops",
+     "V"
+    ],
+    [
+     "crystals whose shape reflects its own internal arrangement of atoms.",
+     "T"
+    ]
+   ],
+   "tested": [
+    [
+     "S",
+     "each: each mineral"
+    ],
+    [
+     "T",
+     "its own internal arrangement: possessive + noun"
+    ]
+   ],
+   "check": "Replace it's with 'it is' and see whether it still makes sense",
+   "rule": "its = belonging to it; it's = it is / it has.",
+   "why": "possession, so 'its'",
+   "trap": {
+    "bad": "it's",
+    "badNote": "has an apostrophe like other possessives, but it means 'it is'",
+    "good": "its",
+    "goodNote": "possessive 'its'"
+   },
+   "others": {
+    "0": "may: modal of possibility",
+    "1": "develops: singular verb for 'each'",
+    "3": "arrangement: noun"
+   },
+   "trole": "Pronoun",
+   "words": [
+    [
+     "its",
+     "pronoun",
+     "possessive",
+     "singular"
+    ],
+    [
+     "arrangement",
+     "noun",
+     "object",
+     "singular"
+    ]
+   ],
+   "signals": [
+    "its + noun",
+    "it's = it is",
+    "their / theirs",
+    "whose"
+   ],
+   "ws": [
+    [
+     "its own internal arrangement",
+     "possessive before noun → its"
+    ]
+   ]
+  }
+ },
+ {
   "id": "T01-S01",
   "part": "Part A: Structure",
   "topic": "Tenses: Future Perfect (by + future time)",
@@ -552265,6 +575580,236 @@ const testPackages = [
    "P80-W23",
    "P80-W24",
    "P80-W25"
+  ]
+ },
+ {
+  "id": 81,
+  "name": "Test 81 — Kangaroos, Kilns & Kinetic Energy",
+  "questionIds": [
+   "P81-S01",
+   "P81-S02",
+   "P81-S03",
+   "P81-S04",
+   "P81-S05",
+   "P81-S06",
+   "P81-S07",
+   "P81-S08",
+   "P81-S09",
+   "P81-S10",
+   "P81-S11",
+   "P81-S12",
+   "P81-S13",
+   "P81-S14",
+   "P81-S15",
+   "P81-W01",
+   "P81-W02",
+   "P81-W03",
+   "P81-W04",
+   "P81-W05",
+   "P81-W06",
+   "P81-W07",
+   "P81-W08",
+   "P81-W09",
+   "P81-W10",
+   "P81-W11",
+   "P81-W12",
+   "P81-W13",
+   "P81-W14",
+   "P81-W15",
+   "P81-W16",
+   "P81-W17",
+   "P81-W18",
+   "P81-W19",
+   "P81-W20",
+   "P81-W21",
+   "P81-W22",
+   "P81-W23",
+   "P81-W24",
+   "P81-W25"
+  ]
+ },
+ {
+  "id": 82,
+  "name": "Test 82 — Gold Rushes, Geckos & Geysers",
+  "questionIds": [
+   "P82-S01",
+   "P82-S02",
+   "P82-S03",
+   "P82-S04",
+   "P82-S05",
+   "P82-S06",
+   "P82-S07",
+   "P82-S08",
+   "P82-S09",
+   "P82-S10",
+   "P82-S11",
+   "P82-S12",
+   "P82-S13",
+   "P82-S14",
+   "P82-S15",
+   "P82-W01",
+   "P82-W02",
+   "P82-W03",
+   "P82-W04",
+   "P82-W05",
+   "P82-W06",
+   "P82-W07",
+   "P82-W08",
+   "P82-W09",
+   "P82-W10",
+   "P82-W11",
+   "P82-W12",
+   "P82-W13",
+   "P82-W14",
+   "P82-W15",
+   "P82-W16",
+   "P82-W17",
+   "P82-W18",
+   "P82-W19",
+   "P82-W20",
+   "P82-W21",
+   "P82-W22",
+   "P82-W23",
+   "P82-W24",
+   "P82-W25"
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Test 83 — Frogs, Frescoes & Fiber Optics",
+  "questionIds": [
+   "P83-S01",
+   "P83-S02",
+   "P83-S03",
+   "P83-S04",
+   "P83-S05",
+   "P83-S06",
+   "P83-S07",
+   "P83-S08",
+   "P83-S09",
+   "P83-S10",
+   "P83-S11",
+   "P83-S12",
+   "P83-S13",
+   "P83-S14",
+   "P83-S15",
+   "P83-W01",
+   "P83-W02",
+   "P83-W03",
+   "P83-W04",
+   "P83-W05",
+   "P83-W06",
+   "P83-W07",
+   "P83-W08",
+   "P83-W09",
+   "P83-W10",
+   "P83-W11",
+   "P83-W12",
+   "P83-W13",
+   "P83-W14",
+   "P83-W15",
+   "P83-W16",
+   "P83-W17",
+   "P83-W18",
+   "P83-W19",
+   "P83-W20",
+   "P83-W21",
+   "P83-W22",
+   "P83-W23",
+   "P83-W24",
+   "P83-W25"
+  ]
+ },
+ {
+  "id": 84,
+  "name": "Test 84 — Deltas, Denim & Dreams",
+  "questionIds": [
+   "P84-S01",
+   "P84-S02",
+   "P84-S03",
+   "P84-S04",
+   "P84-S05",
+   "P84-S06",
+   "P84-S07",
+   "P84-S08",
+   "P84-S09",
+   "P84-S10",
+   "P84-S11",
+   "P84-S12",
+   "P84-S13",
+   "P84-S14",
+   "P84-S15",
+   "P84-W01",
+   "P84-W02",
+   "P84-W03",
+   "P84-W04",
+   "P84-W05",
+   "P84-W06",
+   "P84-W07",
+   "P84-W08",
+   "P84-W09",
+   "P84-W10",
+   "P84-W11",
+   "P84-W12",
+   "P84-W13",
+   "P84-W14",
+   "P84-W15",
+   "P84-W16",
+   "P84-W17",
+   "P84-W18",
+   "P84-W19",
+   "P84-W20",
+   "P84-W21",
+   "P84-W22",
+   "P84-W23",
+   "P84-W24",
+   "P84-W25"
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Test 85 — Chocolate, Chameleons & Crystals",
+  "questionIds": [
+   "P85-S01",
+   "P85-S02",
+   "P85-S03",
+   "P85-S04",
+   "P85-S05",
+   "P85-S06",
+   "P85-S07",
+   "P85-S08",
+   "P85-S09",
+   "P85-S10",
+   "P85-S11",
+   "P85-S12",
+   "P85-S13",
+   "P85-S14",
+   "P85-S15",
+   "P85-W01",
+   "P85-W02",
+   "P85-W03",
+   "P85-W04",
+   "P85-W05",
+   "P85-W06",
+   "P85-W07",
+   "P85-W08",
+   "P85-W09",
+   "P85-W10",
+   "P85-W11",
+   "P85-W12",
+   "P85-W13",
+   "P85-W14",
+   "P85-W15",
+   "P85-W16",
+   "P85-W17",
+   "P85-W18",
+   "P85-W19",
+   "P85-W20",
+   "P85-W21",
+   "P85-W22",
+   "P85-W23",
+   "P85-W24",
+   "P85-W25"
   ]
  }
 ];
