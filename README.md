@@ -1,7 +1,7 @@
 # TOEFL ITP Practice: Listening, Structure & Reading
 
 A free, static web app for practicing **TOEFL ITP Section 2 (Structure and Written Expression)**.
-It currently has **100 tests x 40 questions = 4000 unique questions**, plus **35 Tenses sets x 40 = 1400 questions** where every question tests a verb tense, and an English explanation for every question.
+It currently has **100 tests x 40 questions = 4000 unique questions**, plus **40 Tenses sets x 40 = 1600 questions** where every question tests a verb tense, and an English explanation for every question.
 
 ## Features
 
@@ -165,6 +165,11 @@ It currently has **100 tests x 40 questions = 4000 unique questions**, plus **35
 | 33 | Mechanics, Meteors & Moving Day |
 | 34 | Tailors, Thunderstorms & Talent Shows |
 | 35 | Rangers, Rice Fields & Radio Hosts |
+| 36 | Bus Drivers, Bookshops & Birdwatching |
+| 37 | Pharmacists, Parades & Power Outages |
+| 38 | Electricians, Escalators & Exam Week |
+| 39 | Firefighters, Flea Markets & Fog |
+| 40 | Carpenters, Car Washes & Cloud Seeding |
 
 ## Run it locally
 
