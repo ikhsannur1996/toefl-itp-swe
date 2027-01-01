@@ -38897,6 +38897,2397 @@ const lrQuestions = [
   },
   "passage": "R15-P5",
   "highlight": null
+ },
+ {
+  "id": "R16-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The way shadow puppets are made from animal hide",
+   "The history of the earliest animated films",
+   "The features, traditions, and influence of shadow puppet theater",
+   "The ancient stories performed in Indonesian wayang kulit"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 explains how shadow theater works, paragraph 2 describes the puppets, paragraph 3 gives a famous tradition, and paragraph 4 shows its influence on film, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "Each paragraph = one part (how it works → puppets → wayang kulit → film) → the whole art form",
+   "evidence": "In shadow puppet theater, flat figures are held between a source of light and a screen of thin white cloth.",
+   "keys": [
+    "shadow puppet theater"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "Paragraph 1 explains how shadow theater works, paragraph 2 describes the puppets, paragraph 3 gives a famous tradition, and paragraph 4 shows its influence on film, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "In shadow puppet theater",
+     "topic named in paragraph 1"
+    ],
+    [
+     "Shadow theater has also influenced film",
+     "last paragraph adds a new part of the same topic"
+    ]
+   ],
+   "others": {
+    "0": "Making the puppets is only the subject of paragraph 2.",
+    "1": "Early film appears only in paragraph 4.",
+    "3": "Wayang kulit is one example in paragraph 3, not the whole topic."
+   },
+   "rule": "A main idea answer must cover every paragraph, not just one example or one detail.",
+   "trap": {
+    "bad": "The ancient stories performed in wayang kulit",
+    "badNote": "Paragraph 3 is long and full of names, so it feels central.",
+    "good": "Features, traditions, and influence of shadow theater",
+    "goodNote": "Only this option also includes the puppets in paragraph 2 and film in paragraph 4."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"gathered\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "paid",
+   "assembled",
+   "waited",
+   "cheered"
+  ],
+  "answer": 1,
+  "explanation": "Audiences came together in one place to watch a show, and \"assembled\" means came together as a group.",
+  "ex": {
+   "hint": "audiences gathered in the dark to watch → came together in one place",
+   "evidence": "audiences in many parts of the world gathered in the dark to watch stories told with shadows",
+   "keys": [
+    "gathered in the dark to watch"
+   ],
+   "check": "Replace the word with each option and see which keeps the sentence's meaning.",
+   "why": "Audiences came together in one place to watch a show, and \"assembled\" means came together as a group.",
+   "ws": [
+    [
+     "audiences",
+     "a group of people → they come together"
+    ],
+    [
+     "to watch",
+     "purpose: they meet to see a show"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about money.",
+    "2": "People may wait at a show, but \"gathered\" is about coming together, not waiting.",
+    "3": "Cheering is a reaction during a show, not the meaning of the word."
+   },
+   "rule": "For vocabulary questions, test each option in the sentence; the right one keeps the meaning and fits the grammar.",
+   "trap": {
+    "bad": "waited",
+    "badNote": "Audiences often wait for a show to start, so it sounds natural.",
+    "good": "assembled",
+    "goodNote": "The sentence says where the people came together, not how long they waited."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": "gathered"
+ },
+ {
+  "id": "R16-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention movies in paragraph 1?",
+  "options": [
+   "To point out that shadow theater is a very old form of storytelling",
+   "To argue that films are less popular than puppet shows",
+   "To explain why the audience sits in the dark",
+   "To suggest that shadow theater was invented for the cinema"
+  ],
+  "answer": 0,
+  "explanation": "By saying audiences watched shadow stories long before movies existed, the author stresses how old this way of telling stories is.",
+  "ex": {
+   "hint": "\"Long before movies appeared\" → shadow theater is much older",
+   "evidence": "Long before movies appeared, audiences in many parts of the world gathered in the dark to watch stories told with shadows.",
+   "keys": [
+    "Long before movies appeared"
+   ],
+   "check": "Look at the words around \"movies\" and ask what point they help the author make.",
+   "why": "By saying audiences watched shadow stories long before movies existed, the author stresses how old this way of telling stories is.",
+   "ws": [
+    [
+     "Long before",
+     "time contrast → something much older"
+    ],
+    [
+     "for centuries",
+     "supports the idea of a long history"
+    ]
+   ],
+   "others": {
+    "1": "The author never compares how popular films and puppet shows are.",
+    "2": "The passage says the audience sat in the dark but does not use movies to explain why.",
+    "3": "Shadow theater came long before movies, so it could not have been invented for them."
+   },
+   "rule": "For purpose questions, ask what job the mentioned detail does in the paragraph, not just what it says.",
+   "trap": {
+    "bad": "To explain why the audience sits in the dark",
+    "badNote": "Movies and the dark appear in the same sentence.",
+    "good": "To show that shadow theater is very old",
+    "goodNote": "\"Long before\" is a time signal, not a reason."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why do artists punch tiny holes in the puppets?",
+  "options": [
+   "To make the leather thinner and lighter",
+   "So that points of light appear inside the shadows",
+   "To attach the rods to the figures",
+   "So that the painted colors show on the screen"
+  ],
+  "answer": 1,
+  "explanation": "The sentence says the holes form patterns so that points of light appear inside each shadow.",
+  "ex": {
+   "hint": "punch tiny holes ... so that points of light appear → purpose stated directly",
+   "evidence": "Artists punch tiny holes in the leather to form patterns, so that points of light appear inside each shadow.",
+   "keys": [
+    "so that points of light appear inside each shadow"
+   ],
+   "check": "Find \"holes\" in paragraph 2 and read the purpose clause after it.",
+   "why": "The sentence says the holes form patterns so that points of light appear inside each shadow.",
+   "ws": [
+    [
+     "so that",
+     "purpose follows"
+    ]
+   ],
+   "others": {
+    "0": "The hide is made thin by scraping, not by punching holes.",
+    "2": "Rods are mentioned, but holes are not said to attach them.",
+    "3": "Colors show because the Chinese hide is very thin, not because of the holes."
+   },
+   "rule": "For stated detail questions, find the key word in the passage and match the option to the words around it.",
+   "trap": {
+    "bad": "So that the painted colors show on the screen",
+    "badNote": "Colors on the screen are mentioned in the very next sentence.",
+    "good": "So that points of light appear in the shadows",
+    "goodNote": "The \"so that\" clause right after \"holes\" gives the reason."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stiff\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "rigid",
+   "soft",
+   "dark",
+   "smooth"
+  ],
+  "answer": 0,
+  "explanation": "A flat puppet must keep its shape on a rod, so the hide is made firm and hard to bend, which is the meaning of \"rigid\".",
+  "ex": {
+   "hint": "hide scraped until thin and stiff → firm, does not bend easily",
+   "evidence": "The puppets are usually cut from animal hide that has been scraped until it is thin and stiff.",
+   "keys": [
+    "thin and stiff"
+   ],
+   "check": "Think about what a flat puppet held on rods must be like, then test each option.",
+   "why": "A flat puppet must keep its shape on a rod, so the hide is made firm and hard to bend, which is the meaning of \"rigid\".",
+   "ws": [
+    [
+     "flat figures",
+     "a flat puppet must hold its shape"
+    ],
+    [
+     "thin and stiff",
+     "two qualities of the prepared hide"
+    ]
+   ],
+   "others": {
+    "1": "\"Soft\" is nearly the opposite of \"stiff\".",
+    "2": "The word describes how firm the hide is, not its color.",
+    "3": "\"Smooth\" describes the surface, not whether it bends."
+   },
+   "rule": "For vocabulary questions, use the context of the sentence to choose the meaning, then check that it fits.",
+   "trap": {
+    "bad": "smooth",
+    "badNote": "Scraped leather might also be smooth, so it sounds possible.",
+    "good": "rigid",
+    "goodNote": "\"Stiff\" is about not bending, which a flat puppet on rods needs."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": "stiff"
+ },
+ {
+  "id": "R16-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something the dalang does?",
+  "options": [
+   "Moves all of the puppets",
+   "Speaks the voice of every character",
+   "Carves the puppets from leather",
+   "Gives signals to the musicians"
+  ],
+  "answer": 2,
+  "explanation": "The sentence lists moving the puppets, speaking every voice and signaling the orchestra, but it never says the dalang makes the puppets.",
+  "ex": {
+   "hint": "List in paragraph 3: moves + speaks + signals → carving is not there",
+   "evidence": "A single performer, called the dalang, moves all of the puppets, speaks the voice of every character, and gives signals to a gamelan orchestra seated nearby.",
+   "keys": [
+    "moves all of the puppets",
+    "speaks the voice of every character",
+    "gives signals to a gamelan orchestra"
+   ],
+   "check": "Find the sentence about the dalang and tick off each option that it lists.",
+   "why": "The sentence lists moving the puppets, speaking every voice and signaling the orchestra, but it never says the dalang makes the puppets.",
+   "ws": [
+    [
+     "called the dalang",
+     "start of the list of the dalang's jobs"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the dalang \"moves all of the puppets\".",
+    "1": "Stated: the dalang \"speaks the voice of every character\".",
+    "3": "Stated: the dalang \"gives signals to a gamelan orchestra\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options the passage states; the one left over is the answer.",
+   "trap": {
+    "bad": "Moves all of the puppets",
+    "badNote": "It seems too much for one person, so readers doubt it.",
+    "good": "Carves the puppets from leather",
+    "goodNote": "Artists make the puppets in paragraph 2; the dalang is never said to do it."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a wayang kulit performance of the same story",
+  "options": [
+   "may be somewhat different each time it is performed",
+   "is always performed exactly as written in the epic",
+   "usually ends before midnight",
+   "is performed without any music"
+  ],
+  "answer": 0,
+  "explanation": "Since the dalang adds jokes and comments on current local events for each audience, the same story will not be told in exactly the same way every time.",
+  "ex": {
+   "hint": "dalang adds jokes + local events → each show changes a little",
+   "evidence": "but the dalang adds jokes and comments on local events, keeping old tales fresh for each new audience",
+   "keys": [
+    "adds jokes and comments on local events",
+    "fresh for each new audience"
+   ],
+   "check": "Look for what the dalang adds to the old stories.",
+   "why": "Since the dalang adds jokes and comments on current local events for each audience, the same story will not be told in exactly the same way every time.",
+   "ws": [
+    [
+     "but",
+     "contrast: old stories, yet something new is added"
+    ],
+    [
+     "each new audience",
+     "the show is adjusted for every audience"
+    ]
+   ],
+   "others": {
+    "1": "The dalang adds new material, so it is not told exactly as in the epic.",
+    "2": "Performances often continue until dawn.",
+    "3": "A gamelan orchestra plays with the performance."
+   },
+   "rule": "An inference must follow from what the passage states; it is not stated word for word, but the passage makes it very likely.",
+   "trap": {
+    "bad": "is always performed exactly as written in the epic",
+    "badNote": "The stories do come from ancient epics.",
+    "good": "may be somewhat different each time",
+    "goodNote": "The word \"but\" shows the dalang changes the old tales."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 4 refers to",
+  "options": [
+   "puppeteers",
+   "figures",
+   "frames",
+   "films"
+  ],
+  "answer": 1,
+  "explanation": "Reiniger cut figures out of paper and then photographed those same figures, so \"them\" means the figures.",
+  "ex": {
+   "hint": "cut figures ... and photographed them → them = figures",
+   "evidence": "Lotte Reiniger cut figures out of black paper and photographed them one frame at a time",
+   "keys": [
+    "cut figures",
+    "photographed them"
+   ],
+   "check": "Find the plural noun before \"them\" that Reiniger could photograph.",
+   "why": "Reiniger cut figures out of paper and then photographed those same figures, so \"them\" means the figures.",
+   "ws": [
+    [
+     "and photographed them",
+     "same subject, second action on the same object"
+    ]
+   ],
+   "others": {
+    "0": "Puppeteers come later in the sentence and are only used for comparison.",
+    "2": "She took the pictures one frame at a time; frames are not what she photographed.",
+    "3": "The film is the result of the photographs, not the thing photographed."
+   },
+   "rule": "For reference questions, look back for the nearest noun that agrees in number and makes sense in place of the pronoun.",
+   "trap": {
+    "bad": "frames",
+    "badNote": "\"frame\" appears right after \"them\".",
+    "good": "figures",
+    "goodNote": "Put \"the figures\" in place of \"them\": she photographed the figures."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": "them"
+ },
+ {
+  "id": "R16-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention that an international organization values a shadow puppet tradition?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "UNESCO, which recognizes wayang as part of the world's cultural heritage, is mentioned only in paragraph 4.",
+  "ex": {
+   "hint": "international organization = UNESCO → last paragraph",
+   "evidence": "Today, UNESCO recognizes wayang as an important part of the world's cultural heritage",
+   "keys": [
+    "UNESCO recognizes wayang"
+   ],
+   "check": "Scan for the name of an organization, not just the word \"wayang\".",
+   "why": "UNESCO, which recognizes wayang as part of the world's cultural heritage, is mentioned only in paragraph 4.",
+   "ws": [
+    [
+     "UNESCO",
+     "name of an international organization"
+    ],
+    [
+     "world's cultural heritage",
+     "value given by that organization"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 names countries where the art is popular, but no organization.",
+    "1": "Paragraph 2 is about how the puppets are made.",
+    "2": "Paragraph 3 describes wayang kulit but says nothing about UNESCO."
+   },
+   "rule": "For location questions, turn the question's idea into a key word and scan each paragraph for it.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Wayang kulit is described in detail there.",
+    "good": "Paragraph 4",
+    "goodNote": "The organization, UNESCO, appears only in the last paragraph."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Lotte Reiniger in paragraph 4?",
+  "options": [
+   "To describe the life of a famous German puppeteer",
+   "To explain how black paper was produced in the 1920s",
+   "To show that films completely replaced shadow theater",
+   "To give an example of how shadow theater influenced film"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph opens by saying shadow theater influenced film, and Reiniger's silhouette film made like a puppet show is the example that supports this claim.",
+  "ex": {
+   "hint": "topic sentence \"has also influenced film\" → Reiniger = example",
+   "evidence": "Shadow theater has also influenced film. In the 1920s the German artist Lotte Reiniger cut figures out of black paper",
+   "keys": [
+    "has also influenced film",
+    "Lotte Reiniger"
+   ],
+   "check": "Read the topic sentence of paragraph 4, then see how the Reiniger sentence supports it.",
+   "why": "The paragraph opens by saying shadow theater influenced film, and Reiniger's silhouette film made like a puppet show is the example that supports this claim.",
+   "ws": [
+    [
+     "has also influenced film",
+     "topic sentence: the claim"
+    ],
+    [
+     "much as a puppeteer",
+     "link between her method and shadow theater"
+    ]
+   ],
+   "others": {
+    "0": "Reiniger was a film artist, and the passage gives no details of her life.",
+    "1": "Black paper is her material; how it was made is not discussed.",
+    "2": "The paragraph ends by saying puppeteers still continue the art, so it was not replaced."
+   },
+   "rule": "When a person or example follows a general claim, the author usually mentions it to support that claim.",
+   "trap": {
+    "bad": "To describe the life of a famous German puppeteer",
+    "badNote": "Her name, nationality and a date are given, which looks biographical.",
+    "good": "An example of shadow theater's influence on film",
+    "goodNote": "The first sentence of the paragraph states the claim that she illustrates."
+   }
+  },
+  "passage": "R16-P1",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the earliest motion pictures were developed and first shown",
+   "Why Thomas Edison's Kinetoscope failed to attract customers",
+   "How Eadweard Muybridge photographed a galloping horse",
+   "The stage tricks that magicians performed in the 1800s"
+  ],
+  "answer": 0,
+  "explanation": "Each paragraph takes one step in the story of early film: recording motion, viewing it in a cabinet, projecting it for an audience, and using the camera creatively.",
+  "ex": {
+   "hint": "P1 photos of motion → P2 Kinetoscope → P3 Lumieres' public show → P4 tricks and editing → the birth of motion pictures",
+   "evidence": "Motion pictures depend on a simple fact about human vision.",
+   "keys": [
+    "Motion pictures"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one idea that links all four.",
+   "why": "Each paragraph takes one step in the story of early film: recording motion, viewing it in a cabinet, projecting it for an audience, and using the camera creatively.",
+   "ws": [
+    [
+     "The next step",
+     "the passage moves through stages of one development"
+    ],
+    [
+     "Early filmmakers",
+     "the last paragraph is still about the first films"
+    ]
+   ],
+   "others": {
+    "1": "Contradicted: the Kinetoscope \"was popular in arcades\"; its problem was that only one person could watch.",
+    "2": "Too narrow: Muybridge is one example in paragraph 1.",
+    "3": "Wrong focus: Melies was a magician, but the passage describes his film tricks, not stage tricks."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one example.",
+   "trap": {
+    "bad": "How Muybridge photographed a horse",
+    "badNote": "It is the first concrete example, so it looks like the topic.",
+    "good": "How the first motion pictures developed",
+    "goodNote": "Paragraphs 2-4 go far beyond Muybridge's horse."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"blend\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "combine",
+   "separate",
+   "brighten",
+   "repeat"
+  ],
+  "answer": 0,
+  "explanation": "Many still pictures are joined into one moving image, so blend means combine.",
+  "ex": {
+   "hint": "blend many still photographs \"into a single moving image\" → combine",
+   "evidence": "the eye and brain blend them into a single moving image",
+   "keys": [
+    "blend them into a single"
+   ],
+   "check": "Ask what happens to many separate pictures when they become \"a single\" image.",
+   "why": "Many still pictures are joined into one moving image, so blend means combine.",
+   "ws": [
+    [
+     "into a single moving image",
+     "many things become one"
+    ]
+   ],
+   "others": {
+    "1": "Separate is the opposite: the pictures become one image, not apart.",
+    "2": "Brighten is about light; the sentence is about many images becoming one.",
+    "3": "Repeat does not fit: the pictures are each different, and they merge rather than appear again."
+   },
+   "rule": "Replace the word with each option; the right one keeps the meaning of the whole sentence.",
+   "trap": {
+    "bad": "repeat",
+    "badNote": "The photos are shown \"in rapid succession\", which sounds like repetition.",
+    "good": "combine",
+    "goodNote": "\"Into a single\" image shows joining, not repeating."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": "blend"
+ },
+ {
+  "id": "R16-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"demonstrated\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "doubted",
+   "proved",
+   "requested",
+   "ignored"
+  ],
+  "answer": 1,
+  "explanation": "Muybridge's pictures were evidence that a camera could capture movement, so demonstrated means proved.",
+  "ex": {
+   "hint": "the pictures \"showed exactly\" how legs move and demonstrated that a camera could record motion → proved",
+   "evidence": "His sequence of pictures showed exactly how a horse's legs move, and it demonstrated that a camera could record motion in separate stages.",
+   "keys": [
+    "showed exactly",
+    "demonstrated that a camera could record motion"
+   ],
+   "check": "Notice that the pictures are evidence: what does evidence do to an idea?",
+   "why": "Muybridge's pictures were evidence that a camera could capture movement, so demonstrated means proved.",
+   "ws": [
+    [
+     "showed exactly",
+     "the pictures give clear evidence"
+    ]
+   ],
+   "others": {
+    "0": "Doubted is the opposite; the pictures supported the idea.",
+    "2": "Requested means asked for; pictures cannot ask for anything.",
+    "3": "Ignored means paid no attention to; the pictures made the point clear."
+   },
+   "rule": "Use the words around the target word; here \"showed exactly\" signals clear evidence.",
+   "trap": {
+    "bad": "requested",
+    "badNote": "It sounds formal like demonstrated, so it feels right.",
+    "good": "proved",
+    "goodNote": "The sentence gives the result of evidence, not a request."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": "demonstrated"
+ },
+ {
+  "id": "R16-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 2 refers to",
+  "options": [
+   "the peephole",
+   "the film",
+   "an arcade",
+   "the Kinetoscope"
+  ],
+  "answer": 3,
+  "explanation": "\"It\" repeats \"the machine\", which is the Kinetoscope described earlier in the paragraph; its limitation was that only one person could watch.",
+  "ex": {
+   "hint": "\"The machine was popular ..., but it had a serious limitation\" → it = the machine = the Kinetoscope",
+   "evidence": "The machine was popular in arcades, but it had a serious limitation: only one person at a time could watch.",
+   "keys": [
+    "The machine",
+    "it had a serious limitation"
+   ],
+   "check": "Find the subject of the first half of the sentence; \"it\" usually points back to it.",
+   "why": "\"It\" repeats \"the machine\", which is the Kinetoscope described earlier in the paragraph; its limitation was that only one person could watch.",
+   "ws": [
+    [
+     "The machine",
+     "names the thing that \"it\" replaces"
+    ],
+    [
+     "but",
+     "adds a problem about the same machine"
+    ]
+   ],
+   "others": {
+    "0": "The peephole is only part of the cabinet; the whole machine is what was popular and limited.",
+    "1": "The film ran inside the machine; the limitation is about who could watch the machine.",
+    "2": "\"Arcades\" is plural, and the arcades were not limited to one viewer."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check that it agrees in number and meaning.",
+   "trap": {
+    "bad": "the peephole",
+    "badNote": "Only one person could look through a peephole, so it seems to fit.",
+    "good": "the Kinetoscope",
+    "goodNote": "The sentence's subject is \"the machine\", and \"it\" continues that subject."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": "it had"
+ },
+ {
+  "id": "R16-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something the Cinematographe could do?",
+  "options": [
+   "Film scenes",
+   "Develop images",
+   "Record sound",
+   "Project pictures"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists filming, developing and projecting; it says nothing about sound.",
+  "ex": {
+   "hint": "\"film, develop, and project\" → three tasks; sound is never mentioned",
+   "evidence": "It could film, develop, and project images, so a single device served as both camera and projector.",
+   "keys": [
+    "film, develop, and project images"
+   ],
+   "check": "Find the list of what the machine could do and tick off each option.",
+   "why": "The passage lists filming, developing and projecting; it says nothing about sound.",
+   "ws": [
+    [
+     "It could film, develop, and project",
+     "the full list of abilities"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"It could film\".",
+    "1": "Stated: it could \"develop\" images.",
+    "3": "Stated: it could \"project images\" and served as a projector."
+   },
+   "rule": "For NOT/EXCEPT questions, find the option that is missing from the list in the passage; the other three are all stated.",
+   "trap": {
+    "bad": "Develop images",
+    "badNote": "Developing film sounds like a separate lab job, not a machine's task.",
+    "good": "Record sound",
+    "goodNote": "The list names film, develop and project, nothing about sound."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the Lumieres' Cinematographe was an improvement over the Kinetoscope because it",
+  "options": [
+   "made films that lasted much longer",
+   "allowed many people to watch a film together",
+   "was built inside Edison's laboratory",
+   "showed films with invented stories"
+  ],
+  "answer": 1,
+  "explanation": "The problem was that only one person could watch; since the Cinematographe projected films for an audience, many people could watch together.",
+  "ex": {
+   "hint": "Kinetoscope: \"only one person at a time\" → Lumieres \"solved this problem\" + \"a paying audience\" → many viewers at once",
+   "evidence": "In France, the brothers Auguste and Louis Lumiere solved this problem with a lighter machine called the Cinematographe.",
+   "keys": [
+    "solved this problem"
+   ],
+   "check": "Ask what \"this problem\" refers to at the end of paragraph 2.",
+   "why": "The problem was that only one person could watch; since the Cinematographe projected films for an audience, many people could watch together.",
+   "ws": [
+    [
+     "this problem",
+     "points back to the one-viewer limitation"
+    ],
+    [
+     "a paying audience",
+     "many viewers at the same time"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: \"Each film lasted less than a minute.\"",
+    "2": "The Cinematographe was made by the Lumieres in France, not in Edison's laboratory.",
+    "3": "The Lumieres' films \"showed ordinary scenes\"; invented adventures came later with Melies."
+   },
+   "rule": "An inference must follow from what the passage says; link a problem in one paragraph to its solution in the next.",
+   "trap": {
+    "bad": "showed films with invented stories",
+    "badNote": "Fanciful stories appear later in the passage, so readers mix up the filmmakers.",
+    "good": "many people could watch together",
+    "goodNote": "\"This problem\" is the one-viewer limitation of the Kinetoscope."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Lumieres' first films showed",
+  "options": [
+   "magic tricks in which people vanished",
+   "imaginary journeys to the moon",
+   "scenes from everyday life",
+   "horses racing around a track"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the films showed ordinary scenes like workers leaving a factory, that is, everyday life.",
+  "ex": {
+   "hint": "\"showed ordinary scenes, such as workers leaving a factory\" → everyday life",
+   "evidence": "Each film lasted less than a minute and showed ordinary scenes, such as workers leaving a factory or blacksmiths at work.",
+   "keys": [
+    "showed ordinary scenes",
+    "workers leaving a factory"
+   ],
+   "check": "Scan paragraph 3 for what the films showed.",
+   "why": "The passage says the films showed ordinary scenes like workers leaving a factory, that is, everyday life.",
+   "ws": [
+    [
+     "such as",
+     "gives examples of the ordinary scenes"
+    ],
+    [
+     "familiar life",
+     "repeats the idea of everyday scenes"
+    ]
+   ],
+   "others": {
+    "0": "Vanishing tricks belong to Melies in paragraph 4.",
+    "1": "Journeys to the moon are Melies' fanciful films, not the Lumieres'.",
+    "3": "The galloping horse was photographed by Muybridge in paragraph 1."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning; reject details taken from other parts of the passage.",
+   "trap": {
+    "bad": "imaginary journeys to the moon",
+    "badNote": "It is a famous early film, and it appears in the passage.",
+    "good": "scenes from everyday life",
+    "goodNote": "Moon journeys are Melies' work in paragraph 4."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how a filmmaker made people seem to disappear?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 describes Melies' trick of stopping the camera and changing the scene, which made people appear or vanish.",
+  "ex": {
+   "hint": "\"stopping the camera, changing the scene ... appear or vanish\" → paragraph 4",
+   "evidence": "The French magician Georges Melies discovered that stopping the camera, changing the scene, and then starting again could make people appear or vanish.",
+   "keys": [
+    "stopping the camera",
+    "appear or vanish"
+   ],
+   "check": "Look for a word that means disappear (vanish) and a description of how it was done.",
+   "why": "Paragraph 4 describes Melies' trick of stopping the camera and changing the scene, which made people appear or vanish.",
+   "ws": [
+    [
+     "vanish",
+     "means disappear"
+    ],
+    [
+     "stopping the camera",
+     "explains the method"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 is about how the eye sees motion and Muybridge's photographs.",
+    "1": "Paragraph 2 describes Edison's camera and the Kinetoscope.",
+    "2": "Paragraph 3 describes the Lumieres' machine and their ordinary scenes."
+   },
+   "rule": "For location questions, look for a synonym of the question's key word and check that the sentence really explains it.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Audiences being \"thrilled\" suggests tricks, so readers stop there.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 says people could \"appear or vanish\"."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fanciful\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "accurate",
+   "expensive",
+   "brief",
+   "imaginative"
+  ],
+  "answer": 3,
+  "explanation": "Films about trips to the moon and other impossible adventures come from the imagination, so fanciful means imaginative.",
+  "ex": {
+   "hint": "fanciful films about \"impossible adventures\" → imaginative",
+   "evidence": "He used such tricks in fanciful films about journeys to the moon and other impossible adventures.",
+   "keys": [
+    "fanciful films",
+    "impossible adventures"
+   ],
+   "check": "Look at what the films were about: real events or impossible ones?",
+   "why": "Films about trips to the moon and other impossible adventures come from the imagination, so fanciful means imaginative.",
+   "ws": [
+    [
+     "impossible adventures",
+     "shows the films were not realistic"
+    ],
+    [
+     "more than record reality",
+     "the films went beyond real life"
+    ]
+   ],
+   "others": {
+    "0": "Accurate means true to fact, the opposite of impossible adventures.",
+    "1": "Expensive is about cost; the passage says nothing about money for these films.",
+    "2": "Brief means short; the sentence describes the content of the films, not their length."
+   },
+   "rule": "Use the words around the target word; here \"impossible adventures\" explains what kind of films they were.",
+   "trap": {
+    "bad": "brief",
+    "badNote": "Early films were short (paragraph 3), so readers bring in that detail.",
+    "good": "imaginative",
+    "goodNote": "\"Impossible adventures\" describes content that is not real."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": "fanciful"
+ },
+ {
+  "id": "R16-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how editing changed the way films told stories",
+   "how the Kinetoscope was sold to arcades",
+   "why Muybridge used many cameras at once",
+   "how the eye turns still pictures into motion"
+  ],
+  "answer": 0,
+  "explanation": "The final sentence introduces editing and says it would transform film, but it does not explain how, so the next paragraph would most likely do that.",
+  "ex": {
+   "hint": "Last sentence: \"this practice, known as editing, would soon transform the new medium\" → next = editing",
+   "evidence": "By the early 1900s, filmmakers were also beginning to join several shots together to tell longer stories, and this practice, known as editing, would soon transform the new medium.",
+   "keys": [
+    "known as editing",
+    "would soon transform the new medium"
+   ],
+   "check": "Read the last sentence of the passage and see what new idea it introduces but does not explain.",
+   "why": "The final sentence introduces editing and says it would transform film, but it does not explain how, so the next paragraph would most likely do that.",
+   "ws": [
+    [
+     "would soon transform",
+     "points forward to more explanation"
+    ]
+   ],
+   "others": {
+    "1": "The Kinetoscope was covered in paragraph 2; the passage has moved past it.",
+    "2": "Muybridge's cameras belong to paragraph 1, the start of the story.",
+    "3": "How the eye sees motion was explained in paragraph 1; the passage does not return to it."
+   },
+   "rule": "The following paragraph usually develops the new idea introduced in the passage's last sentence.",
+   "trap": {
+    "bad": "how the eye turns still pictures into motion",
+    "badNote": "It is the basic idea of the passage, so it seems worth returning to.",
+    "good": "how editing changed storytelling",
+    "goodNote": "The last sentence opens editing as a new topic."
+   }
+  },
+  "passage": "R16-P2",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Martha Graham's central role in shaping modern dance",
+   "The training methods taught at the Denishawn school",
+   "The differences between Isadora Duncan and Ruth St. Denis",
+   "How classical ballet changed during the twentieth century"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 sets up modern dance and names Graham as its key figure, and paragraphs 2-4 follow her training, technique, works and influence.",
+  "ex": {
+   "hint": "Ballet rules questioned (P1) → Graham's training and technique (P2) → her works (P3) → her legacy (P4)",
+   "evidence": "Yet the figure who did the most to turn these isolated experiments into a lasting art form was Martha Graham.",
+   "keys": [
+    "the figure who did the most",
+    "Martha Graham"
+   ],
+   "check": "Read the last sentence of paragraph 1 and the first sentence of each later paragraph: whose name keeps coming back?",
+   "why": "Paragraph 1 sets up modern dance and names Graham as its key figure, and paragraphs 2-4 follow her training, technique, works and influence.",
+   "ws": [
+    [
+     "Yet the figure who did the most",
+     "the real subject of the passage is introduced"
+    ],
+    [
+     "Graham's achievement",
+     "the last paragraph still centers on her"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: Denishawn is mentioned in only one sentence of paragraph 2.",
+    "2": "Duncan and St. Denis appear only as background in paragraph 1; they are not compared.",
+    "3": "Ballet is only the starting point; the passage is about the dancers who rejected it, mainly Graham."
+   },
+   "rule": "The main idea covers the whole passage. After an opening on a general topic, look for the sentence that narrows it to the real subject.",
+   "trap": {
+    "bad": "How classical ballet changed",
+    "badNote": "Ballet is the first topic in paragraph 1, so it looks like the subject.",
+    "good": "Graham's role in modern dance",
+    "goodNote": "Three of the four paragraphs are about Graham herself."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prized\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "ignored",
+   "questioned",
+   "valued",
+   "invented"
+  ],
+  "answer": 2,
+  "explanation": "The sentence lists the qualities ballet worked for over a long time (lightness, elegance, the illusion of escaping gravity), so ballet valued them.",
+  "ex": {
+   "hint": "Ballet \"prized lightness, elegance\" → the qualities it cared about most → valued",
+   "evidence": "Ballet had long prized lightness, elegance, and the illusion that the dancer could escape gravity.",
+   "keys": [
+    "prized lightness, elegance",
+    "escape gravity"
+   ],
+   "check": "Ask what ballet did with lightness and elegance: did it want them or reject them?",
+   "why": "The sentence lists the qualities ballet worked for over a long time (lightness, elegance, the illusion of escaping gravity), so ballet valued them.",
+   "ws": [
+    [
+     "had long",
+     "a long tradition of caring about something"
+    ],
+    [
+     "illusion",
+     "ballet worked to create this effect"
+    ]
+   ],
+   "others": {
+    "0": "Ballet did the opposite: it worked to create an illusion of lightness, so lightness was not ignored.",
+    "1": "The modern dancers questioned ballet (first sentence); ballet itself did not question lightness.",
+    "3": "Ballet did not invent lightness or elegance; it treasured them."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the rest of the sentence.",
+   "trap": {
+    "bad": "questioned",
+    "badNote": "\"question\" appears in the sentence just before, about the new dancers.",
+    "good": "valued",
+    "goodNote": "Ballet built a whole illusion around the lightness it prized."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": "prized"
+ },
+ {
+  "id": "R16-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"spectacles\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "eyeglasses",
+   "lessons",
+   "performances",
+   "rules"
+  ],
+  "answer": 2,
+  "explanation": "Something colorful that happens on a stage is a show, so spectacles here means performances.",
+  "ex": {
+   "hint": "\"colorful stage spectacles\" → things seen on a stage → performances",
+   "evidence": "She trained at Denishawn, the school that St. Denis had founded with Ted Shawn, but gradually grew dissatisfied with its colorful stage spectacles.",
+   "keys": [
+    "colorful stage spectacles"
+   ],
+   "check": "Look at the words right before it: \"colorful stage\".",
+   "why": "Something colorful that happens on a stage is a show, so spectacles here means performances.",
+   "ws": [
+    [
+     "stage",
+     "the word is about a show in a theater"
+    ],
+    [
+     "colorful",
+     "something visual and showy"
+    ]
+   ],
+   "others": {
+    "0": "\"Spectacles\" can mean eyeglasses, but glasses are not on a stage at a dance school; this meaning does not fit.",
+    "1": "The school gave lessons, but \"stage\" shows the word is about shows for audiences, not classes.",
+    "3": "Nothing in the sentence is about rules; she disliked the look of the shows."
+   },
+   "rule": "A word with a common everyday meaning often has a different meaning in context; let the nearby words decide.",
+   "trap": {
+    "bad": "eyeglasses",
+    "badNote": "It is the most familiar meaning of \"spectacles\".",
+    "good": "performances",
+    "goodNote": "\"Stage\" tells you the word means shows."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": "spectacles"
+ },
+ {
+  "id": "R16-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"displayed it\" in paragraph 2 refers to",
+  "options": [
+   "effort",
+   "the floor",
+   "the body",
+   "a sob"
+  ],
+  "answer": 0,
+  "explanation": "The sentence contrasts hiding effort with showing it, so \"it\" is effort.",
+  "ex": {
+   "hint": "\"Rather than hiding effort ... displayed it\" → hide effort vs. show effort",
+   "evidence": "Rather than hiding effort, Graham's dancers displayed it",
+   "keys": [
+    "hiding effort",
+    "displayed it"
+   ],
+   "check": "Find the noun in the same sentence that can be both hidden and displayed.",
+   "why": "The sentence contrasts hiding effort with showing it, so \"it\" is effort.",
+   "ws": [
+    [
+     "Rather than",
+     "two opposite actions on the same thing"
+    ]
+   ],
+   "others": {
+    "1": "The floor comes after the pronoun, as the thing the dancers struck, not the thing displayed.",
+    "2": "\"The body\" is in the sentence before; dancers did not hide or show the body.",
+    "3": "A sob is in the sentence before, only as an example of a contraction."
+   },
+   "rule": "A pronoun usually refers to a noun just before it; test each option by putting it in place of the pronoun.",
+   "trap": {
+    "bad": "the body",
+    "badNote": "\"The body\" is the nearest noun before the pronoun.",
+    "good": "effort",
+    "goodNote": "\"Hiding effort\" and \"displayed it\" are opposites about the same thing."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": "displayed it"
+ },
+ {
+  "id": "R16-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as part of the solo Lamentation?",
+  "options": [
+   "A bench on which the dancer sat",
+   "Music written by Aaron Copland",
+   "A tube of stretchy fabric",
+   "Straining movements by the dancer"
+  ],
+  "answer": 1,
+  "explanation": "The Lamentation sentence mentions the bench, the fabric tube and the straining movements; Copland's music is linked to Appalachian Spring, a different work.",
+  "ex": {
+   "hint": "Lamentation: bench, tube of fabric, straining movements → Copland belongs to Appalachian Spring",
+   "evidence": "In her solo Lamentation, she sat on a bench wrapped in a tube of stretchy fabric, and her straining movements inside it made grief itself seem visible.",
+   "keys": [
+    "sat on a bench",
+    "a tube of stretchy fabric",
+    "straining movements"
+   ],
+   "check": "Find the sentence about Lamentation and tick off each option; check which work each detail belongs to.",
+   "why": "The Lamentation sentence mentions the bench, the fabric tube and the straining movements; Copland's music is linked to Appalachian Spring, a different work.",
+   "ws": [
+    [
+     "Later",
+     "what follows is about another work, not Lamentation"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"she sat on a bench\".",
+    "2": "Stated: \"wrapped in a tube of stretchy fabric\".",
+    "3": "Stated: \"her straining movements inside it\"."
+   },
+   "rule": "In NOT/EXCEPT questions, find three options in the passage; the answer is the one that is missing or belongs to something else.",
+   "trap": {
+    "bad": "A tube of stretchy fabric",
+    "badNote": "It sounds strange for a dance, so it seems invented.",
+    "good": "Copland's music",
+    "goodNote": "Copland is in the passage, but only for Appalachian Spring."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that Merce Cunningham and Paul Taylor",
+  "options": [
+   "were trained at Denishawn by Ruth St. Denis",
+   "at one time danced in Graham's company",
+   "kept Graham's style exactly as she taught it",
+   "designed the set for Appalachian Spring"
+  ],
+  "answer": 1,
+  "explanation": "If Graham's company was a training ground for them and they later went on to found their own companies, they must have first been part of her company.",
+  "ex": {
+   "hint": "Her company was \"a training ground\" for them → they once worked in it",
+   "evidence": "Her company also became a training ground for later innovators such as Merce Cunningham and Paul Taylor, who went on to found companies of their own and to develop styles quite different from hers.",
+   "keys": [
+    "became a training ground",
+    "went on to found companies of their own"
+   ],
+   "check": "Ask what \"training ground\" and \"went on to\" tell you about where they were before.",
+   "why": "If Graham's company was a training ground for them and they later went on to found their own companies, they must have first been part of her company.",
+   "ws": [
+    [
+     "training ground",
+     "a place where people learn before moving on"
+    ],
+    [
+     "went on to",
+     "a later step after time with Graham"
+    ]
+   ],
+   "others": {
+    "0": "Denishawn is linked only to Graham's own training in paragraph 2, not to Cunningham or Taylor.",
+    "2": "The passage says the opposite: they developed styles quite different from hers.",
+    "3": "The set was designed by Isamu Noguchi (paragraph 3)."
+   },
+   "rule": "An inference is not stated in words, but it must follow directly from what is stated; reject options that the passage contradicts.",
+   "trap": {
+    "bad": "kept Graham's style exactly",
+    "badNote": "Students of a great teacher often copy the teacher.",
+    "good": "once danced in her company",
+    "goodNote": "\"Styles quite different from hers\" rules out copying."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Graham technique today",
+  "options": [
+   "is used only by Graham's own company",
+   "has been replaced by newer styles",
+   "is performed mainly in New York",
+   "is taught in many countries"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the technique is taught in dance schools around the world, which means it is taught in many countries.",
+  "ex": {
+   "hint": "\"taught in dance schools around the world\" → many countries",
+   "evidence": "Today the Graham technique is taught in dance schools around the world",
+   "keys": [
+    "Today the Graham technique",
+    "around the world"
+   ],
+   "check": "Scan for the time word \"Today\" and read that sentence.",
+   "why": "The passage says the technique is taught in dance schools around the world, which means it is taught in many countries.",
+   "ws": [
+    [
+     "Today",
+     "the present-day situation is described"
+    ]
+   ],
+   "others": {
+    "0": "It is taught in schools around the world, not only in one company.",
+    "1": "It is still taught around the world today, so it has not been replaced.",
+    "2": "New York is where she formed her company in 1926 (paragraph 2), not where the technique is limited today."
+   },
+   "rule": "For stated detail questions, find the exact sentence and choose the option that restates it in other words.",
+   "trap": {
+    "bad": "performed mainly in New York",
+    "badNote": "New York is mentioned as the home of her company.",
+    "good": "taught in many countries",
+    "goodNote": "\"Around the world\" = many countries."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in the passage mainly organized?",
+  "options": [
+   "A new art form is introduced, and then the career and influence of its leading figure are described.",
+   "The careers of two rival choreographers are compared point by point.",
+   "A problem in dance training is described, and several solutions are evaluated.",
+   "Graham's works are listed in order of their popularity with audiences."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces modern dance and names Graham, paragraphs 2 and 3 describe her training, technique and works, and paragraph 4 explains her legacy.",
+  "ex": {
+   "hint": "P1: modern dance + \"the figure who did the most\" → P2-P3: her career → P4: her influence",
+   "evidence": "Yet the figure who did the most to turn these isolated experiments into a lasting art form was Martha Graham.",
+   "keys": [
+    "these isolated experiments",
+    "the figure who did the most"
+   ],
+   "check": "Say in a few words what each paragraph does, then match the pattern.",
+   "why": "Paragraph 1 introduces modern dance and names Graham, paragraphs 2 and 3 describe her training, technique and works, and paragraph 4 explains her legacy.",
+   "ws": [
+    [
+     "Yet",
+     "a turn from the general movement to one person"
+    ],
+    [
+     "Today",
+     "the end of the passage looks at her influence now"
+    ]
+   ],
+   "others": {
+    "1": "Other dancers are mentioned, but no two rivals are compared point by point.",
+    "2": "The passage describes no training problem and evaluates no solutions.",
+    "3": "Only two works are named, and the passage says nothing about ranking them by popularity."
+   },
+   "rule": "For organization questions, note the job of each paragraph (introduce, describe, give examples, evaluate) and find the option that matches the whole sequence.",
+   "trap": {
+    "bad": "two rival choreographers compared",
+    "badNote": "Several dancers are named, so it may look like a comparison.",
+    "good": "movement introduced, then its leading figure",
+    "goodNote": "Only Graham is followed from paragraph 2 to the end."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Picasso and Stravinsky in paragraph 4?",
+  "options": [
+   "To show that Graham often worked with painters and composers",
+   "To suggest that Graham was better known in Europe than in America",
+   "To emphasize how greatly Graham transformed her art",
+   "To name artists who attended Graham's early performances"
+  ],
+  "answer": 2,
+  "explanation": "Picasso and Stravinsky are named as great innovators, and Graham is ranked with them, which stresses how much she transformed dance.",
+  "ex": {
+   "hint": "\"ranked alongside ... among the great innovators\" → she changed her art as much as they changed theirs",
+   "evidence": "For this reason, she is often ranked alongside Picasso and Stravinsky among the great innovators of twentieth-century art.",
+   "keys": [
+    "ranked alongside",
+    "the great innovators"
+   ],
+   "check": "Read the words around the names: what are the three people said to have in common?",
+   "why": "Picasso and Stravinsky are named as great innovators, and Graham is ranked with them, which stresses how much she transformed dance.",
+   "ws": [
+    [
+     "For this reason",
+     "this sentence draws a conclusion about her importance"
+    ],
+    [
+     "ranked alongside",
+     "a comparison of importance"
+    ]
+   ],
+   "others": {
+    "0": "Her collaborators named in the passage are Copland and Noguchi; nothing says she worked with Picasso or Stravinsky.",
+    "1": "The passage says nothing about where she was better known.",
+    "3": "The passage never says who attended her performances."
+   },
+   "rule": "When asked why the author mentions something, look at the sentence around it and ask what point the example supports.",
+   "trap": {
+    "bad": "worked with painters and composers",
+    "badNote": "She did work with a composer and a sculptor in paragraph 3.",
+    "good": "stress how much she changed dance",
+    "goodNote": "The names are a comparison, not a list of partners."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": "Picasso and Stravinsky"
+ },
+ {
+  "id": "R16-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Martha Graham's achievement can best be described as",
+  "options": [
+   "dismissive",
+   "uncertain",
+   "disapproving",
+   "admiring"
+  ],
+  "answer": 3,
+  "explanation": "The author calls her achievement remarkable and ranks her among the great innovators, which shows admiration.",
+  "ex": {
+   "hint": "\"remarkable\" + \"the great innovators\" → positive",
+   "evidence": "Graham's achievement was remarkable in both its length and its reach.",
+   "keys": [
+    "remarkable",
+    "length and its reach"
+   ],
+   "check": "Look for the author's own judgment words about Graham, not the critics' words.",
+   "why": "The author calls her achievement remarkable and ranks her among the great innovators, which shows admiration.",
+   "ws": [
+    [
+     "remarkable",
+     "strong positive judgment"
+    ],
+    [
+     "great innovators",
+     "high praise"
+    ]
+   ],
+   "others": {
+    "0": "The author treats her work as very important, not as something to dismiss.",
+    "1": "The author states her importance directly, with no doubt.",
+    "2": "The harsh words (\"harsh or even ugly\") belong to early critics, not to the author."
+   },
+   "rule": "For tone questions, separate the author's own words from the opinions of people the author reports.",
+   "trap": {
+    "bad": "disapproving",
+    "badNote": "Paragraph 3 reports critics calling her style harsh or ugly.",
+    "good": "admiring",
+    "goodNote": "Those were the critics' words; the author calls her work remarkable."
+   }
+  },
+  "passage": "R16-P3",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The careers of actors who failed in sound films",
+   "The role of live music in early movie theaters",
+   "The arrival of synchronized sound in films and its effects",
+   "The rivalry between Warner Bros. and other studios"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 sets up the goal of recorded sound locked to the picture, paragraphs 2 and 3 describe the systems that achieved it, and paragraph 4 describes its effects, so the whole passage is about the arrival of synchronized sound and its results.",
+  "ex": {
+   "hint": "P1 problem → P2-P3 solutions → P4 effects = the coming of sound and what it changed",
+   "evidence": "What these films lacked was not sound itself but recorded sound that was locked to the picture.",
+   "keys": [
+    "recorded sound that was locked to the picture"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Paragraph 1 sets up the goal of recorded sound locked to the picture, paragraphs 2 and 3 describe the systems that achieved it, and paragraph 4 describes its effects, so the whole passage is about the arrival of synchronized sound and its results.",
+   "ws": [
+    [
+     "The transition was neither cheap nor painless",
+     "the last paragraph turns to the effects of the change"
+    ],
+    [
+     "therefore settled on",
+     "the story of the technology moves forward"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: poor voices are mentioned in only one sentence of paragraph 4.",
+    "1": "Too narrow: live music is only the starting point in paragraph 1.",
+    "3": "Rival studios are mentioned only once; no rivalry is described."
+   },
+   "rule": "A main-idea answer must cover every paragraph; details from one paragraph are too narrow.",
+   "trap": {
+    "bad": "The role of live music in early movie theaters",
+    "badNote": "It is the first thing the passage describes.",
+    "good": "The arrival of synchronized sound and its effects",
+    "goodNote": "Paragraphs 2-4 are all about recorded sound, not live music."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stubborn\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "noticeable",
+   "persistent",
+   "minor",
+   "unusual"
+  ],
+  "answer": 1,
+  "explanation": "Inventors pursued the goal for a long time without success, so the defects were ones that refused to go away, which is the meaning of persistent.",
+  "ex": {
+   "hint": "stubborn defects = problems that would not go away → persistent",
+   "evidence": "their devices suffered from two stubborn defects",
+   "keys": [
+    "stubborn defects"
+   ],
+   "check": "Ask what kind of defect inventors kept failing to fix for years.",
+   "why": "Inventors pursued the goal for a long time without success, so the defects were ones that refused to go away, which is the meaning of persistent.",
+   "ws": [
+    [
+     "almost from the moment motion pictures appeared",
+     "the problems lasted a long time"
+    ],
+    [
+     "finally removed",
+     "the problem was hard to remove"
+    ]
+   ],
+   "others": {
+    "0": "Noticeable means easy to see; stubborn means hard to get rid of, which is why inventors struggled for years.",
+    "2": "Minor is the opposite idea; these defects blocked sound films for years.",
+    "3": "Unusual describes rarity, not the fact that the defects would not go away."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "noticeable",
+    "badNote": "Big defects are easy to notice, so it seems to fit.",
+    "good": "persistent",
+    "goodNote": "Stubborn describes something that resists change, like a problem that will not go away."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": "stubborn"
+ },
+ {
+  "id": "R16-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did films of the silent era lack?",
+  "options": [
+   "Recorded sound that was matched to the images",
+   "Any kind of musical accompaniment",
+   "Audiences large enough to fill theaters",
+   "Scores written for major releases"
+  ],
+  "answer": 0,
+  "explanation": "The passage says directly that silent films lacked recorded sound locked to the picture, which means recorded sound matched to the images.",
+  "ex": {
+   "hint": "\"lacked was not sound itself but recorded sound locked to the picture\"",
+   "evidence": "What these films lacked was not sound itself but recorded sound that was locked to the picture.",
+   "keys": [
+    "lacked",
+    "recorded sound that was locked to the picture"
+   ],
+   "check": "Scan paragraph 1 for the word lacked.",
+   "why": "The passage says directly that silent films lacked recorded sound locked to the picture, which means recorded sound matched to the images.",
+   "ws": [
+    [
+     "not sound itself but",
+     "the real answer comes after but"
+    ]
+   ],
+   "others": {
+    "1": "Contradicted: pianists, organists and orchestras accompanied the images.",
+    "2": "Not stated; the passage mentions large auditoriums, not small audiences.",
+    "3": "Contradicted: orchestras performed scores prepared for major releases."
+   },
+   "rule": "For stated-detail questions, find the key word from the question in the passage and read that sentence closely.",
+   "trap": {
+    "bad": "Any kind of musical accompaniment",
+    "badNote": "The name silent era suggests there was no sound at all.",
+    "good": "Recorded sound that was matched to the images",
+    "goodNote": "The passage says the films lacked not sound itself but recorded, synchronized sound."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention radio and the telephone industry in paragraph 2?",
+  "options": [
+   "To show where the technology that solved the volume problem came from",
+   "To compare the profits of radio with those of the film industry",
+   "To explain why Warner Bros. was only a modest studio",
+   "To suggest that radio soon replaced films as entertainment"
+  ],
+  "answer": 0,
+  "explanation": "The first defect was that recordings could not be made loud enough; the author names radio and the telephone industry as the fields where the amplification that fixed this was developed.",
+  "ex": {
+   "hint": "amplification developed for radio and telephone → removed the first obstacle (loudness)",
+   "evidence": "Electronic amplification, developed largely for radio and the telephone industry, finally removed the first obstacle in the 1920s.",
+   "keys": [
+    "Electronic amplification",
+    "finally removed the first obstacle"
+   ],
+   "check": "Link the first obstacle back to the two defects listed at the end of paragraph 1.",
+   "why": "The first defect was that recordings could not be made loud enough; the author names radio and the telephone industry as the fields where the amplification that fixed this was developed.",
+   "ws": [
+    [
+     "the first obstacle",
+     "refers back to the first defect in paragraph 1"
+    ],
+    [
+     "developed largely for",
+     "names the origin of the technology"
+    ]
+   ],
+   "others": {
+    "1": "No profits of any kind are compared in the passage.",
+    "2": "The studio's size is mentioned in the next sentence, but it is not explained by radio.",
+    "3": "The passage never says that radio replaced films."
+   },
+   "rule": "For author's-purpose questions, ask what job the detail does in its sentence and paragraph, not just what it means.",
+   "trap": {
+    "bad": "To explain why Warner Bros. was only a modest studio",
+    "badNote": "Warner Bros. appears in the very next sentence.",
+    "good": "To show where the amplification technology came from",
+    "goodNote": "The detail modifies Electronic amplification, the thing that solved the volume problem."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": "radio and the telephone industry"
+ },
+ {
+  "id": "R16-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"electrified\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "alarmed",
+   "thrilled",
+   "puzzled",
+   "informed"
+  ],
+  "answer": 1,
+  "explanation": "The film became a commercial triumph and showed that the public wanted talking pictures, so the singing and speech excited, or thrilled, audiences.",
+  "ex": {
+   "hint": "electrified audiences + commercial triumph → audiences were thrilled",
+   "evidence": "contained brief passages of singing and improvised speech that electrified audiences. The film's commercial triumph persuaded rival studios that the public wanted to hear performers talk.",
+   "keys": [
+    "electrified audiences",
+    "commercial triumph"
+   ],
+   "check": "Read the next sentence to see how audiences reacted.",
+   "why": "The film became a commercial triumph and showed that the public wanted talking pictures, so the singing and speech excited, or thrilled, audiences.",
+   "ws": [
+    [
+     "commercial triumph",
+     "a very positive reaction"
+    ],
+    [
+     "wanted to hear",
+     "audiences liked what they heard"
+    ]
+   ],
+   "others": {
+    "0": "Alarmed is negative; a frightened audience would not make the film a triumph.",
+    "2": "Puzzled means confused, which does not match the public wanting more.",
+    "3": "Informed is neutral and misses the strong, positive excitement."
+   },
+   "rule": "When a word has a literal meaning (electricity), choose the figurative meaning that fits the context.",
+   "trap": {
+    "bad": "alarmed",
+    "badNote": "Electricity can give a shock, which suggests fear.",
+    "good": "thrilled",
+    "goodNote": "The film's success shows the reaction was excitement, not fear."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": "electrified"
+ },
+ {
+  "id": "R16-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that, before the success of The Jazz Singer, rival studios",
+  "options": [
+   "had already adopted the Vitaphone system",
+   "owned the rights to electronic amplification",
+   "had produced films with improvised speech",
+   "doubted that audiences wanted talking pictures"
+  ],
+  "answer": 3,
+  "explanation": "If the film's success persuaded the rivals that the public wanted to hear performers talk, they had not believed it before, so they doubted that audiences wanted talking pictures.",
+  "ex": {
+   "hint": "success \"persuaded\" rivals → before, they were not yet convinced",
+   "evidence": "The film's commercial triumph persuaded rival studios that the public wanted to hear performers talk.",
+   "keys": [
+    "persuaded rival studios"
+   ],
+   "check": "Ask what rival studios must have believed if they needed to be persuaded.",
+   "why": "If the film's success persuaded the rivals that the public wanted to hear performers talk, they had not believed it before, so they doubted that audiences wanted talking pictures.",
+   "ws": [
+    [
+     "persuaded",
+     "their opinion changed; they did not believe it before"
+    ]
+   ],
+   "others": {
+    "0": "Only Warner Bros. is said to have invested in Vitaphone.",
+    "1": "The passage says amplification was developed for radio and the telephone, not owned by film studios.",
+    "2": "The improvised speech is described as a feature of The Jazz Singer, a Warner Bros. film."
+   },
+   "rule": "An inference must follow from the passage's words; a verb like persuaded tells you what was true before the change.",
+   "trap": {
+    "bad": "had already adopted the Vitaphone system",
+    "badNote": "Vitaphone is the system everyone later talks about.",
+    "good": "doubted that audiences wanted talking pictures",
+    "goodNote": "Only people who doubt something need to be persuaded."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was a weakness of disc systems?",
+  "options": [
+   "Their records were too small to hold a full feature",
+   "They could not reproduce music as well as speech",
+   "A damaged record could destroy the match with the picture",
+   "They required a projector that ran backward"
+  ],
+  "answer": 2,
+  "explanation": "The passage says a scratched or skipped record ruined the synchronization, that is, a damaged record destroyed the match between sound and picture.",
+  "ex": {
+   "hint": "\"scratched or skipped record ruined the synchronization\"",
+   "evidence": "Disc systems, however, remained fragile: a scratched or skipped record ruined the synchronization for the rest of the reel.",
+   "keys": [
+    "remained fragile",
+    "a scratched or skipped record ruined the synchronization"
+   ],
+   "check": "Find the word fragile in paragraph 3 and read what follows the colon.",
+   "why": "The passage says a scratched or skipped record ruined the synchronization, that is, a damaged record destroyed the match between sound and picture.",
+   "ws": [
+    [
+     "however, remained fragile",
+     "a weakness is about to be explained"
+    ],
+    [
+     "therefore",
+     "the industry changed systems because of this weakness"
+    ]
+   ],
+   "others": {
+    "0": "The records are described as large, and their length is never discussed.",
+    "1": "No difference between music and speech quality is mentioned.",
+    "3": "Nothing is said about a projector running backward."
+   },
+   "rule": "A colon after a general word like fragile often introduces the specific detail that the question asks for.",
+   "trap": {
+    "bad": "Their records were too small to hold a full feature",
+    "badNote": "Records and reels are both mentioned, so a size problem sounds likely.",
+    "good": "A damaged record could destroy the match with the picture",
+    "goodNote": "The passage names scratches and skips, not size."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "disc systems",
+   "sound waves",
+   "patterns of light",
+   "picture and sound"
+  ],
+  "answer": 3,
+  "explanation": "The sentence says picture and sound traveled on the same strip, so they, meaning picture and sound, could not drift apart.",
+  "ex": {
+   "hint": "picture and sound traveled on the same strip → they could not drift apart",
+   "evidence": "Because picture and sound now traveled on the same strip, they could not drift apart",
+   "keys": [
+    "picture and sound",
+    "they could not drift apart"
+   ],
+   "check": "Look for the nearest plural noun in the same sentence that can drift apart.",
+   "why": "The sentence says picture and sound traveled on the same strip, so they, meaning picture and sound, could not drift apart.",
+   "ws": [
+    [
+     "Because",
+     "the reason clause holds the noun the pronoun refers to"
+    ],
+    [
+     "drift apart",
+     "needs two things that could separate"
+    ]
+   ],
+   "others": {
+    "0": "Disc systems are in an earlier sentence and did drift out of sync; the sentence praises sound-on-film.",
+    "1": "Sound waves were converted into light; they are not what stays together with the picture.",
+    "2": "Patterns of light form the track; they are only one part, not the two things that drift apart."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check which one makes the sentence logical.",
+   "trap": {
+    "bad": "patterns of light",
+    "badNote": "It is a plural noun just before the pronoun's sentence.",
+    "good": "picture and sound",
+    "goodNote": "Only two things can drift apart, and the sentence names them right before they."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": "they could not"
+ },
+ {
+  "id": "R16-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a result of the change to sound films?",
+  "options": [
+   "Theaters had to buy expensive new equipment.",
+   "Ticket prices at theaters rose sharply.",
+   "Many theater musicians lost their jobs.",
+   "Camera movement was limited for a time."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 4 mentions costly equipment, musicians losing their positions and restricted camera movement, but it never mentions ticket prices.",
+  "ex": {
+   "hint": "P4 lists equipment, musicians' jobs and camera booths → ticket prices never appear",
+   "evidence": "Theaters had to install costly equipment, and thousands of musicians who had accompanied silent pictures lost their positions. On the studio floor, noisy cameras were initially enclosed in cramped soundproof booths, which temporarily restricted the fluid camera movement that directors had refined",
+   "keys": [
+    "install costly equipment",
+    "lost their positions",
+    "temporarily restricted the fluid camera movement"
+   ],
+   "check": "Go through paragraph 4 and tick off each option you can find.",
+   "why": "Paragraph 4 mentions costly equipment, musicians losing their positions and restricted camera movement, but it never mentions ticket prices.",
+   "ws": [
+    [
+     "neither cheap nor painless",
+     "a list of costs and problems follows"
+    ],
+    [
+     "On the studio floor",
+     "adds another result"
+    ]
+   ],
+   "others": {
+    "0": "Stated: theaters had to install costly equipment.",
+    "2": "Stated: thousands of musicians lost their positions.",
+    "3": "Stated: soundproof booths temporarily restricted camera movement."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Theaters had to buy expensive new equipment.",
+    "badNote": "Costly equipment sounds like it would be passed on to ticket buyers.",
+    "good": "Ticket prices at theaters rose sharply.",
+    "goodNote": "The cost to theaters is stated; a rise in ticket prices is never mentioned."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the orchestras that played in large silent-era theaters",
+   "how the optical soundtrack was first invented",
+   "actors whose voices did not suit sound recording",
+   "ways of presenting sound films to foreign-language audiences"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by raising the problem of selling one sound film to audiences who speak different languages, so the next paragraph most likely explains how that problem was handled.",
+  "ex": {
+   "hint": "last sentence opens a new problem: selling one film to audiences of many languages",
+   "evidence": "Yet the silent cinema had also solved a problem that sound now reopened: how a single film could be sold to audiences who spoke many different languages.",
+   "keys": [
+    "a problem that sound now reopened",
+    "audiences who spoke many different languages"
+   ],
+   "check": "Read the final sentence and see what new problem it raises without answering.",
+   "why": "The passage ends by raising the problem of selling one sound film to audiences who speak different languages, so the next paragraph most likely explains how that problem was handled.",
+   "ws": [
+    [
+     "Yet",
+     "signals a new point at the end"
+    ],
+    [
+     "now reopened",
+     "a problem that still needs to be discussed"
+    ]
+   ],
+   "others": {
+    "0": "Orchestras were already discussed in paragraph 1.",
+    "1": "The optical soundtrack was already described in paragraph 3.",
+    "2": "Actors with poor voices were already mentioned in paragraph 4."
+   },
+   "rule": "For following-topic questions, the last sentence usually introduces the next subject; choose a topic that is raised but not yet explained.",
+   "trap": {
+    "bad": "actors whose voices did not suit sound recording",
+    "badNote": "It is mentioned just before the last sentence.",
+    "good": "ways of presenting sound films to foreign-language audiences",
+    "goodNote": "The final sentence opens the language problem and leaves it unanswered."
+   }
+  },
+  "passage": "R16-P4",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and stage career of the performer Izumo no Okuni",
+   "The government restrictions that reshaped Japanese theater",
+   "The architectural design of traditional Japanese playhouses",
+   "The origins and distinctive conventions of kabuki theater"
+  ],
+  "answer": 3,
+  "explanation": "Paragraphs 1 and 2 explain how kabuki began and why only men perform it, and paragraphs 3 to 5 describe its makeup, poses, stagehands, playhouse features and continuing development, so the answer about origins and conventions covers everything.",
+  "ex": {
+   "hint": "Origin (P1-2) + conventions (P3-4) + living tradition (P5) → the option that covers all of them",
+   "evidence": "Kabuki is also distinguished by an elaborate repertoire of visual conventions.",
+   "keys": [
+    "also distinguished by",
+    "visual conventions"
+   ],
+   "check": "Read the first sentence of every paragraph and pick the option that covers the whole passage.",
+   "why": "Paragraphs 1 and 2 explain how kabuki began and why only men perform it, and paragraphs 3 to 5 describe its makeup, poses, stagehands, playhouse features and continuing development, so the answer about origins and conventions covers everything.",
+   "ws": [
+    [
+     "also",
+     "adds the second big topic (conventions) to the first (origins)"
+    ],
+    [
+     "in other words",
+     "sums up the role of the conventions at the end"
+    ]
+   ],
+   "others": {
+    "0": "Okuni appears only in the first sentence of paragraph 1; too narrow.",
+    "1": "The shogunate's bans are discussed only in paragraph 2; too narrow.",
+    "2": "The playhouse is the subject of paragraph 4 alone; too narrow."
+   },
+   "rule": "A main-idea answer must cover every paragraph; an option built on one paragraph is too narrow.",
+   "trap": {
+    "bad": "The government restrictions that reshaped Japanese theater",
+    "badNote": "Paragraph 2 is long and dramatic, so it feels central.",
+    "good": "Kabuki's origins and conventions",
+    "goodNote": "Each paragraph adds one part of this picture."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"flamboyant\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "cautious",
+   "wealthy",
+   "showy",
+   "talkative"
+  ],
+  "answer": 2,
+  "explanation": "The people described stood out and deviated from the ordinary, like Okuni's daring costumes, so \"flamboyant\" means showy or eye-catching.",
+  "ex": {
+   "hint": "flamboyant people who defied convention, linked to daring costumes → showy",
+   "evidence": "it is usually traced to the verb kabuku, meaning to lean or to deviate from the ordinary, a term applied to flamboyant people who defied convention",
+   "keys": [
+    "deviate from the ordinary",
+    "flamboyant people who defied convention"
+   ],
+   "check": "Read the words around \"flamboyant\": what kind of people deviate from the ordinary?",
+   "why": "The people described stood out and deviated from the ordinary, like Okuni's daring costumes, so \"flamboyant\" means showy or eye-catching.",
+   "ws": [
+    [
+     "deviate from the ordinary",
+     "the people stand out from others"
+    ],
+    [
+     "daring costumes",
+     "the same bold, eye-catching style"
+    ]
+   ],
+   "others": {
+    "0": "Cautious people avoid attention; this is the opposite of people who defy convention.",
+    "1": "Nothing in the sentence mentions money or riches.",
+    "3": "The word describes how people look and behave, not how much they speak."
+   },
+   "rule": "For vocabulary items, replace the word with each option and keep the one that fits the clue in the same sentence.",
+   "trap": {
+    "bad": "wealthy",
+    "badNote": "Showy people are often imagined as rich, so it sounds close.",
+    "good": "showy",
+    "goodNote": "The clue is standing out from the ordinary, not money."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": "flamboyant"
+ },
+ {
+  "id": "R16-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"distills\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "condenses",
+   "conceals",
+   "exaggerates",
+   "ridicules"
+  ],
+  "answer": 0,
+  "explanation": "Instead of copying every detail, the actor reduces femininity to a few essential, refined gestures, which is what \"condenses\" means here.",
+  "ex": {
+   "hint": "not realistic imitation → reduces femininity to its refined essence → condenses",
+   "evidence": "Rather than imitating women realistically, the onnagata distills femininity into a refined vocabulary of gesture, posture, and voice",
+   "keys": [
+    "Rather than imitating women realistically",
+    "distills femininity into a refined vocabulary"
+   ],
+   "check": "Notice the contrast with \"imitating women realistically\" and the result \"a refined vocabulary\".",
+   "why": "Instead of copying every detail, the actor reduces femininity to a few essential, refined gestures, which is what \"condenses\" means here.",
+   "ws": [
+    [
+     "Rather than",
+     "contrasts distilling with realistic imitation"
+    ],
+    [
+     "refined",
+     "the result is purified and concentrated"
+    ]
+   ],
+   "others": {
+    "1": "The actor shows femininity on stage; he does not hide it.",
+    "2": "A refined vocabulary is controlled and selective, not overstated.",
+    "3": "Nothing suggests mockery; the finest practitioners are revered."
+   },
+   "rule": "Use contrast signals such as \"rather than\" to see what a word does not mean, then choose the option that matches the result described.",
+   "trap": {
+    "bad": "exaggerates",
+    "badNote": "Stage acting that is not realistic seems overstated.",
+    "good": "condenses",
+    "goodNote": "\"Refined\" points to selecting the essence, not enlarging it."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": "distills"
+ },
+ {
+  "id": "R16-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 3 refers to",
+  "options": [
+   "props",
+   "actors",
+   "muscles",
+   "stagehands"
+  ],
+  "answer": 3,
+  "explanation": "The audience agrees to treat the black-clad kuroko, the stagehands, as invisible while they work in full view.",
+  "ex": {
+   "hint": "who are regarded as invisible? the people dressed in black → stagehands",
+   "evidence": "Stagehands called kuroko, clad entirely in black, shift props in full view of the audience, who by long agreement regard them as invisible.",
+   "keys": [
+    "Stagehands called kuroko",
+    "regard them as invisible"
+   ],
+   "check": "Find the plural noun earlier in the sentence that the audience would pretend not to see.",
+   "why": "The audience agrees to treat the black-clad kuroko, the stagehands, as invisible while they work in full view.",
+   "ws": [
+    [
+     "clad entirely in black",
+     "explains why they can be treated as invisible"
+    ],
+    [
+     "in full view",
+     "they are seen but ignored"
+    ]
+   ],
+   "others": {
+    "0": "Props are the nearest plural noun, but the convention is about the people moving them, not the objects.",
+    "1": "Actors are meant to be watched, not ignored.",
+    "2": "Muscles belong to the makeup description in the previous sentence."
+   },
+   "rule": "Test each option in place of the pronoun; the right antecedent matches it in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "props",
+    "badNote": "It is the plural noun closest to \"them\".",
+    "good": "stagehands",
+    "goodNote": "The costume in black is what makes them \"invisible\"."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": "regard them"
+ },
+ {
+  "id": "R16-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature of the kabuki playhouse?",
+  "options": [
+   "A raised walkway through the seating area",
+   "Stages that revolve",
+   "Trapdoors in the stage",
+   "Curtains that rise to reveal the scene"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 names the raised walkway, revolving stages and trapdoors, but it never mentions a curtain.",
+  "ex": {
+   "hint": "walkway ✓, revolving stages ✓, trapdoors ✓ → curtain not mentioned",
+   "evidence": "A raised walkway, the hanamichi, extends from the stage through the seating area, allowing performers to make dramatic entrances amid the spectators, while revolving stages and trapdoors permit scenes to be transformed with astonishing speed.",
+   "keys": [
+    "A raised walkway",
+    "revolving stages and trapdoors"
+   ],
+   "check": "Find the paragraph about the playhouse and tick off each option that appears there.",
+   "why": "Paragraph 4 names the raised walkway, revolving stages and trapdoors, but it never mentions a curtain.",
+   "ws": [
+    [
+     "The architecture of the playhouse",
+     "marks the paragraph that lists the features"
+    ],
+    [
+     "while",
+     "joins the walkway to the other stage machinery"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: the hanamichi is a raised walkway through the seating area.",
+    "1": "Mentioned: revolving stages allow scenes to change.",
+    "2": "Mentioned: trapdoors are listed with revolving stages."
+   },
+   "rule": "For NOT/EXCEPT items, find three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "Stages that revolve",
+    "badNote": "A revolving stage sounds too modern to be traditional.",
+    "good": "Curtains that rise",
+    "goodNote": "Only the walkway, revolving stages and trapdoors are listed."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the spectators who shout an actor's house name",
+  "options": [
+   "are paid by the theater to encourage applause",
+   "often interrupt the actors and annoy them",
+   "know the plays well from frequent attendance",
+   "belong to the acting families themselves"
+  ],
+  "answer": 2,
+  "explanation": "Shouting at the precise moment requires intimate familiarity with the play, so these spectators must know the performances well, likely from attending often.",
+  "ex": {
+   "hint": "shout at precisely the right instant + intimate familiarity → experienced fans",
+   "evidence": "Devotees sometimes shout an actor's hereditary house name at precisely the right instant, a custom that presupposes intimate familiarity with the performance.",
+   "keys": [
+    "Devotees",
+    "at precisely the right instant",
+    "presupposes intimate familiarity"
+   ],
+   "check": "Ask what a person must know in order to shout at exactly the right moment.",
+   "why": "Shouting at the precise moment requires intimate familiarity with the play, so these spectators must know the performances well, likely from attending often.",
+   "ws": [
+    [
+     "Devotees",
+     "devoted, regular fans"
+    ],
+    [
+     "presupposes",
+     "states what must already be true"
+    ]
+   ],
+   "others": {
+    "0": "The passage calls them devotees; nothing mentions payment.",
+    "1": "The shouts come at the right instant, so they are part of the custom, not an annoyance.",
+    "3": "Acting families pass down stage names, but the shouters are spectators in the seats."
+   },
+   "rule": "An inference must follow from the stated words; reject options that add facts the passage never gives.",
+   "trap": {
+    "bad": "belong to the acting families themselves",
+    "badNote": "\"Hereditary house name\" makes readers think of family members.",
+    "good": "know the plays well",
+    "goodNote": "\"Intimate familiarity\" is about knowledge of the performance, not family ties."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how have kabuki performers kept the art up to date?",
+  "options": [
+   "By mounting new plays based on contemporary sources",
+   "By giving up the hereditary system of stage names",
+   "By allowing women to take over female roles",
+   "By replacing the hanamichi with modern stages"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 5 says performers adapt the repertoire by staging new productions based on contemporary novels and popular comics.",
+  "ex": {
+   "hint": "continually adapted the repertoire → new productions based on contemporary novels and comics",
+   "evidence": "performers have continually adapted the repertoire, reviving neglected plays and mounting new productions based on contemporary novels and even popular comics",
+   "keys": [
+    "continually adapted the repertoire",
+    "new productions based on contemporary novels"
+   ],
+   "check": "Go to paragraph 5, which argues that kabuki is not a relic, and find what performers do.",
+   "why": "Paragraph 5 says performers adapt the repertoire by staging new productions based on contemporary novels and popular comics.",
+   "ws": [
+    [
+     "continually adapted",
+     "introduces the ways the art stays current"
+    ],
+    [
+     "Although",
+     "shows that tradition and change exist together"
+    ]
+   ],
+   "others": {
+    "1": "The passage says stage names are still transmitted through acting families.",
+    "2": "The passage says roles came to be performed by adult men; it never says women returned.",
+    "3": "The hanamichi is described as part of the playhouse; nothing says it was replaced."
+   },
+   "rule": "For stated-detail items, locate the paragraph on the topic and choose the option that restates it.",
+   "trap": {
+    "bad": "By giving up the hereditary system of stage names",
+    "badNote": "Modernizing seems to mean dropping old traditions.",
+    "good": "New plays from contemporary sources",
+    "goodNote": "\"Although\" tells you the family system continues alongside change."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the view that kabuki is a \"fossilized relic\" can best be described as",
+  "options": [
+   "enthusiastic agreement",
+   "skeptical disagreement",
+   "complete indifference",
+   "reluctant acceptance"
+  ],
+  "answer": 1,
+  "explanation": "The author calls this view \"misleading\" and then gives evidence of kabuki's continuing change, so the author disagrees with it.",
+  "ex": {
+   "hint": "It would be misleading to regard kabuki as a fossilized relic → the author rejects that view",
+   "evidence": "It would be misleading, nevertheless, to regard kabuki as a fossilized relic.",
+   "keys": [
+    "It would be misleading"
+   ],
+   "check": "Look at the evaluative word the author uses right before the phrase.",
+   "why": "The author calls this view \"misleading\" and then gives evidence of kabuki's continuing change, so the author disagrees with it.",
+   "ws": [
+    [
+     "misleading",
+     "the author judges the view to be wrong"
+    ],
+    [
+     "nevertheless",
+     "turns against the impression of unchanging tradition"
+    ]
+   ],
+   "others": {
+    "0": "The author argues against the view, not for it.",
+    "2": "The author takes a clear position and supports it with examples.",
+    "3": "The author never accepts the view, even partly."
+   },
+   "rule": "Tone answers follow the author's evaluative words (misleading, celebrated, astonishing); match the option to their direction.",
+   "trap": {
+    "bad": "reluctant acceptance",
+    "badNote": "The paragraph admits that techniques are passed down, which sounds like a partial agreement.",
+    "good": "skeptical disagreement",
+    "goodNote": "\"Although\" concedes a point but the main clause still rejects the view."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
+ },
+ {
+  "id": "R16-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"popular comics\" in paragraph 5?",
+  "options": [
+   "To criticize productions that abandon classical plays",
+   "To show how far kabuki has adapted to modern sources",
+   "To suggest that kabuki is losing its traditional audience",
+   "To compare kabuki with other forms of Japanese art"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph argues that kabuki is not a fossil; \"even popular comics\" is an extreme example of the modern material performers now adapt.",
+  "ex": {
+   "hint": "even popular comics → the most surprising example of new sources → kabuki keeps adapting",
+   "evidence": "performers have continually adapted the repertoire, reviving neglected plays and mounting new productions based on contemporary novels and even popular comics",
+   "keys": [
+    "continually adapted the repertoire",
+    "even popular comics"
+   ],
+   "check": "Ask what point the paragraph is proving and how this example supports it.",
+   "why": "The paragraph argues that kabuki is not a fossil; \"even popular comics\" is an extreme example of the modern material performers now adapt.",
+   "ws": [
+    [
+     "even",
+     "marks the most surprising example in a list"
+    ],
+    [
+     "in other words",
+     "restates the point the example supports"
+    ]
+   ],
+   "others": {
+    "0": "The author presents these productions as evidence of vitality, not as something bad.",
+    "2": "Nothing in the passage mentions a declining audience.",
+    "3": "Comics are mentioned as source material, not compared with kabuki."
+   },
+   "rule": "For author's-purpose items, connect the example to the claim of its paragraph.",
+   "trap": {
+    "bad": "To criticize productions that abandon classical plays",
+    "badNote": "Comics seem out of place in classical theater, so readers expect criticism.",
+    "good": "To show kabuki's ongoing adaptation",
+    "goodNote": "The paragraph's claim is that kabuki is not a relic."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": "popular comics"
+ },
+ {
+  "id": "R16-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward the art of the onnagata?",
+  "options": [
+   "Disapproving, because it kept women off the stage",
+   "Detached, because it arose only from a legal ban",
+   "Appreciative of its refinement and expressiveness",
+   "Amused by its lack of realistic imitation"
+  ],
+  "answer": 2,
+  "explanation": "The author says the ban did not weaken kabuki and describes the onnagata with positive words such as \"celebrated\", \"refined\" and \"eloquent\", which shows appreciation.",
+  "ex": {
+   "hint": "Far from weakening the art + most celebrated + refined + more eloquent → appreciative",
+   "evidence": "Far from weakening the art, this restriction gave rise to one of its most celebrated specialties, the onnagata, an actor who portrays female characters.",
+   "keys": [
+    "Far from weakening the art",
+    "most celebrated specialties"
+   ],
+   "check": "Separate the author's view of the ban from the author's view of the onnagata's art.",
+   "why": "The author says the ban did not weaken kabuki and describes the onnagata with positive words such as \"celebrated\", \"refined\" and \"eloquent\", which shows appreciation.",
+   "ws": [
+    [
+     "Far from",
+     "rejects the idea that the restriction harmed the art"
+    ],
+    [
+     "refined",
+     "positive judgment of the onnagata's style"
+    ]
+   ],
+   "others": {
+    "0": "The ban came from the shogunate; the author does not blame the onnagata art for it.",
+    "1": "The author does more than report the ban; the words \"celebrated\" and \"refined\" are clearly positive.",
+    "3": "The lack of realism is presented as a strength, not as something funny."
+   },
+   "rule": "Judge the attitude toward the exact thing asked about; an author can report a harsh event yet praise what came from it.",
+   "trap": {
+    "bad": "Disapproving, because it kept women off the stage",
+    "badNote": "The paragraph starts with a ban on women, so readers expect criticism.",
+    "good": "Appreciative of its refinement",
+    "goodNote": "\"Far from weakening the art\" shows the author sees the result positively."
+   }
+  },
+  "passage": "R16-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -39875,6 +42266,57 @@ const lrPassages = {
    "Blanketed with fertile silt renewed by periodic flooding, floodplains and deltas have long attracted human settlement. Yet the same dynamism poses formidable challenges. Levees and dams built to protect towns often deprive downstream areas of the sediment that would otherwise replenish the land. In parts of the Mississippi delta, marshes are now being lost to the sea, partly because sediment that once nourished the wetlands is trapped behind dams or funneled by levees into deep water. Such consequences illustrate a broader lesson: a river is a system in dynamic equilibrium, and interference at one point can reverberate far downstream."
   ],
   "n": 5
+ },
+ "R16-P1": {
+  "title": "Shadow Puppet Theater",
+  "paragraphs": [
+   "Long before movies appeared, audiences in many parts of the world gathered in the dark to watch stories told with shadows. In shadow puppet theater, flat figures are held between a source of light and a screen of thin white cloth. The audience sits on the other side of the screen and sees only the moving shapes. Historians disagree about where the art first developed, but it has been popular for centuries in China, India, Southeast Asia, and Turkey.",
+   "The puppets are usually cut from animal hide that has been scraped until it is thin and stiff. Artists punch tiny holes in the leather to form patterns, so that points of light appear inside each shadow. In China, the hide is often made so thin that light can pass through it, and the colors painted on the figures show up on the screen. Each puppet is attached to slender rods, and many have movable arms joined at the shoulder and the elbow.",
+   "The best-known tradition may be wayang kulit of Java and Bali in Indonesia. A single performer, called the dalang, moves all of the puppets, speaks the voice of every character, and gives signals to a gamelan orchestra seated nearby. Performances often begin in the evening and continue until dawn. The stories usually come from two ancient epics of India, the Ramayana and the Mahabharata, but the dalang adds jokes and comments on local events, keeping old tales fresh for each new audience.",
+   "Shadow theater has also influenced film. In the 1920s the German artist Lotte Reiniger cut figures out of black paper and photographed them one frame at a time, changing their positions slightly between pictures, much as a puppeteer moves figures behind a screen. Her film The Adventures of Prince Achmed, completed in 1926, is one of the oldest animated feature films that still survive. Today, UNESCO recognizes wayang as an important part of the world's cultural heritage, and new puppeteers continue to find ways to combine shadows with modern technology."
+  ],
+  "n": 1
+ },
+ "R16-P2": {
+  "title": "The First Motion Pictures",
+  "paragraphs": [
+   "Motion pictures depend on a simple fact about human vision. When a series of still photographs, each slightly different from the one before, is shown in rapid succession, the eye and brain blend them into a single moving image. During the nineteenth century, inventors built many toys that used this effect with drawings, but true motion pictures required photography fast enough to capture movement. In the 1870s, the photographer Eadweard Muybridge placed a row of cameras along a racetrack to photograph a galloping horse. His sequence of pictures showed exactly how a horse's legs move, and it demonstrated that a camera could record motion in separate stages.",
+   "The next step was to put many images on a single flexible strip. In the laboratory of Thomas Edison, an assistant named William Dickson developed a camera that recorded pictures on a long band of celluloid film. To show the results, the laboratory built the Kinetoscope, a wooden cabinet with a peephole at the top. A customer looked through the opening while the film ran past a light inside. The machine was popular in arcades, but it had a serious limitation: only one person at a time could watch.",
+   "In France, the brothers Auguste and Louis Lumiere solved this problem with a lighter machine called the Cinematographe. It could film, develop, and project images, so a single device served as both camera and projector. In December 1895, the Lumieres presented a program of short films to a paying audience in Paris, an event often regarded as the beginning of cinema as public entertainment. Each film lasted less than a minute and showed ordinary scenes, such as workers leaving a factory or blacksmiths at work. Audiences were thrilled to see familiar life reproduced on a screen.",
+   "Early filmmakers soon realized that the camera could do more than record reality. The French magician Georges Melies discovered that stopping the camera, changing the scene, and then starting again could make people appear or vanish. He used such tricks in fanciful films about journeys to the moon and other impossible adventures. By the early 1900s, filmmakers were also beginning to join several shots together to tell longer stories, and this practice, known as editing, would soon transform the new medium."
+  ],
+  "n": 2
+ },
+ "R16-P3": {
+  "title": "Modern Dance and Martha Graham",
+  "paragraphs": [
+   "In the early twentieth century, several performers in the United States and Europe began to question the rules of classical ballet. Ballet had long prized lightness, elegance, and the illusion that the dancer could escape gravity. The new artists, later called modern dancers, wanted movement that expressed inner feeling rather than polished display. Isadora Duncan, for example, danced barefoot in loose, flowing costumes. Yet the figure who did the most to turn these isolated experiments into a lasting art form was Martha Graham.",
+   "Graham was born in Pennsylvania in 1894 and, as a teenager in California, saw Ruth St. Denis perform and decided to become a dancer. She trained at Denishawn, the school that St. Denis had founded with Ted Shawn, but gradually grew dissatisfied with its colorful stage spectacles. In 1926 she formed her own company in New York and began creating a new vocabulary of movement. At its center was the principle of \"contraction and release\": the dancer sharply pulls in the muscles of the torso, as in a sob, and then lets the body open again. Rather than hiding effort, Graham's dancers displayed it, striking the floor and falling with visible force.",
+   "Early audiences were often puzzled, and critics who expected graceful beauty called her angular style harsh or even ugly. Graham was unmoved, insisting that dance should reveal the truth of human emotion, however unpleasant. In her solo Lamentation, she sat on a bench wrapped in a tube of stretchy fabric, and her straining movements inside it made grief itself seem visible. Later, Appalachian Spring, set to music by Aaron Copland, portrayed a young couple on the American frontier, with a set designed by the sculptor Isamu Noguchi.",
+   "Graham's achievement was remarkable in both its length and its reach. She performed into her seventies and created well over a hundred works before her death in 1991. Her company also became a training ground for later innovators such as Merce Cunningham and Paul Taylor, who went on to found companies of their own and to develop styles quite different from hers. Today the Graham technique is taught in dance schools around the world. For this reason, she is often ranked alongside Picasso and Stravinsky among the great innovators of twentieth-century art."
+  ],
+  "n": 3
+ },
+ "R16-P4": {
+  "title": "How sound came to the movies",
+  "paragraphs": [
+   "It is commonly assumed that the films of the early twentieth century were watched in silence, yet audiences of the so-called silent era rarely sat in a quiet hall. A pianist or organist typically accompanied the images, and large urban theaters employed full orchestras that performed scores prepared for major releases. What these films lacked was not sound itself but recorded sound that was locked to the picture. Inventors had pursued that goal almost from the moment motion pictures appeared, but their devices suffered from two stubborn defects: the recordings could not be made loud enough to fill a large auditorium, and the slightest slip between machines left an actor's lips moving out of step with the words.",
+   "Electronic amplification, developed largely for radio and the telephone industry, finally removed the first obstacle in the 1920s. Warner Bros., then a comparatively modest studio, invested heavily in a sound-on-disc system called Vitaphone, in which large phonograph records were played in synchrony with the projector. The earliest Vitaphone features offered mainly recorded music and sound effects, but The Jazz Singer, released in 1927, contained brief passages of singing and improvised speech that electrified audiences. The film's commercial triumph persuaded rival studios that the public wanted to hear performers talk.",
+   "Disc systems, however, remained fragile: a scratched or skipped record ruined the synchronization for the rest of the reel. The industry therefore settled on sound-on-film, a method that converted sound waves into patterns of light recorded as a narrow track running beside the images on the film itself. Because picture and sound now traveled on the same strip, they could not drift apart, and by the early 1930s the optical soundtrack had become the standard.",
+   "The transition was neither cheap nor painless. Theaters had to install costly equipment, and thousands of musicians who had accompanied silent pictures lost their positions. On the studio floor, noisy cameras were initially enclosed in cramped soundproof booths, which temporarily restricted the fluid camera movement that directors had refined, while microphones were concealed in props and actors were obliged to remain near them. Some performers whose voices recorded poorly saw their popularity fade. Yet the silent cinema had also solved a problem that sound now reopened: how a single film could be sold to audiences who spoke many different languages."
+  ],
+  "n": 4
+ },
+ "R16-P5": {
+  "title": "Kabuki Theater and Its Conventions",
+  "paragraphs": [
+   "Kabuki, a classical theatrical form of Japan, emerged at the beginning of the seventeenth century, when a performer named Izumo no Okuni began staging lively dances on a dry riverbed in Kyoto. Her shows, which blended popular songs, comic sketches, and daring costumes, drew enthusiastic crowds. The very name of the genre hints at this unruly origin: it is usually traced to the verb kabuku, meaning to lean or to deviate from the ordinary, a term applied to flamboyant people who defied convention.",
+   "The popularity of early kabuki, however, alarmed the Tokugawa shogunate, which associated the entertainment with disorderly conduct. Authorities first barred women from the stage and later prohibited troupes of adolescent boys, so that before long all roles were performed by adult men. Far from weakening the art, this restriction gave rise to one of its most celebrated specialties, the onnagata, an actor who portrays female characters. Rather than imitating women realistically, the onnagata distills femininity into a refined vocabulary of gesture, posture, and voice, and the finest practitioners have been revered for an elegance that many spectators consider more eloquent than literal impersonation.",
+   "Kabuki is also distinguished by an elaborate repertoire of visual conventions. In the bravura style known as aragoto, heroic figures wear kumadori, makeup in which stripes of red or blue accentuate the muscles and veins of the face; red generally signals virtue or passion, whereas blue marks villains and other sinister figures. At climactic moments an actor may strike a mie, a motionless pose held with glaring eyes, while the sharp crack of wooden clappers punctuates the stillness. Stagehands called kuroko, clad entirely in black, shift props in full view of the audience, who by long agreement regard them as invisible.",
+   "The architecture of the playhouse reinforces these effects. A raised walkway, the hanamichi, extends from the stage through the seating area, allowing performers to make dramatic entrances amid the spectators, while revolving stages and trapdoors permit scenes to be transformed with astonishing speed. Devotees sometimes shout an actor's hereditary house name at precisely the right instant, a custom that presupposes intimate familiarity with the performance.",
+   "It would be misleading, nevertheless, to regard kabuki as a fossilized relic. Although stage names and techniques are transmitted through acting families across generations, performers have continually adapted the repertoire, reviving neglected plays and mounting new productions based on contemporary novels and even popular comics. Its conventions, in other words, function less as rigid prescriptions than as a shared grammar through which each generation articulates its own interpretations."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -40806,6 +43248,64 @@ const readingPackages = [
    "R15-P5-08",
    "R15-P5-09",
    "R15-P5-10"
+  ]
+ },
+ {
+  "id": 316,
+  "label": "Reading 16",
+  "name": "Reading 16 — Theater, Dance & Film",
+  "section": "reading",
+  "questionIds": [
+   "R16-P1-01",
+   "R16-P1-02",
+   "R16-P1-03",
+   "R16-P1-04",
+   "R16-P1-05",
+   "R16-P1-06",
+   "R16-P1-07",
+   "R16-P1-08",
+   "R16-P1-09",
+   "R16-P1-10",
+   "R16-P2-01",
+   "R16-P2-02",
+   "R16-P2-03",
+   "R16-P2-04",
+   "R16-P2-05",
+   "R16-P2-06",
+   "R16-P2-07",
+   "R16-P2-08",
+   "R16-P2-09",
+   "R16-P2-10",
+   "R16-P3-01",
+   "R16-P3-02",
+   "R16-P3-03",
+   "R16-P3-04",
+   "R16-P3-05",
+   "R16-P3-06",
+   "R16-P3-07",
+   "R16-P3-08",
+   "R16-P3-09",
+   "R16-P3-10",
+   "R16-P4-01",
+   "R16-P4-02",
+   "R16-P4-03",
+   "R16-P4-04",
+   "R16-P4-05",
+   "R16-P4-06",
+   "R16-P4-07",
+   "R16-P4-08",
+   "R16-P4-09",
+   "R16-P4-10",
+   "R16-P5-01",
+   "R16-P5-02",
+   "R16-P5-03",
+   "R16-P5-04",
+   "R16-P5-05",
+   "R16-P5-06",
+   "R16-P5-07",
+   "R16-P5-08",
+   "R16-P5-09",
+   "R16-P5-10"
   ]
  }
 ];
