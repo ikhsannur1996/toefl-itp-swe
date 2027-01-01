@@ -19582,6 +19582,2430 @@ const lrQuestions = [
   },
   "passage": "R07-P5",
   "highlight": null
+ },
+ {
+  "id": "R08-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons bacteria become resistant to antibiotics",
+   "The life and career of Alexander Fleming",
+   "The work of drug companies during the Second World War",
+   "How penicillin was discovered and developed into a medicine"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 announces the story of penicillin, and the other paragraphs tell it step by step: Fleming's discovery, the Oxford team's purification, and wartime mass production.",
+  "ex": {
+   "hint": "Every paragraph follows penicillin: found (P2) → purified (P3) → mass-produced (P4) → discovery + development",
+   "evidence": "The story of penicillin is often told as a lucky accident, but it also shows how much careful work is needed to turn a discovery into a useful medicine.",
+   "keys": [
+    "story of penicillin",
+    "turn a discovery into a useful medicine"
+   ],
+   "check": "Read the last sentence of paragraph 1 and the first sentence of each later paragraph, and find the idea they share.",
+   "why": "Paragraph 1 announces the story of penicillin, and the other paragraphs tell it step by step: Fleming's discovery, the Oxford team's purification, and wartime mass production.",
+   "ws": [
+    [
+     "story of penicillin",
+     "the topic the whole passage tells"
+    ],
+    [
+     "The next challenge",
+     "signals another stage in the same story"
+    ]
+   ],
+   "others": {
+    "0": "Resistance appears only in the last sentence of the passage; too narrow.",
+    "1": "Fleming is central only in paragraph 2; paragraphs 3 and 4 are about other scientists and about production, not his life.",
+    "2": "Drug companies are mentioned in one sentence of paragraph 4; too narrow."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one detail from a single paragraph.",
+   "trap": {
+    "bad": "The life and career of Alexander Fleming",
+    "badNote": "Fleming is the best-known name in the passage, so it feels like the topic.",
+    "good": "How penicillin was discovered and developed",
+    "goodNote": "Florey, Chain and the drug companies are also part of the story, so the topic is the medicine, not one man."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"unusual\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "strange",
+   "useful",
+   "tiny",
+   "dangerous"
+  ],
+  "answer": 0,
+  "explanation": "What Fleming saw was not what he normally saw on his dishes, so it was strange; the next sentence describes the surprising mold.",
+  "ex": {
+   "hint": "\"unusual\" = not usual → strange",
+   "evidence": "After returning from a vacation, he noticed something unusual on one of the glass dishes he had left on his workbench.",
+   "keys": [
+    "noticed something unusual"
+   ],
+   "check": "Split the word: un- (not) + usual, then test each option in the sentence.",
+   "why": "What Fleming saw was not what he normally saw on his dishes, so it was strange; the next sentence describes the surprising mold.",
+   "ws": [
+    [
+     "noticed",
+     "he saw something that stood out"
+    ],
+    [
+     "had begun to grow",
+     "the new, unexpected thing on the dish"
+    ]
+   ],
+   "others": {
+    "1": "The mold later proved useful, but \"unusual\" describes how it looked to him, not its value.",
+    "2": "The word says nothing about the size of what he saw; it describes how out of the ordinary it was.",
+    "3": "Nothing in the sentence says the dish was dangerous."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that keeps the meaning; prefixes such as un- help.",
+   "trap": {
+    "bad": "useful",
+    "badNote": "Readers know penicillin became useful, so they pick the meaning from the whole story.",
+    "good": "strange",
+    "goodNote": "The word only describes what he first noticed: something out of the ordinary."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": "unusual"
+ },
+ {
+  "id": "R08-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the mold on Fleming's dish",
+  "options": [
+   "had not been grown there on purpose",
+   "had been brought back from his vacation",
+   "was also harmful to human cells",
+   "was a new kind of bacteria"
+  ],
+  "answer": 0,
+  "explanation": "If Fleming had put the mold there himself, it would not have been unusual; he left the dish, and the mold appeared while he was away, so it grew by accident.",
+  "ex": {
+   "hint": "He \"noticed something unusual\" after a vacation → the mold got there by chance",
+   "evidence": "After returning from a vacation, he noticed something unusual on one of the glass dishes he had left on his workbench.",
+   "keys": [
+    "noticed something unusual",
+    "he had left on his workbench"
+   ],
+   "check": "Ask whether Fleming expected to find the mold or was surprised by it.",
+   "why": "If Fleming had put the mold there himself, it would not have been unusual; he left the dish, and the mold appeared while he was away, so it grew by accident.",
+   "ws": [
+    [
+     "unusual",
+     "he did not expect it"
+    ],
+    [
+     "lucky accident",
+     "paragraph 1 already calls the discovery an accident"
+    ]
+   ],
+   "others": {
+    "1": "The vacation tells when he saw the dish; nothing says he brought anything back.",
+    "2": "The passage says the mold killed bacteria; it says nothing about harm to human cells.",
+    "3": "The mold killed the bacteria; it was a mold of the genus Penicillium, not a bacterium."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that add new facts or reuse a word (vacation) with a different meaning.",
+   "trap": {
+    "bad": "had been brought back from his vacation",
+    "badNote": "The word \"vacation\" is right there in the sentence.",
+    "good": "had not been grown there on purpose",
+    "goodNote": "\"Unusual\" shows it was unexpected, not planned."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stable\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "pure",
+   "powerful",
+   "cheap",
+   "long-lasting"
+  ],
+  "answer": 3,
+  "explanation": "A substance that is stable stays the same over time; Fleming's penicillin did not last long enough in usable form to become a regular medicine.",
+  "ex": {
+   "hint": "not \"stable\" enough for regular use → it broke down; stable = long-lasting",
+   "evidence": "Penicillin was hard to separate from the liquid in which the mold grew, and the small amounts he could make were not stable enough for regular use.",
+   "keys": [
+    "not stable enough for regular use"
+   ],
+   "check": "Think about what a medicine needs in order to be used again and again: it must not change or break down.",
+   "why": "A substance that is stable stays the same over time; Fleming's penicillin did not last long enough in usable form to become a regular medicine.",
+   "ws": [
+    [
+     "not stable enough",
+     "it did not stay in a usable state"
+    ],
+    [
+     "regular use",
+     "use over and over, so it must keep well"
+    ]
+   ],
+   "others": {
+    "0": "Purity is a different problem, mentioned in \"hard to separate\"; stable does not mean pure.",
+    "1": "Penicillin was powerful enough to kill bacteria; the problem was that it did not last.",
+    "2": "Cost is never mentioned in this sentence."
+   },
+   "rule": "Choose the meaning that fits this sentence; a nearby idea (here, separating the substance) is often used as a trap.",
+   "trap": {
+    "bad": "pure",
+    "badNote": "The same sentence talks about separating penicillin, which sounds like purity.",
+    "good": "long-lasting",
+    "goodNote": "\"Regular use\" needs a medicine that stays unchanged over time."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": "stable"
+ },
+ {
+  "id": "R08-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"They\" in paragraph 3 refers to",
+  "options": [
+   "Howard Florey, Ernst Chain, and their team",
+   "Fleming's published findings",
+   "the small amounts of penicillin",
+   "the infected mice"
+  ],
+  "answer": 0,
+  "explanation": "The sentence before names the Oxford team led by Florey and Chain, and only people can develop methods, protect mice and test a drug on patients.",
+  "ex": {
+   "hint": "They developed ways to purify... → people who can do work → the Oxford team",
+   "evidence": "About ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the problem. They developed ways to purify the substance",
+   "keys": [
+    "a team at Oxford University led by Howard Florey and Ernst Chain",
+    "They developed"
+   ],
+   "check": "Look at the sentence just before \"They\" and find the plural noun that could develop and test something.",
+   "why": "The sentence before names the Oxford team led by Florey and Chain, and only people can develop methods, protect mice and test a drug on patients.",
+   "ws": [
+    [
+     "took up the problem",
+     "the team is the subject just before \"They\""
+    ],
+    [
+     "developed",
+     "an action only people can do"
+    ]
+   ],
+   "others": {
+    "1": "Findings are plural but cannot develop ways to purify a substance.",
+    "2": "The small amounts were the problem, not the ones solving it.",
+    "3": "The mice come after the pronoun and were the ones protected, not the ones doing the work."
+   },
+   "rule": "For reference questions, go back to the nearest earlier noun that matches in number and makes sense with the verb.",
+   "trap": {
+    "bad": "the infected mice",
+    "badNote": "\"Mice\" is plural and appears in the same sentence.",
+    "good": "the Oxford team",
+    "goodNote": "The mice were tested; they did not develop anything."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": "They developed"
+ },
+ {
+  "id": "R08-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something the Oxford team did?",
+  "options": [
+   "Found ways to purify penicillin",
+   "Found the mold on a glass dish",
+   "Showed that penicillin protected mice",
+   "Began testing it on human patients"
+  ],
+  "answer": 1,
+  "explanation": "Purifying, protecting mice and testing on patients are all in the list; finding the mold on a glass dish was Fleming's discovery in London in paragraph 2.",
+  "ex": {
+   "hint": "Three actions listed for the Oxford team; the mold on the dish = Fleming in paragraph 2",
+   "evidence": "They developed ways to purify the substance, showed that it could protect infected mice, and soon began testing it on human patients with encouraging results.",
+   "keys": [
+    "purify the substance",
+    "protect infected mice",
+    "testing it on human patients"
+   ],
+   "check": "Find the sentence that lists the Oxford team's actions and tick off each option.",
+   "why": "Purifying, protecting mice and testing on patients are all in the list; finding the mold on a glass dish was Fleming's discovery in London in paragraph 2.",
+   "ws": [
+    [
+     "They developed ... showed ... began testing",
+     "a list of the team's three actions"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"developed ways to purify the substance.\"",
+    "2": "Stated: \"showed that it could protect infected mice.\"",
+    "3": "Stated: \"began testing it on human patients.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options in the passage; the one left over, or said of someone else, is the answer.",
+   "trap": {
+    "bad": "Began testing it on human patients",
+    "badNote": "It comes at the end of a long sentence and is easy to miss.",
+    "good": "Found the mold on a glass dish",
+    "goodNote": "That was Fleming, in a different paragraph."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how was penicillin produced in large quantities during the Second World War?",
+  "options": [
+   "By growing bacteria on glass dishes",
+   "By making it in hospital laboratories in London",
+   "By separating it from the blood of infected mice",
+   "By growing the mold in huge tanks"
+  ],
+  "answer": 3,
+  "explanation": "The passage says scientists and drug companies in the United States grew the mold in huge tanks to make penicillin on a large scale.",
+  "ex": {
+   "hint": "\"large quantities\" → paragraph 4 → \"grow the mold in huge tanks\"",
+   "evidence": "During the Second World War, British and American scientists worked with drug companies in the United States to grow the mold in huge tanks.",
+   "keys": [
+    "grow the mold in huge tanks"
+   ],
+   "check": "Scan paragraph 4 for \"large quantities\" and read the sentence after it.",
+   "why": "The passage says scientists and drug companies in the United States grew the mold in huge tanks to make penicillin on a large scale.",
+   "ws": [
+    [
+     "The next challenge was producing penicillin in large quantities",
+     "introduces the answer in the next sentence"
+    ]
+   ],
+   "others": {
+    "0": "Glass dishes are where Fleming first saw the mold, and bacteria do not make penicillin.",
+    "1": "London is where Fleming worked in 1928; large-scale production was in the United States.",
+    "2": "Mice were used to test penicillin, not to make it."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "By growing bacteria on glass dishes",
+    "badNote": "It reuses \"glass dishes\" and \"bacteria\" from paragraph 2.",
+    "good": "By growing the mold in huge tanks",
+    "goodNote": "It is the mold, not bacteria, and tanks, not dishes."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the Nobel Prize of 1945 recognized",
+  "options": [
+   "only Fleming's original observation",
+   "both the discovery of penicillin and its development into a medicine",
+   "the drug companies that produced penicillin in tanks",
+   "the soldiers who were treated with penicillin"
+  ],
+  "answer": 1,
+  "explanation": "Fleming discovered penicillin and Florey and Chain made it usable, so a prize shared by all three honored both the discovery and the development.",
+  "ex": {
+   "hint": "Prize shared by Fleming (discovery) + Florey and Chain (development) → both parts honored",
+   "evidence": "In 1945, Fleming, Florey, and Chain shared the Nobel Prize for their work.",
+   "keys": [
+    "Fleming, Florey, and Chain shared"
+   ],
+   "check": "Remember what each winner did earlier in the passage.",
+   "why": "Fleming discovered penicillin and Florey and Chain made it usable, so a prize shared by all three honored both the discovery and the development.",
+   "ws": [
+    [
+     "shared",
+     "more than one person was honored"
+    ],
+    [
+     "Florey and Ernst Chain",
+     "the developers named in paragraph 3"
+    ]
+   ],
+   "others": {
+    "0": "The prize was shared, so it was not for Fleming alone.",
+    "2": "The companies are not named as winners.",
+    "3": "The soldiers were patients, not prize winners."
+   },
+   "rule": "To infer, connect facts from different parts of the passage; the answer is not written directly but must follow from what is written.",
+   "trap": {
+    "bad": "only Fleming's original observation",
+    "badNote": "Fleming is the first name listed and the famous discoverer.",
+    "good": "discovery and development",
+    "goodNote": "Florey and Chain, the developers, shared the prize."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe the first tests of purified penicillin on living creatures?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 says the Oxford team purified penicillin, showed it protected infected mice and then tested it on patients.",
+  "ex": {
+   "hint": "mice + human patients = living creatures → paragraph 3",
+   "evidence": "They developed ways to purify the substance, showed that it could protect infected mice, and soon began testing it on human patients with encouraging results.",
+   "keys": [
+    "protect infected mice",
+    "testing it on human patients"
+   ],
+   "check": "Look for words about tests on animals or people.",
+   "why": "Paragraph 3 says the Oxford team purified penicillin, showed it protected infected mice and then tested it on patients.",
+   "ws": [
+    [
+     "purify",
+     "the penicillin in these tests was purified"
+    ],
+    [
+     "mice",
+     "the first living creatures it was tested on"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 introduces penicillin and the world before it.",
+    "1": "Paragraph 2 describes the mold killing bacteria on a dish, not tests on animals or people.",
+    "3": "Paragraph 4 describes mass production and treating soldiers, after the first tests."
+   },
+   "rule": "For location questions, turn the question into key ideas (here: first tests on animals or people) and check each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It mentions penicillin treating wounded soldiers, who are living creatures.",
+    "good": "Paragraph 3",
+    "goodNote": "The soldiers came later; the first tests were on mice and patients."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Fleming's warning about resistance can best be described as",
+  "options": [
+   "doubtful",
+   "amused",
+   "approving",
+   "indifferent"
+  ],
+  "answer": 2,
+  "explanation": "By calling the warning \"remarkably relevant today,\" the author shows agreement and respect for Fleming's foresight.",
+  "ex": {
+   "hint": "\"remains remarkably relevant today\" → the author thinks the warning was right → approving",
+   "evidence": "Fleming also warned that bacteria could become resistant to the drug if it were used carelessly, a warning that remains remarkably relevant today.",
+   "keys": [
+    "remains remarkably relevant today"
+   ],
+   "check": "Find the words the author uses to describe the warning itself.",
+   "why": "By calling the warning \"remarkably relevant today,\" the author shows agreement and respect for Fleming's foresight.",
+   "ws": [
+    [
+     "remarkably relevant",
+     "a positive judgment by the author"
+    ]
+   ],
+   "others": {
+    "0": "Doubt would need words such as \"questionable\"; the author supports the warning.",
+    "1": "Nothing in the sentence is humorous.",
+    "3": "\"Remarkably\" shows the author cares about the point, so the attitude is not indifferent."
+   },
+   "rule": "For tone questions, look for the author's own judging words (adjectives and adverbs), not the facts reported.",
+   "trap": {
+    "bad": "doubtful",
+    "badNote": "A warning sounds negative, so readers pick a negative attitude.",
+    "good": "approving",
+    "goodNote": "The warning is negative, but the author's view of it is positive."
+   }
+  },
+  "passage": "R08-P1",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How vaccines prepare the immune system to fight future infections",
+   "Why some pathogens change too quickly for vaccines to work",
+   "The differences between B cells and T cells in the blood",
+   "How newborn babies are protected from dangerous diseases"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph explains one stage of the same process: a vaccine shows the body a harmless antigen, memory cells form, and those cells give fast protection against the real pathogen later.",
+  "ex": {
+   "hint": "P1 problem (slow first response) → P2 what a vaccine contains → P3 memory cells form → P4 fast protection later → how vaccines train immunity",
+   "evidence": "Vaccines exploit a second feature of the immune system, its ability to remember invaders it has already met.",
+   "keys": [
+    "Vaccines exploit",
+    "its ability to remember invaders"
+   ],
+   "check": "Read the first and last sentences of each paragraph and find the one idea all four paragraphs share.",
+   "why": "Every paragraph explains one stage of the same process: a vaccine shows the body a harmless antigen, memory cells form, and those cells give fast protection against the real pathogen later.",
+   "ws": [
+    [
+     "Vaccines exploit",
+     "the passage's focus is introduced"
+    ],
+    [
+     "memory cells",
+     "the key idea that links paragraphs 3 and 4"
+    ]
+   ],
+   "others": {
+    "1": "Fast-changing pathogens appear only in the last sentence, so this is too narrow.",
+    "2": "B cells and T cells are described in paragraph 3 only, as part of the larger process.",
+    "3": "Newborn babies are one example in paragraph 4, not the topic of the passage."
+   },
+   "rule": "The main idea must cover the whole passage; an option that matches only one sentence or one paragraph is too narrow.",
+   "trap": {
+    "bad": "The differences between B cells and T cells",
+    "badNote": "Paragraph 3 is full of technical detail about these cells, so it feels important.",
+    "good": "How vaccines prepare the immune system",
+    "goodNote": "Only this option fits all four paragraphs."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exploit\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "damage",
+   "avoid",
+   "make use of",
+   "weaken"
+  ],
+  "answer": 2,
+  "explanation": "Vaccines work by taking advantage of the body's memory for invaders, so \"exploit\" here means \"make use of.\"",
+  "ex": {
+   "hint": "Vaccines \"exploit\" the immune system's ability to remember → they make use of it",
+   "evidence": "Vaccines exploit a second feature of the immune system, its ability to remember invaders it has already met.",
+   "keys": [
+    "exploit",
+    "its ability to remember"
+   ],
+   "check": "Replace the word with each option and see which one keeps the sentence's positive, practical meaning.",
+   "why": "Vaccines work by taking advantage of the body's memory for invaders, so \"exploit\" here means \"make use of.\"",
+   "ws": [
+    [
+     "a second feature",
+     "something useful that vaccines rely on"
+    ],
+    [
+     "ability to remember",
+     "the feature is a strength, not a weakness"
+    ]
+   ],
+   "others": {
+    "0": "Vaccines do not harm the immune system's memory; they depend on it.",
+    "1": "Vaccines do not avoid this feature; the whole passage shows them relying on it.",
+    "3": "Vaccines strengthen protection; they do not weaken the body's memory."
+   },
+   "rule": "For vocabulary questions, use the surrounding sentence, not the word's most common or negative sense; put each option into the sentence and check the meaning.",
+   "trap": {
+    "bad": "damage",
+    "badNote": "\"Exploit\" often has a negative sense, as in exploiting workers.",
+    "good": "make use of",
+    "goodNote": "Here vaccines take advantage of a helpful ability, so the sense is neutral."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": "exploit"
+ },
+ {
+  "id": "R08-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"genuine\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "real",
+   "serious",
+   "sudden",
+   "common"
+  ],
+  "answer": 0,
+  "explanation": "\"As if\" contrasts the harmless vaccine with a true infection, so \"genuine\" means \"real.\"",
+  "ex": {
+   "hint": "The body responds \"as if a genuine infection were under way\" → as if it were a real one",
+   "evidence": "In each case, the immune system detects the foreign material, called an antigen, and responds as if a genuine infection were under way.",
+   "keys": [
+    "as if",
+    "genuine infection"
+   ],
+   "check": "Notice \"as if\": the vaccine is not a true infection, but the body acts as though it were.",
+   "why": "\"As if\" contrasts the harmless vaccine with a true infection, so \"genuine\" means \"real.\"",
+   "ws": [
+    [
+     "as if",
+     "what follows is not actually happening"
+    ],
+    [
+     "harmless version",
+     "the vaccine itself is not a real infection"
+    ]
+   ],
+   "others": {
+    "1": "The contrast is between fake and real, not between mild and serious.",
+    "2": "Nothing in the sentence is about how quickly the infection starts.",
+    "3": "The sentence is not about how often infections happen."
+   },
+   "rule": "Look for contrast signals such as \"as if\" near the word; they often show its meaning by telling you what it is not.",
+   "trap": {
+    "bad": "serious",
+    "badNote": "A real infection is usually serious, so the words seem related.",
+    "good": "real",
+    "goodNote": "\"As if\" sets a harmless vaccine against a true infection."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": "genuine"
+ },
+ {
+  "id": "R08-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"They\" in paragraph 3 refers to",
+  "options": [
+   "antibodies",
+   "infected cells",
+   "antigens",
+   "memory cells"
+  ],
+  "answer": 3,
+  "explanation": "The sentence before \"They\" ends with \"memory cells,\" and \"memory cells can survive for years\" makes sense and matches paragraph 4, where these cells still recognize the pathogen later.",
+  "ex": {
+   "hint": "\"...remain in the body as memory cells. They can survive for years\" → They = memory cells",
+   "evidence": "Once the threat has passed, most of these cells die off, but a small number remain in the body as memory cells. They can survive for years, and in some cases for a lifetime.",
+   "keys": [
+    "memory cells",
+    "They can survive"
+   ],
+   "check": "Look at the plural noun just before the pronoun and test it in its place.",
+   "why": "The sentence before \"They\" ends with \"memory cells,\" and \"memory cells can survive for years\" makes sense and matches paragraph 4, where these cells still recognize the pathogen later.",
+   "ws": [
+    [
+     "a small number remain",
+     "the cells that stay behind"
+    ],
+    [
+     "for a lifetime",
+     "describes long-lasting memory cells"
+    ]
+   ],
+   "others": {
+    "0": "Antibodies are mentioned at the start of the paragraph, far from the pronoun, and the passage does not say they last for years.",
+    "1": "Infected cells are killed by T cells, so they do not survive for years.",
+    "2": "Antigens are the foreign material the body attacks, not something that remains to protect it."
+   },
+   "rule": "For reference questions, check the nearest earlier noun that agrees in number, then put it in place of the pronoun to confirm the meaning.",
+   "trap": {
+    "bad": "antibodies",
+    "badNote": "Antibodies are the best-known part of immunity and appear in the same paragraph.",
+    "good": "memory cells",
+    "goodNote": "They are the noun right before the pronoun, and only they survive for years."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": "They can survive"
+ },
+ {
+  "id": "R08-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as something a vaccine may contain?",
+  "options": [
+   "A weakened live virus",
+   "Antibodies taken from a recovered patient",
+   "A killed microbe",
+   "A single protein from the surface of a germ"
+  ],
+  "answer": 1,
+  "explanation": "Weakened viruses, killed microbes, and surface proteins are all listed; antibodies are mentioned only in paragraph 3, as something the body's own B cells release.",
+  "ex": {
+   "hint": "List in paragraph 2: weakened live viruses, killed microbes, a single surface protein → antibodies are not on it",
+   "evidence": "Some vaccines use weakened live viruses, others use killed microbes, and still others contain only a single protein from the surface of the germ.",
+   "keys": [
+    "weakened live viruses",
+    "killed microbes",
+    "a single protein from the surface"
+   ],
+   "check": "Find the list of vaccine contents in paragraph 2 and tick off each option.",
+   "why": "Weakened viruses, killed microbes, and surface proteins are all listed; antibodies are mentioned only in paragraph 3, as something the body's own B cells release.",
+   "ws": [
+    [
+     "Some vaccines use",
+     "a list of vaccine types begins"
+    ],
+    [
+     "still others",
+     "the last item in the list"
+    ]
+   ],
+   "others": {
+    "0": "Weakened live viruses are the first item in the list.",
+    "2": "Killed microbes are the second item in the list.",
+    "3": "A single protein from the surface of the germ is the third item in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and eliminate every option that appears; the one left is the answer.",
+   "trap": {
+    "bad": "A single protein from the surface of a germ",
+    "badNote": "It sounds too small to be a vaccine, so people think it was not mentioned.",
+    "good": "Antibodies taken from a recovered patient",
+    "goodNote": "Antibodies are made by the body in paragraph 3, not put into a vaccine."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that a person who meets a pathogen for the first time without a vaccine",
+  "options": [
+   "cannot produce any antibodies against it",
+   "will be protected by memory cells from birth",
+   "may become ill before the body can defend itself well",
+   "usually recovers faster than a vaccinated person"
+  ],
+  "answer": 2,
+  "explanation": "The body does build defenses on its own, but slowly, and the person can be sick while waiting, so illness may come before a strong defense.",
+  "ex": {
+   "hint": "First encounter is slow + a week or more to build defenses + can become ill → sick before defenses are ready",
+   "evidence": "It may take a week or more for the body to produce enough of the right defenses, and during that time a person can become seriously ill.",
+   "keys": [
+    "a week or more",
+    "during that time a person can become seriously ill"
+   ],
+   "check": "Read what paragraph 1 says about the body's first encounter with a new pathogen.",
+   "why": "The body does build defenses on its own, but slowly, and the person can be sick while waiting, so illness may come before a strong defense.",
+   "ws": [
+    [
+     "however, is often slow",
+     "a weakness of the first response"
+    ],
+    [
+     "during that time",
+     "the danger while the body is still preparing"
+    ]
+   ],
+   "others": {
+    "0": "The body does produce defenses; the problem is that it needs time, not that it cannot.",
+    "1": "Memory cells form only after an earlier exposure or a vaccine, not from birth.",
+    "3": "The passage says the vaccinated body responds faster, so this reverses the idea."
+   },
+   "rule": "An inference must follow from what the passage states; reject options that go further than the text or reverse it.",
+   "trap": {
+    "bad": "cannot produce any antibodies against it",
+    "badNote": "\"Slow\" is easy to misread as \"unable.\"",
+    "good": "may become ill before the body can defend itself well",
+    "goodNote": "The passage says the response is slow, not absent."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what do antibodies do?",
+  "options": [
+   "They attach to an antigen and mark the invader for destruction.",
+   "They direct the work of T cells during an infection.",
+   "They kill body cells that have already been infected.",
+   "They carry instructions that tell cells to make a protein."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 3 defines antibodies as proteins that attach to the antigen and mark the invader for destruction, which the option restates.",
+  "ex": {
+   "hint": "Antibodies = Y-shaped proteins that attach to the antigen and mark the invader",
+   "evidence": "During this response, white blood cells called B cells release antibodies, Y-shaped proteins that attach to the antigen and mark the invader for destruction.",
+   "keys": [
+    "antibodies",
+    "attach to the antigen and mark the invader for destruction"
+   ],
+   "check": "Scan for the word \"antibodies\" and read the phrase that describes them.",
+   "why": "Paragraph 3 defines antibodies as proteins that attach to the antigen and mark the invader for destruction, which the option restates.",
+   "ws": [
+    [
+     "Y-shaped proteins",
+     "a definition of antibodies follows"
+    ]
+   ],
+   "others": {
+    "1": "It is the T cells that help direct the response; antibodies do not direct T cells.",
+    "2": "Killing infected cells is the job of T cells, not antibodies.",
+    "3": "Instructions for making a protein are what mRNA vaccines deliver, in paragraph 2."
+   },
+   "rule": "For stated-detail questions, find the key word in the passage and match the option to what that exact sentence says, not to a nearby sentence about something else.",
+   "trap": {
+    "bad": "They kill body cells that have already been infected.",
+    "badNote": "This comes right after antibodies in the same paragraph.",
+    "good": "They attach to an antigen and mark the invader",
+    "goodNote": "The killing is done by T cells in the next sentence."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"launch\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "delay",
+   "observe",
+   "begin",
+   "measure"
+  ],
+  "answer": 2,
+  "explanation": "The memory cells recognize the pathogen and then start an attack that stops the infection, so \"launch\" means \"begin.\"",
+  "ex": {
+   "hint": "Memory cells recognize the pathogen \"and launch a fast, powerful attack\" → begin an attack",
+   "evidence": "If a vaccinated person is later exposed to the real pathogen, the memory cells recognize it almost at once and launch a fast, powerful attack, frequently stopping the infection before any symptoms appear.",
+   "keys": [
+    "recognize it almost at once",
+    "launch a fast, powerful attack"
+   ],
+   "check": "Put each option before \"a fast, powerful attack\" and see which makes sense.",
+   "why": "The memory cells recognize the pathogen and then start an attack that stops the infection, so \"launch\" means \"begin.\"",
+   "ws": [
+    [
+     "almost at once",
+     "the attack starts quickly"
+    ],
+    [
+     "stopping the infection",
+     "the attack actually happens"
+    ]
+   ],
+   "others": {
+    "0": "A delay would contradict \"almost at once\" and \"fast.\"",
+    "1": "The cells do more than watch; their attack stops the infection.",
+    "3": "Nothing is being measured; the cells are fighting the pathogen."
+   },
+   "rule": "For vocabulary questions, check the words around the target, such as \"at once\" and \"fast,\" to confirm the meaning you choose.",
+   "trap": {
+    "bad": "observe",
+    "badNote": "\"Recognize\" comes just before, so a word about seeing seems to fit.",
+    "good": "begin",
+    "goodNote": "The cells start an attack that stops the infection."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": "launch"
+ },
+ {
+  "id": "R08-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that if very few people in a community were vaccinated,",
+  "options": [
+   "newborn babies would develop memory cells more quickly",
+   "a pathogen could spread more easily, endangering newborns",
+   "booster doses would no longer be necessary for anyone",
+   "most pathogens would change into harmless forms"
+  ],
+  "answer": 1,
+  "explanation": "The passage links a large share of immune people to slower spread and protection for newborns, so a small share would mean easier spread and less protection for them.",
+  "ex": {
+   "hint": "Many immune people → pathogen has difficulty spreading → newborns shielded; so few immune → easier spread → newborns at risk",
+   "evidence": "When a large share of a community is immune, a pathogen has difficulty passing from person to person, which helps shield those who cannot be vaccinated, such as newborn babies.",
+   "keys": [
+    "When a large share of a community is immune",
+    "helps shield those who cannot be vaccinated"
+   ],
+   "check": "Read the sentence about a community and reverse its condition: what happens when the share of immune people is small?",
+   "why": "The passage links a large share of immune people to slower spread and protection for newborns, so a small share would mean easier spread and less protection for them.",
+   "ws": [
+    [
+     "has difficulty passing",
+     "many immune people slow the spread"
+    ],
+    [
+     "cannot be vaccinated",
+     "some people rely on others' immunity"
+    ]
+   ],
+   "others": {
+    "0": "Newborns are described as people who cannot be vaccinated; nothing says they form memory cells faster.",
+    "2": "Booster doses are needed because protection fades; low vaccination would not remove that need.",
+    "3": "The passage says some pathogens change quickly, not that they become harmless."
+   },
+   "rule": "For inference questions built on a condition, follow the cause-and-effect link in the passage and apply it to the opposite case; do not add new facts.",
+   "trap": {
+    "bad": "newborn babies would develop memory cells more quickly",
+    "badNote": "It repeats \"newborn babies\" and \"memory cells\" from the passage.",
+    "good": "a pathogen could spread more easily, endangering newborns",
+    "goodNote": "It reverses the stated condition and its result."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the discovery of B cells and T cells",
+   "the reasons newborn babies cannot be vaccinated",
+   "the way booster doses are scheduled for adults",
+   "how vaccines are updated for pathogens that change quickly"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by introducing pathogens that change quickly and vaccines that must be redesigned, so the next paragraph most likely explains how vaccines are updated.",
+  "ex": {
+   "hint": "Last sentence: some pathogens \"change so quickly that scientists must regularly redesign the vaccines\" → next: how that redesign works",
+   "evidence": "Not every pathogen stays the same, however, and some change so quickly that scientists must regularly redesign the vaccines that target them.",
+   "keys": [
+    "change so quickly",
+    "regularly redesign the vaccines"
+   ],
+   "check": "Read the last sentence of the passage and ask what new problem the writer has just raised.",
+   "why": "The passage ends by introducing pathogens that change quickly and vaccines that must be redesigned, so the next paragraph most likely explains how vaccines are updated.",
+   "ws": [
+    [
+     "however",
+     "a new complication is introduced at the end"
+    ],
+    [
+     "redesign the vaccines",
+     "the topic the writer is moving toward"
+    ]
+   ],
+   "others": {
+    "0": "B cells and T cells were covered in paragraph 3, and the passage has moved past them.",
+    "1": "Newborns are only an example of who benefits from others' immunity; the last sentence is not about them.",
+    "2": "Booster doses were mentioned earlier in paragraph 4, before the final new idea."
+   },
+   "rule": "For a following-topic question, base your answer on the final sentence; writers usually end a passage by pointing to what comes next.",
+   "trap": {
+    "bad": "the way booster doses are scheduled for adults",
+    "badNote": "Boosters appear in the last paragraph, so the topic feels close.",
+    "good": "how vaccines are updated for pathogens that change quickly",
+    "goodNote": "Only this follows from the final sentence."
+   }
+  },
+  "passage": "R08-P2",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The discovery of gallium, scandium, and germanium",
+   "How Mendeleev organized the elements and successfully predicted new ones",
+   "Why atomic number replaced atomic weight in modern chemistry",
+   "The rivalry between Mendeleev and other early chemists"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces Mendeleev's arrangement, paragraph 2 explains how he built it, paragraph 3 describes his successful predictions, and paragraph 4 explains why those successes mattered.",
+  "ex": {
+   "hint": "Topic runs through all 4 paragraphs → Mendeleev's table + its predictions",
+   "evidence": "These successes transformed the periodic table from a convenient classification into a powerful scientific tool",
+   "keys": [
+    "These successes",
+    "periodic table",
+    "powerful scientific tool"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all of them.",
+   "why": "Paragraph 1 introduces Mendeleev's arrangement, paragraph 2 explains how he built it, paragraph 3 describes his successful predictions, and paragraph 4 explains why those successes mattered.",
+   "ws": [
+    [
+     "Mendeleev",
+     "the person discussed in every paragraph"
+    ],
+    [
+     "These successes",
+     "sums up the predictions that came true"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the three elements are only one part of paragraph 3.",
+    "2": "Too narrow: atomic number is mentioned only near the end of paragraph 4.",
+    "3": "No rivalry is described; earlier chemists are mentioned only briefly in paragraph 1."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph or one example.",
+   "trap": {
+    "bad": "The discovery of gallium, scandium, and germanium",
+    "badNote": "These names are specific and memorable, so they look important.",
+    "good": "Mendeleev's table and its successful predictions",
+    "goodNote": "Only this idea appears in every paragraph."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"recur\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "appear again",
+   "disappear",
+   "increase",
+   "combine"
+  ],
+  "answer": 0,
+  "explanation": "Behavior that shows up at regular intervals in a list is behavior that appears again and again, so \"recur\" means \"appear again.\"",
+  "ex": {
+   "hint": "\"recur at regular intervals\" → happen again and again",
+   "evidence": "similar chemical behavior seemed to recur at regular intervals when elements were listed by atomic weight",
+   "keys": [
+    "recur at regular intervals"
+   ],
+   "check": "Read the words after \"recur\": \"at regular intervals\" shows something repeating.",
+   "why": "Behavior that shows up at regular intervals in a list is behavior that appears again and again, so \"recur\" means \"appear again.\"",
+   "ws": [
+    [
+     "at regular intervals",
+     "signals repetition"
+    ]
+   ],
+   "others": {
+    "1": "Something that disappears could not be seen at regular intervals.",
+    "2": "Nothing in the sentence says the behavior grows larger.",
+    "3": "Elements combining is a different idea (paragraph 2), not the meaning of this word."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the clue words around it.",
+   "trap": {
+    "bad": "increase",
+    "badNote": "Atomic weight increases down the list, so \"increase\" seems to fit.",
+    "good": "appear again",
+    "goodNote": "\"at regular intervals\" describes repetition, not growth."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": "recur"
+ },
+ {
+  "id": "R08-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"distinguished\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "described",
+   "copied",
+   "delayed",
+   "set apart"
+  ],
+  "answer": 3,
+  "explanation": "The sentence names the feature that made Mendeleev's table different from earlier ones, so \"distinguished\" means \"set apart.\"",
+  "ex": {
+   "hint": "\"distinguished his table from earlier attempts\" → made it different",
+   "evidence": "What distinguished his table from earlier attempts was his willingness to trust the overall pattern more than individual measurements.",
+   "keys": [
+    "distinguished his table from earlier attempts"
+   ],
+   "check": "Notice \"from earlier attempts\": the sentence tells how his table differed from others.",
+   "why": "The sentence names the feature that made Mendeleev's table different from earlier ones, so \"distinguished\" means \"set apart.\"",
+   "ws": [
+    [
+     "from earlier attempts",
+     "a comparison: what made his table different"
+    ]
+   ],
+   "others": {
+    "0": "\"Described his table from earlier attempts\" makes no sense; the word is about difference, not description.",
+    "1": "The passage says his table was different, not copied from earlier attempts.",
+    "2": "Nothing about time or lateness is mentioned."
+   },
+   "rule": "Look at the structure around the word; \"X from Y\" after a verb often signals separation or difference.",
+   "trap": {
+    "bad": "described",
+    "badNote": "The sentence does describe his method, so \"described\" seems reasonable.",
+    "good": "set apart",
+    "goodNote": "\"from earlier attempts\" shows contrast, not description."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": "distinguished"
+ },
+ {
+  "id": "R08-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they marked\" in paragraph 2 refers to",
+  "options": [
+   "elements with comparable properties",
+   "earlier attempts",
+   "individual measurements",
+   "blank spaces"
+  ],
+  "answer": 3,
+  "explanation": "Mendeleev left blank spaces and insisted that those spaces stood for undiscovered elements; only \"blank spaces\" makes sense as the thing that marked missing elements.",
+  "ex": {
+   "hint": "\"left blank spaces ... they marked elements not yet discovered\" → they = blank spaces",
+   "evidence": "He also left blank spaces in the table, insisting that they marked elements that had not yet been discovered.",
+   "keys": [
+    "blank spaces",
+    "they marked"
+   ],
+   "check": "Look for the plural noun just before \"they\" in the same sentence.",
+   "why": "Mendeleev left blank spaces and insisted that those spaces stood for undiscovered elements; only \"blank spaces\" makes sense as the thing that marked missing elements.",
+   "ws": [
+    [
+     "He also left blank spaces",
+     "the nearest plural noun before \"they\""
+    ]
+   ],
+   "others": {
+    "0": "Known elements with comparable properties cannot mark elements that had not been discovered.",
+    "1": "Earlier attempts are in a different sentence and did not mark anything in his table.",
+    "2": "Measurements are discussed earlier; they did not stand for missing elements."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and check which one makes sense in the sentence.",
+   "trap": {
+    "bad": "elements with comparable properties",
+    "badNote": "The word \"elements\" appears right after \"they marked,\" so it feels connected.",
+    "good": "blank spaces",
+    "goodNote": "The spaces marked the elements; the elements did not mark themselves."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": "they marked"
+ },
+ {
+  "id": "R08-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, Mendeleev predicted all of the following about the missing elements EXCEPT",
+  "options": [
+   "the dates of their discovery",
+   "their approximate atomic weights",
+   "their densities",
+   "the compounds they would form"
+  ],
+  "answer": 0,
+  "explanation": "The passage lists atomic weights, densities, and compounds as his predictions; the discovery dates are given as historical facts, not as things he predicted.",
+  "ex": {
+   "hint": "List in paragraph 3: atomic weights, densities, compounds → dates not predicted",
+   "evidence": "including their approximate atomic weights, densities, and the compounds they would form",
+   "keys": [
+    "approximate atomic weights",
+    "densities",
+    "the compounds they would form"
+   ],
+   "check": "Find the list after \"including\" and tick off each option.",
+   "why": "The passage lists atomic weights, densities, and compounds as his predictions; the discovery dates are given as historical facts, not as things he predicted.",
+   "ws": [
+    [
+     "including",
+     "introduces the list of predicted properties"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"their approximate atomic weights.\"",
+    "2": "Stated: \"densities.\"",
+    "3": "Stated: \"the compounds they would form.\""
+   },
+   "rule": "For NOT/EXCEPT, find the list in the passage, cross out the three options that appear, and choose the one left.",
+   "trap": {
+    "bad": "the dates of their discovery",
+    "badNote": "Dates do appear in paragraph 3, so it feels mentioned.",
+    "good": "The dates are history, not predictions",
+    "goodNote": "They come after \"Gallium was isolated,\" not in the list of predictions."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the first measurement of gallium's density",
+  "options": [
+   "agreed exactly with Mendeleev's prediction",
+   "was less accurate than a later measurement",
+   "was carried out by Mendeleev himself",
+   "caused Mendeleev to change his prediction"
+  ],
+  "answer": 1,
+  "explanation": "The later, more careful measurement confirmed Mendeleev's value, so the first measurement, which disagreed with it, must have been less accurate.",
+  "ex": {
+   "hint": "First value disagreed; later careful value confirmed prediction → first one was inaccurate",
+   "evidence": "When the first measurement of gallium's density disagreed with his prediction, Mendeleev suggested that the sample had been impure; a more careful measurement later confirmed the value he had proposed.",
+   "keys": [
+    "disagreed with his prediction",
+    "a more careful measurement later confirmed"
+   ],
+   "check": "Compare the first measurement with the later one.",
+   "why": "The later, more careful measurement confirmed Mendeleev's value, so the first measurement, which disagreed with it, must have been less accurate.",
+   "ws": [
+    [
+     "a more careful measurement",
+     "implies the first was less careful"
+    ],
+    [
+     "disagreed",
+     "the first value did not match"
+    ]
+   ],
+   "others": {
+    "0": "The first measurement disagreed with his prediction.",
+    "2": "Mendeleev only commented on the sample; nothing says he measured it.",
+    "3": "He kept his value and blamed the sample, and the later result confirmed it."
+   },
+   "rule": "An inference is not stated directly but must follow from what the passage says; reject options that go beyond or against the text.",
+   "trap": {
+    "bad": "caused Mendeleev to change his prediction",
+    "badNote": "Usually a scientist revises a prediction when data disagree.",
+    "good": "It was less accurate than a later measurement",
+    "goodNote": "Mendeleev trusted his value, and the careful remeasurement proved him right."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, Mendeleev's successful predictions made the periodic table more important because",
+  "options": [
+   "they proved that measured atomic weights were always reliable",
+   "they ended every disagreement among chemists about elements",
+   "they showed the table was mainly useful for teaching students",
+   "correctly forecasting undiscovered facts is more persuasive than merely summarizing known ones"
+  ],
+  "answer": 3,
+  "explanation": "The author says the table became a powerful tool because a theory that predicts unknown facts carries far more weight than one that only summarizes known facts.",
+  "ex": {
+   "hint": "\"because\" in the first sentence of paragraph 4 → predicting unknown facts carries more weight",
+   "evidence": "because a theory that correctly foretells unknown facts carries far more weight than one that only summarizes known ones",
+   "keys": [
+    "correctly foretells unknown facts",
+    "carries far more weight"
+   ],
+   "check": "Read the clause after \"because\" in the first sentence of paragraph 4.",
+   "why": "The author says the table became a powerful tool because a theory that predicts unknown facts carries far more weight than one that only summarizes known facts.",
+   "ws": [
+    [
+     "because",
+     "introduces the stated reason"
+    ],
+    [
+     "carries far more weight",
+     "means is more convincing"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 says Mendeleev doubted some accepted atomic weights, so they were not always reliable.",
+    "1": "The passage never says all disagreement ended.",
+    "2": "The table moved beyond a classification for teaching; it became a scientific tool."
+   },
+   "rule": "For a stated-detail question, find the key word of the question in the named paragraph and match the option to a paraphrase of that sentence.",
+   "trap": {
+    "bad": "they showed the table was mainly useful for teaching students",
+    "badNote": "Paragraph 1 says he made the table for his students.",
+    "good": "correctly forecasting undiscovered facts is more persuasive than merely summarizing known ones",
+    "goodNote": "Paragraph 4 says a theory that correctly foretells unknown facts carries far more weight than one that only summarizes known ones."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author state that Mendeleev \"never knew why his arrangement worked\"?",
+  "options": [
+   "To criticize Mendeleev for doing careless research",
+   "To suggest that his predictions were merely lucky",
+   "To contrast the table's success with its creator's limited knowledge",
+   "To show that later physicists rejected his table"
+  ],
+  "answer": 2,
+  "explanation": "Right after describing the table's great success, the author uses \"Ironically\" to point out the contrast: the system worked, but its creator did not know the reason behind it.",
+  "ex": {
+   "hint": "\"Ironically\" → success vs. not knowing the reason",
+   "evidence": "Ironically, Mendeleev never knew why his arrangement worked.",
+   "keys": [
+    "Ironically",
+    "never knew why"
+   ],
+   "check": "Notice the word \"Ironically\" and what it is contrasted with in the sentence before.",
+   "why": "Right after describing the table's great success, the author uses \"Ironically\" to point out the contrast: the system worked, but its creator did not know the reason behind it.",
+   "ws": [
+    [
+     "Ironically",
+     "signals a surprising contrast"
+    ]
+   ],
+   "others": {
+    "0": "The author praises his methods and never calls his research careless.",
+    "1": "His predictions came from a pattern he trusted and were confirmed in detail; the author does not call them luck.",
+    "3": "Physicists explained his table and gave the modern table its foundation; they did not reject it."
+   },
+   "rule": "For author's purpose, ask what job the sentence does in the paragraph (contrast, example, support), not only what it says.",
+   "trap": {
+    "bad": "To suggest that his predictions were merely lucky",
+    "badNote": "If he did not know why it worked, success might seem like luck.",
+    "good": "Contrast success with limited knowledge",
+    "goodNote": "\"Ironically\" marks a contrast, and the passage credits his careful reasoning."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, the work of physicists in the early twentieth century",
+  "options": [
+   "showed that Mendeleev's table had to be abandoned",
+   "proved that atomic weight was the best basis for the table",
+   "identified the property that truly determines an element's place",
+   "led directly to the discovery of gallium and germanium"
+  ],
+  "answer": 2,
+  "explanation": "Physicists showed that atomic number, not atomic weight, is the true organizing principle, that is, the property that really decides where an element belongs.",
+  "ex": {
+   "hint": "\"true organizing principle is atomic number\" → they found the real basis",
+   "evidence": "Only in the early twentieth century did physicists show that the true organizing principle is atomic number, the number of protons in an atom's nucleus, rather than atomic weight.",
+   "keys": [
+    "the true organizing principle is atomic number",
+    "rather than atomic weight"
+   ],
+   "check": "Find \"physicists\" in paragraph 4 and read what they showed.",
+   "why": "Physicists showed that atomic number, not atomic weight, is the true organizing principle, that is, the property that really decides where an element belongs.",
+   "ws": [
+    [
+     "the true organizing principle",
+     "the real basis of the order"
+    ],
+    [
+     "rather than",
+     "rejects atomic weight"
+    ]
+   ],
+   "others": {
+    "0": "Their finding explained the table and became the modern table's foundation; it did not replace it.",
+    "1": "The passage says the principle is atomic number \"rather than atomic weight.\"",
+    "3": "Gallium and germanium were found in the nineteenth century, before this work."
+   },
+   "rule": "In a stated-detail question, watch for options that reverse the passage (\"rather than\") or mix up times.",
+   "trap": {
+    "bad": "proved that atomic weight was the best basis for the table",
+    "badNote": "\"atomic weight\" is in the sentence, and Mendeleev used it.",
+    "good": "Atomic number is the true principle",
+    "goodNote": "\"rather than atomic weight\" rules out atomic weight."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": null
+ },
+ {
+  "id": "R08-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention tellurium and iodine in paragraph 4?",
+  "options": [
+   "To show that Mendeleev made errors that were never corrected",
+   "To illustrate an irregularity in Mendeleev's order that was later explained",
+   "To name two of the elements whose existence Mendeleev predicted",
+   "To explain why some elements do not combine with oxygen"
+  ],
+  "answer": 1,
+  "explanation": "The pair is an example of the few places where Mendeleev broke the atomic-weight order, an irregularity that atomic number later explained.",
+  "ex": {
+   "hint": "\"such as tellurium before iodine\" = example of heavier-before-lighter, explained by atomic number",
+   "evidence": "This finding explained the few places where Mendeleev had put a heavier element ahead of a lighter one, such as tellurium before iodine",
+   "keys": [
+    "explained the few places",
+    "a heavier element ahead of a lighter one",
+    "such as"
+   ],
+   "check": "Read what the sentence says about \"such as\": tellurium and iodine are an example of something.",
+   "why": "The pair is an example of the few places where Mendeleev broke the atomic-weight order, an irregularity that atomic number later explained.",
+   "ws": [
+    [
+     "such as",
+     "introduces an example"
+    ],
+    [
+     "explained",
+     "the irregularity now had a reason"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the finding explained these placements, so they were not uncorrected errors.",
+    "2": "The predicted elements were gallium, scandium, and germanium (paragraph 3).",
+    "3": "Combining with oxygen is mentioned in paragraph 2 and has nothing to do with this example."
+   },
+   "rule": "When an author names specific items after \"such as\" or \"for example,\" the purpose is usually to illustrate the general point just stated.",
+   "trap": {
+    "bad": "To show that Mendeleev made errors that were never corrected",
+    "badNote": "Putting a heavier element first looks like breaking his own rule.",
+    "good": "An irregularity that atomic number explained",
+    "goodNote": "\"This finding explained\" shows the order was right after all."
+   }
+  },
+  "passage": "R08-P3",
+  "highlight": "tellurium before iodine"
+ },
+ {
+  "id": "R08-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and scientific career of Christian Doppler",
+   "The nature of sound waves and a change in pitch caused by motion",
+   "The reasons sound travels faster in solids than in gases",
+   "The use of Doppler radar in forecasting severe storms"
+  ],
+  "answer": 1,
+  "explanation": "The passage first explains how sound waves work and then devotes two paragraphs to the Doppler effect, the change in observed pitch when source and listener move relative to each other, and its uses.",
+  "ex": {
+   "hint": "P1-P2 what sound is → P3-P4 the Doppler effect and its uses → both halves",
+   "evidence": "the observed frequency of a wave should change whenever its source and its observer are moving relative to each other",
+   "keys": [
+    "observed frequency of a wave should change",
+    "moving relative to each other"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage first explains how sound waves work and then devotes two paragraphs to the Doppler effect, the change in observed pitch when source and listener move relative to each other, and its uses.",
+   "ws": [
+    [
+     "Sound is a mechanical wave",
+     "paragraph 1 sets up the basic idea of sound"
+    ],
+    [
+     "The Doppler effect",
+     "paragraphs 3-4 focus on this effect"
+    ]
+   ],
+   "others": {
+    "0": "Doppler is named only once, for his proposal; the passage says nothing about his life or career.",
+    "2": "The speed of sound in different media is a detail of paragraph 2 only, too narrow for the whole passage.",
+    "3": "Doppler radar is one of several uses listed in paragraph 4, too narrow to be the main idea."
+   },
+   "rule": "The main idea covers every paragraph; an option drawn from only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The life and scientific career of Christian Doppler",
+    "badNote": "His name appears in the effect's name and in paragraph 3.",
+    "good": "Sound waves and the pitch change caused by motion",
+    "goodNote": "Paragraphs 1-2 explain sound; paragraphs 3-4 explain the effect."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"merely\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "rapidly",
+   "gradually",
+   "only",
+   "rarely"
+  ],
+  "answer": 2,
+  "explanation": "\"Merely\" means \"only\" or \"just\": the molecule does nothing more than vibrate in place, in contrast with the regions that travel outward.",
+  "ex": {
+   "hint": "\"regions travel outward ... although each molecule merely oscillates\" → it does only that, nothing more",
+   "evidence": "although each molecule merely oscillates around a fixed position",
+   "keys": [
+    "although",
+    "merely oscillates"
+   ],
+   "check": "Notice the contrast word \"although\": the regions travel far, but each molecule does no more than move back and forth.",
+   "why": "\"Merely\" means \"only\" or \"just\": the molecule does nothing more than vibrate in place, in contrast with the regions that travel outward.",
+   "ws": [
+    [
+     "although",
+     "contrast: the waves travel, the molecules do not"
+    ],
+    [
+     "fixed position",
+     "the molecule stays in one place, it does only this"
+    ]
+   ],
+   "others": {
+    "0": "\"Rapidly\" describes speed; the sentence is about how limited the motion is, not how fast it is.",
+    "1": "\"Gradually\" means slowly over time; nothing in the sentence speaks of a slow change.",
+    "3": "\"Rarely\" means not often; the molecules oscillate constantly while the wave passes."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the logic of the sentence, especially any contrast signal.",
+   "trap": {
+    "bad": "rapidly",
+    "badNote": "Vibrations seem fast, so a speed word feels natural.",
+    "good": "only",
+    "goodNote": "\"Although\" contrasts traveling regions with a molecule that just moves in place."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": "merely"
+ },
+ {
+  "id": "R08-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the speed of sound depends mainly on",
+  "options": [
+   "the frequency at which the source vibrates",
+   "the loudness of the sound when it is produced",
+   "the distance between the source and the listener",
+   "the properties of the medium that carries it"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 states directly that the speed of sound is determined by the medium, and then adds that the kind of medium and its temperature make a difference.",
+  "ex": {
+   "hint": "\"determined by the medium rather than by the source\" → the medium",
+   "evidence": "The speed at which sound propagates is determined by the medium rather than by the source.",
+   "keys": [
+    "determined by the medium",
+    "rather than by the source"
+   ],
+   "check": "Scan paragraph 2 for the word \"speed\" and read what it is \"determined by\".",
+   "why": "Paragraph 2 states directly that the speed of sound is determined by the medium, and then adds that the kind of medium and its temperature make a difference.",
+   "ws": [
+    [
+     "rather than",
+     "rules out the source as the cause"
+    ],
+    [
+     "Temperature matters as well",
+     "a further property of the medium"
+    ]
+   ],
+   "others": {
+    "0": "Frequency is a feature of the source, and the passage says speed depends on the medium \"rather than\" the source.",
+    "1": "Loudness (amplitude) is discussed in paragraph 1 as something listeners perceive, not as a cause of speed.",
+    "2": "Distance is never given as a factor in how fast sound travels."
+   },
+   "rule": "For a stated detail, find the keyword of the question in the passage and match the option to the words around it, not to your own knowledge.",
+   "trap": {
+    "bad": "the frequency at which the source vibrates",
+    "badNote": "Frequency is a key term from paragraph 1 and sounds scientific.",
+    "good": "the properties of the medium",
+    "goodNote": "\"Rather than by the source\" excludes frequency."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "molecules",
+   "vibrations",
+   "liquids",
+   "solids"
+  ],
+  "answer": 0,
+  "explanation": "\"They do\" repeats the verb \"pass vibrations along,\" and the subject of that verb is \"molecules\": molecules in warm air pass vibrations along sooner than molecules in cold air.",
+  "ex": {
+   "hint": "\"molecules move ... and pass vibrations along sooner than they do\" → they = molecules",
+   "evidence": "in warm air, molecules move more rapidly and pass vibrations along sooner than they do in cold air",
+   "keys": [
+    "molecules move more rapidly and pass vibrations along",
+    "they do in cold air"
+   ],
+   "check": "Ask who does the action \"do\" stands for: \"pass vibrations along.\"",
+   "why": "\"They do\" repeats the verb \"pass vibrations along,\" and the subject of that verb is \"molecules\": molecules in warm air pass vibrations along sooner than molecules in cold air.",
+   "ws": [
+    [
+     "than they do",
+     "a comparison that repeats the earlier subject and verb"
+    ],
+    [
+     "in cold air",
+     "contrasts with \"in warm air,\" so the same subject is compared"
+    ]
+   ],
+   "others": {
+    "1": "Vibrations are the object being passed along; they cannot \"pass vibrations along\" themselves.",
+    "2": "Liquids are mentioned in the previous sentence, but the comparison here is between warm air and cold air.",
+    "3": "Solids belong to the earlier sentence about different media, not to the comparison about temperature."
+   },
+   "rule": "In a comparison with \"than ... do,\" the pronoun stands for the subject of the first verb, not the nearest noun.",
+   "trap": {
+    "bad": "vibrations",
+    "badNote": "It is the plural noun closest to \"they.\"",
+    "good": "molecules",
+    "goodNote": "\"They do\" = they pass vibrations along; only molecules do that."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": "they do"
+ },
+ {
+  "id": "R08-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"recedes\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "speeds up",
+   "turns around",
+   "moves away",
+   "grows louder"
+  ],
+  "answer": 2,
+  "explanation": "The two sentences are parallel opposites: approaching gives bunched compressions and higher pitch, so receding (moving away) gives stretched compressions and lower pitch.",
+  "ex": {
+   "hint": "\"If a source approaches ...\" vs \"If the source recedes ...\" → opposite of approaches",
+   "evidence": "If the source recedes, the compressions are stretched apart and the pitch seems lower.",
+   "keys": [
+    "If the source recedes",
+    "stretched apart"
+   ],
+   "check": "Compare this sentence with the one before it, which begins \"If a source approaches.\"",
+   "why": "The two sentences are parallel opposites: approaching gives bunched compressions and higher pitch, so receding (moving away) gives stretched compressions and lower pitch.",
+   "ws": [
+    [
+     "approaches",
+     "the opposite situation described in the sentence before"
+    ],
+    [
+     "pitch seems lower",
+     "the opposite result, so the opposite motion"
+    ]
+   ],
+   "others": {
+    "0": "Nothing here concerns a change in speed; the contrast is about direction, toward or away.",
+    "1": "Turning around is not the same as moving away; the passage describes a source that is simply going away from the listener.",
+    "3": "Loudness is not discussed in this sentence; the result is a lower pitch, not a louder sound."
+   },
+   "rule": "Parallel sentences often set up an opposite; use the paired word (approaches) to work out the unknown one.",
+   "trap": {
+    "bad": "speeds up",
+    "badNote": "The ambulance example involves a fast-moving vehicle.",
+    "good": "moves away",
+    "goodNote": "It is the opposite of \"approaches\" in the sentence before."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": "recedes"
+ },
+ {
+  "id": "R08-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention an ambulance in paragraph 3?",
+  "options": [
+   "To show that sirens are designed to change their tone",
+   "To explain why emergency vehicles travel at high speeds",
+   "To describe the equipment used in Buys Ballot's experiment",
+   "To give an everyday example of the effect just described"
+  ],
+  "answer": 3,
+  "explanation": "The author introduces the ambulance with \"The effect is familiar to anyone who,\" so it is a common experience that illustrates Doppler's explanation of rising and falling pitch.",
+  "ex": {
+   "hint": "\"The effect is familiar to anyone who ...\" → an everyday illustration",
+   "evidence": "The effect is familiar to anyone who has stood beside a road as an ambulance sped past: the siren's wail drops as the vehicle goes by, even though the siren itself never changes its tone.",
+   "keys": [
+    "The effect is familiar to anyone",
+    "the siren itself never changes its tone"
+   ],
+   "check": "Read the words that introduce the ambulance: what is \"familiar\"?",
+   "why": "The author introduces the ambulance with \"The effect is familiar to anyone who,\" so it is a common experience that illustrates Doppler's explanation of rising and falling pitch.",
+   "ws": [
+    [
+     "familiar to anyone",
+     "signals an everyday example"
+    ],
+    [
+     "The effect",
+     "points back to the idea just explained"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the opposite: the siren \"never changes its tone\"; only the heard pitch changes.",
+    "1": "Nothing is said about why ambulances drive fast; the speed only matters because the vehicle moves past the listener.",
+    "2": "Buys Ballot used horn players on a train, not an ambulance."
+   },
+   "rule": "For \"Why does the author mention X?\", look at the sentence that introduces X; words like \"for example\" or \"familiar\" signal an illustration.",
+   "trap": {
+    "bad": "To show that sirens are designed to change their tone",
+    "badNote": "The example does describe the siren's sound dropping.",
+    "good": "An everyday example of the effect",
+    "goodNote": "The siren's tone stays the same; only what listeners hear changes."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a driver sitting inside the ambulance would most likely hear",
+  "options": [
+   "the siren rise in pitch as the ambulance speeds up",
+   "the siren drop in pitch each time the ambulance passes someone",
+   "the siren at the same pitch the whole time",
+   "the siren grow lower in pitch but louder in volume"
+  ],
+  "answer": 2,
+  "explanation": "The pitch changes only when source and observer move relative to each other. The driver travels with the siren, so there is no relative motion, and the driver hears the siren's true, unchanging tone.",
+  "ex": {
+   "hint": "change only when source and observer move relative to each other → driver moves with siren → no change",
+   "evidence": "the observed frequency of a wave should change whenever its source and its observer are moving relative to each other",
+   "keys": [
+    "whenever",
+    "moving relative to each other"
+   ],
+   "check": "Decide whether the driver and the siren are moving relative to each other.",
+   "why": "The pitch changes only when source and observer move relative to each other. The driver travels with the siren, so there is no relative motion, and the driver hears the siren's true, unchanging tone.",
+   "ws": [
+    [
+     "relative to each other",
+     "the change needs motion between source and listener"
+    ],
+    [
+     "never changes its tone",
+     "the siren's own sound is steady"
+    ]
+   ],
+   "others": {
+    "0": "Speeding up does not create motion between the driver and the siren, since both are in the same vehicle.",
+    "1": "The drop in pitch is heard by the people beside the road, not by someone moving with the siren.",
+    "3": "The passage never links a lower pitch with greater loudness, and the driver would hear no change in pitch at all."
+   },
+   "rule": "An inference applies a stated rule to a new case; check the condition of the rule (here, relative motion) before choosing.",
+   "trap": {
+    "bad": "the siren drop in pitch each time the ambulance passes someone",
+    "badNote": "It repeats the roadside example in the passage.",
+    "good": "the same pitch the whole time",
+    "goodNote": "The driver and the siren move together, so there is no relative motion."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in the passage as a use of the Doppler effect?",
+  "options": [
+   "Measuring the speed of cars on a highway",
+   "Detecting rotation inside a storm",
+   "Finding blockages in blood vessels",
+   "Learning whether galaxies are approaching Earth"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 mentions storms, blood flow and the motion of stars and galaxies, but it never mentions measuring the speed of cars, even though that is a real-world use.",
+  "ex": {
+   "hint": "P4 lists storms, blood flow, stars/galaxies → traffic speed is not there",
+   "evidence": "Meteorologists use Doppler radar to measure the motion of raindrops within storms, revealing the rotation that may precede a tornado. Physicians rely on Doppler ultrasound to gauge the speed and direction of blood flowing through arteries, a noninvasive way of locating blockages. Because the principle applies to light as well as to sound, astronomers have employed it to establish whether distant stars and galaxies are moving toward or away from Earth.",
+   "keys": [
+    "the rotation that may precede a tornado",
+    "locating blockages",
+    "moving toward or away from Earth"
+   ],
+   "check": "Tick off each option against the list of uses in paragraph 4; the one you cannot find is the answer.",
+   "why": "Paragraph 4 mentions storms, blood flow and the motion of stars and galaxies, but it never mentions measuring the speed of cars, even though that is a real-world use.",
+   "ws": [
+    [
+     "Meteorologists",
+     "first use: storms"
+    ],
+    [
+     "Physicians",
+     "second use: blood flow"
+    ],
+    [
+     "astronomers",
+     "third use: stars and galaxies"
+    ]
+   ],
+   "others": {
+    "1": "Stated: Doppler radar reveals \"the rotation that may precede a tornado.\"",
+    "2": "Stated: Doppler ultrasound is \"a noninvasive way of locating blockages.\"",
+    "3": "Stated: astronomers learn \"whether distant stars and galaxies are moving toward or away from Earth.\""
+   },
+   "rule": "In a NOT question, the answer is the only option not found in the passage; answer from the text, not from what you know is true in real life.",
+   "trap": {
+    "bad": "Measuring the speed of cars on a highway",
+    "badNote": "Police radar really uses the Doppler effect, and roads appear in paragraph 3, so it feels mentioned.",
+    "good": "Not in the passage",
+    "goodNote": "Paragraph 4 names only storms, blood flow and stars and galaxies."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Doppler effect can best be described as",
+  "options": [
+   "doubtful about its accuracy",
+   "impressed by its range of uses",
+   "worried about its misuse",
+   "unsure about its origins"
+  ],
+  "answer": 1,
+  "explanation": "The author says the effect \"has proved far more than a roadside curiosity\" and then lists important uses in weather forecasting, medicine and astronomy, showing a positive, impressed view.",
+  "ex": {
+   "hint": "\"far more than a roadside curiosity\" + weather, medicine, astronomy → impressed",
+   "evidence": "The Doppler effect has proved far more than a roadside curiosity.",
+   "keys": [
+    "far more than",
+    "roadside curiosity"
+   ],
+   "check": "Look for evaluative words the author uses about the effect, especially at the start of paragraph 4.",
+   "why": "The author says the effect \"has proved far more than a roadside curiosity\" and then lists important uses in weather forecasting, medicine and astronomy, showing a positive, impressed view.",
+   "ws": [
+    [
+     "far more than",
+     "the author values it highly"
+    ],
+    [
+     "has proved",
+     "the usefulness is shown, not doubted"
+    ]
+   ],
+   "others": {
+    "0": "The author presents the effect as proven and tested (Buys Ballot's experiment), with no doubt about it.",
+    "2": "No misuse or danger is mentioned anywhere in the passage.",
+    "3": "The origin is stated plainly: Doppler proposed it in 1842; the author shows no uncertainty."
+   },
+   "rule": "Tone comes from the author's own evaluative words (far more, merely, surprisingly), not from the topic itself.",
+   "trap": {
+    "bad": "doubtful about its accuracy",
+    "badNote": "\"Curiosity\" can sound like something not taken seriously.",
+    "good": "impressed by its range of uses",
+    "goodNote": "\"Far more than\" a curiosity is praise, followed by many uses."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how Doppler first became interested in the study of sound",
+   "how tornado warnings from radar reach the public",
+   "why sound waves are unable to travel through a vacuum",
+   "how shifts in the color of starlight reveal the motion of galaxies"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by introducing a new point, that for light the shift shows up as a change in color; the next paragraph would most naturally explain how these color shifts reveal whether stars and galaxies are moving toward or away from Earth.",
+  "ex": {
+   "hint": "Last sentence: light shifts toward red or blue → next: how color shifts show galaxy motion",
+   "evidence": "In the case of light, however, the shift appears not as a change in pitch but as a change in color, toward the red or the blue end of the spectrum.",
+   "keys": [
+    "In the case of light",
+    "a change in color"
+   ],
+   "check": "Read the last sentence of the passage: what new idea does it open without finishing?",
+   "why": "The passage ends by introducing a new point, that for light the shift shows up as a change in color; the next paragraph would most naturally explain how these color shifts reveal whether stars and galaxies are moving toward or away from Earth.",
+   "ws": [
+    [
+     "however",
+     "turns to a new aspect, light instead of sound"
+    ],
+    [
+     "red or the blue end of the spectrum",
+     "a new idea left unexplained"
+    ]
+   ],
+   "others": {
+    "0": "Doppler's background belongs before his proposal in paragraph 3; the passage has moved well past it.",
+    "1": "Tornado detection is mentioned briefly in the middle of paragraph 4; the final sentence moves on to light.",
+    "2": "The vacuum point was already covered in paragraph 1, so it would not come next."
+   },
+   "rule": "The following paragraph usually develops the idea introduced in the last sentence of the passage.",
+   "trap": {
+    "bad": "how tornado warnings from radar reach the public",
+    "badNote": "Radar and tornadoes appear in the last paragraph.",
+    "good": "color shifts in starlight and galaxy motion",
+    "goodNote": "The final sentence introduces color shifts for light."
+   }
+  },
+  "passage": "R08-P4",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The discovery, explanation and later development of superconductivity",
+   "The career of the Dutch physicist Heike Kamerlingh Onnes",
+   "The use of superconducting magnets in modern hospitals",
+   "The search for cheaper ways to produce liquid helium"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph is about superconductivity: how it was found, how it was explained, and what has happened to it since, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "P1 discovery → P2 Meissner effect → P3 BCS explanation → P4 new materials and uses = the whole story of superconductivity",
+   "evidence": "Few discoveries in physics have been as unexpected as superconductivity, the complete disappearance of electrical resistance in certain materials cooled below a critical temperature",
+   "keys": [
+    "superconductivity",
+    "the complete disappearance of electrical resistance"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that all four share.",
+   "why": "Every paragraph is about superconductivity: how it was found, how it was explained, and what has happened to it since, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "Few discoveries in physics",
+     "the opening names the topic of the passage"
+    ],
+    [
+     "The puzzle was finally resolved",
+     "the middle explains the phenomenon"
+    ],
+    [
+     "Meanwhile",
+     "the end turns to later materials and uses"
+    ]
+   ],
+   "others": {
+    "1": "Kamerlingh Onnes appears only in paragraph 1; the passage does not describe his career.",
+    "2": "MRI scanners are one example in paragraph 4, so this is too narrow.",
+    "3": "Liquid helium is mentioned as a coolant, but the passage never discusses ways to produce it."
+   },
+   "rule": "The main idea must fit every paragraph; an option that matches one person or one example is too narrow.",
+   "trap": {
+    "bad": "The career of Kamerlingh Onnes",
+    "badNote": "His name and his experiment come first, so he looks central.",
+    "good": "Discovery, explanation and development of superconductivity",
+    "goodNote": "Only this also covers Meissner, BCS, the 1986 ceramics and MRI."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"anticipated\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "feared",
+   "measured",
+   "expected",
+   "reported"
+  ],
+  "answer": 2,
+  "explanation": "Physicists thought the resistance would fall gradually, but it did not; \"anticipated\" means \"expected\", the idea they had before the result.",
+  "ex": {
+   "hint": "\"as most physicists had anticipated\" = what they thought would happen → expected",
+   "evidence": "Rather than diminishing gradually, as most physicists had anticipated, the resistance plunged abruptly",
+   "keys": [
+    "Rather than",
+    "had anticipated"
+   ],
+   "check": "Replace the word with each option and see which one fits the contrast \"Rather than ... gradually\".",
+   "why": "Physicists thought the resistance would fall gradually, but it did not; \"anticipated\" means \"expected\", the idea they had before the result.",
+   "ws": [
+    [
+     "Rather than",
+     "the result was different from a prediction"
+    ],
+    [
+     "gradually",
+     "the predicted behavior"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests physicists were afraid of a gradual decline; \"feared\" adds an emotion the sentence does not have.",
+    "1": "The gradual decline did not happen, so physicists could not have measured it.",
+    "3": "A report describes what already happened, but the gradual decline never happened."
+   },
+   "rule": "For vocabulary questions, use the logic of the sentence (here a contrast between prediction and result) and test each option in the blank.",
+   "trap": {
+    "bad": "measured",
+    "badNote": "The sentence before says Onnes \"was measuring\", so the word seems to repeat that idea.",
+    "good": "expected",
+    "goodNote": "\"Rather than\" contrasts a prediction with what really happened."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": "anticipated"
+ },
+ {
+  "id": "R08-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"impede\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "hinder",
+   "attract",
+   "produce",
+   "accompany"
+  ],
+  "answer": 0,
+  "explanation": "Pairs flow without loss because imperfections do not scatter them; single electrons lose energy because the imperfections block them, so \"impede\" means \"hinder\".",
+  "ex": {
+   "hint": "imperfections scatter solitary electrons → they get in the way of them → hinder",
+   "evidence": "they are not scattered by the imperfections that impede solitary electrons, and the current consequently flows without loss",
+   "keys": [
+    "not scattered",
+    "impede",
+    "flows without loss"
+   ],
+   "check": "Ask what imperfections do to single electrons that they do not do to Cooper pairs.",
+   "why": "Pairs flow without loss because imperfections do not scatter them; single electrons lose energy because the imperfections block them, so \"impede\" means \"hinder\".",
+   "ws": [
+    [
+     "scattered",
+     "a sign of something blocking movement"
+    ],
+    [
+     "without loss",
+     "the opposite of being held back"
+    ]
+   ],
+   "others": {
+    "1": "Imperfections do not pull electrons toward them; the sentence is about blocking movement.",
+    "2": "Imperfections do not create electrons; the electrons are already moving through the metal.",
+    "3": "\"Accompany\" means to go along with, a neutral idea that ignores the contrast with flowing \"without loss\"."
+   },
+   "rule": "When a word is unfamiliar, use the contrast in the sentence: whatever the pairs avoid is what the word describes.",
+   "trap": {
+    "bad": "accompany",
+    "badNote": "Imperfections and electrons are in the metal together, so \"go along with\" seems possible.",
+    "good": "hinder",
+    "goodNote": "The pairs flow \"without loss\" because nothing hinders them."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": "impede"
+ },
+ {
+  "id": "R08-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they are not scattered\" in paragraph 3 refers to",
+  "options": [
+   "Bardeen, Cooper and Schrieffer",
+   "distortions of the crystal lattice",
+   "the imperfections in the metal",
+   "Cooper pairs"
+  ],
+  "answer": 3,
+  "explanation": "The sentence says the pairs move together and therefore are not scattered; \"they\" repeats \"these pairs\", which are the Cooper pairs named just before.",
+  "ex": {
+   "hint": "\"Because these pairs move in concert ..., they are not scattered\" → they = the pairs",
+   "evidence": "Because these pairs move in concert, behaving as a single coordinated quantum state, they are not scattered by the imperfections that impede solitary electrons",
+   "keys": [
+    "these pairs",
+    "they are not scattered"
+   ],
+   "check": "Find the plural noun at the start of the same sentence that is the subject of the \"Because\" clause.",
+   "why": "The sentence says the pairs move together and therefore are not scattered; \"they\" repeats \"these pairs\", which are the Cooper pairs named just before.",
+   "ws": [
+    [
+     "these pairs",
+     "the nearest plural subject that \"they\" picks up"
+    ],
+    [
+     "Because",
+     "the reason clause and the main clause share the same subject"
+    ]
+   ],
+   "others": {
+    "0": "The three physicists are the subject of \"They proposed\", an earlier sentence; scientists are not scattered inside a metal.",
+    "1": "The lattice distortions allow the pairs to form; they are not what moves through the metal.",
+    "2": "The imperfections are what would do the scattering, not what is scattered."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees with it and makes sense in the sentence; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "Bardeen, Cooper and Schrieffer",
+    "badNote": "The same paragraph uses \"They\" for the three scientists, and \"Cooper\" looks like a name.",
+    "good": "Cooper pairs",
+    "goodNote": "Only pairs of electrons can move through a metal and be scattered."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": "they are not scattered"
+ },
+ {
+  "id": "R08-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a use of superconducting wire?",
+  "options": [
+   "Producing magnetic fields for medical scanners",
+   "Guiding particles in large accelerators",
+   "Storing information in computers",
+   "Lifting experimental trains above their tracks"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 4 names three uses (MRI scanners, accelerators and experimental trains); computer memory does not appear anywhere in the passage.",
+  "ex": {
+   "hint": "P4 lists MRI scanners, accelerators, trains → computers are never mentioned",
+   "evidence": "coils of niobium-titanium wire generate the intense magnetic fields in hospital MRI scanners, steer particles around large accelerators and, in experimental trains, lift carriages above their guideways",
+   "keys": [
+    "hospital MRI scanners",
+    "steer particles around large accelerators",
+    "lift carriages above their guideways"
+   ],
+   "check": "Find the list of uses in paragraph 4 and tick off each option you can find there.",
+   "why": "Paragraph 4 names three uses (MRI scanners, accelerators and experimental trains); computer memory does not appear anywhere in the passage.",
+   "ws": [
+    [
+     "indispensable",
+     "introduces the list of uses"
+    ],
+    [
+     "steer particles",
+     "matches \"guiding particles\""
+    ]
+   ],
+   "others": {
+    "0": "Stated: the wire generates \"the intense magnetic fields in hospital MRI scanners\".",
+    "1": "Stated: the wire is used to \"steer particles around large accelerators\".",
+    "3": "Stated: \"in experimental trains\" the coils \"lift carriages above their guideways\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the three you can find are wrong answers, and the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Lifting experimental trains",
+    "badNote": "It sounds like science fiction, and the passage uses \"guideways\", not \"tracks\".",
+    "good": "Storing information in computers",
+    "goodNote": "Computers are never mentioned; trains are, in different words."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the discovery of superconductivity in copper oxides was important partly because these materials",
+  "options": [
+   "need no cooling of any kind",
+   "can be cooled with a less expensive substance",
+   "finally confirmed the BCS theory",
+   "have replaced metals in MRI scanners"
+  ],
+  "answer": 1,
+  "explanation": "Older superconductors needed liquid helium, \"a costly and scarce coolant\"; the new compounds work in liquid nitrogen, which is far cheaper, so they can be kept cold more cheaply.",
+  "ex": {
+   "hint": "helium = costly and scarce; new compounds work above the boiling point of nitrogen, \"far cheaper\" → cheaper cooling",
+   "evidence": "within a year related compounds were found to superconduct above the boiling point of liquid nitrogen, which is far cheaper to produce",
+   "keys": [
+    "above the boiling point of liquid nitrogen",
+    "far cheaper to produce"
+   ],
+   "check": "Compare what the paragraph says about liquid helium with what it says about liquid nitrogen.",
+   "why": "Older superconductors needed liquid helium, \"a costly and scarce coolant\"; the new compounds work in liquid nitrogen, which is far cheaper, so they can be kept cold more cheaply.",
+   "ws": [
+    [
+     "a costly and scarce coolant",
+     "the old problem"
+    ],
+    [
+     "far cheaper to produce",
+     "the advantage of the new materials"
+    ]
+   ],
+   "others": {
+    "0": "They still need liquid nitrogen, and no room-temperature claim \"has yet withstood independent scrutiny\".",
+    "2": "The passage says their mechanism \"remains contested\", so they did not confirm BCS; they even broke an assumption.",
+    "3": "The passage says the older metallic superconductors, niobium-titanium, are used in MRI scanners."
+   },
+   "rule": "An inference must follow from facts in the passage; reject options that go further than the text or that contradict it.",
+   "trap": {
+    "bad": "need no cooling of any kind",
+    "badNote": "\"High-temperature\" sounds like ordinary temperatures.",
+    "good": "can be cooled with a less expensive substance",
+    "goodNote": "They work above the boiling point of nitrogen, which is still very cold."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why does an ordinary copper wire waste some of the current it carries?",
+  "options": [
+   "The wire is too thin to carry a large current.",
+   "The metal pushes magnetic fields out of its interior.",
+   "The electrons in the metal separate into pairs.",
+   "Moving electrons bump into atoms and impurities."
+  ],
+  "answer": 3,
+  "explanation": "The passage says electrons collide with atoms and impurities and lose energy as heat, and \"therefore\" the wire wastes current; \"bump into\" restates \"collide with\".",
+  "ex": {
+   "hint": "\"collide with vibrating atoms and impurities ... as heat\" → \"therefore wastes\"",
+   "evidence": "electrons drifting through the metal continually collide with vibrating atoms and impurities, dissipating part of their energy as heat; even the finest wire therefore wastes some of the current it carries",
+   "keys": [
+    "collide with vibrating atoms and impurities",
+    "therefore wastes"
+   ],
+   "check": "Look for the cause that comes right before \"therefore wastes\".",
+   "why": "The passage says electrons collide with atoms and impurities and lose energy as heat, and \"therefore\" the wire wastes current; \"bump into\" restates \"collide with\".",
+   "ws": [
+    [
+     "therefore",
+     "the result of the cause just stated"
+    ],
+    [
+     "dissipating part of their energy as heat",
+     "how the energy is lost"
+    ]
+   ],
+   "others": {
+    "0": "The passage says \"even the finest wire\" wastes current; thinness is not given as the cause.",
+    "1": "Expelling magnetic fields is the Meissner effect of superconductors in paragraph 2, not a property of copper.",
+    "2": "Electron pairs belong to superconductors in paragraph 3; in ordinary metals electrons move alone."
+   },
+   "rule": "Stated detail answers usually restate the passage in other words; find the cause-and-effect signal and match the option to it.",
+   "trap": {
+    "bad": "The wire is too thin",
+    "badNote": "The phrase \"even the finest wire\" puts the idea of thin wire in your mind.",
+    "good": "Moving electrons bump into atoms",
+    "goodNote": "\"Bump into\" = \"collide with\"."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward claims of room-temperature superconductors can best be described as",
+  "options": [
+   "enthusiastic",
+   "indifferent",
+   "mocking",
+   "cautiously doubtful"
+  ],
+  "answer": 3,
+  "explanation": "The author says no claim has passed independent checking; \"yet\" leaves room for future success, so the tone is doubtful but careful, not scornful.",
+  "ex": {
+   "hint": "\"surface periodically, but none has yet withstood independent scrutiny\" → not proven yet = cautious doubt",
+   "evidence": "Claims of materials that superconduct at room temperature surface periodically, but none has yet withstood independent scrutiny",
+   "keys": [
+    "but none has yet withstood",
+    "independent scrutiny"
+   ],
+   "check": "Look at the words the author chooses after \"but\" when reporting the claims.",
+   "why": "The author says no claim has passed independent checking; \"yet\" leaves room for future success, so the tone is doubtful but careful, not scornful.",
+   "ws": [
+    [
+     "but",
+     "the author qualifies the claims"
+    ],
+    [
+     "yet",
+     "the door is left open for the future"
+    ]
+   ],
+   "others": {
+    "0": "The author does not praise the claims; the sentence stresses that none has been confirmed.",
+    "1": "The author takes a clear position by pointing out the lack of confirmation, and ends the passage on it, so this is not indifference.",
+    "2": "The language is neutral and scientific; there is no ridicule, and \"yet\" allows that a claim may one day be confirmed."
+   },
+   "rule": "Judge tone from the author's word choice; scientific writing that points out missing evidence is usually cautious or skeptical, not emotional.",
+   "trap": {
+    "bad": "mocking",
+    "badNote": "Saying that every claim failed can feel like dismissing them.",
+    "good": "cautiously doubtful",
+    "goodNote": "\"Not yet\" is careful doubt, not ridicule."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the BCS theory described in paragraph 3, what makes it possible for electrons to form pairs?",
+  "options": [
+   "The natural repulsion between electrons becomes stronger.",
+   "Slight distortions of the crystal lattice draw them together.",
+   "Magnetic fields are driven out of the material.",
+   "Impurities in the metal are removed by the cold."
+  ],
+  "answer": 1,
+  "explanation": "The theory says the lattice distortions allow electrons to pair up even though they normally repel; \"slight distortions\" restates \"subtle distortions\".",
+  "ex": {
+   "hint": "\"subtle distortions of the crystal lattice allow electrons ... to form ... Cooper pairs\"",
+   "evidence": "subtle distortions of the crystal lattice allow electrons, which ordinarily repel one another, to form loosely bound partnerships called Cooper pairs",
+   "keys": [
+    "subtle distortions of the crystal lattice",
+    "allow electrons",
+    "ordinarily repel one another"
+   ],
+   "check": "Find the subject of the verb \"allow\" in the sentence that introduces Cooper pairs.",
+   "why": "The theory says the lattice distortions allow electrons to pair up even though they normally repel; \"slight distortions\" restates \"subtle distortions\".",
+   "ws": [
+    [
+     "allow",
+     "introduces what makes the pairing possible"
+    ],
+    [
+     "ordinarily repel one another",
+     "the force that the pairing overcomes, not its cause"
+    ]
+   ],
+   "others": {
+    "0": "The passage says electrons \"ordinarily repel one another\"; repulsion works against pairing, and nothing says it grows stronger.",
+    "2": "Expelling magnetic fields is the Meissner effect in paragraph 2, a result, not the cause of pairing.",
+    "3": "Impurities are not removed; the pairs simply are not scattered by the imperfections."
+   },
+   "rule": "For detail questions in a long sentence, find the grammatical subject of the key verb; words elsewhere in the sentence are often traps.",
+   "trap": {
+    "bad": "The repulsion between electrons becomes stronger",
+    "badNote": "\"Repel\" appears in the same sentence.",
+    "good": "Distortions of the crystal lattice draw them together",
+    "goodNote": "The distortions are the subject of \"allow\"."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
+ },
+ {
+  "id": "R08-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author first describe the physical cause of electrical resistance?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 explains that resistance comes from electrons colliding with atoms and impurities; paragraph 3 only refers back to \"imperfections\" later.",
+  "ex": {
+   "hint": "P1: electrons \"collide with vibrating atoms and impurities\" and lose energy as heat = the cause of resistance",
+   "evidence": "In ordinary conductors such as copper, electrons drifting through the metal continually collide with vibrating atoms and impurities, dissipating part of their energy as heat",
+   "keys": [
+    "collide with vibrating atoms and impurities",
+    "dissipating part of their energy as heat"
+   ],
+   "check": "Look for the first place that explains why current loses energy in a metal, not just that resistance exists.",
+   "why": "Paragraph 1 explains that resistance comes from electrons colliding with atoms and impurities; paragraph 3 only refers back to \"imperfections\" later.",
+   "ws": [
+    [
+     "In ordinary conductors",
+     "signals an explanation of normal resistance"
+    ],
+    [
+     "imperfections that impede solitary electrons",
+     "a later, second mention in paragraph 3"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 2 is about the Meissner effect and magnetic fields, not the cause of resistance.",
+    "2": "Paragraph 3 mentions imperfections that impede single electrons, but this comes after paragraph 1, so it is not the first description.",
+    "3": "Paragraph 4 is about new materials, their cooling and their uses."
+   },
+   "rule": "For location questions, find every place that fits and check the exact wording (\"first\", \"explains\", \"gives an example\") before choosing.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It also talks about what slows electrons down.",
+    "good": "Paragraph 1",
+    "goodNote": "The word \"first\": the collisions are described already in paragraph 1."
+   }
+  },
+  "passage": "R08-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -20160,6 +22584,56 @@ const lrPassages = {
    "Thompson eventually conceded that Proskouriakoff was right, but he attacked phonetic readings for the rest of his life, and only after his death in 1975 did they gain broad acceptance. Younger epigraphers, however, had already begun to test them. At a 1973 conference at Palenque, a small group combining Knorozov's method with Proskouriakoff's historical approach reconstructed, within days, a sequence of that city's kings. Their success proved contagious; scholars can now read most known inscriptions, which record royal marriages, wars, alliances and rituals."
   ],
   "n": 5
+ },
+ "R08-P1": {
+  "title": "The discovery of penicillin",
+  "paragraphs": [
+   "Few discoveries in the history of medicine have saved as many lives as penicillin, the first widely used antibiotic. Before it became available, a small cut or a sore throat could lead to a serious infection, and doctors had few ways to stop the bacteria that caused it. The story of penicillin is often told as a lucky accident, but it also shows how much careful work is needed to turn a discovery into a useful medicine.",
+   "In 1928, the Scottish scientist Alexander Fleming was studying bacteria at St. Mary's Hospital in London. After returning from a vacation, he noticed something unusual on one of the glass dishes he had left on his workbench. A mold had begun to grow on the dish, and the bacteria around it had been destroyed. Fleming realized that the mold was producing a substance that killed bacteria. The mold belonged to the genus Penicillium, so he called the substance penicillin.",
+   "Fleming published his findings in 1929, but his work attracted little attention at first. Penicillin was hard to separate from the liquid in which the mold grew, and the small amounts he could make were not stable enough for regular use. About ten years later, a team at Oxford University led by Howard Florey and Ernst Chain took up the problem. They developed ways to purify the substance, showed that it could protect infected mice, and soon began testing it on human patients with encouraging results.",
+   "The next challenge was producing penicillin in large quantities. During the Second World War, British and American scientists worked with drug companies in the United States to grow the mold in huge tanks. By the end of the war, penicillin was being used to treat many thousands of wounded soldiers. In 1945, Fleming, Florey, and Chain shared the Nobel Prize for their work. Fleming also warned that bacteria could become resistant to the drug if it were used carelessly, a warning that remains remarkably relevant today."
+  ],
+  "n": 1
+ },
+ "R08-P2": {
+  "title": "How Vaccines Train the Immune System",
+  "paragraphs": [
+   "The human immune system is remarkably good at defending the body against pathogens, the viruses and bacteria that cause disease. Its first encounter with a new pathogen, however, is often slow. It may take a week or more for the body to produce enough of the right defenses, and during that time a person can become seriously ill. Vaccines exploit a second feature of the immune system, its ability to remember invaders it has already met.",
+   "A vaccine introduces a harmless version or part of a pathogen into the body. Some vaccines use weakened live viruses, others use killed microbes, and still others contain only a single protein from the surface of the germ. Newer mRNA vaccines take a different route: they deliver instructions that lead the body's own cells to make such a protein for a short time. In each case, the immune system detects the foreign material, called an antigen, and responds as if a genuine infection were under way.",
+   "During this response, white blood cells called B cells release antibodies, Y-shaped proteins that attach to the antigen and mark the invader for destruction. Another group of white blood cells, known as T cells, helps direct the response and kills body cells that have already been infected. Once the threat has passed, most of these cells die off, but a small number remain in the body as memory cells. They can survive for years, and in some cases for a lifetime.",
+   "If a vaccinated person is later exposed to the real pathogen, the memory cells recognize it almost at once and launch a fast, powerful attack, frequently stopping the infection before any symptoms appear. For certain diseases, protection fades over time, so booster doses are given to refresh the immune system's memory. Vaccination also benefits people who have not received it. When a large share of a community is immune, a pathogen has difficulty passing from person to person, which helps shield those who cannot be vaccinated, such as newborn babies. Not every pathogen stays the same, however, and some change so quickly that scientists must regularly redesign the vaccines that target them."
+  ],
+  "n": 2
+ },
+ "R08-P3": {
+  "title": "The Periodic Table and Mendeleev's Predictions",
+  "paragraphs": [
+   "By the middle of the nineteenth century, chemists had identified more than sixty elements, but they lacked a convincing way to organize them. Several investigators noticed that similar chemical behavior seemed to recur at regular intervals when elements were listed by atomic weight, but none of their schemes won wide acceptance. The most influential arrangement was published in 1869 by the Russian chemist Dmitri Mendeleev, who was writing a chemistry textbook and wanted a logical way to present the elements to his students.",
+   "Mendeleev arranged the known elements in order of increasing atomic weight and grouped them so that elements with comparable properties, such as the way they combined with oxygen, fell into the same group. What distinguished his table from earlier attempts was his willingness to trust the overall pattern more than individual measurements. Where an element did not fit its expected position, he did not abandon the system; instead, he concluded that its accepted atomic weight was probably wrong. He also left blank spaces in the table, insisting that they marked elements that had not yet been discovered.",
+   "Mendeleev went further than merely pointing out the gaps. For three of them he predicted, in considerable detail, the properties that the missing elements would possess, including their approximate atomic weights, densities, and the compounds they would form. Skeptics regarded these forecasts as bold speculation, but within about two decades all three elements had been found. Gallium was isolated in 1875, scandium in 1879, and germanium in 1886, and in each case the new element closely matched his description. When the first measurement of gallium's density disagreed with his prediction, Mendeleev suggested that the sample had been impure; a more careful measurement later confirmed the value he had proposed.",
+   "These successes transformed the periodic table from a convenient classification into a powerful scientific tool, because a theory that correctly foretells unknown facts carries far more weight than one that only summarizes known ones. Ironically, Mendeleev never knew why his arrangement worked. Only in the early twentieth century did physicists show that the true organizing principle is atomic number, the number of protons in an atom's nucleus, rather than atomic weight. This finding explained the few places where Mendeleev had put a heavier element ahead of a lighter one, such as tellurium before iodine, and it gave the modern table its foundation."
+  ],
+  "n": 3
+ },
+ "R08-P4": {
+  "title": "Sound waves and the Doppler effect",
+  "paragraphs": [
+   "Sound is a mechanical wave, a disturbance carried through a medium such as air, water, or steel by vibrating particles, which is why it cannot cross a vacuum. When a guitar string vibrates, it pushes against neighboring air molecules, producing alternating regions of compression, where molecules crowd together, and rarefaction, where the molecules spread apart. These regions travel outward, although each molecule merely oscillates around a fixed position. The number of compressions passing a point each second is the wave's frequency, heard as pitch; the size of the pressure variations, or amplitude, is heard chiefly as loudness.",
+   "The speed at which sound propagates is determined by the medium rather than by the source. Sound moves faster through liquids than through gases and faster still through most solids, since closely bound particles transmit a disturbance more efficiently. Temperature matters as well: in warm air, molecules move more rapidly and pass vibrations along sooner than they do in cold air.",
+   "In 1842 the Austrian physicist Christian Doppler proposed that the observed frequency of a wave should change whenever its source and its observer are moving relative to each other. If a source approaches a listener, each compression is emitted slightly closer to the listener than the one before, so the compressions arrive bunched together and the pitch seems higher. If the source recedes, the compressions are stretched apart and the pitch seems lower. The effect is familiar to anyone who has stood beside a road as an ambulance sped past: the siren's wail drops as the vehicle goes by, even though the siren itself never changes its tone. A few years later, the Dutch scientist Christoph Buys Ballot tested the idea by placing horn players on a moving train while trained musicians beside the track judged the notes.",
+   "The Doppler effect has proved far more than a roadside curiosity. Meteorologists use Doppler radar to measure the motion of raindrops within storms, revealing the rotation that may precede a tornado. Physicians rely on Doppler ultrasound to gauge the speed and direction of blood flowing through arteries, a noninvasive way of locating blockages. Because the principle applies to light as well as to sound, astronomers have employed it to establish whether distant stars and galaxies are moving toward or away from Earth. In the case of light, however, the shift appears not as a change in pitch but as a change in color, toward the red or the blue end of the spectrum."
+  ],
+  "n": 4
+ },
+ "R08-P5": {
+  "title": "Superconductivity",
+  "paragraphs": [
+   "Few discoveries in physics have been as unexpected as superconductivity, the complete disappearance of electrical resistance in certain materials cooled below a critical temperature. In ordinary conductors such as copper, electrons drifting through the metal continually collide with vibrating atoms and impurities, dissipating part of their energy as heat; even the finest wire therefore wastes some of the current it carries. In 1911 the Dutch physicist Heike Kamerlingh Onnes, who had recently succeeded in liquefying helium, was measuring how the resistance of frozen mercury declined as it approached absolute zero. Rather than diminishing gradually, as most physicists had anticipated, the resistance plunged abruptly to an immeasurably small value at roughly four degrees above absolute zero.",
+   "A second hallmark emerged in 1933, when Walther Meissner and Robert Ochsenfeld found that a superconductor does more than conduct flawlessly: it actively expels magnetic fields from its interior. This behavior, now called the Meissner effect, distinguishes a superconductor from a hypothetical perfect conductor and accounts for the striking demonstrations in which a small magnet hovers motionless above a chilled disk. Yet for decades the phenomenon defied explanation, and several of the most eminent theorists of the era attempted an account without success.",
+   "The puzzle was finally resolved in 1957 by John Bardeen, Leon Cooper and Robert Schrieffer, whose theory is known by their initials as BCS. They proposed that at very low temperatures, subtle distortions of the crystal lattice allow electrons, which ordinarily repel one another, to form loosely bound partnerships called Cooper pairs. Because these pairs move in concert, behaving as a single coordinated quantum state, they are not scattered by the imperfections that impede solitary electrons, and the current consequently flows without loss.",
+   "Many physicists had come to believe that superconductivity could not persist far above the temperature of liquid helium, a costly and scarce coolant. That assumption collapsed in 1986, when Georg Bednorz and Alex Müller reported superconductivity in a ceramic copper oxide at a markedly higher temperature, and within a year related compounds were found to superconduct above the boiling point of liquid nitrogen, which is far cheaper to produce. The mechanism behind these so-called high-temperature superconductors remains contested. Meanwhile, the older metallic superconductors have become indispensable: coils of niobium-titanium wire generate the intense magnetic fields in hospital MRI scanners, steer particles around large accelerators and, in experimental trains, lift carriages above their guideways. Claims of materials that superconduct at room temperature surface periodically, but none has yet withstood independent scrutiny."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -20627,6 +23101,64 @@ const readingPackages = [
    "R07-P5-08",
    "R07-P5-09",
    "R07-P5-10"
+  ]
+ },
+ {
+  "id": 308,
+  "label": "Reading 08",
+  "name": "Reading 08 — Medicine, Chemistry & Physics",
+  "section": "reading",
+  "questionIds": [
+   "R08-P1-01",
+   "R08-P1-02",
+   "R08-P1-03",
+   "R08-P1-04",
+   "R08-P1-05",
+   "R08-P1-06",
+   "R08-P1-07",
+   "R08-P1-08",
+   "R08-P1-09",
+   "R08-P1-10",
+   "R08-P2-01",
+   "R08-P2-02",
+   "R08-P2-03",
+   "R08-P2-04",
+   "R08-P2-05",
+   "R08-P2-06",
+   "R08-P2-07",
+   "R08-P2-08",
+   "R08-P2-09",
+   "R08-P2-10",
+   "R08-P3-01",
+   "R08-P3-02",
+   "R08-P3-03",
+   "R08-P3-04",
+   "R08-P3-05",
+   "R08-P3-06",
+   "R08-P3-07",
+   "R08-P3-08",
+   "R08-P3-09",
+   "R08-P3-10",
+   "R08-P4-01",
+   "R08-P4-02",
+   "R08-P4-03",
+   "R08-P4-04",
+   "R08-P4-05",
+   "R08-P4-06",
+   "R08-P4-07",
+   "R08-P4-08",
+   "R08-P4-09",
+   "R08-P4-10",
+   "R08-P5-01",
+   "R08-P5-02",
+   "R08-P5-03",
+   "R08-P5-04",
+   "R08-P5-05",
+   "R08-P5-06",
+   "R08-P5-07",
+   "R08-P5-08",
+   "R08-P5-09",
+   "R08-P5-10"
   ]
  }
 ];
