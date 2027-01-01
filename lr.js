@@ -48532,6 +48532,2425 @@ const lrQuestions = [
   },
   "passage": "R19-P5",
   "highlight": null
+ },
+ {
+  "id": "R20-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why desert ants search for food during the hottest hours",
+   "How scientists built a machine that copies ant navigation",
+   "The differences between ants and other desert animals",
+   "The methods desert ants use to find their way back to the nest"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 sets up the puzzle of the straight run home, and the rest of the passage explains the tools the ant uses to solve it, so the whole passage is about how the ant finds its nest.",
+  "ex": {
+   "hint": "Every paragraph answers one question: how does the ant get home? → methods of finding the nest",
+   "evidence": "Scientists have discovered that the ant accomplishes this feat through a process called path integration.",
+   "keys": [
+    "accomplishes this feat",
+    "path integration"
+   ],
+   "check": "Look at what each paragraph adds: the problem (P1), direction (P2), distance (P3), landmarks and smell (P4).",
+   "why": "Paragraph 1 sets up the puzzle of the straight run home, and the rest of the passage explains the tools the ant uses to solve it, so the whole passage is about how the ant finds its nest.",
+   "ws": [
+    [
+     "this feat",
+     "points back to the straight run home described in paragraph 1"
+    ],
+    [
+     "Together, these tools",
+     "the final sentence sums up all the navigation methods"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the midday foraging is only background in paragraph 1.",
+    "1": "No machine is described; the researchers did an experiment with the ants themselves.",
+    "2": "Other animals are mentioned only once, in passing; they are not compared with ants."
+   },
+   "rule": "The main idea covers the whole passage, not one detail. Check that your answer fits every paragraph.",
+   "trap": {
+    "bad": "Why desert ants search for food during the hottest hours",
+    "badNote": "It comes from the first paragraph, which readers remember best.",
+    "good": "How the ants find their way home",
+    "goodNote": "Paragraphs 2-4 are all about navigation, not about feeding."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"thrive\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "hide",
+   "travel",
+   "do well",
+   "struggle"
+  ],
+  "answer": 2,
+  "explanation": "\"Yet\" signals a surprise: although the desert is harsh, the ant succeeds and lives well there, so \"thrive\" means do well.",
+  "ex": {
+   "hint": "harshest places ... yet ... manages to thrive → contrast → do well",
+   "evidence": "The deserts of North Africa are among the harshest places on Earth, yet a small ant called Cataglyphis manages to thrive there.",
+   "keys": [
+    "harshest places",
+    "yet",
+    "manages to thrive"
+   ],
+   "check": "Notice the contrast word \"yet\" after a description of a very hard place.",
+   "why": "\"Yet\" signals a surprise: although the desert is harsh, the ant succeeds and lives well there, so \"thrive\" means do well.",
+   "ws": [
+    [
+     "yet",
+     "contrast: the opposite of what the harsh place would suggest"
+    ],
+    [
+     "manages to",
+     "success in spite of difficulty"
+    ]
+   ],
+   "others": {
+    "0": "The ants do not hide; the passage says other animals hide while the ants go out.",
+    "1": "The ants do travel, but \"travel\" does not fit the contrast with \"harshest places.\"",
+    "3": "\"Struggle\" would agree with \"harshest,\" but \"yet\" shows the meaning is the opposite."
+   },
+   "rule": "For vocabulary questions, look for signal words such as \"yet\" or \"but\" that show whether the word agrees with or contrasts with the words around it.",
+   "trap": {
+    "bad": "struggle",
+    "badNote": "A harsh desert makes people think of difficulty.",
+    "good": "do well",
+    "goodNote": "\"Yet\" reverses the idea: the ant succeeds despite the harsh place."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": "thrive"
+ },
+ {
+  "id": "R20-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, when do the ants leave their nests to look for food?",
+  "options": [
+   "Early in the morning, before the sand heats up",
+   "When the heat is at its most intense",
+   "At night, when the air is cool",
+   "Whenever other animals are also active"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the ants go out during the hottest part of the day, which means the time when the heat is strongest.",
+  "ex": {
+   "hint": "\"During the hottest part of the day\" → when the heat is most intense",
+   "evidence": "During the hottest part of the day, when most other animals hide from the sun, these ants leave their underground nests to search for insects that have died from the heat.",
+   "keys": [
+    "During the hottest part of the day",
+    "leave their underground nests"
+   ],
+   "check": "Scan paragraph 1 for a time expression near \"leave their underground nests.\"",
+   "why": "The passage says the ants go out during the hottest part of the day, which means the time when the heat is strongest.",
+   "ws": [
+    [
+     "During the hottest part of the day",
+     "the time of foraging"
+    ],
+    [
+     "when most other animals hide",
+     "other animals are not active then"
+    ]
+   ],
+   "others": {
+    "0": "Morning before the heat is the opposite of what the passage says.",
+    "2": "Night is never mentioned; the ants use the sun, so they travel by day.",
+    "3": "The passage says most other animals hide at that time, so they are not active."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "Whenever other animals are also active",
+    "badNote": "It repeats \"other animals\" from the same sentence.",
+    "good": "When the heat is at its most intense",
+    "goodNote": "The sentence says other animals hide, so they are not active."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 2 refers to",
+  "options": [
+   "the pattern of polarized light",
+   "the sun",
+   "the sky",
+   "the direction"
+  ],
+  "answer": 0,
+  "explanation": "People can see the sky and the sun, but they cannot see the pattern of polarized light, so \"which\" must refer to that pattern.",
+  "ex": {
+   "hint": "Something invisible to human eyes → not the sun or the sky → the pattern of polarized light",
+   "evidence": "Even when the sun itself is hidden, the ant can read the pattern of polarized light in the sky, which is invisible to human eyes.",
+   "keys": [
+    "the pattern of polarized light",
+    "which is invisible to human eyes"
+   ],
+   "check": "Put each option in place of \"which\" and ask what people cannot see.",
+   "why": "People can see the sky and the sun, but they cannot see the pattern of polarized light, so \"which\" must refer to that pattern.",
+   "ws": [
+    [
+     "invisible to human eyes",
+     "the thing referred to cannot be seen by people"
+    ],
+    [
+     "Even when the sun itself is hidden",
+     "the ant uses something other than the visible sun"
+    ]
+   ],
+   "others": {
+    "1": "The sun is not invisible to people; the sentence only says it may be hidden.",
+    "2": "\"The sky\" is the nearest noun, but people can clearly see the sky.",
+    "3": "\"The direction\" is in an earlier sentence and cannot be described as something the eyes see."
+   },
+   "rule": "The closest noun is not always the answer. Replace the pronoun with each option and check that the sentence still makes sense.",
+   "trap": {
+    "bad": "the sky",
+    "badNote": "It is the noun right before \"which.\"",
+    "good": "the pattern of polarized light",
+    "goodNote": "Only the light pattern is invisible to human eyes."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": "which is invisible"
+ },
+ {
+  "id": "R20-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"trimmed\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "marked",
+   "cut",
+   "bent",
+   "weighed"
+  ],
+  "answer": 1,
+  "explanation": "The next sentence calls the second group the ants \"with shortened legs,\" so trimming their legs means cutting them shorter.",
+  "ex": {
+   "hint": "trimmed the legs → \"those with shortened legs\" → cut",
+   "evidence": "To test whether the ants count their steps, researchers attached tiny stilts to the legs of some ants and trimmed the legs of others.",
+   "keys": [
+    "attached tiny stilts",
+    "trimmed the legs of others"
+   ],
+   "check": "Read the next sentence: it tells you what happened to the legs of the second group.",
+   "why": "The next sentence calls the second group the ants \"with shortened legs,\" so trimming their legs means cutting them shorter.",
+   "ws": [
+    [
+     "shortened legs",
+     "the result of trimming"
+    ],
+    [
+     "longer legs",
+     "the opposite group, with stilts added"
+    ]
+   ],
+   "others": {
+    "0": "Marking the legs would not change the length of the ants' steps.",
+    "2": "Bending the legs is not described, and the next sentence says the legs were shortened.",
+    "3": "Weighing is a measurement, not a change made to the legs."
+   },
+   "rule": "The meaning of a word is often explained in the next sentence. Look for a word with a similar meaning nearby.",
+   "trap": {
+    "bad": "bent",
+    "badNote": "Bent legs could also make steps shorter, so it sounds possible.",
+    "good": "cut",
+    "goodNote": "The passage says \"shortened legs,\" which matches cutting."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": "trimmed"
+ },
+ {
+  "id": "R20-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the ants with stilts walked past their nests because",
+  "options": [
+   "the stilts made it hard for them to see the sun",
+   "they were carrying heavier loads of food",
+   "they could no longer smell the nest entrance",
+   "each of their steps covered more ground than usual"
+  ],
+  "answer": 3,
+  "explanation": "If the ant counts steps, longer legs make each step longer, so the usual number of steps carries it farther than the nest. The passage never says this directly, but the result only makes sense this way.",
+  "ex": {
+   "hint": "Ant counts steps + longer legs → longer steps → same count = more distance → overshoots",
+   "evidence": "The ants with longer legs walked past their nests, while those with shortened legs stopped before reaching home.",
+   "keys": [
+    "longer legs walked past their nests",
+    "shortened legs stopped before reaching home"
+   ],
+   "check": "Connect this result with the idea in the same paragraph that the ants count their steps.",
+   "why": "If the ant counts steps, longer legs make each step longer, so the usual number of steps carries it farther than the nest. The passage never says this directly, but the result only makes sense this way.",
+   "ws": [
+    [
+     "count their steps",
+     "distance is measured by the number of steps"
+    ],
+    [
+     "pedometer",
+     "a device that counts steps"
+    ]
+   ],
+   "others": {
+    "0": "Stilts change leg length, not the ants' view of the sky, and the passage links the result to steps.",
+    "1": "Food loads are not part of the experiment.",
+    "2": "Smell is mentioned only in paragraph 4 and has nothing to do with the stilts."
+   },
+   "rule": "An inference must follow from what the passage states. Combine two facts from the passage rather than adding outside ideas.",
+   "trap": {
+    "bad": "they could no longer smell the nest entrance",
+    "badNote": "Smell is a real navigation tool mentioned later in the passage.",
+    "good": "their steps were longer than usual",
+    "goodNote": "Paragraph 3 is about counting steps, so leg length explains the result."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 4, the ants memorize the outlines of all of the following EXCEPT",
+  "options": [
+   "distant mountains",
+   "rocks",
+   "shrubs",
+   "low ridges of sand"
+  ],
+  "answer": 0,
+  "explanation": "Rocks, shrubs, and ridges of sand are all in the list; distant mountains are never mentioned, and the features the ants learn are near the nest.",
+  "ex": {
+   "hint": "List in paragraph 4: rocks, shrubs, low ridges of sand → mountains not listed",
+   "evidence": "Near the nest, they memorize the outlines of rocks, shrubs, and low ridges of sand, and they compare these stored images with what they see.",
+   "keys": [
+    "rocks, shrubs, and low ridges of sand"
+   ],
+   "check": "Find the list after \"memorize the outlines of\" and cross off each option you find.",
+   "why": "Rocks, shrubs, and ridges of sand are all in the list; distant mountains are never mentioned, and the features the ants learn are near the nest.",
+   "ws": [
+    [
+     "Near the nest",
+     "the features are close by, not distant"
+    ],
+    [
+     "memorize the outlines of",
+     "introduces the list of features"
+    ]
+   ],
+   "others": {
+    "1": "Rocks are the first item in the list.",
+    "2": "Shrubs are the second item in the list.",
+    "3": "Low ridges of sand are the last item in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and cross off each option that appears. The one left is the answer.",
+   "trap": {
+    "bad": "low ridges of sand",
+    "badNote": "Ridges sound like hills or mountains, so it may seem to be the odd one.",
+    "good": "distant mountains",
+    "goodNote": "Only mountains are missing, and the passage says \"Near the nest.\""
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a brain smaller than a pinhead\" in paragraph 4?",
+  "options": [
+   "To explain why the ants make errors on long trips",
+   "To emphasize how impressive the ants' ability is",
+   "To show that ants are smarter than humans",
+   "To describe what the ants look like"
+  ],
+  "answer": 1,
+  "explanation": "The author contrasts the ant's tiny brain with a problem that is hard even for a person, which makes the ant's success seem all the more remarkable.",
+  "ex": {
+   "hint": "tiny brain + hard navigation problem → stresses how remarkable the ant is",
+   "evidence": "Together, these tools allow a creature with a brain smaller than a pinhead to solve a navigation problem that would challenge a human explorer without a map or compass.",
+   "keys": [
+    "a brain smaller than a pinhead",
+    "would challenge a human explorer"
+   ],
+   "check": "Ask what the tiny brain is contrasted with in the same sentence.",
+   "why": "The author contrasts the ant's tiny brain with a problem that is hard even for a person, which makes the ant's success seem all the more remarkable.",
+   "ws": [
+    [
+     "would challenge a human explorer",
+     "the task is difficult"
+    ],
+    [
+     "Together, these tools",
+     "the sentence sums up the ant's skill"
+    ]
+   ],
+   "others": {
+    "0": "The errors are explained by small mistakes building up on a journey, not by brain size.",
+    "2": "The author says the task would challenge a human without a map, not that ants are smarter than people.",
+    "3": "The phrase is about the ant's abilities, not its appearance."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in its sentence, such as giving an example, contrast, or emphasis.",
+   "trap": {
+    "bad": "To show that ants are smarter than humans",
+    "badNote": "The sentence does compare ants with a human explorer.",
+    "good": "To stress how remarkable the ant's skill is",
+    "goodNote": "The human has no map or compass; the point is the task's difficulty, not who is smarter."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": "a brain smaller than a pinhead"
+ },
+ {
+  "id": "R20-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the desert ants' navigation ability can best be described as",
+  "options": [
+   "doubtful",
+   "indifferent",
+   "admiring",
+   "critical"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the trip home a \"feat\" and ends by stressing that a tiny creature solves a problem hard even for humans, which shows admiration.",
+  "ex": {
+   "hint": "feat, clever, tiny brain solves a hard problem → admiring",
+   "evidence": "Together, these tools allow a creature with a brain smaller than a pinhead to solve a navigation problem that would challenge a human explorer without a map or compass.",
+   "keys": [
+    "a brain smaller than a pinhead",
+    "would challenge a human explorer"
+   ],
+   "check": "Collect the author's evaluative words: \"feat,\" \"clever,\" and the final sentence.",
+   "why": "The author calls the trip home a \"feat\" and ends by stressing that a tiny creature solves a problem hard even for humans, which shows admiration.",
+   "ws": [
+    [
+     "feat",
+     "an impressive achievement"
+    ],
+    [
+     "would challenge a human explorer",
+     "praises the ant's skill"
+    ]
+   ],
+   "others": {
+    "0": "The author accepts the research findings and never questions them.",
+    "1": "Words like \"feat\" show the author is not neutral or uninterested.",
+    "3": "Saying path integration \"is not perfect\" is a fact, not criticism; the author praises the ants overall."
+   },
+   "rule": "For tone questions, look for evaluative words and the closing sentence, where authors often show their view.",
+   "trap": {
+    "bad": "critical",
+    "badNote": "Paragraph 4 says path integration \"is not perfect.\"",
+    "good": "admiring",
+    "goodNote": "That limit leads straight to more skills, and the passage ends with praise."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe evidence that the ants measure distance by counting their steps?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 describes the stilt experiment and states what it showed, which is evidence for step counting.",
+  "ex": {
+   "hint": "evidence = experiment with stilts → paragraph 3",
+   "evidence": "This clever experiment showed that the insects behave as if they carry a built-in pedometer.",
+   "keys": [
+    "clever experiment",
+    "built-in pedometer"
+   ],
+   "check": "Look for an experiment or test, not just a statement that the ant tracks distance.",
+   "why": "Paragraph 3 describes the stilt experiment and states what it showed, which is evidence for step counting.",
+   "ws": [
+    [
+     "To test whether the ants count their steps",
+     "introduces the evidence"
+    ],
+    [
+     "experiment showed",
+     "signals a finding"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the ant's winding trip and straight return, not how distance is measured.",
+    "1": "Paragraph 2 only says the ant keeps track of distance; it gives no evidence for how.",
+    "3": "Paragraph 4 is about landmarks and smell, not step counting."
+   },
+   "rule": "For location questions, match the exact idea in the question (here, evidence) rather than any paragraph that mentions the same topic.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It mentions \"the distance it has covered.\"",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 gives a test and its result."
+   }
+  },
+  "passage": "R20-P1",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The place of foxfire in the folklore of rural areas",
+   "How and possibly why certain fungi produce light",
+   "The differences between fireflies and mushrooms",
+   "The ways insects carry spores through forests"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces glowing fungi, paragraph 2 explains how the light is made, and paragraphs 3 and 4 discuss why the fungi might glow.",
+  "ex": {
+   "hint": "Each paragraph = one part of fungal light: what it is → how → why → doubts about why",
+   "evidence": "This glow comes from bioluminescent fungi, organisms that produce their own light.",
+   "keys": [
+    "bioluminescent fungi",
+    "produce their own light"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Paragraph 1 introduces glowing fungi, paragraph 2 explains how the light is made, and paragraphs 3 and 4 discuss why the fungi might glow.",
+   "ws": [
+    [
+     "Why a fungus would spend energy making light",
+     "the passage moves from how to why"
+    ]
+   ],
+   "others": {
+    "0": "Foxfire is mentioned only briefly in paragraph 1; it is too narrow to be the main idea.",
+    "2": "Fireflies appear in one sentence of paragraph 2 as a comparison, not as the topic.",
+    "3": "Insects and spores are part of one explanation in paragraph 3, not the subject of the whole passage."
+   },
+   "rule": "A main idea answer must cover every paragraph; options about a single detail are too narrow.",
+   "trap": {
+    "bad": "The ways insects carry spores",
+    "badNote": "Insects and spores take up a lot of paragraph 3.",
+    "good": "How and why fungi produce light",
+    "goodNote": "Only this covers the chemistry and the purpose of the glow."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"eerie\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "steady",
+   "welcome",
+   "strange",
+   "colorful"
+  ],
+  "answer": 2,
+  "explanation": "An unexpected green light in a dark forest seems unnatural and mysterious, so \"eerie\" means strange in an unsettling way.",
+  "ex": {
+   "hint": "\"eerie green light\" in a dark forest at night → strange, a little scary",
+   "evidence": "a careful observer may notice an eerie green light coming from a fallen log or a cluster of mushrooms",
+   "keys": [
+    "eerie green light"
+   ],
+   "check": "Picture a green light rising from a log on a dark night and ask how it would feel to see it.",
+   "why": "An unexpected green light in a dark forest seems unnatural and mysterious, so \"eerie\" means strange in an unsettling way.",
+   "ws": [
+    [
+     "On damp nights in forests",
+     "a dark, lonely setting that suits a mysterious feeling"
+    ]
+   ],
+   "others": {
+    "0": "\"Steady\" describes the fungi's light later in paragraph 2, but \"eerie\" is about how the light feels, not how constant it is.",
+    "1": "Nothing suggests the light is pleasing or welcome; the word describes an odd sight.",
+    "3": "The color is already given by \"green\"; \"eerie\" does not mean having many colors."
+   },
+   "rule": "For a vocabulary question, put each option in place of the word and keep the one that fits the setting and tone of the sentence.",
+   "trap": {
+    "bad": "steady",
+    "badNote": "Paragraph 2 says the light is steady, so the word feels familiar.",
+    "good": "strange",
+    "goodNote": "\"Eerie\" describes a mysterious feeling, not how constant the light is."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": "eerie"
+ },
+ {
+  "id": "R20-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"emits\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "absorbs",
+   "reflects",
+   "gives off",
+   "stores"
+  ],
+  "answer": 2,
+  "explanation": "The energy that is released leaves the fungus in the form of light, so \"emits\" means sends out or gives off.",
+  "ex": {
+   "hint": "energy is released → the fungus \"emits\" it as light → gives off",
+   "evidence": "When luciferin combines with oxygen, energy is released, and the fungus emits that energy as a greenish light rather than as heat.",
+   "keys": [
+    "energy is released",
+    "emits that energy as a greenish light"
+   ],
+   "check": "Look at what happens to the released energy: it leaves the fungus as light.",
+   "why": "The energy that is released leaves the fungus in the form of light, so \"emits\" means sends out or gives off.",
+   "ws": [
+    [
+     "released",
+     "energy moves out of the fungus"
+    ],
+    [
+     "rather than as heat",
+     "names the form the energy leaves in"
+    ]
+   ],
+   "others": {
+    "0": "\"Absorbs\" means takes in, the opposite of sending out light.",
+    "1": "\"Reflects\" means bouncing back light from another source, but the fungus makes its own light.",
+    "3": "\"Stores\" means keeps inside, but the energy leaves the fungus as light."
+   },
+   "rule": "For a vocabulary question, use the logic of the sentence: here the energy is released, so the verb must mean sending it out.",
+   "trap": {
+    "bad": "reflects",
+    "badNote": "Reflecting is also something that happens with light.",
+    "good": "gives off",
+    "goodNote": "The fungus produces its own light and sends it out."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": "emits"
+ },
+ {
+  "id": "R20-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 2 refers to",
+  "options": [
+   "luciferase",
+   "luciferin",
+   "oxygen",
+   "the light"
+  ],
+  "answer": 0,
+  "explanation": "The sentence begins with \"Luciferase,\" and the part after the semicolon explains how this helper works: it speeds up the reaction but is not used up.",
+  "ex": {
+   "hint": "\"it speeds up the reaction without being used up\" → the enzyme, luciferase",
+   "evidence": "Luciferase acts as a helper in this process; it speeds up the reaction without being used up itself.",
+   "keys": [
+    "Luciferase acts as a helper",
+    "it speeds up the reaction"
+   ],
+   "check": "Find the noun just before the semicolon that could act as a helper which is not used up.",
+   "why": "The sentence begins with \"Luciferase,\" and the part after the semicolon explains how this helper works: it speeds up the reaction but is not used up.",
+   "ws": [
+    [
+     "acts as a helper",
+     "the same subject continues after the semicolon"
+    ],
+    [
+     "without being used up",
+     "describes an enzyme, not a fuel"
+    ]
+   ],
+   "others": {
+    "1": "Luciferin is the compound that combines with oxygen, so it is used up in the reaction.",
+    "2": "Oxygen is one of the ingredients that combines with luciferin; it does not speed up the reaction.",
+    "3": "The light is the result of the reaction, not something that speeds it up."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and check that the sentence still makes sense; the referent must fit what the pronoun does.",
+   "trap": {
+    "bad": "luciferin",
+    "badNote": "It looks almost the same as \"luciferase\" and appears in the same paragraph.",
+    "good": "luciferase",
+    "goodNote": "Only the enzyme is a helper that is not used up."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": "it speeds up"
+ },
+ {
+  "id": "R20-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, all of the following are needed for the light-producing reaction EXCEPT",
+  "options": [
+   "luciferin",
+   "oxygen",
+   "an enzyme",
+   "energy from sunlight"
+  ],
+  "answer": 3,
+  "explanation": "The passage lists only luciferin, the enzyme luciferase and oxygen; it never says that the reaction needs sunlight, and the fungi glow at night.",
+  "ex": {
+   "hint": "List: luciferin + luciferase (enzyme) + oxygen → sunlight is not on the list",
+   "evidence": "The reaction requires a compound called luciferin, an enzyme known as luciferase, and oxygen.",
+   "keys": [
+    "requires",
+    "luciferin",
+    "an enzyme known as luciferase, and oxygen"
+   ],
+   "check": "Find the sentence that lists what the reaction requires and tick off each option.",
+   "why": "The passage lists only luciferin, the enzyme luciferase and oxygen; it never says that the reaction needs sunlight, and the fungi glow at night.",
+   "ws": [
+    [
+     "requires",
+     "introduces the full list of ingredients"
+    ]
+   ],
+   "others": {
+    "0": "Luciferin is named first in the list of what the reaction requires.",
+    "1": "Oxygen is named last in the same list.",
+    "2": "The list includes \"an enzyme known as luciferase.\""
+   },
+   "rule": "For a NOT/EXCEPT question, find the place that lists the items and cross out each option that is stated; the one left is the answer.",
+   "trap": {
+    "bad": "an enzyme",
+    "badNote": "The option says \"an enzyme\" instead of the name luciferase, so it may seem missing.",
+    "good": "energy from sunlight",
+    "goodNote": "Sunlight is never named as an ingredient."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that, compared with the light of a firefly, the light of most glowing fungi",
+  "options": [
+   "comes from an entirely different kind of reaction",
+   "is much brighter and easier to see",
+   "appears only when the fungus is touched",
+   "changes very little from moment to moment"
+  ],
+  "answer": 3,
+  "explanation": "Fireflies flash in brief bursts, while fungi shine with a steady light, so the fungal light does not switch on and off but stays about the same.",
+  "ex": {
+   "hint": "fireflies: on and off in brief bursts ↔ fungi: steady → little change moment to moment",
+   "evidence": "Fireflies rely on a similar kind of reaction, but they flash their lights on and off in brief bursts. Most glowing fungi, by contrast, shine with a steady light.",
+   "keys": [
+    "flash their lights on and off",
+    "by contrast, shine with a steady light"
+   ],
+   "check": "Look for the contrast signal that compares fireflies and fungi.",
+   "why": "Fireflies flash in brief bursts, while fungi shine with a steady light, so the fungal light does not switch on and off but stays about the same.",
+   "ws": [
+    [
+     "by contrast",
+     "the fungi do the opposite of flashing"
+    ],
+    [
+     "steady",
+     "constant, not changing"
+    ]
+   ],
+   "others": {
+    "0": "The passage says fireflies rely on \"a similar kind of reaction,\" not a different one.",
+    "1": "Brightness is never compared; the contrast is between flashing and steady light.",
+    "2": "Nothing says the fungi glow only when touched; they shine steadily."
+   },
+   "rule": "An inference answer goes one small step beyond the words and must not contradict any part of the passage.",
+   "trap": {
+    "bad": "an entirely different kind of reaction",
+    "badNote": "The sentence is about differences, so readers expect the reactions to differ too.",
+    "good": "changes very little",
+    "goodNote": "Only the pattern of the light differs; the reaction is similar."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did the researchers in Brazil find?",
+  "options": [
+   "Insects stayed away from mushrooms that glowed brightly.",
+   "Artificial mushrooms with green lights attracted more insects than dark ones.",
+   "Glowing mushrooms produced more spores than dark mushrooms.",
+   "The fungus they studied glowed most brightly during the day."
+  ],
+  "answer": 1,
+  "explanation": "The lit artificial mushrooms caught far more insects than the unlit ones, which supports the idea that the glow attracts insects.",
+  "ex": {
+   "hint": "lit fakes vs dark fakes → glowing models caught far more insects",
+   "evidence": "Some of the fakes were lit with small green lights, while others were left dark. The glowing models caught far more insects than the dark ones did.",
+   "keys": [
+    "lit with small green lights",
+    "caught far more insects than the dark ones"
+   ],
+   "check": "Scan paragraph 3 for the words \"Researchers in Brazil\" and read what the experiment showed.",
+   "why": "The lit artificial mushrooms caught far more insects than the unlit ones, which supports the idea that the glow attracts insects.",
+   "ws": [
+    [
+     "Researchers in Brazil",
+     "marks where the answer is"
+    ],
+    [
+     "far more",
+     "the result of the comparison"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the result: the glowing models caught more insects, not fewer.",
+    "2": "The mushrooms in the test were artificial, and the passage says nothing about counting spores.",
+    "3": "The fungus shines most brightly at night and dims during the day."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "Glowing mushrooms produced more spores",
+    "badNote": "Spores are mentioned in the same paragraph as the reason for attracting insects.",
+    "good": "Lit fakes attracted more insects",
+    "goodNote": "The experiment measured insects, not spores."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conserve\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "spend",
+   "save",
+   "produce",
+   "measure"
+  ],
+  "answer": 1,
+  "explanation": "By dimming when its light cannot be seen, the fungus uses less energy and keeps it for the night, so \"conserve\" means save.",
+  "ex": {
+   "hint": "dims during the day → keeps energy for the night → save",
+   "evidence": "The researchers also found that the fungus shines most brightly at night, when its light can be seen, and dims during the day. In this way, it may conserve energy for the hours when its signal is most useful.",
+   "keys": [
+    "dims during the day",
+    "conserve energy for the hours"
+   ],
+   "check": "Ask what dimming during the day does to the fungus's energy.",
+   "why": "By dimming when its light cannot be seen, the fungus uses less energy and keeps it for the night, so \"conserve\" means save.",
+   "ws": [
+    [
+     "In this way",
+     "links dimming by day to the result"
+    ],
+    [
+     "dims",
+     "uses less light, so less energy"
+    ]
+   ],
+   "others": {
+    "0": "\"Spend\" is the opposite: dimming uses less energy, not more.",
+    "2": "The fungus does not make energy by dimming; it avoids using it.",
+    "3": "Nothing in the sentence is about measuring energy."
+   },
+   "rule": "For a vocabulary question, use the cause in the nearby sentence: an action that uses less of something leads to saving it.",
+   "trap": {
+    "bad": "spend",
+    "badNote": "\"Spend energy\" appears at the start of paragraph 3.",
+    "good": "save",
+    "goodNote": "Dimming by day keeps energy for the night."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": "conserve"
+ },
+ {
+  "id": "R20-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention fungi in which only the mycelium glows?",
+  "options": [
+   "To explain how insects carry spores to new places",
+   "To give an example of the fungus studied in Brazil",
+   "To show that underground threads are brighter than mushrooms",
+   "To suggest that the insect explanation may not fit every species"
+  ],
+  "answer": 3,
+  "explanation": "Threads that do not release spores gain little from attracting insects, so these fungi are an example that the insect explanation does not cover.",
+  "ex": {
+   "hint": "\"However ... may not apply to every species\" → glowing threads that release no spores = counterexample",
+   "evidence": "However, the insect explanation may not apply to every species. In some fungi, only the mycelium, the network of fine threads hidden in soil or wood, glows, while the mushrooms themselves stay dark. Because these threads do not release spores, attracting insects would seem to offer little benefit.",
+   "keys": [
+    "may not apply to every species",
+    "do not release spores"
+   ],
+   "check": "Read the sentence just before the example: it tells you what point the example supports.",
+   "why": "Threads that do not release spores gain little from attracting insects, so these fungi are an example that the insect explanation does not cover.",
+   "ws": [
+    [
+     "However",
+     "signals a doubt about the idea in paragraph 3"
+    ],
+    [
+     "would seem to offer little benefit",
+     "the example weakens the insect explanation"
+    ]
+   ],
+   "others": {
+    "0": "How insects carry spores is described in paragraph 3; this example questions that idea instead.",
+    "1": "The Brazil study is in paragraph 3, and the passage does not say that fungus glowed only in its mycelium.",
+    "2": "The passage does not compare the brightness of threads and mushrooms; in these species the mushrooms do not glow at all."
+   },
+   "rule": "For an author's purpose question, ask what point the example supports; the sentence before it usually states that point.",
+   "trap": {
+    "bad": "To explain how insects carry spores",
+    "badNote": "Insects and spores are named in the same sentence as the example.",
+    "good": "The insect explanation may not fit every species",
+    "goodNote": "\"However\" shows the example is a counterexample."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "possible practical uses of the genes behind fungal light",
+   "the way fireflies control the timing of their flashes",
+   "ancient writers who described glowing wood",
+   "the kinds of insects that live in forest soil"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by raising the question of practical uses for the genes, so the next paragraph would most likely describe those uses.",
+  "ex": {
+   "hint": "Last sentence: scientists ask whether the genes \"could be put to practical use\" → next: those uses",
+   "evidence": "Recently, scientists have begun to ask whether the genes behind fungal light could be put to practical use.",
+   "keys": [
+    "the genes behind fungal light",
+    "practical use"
+   ],
+   "check": "Read the last sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by raising the question of practical uses for the genes, so the next paragraph would most likely describe those uses.",
+   "ws": [
+    [
+     "Recently, scientists have begun to ask",
+     "opens a new topic"
+    ]
+   ],
+   "others": {
+    "1": "Fireflies are mentioned only as a comparison in paragraph 2, not at the end.",
+    "2": "Aristotle and glowing wood belong to paragraph 1, which has already been covered.",
+    "3": "Forest soil is mentioned only as a place where threads grow; insects in the soil are never discussed."
+   },
+   "rule": "For a following-topic question, the last sentence of the passage usually points to what comes next.",
+   "trap": {
+    "bad": "ancient writers who described glowing wood",
+    "badNote": "It is a real topic from the passage.",
+    "good": "practical uses of the genes",
+    "goodNote": "Only this continues from the final sentence."
+   }
+  },
+  "passage": "R20-P2",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How DNA sequencing technology was first invented",
+   "Why doctors should avoid prescribing antibiotics",
+   "What gut microbes do and why they matter for health",
+   "How bacteria differ from archaea, fungi, and viruses"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces the gut microbiome, paragraphs 2 and 3 describe its roles in digestion, vitamins, protection and immunity, and paragraph 4 explains its medical importance.",
+  "ex": {
+   "hint": "What the microbiome is (P1) -> what it does (P2, P3) -> medical interest (P4)",
+   "evidence": "These studies confirmed that gut microbes perform tasks the human body cannot manage on its own.",
+   "keys": [
+    "gut microbes perform tasks"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties all four together.",
+   "why": "Paragraph 1 introduces the gut microbiome, paragraphs 2 and 3 describe its roles in digestion, vitamins, protection and immunity, and paragraph 4 explains its medical importance.",
+   "ws": [
+    [
+     "known as the gut microbiome",
+     "the subject is named in paragraph 1"
+    ],
+    [
+     "medical interest",
+     "the last paragraph links microbes to health"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: DNA sequencing is mentioned only as the tool that made the research possible; its invention is not discussed.",
+    "1": "Antibiotics appear only as one example in paragraph 4, and the passage gives no advice to doctors.",
+    "3": "Too narrow: these groups are only listed once in paragraph 1 and are never compared."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one detail mentioned in a single paragraph.",
+   "trap": {
+    "bad": "How DNA sequencing technology was first invented",
+    "badNote": "Sequencing is a memorable detail from paragraph 1, so it looks like the topic.",
+    "good": "What gut microbes do and why they matter",
+    "goodNote": "Every paragraph is about the microbes themselves; sequencing is only a tool."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dramatically\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "slightly",
+   "temporarily",
+   "gradually",
+   "greatly"
+  ],
+  "answer": 3,
+  "explanation": "Scientists went from knowing relatively little to identifying hundreds of species, which is a very large change, so \"dramatically\" means greatly.",
+  "ex": {
+   "hint": "dramatically -> to a large, striking degree",
+   "evidence": "DNA sequencing changed the situation dramatically. By reading the DNA in a sample directly, researchers could identify hundreds of species without ever culturing them.",
+   "keys": [
+    "changed the situation dramatically",
+    "identify hundreds of species"
+   ],
+   "check": "Compare the situation before sequencing (little known) with the situation after it (hundreds of species identified).",
+   "why": "Scientists went from knowing relatively little to identifying hundreds of species, which is a very large change, so \"dramatically\" means greatly.",
+   "ws": [
+    [
+     "relatively little",
+     "the situation before the change"
+    ],
+    [
+     "hundreds of species",
+     "the size of the change afterward"
+    ]
+   ],
+   "others": {
+    "0": "\"Slightly\" means a little, the opposite of a change from little knowledge to hundreds of species.",
+    "1": "Nothing suggests the change was short-lived; the new method kept being used.",
+    "2": "\"Gradually\" describes slow change; the sentence stresses how big the change was, not how slow."
+   },
+   "rule": "For a vocabulary question, use the surrounding sentences to see what the word must mean, then test each option in its place.",
+   "trap": {
+    "bad": "gradually",
+    "badNote": "Scientific progress often seems slow, so \"gradually\" feels natural.",
+    "good": "greatly",
+    "goodNote": "The contrast between \"relatively little\" and \"hundreds of species\" shows a big change."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": "dramatically"
+ },
+ {
+  "id": "R20-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"synthesize\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "produce",
+   "absorb",
+   "destroy",
+   "store"
+  ],
+  "answer": 0,
+  "explanation": "The paragraph lists things bacteria make for the body; \"also\" links making vitamins to producing fatty acids, so \"synthesize\" means produce.",
+  "ex": {
+   "hint": "synthesize -> make or build something",
+   "evidence": "Certain gut bacteria also synthesize vitamins, including vitamin K and several B vitamins.",
+   "keys": [
+    "synthesize vitamins"
+   ],
+   "check": "The sentence says \"also\": it adds another useful thing bacteria provide, like the fatty acids they produce in the sentence before.",
+   "why": "The paragraph lists things bacteria make for the body; \"also\" links making vitamins to producing fatty acids, so \"synthesize\" means produce.",
+   "ws": [
+    [
+     "also",
+     "adds one more task of the same kind"
+    ],
+    [
+     "producing short-chain fatty acids",
+     "the earlier task: making useful substances"
+    ]
+   ],
+   "others": {
+    "1": "\"Absorb\" means take in; the paragraph is about what bacteria make for the body, not what they take in.",
+    "2": "Destroying vitamins would harm the body, but the paragraph lists helpful tasks.",
+    "3": "Keeping vitamins is not the idea; the point is that bacteria create them."
+   },
+   "rule": "Look for a signal word such as \"also\" that connects the unknown word to an idea you already understand.",
+   "trap": {
+    "bad": "absorb",
+    "badNote": "Vitamins are often linked with absorption in the gut, so it sounds right.",
+    "good": "produce",
+    "goodNote": "\"Also\" ties it to bacteria producing fatty acids in the previous sentence."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": "synthesize"
+ },
+ {
+  "id": "R20-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "residents",
+   "harmful organisms",
+   "nutrients",
+   "B vitamins"
+  ],
+  "answer": 1,
+  "explanation": "It is harder for harmful organisms to settle because they have to compete with the bacteria already living there, so \"they\" means the harmful organisms.",
+  "ex": {
+   "hint": "they must compete WITH the residents -> they = the newcomers, harmful organisms",
+   "evidence": "an established microbial community makes it harder for harmful organisms to gain a foothold, since they must compete with the residents for nutrients and space",
+   "keys": [
+    "harmful organisms",
+    "they must compete with the residents"
+   ],
+   "check": "Find the plural noun before \"they\" that could compete with the residents for nutrients and space.",
+   "why": "It is harder for harmful organisms to settle because they have to compete with the bacteria already living there, so \"they\" means the harmful organisms.",
+   "ws": [
+    [
+     "since",
+     "gives the reason harmful organisms have trouble settling"
+    ],
+    [
+     "compete with the residents",
+     "\"they\" must be something other than the residents"
+    ]
+   ],
+   "others": {
+    "0": "\"They\" compete with the residents, so it cannot be the residents themselves.",
+    "2": "Nutrients are what the organisms compete for; nutrients cannot compete.",
+    "3": "Vitamins appear in the previous sentence but are not living things that compete."
+   },
+   "rule": "Replace the pronoun with each option and read the sentence again; only the true antecedent makes sense.",
+   "trap": {
+    "bad": "residents",
+    "badNote": "It is the nearest noun after the pronoun, so it feels connected.",
+    "good": "harmful organisms",
+    "goodNote": "One group cannot compete with itself; the harmful organisms compete with the residents."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": "they must compete"
+ },
+ {
+  "id": "R20-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something gut bacteria do for the human body?",
+  "options": [
+   "Break down fiber that human enzymes cannot digest",
+   "Make certain vitamins the body can use",
+   "Make it harder for harmful organisms to settle",
+   "Protect the body from the effects of antibiotics"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 mentions fermenting fiber, making vitamins and keeping out harmful organisms; antibiotics appear only in paragraph 4, where they kill beneficial bacteria, so the bacteria do not protect against them.",
+  "ex": {
+   "hint": "Find the three helpful tasks in paragraph 2 -> the option left over is the answer",
+   "evidence": "When such fiber reaches the colon, bacteria ferment it, producing short-chain fatty acids such as butyrate, a major energy source for the cells lining the colon. Certain gut bacteria also synthesize vitamins, including vitamin K and several B vitamins. In addition, an established microbial community makes it harder for harmful organisms to gain a foothold",
+   "keys": [
+    "bacteria ferment it",
+    "synthesize vitamins",
+    "harder for harmful organisms to gain a foothold"
+   ],
+   "check": "Tick off each option against the list of tasks in paragraph 2.",
+   "why": "Paragraph 2 mentions fermenting fiber, making vitamins and keeping out harmful organisms; antibiotics appear only in paragraph 4, where they kill beneficial bacteria, so the bacteria do not protect against them.",
+   "ws": [
+    [
+     "also",
+     "adds a second task"
+    ],
+    [
+     "In addition",
+     "adds a third task"
+    ]
+   ],
+   "others": {
+    "0": "Stated: human enzymes cannot break down plant fiber, but bacteria ferment it in the colon.",
+    "1": "Stated: gut bacteria synthesize vitamin K and several B vitamins.",
+    "2": "Stated: an established community makes it harder for harmful organisms to gain a foothold."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find, or that the passage contradicts, is the answer.",
+   "trap": {
+    "bad": "Make it harder for harmful organisms to settle",
+    "badNote": "The passage says \"gain a foothold\", not \"settle\", so the paraphrase is easy to miss.",
+    "good": "Protect the body from the effects of antibiotics",
+    "goodNote": "Paragraph 4 says antibiotics kill beneficial bacteria; nothing says bacteria protect against them."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from the experiments with germ-free mice described in paragraph 3?",
+  "options": [
+   "Gut microbes are needed for normal immune development.",
+   "Sterile conditions make the immune system stronger.",
+   "Adding bacteria to the gut usually causes illness.",
+   "Mice obtain their first microbes from breast milk."
+  ],
+  "answer": 0,
+  "explanation": "Mice with no microbes have abnormal immune tissues, and adding bacteria repairs many defects, so microbes must play a part in the normal development of the immune system.",
+  "ex": {
+   "hint": "No microbes -> abnormal immune tissue; microbes added -> defects improve => microbes help the immune system develop",
+   "evidence": "Such animals develop abnormal immune tissues in the gut, and many of these defects improve once the mice are colonized with bacteria.",
+   "keys": [
+    "abnormal immune tissues",
+    "defects improve once the mice are colonized"
+   ],
+   "check": "Compare the mice without microbes with the same mice after bacteria are added.",
+   "why": "Mice with no microbes have abnormal immune tissues, and adding bacteria repairs many defects, so microbes must play a part in the normal development of the immune system.",
+   "ws": [
+    [
+     "abnormal",
+     "something goes wrong without microbes"
+    ],
+    [
+     "improve once",
+     "adding microbes fixes the problem"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: the germ-free mice raised in sterile conditions develop abnormal immune tissues.",
+    "2": "Opposite: colonizing the mice with bacteria improves their defects.",
+    "3": "Breast milk is mentioned for human infants, and the passage says humans acquire their first microbes at birth."
+   },
+   "rule": "An inference must follow directly from what the passage states; reject options that reverse or go beyond the facts.",
+   "trap": {
+    "bad": "Sterile conditions make the immune system stronger.",
+    "badNote": "\"Sterile\" sounds clean and healthy, so it seems protective.",
+    "good": "Microbes are needed for normal immune development.",
+    "goodNote": "The germ-free mice were abnormal until bacteria were added."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why can Clostridioides difficile become a problem after treatment with broad-spectrum antibiotics?",
+  "options": [
+   "The drugs have also killed many beneficial bacteria.",
+   "The drugs make that bacterium harder to kill.",
+   "The drugs are usually given with donor stool.",
+   "The drugs damage the immune tissues of the gut."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the antibiotics kill beneficial bacteria as well as harmful ones, and this imbalance lets the bacterium grow.",
+  "ex": {
+   "hint": "kill beneficial bacteria along with harmful ones -> imbalance -> C. difficile grows",
+   "evidence": "Broad-spectrum antibiotics, for instance, kill beneficial bacteria along with harmful ones, and the resulting imbalance can allow Clostridioides difficile, a bacterium that causes severe diarrhea, to flourish.",
+   "keys": [
+    "kill beneficial bacteria along with harmful ones",
+    "the resulting imbalance"
+   ],
+   "check": "Find the name Clostridioides difficile in paragraph 4 and read the cause given just before it.",
+   "why": "The passage says the antibiotics kill beneficial bacteria as well as harmful ones, and this imbalance lets the bacterium grow.",
+   "ws": [
+    [
+     "along with",
+     "the helpful bacteria are killed too"
+    ],
+    [
+     "the resulting imbalance",
+     "the cause that lets C. difficile grow"
+    ]
+   ],
+   "others": {
+    "1": "The passage never says antibiotics make C. difficile resistant; it blames the loss of beneficial bacteria.",
+    "2": "Donor stool is a treatment for recurrent infections, not something given with the antibiotics.",
+    "3": "Damaged immune tissue is described in germ-free mice in paragraph 3, not as an effect of antibiotics."
+   },
+   "rule": "For a stated detail question, locate the key name in the passage and choose the option that restates that exact sentence.",
+   "trap": {
+    "bad": "The drugs make that bacterium harder to kill.",
+    "badNote": "Antibiotic resistance is a familiar idea, so readers add it from outside knowledge.",
+    "good": "The drugs also kill beneficial bacteria.",
+    "goodNote": "The passage names the imbalance, not resistance, as the cause."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward using the microbiome to improve health can best be described as",
+  "options": [
+   "dismissive and doubtful",
+   "interested but cautious",
+   "confident and enthusiastic",
+   "indifferent and detached"
+  ],
+  "answer": 1,
+  "explanation": "The author calls stool transplants remarkably effective and discusses the medical interest, but then warns that many findings show only correlation and much remains to be learned.",
+  "ex": {
+   "hint": "\"remarkably effective\" (interest) + \"however ... caution\" (care) = interested but cautious",
+   "evidence": "Many of these findings, however, show correlation rather than cause, and scientists caution that much remains to be learned before the microbiome can be routinely manipulated to improve health.",
+   "keys": [
+    "however",
+    "much remains to be learned"
+   ],
+   "check": "Look at the last paragraph for both positive words and limiting words.",
+   "why": "The author calls stool transplants remarkably effective and discusses the medical interest, but then warns that many findings show only correlation and much remains to be learned.",
+   "ws": [
+    [
+     "remarkably effective",
+     "positive, interested view"
+    ],
+    [
+     "however",
+     "turn to a limitation"
+    ],
+    [
+     "caution",
+     "a careful, measured attitude"
+    ]
+   ],
+   "others": {
+    "0": "Too negative: the author reports a remarkably effective treatment and does not dismiss the field.",
+    "2": "Too positive: the author stresses that many findings show correlation rather than cause.",
+    "3": "The author clearly cares about the topic, describing both successes and limits in detail."
+   },
+   "rule": "For tone questions, look for evaluative words and contrast signals; the answer usually combines both sides the author shows.",
+   "trap": {
+    "bad": "confident and enthusiastic",
+    "badNote": "\"Remarkably effective\" stands out and makes the author sound excited.",
+    "good": "interested but cautious",
+    "goodNote": "The final sentence turns with \"however\" to a warning."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"recurrent\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "severe",
+   "repeated",
+   "mild",
+   "rare"
+  ],
+  "answer": 1,
+  "explanation": "\"Recurrent\" describes something that occurs again after it seems to be over, so recurrent infections are repeated infections.",
+  "ex": {
+   "hint": "recurrent -> happening again and again",
+   "evidence": "For patients with recurrent infections of this kind, transplanting stool from a healthy donor has proved remarkably effective.",
+   "keys": [
+    "recurrent infections"
+   ],
+   "check": "Think about which patients would need an unusual treatment such as a stool transplant: those whose infection keeps returning.",
+   "why": "\"Recurrent\" describes something that occurs again after it seems to be over, so recurrent infections are repeated infections.",
+   "ws": [
+    [
+     "of this kind",
+     "the same infection as before, C. difficile"
+    ]
+   ],
+   "others": {
+    "0": "The previous sentence calls the diarrhea severe, but \"recurrent\" describes how often, not how serious.",
+    "2": "\"Mild\" describes strength, and nothing in the sentence suggests the infections are weak.",
+    "3": "\"Rare\" means seldom happening, close to the opposite of happening again and again."
+   },
+   "rule": "Do not choose a word just because it appears nearby; check whether it fits the exact meaning in the sentence.",
+   "trap": {
+    "bad": "severe",
+    "badNote": "\"Severe\" appears in the sentence just before, so it feels linked.",
+    "good": "repeated",
+    "goodNote": "re- (again) + occur: infections that keep coming back."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": "recurrent"
+ },
+ {
+  "id": "R20-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention breast milk in paragraph 3?",
+  "options": [
+   "To explain how infants obtain their first gut microbes",
+   "To show that infants can digest all kinds of sugars",
+   "To support the idea of a long shared evolutionary history",
+   "To recommend one method of feeding infants over another"
+  ],
+  "answer": 2,
+  "explanation": "The author presents milk sugars that feed bacteria rather than the infant as evidence that people and their microbes have developed together over a long evolutionary history.",
+  "ex": {
+   "hint": "Breast milk feeds the bacteria, not the baby -> \"an arrangement suggesting\" a long evolutionary history",
+   "evidence": "Breast milk contains sugars that the infant cannot digest but that nourish beneficial bacteria, an arrangement suggesting that the relationship between people and their microbes has been shaped over a long evolutionary history.",
+   "keys": [
+    "an arrangement suggesting",
+    "shaped over a long evolutionary history"
+   ],
+   "check": "Read to the end of the sentence about breast milk and see what the example is used to suggest.",
+   "why": "The author presents milk sugars that feed bacteria rather than the infant as evidence that people and their microbes have developed together over a long evolutionary history.",
+   "ws": [
+    [
+     "suggesting that",
+     "the point the example supports"
+    ],
+    [
+     "cannot digest",
+     "the sugars are for the bacteria"
+    ]
+   ],
+   "others": {
+    "0": "The passage says humans acquire their first microbes at birth; breast milk feeds bacteria rather than supplying the first ones.",
+    "1": "Reversed: the infant cannot digest these sugars.",
+    "3": "The author describes milk but never compares or recommends ways of feeding infants."
+   },
+   "rule": "For author's purpose questions, ask what point the example helps prove; look for signals such as \"suggesting\" or \"for instance\".",
+   "trap": {
+    "bad": "To explain how infants obtain their first gut microbes",
+    "badNote": "The sentence just before is about infants getting their first microbes at birth.",
+    "good": "To support a long shared evolutionary history",
+    "goodNote": "The word \"suggesting\" introduces the point the milk example supports."
+   }
+  },
+  "passage": "R20-P3",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of milkweed in protecting monarchs from predators",
+   "The long seasonal migration of monarch butterflies",
+   "The methods scientists use to study insect navigation",
+   "The efforts of conservationists to save Mexican forests"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph deals with the same journey: where it goes and why it starts, how the generations share it, how the insects navigate, and what endangers it.",
+  "ex": {
+   "hint": "P1 the journey → P2 the generations → P3 navigation → P4 threats = the whole passage is about the migration",
+   "evidence": "Each autumn, millions of monarchs in eastern North America abandon their summer breeding grounds in the United States and southern Canada and fly southwest toward a handful of mountain forests in central Mexico",
+   "keys": [
+    "fly southwest",
+    "central Mexico"
+   ],
+   "check": "Ask what all four paragraphs have in common, not what one paragraph says.",
+   "why": "Every paragraph deals with the same journey: where it goes and why it starts, how the generations share it, how the insects navigate, and what endangers it.",
+   "ws": [
+    [
+     "migration",
+     "the word repeated in paragraphs 2 and 4 that names the central subject"
+    ],
+    [
+     "journey",
+     "the same idea restated in paragraphs 1 and 4"
+    ]
+   ],
+   "others": {
+    "0": "Milkweed is mentioned as food and in the threats, but its protective role against predators is never discussed.",
+    "2": "Navigation research fills only paragraph 3, so this is too narrow.",
+    "3": "Protecting the Mexican reserves appears in one sentence of paragraph 4; too narrow."
+   },
+   "rule": "The main idea must cover every paragraph; reject answers that match only one paragraph or add ideas the passage does not contain.",
+   "trap": {
+    "bad": "methods scientists use to study navigation",
+    "badNote": "Paragraph 3 is full of experiments, so it feels like the 'science' focus.",
+    "good": "the monarch migration",
+    "goodNote": "Navigation is only one part; the other three paragraphs are about the trip itself and its survival."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prompted\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "delayed",
+   "weakened",
+   "triggered",
+   "predicted"
+  ],
+  "answer": 2,
+  "explanation": "Shorter days, cooler weather and dying milkweed are the signals that cause the flight to begin, so \"prompted\" means set off or triggered.",
+  "ex": {
+   "hint": "\"prompted by environmental signals\" → the signals start it → triggered",
+   "evidence": "The journey is prompted by environmental signals: as days grow shorter, temperatures fall, and the milkweed plants on which the caterpillars feed begin to wither",
+   "keys": [
+    "prompted by environmental signals"
+   ],
+   "check": "Look at what the signals do to the journey in the rest of the sentence.",
+   "why": "Shorter days, cooler weather and dying milkweed are the signals that cause the flight to begin, so \"prompted\" means set off or triggered.",
+   "ws": [
+    [
+     "environmental signals",
+     "the causes that start the journey"
+    ],
+    [
+     "as days grow shorter",
+     "a cue that makes the migration begin"
+    ]
+   ],
+   "others": {
+    "0": "The signals start the journey; nothing suggests they hold it back.",
+    "1": "The journey is not made weaker; it begins because of the signals.",
+    "3": "The signals cause the journey, they do not forecast it."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the cause-and-effect logic of the sentence.",
+   "trap": {
+    "bad": "predicted",
+    "badNote": "Signals can sound like warnings that predict something.",
+    "good": "triggered",
+    "goodNote": "The sentence says the journey happens because of the signals, so they cause it."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": "prompted"
+ },
+ {
+  "id": "R20-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, what do newly emerged adult monarchs do when the days grow shorter?",
+  "options": [
+   "They lay eggs at once on fresh milkweed plants.",
+   "They fly north to breeding grounds in Canada.",
+   "They put off reproducing and use their energy to fly.",
+   "They feed on milkweed leaves before the plants wither."
+  ],
+  "answer": 2,
+  "explanation": "The passage says the adults postpone reproduction and devote their energy to flight, which the option restates with \"put off\" and \"use\".",
+  "ex": {
+   "hint": "\"postpone reproduction and devote their energy to flight\" → put off reproducing, use energy to fly",
+   "evidence": "newly emerged adults postpone reproduction and devote their energy to flight",
+   "keys": [
+    "postpone reproduction",
+    "devote their energy to flight"
+   ],
+   "check": "Find the end of the last sentence of paragraph 1, where the adults' behavior is described.",
+   "why": "The passage says the adults postpone reproduction and devote their energy to flight, which the option restates with \"put off\" and \"use\".",
+   "ws": [
+    [
+     "postpone",
+     "put off until later"
+    ],
+    [
+     "devote their energy",
+     "use their strength for one purpose"
+    ]
+   ],
+   "others": {
+    "0": "They postpone reproduction, so they do not lay eggs at once.",
+    "1": "In autumn they leave the north and fly southwest to Mexico.",
+    "3": "It is the caterpillars that feed on milkweed, not the adults."
+   },
+   "rule": "For stated detail questions, locate the exact sentence and choose the option that paraphrases it, not one that reuses its words with a different meaning.",
+   "trap": {
+    "bad": "feed on milkweed leaves",
+    "badNote": "Milkweed and withering appear in the same sentence, so the option looks familiar.",
+    "good": "put off reproducing and fly",
+    "goodNote": "The feeding is done by caterpillars; the adults delay breeding and fly."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they cannot have learned\" in paragraph 2 refers to",
+  "options": [
+   "the butterflies that arrive in Mexico each autumn",
+   "their descendants that spread across the northern range",
+   "older companions that made the trip before",
+   "the branches of oyamel fir trees"
+  ],
+  "answer": 0,
+  "explanation": "The sentence joins two statements about the same subject: the butterflies arriving in Mexico have never been there and so could not have learned the route.",
+  "ex": {
+   "hint": "\"the butterflies that arrive in Mexico ... and they cannot\" → same subject in both halves",
+   "evidence": "Consequently, the butterflies that arrive in Mexico each autumn have never been there before, and they cannot have learned the route from older companions.",
+   "keys": [
+    "the butterflies that arrive in Mexico each autumn",
+    "they cannot"
+   ],
+   "check": "Look for the plural noun that is the subject just before \"and they\".",
+   "why": "The sentence joins two statements about the same subject: the butterflies arriving in Mexico have never been there and so could not have learned the route.",
+   "ws": [
+    [
+     "Consequently",
+     "the sentence draws a result about the arriving butterflies"
+    ],
+    [
+     "have never been there before",
+     "the reason these butterflies could not learn the route"
+    ]
+   ],
+   "others": {
+    "1": "The descendants are in the previous sentence and spread back across the north over the summer; they are not the ones arriving in Mexico.",
+    "2": "Older companions are the ones they could not learn from, so they are the object, not \"they\".",
+    "3": "Trees cannot learn a route; the fir branches are only where the insects rest."
+   },
+   "rule": "A pronoun after \"and\" often keeps the subject of the first clause; test each option in place of the pronoun, and do not pick a noun just because it is close.",
+   "trap": {
+    "bad": "older companions",
+    "badNote": "It is the closest plural noun to \"they\", just after it.",
+    "good": "the butterflies arriving in Mexico",
+    "goodNote": "\"Older companions\" comes after the verb as the source of learning; the subject is the arriving butterflies."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": "they cannot"
+ },
+ {
+  "id": "R20-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conserves\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "spends",
+   "warms",
+   "measures",
+   "preserves"
+  ],
+  "answer": 3,
+  "explanation": "Inactive butterflies burn little energy, so the forest helps them keep their fat reserves; \"conserves\" means preserves.",
+  "ex": {
+   "hint": "cool forest keeps them inactive → less energy used → fat is saved → preserves",
+   "evidence": "where the cool, sheltered forest keeps them inactive and conserves their fat reserves",
+   "keys": [
+    "keeps them inactive",
+    "conserves their fat reserves"
+   ],
+   "check": "Think about what happens to stored fat when an animal stays inactive.",
+   "why": "Inactive butterflies burn little energy, so the forest helps them keep their fat reserves; \"conserves\" means preserves.",
+   "ws": [
+    [
+     "inactive",
+     "not moving, so little energy is used"
+    ],
+    [
+     "reserves",
+     "a stored supply that is kept for later"
+    ]
+   ],
+   "others": {
+    "0": "Spending fat is the opposite of what an inactive insect does.",
+    "1": "The forest is described as cool, so it does not warm anything.",
+    "2": "Nothing in the sentence is being counted or measured."
+   },
+   "rule": "Use the surrounding clues (here \"inactive\" and \"reserves\") to decide whether the word means using up or keeping.",
+   "trap": {
+    "bad": "warms",
+    "badNote": "Sheltered sounds protective, as if the forest kept the insects warm.",
+    "good": "preserves",
+    "goodNote": "The forest is cool; what it protects is the fat supply."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": "conserves"
+ },
+ {
+  "id": "R20-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as something that may help monarchs find their way?",
+  "options": [
+   "The position of the sun in the sky",
+   "A biological clock in the antennae",
+   "Familiar landmarks along the route",
+   "The earth's magnetic field"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph names the sun's position, a clock partly in the antennae and the magnetic field, but it never says monarchs use landmarks; paragraph 2 even says they cannot learn the route.",
+  "ex": {
+   "hint": "Tick off: sun ✓, clock in antennae ✓, magnetic field ✓ → landmarks never mentioned",
+   "evidence": "the eyes register the position of the sun, while a biological clock, located partly in the antennae, allows the butterfly to adjust its heading as the sun moves across the sky. When the antennae were covered in laboratory studies, the insects lost their ability to orient properly. There is also evidence that monarchs can sense the earth's magnetic field",
+   "keys": [
+    "the position of the sun",
+    "a biological clock, located partly in the antennae",
+    "the earth's magnetic field"
+   ],
+   "check": "Scan paragraph 3 and check each option against it one by one.",
+   "why": "The paragraph names the sun's position, a clock partly in the antennae and the magnetic field, but it never says monarchs use landmarks; paragraph 2 even says they cannot learn the route.",
+   "ws": [
+    [
+     "also",
+     "adds one more navigation aid to the list"
+    ],
+    [
+     "rely chiefly on",
+     "introduces the main aids"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the eyes register the position of the sun.",
+    "1": "Stated: a biological clock is located partly in the antennae.",
+    "3": "Stated: monarchs can sense the earth's magnetic field."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options the passage does mention; the one left over is the answer.",
+   "trap": {
+    "bad": "a biological clock",
+    "badNote": "A clock seems unrelated to finding a direction, so it looks invented.",
+    "good": "familiar landmarks",
+    "goodNote": "The clock is clearly described; landmarks appear nowhere in paragraph 3."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"obscure\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "hide",
+   "reflect",
+   "confuse",
+   "brighten"
+  ],
+  "answer": 0,
+  "explanation": "A magnetic sense is useful as a backup when the sun cannot be seen, so clouds \"obscure\" it in the sense of hiding or covering it.",
+  "ex": {
+   "hint": "clouds + the sun → clouds cover it → hide",
+   "evidence": "which may help them stay on course when clouds obscure the sun",
+   "keys": [
+    "clouds obscure the sun"
+   ],
+   "check": "Picture what clouds do to the sun, and why a sun compass would then need help.",
+   "why": "A magnetic sense is useful as a backup when the sun cannot be seen, so clouds \"obscure\" it in the sense of hiding or covering it.",
+   "ws": [
+    [
+     "stay on course",
+     "a backup is needed because the sun cannot be used"
+    ],
+    [
+     "clouds",
+     "what blocks the view of the sun"
+    ]
+   ],
+   "others": {
+    "1": "Clouds that reflect the sun would not stop the insects from seeing it.",
+    "2": "\"Confuse\" fits the adjective \"obscure\" (unclear), but here the verb means to cover from view.",
+    "3": "Clouds make the sky darker, not brighter."
+   },
+   "rule": "Decide the word's part of speech and test each option in the sentence; a familiar meaning of the word in another form is a common trap.",
+   "trap": {
+    "bad": "confuse",
+    "badNote": "People know \"obscure\" as an adjective meaning unclear or puzzling.",
+    "good": "hide",
+    "goodNote": "Here it is a verb with clouds as the subject: clouds hide the sun."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": "obscure"
+ },
+ {
+  "id": "R20-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the gathering of monarchs in a few small forests each winter",
+  "options": [
+   "protects the butterflies from severe winter storms",
+   "was caused mainly by illegal logging in Mexico",
+   "makes the loss of milkweed on farmland less serious",
+   "means that one local disaster could harm much of the population"
+  ],
+  "answer": 3,
+  "explanation": "If almost all the eastern monarchs crowd into a few small forests, a single storm or logging operation in one of them can kill a large share of the population, which is why the passage calls the migration fragile.",
+  "ex": {
+   "hint": "\"nearly the entire eastern population\" + \"a few small patches\" → one storm or logging site can hit most of them",
+   "evidence": "because nearly the entire eastern population gathers each winter in a few small patches of high-altitude forest, the insects are exposed to illegal logging and to severe winter storms",
+   "keys": [
+    "nearly the entire eastern population",
+    "a few small patches",
+    "exposed to illegal logging and to severe winter storms"
+   ],
+   "check": "Connect how many butterflies gather with how small the places are.",
+   "why": "If almost all the eastern monarchs crowd into a few small forests, a single storm or logging operation in one of them can kill a large share of the population, which is why the passage calls the migration fragile.",
+   "ws": [
+    [
+     "fragile",
+     "easily damaged"
+    ],
+    [
+     "Moreover",
+     "adds a second danger to the migration"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the clusters are exposed to severe storms, not protected from them.",
+    "1": "Logging is a threat to the forests; it is not said to be the reason the insects gather there.",
+    "2": "Both dangers are listed together as adding to the risk; nothing says one makes the other less serious."
+   },
+   "rule": "An inference must follow from the stated facts without adding new claims; combine two stated details to reach the conclusion the author implies.",
+   "trap": {
+    "bad": "protects them from winter storms",
+    "badNote": "Paragraph 2 says the sheltered forest protects them, so readers carry that idea over.",
+    "good": "one disaster could harm many",
+    "goodNote": "Paragraph 4 says the crowded insects are exposed to storms and logging."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how the long-lived generation survives the winter months?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 explains that the long-lived monarchs rest in cool fir forests, staying inactive and saving their fat through the winter.",
+  "ex": {
+   "hint": "winter + clustered on fir trees + fat reserves → paragraph 2",
+   "evidence": "These long-lived travelers spend the winter clustered by the thousands on the branches of oyamel fir trees, where the cool, sheltered forest keeps them inactive and conserves their fat reserves.",
+   "keys": [
+    "long-lived travelers spend the winter",
+    "keeps them inactive",
+    "conserves their fat reserves"
+   ],
+   "check": "Look for the paragraph that describes what the butterflies do during winter and how that keeps them alive.",
+   "why": "Paragraph 2 explains that the long-lived monarchs rest in cool fir forests, staying inactive and saving their fat through the winter.",
+   "ws": [
+    [
+     "spend the winter",
+     "signals a description of the winter stage"
+    ],
+    [
+     "long-lived",
+     "the same generation named in the question"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 names the destination in Mexico but says nothing about how the insects live there.",
+    "2": "Paragraph 3 is about navigation, not the winter stay.",
+    "3": "Paragraph 4 mentions winter only as a time of danger from storms and logging, not how the insects survive."
+   },
+   "rule": "For location questions, match the key idea of the question to the paragraph that develops it, not just one that repeats a word such as \"winter\".",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It contains the words \"each winter\" and \"winter storms\".",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 explains how the insects actually survive the season."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the way monarch caterpillars locate milkweed plants",
+   "how Canada, the United States, and Mexico might work together to protect monarchs",
+   "the short life span of the summer generations of monarchs",
+   "other insects that navigate by means of a sun compass"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying the migration's survival depends on cooperation among the three countries it crosses, so the next paragraph would most naturally explain that cooperation.",
+  "ex": {
+   "hint": "Last sentence: survival \"depends on cooperation among the three nations\" → next: that cooperation",
+   "evidence": "yet the long-term survival of the migration depends on cooperation among the three nations it crosses",
+   "keys": [
+    "depends on cooperation among the three nations"
+   ],
+   "check": "Read the very last sentence; the next paragraph usually develops the idea it ends on.",
+   "why": "The passage ends by saying the migration's survival depends on cooperation among the three countries it crosses, so the next paragraph would most naturally explain that cooperation.",
+   "ws": [
+    [
+     "yet",
+     "turns to what is still needed"
+    ],
+    [
+     "three nations",
+     "the new idea the passage ends on"
+    ]
+   ],
+   "others": {
+    "0": "How caterpillars find milkweed is never raised and does not follow from the final sentence.",
+    "2": "The summer generations were already covered in paragraph 2.",
+    "3": "Other insects are not mentioned; the passage stays with the monarch and its protection."
+   },
+   "rule": "For following-topic questions, choose the option that continues the final idea of the passage, not a topic already finished earlier.",
+   "trap": {
+    "bad": "the short life span of summer generations",
+    "badNote": "It is true and from the passage, so it feels safe.",
+    "good": "cooperation among the three nations",
+    "goodNote": "Life span was covered in paragraph 2; the final sentence points ahead to international cooperation."
+   }
+  },
+  "passage": "R20-P4",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Microorganisms that flourish in extreme heat and their value to science",
+   "The history of scientific research in Yellowstone National Park",
+   "The invention of a technique for copying segments of DNA",
+   "Competing theories about where the earliest living cells arose"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces thermophiles, paragraph 2 explains how they survive heat, and paragraphs 3 and 4 describe their uses in science and industry.",
+  "ex": {
+   "hint": "Topic runs through all 4 paragraphs → heat-loving microbes + their uses",
+   "evidence": "Organisms of this kind, now called thermophiles, have since been recovered from hot springs, geysers, and deep-sea vents around the world",
+   "keys": [
+    "now called thermophiles"
+   ],
+   "check": "Look for the subject that every paragraph returns to, not a detail from one paragraph.",
+   "why": "Paragraph 1 introduces thermophiles, paragraph 2 explains how they survive heat, and paragraphs 3 and 4 describe their uses in science and industry.",
+   "ws": [
+    [
+     "The practical value of thermophiles",
+     "the second half of the passage turns to uses"
+    ],
+    [
+     "The applications have not ended there",
+     "more uses follow"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: Yellowstone is only where Brock first found the bacteria in paragraph 1.",
+    "2": "Too narrow: the DNA-copying technique is one application, discussed only in paragraph 3.",
+    "3": "Too narrow: the origin of life is mentioned in only one sentence of paragraph 4."
+   },
+   "rule": "The main idea covers the whole passage; an option that matches only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The invention of a technique for copying DNA",
+    "badNote": "Paragraph 3 is long and memorable, so it feels central.",
+    "good": "Heat-loving microbes and their value to science",
+    "goodNote": "Check that the option fits paragraphs 1, 2 and 4 as well."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"incompatible with\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "essential to",
+   "similar to",
+   "typical of",
+   "unable to coexist with"
+  ],
+  "answer": 3,
+  "explanation": "Heat that destroys proteins and membranes makes life impossible, so the temperatures and life cannot exist together.",
+  "ex": {
+   "hint": "incompatible with life = life cannot exist there → unable to coexist with",
+   "evidence": "scientists assumed that temperatures approaching the boiling point of water were incompatible with life, since heat of that intensity unravels the proteins and dissolves the membranes on which ordinary cells depend",
+   "keys": [
+    "incompatible with life",
+    "unravels the proteins and dissolves the membranes"
+   ],
+   "check": "Read the reason after \"since\": what does such heat do to cells?",
+   "why": "Heat that destroys proteins and membranes makes life impossible, so the temperatures and life cannot exist together.",
+   "ws": [
+    [
+     "since",
+     "gives the reason: heat destroys cells"
+    ],
+    [
+     "That assumption began to collapse",
+     "the old belief was that life could not survive such heat"
+    ]
+   ],
+   "others": {
+    "0": "Opposite idea: the heat was thought to destroy life, not to be needed by it.",
+    "1": "The sentence is not comparing temperatures with life.",
+    "2": "\"Typical of\" would mean life usually has such heat, which contradicts the reason given."
+   },
+   "rule": "Use the reason or explanation next to an unknown word (after \"since\", \"because\") to find its meaning.",
+   "trap": {
+    "bad": "essential to",
+    "badNote": "Later the passage says some bacteria required heat, so readers mix up the old belief with the new finding.",
+    "good": "unable to coexist with",
+    "goodNote": "The word describes the old assumption, before the discovery."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": "incompatible with"
+ },
+ {
+  "id": "R20-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"endure\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "survive",
+   "weaken",
+   "multiply",
+   "migrate"
+  ],
+  "answer": 0,
+  "explanation": "The paragraph answers the question by describing features that let the microbes resist heat, so \"endure\" means survive.",
+  "ex": {
+   "hint": "endure the heat = last through it → survive",
+   "evidence": "How these microbes endure is a question that has occupied biochemists for decades. Their proteins are typically folded into unusually compact shapes and reinforced by additional chemical bonds that resist the agitation of heat",
+   "keys": [
+    "endure",
+    "resist the agitation of heat"
+   ],
+   "check": "See what the rest of the paragraph explains: how the microbes stay alive in heat.",
+   "why": "The paragraph answers the question by describing features that let the microbes resist heat, so \"endure\" means survive.",
+   "ws": [
+    [
+     "resist",
+     "the paragraph is about lasting through harsh heat"
+    ]
+   ],
+   "others": {
+    "1": "Opposite direction: the paragraph explains how they stay strong, not how they become weak.",
+    "2": "Reproduction is mentioned only at the end, and as something they often cannot do in cool water.",
+    "3": "Nothing in the paragraph concerns moving from place to place."
+   },
+   "rule": "When a sentence asks a question (\"How ... endure\"), the answer that follows shows what the key word means.",
+   "trap": {
+    "bad": "multiply",
+    "badNote": "Paragraph 1 says they \"grow most vigorously\" in heat, so growth seems related.",
+    "good": "survive",
+    "goodNote": "Paragraph 2 explains resistance to heat, i.e., staying alive."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": "endure"
+ },
+ {
+  "id": "R20-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"Their\" in paragraph 2 refers to",
+  "options": [
+   "biochemists",
+   "ordinary cells",
+   "these microbes",
+   "additional chemical bonds"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph explains how the heat-loving microbes survive, and the heat-resistant proteins belong to those microbes.",
+  "ex": {
+   "hint": "Their proteins → whose proteins resist heat? → these microbes",
+   "evidence": "How these microbes endure is a question that has occupied biochemists for decades. Their proteins are typically folded into unusually compact shapes",
+   "keys": [
+    "these microbes",
+    "Their proteins"
+   ],
+   "check": "Find the plural noun before \"Their\" whose proteins would need to resist heat.",
+   "why": "The paragraph explains how the heat-loving microbes survive, and the heat-resistant proteins belong to those microbes.",
+   "ws": [
+    [
+     "How these microbes endure",
+     "sets up the microbes as the subject of the explanation"
+    ]
+   ],
+   "others": {
+    "0": "\"Biochemists\" is the nearest plural noun, but scientists' proteins are not the subject of the explanation.",
+    "1": "Ordinary cells are the ones destroyed by heat in paragraph 1; their proteins unravel rather than resist.",
+    "3": "The bonds reinforce the proteins; they do not own them, and they come after the pronoun."
+   },
+   "rule": "The antecedent of a pronoun must make sense when substituted; the nearest noun is not always correct.",
+   "trap": {
+    "bad": "biochemists",
+    "badNote": "It is the last plural noun before \"Their\".",
+    "good": "these microbes",
+    "goodNote": "Substitute: \"These microbes' proteins are folded into compact shapes\" fits the paragraph."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": "Their proteins"
+ },
+ {
+  "id": "R20-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"extra rivets strengthen a bridge\" in paragraph 2?",
+  "options": [
+   "To suggest that engineers have copied the structure of heat-resistant proteins",
+   "To illustrate how added bonds help proteins keep their shape under heat",
+   "To contrast the flexible proteins of microbes with rigid metal structures",
+   "To show that heat damages living and nonliving structures equally"
+  ],
+  "answer": 1,
+  "explanation": "The author compares extra chemical bonds to extra rivets: both are added fasteners that make a structure hold together under stress.",
+  "ex": {
+   "hint": "\"much as\" = comparison → analogy that explains the extra bonds",
+   "evidence": "reinforced by additional chemical bonds that resist the agitation of heat, much as extra rivets strengthen a bridge",
+   "keys": [
+    "additional chemical bonds",
+    "much as extra rivets strengthen a bridge"
+   ],
+   "check": "Notice the words \"much as\", which introduce a comparison.",
+   "why": "The author compares extra chemical bonds to extra rivets: both are added fasteners that make a structure hold together under stress.",
+   "ws": [
+    [
+     "much as",
+     "introduces a comparison or analogy"
+    ],
+    [
+     "reinforced",
+     "the point is added strength"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about engineers copying proteins; the bridge is only a comparison.",
+    "2": "The comparison shows a similarity, not a contrast, and the proteins are described as compact and reinforced, not flexible.",
+    "3": "The analogy is about strengthening, not about heat damaging bridges."
+   },
+   "rule": "When an author mentions something from another field (\"much as\", \"like\"), it is usually an analogy that explains a difficult idea.",
+   "trap": {
+    "bad": "Engineers copied heat-resistant proteins",
+    "badNote": "A bridge suggests engineering, so readers invent a real connection.",
+    "good": "Illustrates how added bonds add strength",
+    "goodNote": "\"Much as\" marks a comparison, not a historical fact."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": "extra rivets strengthen a bridge"
+ },
+ {
+  "id": "R20-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a hyperthermophile moved to water at room temperature would most likely",
+  "options": [
+   "adapt quickly by changing its membrane lipids",
+   "fail to produce new cells",
+   "grow faster because its proteins would face less agitation",
+   "lose the ether linkages in its membranes"
+  ],
+  "answer": 1,
+  "explanation": "Room temperature is a moderate temperature, and the passage says such organisms often cannot reproduce at all then, so they would fail to make new cells.",
+  "ex": {
+   "hint": "cannot reproduce once the water cools → no new cells in cool water",
+   "evidence": "Such adaptations are not, however, without cost: an organism tuned to thrive in a cauldron often cannot reproduce at all once the water cools to moderate temperatures.",
+   "keys": [
+    "without cost",
+    "cannot reproduce at all once the water cools"
+   ],
+   "check": "Look for what the paragraph says happens to these organisms when the temperature drops.",
+   "why": "Room temperature is a moderate temperature, and the passage says such organisms often cannot reproduce at all then, so they would fail to make new cells.",
+   "ws": [
+    [
+     "however",
+     "turns from the advantages to a drawback"
+    ],
+    [
+     "without cost",
+     "a disadvantage is coming"
+    ]
+   ],
+   "others": {
+    "0": "The passage gives no evidence that these organisms can quickly change their lipids; it stresses their dependence on heat.",
+    "2": "Opposite of the passage: cooler water stops reproduction rather than speeding growth.",
+    "3": "Nothing suggests that cooling removes the ether linkages; they are part of the membrane's structure."
+   },
+   "rule": "An inference must follow from a stated fact; apply the fact to the new situation in the question.",
+   "trap": {
+    "bad": "grow faster with less heat agitation",
+    "badNote": "It sounds logical that less heat means less stress.",
+    "good": "fail to produce new cells",
+    "goodNote": "The passage states the cost: no reproduction in moderate temperatures."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what problem did researchers developing the polymerase chain reaction face?",
+  "options": [
+   "They could not obtain enough DNA to begin the process.",
+   "Their samples were contaminated by bacteria from hot springs.",
+   "The two strands of DNA would not separate when heated.",
+   "The enzyme that built the new copies was ruined by heat."
+  ],
+  "answer": 3,
+  "explanation": "The passage states that the heat needed in each cycle destroyed the enzyme that assembled new DNA copies.",
+  "ex": {
+   "hint": "obstacle: … the heat destroyed the enzyme → enzyme ruined by heat",
+   "evidence": "each cycle of the procedure required heating the sample to separate the two strands of DNA, and the heat destroyed the enzyme that assembled the new copies",
+   "keys": [
+    "the heat destroyed the enzyme that assembled the new copies"
+   ],
+   "check": "Read what comes right after \"a persistent obstacle:\".",
+   "why": "The passage states that the heat needed in each cycle destroyed the enzyme that assembled new DNA copies.",
+   "ws": [
+    [
+     "a persistent obstacle:",
+     "the colon introduces the problem"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says DNA was hard to obtain.",
+    "1": "Hot-spring bacteria were the solution, not a source of contamination.",
+    "2": "Heating is said to separate the strands; the strands were not the problem."
+   },
+   "rule": "For a stated-detail question, find the exact sentence and match the paraphrase, not repeated words.",
+   "trap": {
+    "bad": "The strands would not separate when heated",
+    "badNote": "It repeats \"separate\", \"strands\" and \"heating\" from the sentence.",
+    "good": "The enzyme was ruined by heat",
+    "goodNote": "\"Destroyed\" = ruined; the enzyme, not the DNA, was the problem."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, before the enzyme from Thermus aquaticus was used, the polymerase chain reaction",
+  "options": [
+   "was carried out without heating the sample",
+   "had already become a routine tool in medicine",
+   "required fresh enzyme to be added after each heating step",
+   "could copy only very short segments of DNA"
+  ],
+  "answer": 2,
+  "explanation": "If heat destroyed the enzyme in every cycle, the reaction could continue only if new enzyme was supplied each time, which is why it could not be automated until a heat-stable enzyme was found.",
+  "ex": {
+   "hint": "heat destroyed enzyme each cycle + new enzyme \"allowed the process to be automated\" → before, enzyme had to be replaced by hand",
+   "evidence": "Because this enzyme remained functional after repeated heating, it allowed the process to be automated, and the technique rapidly became indispensable in medicine, forensic science, and genetic research.",
+   "keys": [
+    "remained functional after repeated heating",
+    "allowed the process to be automated"
+   ],
+   "check": "Combine two facts: the old enzyme was destroyed in every cycle, and the new one made automation possible.",
+   "why": "If heat destroyed the enzyme in every cycle, the reaction could continue only if new enzyme was supplied each time, which is why it could not be automated until a heat-stable enzyme was found.",
+   "ws": [
+    [
+     "each cycle",
+     "the heating, and the damage, happened again and again"
+    ],
+    [
+     "automated",
+     "before, the process needed manual steps"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: each cycle required heating to separate the DNA strands.",
+    "1": "Contradicted: the technique \"rapidly became indispensable\" only after the new enzyme was used.",
+    "3": "The passage says nothing about the length of the segments that could be copied."
+   },
+   "rule": "A hard inference often links two statements; reject options that contradict the passage or add new information.",
+   "trap": {
+    "bad": "had already become routine in medicine",
+    "badNote": "Medicine is named in the same sentence.",
+    "good": "required fresh enzyme after each heating step",
+    "goodNote": "\"Rapidly became indispensable\" describes the time after the new enzyme."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned in paragraph 4 as uses of thermophiles or areas of interest in them EXCEPT",
+  "options": [
+   "laundry detergents",
+   "cleaning up polluted water",
+   "turning plant material into fuel",
+   "research on the origins of life"
+  ],
+  "answer": 1,
+  "explanation": "Detergents, fuel production and research on the origins of life are all named, but cleaning polluted water is never mentioned.",
+  "ex": {
+   "hint": "detergents ✓, plant material → fuel ✓, origins of life ✓ → polluted water ✗",
+   "evidence": "Heat-stable enzymes from thermophiles are now incorporated into laundry detergents and used in industrial processes that convert plant material into fuel, where high temperatures accelerate the reactions involved. Astrobiologists, meanwhile, regard these organisms as tantalizing clues to the origins of life",
+   "keys": [
+    "laundry detergents",
+    "convert plant material into fuel",
+    "the origins of life"
+   ],
+   "check": "Tick off each option in paragraph 4; the one you cannot find is the answer.",
+   "why": "Detergents, fuel production and research on the origins of life are all named, but cleaning polluted water is never mentioned.",
+   "ws": [
+    [
+     "meanwhile",
+     "adds another, different area of interest"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: enzymes are \"incorporated into laundry detergents\".",
+    "2": "Mentioned: industrial processes \"convert plant material into fuel\".",
+    "3": "Mentioned: astrobiologists see the organisms as \"clues to the origins of life\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the remaining one is the answer.",
+   "trap": {
+    "bad": "laundry detergents",
+    "badNote": "Cleaning clothes and cleaning water sound related, so readers confuse them.",
+    "good": "cleaning up polluted water",
+    "goodNote": "Only laundry detergents are named; water cleanup is not."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
+ },
+ {
+  "id": "R20-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the idea that the earliest cells arose in hot environments can best be described as",
+  "options": [
+   "enthusiastic acceptance",
+   "firm rejection",
+   "cautious neutrality",
+   "mild amusement"
+  ],
+  "answer": 2,
+  "explanation": "The author reports the idea as the view of \"some researchers\", calls it a \"conjecture\" and says \"whether or not\" it is correct, so the author takes no side.",
+  "ex": {
+   "hint": "\"some researchers contend\" + \"Whether or not that conjecture proves correct\" → no side taken",
+   "evidence": "some researchers contend that the earliest cells may have arisen in comparably hot environments on the young Earth. Whether or not that conjecture proves correct",
+   "keys": [
+    "some researchers contend",
+    "Whether or not that conjecture proves correct"
+   ],
+   "check": "Notice who holds the idea and how the author labels it.",
+   "why": "The author reports the idea as the view of \"some researchers\", calls it a \"conjecture\" and says \"whether or not\" it is correct, so the author takes no side.",
+   "ws": [
+    [
+     "contend",
+     "reports others' claim, not the author's"
+    ],
+    [
+     "conjecture",
+     "an unproven idea"
+    ],
+    [
+     "Whether or not",
+     "the author leaves the question open"
+    ]
+   ],
+   "others": {
+    "0": "The author does not endorse the idea; it is attributed to \"some researchers\" and called a conjecture.",
+    "1": "The author does not reject it either; \"whether or not\" leaves it open.",
+    "3": "Nothing in the wording is humorous or mocking; the tone is serious."
+   },
+   "rule": "Hedging words (may, contend, conjecture, whether or not) show a neutral or cautious attitude.",
+   "trap": {
+    "bad": "enthusiastic acceptance",
+    "badNote": "\"Tantalizing clues\" sounds excited.",
+    "good": "cautious neutrality",
+    "goodNote": "\"Tantalizing\" describes the organisms; the origin idea itself is left undecided."
+   }
+  },
+  "passage": "R20-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -49712,6 +52131,56 @@ const lrPassages = {
    "These complications help explain why public health agencies attempt to keep vaccination coverage comfortably above the calculated threshold rather than merely at it. They also illuminate the ethical dimension of immunization: a person's decision to be vaccinated affects not only that person's own risk but also the safety of neighbors who cannot be protected directly. Herd immunity thus constitutes a collective good, one that is sustained only through the cumulative choices of many individuals and that can erode quietly when enough of them decline to participate."
   ],
   "n": 5
+ },
+ "R20-P1": {
+  "title": "How desert ants find their way home",
+  "paragraphs": [
+   "The deserts of North Africa are among the harshest places on Earth, yet a small ant called Cataglyphis manages to thrive there. During the hottest part of the day, when most other animals hide from the sun, these ants leave their underground nests to search for insects that have died from the heat. A forager may wander far from home along a winding route. Once it finds food, however, it does not retrace its steps. Instead, it runs almost directly back to the nest entrance, a tiny hole in a flat and nearly featureless landscape.",
+   "Scientists have discovered that the ant accomplishes this feat through a process called path integration. As it travels, the ant keeps track of two things: the direction in which it is moving and the distance it has covered. For direction, it relies on the sun. Even when the sun itself is hidden, the ant can read the pattern of polarized light in the sky, which is invisible to human eyes. By combining direction and distance, the ant always knows roughly where its nest lies.",
+   "Measuring distance turned out to be the more surprising part of the system. To test whether the ants count their steps, researchers attached tiny stilts to the legs of some ants and trimmed the legs of others. The ants with longer legs walked past their nests, while those with shortened legs stopped before reaching home. This clever experiment showed that the insects behave as if they carry a built-in pedometer.",
+   "Path integration is not perfect, because small errors build up over a long journey. For this reason, the ants also learn the appearance of their surroundings. Near the nest, they memorize the outlines of rocks, shrubs, and low ridges of sand, and they compare these stored images with what they see. Some species can even recognize the smell of the area around the entrance. Together, these tools allow a creature with a brain smaller than a pinhead to solve a navigation problem that would challenge a human explorer without a map or compass."
+  ],
+  "n": 1
+ },
+ "R20-P2": {
+  "title": "Bioluminescent fungi",
+  "paragraphs": [
+   "On damp nights in forests around the world, a careful observer may notice an eerie green light coming from a fallen log or a cluster of mushrooms. This glow comes from bioluminescent fungi, organisms that produce their own light. The ancient Greek philosopher Aristotle described glowing wood, and in many rural areas the light became known as \"foxfire.\" More than one hundred species of fungi are now known to be luminous.",
+   "The light is the result of a chemical reaction inside the fungus. The reaction requires a compound called luciferin, an enzyme known as luciferase, and oxygen. When luciferin combines with oxygen, energy is released, and the fungus emits that energy as a greenish light rather than as heat. Luciferase acts as a helper in this process; it speeds up the reaction without being used up itself. Fireflies rely on a similar kind of reaction, but they flash their lights on and off in brief bursts. Most glowing fungi, by contrast, shine with a steady light.",
+   "Why a fungus would spend energy making light has long puzzled biologists. One popular explanation is that the glow attracts insects, which then carry the fungus's spores to new places. Researchers in Brazil tested this idea by placing artificial mushrooms in a forest. Some of the fakes were lit with small green lights, while others were left dark. The glowing models caught far more insects than the dark ones did. The researchers also found that the fungus shines most brightly at night, when its light can be seen, and dims during the day. In this way, it may conserve energy for the hours when its signal is most useful.",
+   "However, the insect explanation may not apply to every species. In some fungi, only the mycelium, the network of fine threads hidden in soil or wood, glows, while the mushrooms themselves stay dark. Because these threads do not release spores, attracting insects would seem to offer little benefit. For such species, the glow might simply be a by-product of other chemical activity. Recently, scientists have begun to ask whether the genes behind fungal light could be put to practical use."
+  ],
+  "n": 2
+ },
+ "R20-P3": {
+  "title": "The Human Gut Microbiome",
+  "paragraphs": [
+   "The human body is home to vast communities of microorganisms, and the largest of these lives in the gut, particularly in the large intestine. This community, known as the gut microbiome, consists of trillions of cells, mostly bacteria but also archaea, fungi, and viruses. For much of the twentieth century, scientists knew relatively little about it, because most gut bacteria are anaerobic, unable to survive in oxygen, and were therefore difficult to grow in the laboratory. DNA sequencing changed the situation dramatically. By reading the DNA in a sample directly, researchers could identify hundreds of species without ever culturing them.",
+   "These studies confirmed that gut microbes perform tasks the human body cannot manage on its own. Human enzymes cannot break down many of the complex carbohydrates in plant fiber. When such fiber reaches the colon, bacteria ferment it, producing short-chain fatty acids such as butyrate, a major energy source for the cells lining the colon. Certain gut bacteria also synthesize vitamins, including vitamin K and several B vitamins. In addition, an established microbial community makes it harder for harmful organisms to gain a foothold, since they must compete with the residents for nutrients and space.",
+   "The microbiome also interacts closely with the immune system. Experiments with germ-free mice, raised in sterile conditions with no microbes at all, have been especially revealing. Such animals develop abnormal immune tissues in the gut, and many of these defects improve once the mice are colonized with bacteria. Humans acquire their first microbes at birth, and the community changes rapidly during infancy. Breast milk contains sugars that the infant cannot digest but that nourish beneficial bacteria, an arrangement suggesting that the relationship between people and their microbes has been shaped over a long evolutionary history.",
+   "Because the microbiome can be disturbed, it has attracted medical interest. Broad-spectrum antibiotics, for instance, kill beneficial bacteria along with harmful ones, and the resulting imbalance can allow Clostridioides difficile, a bacterium that causes severe diarrhea, to flourish. For patients with recurrent infections of this kind, transplanting stool from a healthy donor has proved remarkably effective. Researchers have also linked altered gut communities to conditions ranging from obesity to inflammatory bowel disease. Many of these findings, however, show correlation rather than cause, and scientists caution that much remains to be learned before the microbiome can be routinely manipulated to improve health."
+  ],
+  "n": 3
+ },
+ "R20-P4": {
+  "title": "The migration of monarch butterflies",
+  "paragraphs": [
+   "Few insects undertake journeys as remarkable as that of the monarch butterfly. Each autumn, millions of monarchs in eastern North America abandon their summer breeding grounds in the United States and southern Canada and fly southwest toward a handful of mountain forests in central Mexico, a trip that may cover several thousand kilometers. The journey is prompted by environmental signals: as days grow shorter, temperatures fall, and the milkweed plants on which the caterpillars feed begin to wither, newly emerged adults postpone reproduction and devote their energy to flight.",
+   "What makes this migration puzzling is that no single butterfly completes the entire cycle. Summer monarchs live only a few weeks, long enough to mate and lay eggs on milkweed, but the generation that flies south in the fall can survive for as long as eight months. These long-lived travelers spend the winter clustered by the thousands on the branches of oyamel fir trees, where the cool, sheltered forest keeps them inactive and conserves their fat reserves. In early spring they mate, move north, and lay eggs in the southern United States; over the following summer, their descendants, passing through three or four generations, spread back across the northern part of the range. Consequently, the butterflies that arrive in Mexico each autumn have never been there before, and they cannot have learned the route from older companions.",
+   "Researchers have therefore concentrated on the inborn mechanisms that guide the insects. Experiments indicate that monarchs rely chiefly on a time-compensated sun compass: the eyes register the position of the sun, while a biological clock, located partly in the antennae, allows the butterfly to adjust its heading as the sun moves across the sky. When the antennae were covered in laboratory studies, the insects lost their ability to orient properly. There is also evidence that monarchs can sense the earth's magnetic field, which may help them stay on course when clouds obscure the sun.",
+   "The migration's reliance on particular places, however, makes it fragile. Because the caterpillars eat nothing but milkweed, the decline of this plant on farmland treated with herbicides reduces the number of butterflies able to begin the journey. Moreover, because nearly the entire eastern population gathers each winter in a few small patches of high-altitude forest, the insects are exposed to illegal logging and to severe winter storms. Conservationists have responded by planting milkweed and by protecting the Mexican reserves, yet the long-term survival of the migration depends on cooperation among the three nations it crosses."
+  ],
+  "n": 4
+ },
+ "R20-P5": {
+  "title": "Thermophiles in Hot Springs",
+  "paragraphs": [
+   "For most of the history of biology, scientists assumed that temperatures approaching the boiling point of water were incompatible with life, since heat of that intensity unravels the proteins and dissolves the membranes on which ordinary cells depend. That assumption began to collapse in the 1960s, when the microbiologist Thomas Brock, sampling the scalding pools of Yellowstone National Park, isolated bacteria that not only tolerated such conditions but actually required them. Organisms of this kind, now called thermophiles, have since been recovered from hot springs, geysers, and deep-sea vents around the world, and the most extreme among them, known as hyperthermophiles, grow most vigorously at temperatures that would swiftly kill a human cell.",
+   "How these microbes endure is a question that has occupied biochemists for decades. Their proteins are typically folded into unusually compact shapes and reinforced by additional chemical bonds that resist the agitation of heat, much as extra rivets strengthen a bridge. Many hyperthermophiles belong to the Archaea, a domain of single-celled life whose membranes are built from lipids joined by ether linkages, which are chemically sturdier than the ester linkages found in the membranes of bacteria and animals. Such adaptations are not, however, without cost: an organism tuned to thrive in a cauldron often cannot reproduce at all once the water cools to moderate temperatures.",
+   "The practical value of thermophiles became apparent in an unexpected way. In the 1980s, researchers developing the polymerase chain reaction, a technique for copying a segment of DNA millions of times, faced a persistent obstacle: each cycle of the procedure required heating the sample to separate the two strands of DNA, and the heat destroyed the enzyme that assembled the new copies. The solution was a polymerase extracted from Thermus aquaticus, one of the very bacteria Brock had collected. Because this enzyme remained functional after repeated heating, it allowed the process to be automated, and the technique rapidly became indispensable in medicine, forensic science, and genetic research.",
+   "The applications have not ended there. Heat-stable enzymes from thermophiles are now incorporated into laundry detergents and used in industrial processes that convert plant material into fuel, where high temperatures accelerate the reactions involved. Astrobiologists, meanwhile, regard these organisms as tantalizing clues to the origins of life; some researchers contend that the earliest cells may have arisen in comparably hot environments on the young Earth. Whether or not that conjecture proves correct, the discovery of thermophiles has compelled scientists to reconsider just how narrow the boundaries of habitability really are."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -50875,6 +53344,64 @@ const readingPackages = [
    "R19-P5-08",
    "R19-P5-09",
    "R19-P5-10"
+  ]
+ },
+ {
+  "id": 320,
+  "label": "Reading 20",
+  "name": "Reading 20 — Insects, Microbes & Fungi",
+  "section": "reading",
+  "questionIds": [
+   "R20-P1-01",
+   "R20-P1-02",
+   "R20-P1-03",
+   "R20-P1-04",
+   "R20-P1-05",
+   "R20-P1-06",
+   "R20-P1-07",
+   "R20-P1-08",
+   "R20-P1-09",
+   "R20-P1-10",
+   "R20-P2-01",
+   "R20-P2-02",
+   "R20-P2-03",
+   "R20-P2-04",
+   "R20-P2-05",
+   "R20-P2-06",
+   "R20-P2-07",
+   "R20-P2-08",
+   "R20-P2-09",
+   "R20-P2-10",
+   "R20-P3-01",
+   "R20-P3-02",
+   "R20-P3-03",
+   "R20-P3-04",
+   "R20-P3-05",
+   "R20-P3-06",
+   "R20-P3-07",
+   "R20-P3-08",
+   "R20-P3-09",
+   "R20-P3-10",
+   "R20-P4-01",
+   "R20-P4-02",
+   "R20-P4-03",
+   "R20-P4-04",
+   "R20-P4-05",
+   "R20-P4-06",
+   "R20-P4-07",
+   "R20-P4-08",
+   "R20-P4-09",
+   "R20-P4-10",
+   "R20-P5-01",
+   "R20-P5-02",
+   "R20-P5-03",
+   "R20-P5-04",
+   "R20-P5-05",
+   "R20-P5-06",
+   "R20-P5-07",
+   "R20-P5-08",
+   "R20-P5-09",
+   "R20-P5-10"
   ]
  }
 ];
