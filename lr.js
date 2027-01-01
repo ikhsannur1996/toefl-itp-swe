@@ -5094,6 +5094,2423 @@ const lrQuestions = [
   },
   "passage": "R01-P5",
   "highlight": null
+ },
+ {
+  "id": "R02-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The rise and end of a fast mail service across the West",
+   "The building of the first telegraph line in the United States",
+   "The daily lives of settlers who moved to California",
+   "The business methods of freight companies in the 1800s"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 gives the need for faster mail, paragraph 2 the start and system of the Pony Express, paragraph 3 its riders and paragraph 4 its failure and end, so the passage covers the whole life of one mail service.",
+  "ex": {
+   "hint": "Topic that runs through every paragraph → the Pony Express from start to finish",
+   "evidence": "answered that demand by launching the Pony Express",
+   "keys": [
+    "launching the Pony Express"
+   ],
+   "check": "Look at the first sentence of each paragraph and find the one subject they share.",
+   "why": "Paragraph 1 gives the need for faster mail, paragraph 2 the start and system of the Pony Express, paragraph 3 its riders and paragraph 4 its failure and end, so the passage covers the whole life of one mail service.",
+   "ws": [
+    [
+     "launching",
+     "the beginning of the service"
+    ],
+    [
+     "stopped operating",
+     "the end of the service"
+    ]
+   ],
+   "others": {
+    "1": "The telegraph appears only in paragraph 4 as the reason the Pony Express closed; it is a detail, not the main subject.",
+    "2": "Settlers and California are background in paragraph 1; their daily lives are never described.",
+    "3": "Russell, Majors, and Waddell are named once; the passage does not discuss freight companies' methods in general."
+   },
+   "rule": "A main idea answer must cover all the paragraphs. Reject options that match only one paragraph or a detail.",
+   "trap": {
+    "bad": "The building of the first telegraph line",
+    "badNote": "The telegraph is a memorable detail near the end, so it feels important.",
+    "good": "The rise and end of the Pony Express",
+    "goodNote": "Every paragraph is about the Pony Express; the telegraph only explains its end."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"remote\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "crowded",
+   "dangerous",
+   "wealthy",
+   "distant"
+  ],
+  "answer": 3,
+  "explanation": "Letters took weeks or months to reach California, so to people in the East it seemed far away, which is the meaning of \"distant.\"",
+  "ex": {
+   "hint": "\"remote\" + slow mail that took months → far away",
+   "evidence": "To many Americans, California seemed remote, even though it had become a state in 1850.",
+   "keys": [
+    "seemed remote"
+   ],
+   "check": "Read the sentences around the word: they describe how long it took mail to reach California.",
+   "why": "Letters took weeks or months to reach California, so to people in the East it seemed far away, which is the meaning of \"distant.\"",
+   "ws": [
+    [
+     "weeks or even months",
+     "a long distance to travel"
+    ],
+    [
+     "even though it had become a state",
+     "contrast: part of the country, yet felt far off"
+    ]
+   ],
+   "others": {
+    "0": "\"Crowded\" is about many people; the population growth comes later and is not the meaning of \"remote.\"",
+    "1": "Nothing in the sentence speaks of danger; the problem described is slowness and distance.",
+    "2": "The gold rush may suggest money, but \"remote\" describes location, not wealth."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the meaning of the sentence and the sentences around it.",
+   "trap": {
+    "bad": "wealthy",
+    "badNote": "The gold rush in the next sentence makes people think of riches.",
+    "good": "distant",
+    "goodNote": "The paragraph is about how long mail took to travel, which points to distance."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": "remote"
+ },
+ {
+  "id": "R02-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did people want a faster mail service to California?",
+  "options": [
+   "Ships had stopped sailing around South America.",
+   "The government had closed the stagecoach routes.",
+   "Letters sent overland were often lost or stolen.",
+   "California's population had grown quickly."
+  ],
+  "answer": 3,
+  "explanation": "The passage links the demand for faster mail directly to the rapid growth of California's population after the gold rush.",
+  "ex": {
+   "hint": "\"As its population grew rapidly ... demanded a faster way\" → growth caused the demand",
+   "evidence": "As its population grew rapidly after the gold rush, businesspeople and government officials demanded a faster way to send messages across the continent.",
+   "keys": [
+    "population grew rapidly",
+    "demanded a faster way"
+   ],
+   "check": "Find the sentence with \"demanded\" and see what reason it gives.",
+   "why": "The passage links the demand for faster mail directly to the rapid growth of California's population after the gold rush.",
+   "ws": [
+    [
+     "As its population grew",
+     "gives the cause"
+    ],
+    [
+     "demanded a faster way",
+     "the result"
+    ]
+   ],
+   "others": {
+    "0": "Ships are described as still carrying mail, only slowly; the passage never says they stopped.",
+    "1": "Stagecoaches are named as one way mail traveled; nothing says the routes were closed.",
+    "2": "The problem in paragraph 1 is slowness, not lost or stolen letters."
+   },
+   "rule": "For stated detail questions, find the exact sentence that answers the question and pick the option that restates it.",
+   "trap": {
+    "bad": "Ships had stopped sailing around South America.",
+    "badNote": "The ships and South America are mentioned, so the option looks familiar.",
+    "good": "California's population had grown quickly.",
+    "goodNote": "The word \"demanded\" sits in the same sentence as the population growth."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in paragraph 2 refers to",
+  "options": [
+   "the saddle",
+   "the fresh horse",
+   "the mochila",
+   "the relay station"
+  ],
+  "answer": 2,
+  "explanation": "The noun just before \"It\" is the mochila, a leather cover, and only a cover can fit over a saddle and be moved quickly between horses.",
+  "ex": {
+   "hint": "\"It fit over the saddle\" → the thing that covers the saddle = the mochila",
+   "evidence": "a light leather mail cover called a mochila. It fit over the saddle and could be moved from one horse to another in seconds.",
+   "keys": [
+    "a mochila",
+    "It fit over the saddle"
+   ],
+   "check": "Look at the noun just before \"It\" and test each option in the sentence.",
+   "why": "The noun just before \"It\" is the mochila, a leather cover, and only a cover can fit over a saddle and be moved quickly between horses.",
+   "ws": [
+    [
+     "mail cover",
+     "what the object is"
+    ],
+    [
+     "from one horse to another",
+     "it is carried by the horses, so it is not a horse"
+    ]
+   ],
+   "others": {
+    "0": "A saddle cannot fit over the saddle; the saddle is what \"It\" covers.",
+    "1": "A horse is not moved from one horse to another.",
+    "3": "A relay station is a fixed place and cannot fit over a saddle."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the right one makes sense and is usually the closest matching noun before it.",
+   "trap": {
+    "bad": "the saddle",
+    "badNote": "\"saddle\" is the nearest noun after \"It\".",
+    "good": "the mochila",
+    "goodNote": "A pronoun points back, and the mochila is the noun just before it."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": "It fit over the saddle"
+ },
+ {
+  "id": "R02-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of the Pony Express system?",
+  "options": [
+   "Guards who rode beside each rider",
+   "Stations placed along the route",
+   "A supply of fresh horses",
+   "A leather cover for the mail"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 lists stations, fresh horses and the mochila, but guards are never mentioned.",
+  "ex": {
+   "hint": "List of three in paragraph 2 → stations, horses, mochila; guards are missing",
+   "evidence": "The system depended on three things: a chain of relay stations about ten to fifteen miles apart, a supply of fresh horses, and a light leather mail cover called a mochila.",
+   "keys": [
+    "relay stations",
+    "fresh horses",
+    "leather mail cover"
+   ],
+   "check": "Find the sentence that lists the parts of the system and tick off each option.",
+   "why": "Paragraph 2 lists stations, fresh horses and the mochila, but guards are never mentioned.",
+   "ws": [
+    [
+     "three things",
+     "a list follows"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"a chain of relay stations about ten to fifteen miles apart.\"",
+    "2": "Stated: \"a supply of fresh horses.\"",
+    "3": "Stated: \"a light leather mail cover called a mochila.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "A leather cover for the mail",
+    "badNote": "The word \"mochila\" is unusual, so readers may not match it with \"leather cover.\"",
+    "good": "Guards who rode beside each rider",
+    "goodNote": "Guards appear nowhere in the passage."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"grueling\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "brief",
+   "well paid",
+   "exhausting",
+   "enjoyable"
+  ],
+  "answer": 2,
+  "explanation": "Riding 75 to 100 miles across deserts and mountains, at night and in bad weather, is extremely tiring work, so \"grueling\" means \"exhausting.\"",
+  "ex": {
+   "hint": "\"grueling\" + 75-100 miles, deserts, night, bad weather → very tiring",
+   "evidence": "Each rider covered about 75 to 100 miles before handing the mail to the next rider, and the work was grueling.",
+   "keys": [
+    "75 to 100 miles",
+    "grueling"
+   ],
+   "check": "Read the next sentence: it lists the hard conditions that explain the word.",
+   "why": "Riding 75 to 100 miles across deserts and mountains, at night and in bad weather, is extremely tiring work, so \"grueling\" means \"exhausting.\"",
+   "ws": [
+    [
+     "deserts, mountains, and rivers",
+     "hard conditions"
+    ],
+    [
+     "through the night and in bad weather",
+     "more hardship"
+    ]
+   ],
+   "others": {
+    "0": "Riding up to 100 miles is long, not brief.",
+    "1": "Pay is never mentioned in the passage.",
+    "3": "The conditions described are difficult, not pleasant."
+   },
+   "rule": "Use the examples and details around an unknown word; they usually explain its meaning.",
+   "trap": {
+    "bad": "enjoyable",
+    "badNote": "The riders later became popular heroes, which sounds positive.",
+    "good": "exhausting",
+    "goodNote": "The details right after the word are all hardships."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": "grueling"
+ },
+ {
+  "id": "R02-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why were Pony Express riders usually small?",
+  "options": [
+   "A light rider helped a horse run fast over long distances.",
+   "Small riders were easier to hide from attackers.",
+   "Young riders did not need to be paid much money.",
+   "The mochila could not hold the weight of a large rider."
+  ],
+  "answer": 0,
+  "explanation": "The passage says riders were small because a lighter rider let a horse run fast for longer distances.",
+  "ex": {
+   "hint": "\"since a lighter rider allowed a horse to run fast\" → reason = speed of the horse",
+   "evidence": "Pony Express riders were usually young and small, since a lighter rider allowed a horse to run fast for longer distances.",
+   "keys": [
+    "since a lighter rider allowed a horse to run fast"
+   ],
+   "check": "Look for a reason word such as \"since\" in the sentence about the riders' size.",
+   "why": "The passage says riders were small because a lighter rider let a horse run fast for longer distances.",
+   "ws": [
+    [
+     "since",
+     "introduces the reason"
+    ]
+   ],
+   "others": {
+    "1": "Attacks are mentioned, but hiding from attackers is never given as a reason.",
+    "2": "The passage says nothing about how much riders were paid.",
+    "3": "The mochila held the mail, not the rider; its weight limit is not discussed."
+   },
+   "rule": "Cause words such as \"since,\" \"because\" and \"as\" often mark the exact answer to a \"why\" detail question.",
+   "trap": {
+    "bad": "Small riders were easier to hide from attackers.",
+    "badNote": "Attacks appear in the same paragraph, so the idea feels connected.",
+    "good": "A light rider helped a horse run fast.",
+    "goodNote": "The reason comes right after \"since\" in the first sentence."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"deserts, mountains, and rivers\" in paragraph 3?",
+  "options": [
+   "To describe the places where relay stations were built",
+   "To explain why the route was so long",
+   "To compare the Pony Express route with other routes",
+   "To show how difficult the riders' work was"
+  ],
+  "answer": 3,
+  "explanation": "The author has just said the work was grueling, and the list of deserts, mountains, rivers, night riding and attacks gives examples of that hardship.",
+  "ex": {
+   "hint": "Examples right after \"the work was grueling\" → they support the idea of hard work",
+   "evidence": "Riders crossed deserts, mountains, and rivers, rode through the night and in bad weather, and sometimes faced attacks.",
+   "keys": [
+    "deserts, mountains, and rivers",
+    "sometimes faced attacks"
+   ],
+   "check": "Ask what idea the sentence before the examples states; the examples usually support it.",
+   "why": "The author has just said the work was grueling, and the list of deserts, mountains, rivers, night riding and attacks gives examples of that hardship.",
+   "ws": [
+    [
+     "the work was grueling",
+     "the idea the examples support"
+    ]
+   ],
+   "others": {
+    "0": "Stations are described in paragraph 2; this sentence is about what riders crossed, not where stations stood.",
+    "1": "The length of the route is given in paragraph 2 as nearly 2,000 miles; these examples describe hardship, not length.",
+    "2": "No other route is compared here."
+   },
+   "rule": "For \"Why does the author mention X?\", look at the sentence just before X; the mention usually supports or illustrates that point.",
+   "trap": {
+    "bad": "To explain why the route was so long",
+    "badNote": "Crossing many kinds of land sounds like a long trip.",
+    "good": "To show how difficult the riders' work was",
+    "goodNote": "The examples follow \"the work was grueling.\""
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that most customers of the Pony Express were",
+  "options": [
+   "settlers who were moving to California",
+   "businesses and officials who could pay high fees",
+   "gold miners sending letters to their families",
+   "riders who wanted to send news back home"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 says businesspeople and government officials wanted faster mail, and paragraph 4 says ordinary customers could not afford the fees, so the main users must have been businesses and officials.",
+  "ex": {
+   "hint": "Fees too high for ordinary people + businesspeople and officials wanted fast mail → they were the users",
+   "evidence": "The service was expensive to operate, and its fees were too high for most ordinary customers.",
+   "keys": [
+    "too high for most ordinary customers"
+   ],
+   "check": "Combine who demanded faster mail in paragraph 1 with who could afford it in paragraph 4.",
+   "why": "Paragraph 1 says businesspeople and government officials wanted faster mail, and paragraph 4 says ordinary customers could not afford the fees, so the main users must have been businesses and officials.",
+   "ws": [
+    [
+     "too high for most ordinary customers",
+     "ordinary people rarely used it"
+    ],
+    [
+     "businesspeople and government officials",
+     "the group that wanted it"
+    ]
+   ],
+   "others": {
+    "0": "Settlers were ordinary customers, and the fees were too high for most of them.",
+    "2": "Gold miners were ordinary people too; the gold rush is mentioned only as a cause of population growth.",
+    "3": "Nothing suggests riders were the customers; they carried the mail."
+   },
+   "rule": "An inference is not stated directly but must follow from facts in the passage; join two facts and reject options that go beyond them.",
+   "trap": {
+    "bad": "gold miners sending letters to their families",
+    "badNote": "The gold rush is mentioned, so miners seem like natural users.",
+    "good": "businesses and officials who could pay high fees",
+    "goodNote": "Only they both wanted fast mail and could afford it."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the transcontinental telegraph line in paragraph 4?",
+  "options": [
+   "To show that the Pony Express competed with it successfully",
+   "To explain why the Pony Express was no longer needed",
+   "To describe how messages were sent before 1860",
+   "To praise the courage of the workers who built it"
+  ],
+  "answer": 1,
+  "explanation": "The telegraph sent messages in minutes instead of days, and within a few days the Pony Express stopped, so the author mentions it to explain why the mail service was no longer needed.",
+  "ex": {
+   "hint": "\"Its fate was sealed ... when workers completed the ... telegraph\" → the telegraph ended the Pony Express",
+   "evidence": "Its fate was sealed in October 1861, when workers completed the transcontinental telegraph line, which could send a message across the country in minutes rather than days. Within a few days, the Pony Express stopped operating.",
+   "keys": [
+    "Its fate was sealed",
+    "in minutes rather than days",
+    "stopped operating"
+   ],
+   "check": "Notice what happens to the Pony Express right after the telegraph is mentioned.",
+   "why": "The telegraph sent messages in minutes instead of days, and within a few days the Pony Express stopped, so the author mentions it to explain why the mail service was no longer needed.",
+   "ws": [
+    [
+     "Its fate was sealed",
+     "its end became certain"
+    ],
+    [
+     "minutes rather than days",
+     "the telegraph was much faster"
+    ]
+   ],
+   "others": {
+    "0": "The Pony Express stopped within days, so it did not compete successfully.",
+    "2": "The telegraph was completed in 1861; methods before 1860 are ships and stagecoaches in paragraph 1.",
+    "3": "The workers are mentioned only briefly; the author does not praise them."
+   },
+   "rule": "To find an author's purpose, ask what the detail does in the paragraph: explain a cause, give an example, or make a contrast.",
+   "trap": {
+    "bad": "To describe how messages were sent before 1860",
+    "badNote": "The telegraph is another way of sending messages, so it seems to belong with the history of mail.",
+    "good": "To explain why the Pony Express was no longer needed",
+    "goodNote": "The next sentence says the Pony Express stopped within days."
+   }
+  },
+  "passage": "R02-P1",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The engineering methods used to build canal locks",
+   "The political career of Governor DeWitt Clinton",
+   "The building of the Erie Canal and its effects",
+   "The competition between canals and railroads"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1 and 2 explain why and how the Erie Canal was built (\"Construction began in 1817\"), and paragraphs 3 and 4 describe what it changed (\"The canal's effects were felt almost at once\"), so the passage covers the canal's construction and its effects.",
+  "ex": {
+   "hint": "Main idea → the topic that runs through ALL four paragraphs: building the canal (1-2) + its results (3-4)",
+   "evidence": "Construction began in 1817 and was completed in 1825.",
+   "keys": [
+    "Construction began"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they share.",
+   "why": "Paragraphs 1 and 2 explain why and how the Erie Canal was built (\"Construction began in 1817\"), and paragraphs 3 and 4 describe what it changed (\"The canal's effects were felt almost at once\"), so the passage covers the canal's construction and its effects.",
+   "ws": [
+    [
+     "Construction began",
+     "paragraph 2 = how it was built"
+    ],
+    [
+     "effects",
+     "paragraphs 3-4 = what it changed"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: locks are mentioned in only one sentence of paragraph 2.",
+    "1": "Too narrow: Clinton appears only in paragraph 1 as a supporter of the plan.",
+    "3": "Railroads are mentioned only in the last sentence; that is the next topic, not this one."
+   },
+   "rule": "A main-idea answer must cover the whole passage. Reject options that match only one paragraph or one sentence.",
+   "trap": {
+    "bad": "The competition between canals and railroads",
+    "badNote": "It is the last thing you read, so it feels important.",
+    "good": "The building of the Erie Canal and its effects",
+    "goodNote": "Every paragraph is about the canal: why, how, and what happened next."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"championed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "criticized",
+   "supported",
+   "designed",
+   "delayed"
+  ],
+  "answer": 1,
+  "explanation": "To champion an idea is to argue for it and promote it, so \"supported\" is closest; the phrase \"with great energy\" and the contrast with the skeptics confirm it.",
+  "ex": {
+   "hint": "\"championed the idea with great energy\" → pushed for it → supported",
+   "evidence": "DeWitt Clinton, who later became governor of New York, championed the idea with great energy",
+   "keys": [
+    "championed",
+    "with great energy"
+   ],
+   "check": "Look at the contrast in the next sentence: Skeptics were against the plan, so Clinton was on the other side.",
+   "why": "To champion an idea is to argue for it and promote it, so \"supported\" is closest; the phrase \"with great energy\" and the contrast with the skeptics confirm it.",
+   "ws": [
+    [
+     "Skeptics",
+     "people on the opposite side from Clinton"
+    ],
+    [
+     "with great energy",
+     "active, positive effort"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: the skeptics criticized the plan, not Clinton.",
+    "2": "The passage says engineers built the canal; Clinton promoted the idea, not its design.",
+    "3": "Nothing suggests Clinton slowed the project; he pushed it forward."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and check it against the clues around it, especially contrasts.",
+   "trap": {
+    "bad": "designed",
+    "badNote": "A governor linked to a big project may seem to be its planner.",
+    "good": "supported",
+    "goodNote": "He promoted the idea; engineers did the design work."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": "championed"
+ },
+ {
+  "id": "R02-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"mocked\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "ridiculed",
+   "admired",
+   "funded",
+   "measured"
+  ],
+  "answer": 0,
+  "explanation": "Skeptics doubted the canal, and calling it a mere \"ditch\" was a way of making fun of it, so \"mocked\" means \"ridiculed.\"",
+  "ex": {
+   "hint": "Skeptics + nickname \"Clinton's Ditch\" → made fun of it → ridiculed",
+   "evidence": "Skeptics mocked the plan as \"Clinton's Ditch,\"",
+   "keys": [
+    "Skeptics",
+    "mocked",
+    "Clinton's Ditch"
+   ],
+   "check": "Ask who did the action: skeptics, people who doubted the plan.",
+   "why": "Skeptics doubted the canal, and calling it a mere \"ditch\" was a way of making fun of it, so \"mocked\" means \"ridiculed.\"",
+   "ws": [
+    [
+     "Skeptics",
+     "people who doubt → negative action"
+    ],
+    [
+     "Ditch",
+     "an insulting word for a great canal"
+    ]
+   ],
+   "others": {
+    "1": "Opposite tone: skeptics did not admire the plan.",
+    "2": "The skeptics did not pay for anything; the state financed the project.",
+    "3": "The sentence is about a nickname, not about measuring the canal."
+   },
+   "rule": "The subject of the verb often reveals its tone. A negative subject like \"skeptics\" usually goes with a negative verb.",
+   "trap": {
+    "bad": "measured",
+    "badNote": "\"Ditch\" makes you think of digging and size.",
+    "good": "ridiculed",
+    "goodNote": "A doubter calling a canal a ditch is making fun of it."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": "mocked"
+ },
+ {
+  "id": "R02-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the state of New York pay for the canal by itself?",
+  "options": [
+   "Governor Clinton wanted the state to own the canal.",
+   "The federal government declined to pay for it.",
+   "The project was expected to be very inexpensive.",
+   "Private companies had already bought the land."
+  ],
+  "answer": 1,
+  "explanation": "The passage says the state decided to finance the canal by itself when the federal government declined to pay, so the federal refusal is the stated reason.",
+  "ex": {
+   "hint": "Stated detail → find \"finance the project by itself\" and read the clause just before it",
+   "evidence": "when the federal government declined to pay for it, the state of New York decided to finance the project by itself",
+   "keys": [
+    "federal government declined to pay",
+    "finance the project by itself"
+   ],
+   "check": "Scan paragraph 1 for \"finance\" or \"by itself\" and read the \"when\" clause.",
+   "why": "The passage says the state decided to finance the canal by itself when the federal government declined to pay, so the federal refusal is the stated reason.",
+   "ws": [
+    [
+     "when",
+     "introduces the situation that led to the state's decision"
+    ],
+    [
+     "declined",
+     "refused"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says Clinton wanted state ownership; it only says he supported the idea.",
+    "2": "The passage never calls the project inexpensive; skeptics doubted it.",
+    "3": "Private companies and land purchases are not mentioned."
+   },
+   "rule": "For stated-detail questions, the answer restates words in the passage. If an option adds a reason the passage does not give, reject it.",
+   "trap": {
+    "bad": "Governor Clinton wanted the state to own the canal.",
+    "badNote": "Clinton is the main figure in the paragraph, so he seems to be the reason.",
+    "good": "The federal government declined to pay for it.",
+    "goodNote": "The \"when\" clause gives the reason directly."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"many of them\" in paragraph 2 refers to",
+  "options": [
+   "the locks",
+   "the chambers",
+   "the builders",
+   "the boats"
+  ],
+  "answer": 2,
+  "explanation": "Only people can learn engineering on the job, and the nearest plural noun for people is \"the builders,\" who lacked formal training.",
+  "ex": {
+   "hint": "\"Few of the builders ... so many of them learned engineering\" → them = the builders",
+   "evidence": "Few of the builders had any formal training, so many of them learned engineering on the job.",
+   "keys": [
+    "Few of the builders",
+    "many of them"
+   ],
+   "check": "Look back in the same sentence for a plural noun that could learn something.",
+   "why": "Only people can learn engineering on the job, and the nearest plural noun for people is \"the builders,\" who lacked formal training.",
+   "ws": [
+    [
+     "Few of the builders ... many of them",
+     "same group counted two ways"
+    ],
+    [
+     "learned",
+     "the referent must be people"
+    ]
+   ],
+   "others": {
+    "0": "Locks are structures; they cannot learn engineering.",
+    "1": "Chambers are parts of the locks, not people.",
+    "3": "Boats are lifted by the locks; they cannot learn anything."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "the chambers",
+    "badNote": "It is a plural noun close to the pronoun in the previous sentence.",
+    "good": "the builders",
+    "goodNote": "\"Learned engineering\" needs people, and the builders are in the same sentence."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": "many of them"
+ },
+ {
+  "id": "R02-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sharply\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "slowly",
+   "briefly",
+   "unexpectedly",
+   "dramatically"
+  ],
+  "answer": 3,
+  "explanation": "\"Fell sharply\" describes a large, sudden drop, and the paragraph stresses big changes (\"far more quickly\"), so \"dramatically\" fits.",
+  "ex": {
+   "hint": "cost \"fell sharply\" + effects \"almost at once\" → a big drop → dramatically",
+   "evidence": "The cost of shipping freight between Buffalo and New York City fell sharply, and shipments reached the coast far more quickly than before.",
+   "keys": [
+    "fell sharply",
+    "far more quickly"
+   ],
+   "check": "Ask what kind of change the paragraph describes: small or large?",
+   "why": "\"Fell sharply\" describes a large, sudden drop, and the paragraph stresses big changes (\"far more quickly\"), so \"dramatically\" fits.",
+   "ws": [
+    [
+     "almost at once",
+     "fast, strong effects"
+    ],
+    [
+     "far more",
+     "a large degree of change"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: the effects came \"almost at once,\" not slowly.",
+    "1": "\"Briefly\" means for a short time; nothing suggests costs rose again.",
+    "2": "The canal was built to cut costs, so the drop was expected, not a surprise."
+   },
+   "rule": "Adverbs of change (sharply, steadily, slightly) describe size and speed. Match the option to the size of the change shown in the context.",
+   "trap": {
+    "bad": "unexpectedly",
+    "badNote": "\"Sharp\" can suggest something sudden, which feels like a surprise.",
+    "good": "dramatically",
+    "goodNote": "The key idea is how much costs fell, and they fell a lot."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": "sharply"
+ },
+ {
+  "id": "R02-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what did farmers in western New York and Ohio do after the canal opened?",
+  "options": [
+   "They moved their farms closer to New York City.",
+   "They bought manufactured goods from Boston.",
+   "They stopped growing grain for sale.",
+   "They shipped their grain east by water."
+  ],
+  "answer": 3,
+  "explanation": "The passage says these farmers began sending their grain east by water, which the option restates.",
+  "ex": {
+   "hint": "Stated detail → find \"Farmers in western New York and Ohio\" → \"sending their grain east by water\"",
+   "evidence": "Farmers in western New York and Ohio began sending their grain east by water, while manufactured goods traveled west to frontier markets.",
+   "keys": [
+    "sending their grain east by water"
+   ],
+   "check": "Scan paragraph 3 for the words \"Farmers\" and \"Ohio.\"",
+   "why": "The passage says these farmers began sending their grain east by water, which the option restates.",
+   "ws": [
+    [
+     "began",
+     "a new activity that started because of the canal"
+    ],
+    [
+     "while",
+     "contrasts goods going east with goods going west"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says farmers moved; their grain moved.",
+    "1": "Manufactured goods went west, but Boston is named only as a rival port, not as a source.",
+    "2": "The opposite: they kept growing grain and sold it in the east."
+   },
+   "rule": "Find the key words of the question in the passage and read that sentence closely. The correct option paraphrases it without adding new facts.",
+   "trap": {
+    "bad": "They bought manufactured goods from Boston.",
+    "badNote": "It joins two real details from the paragraph in a false way.",
+    "good": "They shipped their grain east by water.",
+    "goodNote": "The sentence about farmers says exactly this."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a port that New York City surpassed?",
+  "options": [
+   "Boston",
+   "Charleston",
+   "Philadelphia",
+   "Baltimore"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists Boston, Philadelphia, and Baltimore as the rivals New York City surpassed; Charleston does not appear in the passage at all.",
+  "ex": {
+   "hint": "NOT question → tick off the three cities in the list; the one left over is the answer",
+   "evidence": "New York City soon became the busiest port in the nation, surpassing rivals such as Boston, Philadelphia, and Baltimore.",
+   "keys": [
+    "Boston, Philadelphia, and Baltimore"
+   ],
+   "check": "Find \"surpassing rivals\" in paragraph 3 and check each city against the list.",
+   "why": "The passage lists Boston, Philadelphia, and Baltimore as the rivals New York City surpassed; Charleston does not appear in the passage at all.",
+   "ws": [
+    [
+     "surpassing rivals such as",
+     "a list of the ports that were passed"
+    ]
+   ],
+   "others": {
+    "0": "Boston is named as a rival that New York City surpassed.",
+    "2": "Philadelphia is named in the same list of rivals.",
+    "3": "Baltimore is the last city in the list of rivals."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage. The three that are there are wrong answers; the one missing is correct.",
+   "trap": {
+    "bad": "Baltimore",
+    "badNote": "Test takers who stop after the first two names may think the list ends there.",
+    "good": "Charleston",
+    "goodNote": "It is the only city not in the list."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that most of the canals built by other states",
+  "options": [
+   "were longer than the Erie Canal",
+   "were paid for by the federal government",
+   "earned less money than the Erie Canal",
+   "were replaced by the Erie Canal"
+  ],
+  "answer": 2,
+  "explanation": "If few of the other canals were as profitable as the Erie, then most of them made less money, which is a safe inference from the comparison.",
+  "ex": {
+   "hint": "\"few proved as profitable as the Erie\" → most earned less than the Erie",
+   "evidence": "Its success encouraged other states to launch canal projects of their own, although few proved as profitable as the Erie.",
+   "keys": [
+    "few proved as profitable as the Erie"
+   ],
+   "check": "Focus on the word \"although\" and the comparison after it.",
+   "why": "If few of the other canals were as profitable as the Erie, then most of them made less money, which is a safe inference from the comparison.",
+   "ws": [
+    [
+     "although",
+     "introduces a limit on the success of other canals"
+    ],
+    [
+     "few ... as profitable as",
+     "most were less profitable"
+    ]
+   ],
+   "others": {
+    "0": "The passage compares profit, not length.",
+    "1": "The passage says nothing about who paid for other states' canals.",
+    "3": "Other states' canals were built after the Erie and elsewhere; nothing says the Erie replaced them."
+   },
+   "rule": "A good inference follows directly from what the passage says; it does not add new facts. \"Few were as X as\" means most were less X.",
+   "trap": {
+    "bad": "were paid for by the federal government",
+    "badNote": "Paragraph 1 mentions the federal government, so it seems linked.",
+    "good": "earned less money than the Erie Canal",
+    "goodNote": "\"Few proved as profitable\" tells you most earned less."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how railroads came to compete with the Erie Canal",
+   "why DeWitt Clinton supported the canal idea",
+   "how the locks of the canal were designed",
+   "which towns grew along the canal route"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying the railroad began to challenge the canal but gives no details, so the next paragraph most likely explains that competition.",
+  "ex": {
+   "hint": "Last sentence introduces a new subject (\"the railroad\") → the next paragraph develops it",
+   "evidence": "Within a few decades, however, a faster and more flexible form of transportation had begun to challenge the canal's position: the railroad.",
+   "keys": [
+    "however",
+    "challenge the canal's position",
+    "the railroad"
+   ],
+   "check": "Read the passage's final sentence and look for a new idea that is not explained yet.",
+   "why": "The passage ends by saying the railroad began to challenge the canal but gives no details, so the next paragraph most likely explains that competition.",
+   "ws": [
+    [
+     "however",
+     "a turn to a new development"
+    ],
+    [
+     "had begun to challenge",
+     "a new story that is just starting"
+    ]
+   ],
+   "others": {
+    "1": "Clinton's support was already covered in paragraph 1.",
+    "2": "The locks were already described in paragraph 2.",
+    "3": "The growing towns were already named in paragraph 3."
+   },
+   "rule": "For a following-topic question, the answer is the new idea introduced at the very end of the passage, not a topic already discussed.",
+   "trap": {
+    "bad": "which towns grew along the canal route",
+    "badNote": "It is an interesting detail that feels unfinished.",
+    "good": "how railroads came to compete with the Erie Canal",
+    "goodNote": "Only the railroad is introduced at the end and left unexplained."
+   }
+  },
+  "passage": "R02-P2",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons the Articles of Confederation failed",
+   "How the Constitution divides power and lets each branch limit the others",
+   "The steps by which a bill becomes a federal law",
+   "The history of the Supreme Court's most important decisions"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces the division of power, paragraphs 2 and 3 show how Congress, the president and the courts limit one another, and paragraph 4 defends the design, so the whole passage is about checks and balances.",
+  "ex": {
+   "hint": "Topic sentence of paragraph 1 + what every paragraph describes → checks and balances",
+   "evidence": "to divide authority among three separate branches, the legislative, the executive, and the judicial, and to give each branch ways to limit the others",
+   "keys": [
+    "divide authority among three separate branches",
+    "ways to limit the others"
+   ],
+   "check": "Read the last two sentences of paragraph 1, then see what paragraphs 2-4 each describe.",
+   "why": "Paragraph 1 introduces the division of power, paragraphs 2 and 3 show how Congress, the president and the courts limit one another, and paragraph 4 defends the design, so the whole passage is about checks and balances.",
+   "ws": [
+    [
+     "checks and balances",
+     "the name of the passage's central subject"
+    ],
+    [
+     "further safeguard",
+     "another example of the same system, not a new topic"
+    ]
+   ],
+   "others": {
+    "0": "The Articles are mentioned only once, as background; their failure is not explained.",
+    "2": "Paragraph 2 mentions bills and vetoes only as one example of a check; it is too narrow.",
+    "3": "Only one case, Marbury v. Madison, is named; the passage is not a history of the Court."
+   },
+   "rule": "A main-idea answer must cover all the paragraphs, not just one detail or the opening background.",
+   "trap": {
+    "bad": "The steps by which a bill becomes a federal law",
+    "badNote": "Paragraph 2 describes a bill going to the president, so this looks familiar.",
+    "good": "How power is divided and checked",
+    "goodNote": "The bill is only one example; paragraphs 3 and 4 are about the courts and the framers' reasoning."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"wary\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "eager",
+   "proud",
+   "cautious",
+   "ignorant"
+  ],
+  "answer": 2,
+  "explanation": "After fighting a war against a tyrannical monarch, the framers distrusted concentrated power, so \"wary\" means cautious or suspicious.",
+  "ex": {
+   "hint": "\"wary of concentrated power\" + they had just fought a tyrant → careful, distrustful",
+   "evidence": "were deeply wary of concentrated power",
+   "keys": [
+    "wary"
+   ],
+   "check": "Read the next sentence: what had the framers just experienced?",
+   "why": "After fighting a war against a tyrannical monarch, the framers distrusted concentrated power, so \"wary\" means cautious or suspicious.",
+   "ws": [
+    [
+     "tyrannical",
+     "a bad experience with power, so the framers distrust it"
+    ],
+    [
+     "restrained enough to protect liberty",
+     "they wanted to limit power, not embrace it"
+    ]
+   ],
+   "others": {
+    "0": "\"Eager\" is the opposite: they did not want concentrated power.",
+    "1": "Being proud of power does not fit their wish to restrain it.",
+    "3": "They understood power very well; they were not ignorant of it."
+   },
+   "rule": "For vocabulary in context, use the surrounding sentences as clues and test each option in place of the word.",
+   "trap": {
+    "bad": "eager",
+    "badNote": "The framers wanted a strong government, so a quick reader may think they liked power.",
+    "good": "cautious",
+    "goodNote": "They wanted power divided and limited because they distrusted it."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": "wary"
+ },
+ {
+  "id": "R02-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, the plan to divide authority among three branches was influenced by",
+  "options": [
+   "the British Parliament",
+   "a French philosopher",
+   "the Articles of Confederation",
+   "earlier state governments"
+  ],
+  "answer": 1,
+  "explanation": "The passage states directly that the solution of three separate branches was influenced by the French philosopher Montesquieu.",
+  "ex": {
+   "hint": "Scan paragraph 1 for \"influenced by\"",
+   "evidence": "Their solution, influenced by the French philosopher Montesquieu, was to divide authority among three separate branches",
+   "keys": [
+    "influenced by the French philosopher Montesquieu"
+   ],
+   "check": "Find the words \"influenced by\" in paragraph 1.",
+   "why": "The passage states directly that the solution of three separate branches was influenced by the French philosopher Montesquieu.",
+   "ws": [
+    [
+     "influenced by",
+     "introduces the source of the idea"
+    ]
+   ],
+   "others": {
+    "0": "The British Parliament is not mentioned anywhere in the passage.",
+    "2": "The Articles of Confederation are mentioned for their weaknesses, not as a model for the three branches.",
+    "3": "Earlier state governments are never mentioned."
+   },
+   "rule": "For a stated-detail question, find the key phrase from the question in the passage and read that sentence exactly.",
+   "trap": {
+    "bad": "the Articles of Confederation",
+    "badNote": "It appears in the same paragraph, just before the answer.",
+    "good": "a French philosopher",
+    "goodNote": "The Articles showed what to avoid; Montesquieu is named with \"influenced by\"."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a way in which Congress or the Senate can limit another branch?",
+  "options": [
+   "Overriding a presidential veto",
+   "Controlling federal spending",
+   "Approving treaties",
+   "Calling early national elections"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 mentions overriding a veto, controlling spending and approving treaties, but it says nothing about calling early elections.",
+  "ex": {
+   "hint": "Tick off each option in paragraph 2; the one you cannot find is the answer",
+   "evidence": "Congress can override it with a two-thirds vote in each chamber, a threshold that is difficult but not impossible to reach. Congress also controls federal spending, and the Senate must approve many presidential appointments, including cabinet members and federal judges, as well as treaties negotiated by the executive.",
+   "keys": [
+    "override it with a two-thirds vote",
+    "controls federal spending",
+    "treaties negotiated by the executive"
+   ],
+   "check": "Look for each option in paragraph 2 one at a time.",
+   "why": "Paragraph 2 mentions overriding a veto, controlling spending and approving treaties, but it says nothing about calling early elections.",
+   "ws": [
+    [
+     "also",
+     "adds another power to the list"
+    ],
+    [
+     "as well as",
+     "adds one more item to the Senate's powers"
+    ]
+   ],
+   "others": {
+    "0": "Stated: Congress \"can override it with a two-thirds vote.\"",
+    "1": "Stated: \"Congress also controls federal spending.\"",
+    "2": "Stated: the Senate must approve \"treaties negotiated by the executive.\""
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; eliminate them and choose the one that is missing.",
+   "trap": {
+    "bad": "Approving treaties",
+    "badNote": "It is mentioned last, after a long list, so it is easy to overlook.",
+    "good": "Calling early national elections",
+    "goodNote": "Elections are never mentioned in paragraph 2."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in paragraph 2 refers to",
+  "options": [
+   "the president",
+   "the Senate",
+   "Congress",
+   "a bill"
+  ],
+  "answer": 2,
+  "explanation": "The sentence says Congress holds the power to make laws, but its authority is not absolute, so \"its\" means Congress's.",
+  "ex": {
+   "hint": "\"its\" = the subject of the first clause: Congress",
+   "evidence": "Congress, the legislative branch, holds the power to make laws, but its authority is far from absolute.",
+   "keys": [
+    "Congress",
+    "its authority"
+   ],
+   "check": "Find the noun before \"its\" that holds \"the power to make laws.\"",
+   "why": "The sentence says Congress holds the power to make laws, but its authority is not absolute, so \"its\" means Congress's.",
+   "ws": [
+    [
+     "but its authority",
+     "contrast about the same subject, Congress"
+    ]
+   ],
+   "others": {
+    "0": "The president is mentioned in the next sentence, after \"its.\"",
+    "1": "The Senate is only one part of Congress and is mentioned later.",
+    "3": "A bill does not have authority; it is introduced in the following sentence."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that fits in number and meaning; check by substituting it.",
+   "trap": {
+    "bad": "the president",
+    "badNote": "The president is the branch that limits Congress, so readers connect them.",
+    "good": "Congress",
+    "goodNote": "Substitute: \"Congress holds the power to make laws, but Congress's authority is far from absolute.\""
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": "its authority"
+ },
+ {
+  "id": "R02-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"shield\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "reward",
+   "expose",
+   "train",
+   "protect"
+  ],
+  "answer": 3,
+  "explanation": "Lifetime tenure keeps judges away from political pressure, so \"shield\" means protect.",
+  "ex": {
+   "hint": "\"shield them from political pressure\" → keep pressure away → protect",
+   "evidence": "an arrangement designed to shield them from political pressure",
+   "keys": [
+    "shield them from"
+   ],
+   "check": "Notice the preposition \"from\": the judges are kept away from something.",
+   "why": "Lifetime tenure keeps judges away from political pressure, so \"shield\" means protect.",
+   "ws": [
+    [
+     "from political pressure",
+     "something harmful being kept away"
+    ],
+    [
+     "for life",
+     "a secure position that cannot easily be taken away"
+    ]
+   ],
+   "others": {
+    "0": "Judges are not rewarded from pressure; the phrase does not make sense.",
+    "1": "\"Expose\" is the opposite: it would leave them open to pressure.",
+    "2": "Training has nothing to do with the judges' tenure."
+   },
+   "rule": "A preposition after the word (here \"from\") is often a strong clue to its meaning.",
+   "trap": {
+    "bad": "expose",
+    "badNote": "It also goes with pressure and danger, but in the opposite direction.",
+    "good": "protect",
+    "goodNote": "\"Protect them from pressure\" keeps the meaning of the sentence."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": "shield"
+ },
+ {
+  "id": "R02-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the framers believed judges who could easily be removed from office would",
+  "options": [
+   "be more qualified to interpret the law",
+   "be more vulnerable to political influence",
+   "refuse to review executive actions",
+   "stay in office longer than necessary"
+  ],
+  "answer": 1,
+  "explanation": "If long tenure protects judges from political pressure, the framers must have thought that judges who could easily lose their jobs would give in to such pressure more easily.",
+  "ex": {
+   "hint": "Lifetime tenure is \"designed to shield them from political pressure\" → without it, pressure would reach them",
+   "evidence": "which in practice means that they may hold office for life, an arrangement designed to shield them from political pressure",
+   "keys": [
+    "hold office for life",
+    "shield them from political pressure"
+   ],
+   "check": "Ask why the framers gave judges lifetime tenure, then reverse it.",
+   "why": "If long tenure protects judges from political pressure, the framers must have thought that judges who could easily lose their jobs would give in to such pressure more easily.",
+   "ws": [
+    [
+     "designed to",
+     "states the purpose of the arrangement"
+    ]
+   ],
+   "others": {
+    "0": "The passage links tenure to independence, not to the judges' qualifications.",
+    "2": "Nothing suggests removable judges would refuse to review actions; this is not supported.",
+    "3": "Judges who could easily be removed would probably stay for a shorter time, not longer."
+   },
+   "rule": "An inference answer follows logically from what is stated; it is not written in the passage but must not go beyond it.",
+   "trap": {
+    "bad": "stay in office longer than necessary",
+    "badNote": "It repeats the idea of time in office from the passage.",
+    "good": "be more vulnerable to political influence",
+    "goodNote": "It is the reverse of the stated purpose: tenure shields them from pressure."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how the judicial branch itself can be limited?",
+  "options": [
+   "The end of paragraph 3",
+   "The beginning of paragraph 3",
+   "The end of paragraph 2",
+   "The beginning of paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "The last sentence of paragraph 3 says the courts are themselves checked, because judges can be impeached and the Constitution can be amended.",
+  "ex": {
+   "hint": "Look for \"the courts are themselves checked\"",
+   "evidence": "Yet the courts are themselves checked, since Congress may impeach and remove judges, and the Constitution can be amended to overturn a judicial interpretation.",
+   "keys": [
+    "the courts are themselves checked",
+    "impeach and remove judges"
+   ],
+   "check": "Find the paragraph about the courts and read its last sentence.",
+   "why": "The last sentence of paragraph 3 says the courts are themselves checked, because judges can be impeached and the Constitution can be amended.",
+   "ws": [
+    [
+     "Yet",
+     "turns from the courts' power to the limits on that power"
+    ],
+    [
+     "themselves checked",
+     "the checker is also checked"
+    ]
+   ],
+   "others": {
+    "1": "The beginning of paragraph 3 presents the courts as a safeguard against the other branches (life tenure, judicial review), not the limits on the courts themselves.",
+    "2": "The end of paragraph 2 says the Senate approves federal judges; that is a step in choosing judges, not a limit on the courts' power.",
+    "3": "The beginning of paragraph 4 reports critics' complaint that the whole design is slow, not how the courts are checked."
+   },
+   "rule": "For a location question, identify the paragraph's main subject and then scan for the exact idea asked about.",
+   "trap": {
+    "bad": "The end of paragraph 2",
+    "badNote": "It mentions federal judges being approved by the Senate.",
+    "good": "The end of paragraph 3",
+    "goodNote": "Approving judges is a step in choosing them; the limits on the courts come in the last sentence of paragraph 3."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the system of checks and balances can best be described as",
+  "options": [
+   "informative and generally respectful",
+   "openly hostile",
+   "amused and dismissive",
+   "anxious and pessimistic"
+  ],
+  "answer": 0,
+  "explanation": "The author explains the system calmly and uses approving words such as \"safeguard\" and \"cornerstone,\" while presenting the critics' complaint without mocking it.",
+  "ex": {
+   "hint": "Neutral facts + positive words (\"safeguard\", \"cornerstone\") → informative, respectful",
+   "evidence": "The judiciary provides a further safeguard.",
+   "keys": [
+    "further safeguard"
+   ],
+   "check": "Look at the adjectives and nouns the author uses for the system.",
+   "why": "The author explains the system calmly and uses approving words such as \"safeguard\" and \"cornerstone,\" while presenting the critics' complaint without mocking it.",
+   "ws": [
+    [
+     "safeguard",
+     "a positive word for the system"
+    ],
+    [
+     "cornerstone",
+     "shows the author sees it as essential"
+    ]
+   ],
+   "others": {
+    "1": "The author never attacks the system; the criticism is reported as the critics' view.",
+    "2": "Nothing in the passage is humorous or dismissive.",
+    "3": "The author does not predict bad outcomes or express worry."
+   },
+   "rule": "Judge tone from the writer's own word choices across the whole passage, not from opinions the writer only reports.",
+   "trap": {
+    "bad": "openly hostile",
+    "badNote": "Paragraph 4 opens with critics' complaints about deadlock.",
+    "good": "informative and generally respectful",
+    "goodNote": "The complaint belongs to critics, and the author answers it with the framers' reasoning."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in paragraph 4 organized?",
+  "options": [
+   "Several examples are given, followed by a definition.",
+   "A problem is described and then solved by a new law.",
+   "A criticism is presented and then answered with the framers' reasoning.",
+   "Two historical events are compared in the order they occurred."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 4 first states the critics' complaint that the system is slow, then uses \"however\" to turn to the framers' view, supported by Madison's argument, that this friction is intentional.",
+  "ex": {
+   "hint": "\"Critics have sometimes complained\" ... \"however\" → criticism, then response",
+   "evidence": "Critics have sometimes complained that this intricate design makes government slow and prone to deadlock. To many of the framers, however, such friction was not a flaw but a deliberate feature.",
+   "keys": [
+    "Critics have sometimes complained",
+    "however",
+    "not a flaw but a deliberate feature"
+   ],
+   "check": "Notice the first sentence and the signal word at the start of the second.",
+   "why": "Paragraph 4 first states the critics' complaint that the system is slow, then uses \"however\" to turn to the framers' view, supported by Madison's argument, that this friction is intentional.",
+   "ws": [
+    [
+     "Critics have sometimes complained",
+     "introduces an objection"
+    ],
+    [
+     "however",
+     "signals the answer to that objection"
+    ],
+    [
+     "In this view",
+     "sums up the framers' response"
+    ]
+   ],
+   "others": {
+    "0": "No definition is given, and there is only one objection, not a list of examples.",
+    "1": "The paragraph proposes no new law; the friction is defended, not solved.",
+    "3": "No historical events are compared; Madison's words are an argument, not an event."
+   },
+   "rule": "For organization questions, follow the signal words (however, in this view) to see how each sentence relates to the one before it.",
+   "trap": {
+    "bad": "A problem is described and then solved by a new law.",
+    "badNote": "The paragraph does begin with a problem, slowness and deadlock.",
+    "good": "A criticism is answered with the framers' reasoning",
+    "goodNote": "The \"problem\" is not solved; it is defended as a deliberate feature."
+   }
+  },
+  "passage": "R02-P3",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons Southern lawmakers opposed the settlement of the West",
+   "The farming methods that allowed families to survive droughts on the Plains",
+   "The role that railroad companies played in settling the American West",
+   "The origins, terms, and mixed results of a law that gave land to settlers"
+  ],
+  "answer": 3,
+  "explanation": "Every paragraph is about the Homestead Act: how it came to pass, what it required, how settlers coped on the Plains, and its ambiguous legacy.",
+  "ex": {
+   "hint": "Main idea → cover all 4 paragraphs: why passed (P1), terms (P2), hardships (P3), legacy (P4)",
+   "evidence": "in 1862 President Abraham Lincoln signed the Homestead Act into law",
+   "keys": [
+    "signed the Homestead Act into law"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one topic they all share.",
+   "why": "Every paragraph is about the Homestead Act: how it came to pass, what it required, how settlers coped on the Plains, and its ambiguous legacy.",
+   "ws": [
+    [
+     "Homestead Act",
+     "the topic named in paragraph 1"
+    ],
+    [
+     "legacy is therefore ambiguous",
+     "the last paragraph judges the results as mixed"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Southern opposition is only the background in paragraph 1.",
+    "1": "Too narrow: farming methods appear in only one sentence of paragraph 3.",
+    "2": "Too narrow: railroads are mentioned once, in paragraph 4, as a side point."
+   },
+   "rule": "The main idea must fit the whole passage. An option that matches only one paragraph or one sentence is too narrow.",
+   "trap": {
+    "bad": "Farming methods for droughts on the Plains",
+    "badNote": "Paragraph 3 is vivid and detailed, so it feels important.",
+    "good": "The Homestead Act: origins, terms, results",
+    "goodNote": "Only this option covers paragraphs 1, 2, 3 and 4 together."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stalled\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "gained support",
+   "were revised",
+   "made no progress",
+   "passed quickly"
+  ],
+  "answer": 2,
+  "explanation": "The proposals met strong opposition for decades and became law only after that opposition disappeared, so they made no progress.",
+  "ex": {
+   "hint": "\"stalled\" + \"Much of the opposition\" → proposals stopped moving",
+   "evidence": "For decades before the Civil War, proposals to give public land in the West to ordinary settlers stalled in Congress. Much of the opposition came from Southern lawmakers",
+   "keys": [
+    "stalled in Congress",
+    "opposition"
+   ],
+   "check": "Look at the next sentence: it explains what happened to the proposals and why.",
+   "why": "The proposals met strong opposition for decades and became law only after that opposition disappeared, so they made no progress.",
+   "ws": [
+    [
+     "For decades",
+     "a long time without a result"
+    ],
+    [
+     "opposition",
+     "something blocked the proposals"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: the next sentence describes opposition, not support.",
+    "1": "Not supported: nothing says the proposals were changed, only that they were blocked.",
+    "3": "Opposite: they were blocked for decades, not passed quickly."
+   },
+   "rule": "For a vocabulary question, use the sentences around the word. Put each option in place of the word and keep the one that fits the logic.",
+   "trap": {
+    "bad": "were revised",
+    "badNote": "Bills in Congress are often revised, so it sounds natural.",
+    "good": "made no progress",
+    "goodNote": "\"For decades\" and \"opposition\" show the proposals were stuck."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": "stalled"
+ },
+ {
+  "id": "R02-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stipulated\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "assumed",
+   "recommended",
+   "specified",
+   "prohibited"
+  ],
+  "answer": 2,
+  "explanation": "The next sentence calls them \"these conditions,\" so the law stated them as firm requirements; \"specified\" means stated exactly as a requirement.",
+  "ex": {
+   "hint": "\"The law stipulated that each claimant live...\" → the law set these as conditions",
+   "evidence": "The law stipulated that each claimant live on the land for five years, build a dwelling there, and bring part of the acreage under cultivation. Once these conditions were met",
+   "keys": [
+    "stipulated",
+    "Once these conditions were met"
+   ],
+   "check": "Find how the next sentence refers back to the things the law stipulated.",
+   "why": "The next sentence calls them \"these conditions,\" so the law stated them as firm requirements; \"specified\" means stated exactly as a requirement.",
+   "ws": [
+    [
+     "these conditions",
+     "the stipulated items are requirements"
+    ]
+   ],
+   "others": {
+    "0": "Wrong meaning: a law does not guess or assume; it sets rules.",
+    "1": "Too weak: a recommendation is optional, but these were conditions for getting title.",
+    "3": "Opposite: the law required these actions; it did not forbid them."
+   },
+   "rule": "For a vocabulary question, use the sentences around the word. Put each option in place of the word and keep the one that fits the logic.",
+   "trap": {
+    "bad": "recommended",
+    "badNote": "It also introduces what someone should do, so it seems close.",
+    "good": "specified",
+    "goodNote": "\"Conditions\" that must be \"met\" are requirements, not advice."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": "stipulated"
+ },
+ {
+  "id": "R02-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in the phrase \"which could then be sold\" in paragraph 2 refers to",
+  "options": [
+   "the filing fee",
+   "the homesteader",
+   "the five years",
+   "the property"
+  ],
+  "answer": 3,
+  "explanation": "\"Which\" follows \"the property\" directly, and only land can be sold, mortgaged, and left to heirs.",
+  "ex": {
+   "hint": "\"full title to the property, which could then be sold, mortgaged, or passed on\" → the nearest noun that can be sold",
+   "evidence": "received full title to the property, which could then be sold, mortgaged, or passed on to heirs",
+   "keys": [
+    "the property, which"
+   ],
+   "check": "Look at the noun right before \"which\" and test it with \"sold, mortgaged, or passed on to heirs.\"",
+   "why": "\"Which\" follows \"the property\" directly, and only land can be sold, mortgaged, and left to heirs.",
+   "ws": [
+    [
+     "mortgaged",
+     "only property can be mortgaged"
+    ],
+    [
+     "passed on to heirs",
+     "something owned and inherited"
+    ]
+   ],
+   "others": {
+    "0": "A fee is paid, not mortgaged or passed on to heirs.",
+    "1": "A person cannot be sold or mortgaged; the homesteader is the one who receives title.",
+    "2": "A period of time cannot be sold or inherited."
+   },
+   "rule": "A relative pronoun like \"which\" usually refers to the noun just before it. Check that the verb after it makes sense with that noun.",
+   "trap": {
+    "bad": "the homesteader",
+    "badNote": "The homesteader is the subject of the sentence, so it feels like the focus.",
+    "good": "the property",
+    "goodNote": "It sits right before \"which\" and fits \"sold, mortgaged.\""
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": "which could then be sold"
+ },
+ {
+  "id": "R02-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a requirement for obtaining title to a homestead?",
+  "options": [
+   "Living on the land for five years",
+   "Building a home on the claim",
+   "Farming part of the land",
+   "Showing previous farming experience"
+  ],
+  "answer": 3,
+  "explanation": "The law listed residence, a dwelling, and cultivation; it never required settlers to prove earlier farming experience.",
+  "ex": {
+   "hint": "NOT question → tick off the three items in the \"stipulated\" list; the leftover is the answer",
+   "evidence": "The law stipulated that each claimant live on the land for five years, build a dwelling there, and bring part of the acreage under cultivation.",
+   "keys": [
+    "live on the land for five years",
+    "build a dwelling there",
+    "bring part of the acreage under cultivation"
+   ],
+   "check": "Find the sentence that lists the requirements and match each option to it.",
+   "why": "The law listed residence, a dwelling, and cultivation; it never required settlers to prove earlier farming experience.",
+   "ws": [
+    [
+     "stipulated",
+     "a list of legal requirements follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"live on the land for five years.\"",
+    "1": "Stated: \"build a dwelling there\" (dwelling = home).",
+    "2": "Stated: \"bring part of the acreage under cultivation\" (cultivation = farming)."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are in the passage (often in one list) and choose the one that is missing.",
+   "trap": {
+    "bad": "Farming part of the land",
+    "badNote": "The passage says \"cultivation,\" not \"farming,\" so the match is easy to miss.",
+    "good": "Showing previous farming experience",
+    "goodNote": "Experience is never mentioned; cultivation means farming the land."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a settler who bought a claim after six months",
+  "options": [
+   "paid nothing except the filing fee",
+   "became the owner sooner than a settler who met the residence requirement",
+   "was allowed to claim more than one quarter section",
+   "did not need to be a citizen or declare the intention to become one"
+  ],
+  "answer": 1,
+  "explanation": "The usual route took five years of residence, while buying was possible after \"only six months,\" so the buyer owned the land much sooner.",
+  "ex": {
+   "hint": "six months < five years → buying the claim was a faster route to ownership",
+   "evidence": "Alternatively, after only six months of residence, a settler could purchase the claim outright at $1.25 per acre.",
+   "keys": [
+    "Alternatively",
+    "after only six months",
+    "purchase the claim outright"
+   ],
+   "check": "Compare the six months here with the five years required in the earlier sentence.",
+   "why": "The usual route took five years of residence, while buying was possible after \"only six months,\" so the buyer owned the land much sooner.",
+   "ws": [
+    [
+     "Alternatively",
+     "a second way to get the land"
+    ],
+    [
+     "only six months",
+     "shorter than the five years"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: this settler paid $1.25 per acre, far more than a filing fee.",
+    "2": "Not supported: the claim was still 160 acres; nothing allows more than one quarter section.",
+    "3": "Not supported: the citizenship rule applied to every applicant; buying did not remove it."
+   },
+   "rule": "An inference must follow from the passage's facts. Combine two stated facts (here, six months vs. five years) instead of adding outside ideas.",
+   "trap": {
+    "bad": "paid nothing except the filing fee",
+    "badNote": "The filing fee is in the sentence just before, so it is easy to mix the two routes.",
+    "good": "owned the land sooner",
+    "goodNote": "\"Only six months\" is contrasted with five years of residence."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, many settlers on the Great Plains built houses of sod because",
+  "options": [
+   "local laws banned the cutting of timber",
+   "the region had few trees to supply lumber",
+   "sod houses could easily be moved to a new claim",
+   "the Homestead Act required houses made of earth"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the region was \"largely treeless,\" so settlers used blocks of turf instead of wood.",
+  "ex": {
+   "hint": "\"largely treeless, so ... sod houses\" → no trees, so no wood",
+   "evidence": "The region was largely treeless, so many newcomers cut blocks of prairie turf to build sod houses",
+   "keys": [
+    "largely treeless, so",
+    "sod houses"
+   ],
+   "check": "Find the words \"sod houses\" and read what comes just before \"so.\"",
+   "why": "The passage says the region was \"largely treeless,\" so settlers used blocks of turf instead of wood.",
+   "ws": [
+    [
+     "so",
+     "result: cause comes before it"
+    ],
+    [
+     "treeless",
+     "no trees for lumber"
+    ]
+   ],
+   "others": {
+    "0": "Not stated: no law against cutting timber is mentioned; there simply were few trees.",
+    "2": "Not stated: nothing says sod houses could be moved.",
+    "3": "Not stated: the act required a dwelling, not a particular material."
+   },
+   "rule": "For a stated detail question, scan for the key words, then read the whole sentence. The answer restates the passage in different words.",
+   "trap": {
+    "bad": "the Homestead Act required houses made of earth",
+    "badNote": "The act did require a dwelling, so the idea sounds familiar.",
+    "good": "few trees for lumber",
+    "goodNote": "\"Treeless, so\" gives the reason directly."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, compared with the Great Plains, Ohio",
+  "options": [
+   "usually received more dependable rainfall",
+   "had far fewer settlers who farmed",
+   "offered homesteads of a larger size",
+   "had soil that required windmills to water"
+  ],
+  "answer": 0,
+  "explanation": "The sentence blames the Plains' failure on scant, erratic rainfall, and it comes right after \"Water posed an even greater challenge,\" so Ohio must have had more reliable rain.",
+  "ex": {
+   "hint": "same 160 acres: enough in Ohio, not enough on the Plains \"where rainfall was scant and notoriously erratic\" → Ohio had better rain",
+   "evidence": "A quarter section that could comfortably sustain a family in Ohio often proved inadequate on the Plains, where rainfall was scant and notoriously erratic.",
+   "keys": [
+    "comfortably sustain a family in Ohio",
+    "inadequate on the Plains",
+    "scant and notoriously erratic"
+   ],
+   "check": "Find why the same quarter section worked in Ohio but failed on the Plains.",
+   "why": "The sentence blames the Plains' failure on scant, erratic rainfall, and it comes right after \"Water posed an even greater challenge,\" so Ohio must have had more reliable rain.",
+   "ws": [
+    [
+     "Water posed an even greater challenge",
+     "water is the difference being discussed"
+    ],
+    [
+     "scant and notoriously erratic",
+     "little and unpredictable rain"
+    ]
+   ],
+   "others": {
+    "1": "Not supported: the passage says nothing about how many people farmed in Ohio.",
+    "2": "Contradicted: a quarter section is the same 160 acres in both places.",
+    "3": "Not supported: windmills are linked to the Plains, not to Ohio."
+   },
+   "rule": "An inference must follow from the passage's facts. Look at what is contrasted and why, and do not add details the passage does not give.",
+   "trap": {
+    "bad": "offered homesteads of a larger size",
+    "badNote": "A family could live well there, so it seems the land was bigger.",
+    "good": "more dependable rainfall",
+    "goodNote": "The same quarter section is used; only the rainfall differs."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention speculators and cattle companies in paragraph 4?",
+  "options": [
+   "To show that the act did not benefit only the families it was meant to help",
+   "To explain how barbed wire came to be used on the Great Plains",
+   "To argue that the act should have given land only to railroads",
+   "To describe how settlers raised money to pay their filing fees"
+  ],
+  "answer": 0,
+  "explanation": "The author first calls the legacy \"ambiguous\" and then gives speculators and cattle companies as examples of groups that used loopholes to gain land meant for settlers.",
+  "ex": {
+   "hint": "\"legacy is therefore ambiguous\" + \"exploited its loopholes\" → example of a downside",
+   "evidence": "The act's legacy is therefore ambiguous. Speculators and cattle companies exploited its loopholes",
+   "keys": [
+    "ambiguous",
+    "exploited its loopholes"
+   ],
+   "check": "Read the sentence before the example: the author states the point that the example supports.",
+   "why": "The author first calls the legacy \"ambiguous\" and then gives speculators and cattle companies as examples of groups that used loopholes to gain land meant for settlers.",
+   "ws": [
+    [
+     "ambiguous",
+     "both good and bad results"
+    ],
+    [
+     "exploited",
+     "used unfairly for their own gain"
+    ]
+   ],
+   "others": {
+    "1": "Barbed wire is discussed in paragraph 3, not with speculators.",
+    "2": "The author never argues that railroads should have received all the land.",
+    "3": "Filing fees are in paragraph 2; speculators are not connected to settlers raising money."
+   },
+   "rule": "For an author's purpose question, ask what point the detail supports. The answer is usually stated in the sentence just before or after the example.",
+   "trap": {
+    "bad": "To argue that land should go only to railroads",
+    "badNote": "Railroads appear in the same sentence, so the option looks linked.",
+    "good": "To show others also benefited from the act",
+    "goodNote": "The example follows \"legacy is therefore ambiguous.\""
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the construction of the first transcontinental railroad",
+   "later laws that increased the size of homesteads in dry regions",
+   "the debates over slavery that led to the Civil War",
+   "the daily routines of families living in sod houses"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by introducing \"several laws that enlarged the acreage,\" so the next paragraph would most likely explain those laws.",
+  "ex": {
+   "hint": "last sentence → \"Congress eventually passed several laws that enlarged the acreage\" → next: those laws",
+   "evidence": "Recognizing that 160 acres was poorly suited to arid country, Congress eventually passed several laws that enlarged the acreage available to settlers farther west.",
+   "keys": [
+    "several laws that enlarged the acreage",
+    "farther west"
+   ],
+   "check": "Read the final sentence of the passage: it introduces the next topic.",
+   "why": "The passage ends by introducing \"several laws that enlarged the acreage,\" so the next paragraph would most likely explain those laws.",
+   "ws": [
+    [
+     "eventually passed several laws",
+     "a new topic is introduced at the end"
+    ],
+    [
+     "arid country",
+     "dry regions"
+    ]
+   ],
+   "others": {
+    "0": "Railroads were mentioned only briefly in paragraph 4 and are not where the passage is heading.",
+    "2": "The debates over slavery belong to paragraph 1, the beginning of the story.",
+    "3": "Sod houses were covered in paragraph 3; the passage has moved on to later laws."
+   },
+   "rule": "For a following-topic question, look at the last sentence. It usually introduces the topic that the next paragraph develops.",
+   "trap": {
+    "bad": "daily routines in sod houses",
+    "badNote": "Sod houses are a memorable detail from paragraph 3.",
+    "good": "later laws enlarging homesteads",
+    "goodNote": "The last sentence points forward to these laws."
+   }
+  },
+  "passage": "R02-P4",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons the framers created a Congress with two chambers",
+   "The role of journalists in exposing corruption in the Senate",
+   "How and why the method of choosing senators was changed",
+   "The procedures governors follow to fill vacant Senate seats"
+  ],
+  "answer": 2,
+  "explanation": "The passage explains the original system of selection by legislatures, why it was criticized, how reformers pushed for change and how the Seventeenth Amendment replaced it, so the option covers the whole passage.",
+  "ex": {
+   "hint": "Original method (P1) → criticism (P2) → reform efforts (P3) → amendment (P4) → debate (P5)",
+   "evidence": "Under the Constitution as originally ratified, senators were not chosen directly by the voters but were elected by the legislatures of their states.",
+   "keys": [
+    "originally ratified",
+    "elected by the legislatures of their states"
+   ],
+   "check": "Look at what every paragraph has in common: the way senators are chosen.",
+   "why": "The passage explains the original system of selection by legislatures, why it was criticized, how reformers pushed for change and how the Seventeenth Amendment replaced it, so the option covers the whole passage.",
+   "ws": [
+    [
+     "originally ratified",
+     "starts with the old method"
+    ],
+    [
+     "Reformers pursued change",
+     "the passage moves toward the reform"
+    ],
+    [
+     "Assessments of the reform",
+     "ends by judging the change"
+    ]
+   ],
+   "others": {
+    "0": "The framers' reasons concern only how senators were chosen, in paragraph 1; a two-chamber Congress is not the topic.",
+    "1": "Phillips's magazine articles are one example in paragraph 2, too narrow for the whole passage.",
+    "3": "Vacancies are a single detail of the amendment in paragraph 4."
+   },
+   "rule": "The main idea must fit every paragraph; an option built on one example or one detail is too narrow.",
+   "trap": {
+    "bad": "The role of journalists in exposing corruption",
+    "badNote": "Phillips and his articles are the most vivid detail.",
+    "good": "How and why senators' election was changed",
+    "goodNote": "Every paragraph is about the method of choosing senators."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"tangible\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "concrete",
+   "temporary",
+   "secret",
+   "minor"
+  ],
+  "answer": 0,
+  "explanation": "The framers wanted state governments to have a real, definite share in the national government, and \"concrete\" means real and definite.",
+  "ex": {
+   "hint": "tangible stake → a real, concrete share in the national system",
+   "evidence": "the method would give state governments a tangible stake in the new national system",
+   "keys": [
+    "tangible stake"
+   ],
+   "check": "Ask what kind of stake the framers wanted the states to have.",
+   "why": "The framers wanted state governments to have a real, definite share in the national government, and \"concrete\" means real and definite.",
+   "ws": [
+    [
+     "give state governments",
+     "the states receive something real"
+    ],
+    [
+     "stake in the new national system",
+     "a share or interest in the system"
+    ]
+   ],
+   "others": {
+    "1": "Nothing suggests the framers meant the states' role to be short-lived.",
+    "2": "The legislatures' choice was open and official, not hidden.",
+    "3": "The framers wanted a meaningful role for the states, not a small one."
+   },
+   "rule": "Replace the word with each option; the right one keeps the writer's purpose (here, giving the states a real role).",
+   "trap": {
+    "bad": "minor",
+    "badNote": "A \"stake\" can be small, so a size word seems to fit.",
+    "good": "concrete",
+    "goodNote": "The point is that the states' role was real and definite."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": "tangible"
+ },
+ {
+  "id": "R02-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"temper\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "reveal",
+   "imitate",
+   "provoke",
+   "moderate"
+  ],
+  "answer": 3,
+  "explanation": "A Senate shielded from popular pressure was expected to restrain or soften the hasty tendencies of the House, which is what \"moderate\" means as a verb.",
+  "ex": {
+   "hint": "insulated from popular pressure → calm, restrain → moderate",
+   "evidence": "In addition, a chamber insulated from immediate popular pressure was expected to temper the more impetuous inclinations of the House of Representatives.",
+   "keys": [
+    "insulated from immediate popular pressure",
+    "temper the more impetuous inclinations"
+   ],
+   "check": "Notice that a calm chamber acts on the \"impetuous\" (hasty) House.",
+   "why": "A Senate shielded from popular pressure was expected to restrain or soften the hasty tendencies of the House, which is what \"moderate\" means as a verb.",
+   "ws": [
+    [
+     "insulated from immediate popular pressure",
+     "the Senate is calmer"
+    ],
+    [
+     "impetuous",
+     "hasty; the thing to be controlled"
+    ]
+   ],
+   "others": {
+    "0": "The Senate was meant to check hasty tendencies, not to expose them.",
+    "1": "An insulated chamber was meant to differ from the House, not copy it.",
+    "2": "Provoking would make hasty tendencies stronger, the opposite of the framers' aim."
+   },
+   "rule": "For a verb, check its object and the logic of the sentence: a calm body acting on hasty impulses restrains them.",
+   "trap": {
+    "bad": "provoke",
+    "badNote": "\"Temper\" also means anger, which suggests stirring things up.",
+    "good": "moderate",
+    "goodNote": "A calm chamber softens the House's hasty impulses."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": "temper"
+ },
+ {
+  "id": "R02-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"those\" in paragraph 2 refers to",
+  "options": [
+   "seats",
+   "interests",
+   "votes",
+   "cases"
+  ],
+  "answer": 2,
+  "explanation": "The sentence compares the legislators' votes with the votes of all the voters, so \"those\" stands for \"votes.\"",
+  "ex": {
+   "hint": "\"whose votes were far easier to influence than those of an entire electorate\" → votes vs. votes",
+   "evidence": "whose votes were far easier to influence than those of an entire electorate",
+   "keys": [
+    "votes",
+    "those of an entire electorate"
+   ],
+   "check": "Find the plural noun that is being compared with \"an entire electorate.\"",
+   "why": "The sentence compares the legislators' votes with the votes of all the voters, so \"those\" stands for \"votes.\"",
+   "ws": [
+    [
+     "far easier to influence than",
+     "a comparison of two similar things"
+    ],
+    [
+     "those of",
+     "replaces a plural noun already used"
+    ]
+   ],
+   "others": {
+    "0": "Interests wanted to win seats, but the electorate does not have seats to influence.",
+    "1": "The interests are the ones doing the influencing, not what is compared with the electorate.",
+    "3": "\"Cases\" names instances of bribery; it is not compared with an electorate."
+   },
+   "rule": "In a comparison (easier than those of ...), \"those\" repeats the noun on the other side of \"than.\"",
+   "trap": {
+    "bad": "interests",
+    "badNote": "\"Corporate interests\" is the subject of the sentence.",
+    "good": "votes",
+    "goodNote": "\"votes ... than those of an entire electorate\""
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": "those of an entire electorate"
+ },
+ {
+  "id": "R02-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a problem with the selection of senators by state legislatures?",
+  "options": [
+   "It sometimes left a state without full representation in the Senate.",
+   "It gave less populous states an unfair advantage in the Senate.",
+   "It took legislators' attention away from their usual work.",
+   "It allowed wealthy interests to win seats through improper influence."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 names vacant seats, distraction from lawmaking and the buying of influence, but it never complains about small states having an advantage.",
+  "ex": {
+   "hint": "Tick off the problems in paragraph 2: vacant seat, distraction, corporate money",
+   "evidence": "Rival factions in a legislature sometimes deadlocked for months, occasionally leaving a state with a vacant seat for long periods, and such protracted contests also distracted legislators from the ordinary business of lawmaking. Critics further charged that wealthy corporate interests could secure seats by courting, and in some notorious cases bribing, a small number of legislators",
+   "keys": [
+    "leaving a state with a vacant seat",
+    "distracted legislators from the ordinary business of lawmaking",
+    "bribing"
+   ],
+   "check": "Match each option with a sentence in paragraph 2 and cross it out.",
+   "why": "Paragraph 2 names vacant seats, distraction from lawmaking and the buying of influence, but it never complains about small states having an advantage.",
+   "ws": [
+    [
+     "also",
+     "adds a second problem"
+    ],
+    [
+     "Critics further charged",
+     "adds a third problem"
+    ]
+   ],
+   "others": {
+    "0": "Stated: deadlocks left \"a state with a vacant seat for long periods.\"",
+    "2": "Stated: the contests \"distracted legislators from the ordinary business of lawmaking.\"",
+    "3": "Stated: corporate interests could win seats by courting and \"bribing\" legislators."
+   },
+   "rule": "For NOT/EXCEPT, find and cross out the three options the passage states; the remaining one is the answer, even if it sounds true in real life.",
+   "trap": {
+    "bad": "It gave less populous states an unfair advantage",
+    "badNote": "It is a familiar complaint about the Senate, so it feels like it belongs.",
+    "good": "Not in the passage",
+    "goodNote": "The passage lists only vacancies, distraction and improper influence."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the Oregon system",
+  "options": [
+   "did not legally bind legislators to follow the voters' choice",
+   "was passed by Congress as a national law in 1912",
+   "removed state legislatures from the selection process entirely",
+   "was opposed by most of the voters who took part in it"
+  ],
+  "answer": 0,
+  "explanation": "Candidates were only encouraged to promise to honor the voters' choice, and senators were chosen by the voters only \"in effect,\" so legislators still cast the formal vote and were not legally required to follow the primary.",
+  "ex": {
+   "hint": "\"encouraged to pledge\" + \"in effect\" → the voters chose, but only through a promise",
+   "evidence": "candidates for the legislature were encouraged to pledge that they would honor the popular choice, so that many senators were in effect selected by the voters",
+   "keys": [
+    "encouraged to pledge",
+    "in effect"
+   ],
+   "check": "Ask who formally made the choice under the Oregon system and what made them follow the voters.",
+   "why": "Candidates were only encouraged to promise to honor the voters' choice, and senators were chosen by the voters only \"in effect,\" so legislators still cast the formal vote and were not legally required to follow the primary.",
+   "ws": [
+    [
+     "encouraged to pledge",
+     "a promise, not a legal duty"
+    ],
+    [
+     "in effect",
+     "in practice, though not officially"
+    ]
+   ],
+   "others": {
+    "1": "The Oregon system was a state practice; Congress approved the amendment in 1912, not this system.",
+    "2": "Legislators still cast the votes; they merely pledged to follow the primary.",
+    "3": "Voters expressed their preference in it; nothing suggests they opposed it."
+   },
+   "rule": "An inference goes one small step beyond the text; words like \"encouraged\" and \"in effect\" show that something was informal rather than required.",
+   "trap": {
+    "bad": "removed state legislatures from the selection",
+    "badNote": "The voters seemed to decide, so legislatures look irrelevant.",
+    "good": "did not legally bind legislators",
+    "goodNote": "They only pledged; senators were chosen this way \"in effect.\""
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did many senators regard a national convention with apprehension?",
+  "options": [
+   "It would give the House control over amendments.",
+   "It might consider matters other than the election of senators.",
+   "It would require every state to adopt the Oregon system.",
+   "It might remove senators from office before their terms ended."
+  ],
+  "answer": 1,
+  "explanation": "The passage says senators feared a convention because it \"might not confine itself to a single question,\" that is, it might take up other issues too.",
+  "ex": {
+   "hint": "\"since such a body might not confine itself to a single question\" → the reason",
+   "evidence": "a prospect that many senators regarded with apprehension, since such a body might not confine itself to a single question",
+   "keys": [
+    "since",
+    "might not confine itself to a single question"
+   ],
+   "check": "Find \"apprehension\" in paragraph 3 and read the clause after \"since.\"",
+   "why": "The passage says senators feared a convention because it \"might not confine itself to a single question,\" that is, it might take up other issues too.",
+   "ws": [
+    [
+     "since",
+     "introduces the reason"
+    ],
+    [
+     "confine itself",
+     "stay within limits"
+    ]
+   ],
+   "others": {
+    "0": "The House passed resolutions, but the passage does not link a convention to House control.",
+    "2": "The Oregon system was a state practice; the convention is not said to impose it.",
+    "3": "Nothing is said about a convention removing sitting senators."
+   },
+   "rule": "In detail questions, the answer usually restates the sentence; look for reason signals such as \"since\" or \"because.\"",
+   "trap": {
+    "bad": "It would give the House control over amendments",
+    "badNote": "The House appears in the same paragraph.",
+    "good": "It might go beyond senatorial elections",
+    "goodNote": "\"might not confine itself to a single question\""
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"relented\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "adjourned",
+   "divided",
+   "hesitated",
+   "gave in"
+  ],
+  "answer": 3,
+  "explanation": "After resisting for years, the Senate yielded to pressure and the amendment was approved, so \"relented\" means \"gave in.\"",
+  "ex": {
+   "hint": "mounting pressure → at last relented → Congress approved → gave in",
+   "evidence": "Confronted with this mounting pressure, the Senate at last relented. Congress approved the Seventeenth Amendment in 1912",
+   "keys": [
+    "at last relented",
+    "Congress approved"
+   ],
+   "check": "Read the next sentence: what did the Senate finally do?",
+   "why": "After resisting for years, the Senate yielded to pressure and the amendment was approved, so \"relented\" means \"gave in.\"",
+   "ws": [
+    [
+     "Confronted with this mounting pressure",
+     "pressure is applied"
+    ],
+    [
+     "at last",
+     "ends a long resistance"
+    ]
+   ],
+   "others": {
+    "0": "Adjourning means ending a session; the Senate acted by approving the amendment.",
+    "1": "The passage shows the Senate ending its resistance, not splitting into opposing sides.",
+    "2": "The Senate had already delayed for years; \"at last\" marks the end of that hesitation."
+   },
+   "rule": "Use the cause and result around the word: pressure followed by approval shows yielding.",
+   "trap": {
+    "bad": "hesitated",
+    "badNote": "The Senate had been slow, so a word about delay seems natural.",
+    "good": "gave in",
+    "goodNote": "\"at last relented\" is followed by approval."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": "relented"
+ },
+ {
+  "id": "R02-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe how some states let voters' preferences shape the choice of senators before the Constitution was amended?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 explains the Oregon system, through which states let voters' preferences shape the legislature's choice before the amendment existed.",
+  "ex": {
+   "hint": "\"devised ways to circumvent the obstacle\" → the Oregon system → paragraph 3",
+   "evidence": "Frustrated, a number of states devised ways to circumvent the obstacle. Under the so-called Oregon system, voters stated their preference for senator in a primary",
+   "keys": [
+    "devised ways to circumvent the obstacle",
+    "Oregon system"
+   ],
+   "check": "Look for the paragraph about what states did to involve voters while the Senate refused to act.",
+   "why": "Paragraph 3 explains the Oregon system, through which states let voters' preferences shape the legislature's choice before the amendment existed.",
+   "ws": [
+    [
+     "circumvent the obstacle",
+     "a way around the Senate's refusal"
+    ],
+    [
+     "so-called Oregon system",
+     "names the method"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the original method, in which legislatures chose senators without any role for the voters' preferences.",
+    "1": "Paragraph 2 lists criticisms of the old method, not a remedy.",
+    "3": "Paragraph 4 describes the amendment itself, after the Constitution was changed."
+   },
+   "rule": "For location questions, match the key idea of the question (voters' preferences before the amendment) to what the paragraph actually describes.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It mentions how senators are chosen after the reform.",
+    "good": "Paragraph 3",
+    "goodNote": "The Oregon system came before the amendment."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
+ },
+ {
+  "id": "R02-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Seventeenth Amendment can best be described as",
+  "options": [
+   "impartial",
+   "enthusiastic",
+   "disapproving",
+   "indifferent"
+  ],
+  "answer": 0,
+  "explanation": "The author presents the views of supporters and skeptics fairly and refuses to choose between them (\"Whichever view one finds more persuasive\"), which is an impartial attitude.",
+  "ex": {
+   "hint": "\"Supporters contend ... Skeptics, by contrast, maintain ... Whichever view\" → both sides, no verdict",
+   "evidence": "Supporters contend that it made the Senate more accountable to the citizens it represents and ended the deadlocks that had disrupted state legislatures. Skeptics, by contrast, maintain that it diminished the influence of state governments",
+   "keys": [
+    "Supporters contend",
+    "Skeptics, by contrast, maintain"
+   ],
+   "check": "Read the last paragraph: does the author take a side?",
+   "why": "The author presents the views of supporters and skeptics fairly and refuses to choose between them (\"Whichever view one finds more persuasive\"), which is an impartial attitude.",
+   "ws": [
+    [
+     "Whichever view one finds more persuasive",
+     "the author leaves the judgment to the reader"
+    ],
+    [
+     "by contrast",
+     "sets the two views side by side"
+    ]
+   ],
+   "others": {
+    "1": "The author reports praise from supporters but does not share it.",
+    "2": "The skeptics' criticism is reported as their view, not the author's.",
+    "3": "The author calls the change fundamental and treats it seriously, so not uninterested."
+   },
+   "rule": "Tone comes from word choice: reporting verbs like \"contend\" and \"maintain\" for both sides signal a neutral, balanced author.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "Neutral writing can look uninterested.",
+    "good": "impartial",
+    "goodNote": "Balanced, but the author still calls the change fundamental."
+   }
+  },
+  "passage": "R02-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -5371,6 +7788,57 @@ const lrPassages = {
    "The implications were profound. A pervasive background of this kind followed naturally from the Big Bang model but was exceedingly difficult to reconcile with the rival steady-state theory, which held that the universe had no beginning and had always looked much as it does now. Consequently, the discovery is widely regarded as having tipped the balance decisively in favor of the Big Bang. Penzias and Wilson, who had been seeking merely to eliminate an annoying source of error, shared the Nobel Prize in Physics in 1978. Investigations conducted with far more sensitive instruments, however, would eventually reveal that the background is not perfectly uniform after all."
   ],
   "n": 5
+ },
+ "R02-P1": {
+  "title": "The Pony Express",
+  "paragraphs": [
+   "Before 1860, sending a letter from the eastern United States to California was a slow process. Mail traveled by ship, either around the southern tip of South America or across Panama, or it was carried overland by stagecoach. A letter could take weeks or even months to arrive. To many Americans, California seemed remote, even though it had become a state in 1850. As its population grew rapidly after the gold rush, businesspeople and government officials demanded a faster way to send messages across the continent.",
+   "In April 1860, the freight company of Russell, Majors, and Waddell answered that demand by launching the Pony Express. Its route stretched nearly 2,000 miles from St. Joseph, Missouri, to Sacramento, California. The system depended on three things: a chain of relay stations about ten to fifteen miles apart, a supply of fresh horses, and a light leather mail cover called a mochila. It fit over the saddle and could be moved from one horse to another in seconds. With this arrangement, the Pony Express could carry a letter across the West in about ten days.",
+   "Pony Express riders were usually young and small, since a lighter rider allowed a horse to run fast for longer distances. Each rider covered about 75 to 100 miles before handing the mail to the next rider, and the work was grueling. Riders crossed deserts, mountains, and rivers, rode through the night and in bad weather, and sometimes faced attacks. Stories about these riders made them popular heroes, and later writers often exaggerated their adventures.",
+   "Despite its fame, the Pony Express was a financial failure. The service was expensive to operate, and its fees were too high for most ordinary customers. Its fate was sealed in October 1861, when workers completed the transcontinental telegraph line, which could send a message across the country in minutes rather than days. Within a few days, the Pony Express stopped operating. Today, it is remembered less for its business record than as a symbol of the daring spirit of the American West."
+  ],
+  "n": 1
+ },
+ "R02-P2": {
+  "title": "The Erie Canal and the Growth of New York",
+  "paragraphs": [
+   "In the early nineteenth century, moving goods between the Atlantic coast and the growing settlements west of the Appalachian Mountains was slow and expensive. Farm products from the Great Lakes region had to be hauled by wagon over rough roads, a journey that could take weeks and sometimes cost more than the goods themselves were worth. Many people dreamed of an artificial waterway that would link the Hudson River with Lake Erie, and DeWitt Clinton, who later became governor of New York, championed the idea with great energy. Skeptics mocked the plan as \"Clinton's Ditch,\" and when the federal government declined to pay for it, the state of New York decided to finance the project by itself.",
+   "Construction began in 1817 and was completed in 1825. When finished, the canal stretched more than 350 miles from Albany, on the Hudson, to Buffalo, on the shore of Lake Erie. Much of the digging was done with picks, shovels, and teams of horses by local farmers and by immigrants, a large number of whom came from Ireland. Because the land near Lake Erie is considerably higher than the land along the Hudson, engineers built a series of locks, water-filled chambers that lift or lower boats from one level to the next. Few of the builders had any formal training, so many of them learned engineering on the job.",
+   "The canal's effects were felt almost at once. The cost of shipping freight between Buffalo and New York City fell sharply, and shipments reached the coast far more quickly than before. Farmers in western New York and Ohio began sending their grain east by water, while manufactured goods traveled west to frontier markets. New York City soon became the busiest port in the nation, surpassing rivals such as Boston, Philadelphia, and Baltimore. Towns along the route, including Rochester and Syracuse, grew from small villages into thriving cities.",
+   "The canal also influenced the settlement of the Midwest, since thousands of families used it to travel west in search of farmland. Its success encouraged other states to launch canal projects of their own, although few proved as profitable as the Erie. Within a few decades, however, a faster and more flexible form of transportation had begun to challenge the canal's position: the railroad."
+  ],
+  "n": 2
+ },
+ "R02-P3": {
+  "title": "Checks and balances in the U.S. Constitution",
+  "paragraphs": [
+   "The framers of the U.S. Constitution, meeting in Philadelphia in 1787, were deeply wary of concentrated power. Having recently fought a war against a monarch they regarded as tyrannical, and having witnessed the weaknesses of the Articles of Confederation, they sought a government strong enough to govern yet restrained enough to protect liberty. Their solution, influenced by the French philosopher Montesquieu, was to divide authority among three separate branches, the legislative, the executive, and the judicial, and to give each branch ways to limit the others. This arrangement is commonly known as the system of checks and balances.",
+   "Congress, the legislative branch, holds the power to make laws, but its authority is far from absolute. A bill passed by both the House of Representatives and the Senate must be sent to the president, who may sign it or veto it. A veto, however, is not necessarily final: Congress can override it with a two-thirds vote in each chamber, a threshold that is difficult but not impossible to reach. Congress also controls federal spending, and the Senate must approve many presidential appointments, including cabinet members and federal judges, as well as treaties negotiated by the executive.",
+   "The judiciary provides a further safeguard. Federal judges, once confirmed, serve during \"good behavior,\" which in practice means that they may hold office for life, an arrangement designed to shield them from political pressure. Through the power of judicial review, the courts can declare a law or an executive action unconstitutional. Interestingly, this power is not spelled out in the Constitution itself; it was asserted by the Supreme Court in Marbury v. Madison in 1803 and has since become a cornerstone of American government. Yet the courts are themselves checked, since Congress may impeach and remove judges, and the Constitution can be amended to overturn a judicial interpretation.",
+   "Critics have sometimes complained that this intricate design makes government slow and prone to deadlock. To many of the framers, however, such friction was not a flaw but a deliberate feature. James Madison argued in The Federalist that \"ambition must be made to counteract ambition,\" reasoning that officials jealous of their own branch's powers would resist encroachments by the others. In this view, a certain degree of inefficiency is a modest price to pay for preventing any single faction from dominating the nation."
+  ],
+  "n": 3
+ },
+ "R02-P4": {
+  "title": "The Homestead Act and the Great Plains",
+  "paragraphs": [
+   "For decades before the Civil War, proposals to give public land in the West to ordinary settlers stalled in Congress. Much of the opposition came from Southern lawmakers, who feared that a wave of small, independent farmers would populate the new territories and eventually create free states hostile to slavery. When the Southern states seceded in 1860 and 1861, that resistance effectively disappeared, and in 1862 President Abraham Lincoln signed the Homestead Act into law.",
+   "The terms of the act were remarkably generous and, for their era, unusually inclusive. Any person who headed a family or was at least twenty-one years old, including unmarried women and widows, could file a claim to 160 acres of federal land, known as a quarter section, provided that the applicant was a citizen or had declared the intention to become one. The law stipulated that each claimant live on the land for five years, build a dwelling there, and bring part of the acreage under cultivation. Once these conditions were met, the homesteader paid a modest filing fee and received full title to the property, which could then be sold, mortgaged, or passed on to heirs. Alternatively, after only six months of residence, a settler could purchase the claim outright at $1.25 per acre.",
+   "Taking advantage of these terms on the Great Plains, however, demanded considerable ingenuity. The region was largely treeless, so many newcomers cut blocks of prairie turf to build sod houses and burned dried cornstalks or animal dung for fuel. Water posed an even greater challenge. A quarter section that could comfortably sustain a family in Ohio often proved inadequate on the Plains, where rainfall was scant and notoriously erratic. Windmills that pumped groundwater, barbed wire that made fencing possible without timber, and dry-farming methods gradually made settlement more viable, yet a substantial share of claimants abandoned their homesteads before completing the required five years.",
+   "The act's legacy is therefore ambiguous. Speculators and cattle companies exploited its loopholes, sometimes paying individuals to file claims that were handed over to them, and railroads received far larger tracts of public land through separate grants. Moreover, the land opened to homesteaders had been taken from Native American nations, whose dispossession the law accelerated. Nevertheless, the act moved an immense area into private hands and helped entrench the ideal of the independent family farm. Recognizing that 160 acres was poorly suited to arid country, Congress eventually passed several laws that enlarged the acreage available to settlers farther west."
+  ],
+  "n": 4
+ },
+ "R02-P5": {
+  "title": "The Seventeenth Amendment and the direct election of senators",
+  "paragraphs": [
+   "Under the Constitution as originally ratified, senators were not chosen directly by the voters but were elected by the legislatures of their states. Many framers believed that experienced legislators would select more seasoned statesmen than the general electorate might, and that the method would give state governments a tangible stake in the new national system. In addition, a chamber insulated from immediate popular pressure was expected to temper the more impetuous inclinations of the House of Representatives.",
+   "By the late nineteenth century, however, the system had come under mounting criticism. Rival factions in a legislature sometimes deadlocked for months, occasionally leaving a state with a vacant seat for long periods, and such protracted contests also distracted legislators from the ordinary business of lawmaking. Critics further charged that wealthy corporate interests could secure seats by courting, and in some notorious cases bribing, a small number of legislators, whose votes were far easier to influence than those of an entire electorate. In 1906 a series of magazine articles by the journalist David Graham Phillips intensified these suspicions.",
+   "Reformers pursued change along several avenues. The House repeatedly approved proposed amendments for popular election, but the Senate, whose members owed their positions to the existing method, declined to act on them. Frustrated, a number of states devised ways to circumvent the obstacle. Under the so-called Oregon system, voters stated their preference for senator in a primary, and candidates for the legislature were encouraged to pledge that they would honor the popular choice, so that many senators were in effect selected by the voters. Meanwhile, a growing number of state legislatures petitioned Congress for a national convention to propose amendments, a prospect that many senators regarded with apprehension, since such a body might not confine itself to a single question.",
+   "Confronted with this mounting pressure, the Senate at last relented. Congress approved the Seventeenth Amendment in 1912, and the requisite three-fourths of the states ratified it the following year. The amendment provides that senators shall be elected by the people of each state and allows a legislature to let the governor fill a vacancy temporarily until an election is held.",
+   "Assessments of the reform remain divided. Supporters contend that it made the Senate more accountable to the citizens it represents and ended the deadlocks that had disrupted state legislatures. Skeptics, by contrast, maintain that it diminished the influence of state governments, an outcome they believe the framers had deliberately sought to prevent. Whichever view one finds more persuasive, the amendment fundamentally altered the relationship between the Senate and the electorate."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -5490,6 +7958,64 @@ const readingPackages = [
    "R01-P5-08",
    "R01-P5-09",
    "R01-P5-10"
+  ]
+ },
+ {
+  "id": 302,
+  "label": "Reading 02",
+  "name": "Reading 02 — U.S. History & Government",
+  "section": "reading",
+  "questionIds": [
+   "R02-P1-01",
+   "R02-P1-02",
+   "R02-P1-03",
+   "R02-P1-04",
+   "R02-P1-05",
+   "R02-P1-06",
+   "R02-P1-07",
+   "R02-P1-08",
+   "R02-P1-09",
+   "R02-P1-10",
+   "R02-P2-01",
+   "R02-P2-02",
+   "R02-P2-03",
+   "R02-P2-04",
+   "R02-P2-05",
+   "R02-P2-06",
+   "R02-P2-07",
+   "R02-P2-08",
+   "R02-P2-09",
+   "R02-P2-10",
+   "R02-P3-01",
+   "R02-P3-02",
+   "R02-P3-03",
+   "R02-P3-04",
+   "R02-P3-05",
+   "R02-P3-06",
+   "R02-P3-07",
+   "R02-P3-08",
+   "R02-P3-09",
+   "R02-P3-10",
+   "R02-P4-01",
+   "R02-P4-02",
+   "R02-P4-03",
+   "R02-P4-04",
+   "R02-P4-05",
+   "R02-P4-06",
+   "R02-P4-07",
+   "R02-P4-08",
+   "R02-P4-09",
+   "R02-P4-10",
+   "R02-P5-01",
+   "R02-P5-02",
+   "R02-P5-03",
+   "R02-P5-04",
+   "R02-P5-05",
+   "R02-P5-06",
+   "R02-P5-07",
+   "R02-P5-08",
+   "R02-P5-09",
+   "R02-P5-10"
   ]
  }
 ];
