@@ -34063,6 +34063,2418 @@ const lrQuestions = [
   },
   "passage": "R13-P5",
   "highlight": null
+ },
+ {
+  "id": "R14-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why electronic calculators replaced older counting tools",
+   "How ancient farmers kept records of their herds",
+   "The development of early counting tools, especially the abacus",
+   "The origins of several English words taken from Latin"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces early ways to keep track of quantities, and the later paragraphs move from tallies to counting boards to the abacus and its use today.",
+  "ex": {
+   "hint": "Tally → counting board → abacus → abacus today = early counting tools, ending with the abacus",
+   "evidence": "Long before people wrote numbers with pen and paper, they needed simple ways to keep track of quantities.",
+   "keys": [
+    "simple ways to keep track of quantities"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "Paragraph 1 introduces early ways to keep track of quantities, and the later paragraphs move from tallies to counting boards to the abacus and its use today.",
+   "ws": [
+    [
+     "One of the oldest methods",
+     "the passage starts a list of early tools"
+    ],
+    [
+     "The abacus developed from the same idea",
+     "the story continues with the next tool"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the abacus has not disappeared; calculators are mentioned only in paragraph 4.",
+    "1": "Too narrow: a herd is only one example of what a tally could count.",
+    "3": "Too narrow: the Latin word calculus is a single detail in paragraph 2."
+   },
+   "rule": "The main idea must cover every paragraph, not one example or one detail.",
+   "trap": {
+    "bad": "English words taken from Latin",
+    "badNote": "The Latin word is a memorable detail, so it feels important.",
+    "good": "Early counting tools and the abacus",
+    "goodNote": "All four paragraphs describe a counting tool."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"suited\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "dressed",
+   "compared",
+   "appropriate",
+   "opposed"
+  ],
+  "answer": 2,
+  "explanation": "Tallies worked for records but were not good for calculation, because every mark had to be counted again, so \"suited\" means appropriate or fit.",
+  "ex": {
+   "hint": "\"poorly suited to calculation\" = not good for calculation → appropriate",
+   "evidence": "Tallies were useful for keeping records, but they were poorly suited to calculation, because adding two large tallies together meant counting every mark again.",
+   "keys": [
+    "poorly suited to calculation",
+    "counting every mark again"
+   ],
+   "check": "Read the contrast word \"but\": tallies were useful for records, but not good for something else.",
+   "why": "Tallies worked for records but were not good for calculation, because every mark had to be counted again, so \"suited\" means appropriate or fit.",
+   "ws": [
+    [
+     "but",
+     "contrast: useful for one job, not for another"
+    ],
+    [
+     "because",
+     "gives the reason tallies were not fit for calculation"
+    ]
+   ],
+   "others": {
+    "0": "Sound-alike trap: a suit is clothing, but tallies are not dressed in anything.",
+    "1": "Tallies are not being compared with calculation; the sentence says they did not fit that job.",
+    "3": "\"Poorly opposed to calculation\" makes no sense; nothing is fighting against calculation."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the whole sentence, not the most common meaning.",
+   "trap": {
+    "bad": "dressed",
+    "badNote": "The everyday noun \"suit\" makes people think of clothes.",
+    "good": "appropriate",
+    "goodNote": "\"Well suited to\" / \"poorly suited to\" means fit or not fit for a purpose."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": "suited"
+ },
+ {
+  "id": "R14-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 1, all of the following could be counted with a tally EXCEPT",
+  "options": [
+   "animals in a herd",
+   "days that passed",
+   "sacks of grain",
+   "words in a message"
+  ],
+  "answer": 3,
+  "explanation": "The passage names animals, days and sacks of grain as things counted with notches; it never mentions words in a message.",
+  "ex": {
+   "hint": "List in paragraph 1: animal in a herd, day that passed, sack of grain → no words",
+   "evidence": "a person cut a notch in a stick or a bone for each animal in a herd, each day that passed, or each sack of grain",
+   "keys": [
+    "each animal in a herd",
+    "each day that passed",
+    "each sack of grain"
+   ],
+   "check": "Find the sentence with the list of things a notch stood for and tick off each option.",
+   "why": "The passage names animals, days and sacks of grain as things counted with notches; it never mentions words in a message.",
+   "ws": [
+    [
+     "for each",
+     "introduces the list of things that were counted"
+    ],
+    [
+     "or",
+     "marks the last item of the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"each animal in a herd.\"",
+    "1": "Stated: \"each day that passed.\"",
+    "2": "Stated: \"each sack of grain.\""
+   },
+   "rule": "In NOT/EXCEPT questions, find the list in the passage; three options appear there, and the answer is the one that does not.",
+   "trap": {
+    "bad": "days that passed",
+    "badNote": "Days are not objects, so some readers think they could not be counted with notches.",
+    "good": "words in a message",
+    "goodNote": "Words are the only option missing from the list."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"survives\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "recovers",
+   "escapes",
+   "is forgotten",
+   "lives on"
+  ],
+  "answer": 3,
+  "explanation": "The word \"calculate\" still carries the old meaning of \"small stone,\" so the importance of the stones continues to exist, or lives on, in English.",
+  "ex": {
+   "hint": "The stones' importance \"survives in our language\" → it still exists there → lives on",
+   "evidence": "The importance of these stones survives in our language: the Latin word calculus meant \"small stone,\" and it is the source of the English word \"calculate.\"",
+   "keys": [
+    "survives in our language",
+    "the source of the English word"
+   ],
+   "check": "Read what comes after the colon: it gives an example of the idea that still exists today.",
+   "why": "The word \"calculate\" still carries the old meaning of \"small stone,\" so the importance of the stones continues to exist, or lives on, in English.",
+   "ws": [
+    [
+     ":",
+     "the colon introduces an example that explains the word"
+    ],
+    [
+     "the source of",
+     "shows something old continuing in something modern"
+    ]
+   ],
+   "others": {
+    "0": "\"Recovers\" means gets better after a loss; nothing was lost and then regained.",
+    "1": "\"Escapes\" means gets away; the importance does not run away from language.",
+    "2": "Opposite meaning: the example shows the stones are still remembered in a modern word."
+   },
+   "rule": "Use the example or explanation right after the word (often after a colon) to check the meaning.",
+   "trap": {
+    "bad": "recovers",
+    "badNote": "People \"survive\" and then recover from illness, so the two words feel linked.",
+    "good": "lives on",
+    "goodNote": "The old idea still exists in the word \"calculate.\""
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": "survives"
+ },
+ {
+  "id": "R14-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that counting boards were an improvement over tallies because they",
+  "options": [
+   "were easier to carry from place to place",
+   "made adding and subtracting much faster",
+   "did not require the use of any stones",
+   "kept a permanent record of every count"
+  ],
+  "answer": 1,
+  "explanation": "Tallies were slow for calculation because every mark had to be counted again, while a counting board let a person add and subtract quickly, so the board solved that problem.",
+  "ex": {
+   "hint": "Tallies: slow to add (paragraph 1) + boards: add and subtract with surprising speed → faster calculation",
+   "evidence": "By moving the stones from line to line, a person could add and subtract with surprising speed.",
+   "keys": [
+    "add and subtract with surprising speed"
+   ],
+   "check": "Compare the weakness of tallies in paragraph 1 with what paragraph 2 says a counting board could do.",
+   "why": "Tallies were slow for calculation because every mark had to be counted again, while a counting board let a person add and subtract quickly, so the board solved that problem.",
+   "ws": [
+    [
+     "A more flexible tool",
+     "the board is presented as better than the tally"
+    ],
+    [
+     "surprising speed",
+     "the advantage: fast calculation"
+    ]
+   ],
+   "others": {
+    "0": "The passage never discusses carrying a board; a flat surface is not described as easy to move.",
+    "2": "Contradicted: a user placed small stones on the board's lines.",
+    "3": "The stones were moved from line to line, so the board did not keep a lasting record; records were the strength of tallies."
+   },
+   "rule": "For an inference, join two stated facts (here, the tally's weakness and the board's strength) and choose the conclusion they clearly support.",
+   "trap": {
+    "bad": "kept a permanent record",
+    "badNote": "Paragraph 1 praises tallies for records, and the reader mixes up the two tools.",
+    "good": "made adding and subtracting faster",
+    "goodNote": "That is the exact weakness of tallies that the board fixed."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "the rods",
+   "the tables",
+   "the beads",
+   "the sections"
+  ],
+  "answer": 2,
+  "explanation": "The sentence contrasts beads that slide on rods with loose counters, so it is the beads that could not roll away or be lost.",
+  "ex": {
+   "hint": "\"the beads slid ... instead of lying loose ..., they could not roll away\" → the beads",
+   "evidence": "Because the beads slid along the rods instead of lying loose on a table, they could not roll away or be lost.",
+   "keys": [
+    "the beads slid along the rods",
+    "they could not roll away"
+   ],
+   "check": "Find the plural noun earlier in the same sentence that could roll away or be lost.",
+   "why": "The sentence contrasts beads that slide on rods with loose counters, so it is the beads that could not roll away or be lost.",
+   "ws": [
+    [
+     "Because",
+     "the reason clause names the subject that \"they\" repeats"
+    ],
+    [
+     "instead of lying loose",
+     "describes the counters, not the rods"
+    ]
+   ],
+   "others": {
+    "0": "The rods hold the beads; the passage describes the beads, not the rods, as sliding and possibly rolling away.",
+    "1": "\"A table\" is singular and is only where loose counters used to lie.",
+    "3": "The sections are mentioned in a later sentence about the suanpan."
+   },
+   "rule": "A pronoun usually repeats the subject of the nearest clause; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the rods",
+    "badNote": "\"the rods\" is the closest plural noun before \"they.\"",
+    "good": "the beads",
+    "goodNote": "Only loose counters could roll away, and the beads are the subject of the clause."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": "they could not"
+ },
+ {
+  "id": "R14-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what is true of a bead in the upper section of a suanpan?",
+  "options": [
+   "It usually counts as five.",
+   "It usually counts as one.",
+   "It stands for the number zero.",
+   "It shows which rod is empty."
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that an upper bead usually counts as five.",
+  "ex": {
+   "hint": "\"A bead in the upper section usually counts as five\" → five",
+   "evidence": "A bead in the upper section usually counts as five, while each bead below the bar counts as one.",
+   "keys": [
+    "upper section usually counts as five",
+    "below the bar counts as one"
+   ],
+   "check": "Scan paragraph 3 for the words \"upper section\" and read the value given.",
+   "why": "The passage states directly that an upper bead usually counts as five.",
+   "ws": [
+    [
+     "while",
+     "contrast between upper beads and lower beads"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: one is the value of each bead below the bar.",
+    "2": "Zero is shown by an empty rod, not by a bead.",
+    "3": "An empty rod has no beads in use; an upper bead does not mark it."
+   },
+   "rule": "For stated details, find the key words of the question in the passage and read the whole sentence, including any contrast.",
+   "trap": {
+    "bad": "It usually counts as one.",
+    "badNote": "\"one\" is in the same sentence, right after the contrast word \"while.\"",
+    "good": "It usually counts as five.",
+    "goodNote": "Match \"upper section\" to the value in the same clause."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the Latin word \"calculus\" in paragraph 2?",
+  "options": [
+   "To show that counting with stones left a mark on modern language",
+   "To explain that the Romans were the first to invent the abacus",
+   "To prove that counting boards were used only in Latin-speaking lands",
+   "To introduce a branch of advanced mathematics studied today"
+  ],
+  "answer": 0,
+  "explanation": "The author uses the word calculus, meaning small stone, as evidence that the old practice of counting with stones still shows in the English word \"calculate.\"",
+  "ex": {
+   "hint": "\"The importance of these stones survives in our language\" + calculus = small stone → calculate",
+   "evidence": "The importance of these stones survives in our language: the Latin word calculus meant \"small stone,\" and it is the source of the English word \"calculate.\"",
+   "keys": [
+    "survives in our language",
+    "meant \"small stone,\""
+   ],
+   "check": "Read the words just before the colon; they state the point the Latin word illustrates.",
+   "why": "The author uses the word calculus, meaning small stone, as evidence that the old practice of counting with stones still shows in the English word \"calculate.\"",
+   "ws": [
+    [
+     "survives in our language",
+     "states the point the example supports"
+    ],
+    [
+     "the source of",
+     "links the old word to a modern one"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not say who invented the abacus; the Latin word is about counting stones.",
+    "2": "Too strong: nothing says counting boards were limited to any region.",
+    "3": "The passage uses calculus only in its old meaning, \"small stone,\" not as a modern subject."
+   },
+   "rule": "For author's purpose, ask what point the detail supports; the point is usually stated just before or after it.",
+   "trap": {
+    "bad": "A branch of advanced mathematics",
+    "badNote": "Readers know calculus as a modern math subject.",
+    "good": "Stones left a mark on language",
+    "goodNote": "The passage defines calculus as \"small stone\" and links it to \"calculate.\""
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": "calculus"
+ },
+ {
+  "id": "R14-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the author believes the abacus",
+  "options": [
+   "has been completely replaced by electronic calculators",
+   "still has real value as a tool for learning",
+   "is too difficult for young children to use",
+   "gives more accurate answers than a calculator"
+  ],
+  "answer": 1,
+  "explanation": "The author says the abacus is still taught because it helps children see how numbers are built and calls it a powerful aid to thinking, so the author sees it as valuable for learning.",
+  "ex": {
+   "hint": "\"has not disappeared\" + \"still taught to children\" + \"a powerful aid to thinking\" → still useful for learning",
+   "evidence": "For these learners, the old frame of wood and beads remains a powerful aid to thinking.",
+   "keys": [
+    "remains a powerful aid to thinking"
+   ],
+   "check": "Look at the author's final sentence and the reason the abacus is still taught.",
+   "why": "The author says the abacus is still taught because it helps children see how numbers are built and calls it a powerful aid to thinking, so the author sees it as valuable for learning.",
+   "ws": [
+    [
+     "Although",
+     "concession: calculators are common, yet the abacus remains"
+    ],
+    [
+     "remains",
+     "the abacus still has a role today"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: \"the abacus has not disappeared.\"",
+    "2": "The opposite: it is taught to children because it helps them.",
+    "3": "The author never compares the accuracy of the abacus and a calculator."
+   },
+   "rule": "An inference about the author's view must rest on the author's own words; reject options that go beyond them or contradict them.",
+   "trap": {
+    "bad": "gives more accurate answers than a calculator",
+    "badNote": "Praise for the abacus seems to imply it beats calculators.",
+    "good": "valuable as a learning tool",
+    "goodNote": "The praise is about learning and thinking, not accuracy."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how an abacus can show zero?",
+  "options": [
+   "Paragraph 3",
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "The last sentence of paragraph 3 explains that an empty rod stands for zero without any special symbol.",
+  "ex": {
+   "hint": "\"an empty rod can stand for zero\" is in the paragraph about the suanpan and soroban → paragraph 3",
+   "evidence": "Since every rod represents one place value, the position of the beads shows a number clearly, and an empty rod can stand for zero without any special symbol.",
+   "keys": [
+    "an empty rod can stand for zero"
+   ],
+   "check": "Recall which paragraph describes the parts of the abacus, then scan it for \"zero.\"",
+   "why": "The last sentence of paragraph 3 explains that an empty rod stands for zero without any special symbol.",
+   "ws": [
+    [
+     "place value",
+     "signals the explanation of how numbers are shown"
+    ],
+    [
+     "an empty rod",
+     "the way zero is shown"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 is about tallies and never mentions zero.",
+    "2": "Paragraph 2 mentions ones, tens and hundreds on a counting board but says nothing about zero.",
+    "3": "Paragraph 4 is about how the abacus is used and taught today."
+   },
+   "rule": "For location questions, remember the main job of each paragraph, then scan the likely one for the key word.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "Its lines for ones, tens and hundreds sound like place value.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 mentions an empty rod standing for zero."
+   }
+  },
+  "passage": "R14-P1",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons the Romans did not use a sign for zero",
+   "The life and work of the astronomer Brahmagupta",
+   "How the idea of zero developed in several cultures over time",
+   "Why European merchants preferred the Roman numerals"
+  ],
+  "answer": 2,
+  "explanation": "The passage follows zero from a simple placeholder in Mesopotamia and Central America to a true number in India and then to its spread through Baghdad into Europe.",
+  "ex": {
+   "hint": "P1 no zero at first → P2 Babylonian and Maya placeholders → P3 zero as a number in India → P4 spread to Europe → development of zero",
+   "evidence": "The idea of zero emerged only slowly, and it developed in more than one part of the world.",
+   "keys": [
+    "emerged only slowly",
+    "developed in more than one part of the world"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that connects all four.",
+   "why": "The passage follows zero from a simple placeholder in Mesopotamia and Central America to a true number in India and then to its spread through Baghdad into Europe.",
+   "ws": [
+    [
+     "emerged only slowly",
+     "the passage will trace a long development"
+    ],
+    [
+     "more than one part of the world",
+     "several cultures will be covered"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the Romans appear in only one sentence of paragraph 1.",
+    "1": "Too narrow: Brahmagupta is one detail in paragraph 3.",
+    "3": "Not stated: the passage says Fibonacci praised the new system for merchants; it never says they preferred Roman numerals."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one detail.",
+   "trap": {
+    "bad": "The life and work of Brahmagupta",
+    "badNote": "His rules are the most striking detail, so the option looks important.",
+    "good": "How zero developed in several cultures",
+    "goodNote": "Every paragraph adds one more step or one more culture."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"ordinary\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "strange",
+   "important",
+   "modern",
+   "common"
+  ],
+  "answer": 3,
+  "explanation": "Something we see every day is easy to take for granted, so \"ordinary\" here means common or usual.",
+  "ex": {
+   "hint": "\"seems so ordinary that it is easy to forget\" someone invented it → everyday, common",
+   "evidence": "Today the symbol 0 seems so ordinary that it is easy to forget that someone had to invent it.",
+   "keys": [
+    "seems so ordinary",
+    "easy to forget"
+   ],
+   "check": "Read the rest of the sentence: what kind of thing is easy to forget?",
+   "why": "Something we see every day is easy to take for granted, so \"ordinary\" here means common or usual.",
+   "ws": [
+    [
+     "so ordinary that it is easy to forget",
+     "the word describes something familiar and everyday"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: something strange would be noticed, not forgotten.",
+    "1": "Zero is important, but the sentence is about how familiar it seems, not how important it is.",
+    "2": "\"Today\" refers to time, but \"ordinary\" describes how usual the symbol seems, not how new it is."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "important",
+    "badNote": "Zero really is important, so the option feels true.",
+    "good": "common",
+    "goodNote": "Only a common thing is \"easy to forget\" as an invention."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": "ordinary"
+ },
+ {
+  "id": "R14-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why did the Roman number system not need a sign for zero?",
+  "options": [
+   "Each numeral had the same value in every position.",
+   "The Romans rarely traded or measured goods.",
+   "Roman scribes left an empty space instead.",
+   "The Romans borrowed the Babylonian placeholder."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the Romans needed no zero because a numeral kept its value wherever it was written, so no empty place had to be marked.",
+  "ex": {
+   "hint": "\"because each numeral stood for the same value wherever it appeared\" → position did not matter",
+   "evidence": "had no need for such a sign, because each numeral stood for the same value wherever it appeared",
+   "keys": [
+    "because",
+    "the same value wherever it appeared"
+   ],
+   "check": "Find the word \"Romans\" in paragraph 1 and read the reason after \"because.\"",
+   "why": "The passage says the Romans needed no zero because a numeral kept its value wherever it was written, so no empty place had to be marked.",
+   "ws": [
+    [
+     "because",
+     "the reason follows"
+    ],
+    [
+     "wherever it appeared",
+     "position did not change the value"
+    ]
+   ],
+   "others": {
+    "1": "Opposite: paragraph 1 says people counted, traded, and measured for thousands of years.",
+    "2": "Not stated: empty positions are a problem of the Babylonian place-value system in paragraph 2.",
+    "3": "Not stated: the Babylonian mark is described only in paragraph 2, with no link to the Romans."
+   },
+   "rule": "For stated detail questions, find the key word in the passage and choose the option that restates the words around it.",
+   "trap": {
+    "bad": "Roman scribes left an empty space instead",
+    "badNote": "Empty spaces are discussed in the passage, so the option sounds familiar.",
+    "good": "Each numeral had the same value in every position",
+    "goodNote": "It restates \"the same value wherever it appeared.\""
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"determined\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "reduced",
+   "decided",
+   "doubled",
+   "recorded"
+  ],
+  "answer": 1,
+  "explanation": "In a place-value system, the place where a symbol stands fixes its value, so \"determined\" means decided.",
+  "ex": {
+   "hint": "\"the position of a symbol determined its value\" → the place decides what the symbol is worth",
+   "evidence": "in which the position of a symbol determined its value",
+   "keys": [
+    "position of a symbol determined its value"
+   ],
+   "check": "Ask what the position of a symbol does to its value in a place-value system.",
+   "why": "In a place-value system, the place where a symbol stands fixes its value, so \"determined\" means decided.",
+   "ws": [
+    [
+     "place-value system",
+     "value depends on place"
+    ]
+   ],
+   "others": {
+    "0": "Position does not make the value smaller; it sets the value, which may be larger or smaller.",
+    "2": "Too specific and wrong: nothing in the passage says position doubles a value.",
+    "3": "Scribes recorded numbers, but the sentence says the position sets the value, not that it writes it down."
+   },
+   "rule": "Test each option in the sentence; the right one keeps the cause-and-effect logic of the original.",
+   "trap": {
+    "bad": "recorded",
+    "badNote": "Scribes and writing are all over paragraph 2, so \"recorded\" feels related.",
+    "good": "decided",
+    "goodNote": "The position is what decides the symbol's value."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": "determined"
+ },
+ {
+  "id": "R14-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in the phrase \"It was never\" in paragraph 2 refers to",
+  "options": [
+   "an empty position",
+   "the special mark",
+   "a number",
+   "the place-value system"
+  ],
+  "answer": 1,
+  "explanation": "The sentence before \"It\" is about the special mark, and the next sentence explains that this mark was never used as a real number.",
+  "ex": {
+   "hint": "\"This mark ... served only as a placeholder. It was never treated as a number\" → It = the mark",
+   "evidence": "This mark, however, served only as a placeholder. It was never treated as a number that could be added, subtracted, or multiplied.",
+   "keys": [
+    "This mark",
+    "It was never treated"
+   ],
+   "check": "Look at the sentence just before \"It\" and find the singular noun it continues to talk about.",
+   "why": "The sentence before \"It\" is about the special mark, and the next sentence explains that this mark was never used as a real number.",
+   "ws": [
+    [
+     "This mark",
+     "the subject that \"It\" continues"
+    ],
+    [
+     "only as a placeholder",
+     "the mark is still being described"
+    ]
+   ],
+   "others": {
+    "0": "The mark was put in an empty position, but the empty position itself is not what could be \"added\" or \"multiplied.\"",
+    "2": "\"A number\" comes after \"It\" in the same sentence; something cannot be \"treated as\" itself.",
+    "3": "The system is mentioned earlier, but the sentences just before \"It\" are about the mark."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that fits its number and makes sense when you substitute it.",
+   "trap": {
+    "bad": "an empty position",
+    "badNote": "The mark and the empty place appear together, so they are easy to confuse.",
+    "good": "the special mark",
+    "goodNote": "Substitute: \"The mark was never treated as a number.\""
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": "It was never"
+ },
+ {
+  "id": "R14-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the Maya",
+  "options": [
+   "learned the idea of a placeholder from Babylonian traders",
+   "used their sign for zero mainly for multiplying large numbers",
+   "arrived at a sign for an empty place without help from the Babylonians",
+   "kept no written records of their calendar"
+  ],
+  "answer": 2,
+  "explanation": "\"Independently\" and \"their own\" mean the Maya created the sign on their own, so they did not get it from the Babylonians.",
+  "ex": {
+   "hint": "\"Far away\" + \"independently created their own sign\" → no borrowing from Mesopotamia",
+   "evidence": "Far away in Central America, the Maya independently created their own sign for an empty place, which appeared in their calendar records.",
+   "keys": [
+    "Far away",
+    "independently created their own sign"
+   ],
+   "check": "Find the Maya sentence and notice the words that describe how they got their sign.",
+   "why": "\"Independently\" and \"their own\" mean the Maya created the sign on their own, so they did not get it from the Babylonians.",
+   "ws": [
+    [
+     "independently",
+     "without outside help"
+    ],
+    [
+     "Far away",
+     "the two cultures were separated"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: \"independently\" means they did not learn it from others.",
+    "1": "Not supported: the passage says the Maya sign appeared in calendar records, not in multiplication.",
+    "3": "Contradicted: the sign \"appeared in their calendar records,\" so such records existed."
+   },
+   "rule": "An inference must follow from the passage's exact words; reject options that go against them or add facts the passage never gives.",
+   "trap": {
+    "bad": "learned the idea from Babylonian traders",
+    "badNote": "Both cultures used a placeholder, so borrowing seems logical.",
+    "good": "made the sign without Babylonian help",
+    "goodNote": "\"Independently\" rules out borrowing."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"decisive\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "crucial",
+   "sudden",
+   "final",
+   "disputed"
+  ],
+  "answer": 0,
+  "explanation": "Treating zero as a real number was the step that made the biggest difference, so \"decisive\" means crucial.",
+  "ex": {
+   "hint": "\"The decisive change\" = zero becomes a real number → the most important turning point",
+   "evidence": "The decisive change came in India. There, mathematicians began to regard zero not merely as an empty space but as a number in its own right.",
+   "keys": [
+    "decisive change",
+    "a number in its own right"
+   ],
+   "check": "Read the next sentence to see why this change in India mattered so much.",
+   "why": "Treating zero as a real number was the step that made the biggest difference, so \"decisive\" means crucial.",
+   "ws": [
+    [
+     "not merely ... but",
+     "the Indian idea goes beyond the earlier placeholder"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not say the change was quick; it says the symbol took shape \"gradually.\"",
+    "2": "Not the last step: paragraph 4 goes on to describe later spread to Baghdad and Europe.",
+    "3": "Nothing in paragraph 3 says people argued about the change."
+   },
+   "rule": "Use the sentence after the word: it often explains why the word fits.",
+   "trap": {
+    "bad": "final",
+    "badNote": "A decisive moment can sound like the end of the story.",
+    "good": "crucial",
+    "goodNote": "The Indian idea is the key turning point, not the last event."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": "decisive"
+ },
+ {
+  "id": "R14-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 4, all of the following are true of the new numerals EXCEPT:",
+  "options": [
+   "They were adopted by scholars in Baghdad.",
+   "Fibonacci encouraged their use in Europe.",
+   "Some city authorities at first distrusted them.",
+   "European merchants found them less useful than older numerals."
+  ],
+  "answer": 3,
+  "explanation": "The paragraph says Fibonacci praised the system's usefulness for merchants; it never says merchants found the new numerals less useful.",
+  "ex": {
+   "hint": "Baghdad ✓, Fibonacci ✓, distrust ✓ → merchants found them LESS useful? ✗ (Fibonacci praised their usefulness)",
+   "evidence": "Scholars in Baghdad adopted them, and the Arabic word sifr, a translation of shunya, later gave English both \"cipher\" and \"zero.\" In the early thirteenth century, the Italian mathematician Fibonacci promoted the system in Europe, praising its usefulness for merchants and bookkeepers. Acceptance was far from immediate, however. Some city authorities distrusted the unfamiliar symbols",
+   "keys": [
+    "Scholars in Baghdad adopted them",
+    "Fibonacci promoted the system in Europe",
+    "Some city authorities distrusted"
+   ],
+   "check": "Check each option against paragraph 4 and cross off the three that the paragraph states.",
+   "why": "The paragraph says Fibonacci praised the system's usefulness for merchants; it never says merchants found the new numerals less useful.",
+   "ws": [
+    [
+     "praising its usefulness for merchants",
+     "the system was presented as helpful to merchants"
+    ],
+    [
+     "Some city authorities",
+     "the distrust came from officials"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Scholars in Baghdad adopted them.\"",
+    "1": "Stated: Fibonacci \"promoted the system in Europe.\"",
+    "2": "Stated: \"Some city authorities distrusted the unfamiliar symbols.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one left over, or the one the passage contradicts, is the answer.",
+   "trap": {
+    "bad": "Some city authorities at first distrusted them",
+    "badNote": "Distrust sounds negative, so it feels like the one to pick.",
+    "good": "merchants found them less useful",
+    "goodNote": "The passage says the opposite: they were praised as useful for merchants."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the number system that included zero can best be described as",
+  "options": [
+   "appreciative",
+   "distrustful",
+   "indifferent",
+   "mocking"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the system's advantages \"remarkable\" and \"impossible to ignore,\" which shows a positive, appreciative view.",
+  "ex": {
+   "hint": "\"remarkable advantages\" + \"impossible to ignore\" → positive, appreciative",
+   "evidence": "Nevertheless, the remarkable advantages of the system proved impossible to ignore",
+   "keys": [
+    "remarkable advantages",
+    "impossible to ignore"
+   ],
+   "check": "Look for the author's own judging words, not the opinions of people in the passage.",
+   "why": "The author calls the system's advantages \"remarkable\" and \"impossible to ignore,\" which shows a positive, appreciative view.",
+   "ws": [
+    [
+     "remarkable",
+     "a strong positive judgment"
+    ],
+    [
+     "Nevertheless",
+     "the author sides with the system despite the doubts"
+    ]
+   ],
+   "others": {
+    "1": "Wrong person: the city authorities distrusted the symbols, not the author.",
+    "2": "The author uses strong positive words such as \"remarkable,\" so the tone is not neutral or uninterested.",
+    "3": "Nothing in the passage makes fun of the system or of the people who used it."
+   },
+   "rule": "Tone comes from the author's own adjectives and contrasts; do not confuse the author's view with the views of people described in the passage.",
+   "trap": {
+    "bad": "distrustful",
+    "badNote": "The word \"distrusted\" appears in paragraph 4.",
+    "good": "appreciative",
+    "goodNote": "The author's own word is \"remarkable.\""
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the rules that Brahmagupta set out for calculating with zero",
+   "how the new numerals slowly replaced older number systems in Europe",
+   "the calendar records in which the Maya used their sign",
+   "the earliest history of the Roman numerals"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends just as the new numerals begin to replace older ones, so the next paragraph would most likely describe how that replacement continued in Europe.",
+  "ex": {
+   "hint": "Last sentence: new numerals \"gradually began to replace older methods\" → next: how that replacement happened",
+   "evidence": "the new numerals gradually began to replace older methods of writing numbers",
+   "keys": [
+    "gradually began to replace older methods"
+   ],
+   "check": "Read the last sentence of the passage and ask what the story would naturally tell next.",
+   "why": "The passage ends just as the new numerals begin to replace older ones, so the next paragraph would most likely describe how that replacement continued in Europe.",
+   "ws": [
+    [
+     "began to replace",
+     "a new process has just started"
+    ],
+    [
+     "Nevertheless",
+     "the story is moving past the early resistance"
+    ]
+   ],
+   "others": {
+    "0": "Brahmagupta's rules were already covered in paragraph 3; the passage has moved on.",
+    "2": "The Maya were discussed in paragraph 2; going back to them would break the time order.",
+    "3": "The Romans were mentioned in paragraph 1; their earliest history would move backward, not forward."
+   },
+   "rule": "The following paragraph usually continues the topic of the last sentence, moving forward, not back to earlier points.",
+   "trap": {
+    "bad": "the rules Brahmagupta set out",
+    "badNote": "His rules are a memorable detail from the passage.",
+    "good": "how the new numerals replaced older systems",
+    "goodNote": "The last sentence starts this story, so it continues next."
+   }
+  },
+  "passage": "R14-P2",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of printed mathematical tables in the nineteenth century",
+   "Babbage's calculating machines and Lovelace's contribution to them",
+   "The reasons the British government stopped funding scientific work",
+   "How a London museum rebuilt the Analytical Engine from old plans"
+  ],
+  "answer": 1,
+  "explanation": "This sentence links the two halves of the passage: the Analytical Engine is the second of Babbage's machines (paragraphs 1 and 2 describe his Difference Engine and Analytical Engine), and Lovelace is the person whose notes on it fill paragraphs 3 and 4. So this option covers the whole passage.",
+  "ex": {
+   "hint": "Tables (P1) → Babbage's engines (P1-P2) → Lovelace's notes and ideas (P3-P4) → later rebuilding (P4)",
+   "evidence": "Much of what is known about the Analytical Engine comes from Ada Lovelace, the daughter of the poet Lord Byron.",
+   "keys": [
+    "the Analytical Engine",
+    "Ada Lovelace"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties all four together.",
+   "why": "This sentence links the two halves of the passage: the Analytical Engine is the second of Babbage's machines (paragraphs 1 and 2 describe his Difference Engine and Analytical Engine), and Lovelace is the person whose notes on it fill paragraphs 3 and 4. So this option covers the whole passage.",
+   "ws": [
+    [
+     "Charles Babbage",
+     "the inventor at the center of the passage"
+    ],
+    [
+     "Ada Lovelace",
+     "the second person the passage focuses on"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the tables appear only in paragraph 1 as the problem that led Babbage to his machines.",
+    "2": "The passage says the government provided substantial funds; it never discusses why funding for science stopped.",
+    "3": "Wrong machine and too narrow: the museum built a version of the Difference Engine, and this is only one detail in paragraph 4."
+   },
+   "rule": "The main idea must cover all paragraphs, not just the opening background or one final detail.",
+   "trap": {
+    "bad": "The history of printed mathematical tables",
+    "badNote": "It comes first in the passage, so it looks like the topic.",
+    "good": "Babbage's machines and Lovelace's work on them",
+    "goodNote": "The tables are only background; every later paragraph is about the engines and Lovelace."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"riddled with\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "hidden by",
+   "corrected for",
+   "filled with",
+   "puzzled by"
+  ],
+  "answer": 2,
+  "explanation": "If tables are riddled with errors, they contain a great many mistakes, so \"filled with\" keeps the meaning of the sentence.",
+  "ex": {
+   "hint": "\"riddled with errors\" → full of errors",
+   "evidence": "they were often riddled with errors introduced during calculation, copying, or typesetting",
+   "keys": [
+    "riddled with errors"
+   ],
+   "check": "Look at the next sentence: one mistake could send a ship off course, so the tables had many errors.",
+   "why": "If tables are riddled with errors, they contain a great many mistakes, so \"filled with\" keeps the meaning of the sentence.",
+   "ws": [
+    [
+     "A single mistake",
+     "the passage is talking about errors in the tables"
+    ],
+    [
+     "far off course",
+     "the errors had serious results"
+    ]
+   ],
+   "others": {
+    "0": "The errors were in the tables, not hiding them; \"hidden by\" does not fit \"errors introduced during calculation\".",
+    "1": "The tables were not corrected; the errors remained, which is why Babbage wanted a machine to do the work.",
+    "3": "Sound-alike trap: a \"riddle\" is a puzzle, but \"riddled with\" means full of something, not confused by it."
+   },
+   "rule": "For a vocabulary question, put each option into the sentence and keep the one that fits the surrounding ideas, not the one that only looks related to the word.",
+   "trap": {
+    "bad": "puzzled by",
+    "badNote": "It connects \"riddled\" with \"riddle\" (a puzzle).",
+    "good": "filled with",
+    "goodNote": "Tables \"riddled with errors\" are tables full of errors."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": "riddled with"
+ },
+ {
+  "id": "R14-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was one reason the Difference Engine was never finished?",
+  "options": [
+   "Its thousands of precise metal parts were hard to manufacture.",
+   "The British government refused to provide any money for it.",
+   "Babbage discovered a serious flaw in its mathematical method.",
+   "Human computers were found to be cheaper and more accurate."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the difficulty of manufacturing thousands of precise metal parts slowed progress, which is what this option states.",
+  "ex": {
+   "hint": "\"never finished\" → look for the reasons in the next sentence",
+   "evidence": "Disputes with his chief engineer and the difficulty of manufacturing thousands of precise metal parts slowed progress",
+   "keys": [
+    "the difficulty of manufacturing thousands of precise metal parts"
+   ],
+   "check": "Find the sentence right after \"never finished\" and match it to an option.",
+   "why": "The passage says the difficulty of manufacturing thousands of precise metal parts slowed progress, which is what this option states.",
+   "ws": [
+    [
+     "slowed progress",
+     "introduces the causes of the delay"
+    ],
+    [
+     "Although",
+     "signals a contrast: money was given, but the machine was still not finished"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: the government provided substantial funds.",
+    "2": "The passage never mentions a mathematical flaw; paragraph 4 says his designs had been sound.",
+    "3": "The passage says human computers made many errors, so they were not more accurate."
+   },
+   "rule": "A stated detail answer repeats what the passage says in different words; reject options that reverse a fact or add an idea the passage never gives.",
+   "trap": {
+    "bad": "The government refused to provide any money",
+    "badNote": "Money is mentioned in the same paragraph, so it feels connected.",
+    "good": "The parts were hard to manufacture",
+    "goodNote": "The passage says the government did give substantial funds."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"substantial\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "considerable",
+   "temporary",
+   "official",
+   "secret"
+  ],
+  "answer": 0,
+  "explanation": "\"Substantial\" means large in amount; the contrast with \"never finished\" only makes sense if the funds were considerable.",
+  "ex": {
+   "hint": "\"substantial funds\" → a large amount of money",
+   "evidence": "Although the British government provided substantial funds, the Difference Engine was never finished.",
+   "keys": [
+    "Although",
+    "substantial funds"
+   ],
+   "check": "Notice \"Although\": a lot of money was given, yet the machine was still not finished.",
+   "why": "\"Substantial\" means large in amount; the contrast with \"never finished\" only makes sense if the funds were considerable.",
+   "ws": [
+    [
+     "Although",
+     "contrast: large support but no finished machine"
+    ]
+   ],
+   "others": {
+    "1": "Nothing in the sentence says the money was given only for a short time.",
+    "2": "Government money may be official, but the contrast with \"never finished\" depends on the size of the funds, not their status.",
+    "3": "The passage gives no sign that the funding was hidden."
+   },
+   "rule": "Use signal words like \"although\" to see what kind of meaning the tested word must have.",
+   "trap": {
+    "bad": "official",
+    "badNote": "It fits the idea of a government, so it sounds right.",
+    "good": "considerable",
+    "goodNote": "\"Although\" shows the point is how much money there was."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": "substantial"
+ },
+ {
+  "id": "R14-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in paragraph 2 refers to",
+  "options": [
+   "the Difference Engine",
+   "the British government",
+   "a single type of calculation",
+   "the Analytical Engine"
+  ],
+  "answer": 3,
+  "explanation": "The sentence before has \"The Analytical Engine\" as its subject, and \"The Analytical Engine was to have a store and a mill\" makes sense.",
+  "ex": {
+   "hint": "\"It was to have a store and a mill\" → the machine named in the sentence before",
+   "evidence": "The Analytical Engine, planned in the 1830s, was not limited to a single type of calculation. It was to have a \"store,\"",
+   "keys": [
+    "The Analytical Engine",
+    "It was to have"
+   ],
+   "check": "Look at the subject of the sentence just before \"It\" and test it in place of the pronoun.",
+   "why": "The sentence before has \"The Analytical Engine\" as its subject, and \"The Analytical Engine was to have a store and a mill\" makes sense.",
+   "ws": [
+    [
+     "was to have",
+     "describes a planned machine, not yet built"
+    ],
+    [
+     "a modern computer",
+     "the store and mill are parts of a machine"
+    ]
+   ],
+   "others": {
+    "0": "The Difference Engine is described earlier; the new design with a store and mill is the Analytical Engine.",
+    "1": "A government cannot have a store where numbers are held and a mill for arithmetic.",
+    "2": "A type of calculation cannot contain a store and a mill; it is the nearest noun, but not the subject."
+   },
+   "rule": "A pronoun usually refers to the subject of the previous sentence; put each option in its place and check that the sentence makes sense.",
+   "trap": {
+    "bad": "a single type of calculation",
+    "badNote": "It is the nearest noun before \"It\".",
+    "good": "the Analytical Engine",
+    "goodNote": "It is the subject of the previous sentence and the only thing that could have a store and a mill."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": "It was to have"
+ },
+ {
+  "id": "R14-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the Difference Engine",
+  "options": [
+   "was designed mainly to store cards from the Jacquard loom",
+   "was restricted to one kind of calculation",
+   "was more expensive to build than the Analytical Engine",
+   "could change its actions based on earlier results"
+  ],
+  "answer": 1,
+  "explanation": "By describing the Analytical Engine as \"far more ambitious\" and not limited to one type of calculation, the author implies that the Difference Engine was limited in this way; it was designed only to compute tables.",
+  "ex": {
+   "hint": "The Analytical Engine \"was not limited to a single type\" → the older machine was",
+   "evidence": "The Analytical Engine, planned in the 1830s, was not limited to a single type of calculation.",
+   "keys": [
+    "not limited to a single type of calculation"
+   ],
+   "check": "Ask why the author stresses that the new engine was \"not limited\": it is a contrast with the earlier machine.",
+   "why": "By describing the Analytical Engine as \"far more ambitious\" and not limited to one type of calculation, the author implies that the Difference Engine was limited in this way; it was designed only to compute tables.",
+   "ws": [
+    [
+     "far more ambitious",
+     "the new design goes beyond the old one"
+    ],
+    [
+     "not limited",
+     "implies the earlier machine was limited"
+    ]
+   ],
+   "others": {
+    "0": "The punched cards are linked to the Analytical Engine, and the passage never says any machine stored cards from a loom.",
+    "2": "The passage compares no costs; it only says the Difference Engine received substantial funds.",
+    "3": "This ability is stated for the Analytical Engine (\"the machine could change its course of action\"), not the Difference Engine."
+   },
+   "rule": "An inference is not written directly but must follow from the text; a contrast such as \"not limited\" often tells you something about the thing being contrasted.",
+   "trap": {
+    "bad": "could change its actions based on earlier results",
+    "badNote": "These words are in paragraph 2, so the option looks supported.",
+    "good": "was restricted to one kind of calculation",
+    "goodNote": "That ability belongs to the Analytical Engine, the machine that was not limited."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature of the Analytical Engine?",
+  "options": [
+   "A unit in which numbers were held",
+   "Punched cards that supplied instructions",
+   "A keyboard for typing in numbers",
+   "The ability to act on earlier results"
+  ],
+  "answer": 2,
+  "explanation": "The passage says instructions and data came on punched cards; a keyboard is never mentioned, so this is the feature that is not stated.",
+  "ex": {
+   "hint": "Tick off store, cards, change of course → the keyboard is left",
+   "evidence": "It was to have a \"store,\" where numbers were held, and a \"mill,\" where arithmetic was carried out, much like the memory and processor of a modern computer. Instructions and data would be supplied on punched cards, an idea borrowed from the Jacquard loom used in weaving. Crucially, the machine could change its course of action depending on the results of earlier calculations.",
+   "keys": [
+    "where numbers were held",
+    "supplied on punched cards",
+    "depending on the results of earlier calculations"
+   ],
+   "check": "Find each option in paragraph 2 and cross it out when you see it.",
+   "why": "The passage says instructions and data came on punched cards; a keyboard is never mentioned, so this is the feature that is not stated.",
+   "ws": [
+    [
+     "store",
+     "a unit where numbers were held"
+    ],
+    [
+     "punched cards",
+     "how instructions and data were supplied"
+    ],
+    [
+     "Crucially",
+     "introduces the ability to change course"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the \"store\" was where numbers were held.",
+    "1": "Stated: instructions and data would be supplied on punched cards.",
+    "3": "Stated: the machine could change its course of action depending on earlier results."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options the passage does mention; the one left over is the answer.",
+   "trap": {
+    "bad": "The ability to act on earlier results",
+    "badNote": "It sounds too modern for a nineteenth-century machine.",
+    "good": "A keyboard for typing in numbers",
+    "goodNote": "Cards, not a keyboard, supplied the input; the other three are all in paragraph 2."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, Lovelace's notes included",
+  "options": [
+   "a new design for the mill of the engine",
+   "an Italian translation of Babbage's own article",
+   "a step-by-step method for calculating a series of numbers",
+   "a report on the engine's first successful test"
+  ],
+  "answer": 2,
+  "explanation": "The notes explained how the machine could be instructed, step by step, to calculate the Bernoulli numbers, which is a method for calculating a series of numbers.",
+  "ex": {
+   "hint": "\"In them she explained ... step by step\" → a procedure for the Bernoulli numbers",
+   "evidence": "In them she explained how the machine could be instructed, step by step, to calculate a sequence known as the Bernoulli numbers.",
+   "keys": [
+    "step by step",
+    "a sequence known as the Bernoulli numbers"
+   ],
+   "check": "Find what \"them\" (the notes) contained and match \"sequence\" to \"series\".",
+   "why": "The notes explained how the machine could be instructed, step by step, to calculate the Bernoulli numbers, which is a method for calculating a series of numbers.",
+   "ws": [
+    [
+     "In them",
+     "points back to the notes"
+    ],
+    [
+     "step by step",
+     "a detailed procedure"
+    ]
+   ],
+   "others": {
+    "0": "Lovelace explained how to instruct the machine; the passage never says she redesigned the mill.",
+    "1": "Two details are wrong: she translated an Italian engineer's article into English; it was not Babbage's article, and the translation was not into Italian.",
+    "3": "The Analytical Engine was never built, so there was no test to report."
+   },
+   "rule": "Match the key words of the passage to synonyms in the options (\"sequence\" = \"series\") and check every detail of the option.",
+   "trap": {
+    "bad": "an Italian translation of Babbage's own article",
+    "badNote": "\"Italian\", \"translation\" and \"article\" all appear in paragraph 3.",
+    "good": "a step-by-step method for calculating numbers",
+    "goodNote": "The translation was into English, of Menabrea's article; the notes held the procedure."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that before 1991",
+  "options": [
+   "some people doubted that Babbage's designs could actually work",
+   "the Analytical Engine had already been built in another country",
+   "Lovelace had helped engineers finish an early Difference Engine",
+   "Babbage's plans for the Difference Engine had been lost"
+  ],
+  "answer": 0,
+  "explanation": "If the 1991 machine demonstrated that the designs were sound, it is reasonable to conclude that this was uncertain before, so some people may have doubted the designs.",
+  "ex": {
+   "hint": "\"demonstrated that his designs had been sound\" → this had not been proved before",
+   "evidence": "The achievement demonstrated that his designs had been sound; his obstacles were practical and financial rather than intellectual.",
+   "keys": [
+    "demonstrated that his designs had been sound"
+   ],
+   "check": "Ask why the 1991 machine was important: what did it prove that was not known for sure before?",
+   "why": "If the 1991 machine demonstrated that the designs were sound, it is reasonable to conclude that this was uncertain before, so some people may have doubted the designs.",
+   "ws": [
+    [
+     "demonstrated",
+     "the machine proved something"
+    ],
+    [
+     "rather than intellectual",
+     "the problem was not the ideas themselves"
+    ]
+   ],
+   "others": {
+    "1": "The passage says neither engine was completed in Babbage's lifetime and never says the Analytical Engine was built anywhere.",
+    "2": "Lovelace wrote about the Analytical Engine; the passage never links her to building any machine.",
+    "3": "Contradicted: the 1991 machine closely followed Babbage's plans, so the plans survived."
+   },
+   "rule": "A correct inference is a small, safe step from the text; reject options that add events the passage never mentions or that contradict it.",
+   "trap": {
+    "bad": "Babbage's plans had been lost",
+    "badNote": "The machine was built long after Babbage died, which can suggest his plans had gone missing.",
+    "good": "some people doubted the designs could work",
+    "goodNote": "The engineers followed Babbage's plans, so the plans existed; what was proved was that they worked."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Lovelace's suggestion about music in paragraph 4?",
+  "options": [
+   "To show that the Analytical Engine was mainly built for artists",
+   "To explain why Lovelace preferred music to mathematics",
+   "To prove that the engine composed music in Babbage's lifetime",
+   "To illustrate her view that the engine could handle more than numbers"
+  ],
+  "answer": 3,
+  "explanation": "The music example is followed by \"In other words\", which states its point: Lovelace saw that the engine could work with any information expressed in symbols, not just numbers.",
+  "ex": {
+   "hint": "Music example → \"In other words\" → any information represented symbolically",
+   "evidence": "She suggested that if the relationships between musical sounds could be expressed in symbols, the engine might compose elaborate pieces of music. In other words, she recognized that a machine able to manipulate numbers could, in principle, manipulate any information that could be represented symbolically.",
+   "keys": [
+    "In other words",
+    "any information that could be represented symbolically"
+   ],
+   "check": "Read the sentence after the music example; \"In other words\" tells you what the example is meant to show.",
+   "why": "The music example is followed by \"In other words\", which states its point: Lovelace saw that the engine could work with any information expressed in symbols, not just numbers.",
+   "ws": [
+    [
+     "looked beyond arithmetic",
+     "topic sentence: ideas beyond numbers"
+    ],
+    [
+     "In other words",
+     "restates the point of the example"
+    ],
+    [
+     "might compose",
+     "a possibility, not a real event"
+    ]
+   ],
+   "others": {
+    "0": "The engine was never built, and the passage presents music only as a possible use, not its main purpose.",
+    "1": "The passage says nothing about Lovelace preferring music; her interest shown here is in what the engine could do.",
+    "2": "\"Might compose\" shows a possibility, and neither engine was completed in Babbage's lifetime."
+   },
+   "rule": "For author's purpose, ask what point an example supports; signal phrases like \"in other words\" or \"for example\" usually connect the example to that point.",
+   "trap": {
+    "bad": "To prove that the engine composed music",
+    "badNote": "The music sentence is vivid and seems like a real achievement.",
+    "good": "To show the engine could handle more than numbers",
+    "goodNote": "\"Might\" marks a possibility; \"In other words\" gives the real point."
+   }
+  },
+  "passage": "R14-P3",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How numbers and text are represented as patterns of bits",
+   "Why the byte came to consist of exactly eight bits",
+   "How the ASCII standard was replaced by Unicode",
+   "Why computer arithmetic sometimes produces rounding errors"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces bits, paragraph 2 explains how numbers are stored, paragraph 3 explains how text is stored, and paragraph 4 explains how bits are interpreted, so the whole passage is about representing information in binary.",
+  "ex": {
+   "hint": "P1 bits → P2 numbers → P3 text → P4 bits have no meaning of their own → one topic: storing information in binary",
+   "evidence": "any quantity that can be described at all can be encoded as a sufficiently long string of bits",
+   "keys": [
+    "encoded as a sufficiently long string of bits"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Paragraph 1 introduces bits, paragraph 2 explains how numbers are stored, paragraph 3 explains how text is stored, and paragraph 4 explains how bits are interpreted, so the whole passage is about representing information in binary.",
+   "ws": [
+    [
+     "Whole numbers",
+     "paragraph 2 topic: numbers"
+    ],
+    [
+     "Text, by contrast",
+     "paragraph 3 topic: text"
+    ]
+   ],
+   "others": {
+    "1": "The byte is mentioned only once in paragraph 1, and the passage never explains why it has eight bits.",
+    "2": "ASCII and Unicode are discussed only in paragraph 3; this is too narrow.",
+    "3": "Rounding errors are one detail at the end of paragraph 2; this is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option that matches only one paragraph or one detail is too narrow.",
+   "trap": {
+    "bad": "How the ASCII standard was replaced by Unicode",
+    "badNote": "Paragraph 3 has many specific names, so it feels important.",
+    "good": "How numbers and text are represented as patterns of bits",
+    "goodNote": "Numbers (P2) and text (P3) are both covered, framed by bits (P1, P4)."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"deceptive\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "misleading",
+   "temporary",
+   "obvious",
+   "intentional"
+  ],
+  "answer": 0,
+  "explanation": "The two-symbol alphabet only seems poor; in fact it can encode any quantity, so the first impression is misleading.",
+  "ex": {
+   "hint": "\"apparent poverty ... is deceptive, for any quantity ... can be encoded\" → it only looks weak → misleading",
+   "evidence": "The apparent poverty of a two-symbol alphabet is deceptive, for any quantity that can be described at all can be encoded as a sufficiently long string of bits.",
+   "keys": [
+    "apparent poverty",
+    "is deceptive",
+    "any quantity"
+   ],
+   "check": "Look at the word \"apparent\" before it and the reason given after \"for\".",
+   "why": "The two-symbol alphabet only seems poor; in fact it can encode any quantity, so the first impression is misleading.",
+   "ws": [
+    [
+     "apparent",
+     "something only seems true"
+    ],
+    [
+     "for",
+     "introduces the reason"
+    ]
+   ],
+   "others": {
+    "1": "Nothing suggests that the poverty is short-lived; the point is that it is not real.",
+    "2": "The word says the opposite: the poverty is not what it seems, so it is not obvious.",
+    "3": "No one is said to plan or intend anything; the alphabet simply looks weaker than it is."
+   },
+   "rule": "For vocabulary in context, use the clues around the word and test each option in the sentence; the right option keeps the sentence's logic.",
+   "trap": {
+    "bad": "obvious",
+    "badNote": "\"Apparent\" can mean \"obvious\", so test-takers carry that meaning to the wrong word.",
+    "good": "misleading",
+    "goodNote": "The reason after \"for\" shows the first impression is false."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": "deceptive"
+ },
+ {
+  "id": "R14-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"innocuous\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "complicated",
+   "harmless",
+   "exact",
+   "unusual"
+  ],
+  "answer": 1,
+  "explanation": "The decimal 0.1 looks harmless, but it leads to rounding errors that surprise programmers, so \"innocuous\" means harmless.",
+  "ex": {
+   "hint": "\"seemingly innocuous\" 0.1 → yet it causes errors → it seems harmless",
+   "evidence": "a seemingly innocuous decimal such as 0.1 has no finite binary equivalent, and the minute rounding errors that result occasionally surprise programmers",
+   "keys": [
+    "seemingly innocuous",
+    "rounding errors",
+    "surprise programmers"
+   ],
+   "check": "Notice \"seemingly\": the decimal looks one way but causes a problem.",
+   "why": "The decimal 0.1 looks harmless, but it leads to rounding errors that surprise programmers, so \"innocuous\" means harmless.",
+   "ws": [
+    [
+     "seemingly",
+     "contrast between appearance and reality"
+    ],
+    [
+     "surprise",
+     "the result is unexpected"
+    ]
+   ],
+   "others": {
+    "0": "The contrast only works if 0.1 seems simple and safe, not complicated.",
+    "2": "The sentence says 0.1 cannot be stored exactly, so \"exact\" is the reverse of the point.",
+    "3": "0.1 is presented as an ordinary number, not a strange one."
+   },
+   "rule": "Words such as seemingly, apparently and at first signal that the word describes how something looks, and the rest of the sentence shows the opposite reality.",
+   "trap": {
+    "bad": "exact",
+    "badNote": "The sentence is about exactness, so \"exact\" seems related.",
+    "good": "harmless",
+    "goodNote": "0.1 only seems harmless; in fact it causes rounding errors."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": "innocuous"
+ },
+ {
+  "id": "R14-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in paragraph 3 refers to",
+  "options": [
+   "ASCII",
+   "the Latin alphabet",
+   "Unicode",
+   "this limitation"
+  ],
+  "answer": 2,
+  "explanation": "The sentence begins with Unicode and then names UTF-8 as the most widespread encoding of Unicode, so \"its\" refers to Unicode.",
+  "ex": {
+   "hint": "\"Unicode was devised ... and its most widespread encoding, UTF-8\" → Unicode's encoding",
+   "evidence": "Unicode was devised to overcome this limitation by assigning a unique code point to characters from virtually every script, and its most widespread encoding, UTF-8, was ingeniously designed",
+   "keys": [
+    "Unicode was devised",
+    "its most widespread encoding"
+   ],
+   "check": "Find the subject of the clause just before \"and its\".",
+   "why": "The sentence begins with Unicode and then names UTF-8 as the most widespread encoding of Unicode, so \"its\" refers to Unicode.",
+   "ws": [
+    [
+     "and its",
+     "links back to the subject of the same sentence"
+    ]
+   ],
+   "others": {
+    "0": "ASCII is described in the previous sentence and used seven bits per character; UTF-8 is not an encoding of ASCII.",
+    "1": "The Latin alphabet is a set of letters, not a standard that has encodings.",
+    "3": "The limitation is the problem Unicode solved; a limitation does not have an encoding."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that fits in number and meaning, often the subject of the same sentence; replace the pronoun with each option to test it.",
+   "trap": {
+    "bad": "ASCII",
+    "badNote": "The sentence ends by mentioning ASCII, so it seems connected to UTF-8.",
+    "good": "Unicode",
+    "goodNote": "\"Unicode's most widespread encoding, UTF-8\" makes sense."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": "its most widespread encoding"
+ },
+ {
+  "id": "R14-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, ASCII could represent all of the following EXCEPT",
+  "options": [
+   "the numerals",
+   "Chinese characters",
+   "unaccented Latin letters",
+   "a modest set of symbols"
+  ],
+  "answer": 1,
+  "explanation": "The sentence lists the Latin alphabet, the numerals and some symbols as covered, but says seven bits were far too few for Chinese characters.",
+  "ex": {
+   "hint": "ASCII: enough for Latin letters, numerals, symbols ... \"but far too few for\" Chinese",
+   "evidence": "An early standard, ASCII, used seven bits per character, enough for the unaccented Latin alphabet, the numerals, and a modest set of symbols, but far too few for the thousands of Chinese characters.",
+   "keys": [
+    "enough for the unaccented Latin alphabet, the numerals, and a modest set of symbols",
+    "far too few for the thousands of Chinese characters"
+   ],
+   "check": "Find the sentence about ASCII and tick off each option that it says ASCII covered.",
+   "why": "The sentence lists the Latin alphabet, the numerals and some symbols as covered, but says seven bits were far too few for Chinese characters.",
+   "ws": [
+    [
+     "enough for",
+     "what ASCII could represent"
+    ],
+    [
+     "but far too few",
+     "what ASCII could not represent"
+    ]
+   ],
+   "others": {
+    "0": "The numerals are named in the list of what ASCII covered.",
+    "2": "The unaccented Latin alphabet is named in the list of what ASCII covered.",
+    "3": "A modest set of symbols is named in the list of what ASCII covered."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and cross out the three that it states; the remaining option is the answer.",
+   "trap": {
+    "bad": "a modest set of symbols",
+    "badNote": "\"Modest\" sounds limited, so it seems like something ASCII lacked.",
+    "good": "Chinese characters",
+    "goodNote": "\"but far too few for\" separates Chinese from the list of what ASCII covered."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that",
+  "options": [
+   "UTF-8 needs fewer bits than ASCII to store English text",
+   "Unicode discarded the characters originally defined in ASCII",
+   "ASCII was designed mainly for writing systems other than English",
+   "older ASCII-based programs can generally read English text stored in UTF-8"
+  ],
+  "answer": 3,
+  "explanation": "If English text in UTF-8 is identical to its ASCII version, a program built for ASCII sees the same data it always saw, so it can read that text.",
+  "ex": {
+   "hint": "English text in UTF-8 \"remains identical to the ASCII version\" → old ASCII software can still read it",
+   "evidence": "its most widespread encoding, UTF-8, was ingeniously designed so that ordinary English text remains identical to the ASCII version",
+   "keys": [
+    "ordinary English text remains identical to the ASCII version"
+   ],
+   "check": "Look at what the author says about English text in UTF-8 and think about its result.",
+   "why": "If English text in UTF-8 is identical to its ASCII version, a program built for ASCII sees the same data it always saw, so it can read that text.",
+   "ws": [
+    [
+     "so that",
+     "introduces the purpose and result of the design"
+    ],
+    [
+     "identical",
+     "no difference at all"
+    ]
+   ],
+   "others": {
+    "0": "The text is identical in both, so UTF-8 does not use fewer bits for English text.",
+    "1": "If English text is identical in both, Unicode kept the ASCII characters rather than discarding them.",
+    "2": "ASCII covered the unaccented Latin alphabet and was far too small for scripts such as Chinese."
+   },
+   "rule": "An inference is a small, safe step from what the passage states; reject options that contradict the passage or need facts it does not give.",
+   "trap": {
+    "bad": "UTF-8 needs fewer bits than ASCII",
+    "badNote": "\"Ingeniously designed\" sounds like UTF-8 is more efficient.",
+    "good": "ASCII programs can read English UTF-8 text",
+    "goodNote": "\"Identical\" means the old programs see nothing new."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, what determines whether a group of eight bits is treated as a letter or as a number?",
+  "options": [
+   "The number of bits in the group",
+   "The voltage used to store each bit",
+   "The position of the group in memory",
+   "The software that reads the bits"
+  ],
+  "answer": 3,
+  "explanation": "The author says the meaning of the same eight bits depends entirely on the software that reads them.",
+  "ex": {
+   "hint": "\"depending entirely on the software that reads them\"",
+   "evidence": "The same eight bits might be interpreted as a number, a letter, part of a photograph, or an instruction for the processor, depending entirely on the software that reads them.",
+   "keys": [
+    "depending entirely on the software that reads them"
+   ],
+   "check": "Find the phrase that says what the interpretation depends on.",
+   "why": "The author says the meaning of the same eight bits depends entirely on the software that reads them.",
+   "ws": [
+    [
+     "depending entirely on",
+     "names the one deciding factor"
+    ]
+   ],
+   "others": {
+    "0": "The example uses the same eight bits in every case, so the number of bits does not change the meaning.",
+    "1": "Voltage is mentioned in paragraph 1 only as the physical form of a bit, not as what decides its meaning.",
+    "2": "The passage never mentions where bits are placed in memory."
+   },
+   "rule": "For stated detail questions, find the exact sentence that answers the question and choose the option that restates it.",
+   "trap": {
+    "bad": "The voltage used to store each bit",
+    "badNote": "Paragraph 1 links bits to voltage, so it seems like a physical cause.",
+    "good": "The software that reads the bits",
+    "goodNote": "\"entirely\" leaves no room for any other factor."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "How does the author organize the discussion in paragraph 2?",
+  "options": [
+   "By moving from the simplest kind of number to progressively harder cases",
+   "By describing a problem and then rejecting several proposed solutions",
+   "By comparing two competing theories and then endorsing one of them",
+   "By tracing the history of number storage in chronological order"
+  ],
+  "answer": 0,
+  "explanation": "The paragraph begins with whole numbers, then adds the complication of negative values, then turns to fractions and extreme magnitudes, and ends with a limitation, so it moves from simple to harder cases.",
+  "ex": {
+   "hint": "whole numbers → \"an additional complication\" (negatives) → \"handled differently again\" (fractions) → limits",
+   "evidence": "Negative values pose an additional complication, which most processors resolve with a scheme called two's complement, a method that lets the same circuitry add and subtract without treating the sign separately. Fractions and extreme magnitudes are handled differently again",
+   "keys": [
+    "an additional complication",
+    "handled differently again"
+   ],
+   "check": "Follow the kinds of numbers named at the start of each sentence in paragraph 2.",
+   "why": "The paragraph begins with whole numbers, then adds the complication of negative values, then turns to fractions and extreme magnitudes, and ends with a limitation, so it moves from simple to harder cases.",
+   "ws": [
+    [
+     "an additional complication",
+     "a harder case is added"
+    ],
+    [
+     "differently again",
+     "another, different case follows"
+    ]
+   ],
+   "others": {
+    "1": "Each problem is given one method that works; no proposed solution is rejected.",
+    "2": "No competing theories are described; the paragraph explains accepted methods.",
+    "3": "The paragraph gives no dates or historical order; it moves by type of number."
+   },
+   "rule": "For organization questions, trace the topic of each sentence and the transition words that connect them, then choose the pattern that fits the whole paragraph.",
+   "trap": {
+    "bad": "describing a problem and then rejecting solutions",
+    "badNote": "The words \"complication\" and \"cannot represent every value\" sound like problems with failed fixes.",
+    "good": "from the simplest kind of number to harder cases",
+    "goodNote": "Whole numbers, then negatives, then fractions: each step is harder."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward floating-point formats can best be described as",
+  "options": [
+   "dismissive, because they are regarded as unreliable",
+   "appreciative, but aware of their limitations",
+   "enthusiastic, without any reservation",
+   "neutral, because no evaluation is offered"
+  ],
+  "answer": 1,
+  "explanation": "The author praises the formats as remarkably versatile but then uses \"yet\" to point out that they cannot represent every value exactly.",
+  "ex": {
+   "hint": "\"remarkably versatile, yet they cannot represent every value exactly\" → praise + limit",
+   "evidence": "Such formats are remarkably versatile, yet they cannot represent every value exactly",
+   "keys": [
+    "remarkably versatile",
+    "yet they cannot represent every value exactly"
+   ],
+   "check": "Look for evaluative words about floating-point formats and any word that limits the praise.",
+   "why": "The author praises the formats as remarkably versatile but then uses \"yet\" to point out that they cannot represent every value exactly.",
+   "ws": [
+    [
+     "remarkably",
+     "positive evaluation"
+    ],
+    [
+     "yet",
+     "introduces a limitation"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the formats remarkably versatile, which is praise, not dismissal.",
+    "2": "The word \"yet\" introduces a clear reservation: they cannot represent every value exactly.",
+    "3": "\"Remarkably versatile\" is an evaluation, so the author is not neutral."
+   },
+   "rule": "For attitude questions, collect the author's evaluative words and note contrast words such as yet, but and however that balance them.",
+   "trap": {
+    "bad": "dismissive",
+    "badNote": "The rounding errors that surprise programmers make the formats sound unreliable.",
+    "good": "appreciative but aware of limits",
+    "goodNote": "The praise comes first; \"yet\" only adds a limit."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how two's complement makes subtraction simpler",
+   "why ASCII used only seven bits per character",
+   "the kinds of information that file headers contain",
+   "how circuitry detects differences in voltage"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by introducing file headers as a way to prevent confusion, so the next paragraph would most naturally explain what such headers contain.",
+  "ex": {
+   "hint": "last sentence: file formats begin with a header that declares how to read the bytes → next: what headers contain",
+   "evidence": "To guard against such confusion, many file formats begin with a brief header declaring how the bytes that follow should be read.",
+   "keys": [
+    "a brief header declaring how the bytes that follow should be read"
+   ],
+   "check": "Read the last sentence of the passage and ask what the writer would explain next.",
+   "why": "The passage ends by introducing file headers as a way to prevent confusion, so the next paragraph would most naturally explain what such headers contain.",
+   "ws": [
+    [
+     "To guard against such confusion",
+     "introduces a new solution to develop next"
+    ]
+   ],
+   "others": {
+    "0": "Two's complement was already explained in paragraph 2; the passage has moved on.",
+    "1": "ASCII was covered in paragraph 3, not at the end of the passage.",
+    "3": "Voltage was mentioned briefly in paragraph 1 and is not where the passage ends."
+   },
+   "rule": "For a following-topic question, the last sentence usually introduces the next topic; choose the option that develops it, not one about an earlier paragraph.",
+   "trap": {
+    "bad": "how two's complement makes subtraction simpler",
+    "badNote": "It is a detailed, technical point from the passage, so it seems worth continuing.",
+    "good": "what file headers contain",
+    "goodNote": "The header is the newest idea, introduced in the final sentence."
+   }
+  },
+  "passage": "R14-P4",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of British codebreakers in the Second World War",
+   "The reasons ancient ciphers are still secure today",
+   "The mathematical properties of large prime numbers",
+   "The development of secret-writing methods from simple shifts to public keys"
+  ],
+  "answer": 3,
+  "explanation": "Each paragraph describes a later stage in hiding messages, from Caesar's shift through Vigenère and Enigma to public-key systems, so the passage traces that whole development.",
+  "ex": {
+   "hint": "P1 Caesar → P2 substitution/Vigenère → P3 Enigma → P4 public key → a history of ciphers",
+   "evidence": "People have long sought ways to hide the meaning of written secrets from unintended readers.",
+   "keys": [
+    "sought ways to hide the meaning of written secrets"
+   ],
+   "check": "Read the first sentence of every paragraph and see what they have in common.",
+   "why": "Each paragraph describes a later stage in hiding messages, from Caesar's shift through Vigenère and Enigma to public-key systems, so the passage traces that whole development.",
+   "ws": [
+    [
+     "The twentieth century brought mechanization",
+     "a new stage in a historical sequence"
+    ],
+    [
+     "The conceptual breakthrough came in the 1970s",
+     "the final stage: public-key systems"
+    ]
+   ],
+   "others": {
+    "0": "Bletchley Park appears in only part of paragraph 3; this is too narrow.",
+    "1": "The passage says the early ciphers were broken, so it does not argue that they are still secure.",
+    "2": "Prime numbers appear only in paragraph 4 as the basis of RSA; this is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The role of British codebreakers in the Second World War",
+    "badNote": "Bletchley Park and Enigma are vivid, memorable details.",
+    "good": "A history of secret-writing methods",
+    "goodNote": "Caesar, Vigenère, Enigma and RSA are all steps in one story."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"rudimentary\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "basic",
+   "ancient",
+   "secret",
+   "clever"
+  ],
+  "answer": 0,
+  "explanation": "The colon explains that an enemy could break the cipher just by trying every shift, so the scheme is simple and undeveloped, that is, basic.",
+  "ex": {
+   "hint": "\"rudimentary by modern standards\" + anyone \"could simply try each one\" → very simple → basic",
+   "evidence": "the scheme is rudimentary by modern standards: because the possible shifts can be no more numerous than the letters of the alphabet, an adversary could simply try each one in turn until legible text emerged",
+   "keys": [
+    "rudimentary by modern standards",
+    "could simply try each one in turn"
+   ],
+   "check": "Look at the reason given after the colon: how easy is the scheme to break?",
+   "why": "The colon explains that an enemy could break the cipher just by trying every shift, so the scheme is simple and undeveloped, that is, basic.",
+   "ws": [
+    [
+     "Though",
+     "contrast: it fooled old enemies, but it is weak today"
+    ],
+    [
+     "simply try each one",
+     "the method is very easy to defeat"
+    ]
+   ],
+   "others": {
+    "1": "\"Ancient\" is true of Caesar's time, but the sentence judges the scheme's simplicity, not its age.",
+    "2": "\"Secret\" is the opposite of the point; the scheme is easy to uncover.",
+    "3": "\"Clever\" is positive, but the sentence stresses how weak the method is."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the reason the sentence gives.",
+   "trap": {
+    "bad": "ancient",
+    "badNote": "Julius Caesar lived long ago, so age comes to mind.",
+    "good": "basic",
+    "goodNote": "\"by modern standards\" plus \"simply try each one\" describes simplicity."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": "rudimentary"
+ },
+ {
+  "id": "R14-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"a reputation it retained\" in paragraph 2 refers to",
+  "options": [
+   "the cipher named after Vigenère",
+   "the keyword",
+   "frequency analysis",
+   "the ciphertext"
+  ],
+  "answer": 0,
+  "explanation": "The subject of the sentence is the best-known polyalphabetic cipher, named after Vigenère; it was this cipher that gained and kept the reputation of being unbreakable.",
+  "ex": {
+   "hint": "\"The best known ... acquired a reputation ... a reputation it retained\" → it = the Vigenère cipher",
+   "evidence": "The best known, later named after Blaise de Vigenère, resisted attack so long that it acquired a reputation for being unbreakable, a reputation it retained until nineteenth-century analysts showed how repetitions in the ciphertext could betray the keyword's length.",
+   "keys": [
+    "The best known, later named after Blaise de Vigenère",
+    "a reputation it retained"
+   ],
+   "check": "Ask what had the reputation for being unbreakable.",
+   "why": "The subject of the sentence is the best-known polyalphabetic cipher, named after Vigenère; it was this cipher that gained and kept the reputation of being unbreakable.",
+   "ws": [
+    [
+     "acquired a reputation for being unbreakable",
+     "the same \"it\" that earned the reputation kept it"
+    ]
+   ],
+   "others": {
+    "1": "The keyword is part of the cipher; the sentence says its length was betrayed, not that it had a reputation.",
+    "2": "Frequency analysis is the attack the cipher resisted, not the thing called unbreakable.",
+    "3": "The ciphertext is where repetitions were found; it did not hold a reputation."
+   },
+   "rule": "For reference questions, find the subject that the pronoun repeats and test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the keyword",
+    "badNote": "\"keyword\" is the last noun in the sentence, right near the pronoun.",
+    "good": "the Vigenère cipher",
+    "goodNote": "Only a cipher can be \"unbreakable\" and keep that reputation."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": "a reputation it retained"
+ },
+ {
+  "id": "R14-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, frequency analysis works because",
+  "options": [
+   "the alphabet allows only a few possible shifts",
+   "some letters are used far more often than others",
+   "a keyword is repeated throughout the message",
+   "every letter is shifted by the same number of places"
+  ],
+  "answer": 1,
+  "explanation": "The passage says frequency analysis exploits the uneven distribution of letters, with E far more common than Z, so the most frequent symbol probably stands for E.",
+  "ex": {
+   "hint": "\"exploits the uneven distribution of letters\" → E much more common than Z",
+   "evidence": "which exploits the uneven distribution of letters in ordinary language: in English, E occurs far more often than Z",
+   "keys": [
+    "uneven distribution of letters",
+    "E occurs far more often than Z"
+   ],
+   "check": "Find the words \"frequency analysis\" and read what it exploits.",
+   "why": "The passage says frequency analysis exploits the uneven distribution of letters, with E far more common than Z, so the most frequent symbol probably stands for E.",
+   "ws": [
+    [
+     "exploits",
+     "names what the technique takes advantage of"
+    ],
+    [
+     "in English, E occurs far more often than Z",
+     "an example of the uneven distribution"
+    ]
+   ],
+   "others": {
+    "0": "The small number of shifts is the weakness of Caesar's cipher in paragraph 1, not the basis of frequency analysis.",
+    "2": "Repeated keywords are what nineteenth-century analysts used against the Vigenère cipher, a different attack.",
+    "3": "An equal shift describes Caesar's cipher, not the idea behind frequency analysis."
+   },
+   "rule": "For stated detail questions, locate the key term and choose the option that restates the sentence around it.",
+   "trap": {
+    "bad": "a keyword is repeated throughout the message",
+    "badNote": "Repetitions and keywords also appear in paragraph 2.",
+    "good": "some letters are more common than others",
+    "goodNote": "That restates \"uneven distribution of letters.\""
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"betray\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "conceal",
+   "weaken",
+   "reveal",
+   "shorten"
+  ],
+  "answer": 2,
+  "explanation": "The repetitions let analysts discover how long the keyword was, which ended the cipher's reputation; to betray here is to give away, or reveal, information.",
+  "ex": {
+   "hint": "repetitions \"could betray the keyword's length\" → analysts learned the length → reveal",
+   "evidence": "nineteenth-century analysts showed how repetitions in the ciphertext could betray the keyword's length",
+   "keys": [
+    "could betray the keyword's length"
+   ],
+   "check": "Ask what the analysts gained from the repetitions.",
+   "why": "The repetitions let analysts discover how long the keyword was, which ended the cipher's reputation; to betray here is to give away, or reveal, information.",
+   "ws": [
+    [
+     "until",
+     "the cipher's strength ended when something was found out"
+    ],
+    [
+     "showed how",
+     "analysts discovered something hidden"
+    ]
+   ],
+   "others": {
+    "0": "\"Conceal\" is the opposite; hiding the length would not have broken the cipher.",
+    "1": "\"Weaken\" fits the general idea of an attack, but a length cannot be weakened; it was found out.",
+    "3": "\"Shorten\" would change the keyword; the analysts only learned its length."
+   },
+   "rule": "A familiar word may have a less common sense; use the result in the sentence (the cipher was broken) to pick the meaning.",
+   "trap": {
+    "bad": "weaken",
+    "badNote": "The sentence is about an attack, so a word of harm seems to fit.",
+    "good": "reveal",
+    "goodNote": "\"betray a secret\" means let it be known."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": "betray"
+ },
+ {
+  "id": "R14-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something the codebreakers at Bletchley Park did?",
+  "options": [
+   "They built on work already done by Polish analysts.",
+   "They took advantage of careless habits among enemy operators.",
+   "They constructed machines to test possible settings quickly.",
+   "They recruited German cryptographers to reveal the Enigma settings."
+  ],
+  "answer": 3,
+  "explanation": "The sentence lists three methods: Polish work, operators' careless habits and fast testing machines. Nothing is said about recruiting German cryptographers.",
+  "ex": {
+   "hint": "List in P3: Polish breakthroughs ✓, careless habits ✓, machines ✓ → recruiting Germans ✗",
+   "evidence": "Allied codebreakers built on earlier Polish breakthroughs, took advantage of careless habits among enemy operators, and constructed machines to test possible settings at high speed",
+   "keys": [
+    "built on earlier Polish breakthroughs",
+    "took advantage of careless habits",
+    "constructed machines to test possible settings"
+   ],
+   "check": "Find the sentence about Bletchley Park and tick off each item it lists.",
+   "why": "The sentence lists three methods: Polish work, operators' careless habits and fast testing machines. Nothing is said about recruiting German cryptographers.",
+   "ws": [
+    [
+     "At Bletchley Park",
+     "introduces the list of methods"
+    ],
+    [
+     "and constructed",
+     "\"and\" marks the last of three items"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"built on earlier Polish breakthroughs.\"",
+    "1": "Stated: \"took advantage of careless habits among enemy operators.\"",
+    "2": "Stated: \"constructed machines to test possible settings at high speed.\""
+   },
+   "rule": "For NOT questions, match three options to the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "They took advantage of careless habits among enemy operators.",
+    "badNote": "Using the enemy's mistakes can sound like an outside guess.",
+    "good": "They recruited German cryptographers to reveal the Enigma settings.",
+    "goodNote": "No German helpers are mentioned anywhere."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a serious practical drawback of symmetric ciphers was that",
+  "options": [
+   "they could be used only by governments and armies",
+   "their keys had to be longer than the messages themselves",
+   "they required machines that changed settings with every keystroke",
+   "exchanging secret messages first required a secure way of delivering a key"
+  ],
+  "answer": 3,
+  "explanation": "If both sides need the same secret key and delivering it safely is hard, then before any secret message can be exchanged, the key itself must somehow be shared without being intercepted.",
+  "ex": {
+   "hint": "same secret key + getting it to a distant correspondent \"without interception\" was a burden → the key had to be delivered safely first",
+   "evidence": "each was symmetric, meaning that sender and receiver had to possess the same secret key. Getting that key to a distant correspondent without interception was a costly burden.",
+   "keys": [
+    "had to possess the same secret key",
+    "without interception"
+   ],
+   "check": "Connect the meaning of \"symmetric\" with the last sentence about delivering the key.",
+   "why": "If both sides need the same secret key and delivering it safely is hard, then before any secret message can be exchanged, the key itself must somehow be shared without being intercepted.",
+   "ws": [
+    [
+     "fundamental limitation",
+     "signals the drawback being described"
+    ],
+    [
+     "meaning that",
+     "defines \"symmetric\""
+    ]
+   ],
+   "others": {
+    "0": "Caesar used his cipher for military dispatches, but the passage never says only governments and armies could use such ciphers.",
+    "1": "Key length compared with the message is never discussed.",
+    "2": "Changing settings with each keystroke describes Enigma only, not Caesar's shift or Vigenère's table."
+   },
+   "rule": "An inference must follow from what the passage states; join two nearby sentences and reject options that add new facts.",
+   "trap": {
+    "bad": "they required machines that changed settings with every keystroke",
+    "badNote": "These words come straight from paragraph 3.",
+    "good": "exchanging messages first required a secure way of delivering a key",
+    "goodNote": "The text says the shared key was costly to deliver without interception; this option restates that as a requirement, and it applies to all three ciphers, including Caesar's, which used no machine."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"trivial\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "forbidden",
+   "effortless",
+   "uncertain",
+   "pointless"
+  ],
+  "answer": 1,
+  "explanation": "The sentence contrasts an easy task with a very hard one; since factoring is \"prohibitively laborious,\" multiplying must be very easy for a computer, that is, effortless.",
+  "ex": {
+   "hint": "multiplying is \"trivial\" WHEREAS factoring is \"prohibitively laborious\" → opposite of laborious → effortless",
+   "evidence": "multiplying two large primes is trivial for a computer, whereas recovering those primes from their product is, with known methods, prohibitively laborious",
+   "keys": [
+    "trivial for a computer",
+    "whereas",
+    "prohibitively laborious"
+   ],
+   "check": "Use the contrast word \"whereas\" and find the opposite of \"laborious.\"",
+   "why": "The sentence contrasts an easy task with a very hard one; since factoring is \"prohibitively laborious,\" multiplying must be very easy for a computer, that is, effortless.",
+   "ws": [
+    [
+     "whereas",
+     "contrast: the two tasks are opposites"
+    ],
+    [
+     "asymmetry",
+     "one direction is easy, the other hard"
+    ]
+   ],
+   "others": {
+    "0": "\"Forbidden\" may come from \"prohibitively,\" but that word describes factoring, not multiplying.",
+    "2": "\"Uncertain\" does not contrast with \"laborious\"; multiplication gives a sure result.",
+    "3": "\"Pointless\" uses the everyday sense of trivial (unimportant); multiplying is the key step of RSA, so it is not pointless."
+   },
+   "rule": "When a contrast word such as \"whereas\" joins two ideas, the unknown word usually means the opposite of the other side.",
+   "trap": {
+    "bad": "pointless",
+    "badNote": "In daily speech \"trivial\" often means unimportant.",
+    "good": "effortless",
+    "goodNote": "Here it is the opposite of \"laborious\": easy to do."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": "trivial"
+ },
+ {
+  "id": "R14-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A historical sequence of methods is traced, with later methods often answering weaknesses of earlier ones.",
+   "A single cipher is examined from several different mathematical points of view.",
+   "Ancient and modern methods are compared in order to show that the older ones were superior.",
+   "A problem is stated, and several rival solutions are described and then all rejected."
+  ],
+  "answer": 0,
+  "explanation": "The passage moves forward in time, and the new methods respond to earlier problems: polyalphabetic ciphers counter frequency analysis, and public keys answer the symmetric key problem.",
+  "ex": {
+   "hint": "Caesar weak → substitution; frequency analysis → polyalphabetic; symmetric key problem → public key: each step answers a weakness",
+   "evidence": "To counter this weakness, Renaissance cryptographers devised polyalphabetic ciphers, in which the substitution changes from letter to letter according to a keyword.",
+   "keys": [
+    "To counter this weakness"
+   ],
+   "check": "Notice the time words (ninth century, Renaissance, twentieth century, 1970s) and what each new method fixes.",
+   "why": "The passage moves forward in time, and the new methods respond to earlier problems: polyalphabetic ciphers counter frequency analysis, and public keys answer the symmetric key problem.",
+   "ws": [
+    [
+     "To counter this weakness",
+     "a new method responds to an old problem"
+    ],
+    [
+     "The conceptual breakthrough came in the 1970s",
+     "the latest method answers the key-sharing problem"
+    ]
+   ],
+   "others": {
+    "1": "The passage covers many ciphers, not one.",
+    "2": "The passage shows the older ciphers were broken, so it does not call them superior.",
+    "3": "The last method, public-key cryptography, is presented as a working solution, not rejected."
+   },
+   "rule": "For organization questions, look at how each paragraph connects to the one before it (time words, contrast, problem and solution).",
+   "trap": {
+    "bad": "A problem is stated, and several rival solutions are described and then all rejected.",
+    "badNote": "Several ciphers in the passage were broken, which looks like rejection.",
+    "good": "A historical sequence of improving methods",
+    "goodNote": "Public-key systems are described as a breakthrough that works today."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": null
+ },
+ {
+  "id": "R14-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"an open padlock\" in paragraph 4?",
+  "options": [
+   "To suggest that physical locks are safer than digital encryption",
+   "To explain why the RSA scheme depends on prime numbers",
+   "To illustrate how a key can be made public without endangering messages",
+   "To show that the first public-key systems were mechanical devices"
+  ],
+  "answer": 2,
+  "explanation": "The padlock is an analogy: just as anyone can close an open padlock but only the owner can open it, anyone can encrypt with the public key, but only the private key can decrypt, so publishing the key does not endanger messages.",
+  "ex": {
+   "hint": "\"resembles\" = comparison → anyone can lock (encrypt with public key), only owner can unlock (private key)",
+   "evidence": "The arrangement resembles an open padlock that anyone may snap shut but only its owner can unlock.",
+   "keys": [
+    "The arrangement resembles",
+    "anyone may snap shut but only its owner can unlock"
+   ],
+   "check": "Match the two parts of the padlock image to the public and private keys in the sentence before.",
+   "why": "The padlock is an analogy: just as anyone can close an open padlock but only the owner can open it, anyone can encrypt with the public key, but only the private key can decrypt, so publishing the key does not endanger messages.",
+   "ws": [
+    [
+     "resembles",
+     "signals a comparison used to explain an idea"
+    ],
+    [
+     "alone can decrypt",
+     "only one person can read the message"
+    ]
+   ],
+   "others": {
+    "0": "The padlock is a comparison, not a claim that real locks are safer.",
+    "1": "Prime numbers are explained in the next sentence; the padlock says nothing about them.",
+    "3": "The padlock is an image to explain the idea, not a description of real machines."
+   },
+   "rule": "When an author uses \"resembles\" or \"like,\" the purpose is usually to make an abstract idea easier to picture.",
+   "trap": {
+    "bad": "To explain why the RSA scheme depends on prime numbers",
+    "badNote": "RSA and primes appear right after the padlock sentence.",
+    "good": "To illustrate the public/private key idea",
+    "goodNote": "The padlock matches the sentence before it, about who can encrypt and decrypt."
+   }
+  },
+  "passage": "R14-P5",
+  "highlight": "an open padlock"
  }
 ];
 const lrGroups = {
@@ -34941,6 +37353,56 @@ const lrPassages = {
    "Recognition of these services has prompted numerous municipalities to construct artificial wetlands that polish treated wastewater before it is discharged, frequently at a fraction of the cost of conventional facilities. Nevertheless, it would be imprudent to regard wetlands as infinitely absorbent. A marsh that receives more phosphorus than its soils can bind may eventually become saturated and begin releasing the nutrient rather than retaining it. For this reason, most specialists maintain that conserving existing wetlands, while curbing pollution at its source, is far wiser than relying on wetlands to remedy unlimited contamination."
   ],
   "n": 5
+ },
+ "R14-P1": {
+  "title": "The abacus and early counting tools",
+  "paragraphs": [
+   "Long before people wrote numbers with pen and paper, they needed simple ways to keep track of quantities. One of the oldest methods was the tally, in which a person cut a notch in a stick or a bone for each animal in a herd, each day that passed, or each sack of grain. Tallies were useful for keeping records, but they were poorly suited to calculation, because adding two large tallies together meant counting every mark again.",
+   "A more flexible tool was the counting board. On a flat surface marked with lines, a user placed small stones, and each line stood for a different value, such as ones, tens, or hundreds. By moving the stones from line to line, a person could add and subtract with surprising speed. The importance of these stones survives in our language: the Latin word calculus meant \"small stone,\" and it is the source of the English word \"calculate.\"",
+   "The abacus developed from the same idea, but its counters were beads strung on rods inside a frame. Because the beads slid along the rods instead of lying loose on a table, they could not roll away or be lost. In the Chinese version, known as the suanpan, a bar divides each rod into an upper and a lower section. A bead in the upper section usually counts as five, while each bead below the bar counts as one. The Japanese soroban follows a similar design with fewer beads. Since every rod represents one place value, the position of the beads shows a number clearly, and an empty rod can stand for zero without any special symbol.",
+   "Although electronic calculators are now cheap and common, the abacus has not disappeared. In some countries it is still taught to children, because moving the beads helps them see how numbers are built. Experienced users often become so skilled that they can picture an abacus in their minds and solve problems without touching a real one. For these learners, the old frame of wood and beads remains a powerful aid to thinking."
+  ],
+  "n": 1
+ },
+ "R14-P2": {
+  "title": "The Origins of Zero",
+  "paragraphs": [
+   "Today the symbol 0 seems so ordinary that it is easy to forget that someone had to invent it. For thousands of years, people counted, traded, and measured without any written sign for \"nothing.\" Many early number systems, such as the one used by the Romans, had no need for such a sign, because each numeral stood for the same value wherever it appeared. The idea of zero emerged only slowly, and it developed in more than one part of the world.",
+   "One of the earliest steps was taken in ancient Mesopotamia. The Babylonians wrote numbers in a place-value system, in which the position of a symbol determined its value. This arrangement created a practical problem. Without a way to mark an empty position, a scribe could not clearly show the difference between two numbers that used the same symbols in different places. Eventually, Babylonian scribes began to insert a special mark wherever a place was empty. This mark, however, served only as a placeholder. It was never treated as a number that could be added, subtracted, or multiplied. Far away in Central America, the Maya independently created their own sign for an empty place, which appeared in their calendar records.",
+   "The decisive change came in India. There, mathematicians began to regard zero not merely as an empty space but as a number in its own right. In the seventh century, the astronomer Brahmagupta set out rules for calculating with zero, explaining, for example, that a number minus itself equals zero. The Sanskrit word for zero, shunya, meant \"empty,\" and the written symbol gradually took the shape of a small circle.",
+   "From India, the new numerals traveled west. Scholars in Baghdad adopted them, and the Arabic word sifr, a translation of shunya, later gave English both \"cipher\" and \"zero.\" In the early thirteenth century, the Italian mathematician Fibonacci promoted the system in Europe, praising its usefulness for merchants and bookkeepers. Acceptance was far from immediate, however. Some city authorities distrusted the unfamiliar symbols, fearing that they could be altered easily in financial records. Nevertheless, the remarkable advantages of the system proved impossible to ignore, and the new numerals gradually began to replace older methods of writing numbers."
+  ],
+  "n": 2
+ },
+ "R14-P3": {
+  "title": "Babbage, Lovelace and the Analytical Engine",
+  "paragraphs": [
+   "In the early nineteenth century, scientists, navigators, and engineers depended on printed tables of numbers, such as logarithms, to carry out their calculations. These tables were produced by hand, usually by clerks known as \"computers,\" and they were often riddled with errors introduced during calculation, copying, or typesetting. A single mistake in a navigational table could send a ship far off course. The English mathematician Charles Babbage proposed that the work be done by machine. His Difference Engine was designed to compute such tables automatically and even print the results.",
+   "Although the British government provided substantial funds, the Difference Engine was never finished. Disputes with his chief engineer and the difficulty of manufacturing thousands of precise metal parts slowed progress, and Babbage turned to a far more ambitious idea. The Analytical Engine, planned in the 1830s, was not limited to a single type of calculation. It was to have a \"store,\" where numbers were held, and a \"mill,\" where arithmetic was carried out, much like the memory and processor of a modern computer. Instructions and data would be supplied on punched cards, an idea borrowed from the Jacquard loom used in weaving. Crucially, the machine could change its course of action depending on the results of earlier calculations.",
+   "Much of what is known about the Analytical Engine comes from Ada Lovelace, the daughter of the poet Lord Byron. In 1843 she translated into English an article on the engine by the Italian engineer Luigi Menabrea, adding notes that were much longer than the article itself. In them she explained how the machine could be instructed, step by step, to calculate a sequence known as the Bernoulli numbers. Many historians describe this procedure as the first published computer program.",
+   "Lovelace also looked beyond arithmetic. She suggested that if the relationships between musical sounds could be expressed in symbols, the engine might compose elaborate pieces of music. In other words, she recognized that a machine able to manipulate numbers could, in principle, manipulate any information that could be represented symbolically. Neither engine was completed in Babbage's lifetime. In 1991, however, engineers at the Science Museum in London finished a Difference Engine that closely followed Babbage's plans, and it calculated correctly. The achievement demonstrated that his designs had been sound; his obstacles were practical and financial rather than intellectual."
+  ],
+  "n": 3
+ },
+ "R14-P4": {
+  "title": "How computers store numbers and text in binary",
+  "paragraphs": [
+   "At bottom, a digital computer recognizes only two states, conventionally labeled 0 and 1. A single unit of this information, called a bit (short for \"binary digit\"), corresponds to a physical distinction that circuitry can detect reliably, such as a high or a low voltage. Because one bit distinguishes only two possibilities, computers group bits into larger units, the most familiar being the byte, which consists of eight bits and can represent 256 distinct patterns. The apparent poverty of a two-symbol alphabet is deceptive, for any quantity that can be described at all can be encoded as a sufficiently long string of bits.",
+   "Whole numbers are translated into this alphabet through positional notation, the principle behind the familiar decimal system, except that each position represents a power of two rather than ten. Thus binary 1011 denotes one eight, no fours, one two, and one one: eleven. Negative values pose an additional complication, which most processors resolve with a scheme called two's complement, a method that lets the same circuitry add and subtract without treating the sign separately. Fractions and extreme magnitudes are handled differently again, by floating-point formats that store a number much as scientific notation does. Such formats are remarkably versatile, yet they cannot represent every value exactly; a seemingly innocuous decimal such as 0.1 has no finite binary equivalent, and the minute rounding errors that result occasionally surprise programmers.",
+   "Text, by contrast, has no inherent numerical form, so it must be stored by convention. A character encoding is essentially a table that assigns an agreed-upon number to every letter, digit, and punctuation mark. An early standard, ASCII, used seven bits per character, enough for the unaccented Latin alphabet, the numerals, and a modest set of symbols, but far too few for the thousands of Chinese characters. Unicode was devised to overcome this limitation by assigning a unique code point to characters from virtually every script, and its most widespread encoding, UTF-8, was ingeniously designed so that ordinary English text remains identical to the ASCII version.",
+   "Most consequentially, bits carry no intrinsic meaning. The same eight bits might be interpreted as a number, a letter, part of a photograph, or an instruction for the processor, depending entirely on the software that reads them. When a program misjudges the intended interpretation, a document may appear as a jumble of meaningless symbols. To guard against such confusion, many file formats begin with a brief header declaring how the bytes that follow should be read."
+  ],
+  "n": 4
+ },
+ "R14-P5": {
+  "title": "Cryptography from Caesar to Public Keys",
+  "paragraphs": [
+   "People have long sought ways to hide the meaning of written secrets from unintended readers. One early method is attributed to Julius Caesar, who reportedly replaced each letter of his military dispatches with the one three places later in the alphabet. Though it may once have puzzled enemies, the scheme is rudimentary by modern standards: because the possible shifts can be no more numerous than the letters of the alphabet, an adversary could simply try each one in turn until legible text emerged.",
+   "A more elaborate approach, the general substitution cipher, pairs each letter with any other according to a scrambled table, yielding an enormous number of possible keys. Size, however, was no guarantee of security. In the ninth century, the Arab scholar al-Kindi described frequency analysis, which exploits the uneven distribution of letters in ordinary language: in English, E occurs far more often than Z, so the most frequent symbol in a long ciphertext likely stands for E. To counter this weakness, Renaissance cryptographers devised polyalphabetic ciphers, in which the substitution changes from letter to letter according to a keyword. The best known, later named after Blaise de Vigenère, resisted attack so long that it acquired a reputation for being unbreakable, a reputation it retained until nineteenth-century analysts showed how repetitions in the ciphertext could betray the keyword's length.",
+   "The twentieth century brought mechanization. Rotor machines such as the German Enigma performed polyalphabetic substitution automatically, altering the scrambled alphabet with every keystroke. Yet these too were broken. At Bletchley Park, Allied codebreakers built on earlier Polish breakthroughs, took advantage of careless habits among enemy operators, and constructed machines to test possible settings at high speed. Caesar's shift, Vigenère's table, and Enigma nonetheless shared a fundamental limitation: each was symmetric, meaning that sender and receiver had to possess the same secret key. Getting that key to a distant correspondent without interception was a costly burden.",
+   "The conceptual breakthrough came in the 1970s, when Whitfield Diffie and Martin Hellman proposed that encryption and decryption need not use the same key. In a public-key system, each user holds a mathematically linked pair: a public key, which anyone may use to encrypt a message, and a private key, kept secret, which alone can decrypt it. The arrangement resembles an open padlock that anyone may snap shut but only its owner can unlock. The RSA scheme rests on a striking computational asymmetry: multiplying two large primes is trivial for a computer, whereas recovering those primes from their product is, with known methods, prohibitively laborious."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -35756,6 +38218,64 @@ const readingPackages = [
    "R13-P5-08",
    "R13-P5-09",
    "R13-P5-10"
+  ]
+ },
+ {
+  "id": 314,
+  "label": "Reading 14",
+  "name": "Reading 14 — Mathematics & Computing",
+  "section": "reading",
+  "questionIds": [
+   "R14-P1-01",
+   "R14-P1-02",
+   "R14-P1-03",
+   "R14-P1-04",
+   "R14-P1-05",
+   "R14-P1-06",
+   "R14-P1-07",
+   "R14-P1-08",
+   "R14-P1-09",
+   "R14-P1-10",
+   "R14-P2-01",
+   "R14-P2-02",
+   "R14-P2-03",
+   "R14-P2-04",
+   "R14-P2-05",
+   "R14-P2-06",
+   "R14-P2-07",
+   "R14-P2-08",
+   "R14-P2-09",
+   "R14-P2-10",
+   "R14-P3-01",
+   "R14-P3-02",
+   "R14-P3-03",
+   "R14-P3-04",
+   "R14-P3-05",
+   "R14-P3-06",
+   "R14-P3-07",
+   "R14-P3-08",
+   "R14-P3-09",
+   "R14-P3-10",
+   "R14-P4-01",
+   "R14-P4-02",
+   "R14-P4-03",
+   "R14-P4-04",
+   "R14-P4-05",
+   "R14-P4-06",
+   "R14-P4-07",
+   "R14-P4-08",
+   "R14-P4-09",
+   "R14-P4-10",
+   "R14-P5-01",
+   "R14-P5-02",
+   "R14-P5-03",
+   "R14-P5-04",
+   "R14-P5-05",
+   "R14-P5-06",
+   "R14-P5-07",
+   "R14-P5-08",
+   "R14-P5-09",
+   "R14-P5-10"
   ]
  }
 ];
