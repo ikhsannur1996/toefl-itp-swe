@@ -65377,6 +65377,2415 @@ const lrQuestions = [
   },
   "passage": "R26-P5",
   "highlight": "are not altruists"
+ },
+ {
+  "id": "R27-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why camels store water in their humps",
+   "How people use camels to cross deserts",
+   "The kinds of plants that camels eat",
+   "How a camel's body is suited to desert life"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains the hump, paragraph 2 how camels save water, paragraph 3 how they survive dehydration, and paragraph 4 their protection against sun and sand, so the passage is about how the camel's body is suited to the desert.",
+  "ex": {
+   "hint": "Every paragraph = one way the camel's body copes with the desert → fat, saving water, dehydration, sun and sand",
+   "evidence": "Finally, the camel's body is well protected against sun and sand.",
+   "keys": [
+    "Finally",
+    "the camel's body"
+   ],
+   "check": "Read the first sentence of each paragraph; the word \"Finally\" in paragraph 4 shows the paragraphs form a list of ways the camel's body copes with the desert.",
+   "why": "Paragraph 1 explains the hump, paragraph 2 how camels save water, paragraph 3 how they survive dehydration, and paragraph 4 their protection against sun and sand, so the passage is about how the camel's body is suited to the desert.",
+   "ws": [
+    [
+     "ability to save water",
+     "one adaptation"
+    ],
+    [
+     "survive a degree of dehydration",
+     "another adaptation"
+    ],
+    [
+     "well protected against sun and sand",
+     "a final adaptation"
+    ]
+   ],
+   "others": {
+    "0": "The passage says this belief is a myth: the hump holds fat, not water.",
+    "1": "The passage never describes people riding camels or using them for travel.",
+    "2": "Plants are mentioned only in the last sentence of paragraph 4; this is too narrow."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one paragraph, one detail or a belief the author rejects.",
+   "trap": {
+    "bad": "Why camels store water in their humps",
+    "badNote": "It repeats a famous idea from paragraph 1.",
+    "good": "How a camel's body is suited to desert life",
+    "goodNote": "The author calls the water idea a myth; every paragraph describes an adaptation."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"scarce\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "expensive",
+   "unhealthy",
+   "hard to find",
+   "tasteless"
+  ],
+  "answer": 2,
+  "explanation": "The camel uses its stored fat for energy when there is not enough food, so scarce means hard to find.",
+  "ex": {
+   "hint": "\"food is scarce\" in a desert with \"little food\" → food is hard to find",
+   "evidence": "When food is scarce, the camel breaks down this fat to obtain energy.",
+   "keys": [
+    "food is scarce",
+    "breaks down this fat"
+   ],
+   "check": "Ask why the camel would need to use its stored fat: because there is not enough food.",
+   "why": "The camel uses its stored fat for energy when there is not enough food, so scarce means hard to find.",
+   "ws": [
+    [
+     "little food or water",
+     "deserts offer little food"
+    ],
+    [
+     "breaks down this fat",
+     "stored energy is used because food is lacking"
+    ]
+   ],
+   "others": {
+    "0": "Price has nothing to do with a wild animal finding food in the desert.",
+    "1": "The problem is the amount of food, not whether the food is good for the camel.",
+    "3": "The taste of food would not make the camel burn its fat for energy."
+   },
+   "rule": "For vocabulary in context, use the sentence around the word: here the result (using stored fat) shows what the condition must mean.",
+   "trap": {
+    "bad": "unhealthy",
+    "badNote": "Bad food sounds like a reason for trouble.",
+    "good": "hard to find",
+    "goodNote": "Only a shortage of food explains why the camel must use its stored fat."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": "scarce"
+ },
+ {
+  "id": "R27-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why is it helpful for a camel to keep most of its fat in one place?",
+  "options": [
+   "The hump can hold extra water as well as fat.",
+   "The hump shields its back from the sun.",
+   "Heat is not trapped over the rest of its body.",
+   "It can walk more quickly over soft sand."
+  ],
+  "answer": 2,
+  "explanation": "The author says that keeping the fat in the hump helps the camel stay cool because the rest of the body has no thick layer to trap heat.",
+  "ex": {
+   "hint": "\"in one place\" → the rest of the body has no thick layer → heat is not trapped",
+   "evidence": "Keeping most of its fat in one place also helps the animal stay cool, because the rest of its body is not wrapped in a thick layer that would trap heat.",
+   "keys": [
+    "in one place",
+    "not wrapped in a thick layer that would trap heat"
+   ],
+   "check": "Find the words \"in one place\" in paragraph 1 and read the reason after \"because\".",
+   "why": "The author says that keeping the fat in the hump helps the camel stay cool because the rest of the body has no thick layer to trap heat.",
+   "ws": [
+    [
+     "because",
+     "introduces the reason"
+    ],
+    [
+     "stay cool",
+     "the benefit"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the belief that the hump stores water is a myth.",
+    "1": "It is the thick coat in paragraph 4, not the hump, that blocks the sun.",
+    "3": "Walking on sand is linked to the camel's broad feet in paragraph 4, not to its fat."
+   },
+   "rule": "For a stated detail, find the key words of the question in the passage and read the exact reason given there.",
+   "trap": {
+    "bad": "The hump shields its back from the sun.",
+    "badNote": "It sounds logical, and paragraph 4 talks about the sun on the camel's back.",
+    "good": "Heat is not trapped over the rest of its body.",
+    "goodNote": "The sentence with \"in one place\" gives this reason after \"because\"."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"those\" in paragraph 2 refers to",
+  "options": [
+   "camels",
+   "amounts",
+   "humans",
+   "kidneys"
+  ],
+  "answer": 3,
+  "explanation": "The sentence compares the camel's kidneys with the kidneys of humans, so \"those\" stands for kidneys.",
+  "ex": {
+   "hint": "\"more efficient than those of humans\" → compares camel kidneys with human kidneys",
+   "evidence": "Its kidneys are also far more efficient than those of humans",
+   "keys": [
+    "Its kidneys",
+    "those of humans"
+   ],
+   "check": "Look for a plural noun before \"those\" that humans could also have and that can be more or less efficient.",
+   "why": "The sentence compares the camel's kidneys with the kidneys of humans, so \"those\" stands for kidneys.",
+   "ws": [
+    [
+     "more efficient than",
+     "a comparison of the same kind of thing"
+    ]
+   ],
+   "others": {
+    "0": "\"Those of humans\" cannot mean camels of humans; the comparison is between body organs.",
+    "1": "\"Amounts\" comes after \"those\" and describes urine, not what is compared.",
+    "2": "Humans are the owners of the other kidneys in the comparison; \"those\" stands for the organ, not for humans."
+   },
+   "rule": "A reference word usually points back to the nearest earlier noun that makes sense when you put it in place of the pronoun.",
+   "trap": {
+    "bad": "camels",
+    "badNote": "Camels are the subject of the whole paragraph.",
+    "good": "kidneys",
+    "goodNote": "Try it: \"more efficient than the kidneys of humans\" makes sense."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": "those"
+ },
+ {
+  "id": "R27-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"retain\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "keep",
+   "absorb",
+   "clean",
+   "measure"
+  ],
+  "answer": 0,
+  "explanation": "The nose captures moisture so that water is not lost, so retain means keep.",
+  "ex": {
+   "hint": "\"retain water that would otherwise be lost\" → the opposite of losing it → keep",
+   "evidence": "allowing the animal to retain water that would otherwise be lost",
+   "keys": [
+    "retain water",
+    "would otherwise be lost"
+   ],
+   "check": "Notice the contrast: without this ability the water \"would otherwise be lost\".",
+   "why": "The nose captures moisture so that water is not lost, so retain means keep.",
+   "ws": [
+    [
+     "would otherwise be lost",
+     "the opposite of the word's meaning"
+    ],
+    [
+     "ability to save water",
+     "the paragraph is about keeping water"
+    ]
+   ],
+   "others": {
+    "1": "Absorb means take in from outside; the water here is already the camel's own.",
+    "2": "Nothing in the sentence is about making water clean.",
+    "3": "The camel does not measure water; it avoids losing it."
+   },
+   "rule": "Words like \"otherwise\" signal a contrast; the meaning of the tested word is often the opposite of the contrasting idea.",
+   "trap": {
+    "bad": "absorb",
+    "badNote": "The nose takes in moisture, so \"take in\" seems close.",
+    "good": "keep",
+    "goodNote": "The contrast with \"lost\" shows the meaning is keep."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": "retain"
+ },
+ {
+  "id": "R27-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"most other mammals\" in paragraph 3?",
+  "options": [
+   "To show that camels need more water than other animals do",
+   "To emphasize how unusual the camel's ability to survive water loss is",
+   "To explain why camels have round red blood cells",
+   "To suggest that other mammals also live in deserts"
+  ],
+  "answer": 1,
+  "explanation": "By saying that the same water loss would kill most other mammals, the author stresses how remarkable the camel's tolerance of dehydration is.",
+  "ex": {
+   "hint": "\"dehydration that would kill most other mammals\" → contrast → camels are exceptional",
+   "evidence": "Camels can also survive a degree of dehydration that would kill most other mammals.",
+   "keys": [
+    "survive a degree of dehydration",
+    "would kill most other mammals"
+   ],
+   "check": "Ask what the comparison with other mammals shows about camels.",
+   "why": "By saying that the same water loss would kill most other mammals, the author stresses how remarkable the camel's tolerance of dehydration is.",
+   "ws": [
+    [
+     "would kill",
+     "a strong contrast with the camel"
+    ]
+   ],
+   "others": {
+    "0": "The comparison shows that camels can survive with less water, not that they need more.",
+    "2": "The passage says a camel's red blood cells are oval, not round.",
+    "3": "The author does not discuss where other mammals live."
+   },
+   "rule": "For an author's purpose question, ask what job the mentioned item does for the main point: here it is a comparison that shows how special camels are.",
+   "trap": {
+    "bad": "To show that camels need more water than other animals do",
+    "badNote": "It reverses the relation in the sentence.",
+    "good": "To emphasize how unusual the camel's ability to survive water loss is",
+    "goodNote": "What kills other mammals does not kill the camel."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": "most other mammals"
+ },
+ {
+  "id": "R27-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the shape of a camel's red blood cells helps them",
+  "options": [
+   "keep flowing when the blood becomes thick",
+   "carry fat from the hump to the muscles",
+   "release extra heat during the night",
+   "store water for use on long journeys"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the oval cells keep moving through narrow vessels even when water loss makes the blood thicker.",
+  "ex": {
+   "hint": "oval, not round → \"keep moving ... even when the blood thickens\"",
+   "evidence": "A camel's red blood cells, however, are oval rather than round, so they keep moving through narrow blood vessels even when the blood thickens.",
+   "keys": [
+    "oval rather than round",
+    "keep moving through narrow blood vessels even when the blood thickens"
+   ],
+   "check": "Find \"red blood cells\" in paragraph 3 and read what follows \"so\".",
+   "why": "The passage says the oval cells keep moving through narrow vessels even when water loss makes the blood thicker.",
+   "ws": [
+    [
+     "so",
+     "introduces the result of the oval shape"
+    ],
+    [
+     "however",
+     "contrasts with normal thick blood that flows less easily"
+    ]
+   ],
+   "others": {
+    "1": "The passage never links the blood cells to moving fat from the hump.",
+    "2": "Releasing heat at night is a body temperature detail in paragraph 2, not a job of the blood cells.",
+    "3": "The cells swell when the camel drinks, but the passage does not say they store water for journeys."
+   },
+   "rule": "For a stated detail, the correct option restates the passage in different words; reject options that mix in details from other paragraphs.",
+   "trap": {
+    "bad": "store water for use on long journeys",
+    "badNote": "The cells take in water, and camels make long journeys.",
+    "good": "keep flowing when the blood becomes thick",
+    "goodNote": "\"keep moving ... even when the blood thickens\" says this directly."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 4 as something that protects a camel against sun or sand?",
+  "options": [
+   "A thick layer of fat under the skin",
+   "Nostrils that can be closed",
+   "Broad feet that spread out",
+   "A double row of eyelashes"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 names the eyelashes, the nostrils and the feet, but never a layer of fat under the skin; paragraph 1 even says the rest of the body is not wrapped in a thick layer.",
+  "ex": {
+   "hint": "Tick off each option in paragraph 4: eyelashes ✓, nostrils ✓, feet ✓, fat under skin ✗",
+   "evidence": "A double row of long eyelashes shields its eyes, and it can close its nostrils during a sandstorm. Its broad, padded feet spread out on soft ground",
+   "keys": [
+    "double row of long eyelashes",
+    "close its nostrils",
+    "broad, padded feet spread out"
+   ],
+   "check": "Scan paragraph 4 for each option and cross out the ones you find.",
+   "why": "Paragraph 4 names the eyelashes, the nostrils and the feet, but never a layer of fat under the skin; paragraph 1 even says the rest of the body is not wrapped in a thick layer.",
+   "ws": [
+    [
+     "well protected against sun and sand",
+     "the list of protections starts here"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the camel \"can close its nostrils during a sandstorm\".",
+    "2": "Stated: its \"broad, padded feet spread out on soft ground\".",
+    "3": "Stated: \"A double row of long eyelashes shields its eyes\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find (or that the passage contradicts) is the answer.",
+   "trap": {
+    "bad": "A thick layer of fat under the skin",
+    "badNote": "Fat is discussed in the passage, so it feels familiar.",
+    "good": "Not mentioned as a protection",
+    "goodNote": "The fat is in the hump, and the passage says the rest of the body has no thick layer."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that a camel that has had very little food for a long time would probably have",
+  "options": [
+   "a body temperature that never changes",
+   "a hump that is filled with water",
+   "a thicker coat on its back",
+   "a smaller hump than a well-fed camel"
+  ],
+  "answer": 3,
+  "explanation": "If the hump is fat and the camel uses up that fat when it lacks food, a hungry camel will have less fat and so a smaller hump.",
+  "ex": {
+   "hint": "hump = fat; little food → fat is broken down for energy → less fat → smaller hump",
+   "evidence": "The hump is actually a large mass of fat. When food is scarce, the camel breaks down this fat to obtain energy.",
+   "keys": [
+    "large mass of fat",
+    "breaks down this fat"
+   ],
+   "check": "Combine two facts from paragraph 1: what the hump is made of, and what happens to it when food is lacking.",
+   "why": "If the hump is fat and the camel uses up that fat when it lacks food, a hungry camel will have less fat and so a smaller hump.",
+   "ws": [
+    [
+     "When food is scarce",
+     "the condition in the question"
+    ],
+    [
+     "breaks down this fat",
+     "the fat is used up"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 says the camel's temperature rises by day and falls at night, so it does change.",
+    "1": "The passage calls the idea that the hump holds water a myth.",
+    "2": "Nothing in the passage links a lack of food to a thicker coat."
+   },
+   "rule": "An inference is not stated directly but must follow from facts in the passage; combine two stated facts and take the logical next step.",
+   "trap": {
+    "bad": "a hump that is filled with water",
+    "badNote": "It repeats the popular belief from paragraph 1.",
+    "good": "a smaller hump than a well-fed camel",
+    "goodNote": "Fat that is used for energy is gone, so the hump shrinks."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how a camel limits the water it loses in its waste?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 describes the camel's small amounts of concentrated urine and its very dry dung, which show how it loses little water in its waste.",
+  "ex": {
+   "hint": "waste = urine and dung → \"very concentrated urine\" and dung \"very dry\" → paragraph 2",
+   "evidence": "producing small amounts of very concentrated urine, and its dung is very dry",
+   "keys": [
+    "very concentrated urine",
+    "dung is very dry"
+   ],
+   "check": "Think of words that mean waste (urine, dung) and scan each paragraph for them.",
+   "why": "Paragraph 2 describes the camel's small amounts of concentrated urine and its very dry dung, which show how it loses little water in its waste.",
+   "ws": [
+    [
+     "ability to save water",
+     "paragraph 2's topic is saving water"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 is about the hump and the fat stored in it.",
+    "2": "Paragraph 3 is about surviving dehydration and drinking, not about waste.",
+    "3": "Paragraph 4 is about protection against sun and sand."
+   },
+   "rule": "For location questions, turn the question's idea into words the passage might use, then match it to the paragraph's topic sentence and details.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Paragraph 3 is also about water and dehydration.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 mentions urine and dung."
+   }
+  },
+  "passage": "R27-P1",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the submarine Alvin was designed for deep dives",
+   "Why hot springs form along volcanic ridges",
+   "How living communities survive around deep-sea vents without sunlight",
+   "The theory that life on Earth began in the deep ocean"
+  ],
+  "answer": 2,
+  "explanation": "The passage describes the discovery of animal communities at deep-sea vents, how the vents form, and how these animals get energy from chemicals instead of sunlight.",
+  "ex": {
+   "hint": "P1 animals found at vents → P2 how vents form → P3 energy from chemicals, not sunlight → P4 tube worms and bacteria → life at vents",
+   "evidence": "The vent animals instead rely on bacteria that obtain energy from chemicals",
+   "keys": [
+    "rely on bacteria that obtain energy from chemicals"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that ties all four together.",
+   "why": "The passage describes the discovery of animal communities at deep-sea vents, how the vents form, and how these animals get energy from chemicals instead of sunlight.",
+   "ws": [
+    [
+     "something that no one had predicted",
+     "the surprising life at the vents is the real subject"
+    ],
+    [
+     "Sunlight, however, never reaches",
+     "the passage explains how life survives without light"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow and not stated: Alvin is only named in paragraph 1; its design is never described.",
+    "1": "Too narrow: how vents form is the subject of paragraph 2 only.",
+    "3": "Too narrow: the origin of life is raised only in the last sentence."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one sentence.",
+   "trap": {
+    "bad": "Why hot springs form along volcanic ridges",
+    "badNote": "Paragraph 2 explains this in detail, so it looks central.",
+    "good": "How life survives around vents without sunlight",
+    "goodNote": "Paragraphs 1, 3 and 4 are all about the animals and their energy."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"predicted\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "expected",
+   "photographed",
+   "feared",
+   "explained"
+  ],
+  "answer": 0,
+  "explanation": "The hot springs were expected by theory, but the animals were a surprise; to predict something is to say or expect ahead of time that it will happen.",
+  "ex": {
+   "hint": "The scientists looked for springs \"according to theory\" but found animals \"no one had predicted\" → no one expected them → expected",
+   "evidence": "they also found something that no one had predicted",
+   "keys": [
+    "no one had predicted"
+   ],
+   "check": "Look at the contrast between what theory said they would find and what they actually found.",
+   "why": "The hot springs were expected by theory, but the animals were a surprise; to predict something is to say or expect ahead of time that it will happen.",
+   "ws": [
+    [
+     "according to theory",
+     "scientists expected certain things in advance"
+    ],
+    [
+     "but they also found",
+     "contrast: something beyond what was expected"
+    ]
+   ],
+   "others": {
+    "1": "Nothing in the passage is about taking pictures; the animals were a surprise, not something recorded earlier.",
+    "2": "Nothing suggests the scientists were afraid of animals; the point is that nobody knew they were there.",
+    "3": "\"Explained\" would mean someone already understood the animals, which the surprise rules out."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the sentence.",
+   "trap": {
+    "bad": "explained",
+    "badNote": "Theories explain things, and \"theory\" appears in the same paragraph.",
+    "good": "expected",
+    "goodNote": "\"No one had predicted\" = it was a surprise; nobody expected it."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": "predicted"
+ },
+ {
+  "id": "R27-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that the 1977 expedition",
+  "options": [
+   "was not originally prepared to study living things",
+   "was led by biologists searching for new species",
+   "failed to find the hot springs it was looking for",
+   "took place in shallow water close to the islands"
+  ],
+  "answer": 0,
+  "explanation": "The trip was planned by mostly geologists to study rocks and water, and it lacked supplies for preserving animals, so it was not prepared for biological work.",
+  "ex": {
+   "hint": "Team \"mostly of geologists\" + planned \"to study rocks and water\" + \"few proper supplies for preserving the animals\" → not ready to study life",
+   "evidence": "Because the trip had been planned to study rocks and water, the team had few proper supplies for preserving the animals it collected.",
+   "keys": [
+    "planned to study rocks and water",
+    "few proper supplies for preserving the animals"
+   ],
+   "check": "Find what the trip was planned for and what the team lacked.",
+   "why": "The trip was planned by mostly geologists to study rocks and water, and it lacked supplies for preserving animals, so it was not prepared for biological work.",
+   "ws": [
+    [
+     "made up mostly of geologists",
+     "the team's skills were in rocks, not animals"
+    ],
+    [
+     "Because",
+     "introduces the reason the team lacked supplies"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: the team was made up mostly of geologists searching for hot springs.",
+    "2": "Contradicted: \"The scientists did find the springs.\"",
+    "3": "Contradicted: they descended \"more than two kilometers,\" which is deep water."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that reverse or contradict the passage.",
+   "trap": {
+    "bad": "was led by biologists searching for new species",
+    "badNote": "The trip found new animals, so it seems biologists must have led it.",
+    "good": "was not prepared to study living things",
+    "goodNote": "Geologists + plan to study rocks + few supplies for animals."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"seeps\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "bursts",
+   "rushes",
+   "spreads",
+   "trickles"
+  ],
+  "answer": 3,
+  "explanation": "To seep is to flow slowly through small openings, which matches water passing down through cracks; \"trickles\" also means to flow slowly in small amounts.",
+  "ex": {
+   "hint": "Water goes \"down through cracks\" in rock → it moves slowly through small openings → trickles",
+   "evidence": "cold seawater seeps down through cracks in the ocean floor",
+   "keys": [
+    "seeps down through cracks"
+   ],
+   "check": "Think about how water would move through narrow cracks in solid rock.",
+   "why": "To seep is to flow slowly through small openings, which matches water passing down through cracks; \"trickles\" also means to flow slowly in small amounts.",
+   "ws": [
+    [
+     "through cracks",
+     "narrow openings → slow movement"
+    ]
+   ],
+   "others": {
+    "0": "\"Bursts\" suggests a sudden, violent movement, the opposite of slow flow through cracks.",
+    "1": "\"Rushes\" means moving very fast, which does not fit water slowly entering rock.",
+    "2": "\"Spreads\" means moving outward over an area, not passing down through narrow cracks."
+   },
+   "rule": "Use the words around the target word; here \"through cracks\" shows the kind of movement.",
+   "trap": {
+    "bad": "rushes",
+    "badNote": "Later the hot water \"pours out,\" which sounds fast, so a fast verb seems to fit.",
+    "good": "trickles",
+    "goodNote": "Going down is slow seeping; only coming up is pouring."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": "seeps"
+ },
+ {
+  "id": "R27-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the water at a vent does not turn to steam because",
+  "options": [
+   "it contains large amounts of dissolved minerals",
+   "it is cooled by magma beneath the crust",
+   "it flows through very narrow cracks in the rock",
+   "the deep ocean presses on it with great force"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the water stays liquid \"under the enormous pressure of the deep ocean\"; great pressure is the ocean pressing with great force.",
+  "ex": {
+   "hint": "\"Under the enormous pressure of the deep ocean\" ... \"without turning to steam\" → pressure is the reason",
+   "evidence": "Under the enormous pressure of the deep ocean, this water can become far hotter than the boiling point at the surface without turning to steam.",
+   "keys": [
+    "Under the enormous pressure of the deep ocean",
+    "without turning to steam"
+   ],
+   "check": "Scan paragraph 2 for the word \"steam\" and read the phrase that comes before it.",
+   "why": "The passage says the water stays liquid \"under the enormous pressure of the deep ocean\"; great pressure is the ocean pressing with great force.",
+   "ws": [
+    [
+     "Under the enormous pressure",
+     "names the condition that keeps water from boiling"
+    ]
+   ],
+   "others": {
+    "0": "True that the water carries minerals, but the passage does not give this as the reason it stays liquid.",
+    "1": "Reversed: the magma heats the water; it does not cool it.",
+    "2": "The cracks are where seawater goes down, not the reason the hot water stays liquid."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and read the exact sentence around it.",
+   "trap": {
+    "bad": "it contains large amounts of dissolved minerals",
+    "badNote": "Minerals are mentioned in the sentence just before, so they seem connected.",
+    "good": "the deep ocean presses on it with great force",
+    "goodNote": "\"Enormous pressure\" is the stated reason."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention plants and algae in paragraph 3?",
+  "options": [
+   "To show that vent animals feed on plants that grow near the vents",
+   "To explain how algae were carried down to the deep seafloor",
+   "To describe the usual source of energy for life, which vents lack",
+   "To argue that photosynthesis is more efficient than chemosynthesis"
+  ],
+  "answer": 2,
+  "explanation": "Plants and algae illustrate how most communities get energy from sunlight; the author then says sunlight never reaches the vents, so this sets up the contrast with chemosynthesis.",
+  "ex": {
+   "hint": "plants/algae use light → \"Sunlight, however, never reaches the deep seafloor\" → the normal energy source, set up as a contrast",
+   "evidence": "On land and in the upper ocean, plants and algae capture the energy of light through photosynthesis, and animals eat the plants or one another. Sunlight, however, never reaches the deep seafloor.",
+   "keys": [
+    "capture the energy of light",
+    "Sunlight, however, never reaches"
+   ],
+   "check": "Read the sentence after the mention of plants and algae and see what it contrasts with.",
+   "why": "Plants and algae illustrate how most communities get energy from sunlight; the author then says sunlight never reaches the vents, so this sets up the contrast with chemosynthesis.",
+   "ws": [
+    [
+     "however",
+     "contrast: the usual pattern does not apply at the vents"
+    ],
+    [
+     "depends ultimately on sunlight",
+     "the normal rule the example illustrates"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: sunlight never reaches the seafloor, so no plants grow there; vent animals rely on bacteria.",
+    "1": "The passage never says algae reached the seafloor.",
+    "3": "The passage compares where energy comes from, not which process is more efficient."
+   },
+   "rule": "For author's purpose questions, ask what job the example does in the paragraph, often to set up a contrast or support a point.",
+   "trap": {
+    "bad": "To show that vent animals feed on plants",
+    "badNote": "The sentence says animals \"eat the plants,\" which seems to describe vent animals.",
+    "good": "To describe the usual energy source that vents lack",
+    "goodNote": "\"However\" shows the vents are the exception."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 4, the giant tube worm takes all of the following from the water EXCEPT",
+  "options": [
+   "oxygen",
+   "dissolved metals",
+   "carbon dioxide",
+   "hydrogen sulfide"
+  ],
+  "answer": 1,
+  "explanation": "The worm absorbs oxygen, carbon dioxide, and hydrogen sulfide; dissolved metals appear in paragraph 2 as material that builds chimneys, not as something the worm takes in.",
+  "ex": {
+   "hint": "P4 list: oxygen ✓, carbon dioxide ✓, hydrogen sulfide ✓; metals are from P2 (chimneys) → not taken by the worm",
+   "evidence": "the worm supplies them with oxygen, carbon dioxide, and hydrogen sulfide, which it absorbs from the water through its bright red plume",
+   "keys": [
+    "oxygen, carbon dioxide, and hydrogen sulfide",
+    "absorbs from the water"
+   ],
+   "check": "Find the list of things the worm absorbs and tick off each option.",
+   "why": "The worm absorbs oxygen, carbon dioxide, and hydrogen sulfide; dissolved metals appear in paragraph 2 as material that builds chimneys, not as something the worm takes in.",
+   "ws": [
+    [
+     "absorbs from the water",
+     "introduces what the worm takes in"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the worm supplies its bacteria with \"oxygen\" taken from the water.",
+    "2": "Stated: \"carbon dioxide\" is in the list of what the worm absorbs.",
+    "3": "Stated: \"hydrogen sulfide\" is in the list of what the worm absorbs."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the answer is the one left over.",
+   "trap": {
+    "bad": "hydrogen sulfide",
+    "badNote": "It is a chemical from the vent water, so it may seem too unusual to be in the list.",
+    "good": "dissolved metals",
+    "goodNote": "Metals belong to the chimneys in paragraph 2, not to the worm."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 4 refers to",
+  "options": [
+   "giant tube worms",
+   "bacteria",
+   "crabs",
+   "minerals"
+  ],
+  "answer": 1,
+  "explanation": "The worm supplies the bacteria living inside it with what they need; \"the bacteria, in turn\" then give back nutrients.",
+  "ex": {
+   "hint": "\"billions of bacteria live inside a special organ ..., and the worm supplies them\" → the worm feeds the bacteria",
+   "evidence": "billions of bacteria live inside a special organ in its body, and the worm supplies them with oxygen",
+   "keys": [
+    "billions of bacteria",
+    "supplies them"
+   ],
+   "check": "Look back to the nearest plural noun before \"them\" that the worm could give oxygen to.",
+   "why": "The worm supplies the bacteria living inside it with what they need; \"the bacteria, in turn\" then give back nutrients.",
+   "ws": [
+    [
+     "in turn",
+     "confirms a two-way exchange between the worm and the bacteria"
+    ]
+   ],
+   "others": {
+    "0": "The worm is the one doing the supplying, so \"them\" cannot be the worms themselves.",
+    "2": "Crabs are mentioned later and live around the vents, not inside the worm.",
+    "3": "Minerals are in paragraph 2; the worm supplies living bacteria, not rock material."
+   },
+   "rule": "For reference questions, find the nearest noun that agrees in number and makes sense when put in place of the pronoun.",
+   "trap": {
+    "bad": "giant tube worms",
+    "badNote": "The worm is the main subject of the paragraph, so it seems the natural choice.",
+    "good": "bacteria",
+    "goodNote": "The worm cannot supply itself; it supplies the bacteria in its organ."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": "supplies them"
+ },
+ {
+  "id": "R27-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that an adult giant tube worm would most likely die if",
+  "options": [
+   "it lost contact with sunlight",
+   "it stopped catching smaller animals",
+   "the bacteria in its body were removed",
+   "clams and crabs moved away from the vent"
+  ],
+  "answer": 2,
+  "explanation": "The worm cannot eat, and its bacteria make the nutrients that keep it alive, so losing the bacteria would leave it with no food.",
+  "ex": {
+   "hint": "No mouth, no digestive system + bacteria \"produce the nutrients that keep their host alive\" → without bacteria, no food",
+   "evidence": "The bacteria, in turn, produce the nutrients that keep their host alive.",
+   "keys": [
+    "produce the nutrients that keep their host alive"
+   ],
+   "check": "Ask where the worm gets its food if it has no mouth.",
+   "why": "The worm cannot eat, and its bacteria make the nutrients that keep it alive, so losing the bacteria would leave it with no food.",
+   "ws": [
+    [
+     "no mouth and no digestive system",
+     "the worm cannot feed itself"
+    ],
+    [
+     "keep their host alive",
+     "the worm's survival depends on the bacteria"
+    ]
+   ],
+   "others": {
+    "0": "The worm lives where sunlight never reaches, so it does not depend on light.",
+    "1": "With no mouth or digestive system, the worm does not catch or eat animals.",
+    "3": "Clams and crabs only live nearby; nothing says the worm depends on them."
+   },
+   "rule": "An inference question asks what must be true from the facts given; combine two stated facts to reach the answer.",
+   "trap": {
+    "bad": "it lost contact with sunlight",
+    "badNote": "Most living things need sunlight, so this sounds like a general truth.",
+    "good": "the bacteria in its body were removed",
+    "goodNote": "Its only food comes from the bacteria."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how Alvin was repaired after its 1977 dive",
+   "the way photosynthesis works in ocean algae",
+   "methods for preserving deep-sea animals",
+   "ideas about whether life first began near vents"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by raising the idea that life may have begun at vents, so the next paragraph would most likely explore that idea.",
+  "ex": {
+   "hint": "Last sentence: researchers ask \"whether life on Earth itself might have begun in similar places\" → next: that question",
+   "evidence": "Such partnerships have led some researchers to ask whether life on Earth itself might have begun in similar places.",
+   "keys": [
+    "whether life on Earth itself might have begun in similar places"
+   ],
+   "check": "Read the last sentence of the passage and ask what question it opens.",
+   "why": "The passage ends by raising the idea that life may have begun at vents, so the next paragraph would most likely explore that idea.",
+   "ws": [
+    [
+     "have led some researchers to ask",
+     "a new question is being introduced for discussion"
+    ]
+   ],
+   "others": {
+    "0": "The 1977 dive belongs to paragraph 1, and repairs are never mentioned.",
+    "1": "Photosynthesis was covered briefly in paragraph 3; the passage has moved past it.",
+    "2": "Preserving animals was a small point in paragraph 1, far from where the passage ends."
+   },
+   "rule": "The following paragraph usually continues the idea in the last sentence, not an earlier detail.",
+   "trap": {
+    "bad": "methods for preserving deep-sea animals",
+    "badNote": "Paragraph 1 mentions the lack of supplies, so it seems a likely follow-up.",
+    "good": "whether life first began near vents",
+    "goodNote": "The last sentence opens exactly this question."
+   }
+  },
+  "passage": "R27-P2",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The scientific discoveries that have been made in Antarctica",
+   "The international treaty that governs the use of Antarctica",
+   "Why people live at Antarctic research stations and what life there is like",
+   "How space agencies prepare astronauts for long missions in space"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces the research stations, paragraph 2 explains why scientists go there, and paragraphs 3 and 4 describe the practical and psychological sides of living there, so the passage is about the stations and life at them.",
+  "ex": {
+   "hint": "P1 stations + P2 why scientists come + P3 support and supplies + P4 psychological challenges → life at the stations",
+   "evidence": "Dozens of nations maintain research stations on the continent, ranging from small huts on the coast to sprawling settlements with laboratories, workshops, and runways.",
+   "keys": [
+    "maintain research stations"
+   ],
+   "check": "Read the first sentence of every paragraph and find the one idea that ties all four together.",
+   "why": "Paragraph 1 introduces the research stations, paragraph 2 explains why scientists go there, and paragraphs 3 and 4 describe the practical and psychological sides of living there, so the passage is about the stations and life at them.",
+   "ws": [
+    [
+     "research stations",
+     "the subject every paragraph returns to"
+    ],
+    [
+     "station life",
+     "paragraph 4 names the topic directly"
+    ]
+   ],
+   "others": {
+    "0": "Discoveries such as the ozone hole appear only in paragraph 2, too narrow for the whole passage.",
+    "1": "The treaty is mentioned in a single sentence of paragraph 1 as background.",
+    "3": "Space agencies appear only in the last sentence, as one application of studying winter crews."
+   },
+   "rule": "The main idea must cover every paragraph; an option that matches only one paragraph or one sentence is too narrow.",
+   "trap": {
+    "bad": "The scientific discoveries that have been made in Antarctica",
+    "badNote": "Science is a big theme and paragraph 2 is full of it.",
+    "good": "Why people live at the stations and what life there is like",
+    "goodNote": "Paragraphs 3 and 4 are about supplies, support staff and isolation, not discoveries."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sprawling\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "extensive",
+   "crowded",
+   "temporary",
+   "isolated"
+  ],
+  "answer": 0,
+  "explanation": "The stations range from small huts to settlements big enough to hold laboratories, workshops and runways, so \"sprawling\" means spread over a large area, that is, extensive.",
+  "ex": {
+   "hint": "Contrast \"small huts\" ↔ \"sprawling settlements\" → large, spread out",
+   "evidence": "ranging from small huts on the coast to sprawling settlements with laboratories, workshops, and runways",
+   "keys": [
+    "small huts",
+    "sprawling settlements"
+   ],
+   "check": "Look at the \"ranging from ... to ...\" pattern: the word is the opposite end of the range from \"small huts.\"",
+   "why": "The stations range from small huts to settlements big enough to hold laboratories, workshops and runways, so \"sprawling\" means spread over a large area, that is, extensive.",
+   "ws": [
+    [
+     "ranging from ... to",
+     "signals two opposite ends of a scale"
+    ],
+    [
+     "laboratories, workshops, and runways",
+     "many facilities → large size"
+    ]
+   ],
+   "others": {
+    "1": "\"Crowded\" describes many people in a small space; the contrast is about size, not how full the place is.",
+    "2": "Nothing says these settlements are temporary; they keep running all year.",
+    "3": "All Antarctic stations are remote, so \"isolated\" does not contrast with \"small huts.\""
+   },
+   "rule": "For vocabulary questions, use the context clues around the word (contrast, examples, ranges) and test each option in the sentence.",
+   "trap": {
+    "bad": "crowded",
+    "badNote": "Sprawling cities are often busy, so \"crowded\" feels related.",
+    "good": "extensive",
+    "goodNote": "The word is paired against \"small,\" so it is about size."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": "sprawling"
+ },
+ {
+  "id": "R27-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens at Antarctic stations as winter approaches?",
+  "options": [
+   "Several thousand new workers arrive.",
+   "The stations are closed until spring.",
+   "The sun remains above the horizon all day.",
+   "Most people leave, and small crews remain."
+  ],
+  "answer": 3,
+  "explanation": "The passage says most people leave as winter approaches and small crews stay behind to keep the stations running.",
+  "ex": {
+   "hint": "\"as winter approaches, most of them depart, leaving small crews behind\"",
+   "evidence": "as winter approaches, most of them depart, leaving small crews behind to keep the stations running until spring",
+   "keys": [
+    "most of them depart",
+    "leaving small crews behind"
+   ],
+   "check": "Scan paragraph 1 for the word \"winter\" and read that clause carefully.",
+   "why": "The passage says most people leave as winter approaches and small crews stay behind to keep the stations running.",
+   "ws": [
+    [
+     "as winter approaches",
+     "the time the question asks about"
+    ],
+    [
+     "leaving small crews behind",
+     "some people stay"
+    ]
+   ],
+   "others": {
+    "0": "Several thousand people arrive during the summer, not as winter approaches.",
+    "1": "The stations are not closed; small crews keep them running until spring.",
+    "2": "Constant daylight belongs to the summer, not to the approach of winter."
+   },
+   "rule": "For stated-detail questions, find the key word from the question in the passage and match the option to that exact sentence, not to nearby sentences about a different time.",
+   "trap": {
+    "bad": "The stations are closed until spring.",
+    "badNote": "\"until spring\" appears in the same sentence, so it looks right.",
+    "good": "Most people leave, and small crews remain.",
+    "goodNote": "The crews stay \"to keep the stations running,\" so nothing closes."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a subject of scientific research in Antarctica?",
+  "options": [
+   "Changes in the atmosphere over long periods",
+   "The thinning of the ozone layer",
+   "Volcanic activity beneath the ice sheet",
+   "The survival of animals in a harsh climate"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 mentions ancient air and atmospheric change, the ozone layer and how animals survive, but it never mentions volcanoes or any activity beneath the ice.",
+  "ex": {
+   "hint": "Tick off each option in paragraph 2: ancient air ✓, ozone ✓, penguins and seals ✓, volcanoes ✗",
+   "evidence": "Cores drilled from its ice sheet preserve tiny bubbles of ancient air, allowing researchers to reconstruct how the atmosphere has changed over hundreds of thousands of years. The cold, dry air above the high interior plateau is ideal for certain kinds of astronomy. Measurements at a British station in the 1980s first revealed the thinning of the ozone layer known as the ozone hole. Biologists, meanwhile, study how penguins, seals, and microscopic organisms survive",
+   "keys": [
+    "how the atmosphere has changed",
+    "the thinning of the ozone layer",
+    "penguins, seals, and microscopic organisms survive"
+   ],
+   "check": "Go through paragraph 2 and cross off each option that the passage names; the one left is the answer.",
+   "why": "Paragraph 2 mentions ancient air and atmospheric change, the ozone layer and how animals survive, but it never mentions volcanoes or any activity beneath the ice.",
+   "ws": [
+    [
+     "meanwhile",
+     "adds one more research area to the list"
+    ],
+    [
+     "ice sheet",
+     "the ice is mentioned only as a source of cores, not volcanoes"
+    ]
+   ],
+   "others": {
+    "0": "Stated: ice cores let researchers reconstruct how the atmosphere has changed over hundreds of thousands of years.",
+    "1": "Stated: a British station first revealed the thinning of the ozone layer.",
+    "3": "Stated: biologists study how penguins, seals and microscopic organisms survive in a harsh environment."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; check each one against the text and choose the one you cannot find.",
+   "trap": {
+    "bad": "Changes in the atmosphere over long periods",
+    "badNote": "The option paraphrases 'ice cores ... ancient air', so a test-taker scanning for the word 'atmosphere' may not match it at first, but it is stated.",
+    "good": "Volcanic activity beneath the ice sheet",
+    "goodNote": "\"Ice sheet\" is in the passage, but nothing about volcanoes is."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"itself\" in paragraph 3 refers to",
+  "options": [
+   "fuel",
+   "drinking water",
+   "the summer",
+   "melting snow"
+  ],
+  "answer": 3,
+  "explanation": "\"A process\" renames \"melting snow,\" and \"itself\" stresses that this process also uses fuel, so \"itself\" refers to melting snow.",
+  "ex": {
+   "hint": "\"melting snow, a process that itself consumes fuel\" → the process = melting snow",
+   "evidence": "drinking water is often obtained by melting snow, a process that itself consumes fuel",
+   "keys": [
+    "melting snow",
+    "a process that itself"
+   ],
+   "check": "Find the noun that \"a process\" renames; \"itself\" points back to that process.",
+   "why": "\"A process\" renames \"melting snow,\" and \"itself\" stresses that this process also uses fuel, so \"itself\" refers to melting snow.",
+   "ws": [
+    [
+     "a process",
+     "an appositive that renames the action just before it"
+    ],
+    [
+     "itself",
+     "points back to the same noun as \"a process\""
+    ]
+   ],
+   "others": {
+    "0": "Fuel is what the process consumes, not the thing that does the consuming.",
+    "1": "Drinking water is the result of the process; water does not consume fuel.",
+    "2": "The summer is when supplies arrive; it is not a process."
+   },
+   "rule": "For a reference question, replace the pronoun with each option and keep the one that makes the sentence say what the author means.",
+   "trap": {
+    "bad": "drinking water",
+    "badNote": "It is the subject of the clause, so it seems the obvious antecedent.",
+    "good": "melting snow",
+    "goodNote": "\"a process\" must be an action, and melting snow is the action."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": "itself"
+ },
+ {
+  "id": "R27-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fragile\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "easily damaged",
+   "extremely cold",
+   "largely unexplored",
+   "rapidly changing"
+  ],
+  "answer": 0,
+  "explanation": "Waste is removed to protect the environment, which only makes sense if the environment can be harmed easily, so \"fragile\" means easily damaged.",
+  "ex": {
+   "hint": "\"To protect the fragile environment ... waste is shipped back\" → needs protection → easily damaged",
+   "evidence": "To protect the fragile environment, much of the stations' waste is shipped back off the continent rather than discarded.",
+   "keys": [
+    "To protect the fragile environment"
+   ],
+   "check": "Ask why waste is shipped away; the purpose \"to protect\" tells you what kind of environment it is.",
+   "why": "Waste is removed to protect the environment, which only makes sense if the environment can be harmed easily, so \"fragile\" means easily damaged.",
+   "ws": [
+    [
+     "To protect",
+     "purpose: the thing must be at risk of harm"
+    ],
+    [
+     "rather than discarded",
+     "care is taken not to pollute"
+    ]
+   ],
+   "others": {
+    "1": "Antarctica is cold, but coldness is not a reason to ship waste off the continent.",
+    "2": "The passage does not say the environment is unexplored; the point is protection.",
+    "3": "Nothing in the sentence is about the speed of change."
+   },
+   "rule": "Use the logic of the sentence (purpose, cause, contrast) to test which option fits; a fact that is true of the place is not automatically the meaning of the word.",
+   "trap": {
+    "bad": "extremely cold",
+    "badNote": "It is true of Antarctica, so it sounds right.",
+    "good": "easily damaged",
+    "goodNote": "\"To protect\" shows the environment can be harmed."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": "fragile"
+ },
+ {
+  "id": "R27-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that members of a winter crew",
+  "options": [
+   "could not easily be flown out in an emergency",
+   "are made up mostly of visiting scientists",
+   "receive new supplies every few weeks",
+   "are chosen without regard to personality"
+  ],
+  "answer": 0,
+  "explanation": "If aircraft cannot land in winter, a crew member who becomes ill or injured cannot be flown out quickly, which is what option A states.",
+  "ex": {
+   "hint": "\"cut off ... because aircraft cannot safely land\" → no quick way out",
+   "evidence": "Winter crews may spend months in near-total darkness, cut off from the outside world because aircraft cannot safely land.",
+   "keys": [
+    "cut off from the outside world",
+    "aircraft cannot safely land"
+   ],
+   "check": "Find what paragraph 4 says about aircraft in winter and think about what that means if someone needs to leave.",
+   "why": "If aircraft cannot land in winter, a crew member who becomes ill or injured cannot be flown out quickly, which is what option A states.",
+   "ws": [
+    [
+     "cut off",
+     "no contact or travel in or out"
+    ],
+    [
+     "cannot safely land",
+     "no flights during winter"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 3 says most residents are support personnel, and nothing says winter crews are mostly scientists.",
+    "2": "Supplies arrive during the summer, and aircraft cannot land in winter, so regular deliveries are impossible.",
+    "3": "Candidates for winter duty are \"screened with care,\" which suggests personality does matter."
+   },
+   "rule": "An inference must follow directly from stated facts; reject options that the passage contradicts or that need extra information.",
+   "trap": {
+    "bad": "receive new supplies every few weeks",
+    "badNote": "Paragraph 3 says supplies arrive by aircraft, so it seems possible.",
+    "good": "could not easily be flown out in an emergency",
+    "goodNote": "Flights come only in summer; in winter aircraft cannot land."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention space agencies in paragraph 4?",
+  "options": [
+   "To suggest that Antarctic stations were designed by astronauts",
+   "To show that life at the stations can teach lessons for long space missions",
+   "To explain how supplies are delivered to the most remote stations",
+   "To point out that astronomy is the main science studied in Antarctica"
+  ],
+  "answer": 1,
+  "explanation": "The author notes that winter isolation is like a long space voyage, so space agencies study winter crews to learn how astronauts might cope; the mention shows the stations offer lessons for space missions.",
+  "ex": {
+   "hint": "\"Because these conditions resemble ... space agencies have studied winter crews to learn how ... astronauts might cope\"",
+   "evidence": "Because these conditions resemble those of a long voyage through space, space agencies have studied winter crews to learn how future astronauts might cope with extended isolation.",
+   "keys": [
+    "resemble those of a long voyage through space",
+    "to learn how future astronauts might cope"
+   ],
+   "check": "Read the whole sentence with \"space agencies\" and ask what point it adds to the paragraph about isolation.",
+   "why": "The author notes that winter isolation is like a long space voyage, so space agencies study winter crews to learn how astronauts might cope; the mention shows the stations offer lessons for space missions.",
+   "ws": [
+    [
+     "resemble",
+     "signals a comparison between two situations"
+    ],
+    [
+     "to learn how",
+     "signals the purpose of the study"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says astronauts designed the stations; agencies study the crews, not the buildings.",
+    "2": "Supply deliveries are discussed in paragraph 3, not in the sentence about space agencies.",
+    "3": "Astronomy is one research area in paragraph 2, and the passage never calls it the main one."
+   },
+   "rule": "For author's-purpose questions, ask what job the detail does in its paragraph (example, comparison, support); the answer states that job, not just a fact near it.",
+   "trap": {
+    "bad": "To point out that astronomy is the main science studied in Antarctica",
+    "badNote": "Space and astronomy feel related, and astronomy appears earlier.",
+    "good": "To show station life teaches lessons for space missions",
+    "goodNote": "The sentence compares winter isolation with a long voyage through space."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe a discovery about Earth's upper atmosphere?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "The ozone layer is part of the upper atmosphere, and the discovery of its thinning is described in paragraph 2, the paragraph about scientific research.",
+  "ex": {
+   "hint": "Ozone layer = upper atmosphere → the research paragraph",
+   "evidence": "Measurements at a British station in the 1980s first revealed the thinning of the ozone layer known as the ozone hole.",
+   "keys": [
+    "first revealed",
+    "the ozone layer"
+   ],
+   "check": "Recall which paragraph lists the kinds of research done in Antarctica and scan it for a discovery.",
+   "why": "The ozone layer is part of the upper atmosphere, and the discovery of its thinning is described in paragraph 2, the paragraph about scientific research.",
+   "ws": [
+    [
+     "first revealed",
+     "signals a discovery"
+    ],
+    [
+     "ozone hole",
+     "the name of the discovery"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 introduces the stations, the treaty and the seasonal population; no discovery is described.",
+    "2": "Paragraph 3 mentions wind and snow but describes supplies, staff and buildings, not a discovery.",
+    "3": "Paragraph 4 is about psychological challenges and space agencies, not the atmosphere."
+   },
+   "rule": "For location questions, match the idea in the question to a paraphrase in one paragraph; words like \"air\" or \"wind\" elsewhere are not enough.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It talks about \"fierce winds,\" which sound like the atmosphere.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 describes a discovery, the ozone hole."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in paragraph 4 organized?",
+  "options": [
+   "A series of events is presented in the order in which they occurred.",
+   "Two types of research stations are compared and contrasted.",
+   "A theory about isolation is proposed and then rejected.",
+   "A problem is described, and then responses to it are given."
+  ],
+  "answer": 3,
+  "explanation": "The paragraph first describes psychological problems of winter isolation and then, after \"For this reason,\" gives the ways stations deal with them: careful screening and morale-building rituals.",
+  "ex": {
+   "hint": "challenges (insomnia, conflicts) → \"For this reason\" → screening, rituals → problem then response",
+   "evidence": "For this reason, candidates for winter duty are usually screened with care, and crews cultivate rituals, such as an elaborate midwinter celebration, to sustain morale.",
+   "keys": [
+    "For this reason",
+    "screened with care",
+    "to sustain morale"
+   ],
+   "check": "Find the paragraph's turning point; the phrase \"For this reason\" shows how the second half relates to the first.",
+   "why": "The paragraph first describes psychological problems of winter isolation and then, after \"For this reason,\" gives the ways stations deal with them: careful screening and morale-building rituals.",
+   "ws": [
+    [
+     "challenges",
+     "announces a problem"
+    ],
+    [
+     "For this reason",
+     "links the problem to the actions taken in response"
+    ]
+   ],
+   "others": {
+    "0": "The paragraph describes general conditions, not events in time order.",
+    "1": "No two kinds of stations are compared in paragraph 4.",
+    "2": "No theory is proposed or rejected; the psychological effects are presented as real."
+   },
+   "rule": "For organization questions, look for transition phrases (for this reason, however, first, in contrast) that show how the parts of the paragraph connect.",
+   "trap": {
+    "bad": "A theory about isolation is proposed and then rejected.",
+    "badNote": "The paragraph discusses isolation, so a \"theory about isolation\" sounds close.",
+    "good": "A problem is described, and then responses to it are given.",
+    "goodNote": "\"For this reason\" introduces screening and rituals as responses."
+   }
+  },
+  "passage": "R27-P3",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The importance of the saguaro to desert animals",
+   "The changing pattern of rainfall in North American deserts",
+   "The reasons spines are the most valuable feature of cacti",
+   "The ways in which cacti gather, store, and conserve water"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 names three abilities (collecting, storing and keeping water), and the rest of the passage explains each one: roots and stem, spines, and CAM.",
+  "ex": {
+   "hint": "P1 = collect, store, lose little water; P2 = roots + stem; P3 = spines; P4 = CAM → how cacti manage water",
+   "evidence": "thanks to a set of adaptations that allow them to collect water rapidly, store it for long periods, and surrender as little of it as possible to the dry air",
+   "keys": [
+    "collect water rapidly",
+    "store it for long periods",
+    "surrender as little of it as possible"
+   ],
+   "check": "Read the last sentence of paragraph 1, which previews the whole passage, then the first sentence of each later paragraph.",
+   "why": "Paragraph 1 names three abilities (collecting, storing and keeping water), and the rest of the passage explains each one: roots and stem, spines, and CAM.",
+   "ws": [
+    [
+     "illustrates the first two of these abilities",
+     "paragraph 2 covers collecting and storing"
+    ],
+    [
+     "Stored water would be of little value if the plant could not retain it",
+     "paragraphs 3-4 cover keeping water"
+    ]
+   ],
+   "others": {
+    "0": "Animals appear only once, in the sentence about spines deterring them; the saguaro is an example of water storage, not a food source.",
+    "1": "The passage says rain falls only a few times a year, but it never discusses changes in rainfall.",
+    "2": "Spines are one adaptation in paragraph 3; the author calls CAM perhaps the most ingenious one, so spines are not the focus."
+   },
+   "rule": "The main idea must fit every paragraph. An answer built on one paragraph is too narrow, and one about a side detail is off topic.",
+   "trap": {
+    "bad": "The reasons spines are the most valuable feature of cacti",
+    "badNote": "Spines are the best-known part of a cactus and fill a whole paragraph.",
+    "good": "All the ways cacti handle water",
+    "goodNote": "Spines are only one of several adaptations; roots, stem and CAM get equal space."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"flourish\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "thrive",
+   "spread out",
+   "struggle",
+   "gather"
+  ],
+  "answer": 0,
+  "explanation": "Cacti are contrasted with plants that would wither, so to flourish means the opposite: to grow well, or thrive.",
+  "ex": {
+   "hint": "\"by contrast\" with plants that \"wither\" → flourish = grow well",
+   "evidence": "Most plants lose large quantities of water through their leaves and would quickly wither in such a setting. Cacti, by contrast, flourish there",
+   "keys": [
+    "quickly wither",
+    "by contrast",
+    "flourish"
+   ],
+   "check": "Look for a contrast signal near the word and see what it is contrasted with.",
+   "why": "Cacti are contrasted with plants that would wither, so to flourish means the opposite: to grow well, or thrive.",
+   "ws": [
+    [
+     "by contrast",
+     "the word means the opposite of what came before"
+    ],
+    [
+     "wither",
+     "the idea it is contrasted with"
+    ]
+   ],
+   "others": {
+    "1": "Spreading out describes the roots in paragraph 2, not how well cacti do in the desert.",
+    "2": "Struggling is close to withering, the very idea that \"by contrast\" rejects.",
+    "3": "Cacti do gather water, but the word describes how successfully they live there, not an action of collecting."
+   },
+   "rule": "For vocabulary questions, use the nearby signal words. A contrast word (by contrast, whereas, unlike) tells you the meaning is the opposite of the other idea.",
+   "trap": {
+    "bad": "struggle",
+    "badNote": "The sentence is about a harsh place, so a word about difficulty feels natural.",
+    "good": "thrive",
+    "goodNote": "\"By contrast\" with wither means cacti do well, not badly."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": "flourish"
+ },
+ {
+  "id": "R27-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how does the saguaro's root system help the plant?",
+  "options": [
+   "It reaches deep underground to find a steady supply of water.",
+   "It stores water in thick roots for use during droughts.",
+   "It anchors the heavy stem firmly against strong desert winds.",
+   "It spreads widely near the surface to catch water from light rains."
+  ],
+  "answer": 3,
+  "explanation": "The passage says the roots are shallow but wide, so that the plant can absorb water from even a light shower before it evaporates.",
+  "ex": {
+   "hint": "roots \"only a few inches below the surface\" + \"spread outward\" → catch even a light shower",
+   "evidence": "Most of its roots lie only a few inches below the surface, but they spread outward in every direction, often as far as the plant is tall, so that the saguaro can absorb water from even a light shower before it evaporates",
+   "keys": [
+    "only a few inches below the surface",
+    "spread outward in every direction",
+    "absorb water from even a light shower"
+   ],
+   "check": "Scan paragraph 2 for the word \"roots\" and read the whole sentence, including the \"so that\" part.",
+   "why": "The passage says the roots are shallow but wide, so that the plant can absorb water from even a light shower before it evaporates.",
+   "ws": [
+    [
+     "so that",
+     "introduces the purpose of the root system"
+    ],
+    [
+     "but they spread outward",
+     "shallow, yet wide"
+    ]
+   ],
+   "others": {
+    "0": "This is the reverse of the passage: the roots lie only a few inches below the surface.",
+    "1": "The passage says water is stored in the spongy tissue of the stem, not in the roots.",
+    "2": "Anchoring against wind is never mentioned; the roots are described only in terms of absorbing water."
+   },
+   "rule": "For stated-detail questions, find the key word (here, roots) in the passage and choose the option that restates that sentence. Watch for options that reverse it or move a detail to the wrong part.",
+   "trap": {
+    "bad": "It reaches deep underground to find a steady supply of water.",
+    "badNote": "Many people expect desert plants to have deep roots.",
+    "good": "Shallow, wide roots catch brief rain",
+    "goodNote": "The passage says \"only a few inches below the surface.\""
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 in the phrase \"they gradually contract\" refers to",
+  "options": [
+   "the reserves",
+   "these pleats",
+   "long droughts",
+   "its roots"
+  ],
+  "answer": 1,
+  "explanation": "The sentence contrasts two stages: the pleats expand when the stem fills and contract when the water is used up, so \"they\" stands for the pleats.",
+  "ex": {
+   "hint": "What expands when the tissue fills and contracts when it empties? → the pleats",
+   "evidence": "As the tissue fills, these pleats expand, allowing the stem to swell without splitting; during long droughts, they gradually contract as the reserves are used up",
+   "keys": [
+    "these pleats expand",
+    "they gradually contract"
+   ],
+   "check": "Find the subject of the earlier, parallel clause (\"these pleats expand\") and test each option in place of \"they\".",
+   "why": "The sentence contrasts two stages: the pleats expand when the stem fills and contract when the water is used up, so \"they\" stands for the pleats.",
+   "ws": [
+    [
+     "expand",
+     "paired with contract: the same thing does both"
+    ],
+    [
+     "as the reserves are used up",
+     "the reserves are what is used, not what contracts"
+    ]
+   ],
+   "others": {
+    "0": "The reserves are used up; they are not what folds and contracts on the stem.",
+    "2": "Droughts are a time period; \"during long droughts\" tells when, and a drought cannot contract.",
+    "3": "The roots are in the previous sentences and do not expand or contract in this passage."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and read the sentence again. The right one matches in number and makes sense, and it is often the subject of a parallel clause just before.",
+   "trap": {
+    "bad": "the reserves",
+    "badNote": "\"The reserves\" comes closest after the pronoun and is plural.",
+    "good": "these pleats",
+    "goodNote": "Pleats expand, then they contract: the same subject in both halves."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": "they gradually contract"
+ },
+ {
+  "id": "R27-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conspicuous\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "noticeable",
+   "dangerous",
+   "delicate",
+   "ancient"
+  ],
+  "answer": 0,
+  "explanation": "Spines are the feature of a cactus that people see first, and conspicuous means easy to see or noticeable.",
+  "ex": {
+   "hint": "spines = the part everyone sees on a cactus → conspicuous = easy to notice",
+   "evidence": "here the cactus's most conspicuous feature, its spines, plays a part",
+   "keys": [
+    "most conspicuous feature",
+    "its spines"
+   ],
+   "check": "Read the phrase after the word: it names the feature, so ask what is true of spines that the word could describe.",
+   "why": "Spines are the feature of a cactus that people see first, and conspicuous means easy to see or noticeable.",
+   "ws": [
+    [
+     "most conspicuous feature, its spines",
+     "the word describes how spines stand out"
+    ]
+   ],
+   "others": {
+    "1": "Spines can hurt, and they deter animals, but conspicuous is about being seen, not about danger.",
+    "2": "Nothing in the passage suggests the spines are fragile; they are narrow and tough.",
+    "3": "The passage does not discuss the age of spines or of cacti."
+   },
+   "rule": "When the context gives a real-world example (here, spines), test each option on it, but choose the one that matches the word's meaning, not just any true fact about the example.",
+   "trap": {
+    "bad": "dangerous",
+    "badNote": "Spines are sharp, so \"dangerous\" fits what you know about them.",
+    "good": "noticeable",
+    "goodNote": "Conspicuous means easy to see; the spines are the most visible feature."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": "conspicuous"
+ },
+ {
+  "id": "R27-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that if cacti had broad, flat leaves, they would",
+  "options": [
+   "store more water in their stems",
+   "be better protected from animals",
+   "lose more water to the sun and wind",
+   "absorb more water through their roots"
+  ],
+  "answer": 2,
+  "explanation": "Spines lose almost no moisture because they are narrow; broad leaves would expose a large surface to sun and wind, so a cactus with them would lose more water.",
+  "ex": {
+   "hint": "narrow spines lose almost no water, \"whereas\" broad leaves expose a vast surface → more loss",
+   "evidence": "Being narrow, they lose almost no moisture, whereas broad, flat leaves would expose a vast surface to the sun and wind",
+   "keys": [
+    "lose almost no moisture",
+    "whereas broad, flat leaves would expose a vast surface"
+   ],
+   "check": "Find where the passage compares spines with broad leaves and see what the contrast implies.",
+   "why": "Spines lose almost no moisture because they are narrow; broad leaves would expose a large surface to sun and wind, so a cactus with them would lose more water.",
+   "ws": [
+    [
+     "whereas",
+     "contrast: leaves do the opposite of spines"
+    ],
+    [
+     "would expose a vast surface",
+     "more surface = more evaporation"
+    ]
+   ],
+   "others": {
+    "0": "Leaves are not linked to storage; water is stored in the stem whatever the plant's surface is like.",
+    "1": "The opposite is suggested: spines, not leaves, deter thirsty animals.",
+    "3": "Water absorption is done by the roots in paragraph 2 and has nothing to do with leaf shape."
+   },
+   "rule": "An inference goes one small step beyond the text. Use the passage's own contrast or cause and do not add outside ideas.",
+   "trap": {
+    "bad": "absorb more water through their roots",
+    "badNote": "It mentions water, the topic of the whole passage, so it sounds related.",
+    "good": "Broad leaves = more water lost",
+    "goodNote": "The contrast with \"lose almost no moisture\" points to greater loss."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a way in which spines help a cactus?",
+  "options": [
+   "They collect dew and guide it down to the roots.",
+   "They shade the surface of the stem.",
+   "They slow the movement of air across the stem.",
+   "They discourage animals from eating the plant."
+  ],
+  "answer": 0,
+  "explanation": "The passage says spines shade the stem, slow the air and deter animals, but it never says they collect dew or send water to the roots.",
+  "ex": {
+   "hint": "Tick off: shade ✓, slow the air ✓, deter animals ✓ → dew is not there",
+   "evidence": "Clustered densely, the spines also shade the stem and slow the air moving across it, so that a thin layer of humid air lingers next to the surface. In addition, they deter thirsty animals from biting into the moist flesh.",
+   "keys": [
+    "shade the stem",
+    "slow the air moving across it",
+    "deter thirsty animals"
+   ],
+   "check": "Find the sentences in paragraph 3 that list what the spines do and check each option against them.",
+   "why": "The passage says spines shade the stem, slow the air and deter animals, but it never says they collect dew or send water to the roots.",
+   "ws": [
+    [
+     "In addition",
+     "adds another function to the list"
+    ],
+    [
+     "also",
+     "another thing spines do"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the spines \"shade the stem.\"",
+    "2": "Stated: they \"slow the air moving across it.\"",
+    "3": "Stated: they \"deter thirsty animals from biting into the moist flesh.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage and cross it out when you find it. The one you cannot find is the answer.",
+   "trap": {
+    "bad": "They slow the movement of air across the stem.",
+    "badNote": "It sounds technical and unusual, so it can seem invented.",
+    "good": "Dew collection is never mentioned",
+    "goodNote": "Only shade, slower air and deterring animals are listed."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred about the carbon dioxide a cactus turns into sugar during the day?",
+  "options": [
+   "It enters the stem through stomata that open at sunrise.",
+   "It is produced by the roots from water stored underground.",
+   "It was taken in by the plant during the previous night.",
+   "It escapes through the spines along with water vapor."
+  ],
+  "answer": 2,
+  "explanation": "The pores are closed after sunrise, so the gas turned into sugar must be the stored carbon dioxide, which the plant absorbed the night before.",
+  "ex": {
+   "hint": "night: stomata open, CO2 stored → day: pores closed, stored gas released → the CO2 used by day came in at night",
+   "evidence": "Their stomata open in the cool of the night, and the carbon dioxide absorbed is stored as an organic acid. After sunrise the pores close, and the stored gas is released inside the stem",
+   "keys": [
+    "open in the cool of the night",
+    "After sunrise the pores close",
+    "the stored gas is released"
+   ],
+   "check": "Follow the order of events in paragraph 4: when the pores open, when they close, and where the gas used in sunlight comes from.",
+   "why": "The pores are closed after sunrise, so the gas turned into sugar must be the stored carbon dioxide, which the plant absorbed the night before.",
+   "ws": [
+    [
+     "in the cool of the night",
+     "when the gas is taken in"
+    ],
+    [
+     "After sunrise the pores close",
+     "no new gas enters by day"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the passage: the pores close after sunrise; they open at night.",
+    "1": "The roots are never linked to carbon dioxide; the gas enters through the stomata.",
+    "3": "The spines are not mentioned in paragraph 4, and the stored gas is released inside the stem, not into the air."
+   },
+   "rule": "When a passage describes a process, keep the steps in order. An inference often connects an early step with a later one that the passage does not link directly.",
+   "trap": {
+    "bad": "It enters the stem through stomata that open at sunrise.",
+    "badNote": "Most plants do open their stomata by day, as the passage says.",
+    "good": "Absorbed the night before",
+    "goodNote": "Cacti reverse the usual schedule: the pores close after sunrise."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the adaptations of cacti can best be described as",
+  "options": [
+   "doubtful",
+   "admiring",
+   "indifferent",
+   "disapproving"
+  ],
+  "answer": 1,
+  "explanation": "The author calls CAM \"the most ingenious adaptation\" and \"remarkably economical with water\", words that show admiration.",
+  "ex": {
+   "hint": "\"most ingenious\", \"remarkably economical\" → positive, impressed",
+   "evidence": "Perhaps the most ingenious adaptation, however, is chemical rather than structural.",
+   "keys": [
+    "most ingenious adaptation"
+   ],
+   "check": "Look for evaluative adjectives and adverbs the author uses about the adaptations.",
+   "why": "The author calls CAM \"the most ingenious adaptation\" and \"remarkably economical with water\", words that show admiration.",
+   "ws": [
+    [
+     "ingenious",
+     "very clever: strong praise"
+    ],
+    [
+     "remarkably economical",
+     "impressed by how little water is lost"
+    ]
+   ],
+   "others": {
+    "0": "The author presents the facts with confidence and never questions whether the adaptations work.",
+    "2": "Words like \"ingenious\" and \"remarkably\" show that the author is not neutral or uninterested.",
+    "3": "The author notes one cost (slow growth) but does not criticize the adaptations."
+   },
+   "rule": "For tone questions, collect the author's opinion words (ingenious, remarkably, unfortunately). A factual passage can still show a mild attitude through them.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "The passage is scientific and mostly factual, so it can seem to have no attitude.",
+    "good": "admiring",
+    "goodNote": "\"Most ingenious\" and \"remarkably\" are clear words of praise."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the history of scientific research on the saguaro",
+   "how desert animals obtain water from cactus flesh",
+   "the reasons saguaros grow more slowly than other cacti",
+   "other desert plants that use similar ways of saving water"
+  ],
+  "answer": 3,
+  "explanation": "The final sentence says other desert plants have found similar solutions, so the next paragraph will most likely describe those plants.",
+  "ex": {
+   "hint": "Last sentence: \"cacti are not the only desert plants\" → next = other desert plants",
+   "evidence": "Yet cacti are not the only desert plants to have hit upon such solutions.",
+   "keys": [
+    "not the only desert plants",
+    "such solutions"
+   ],
+   "check": "Read the last sentence of the passage: it usually introduces the next topic.",
+   "why": "The final sentence says other desert plants have found similar solutions, so the next paragraph will most likely describe those plants.",
+   "ws": [
+    [
+     "Yet",
+     "turns from cacti to something new"
+    ],
+    [
+     "not the only desert plants",
+     "points to other plants next"
+    ]
+   ],
+   "others": {
+    "0": "The passage never mentions research history, and the last sentence does not lead there.",
+    "1": "Animals are mentioned only as something spines keep away; the passage ends by pointing to other plants.",
+    "2": "Slow growth has already been explained in the previous sentence, as a cost of CAM, and it is not compared with other cacti."
+   },
+   "rule": "For following-topic questions, the last sentence is the bridge: choose the option that continues the new idea it opens.",
+   "trap": {
+    "bad": "the reasons saguaros grow more slowly than other cacti",
+    "badNote": "Slow growth comes in the sentence just before the end.",
+    "good": "Other desert plants with similar solutions",
+    "goodNote": "The very last sentence opens this new topic."
+   }
+  },
+  "passage": "R27-P4",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The causes of the dense fog along the coast of Chile",
+   "The methods space agencies use to design rovers for Mars",
+   "The construction of observatories on South American mountains",
+   "The reasons the Atacama is so dry and why it interests scientists"
+  ],
+  "answer": 3,
+  "explanation": "Paragraphs 1 and 2 explain the causes of the desert's extreme dryness, and paragraphs 3 to 5 explain why planetary scientists, microbiologists and astronomers study it, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "Paragraph 1-2: why so dry → paragraphs 3-5: why researchers value it → both halves",
+   "evidence": "Paradoxically, the very harshness that makes the Atacama inhospitable to most organisms is precisely what renders the desert valuable to researchers.",
+   "keys": [
+    "the very harshness",
+    "valuable to researchers"
+   ],
+   "check": "Read the first sentence of each paragraph and find an option that covers all five.",
+   "why": "Paragraphs 1 and 2 explain the causes of the desert's extreme dryness, and paragraphs 3 to 5 explain why planetary scientists, microbiologists and astronomers study it, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "Paradoxically",
+     "turn from the causes of dryness to its value for research"
+    ],
+    [
+     "natural laboratory",
+     "the conclusion that ties the passage together"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the fog is one detail at the end of paragraph 2.",
+    "1": "Too narrow: rover testing is one example in paragraph 3, and the passage does not describe how rovers are designed.",
+    "2": "Too narrow: observatories are mentioned only in paragraph 5."
+   },
+   "rule": "A main idea answer must cover every paragraph; options that match only one paragraph are too narrow.",
+   "trap": {
+    "bad": "The causes of the dense fog",
+    "badNote": "The fog is a vivid, named detail, so it sticks in memory.",
+    "good": "Why it is so dry and why scientists study it",
+    "goodNote": "It joins the first half (causes) and the second half (research)."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"contend\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "deny",
+   "doubt",
+   "claim",
+   "discover"
+  ],
+  "answer": 2,
+  "explanation": "To contend that something is true is to argue or assert it, so \"claim\" fits: the geologists put forward the view that the core has been dry for a very long time.",
+  "ex": {
+   "hint": "geologists contend that ... has remained arid → they state it as their view → claim",
+   "evidence": "some geologists contend that the region's core has remained arid for millions of years",
+   "keys": [
+    "contend that"
+   ],
+   "check": "Look at what follows \"contend\": a that-clause giving an opinion.",
+   "why": "To contend that something is true is to argue or assert it, so \"claim\" fits: the geologists put forward the view that the core has been dry for a very long time.",
+   "ws": [
+    [
+     "contend that",
+     "a verb of stating an opinion followed by the opinion"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: the geologists support the idea of long-lasting dryness, they do not reject it.",
+    "1": "The sentence presents the view as something they argue for, not something they question.",
+    "3": "\"Discover\" means find out something new; \"contend\" is about arguing a position, not finding it."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the sentence.",
+   "trap": {
+    "bad": "discover",
+    "badNote": "Scientists often discover things, so the word sounds right in a science context.",
+    "good": "claim",
+    "goodNote": "\"Contend that\" = argue that / claim that."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": "contend"
+ },
+ {
+  "id": "R27-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as causes of the Atacama's dryness EXCEPT",
+  "options": [
+   "a cold ocean current that cools the air above the sea",
+   "mountains that block moisture coming from the east",
+   "air that sinks and dries in a zone of high pressure",
+   "winds that carry moist coastal air far out to sea"
+  ],
+  "answer": 3,
+  "explanation": "The passage names the cold current, the Andes rain shadow and sinking air under high pressure; it never says that winds push coastal moisture out to sea.",
+  "ex": {
+   "hint": "Tick off each cause in paragraph 2: current ✓, Andes ✓, high pressure ✓, winds out to sea ✗",
+   "evidence": "The first circumstance is the cold Humboldt Current, which chills the air directly above the ocean. Because this cool layer lies beneath warmer air, a stable temperature inversion forms, and moist air cannot rise high enough to form rain clouds. To the east, the Andes intercept moisture carried by winds from the Amazon Basin, so the desert lies in a pronounced rain shadow. Finally, the region sits beneath a zone of persistent high pressure, where sinking air grows warmer and drier as it descends.",
+   "keys": [
+    "cold Humboldt Current",
+    "the Andes intercept moisture",
+    "sinking air grows warmer and drier"
+   ],
+   "check": "Find the three causes introduced by \"The first circumstance\", \"To the east\" and \"Finally\".",
+   "why": "The passage names the cold current, the Andes rain shadow and sinking air under high pressure; it never says that winds push coastal moisture out to sea.",
+   "ws": [
+    [
+     "The first circumstance",
+     "start of the list of causes"
+    ],
+    [
+     "Finally",
+     "the last cause in the list"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: the cold Humboldt Current \"chills the air directly above the ocean\".",
+    "1": "Mentioned: the Andes \"intercept moisture carried by winds from the Amazon Basin\", which lies to the east.",
+    "2": "Mentioned: in the high-pressure zone \"sinking air grows warmer and drier as it descends\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage and cross it out; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "a cold ocean current",
+    "badNote": "An ocean current cooling the air sounds like it would bring moisture, not dryness.",
+    "good": "winds carrying moist air out to sea",
+    "goodNote": "Winds appear only as carrying moisture from the Amazon, not out to sea."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"intercept\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "release",
+   "block",
+   "measure",
+   "produce"
+  ],
+  "answer": 1,
+  "explanation": "A rain shadow forms when mountains stop moist air before it reaches the land behind them, so the Andes block the moisture.",
+  "ex": {
+   "hint": "Andes intercept moisture → so the desert lies in a rain shadow → they stop it → block",
+   "evidence": "To the east, the Andes intercept moisture carried by winds from the Amazon Basin, so the desert lies in a pronounced rain shadow.",
+   "keys": [
+    "intercept moisture",
+    "rain shadow"
+   ],
+   "check": "Use the result clause after \"so\": the desert is in a rain shadow.",
+   "why": "A rain shadow forms when mountains stop moist air before it reaches the land behind them, so the Andes block the moisture.",
+   "ws": [
+    [
+     "so the desert lies in a pronounced rain shadow",
+     "result that shows the moisture does not get through"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: releasing moisture would bring rain, not a rain shadow.",
+    "2": "Mountains do not measure anything; the sentence is about stopping moisture.",
+    "3": "The Andes do not create the moisture; it is \"carried by winds from the Amazon Basin\"."
+   },
+   "rule": "Use cause-result words such as \"so\" near the word: the result often shows what the unknown word must mean.",
+   "trap": {
+    "bad": "release",
+    "badNote": "Mountains are known to cause rain on one side, so \"release\" seems possible.",
+    "good": "block",
+    "goodNote": "The desert side gets a rain shadow, so the moisture is stopped."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": "intercept"
+ },
+ {
+  "id": "R27-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, the fog known as camanchaca",
+  "options": [
+   "rarely reaches areas far from the coast",
+   "is the main source of rain in the interior",
+   "forms because the ocean water is unusually warm",
+   "prevents the temperature inversion from forming"
+  ],
+  "answer": 0,
+  "explanation": "\"Seldom penetrates far inland\" means the fog rarely moves deep into the land, so it stays near the coast.",
+  "ex": {
+   "hint": "this fog seldom penetrates far inland → rarely reaches areas far from the coast",
+   "evidence": "Along the shoreline, the inversion does generate a dense fog, known locally as camanchaca, yet this fog seldom penetrates far inland.",
+   "keys": [
+    "seldom penetrates far inland"
+   ],
+   "check": "Scan for the word \"camanchaca\" and read the clause after \"yet\".",
+   "why": "\"Seldom penetrates far inland\" means the fog rarely moves deep into the land, so it stays near the coast.",
+   "ws": [
+    [
+     "yet",
+     "contrast: fog forms, but it stays near the shore"
+    ],
+    [
+     "seldom",
+     "almost never"
+    ]
+   ],
+   "others": {
+    "1": "The passage says the fog seldom goes far inland, and the interior is where rain is almost absent.",
+    "2": "The current is described as \"cold\", not warm.",
+    "3": "Reversed: the fog is produced by the inversion (\"the inversion does generate a dense fog\")."
+   },
+   "rule": "For stated detail questions, find the key word in the passage and match the option to a paraphrase of that exact sentence.",
+   "trap": {
+    "bad": "prevents the temperature inversion",
+    "badNote": "The words \"fog\" and \"inversion\" are in the same sentence.",
+    "good": "rarely reaches far from the coast",
+    "goodNote": "\"Seldom\" = rarely, \"far inland\" = far from the coast."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it is unlikely to succeed\" in paragraph 3 refers to",
+  "options": [
+   "the desert",
+   "a planet",
+   "an instrument",
+   "life"
+  ],
+  "answer": 2,
+  "explanation": "The thing that could succeed or fail at detecting life is the instrument named in the if-clause, so \"it\" refers to an instrument.",
+  "ex": {
+   "hint": "If an instrument cannot identify ..., it is unlikely to succeed → it = the instrument",
+   "evidence": "If an instrument cannot identify the scant microbes in Atacama soil, investigators reason, it is unlikely to succeed on a planet where life, if present at all, would be even more elusive.",
+   "keys": [
+    "If an instrument cannot identify",
+    "it is unlikely to succeed"
+   ],
+   "check": "Ask what could \"succeed\" or fail at identifying microbes in the same sentence.",
+   "why": "The thing that could succeed or fail at detecting life is the instrument named in the if-clause, so \"it\" refers to an instrument.",
+   "ws": [
+    [
+     "If an instrument",
+     "the subject of the if-clause, picked up again by \"it\""
+    ],
+    [
+     "on a planet",
+     "the place where it might succeed, not the pronoun's antecedent"
+    ]
+   ],
+   "others": {
+    "0": "The desert is where the instrument is tested; a desert cannot succeed on a planet.",
+    "1": "\"A planet\" comes after the pronoun and is the place where the instrument would work.",
+    "3": "\"Life\" is what the instrument looks for, and it comes after the pronoun."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the antecedent usually comes before it and must make sense with the verb.",
+   "trap": {
+    "bad": "a planet",
+    "badNote": "It is the nearest singular noun to the phrase.",
+    "good": "an instrument",
+    "goodNote": "Only an instrument can \"succeed\" at identifying microbes."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": "it is unlikely"
+ },
+ {
+  "id": "R27-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"elusive\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "dangerous",
+   "difficult to detect",
+   "widespread",
+   "slow to develop"
+  ],
+  "answer": 1,
+  "explanation": "The sentence contrasts scarce microbes that are already hard to identify with life on another planet that would be \"even more\" so, which means even harder to find or detect.",
+  "ex": {
+   "hint": "cannot identify the scant microbes ... even more elusive → even harder to find",
+   "evidence": "If an instrument cannot identify the scant microbes in Atacama soil, investigators reason, it is unlikely to succeed on a planet where life, if present at all, would be even more elusive.",
+   "keys": [
+    "cannot identify the scant microbes",
+    "even more elusive"
+   ],
+   "check": "Compare \"even more elusive\" with the earlier idea of microbes that are hard to identify.",
+   "why": "The sentence contrasts scarce microbes that are already hard to identify with life on another planet that would be \"even more\" so, which means even harder to find or detect.",
+   "ws": [
+    [
+     "even more",
+     "compares with the earlier difficulty of identifying scant microbes"
+    ],
+    [
+     "if present at all",
+     "life may be rare or absent, so hard to find"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about danger; it is about finding life.",
+    "2": "Opposite idea: life \"if present at all\" would be rare, not widespread.",
+    "3": "The sentence is about detecting life, not about how fast it develops."
+   },
+   "rule": "When a word is used in a comparison (\"even more\"), find the earlier idea it is compared with; the word carries the same meaning.",
+   "trap": {
+    "bad": "widespread",
+    "badNote": "Test-takers may guess a meaning from how the word sounds instead of from the context.",
+    "good": "difficult to detect",
+    "goodNote": "It links to \"cannot identify the scant microbes\"."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": "elusive"
+ },
+ {
+  "id": "R27-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the microorganisms living in rock salt",
+  "options": [
+   "obtain most of their water directly from rainfall",
+   "are found evenly throughout the whole desert",
+   "stay active even when the salt is completely dry",
+   "depend on humid air that reaches them only at times"
+  ],
+  "answer": 3,
+  "explanation": "The organisms stay active only in the moisture film that the salt takes from humid air, and that air comes only occasionally, so they depend on those occasional arrivals of humid air.",
+  "ex": {
+   "hint": "salt absorbs water vapor from humid air that occasionally drifts in → their moisture comes from that air",
+   "evidence": "The salt absorbs water vapor from the humid air that occasionally drifts in, thereby furnishing a thin film of moisture in which these organisms can remain metabolically active.",
+   "keys": [
+    "absorbs water vapor from the humid air",
+    "occasionally drifts in",
+    "remain metabolically active"
+   ],
+   "check": "Find where the organisms get the moisture that keeps them active.",
+   "why": "The organisms stay active only in the moisture film that the salt takes from humid air, and that air comes only occasionally, so they depend on those occasional arrivals of humid air.",
+   "ws": [
+    [
+     "occasionally",
+     "the humid air comes only from time to time"
+    ],
+    [
+     "thereby",
+     "shows that the moisture film results from the absorbed vapor"
+    ]
+   ],
+   "others": {
+    "0": "The water comes from water vapor in humid air, not from rain, which is almost absent in the desert.",
+    "1": "The passage says they live \"in certain locations\", not everywhere.",
+    "2": "Contradicted: they are active in \"a thin film of moisture\", so dryness would not support them."
+   },
+   "rule": "An inference must follow from what the passage states; reject options that contradict it or go beyond it.",
+   "trap": {
+    "bad": "stay active even when the salt is dry",
+    "badNote": "The paragraph praises how tough these organisms are, so extreme survival sounds possible.",
+    "good": "depend on occasional humid air",
+    "goodNote": "Their activity needs the moisture film made from that air."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Atacama as a place for scientific research can best be described as",
+  "options": [
+   "skeptical",
+   "alarmed",
+   "appreciative",
+   "indifferent"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the desert \"valuable\" and \"an indispensable natural laboratory\" and praises its \"remarkable clarity\" for telescopes, which shows a positive, appreciative view of its research value.",
+  "ex": {
+   "hint": "valuable to researchers, remarkable clarity, indispensable natural laboratory → positive → appreciative",
+   "evidence": "Thus, a landscape that appears barren at first glance has become an indispensable natural laboratory for disciplines ranging from geology to astrophysics.",
+   "keys": [
+    "indispensable natural laboratory"
+   ],
+   "check": "Collect the author's evaluative words about the desert's usefulness in paragraphs 3 to 5.",
+   "why": "The author calls the desert \"valuable\" and \"an indispensable natural laboratory\" and praises its \"remarkable clarity\" for telescopes, which shows a positive, appreciative view of its research value.",
+   "ws": [
+    [
+     "indispensable",
+     "strongly positive judgment"
+    ],
+    [
+     "remarkable clarity",
+     "praise of the conditions for astronomy"
+    ]
+   ],
+   "others": {
+    "0": "The author does not question the desert's usefulness; every research example is presented as valuable.",
+    "1": "The author describes harsh conditions but expresses no worry or alarm about them.",
+    "3": "Words like \"indispensable\" and \"remarkable\" show a clear opinion, not a lack of interest."
+   },
+   "rule": "For tone questions, collect the author's judgment words (adjectives and adverbs) and choose the attitude they share.",
+   "trap": {
+    "bad": "skeptical",
+    "badNote": "Words like \"barren\" and \"inhospitable\" sound negative.",
+    "good": "appreciative",
+    "goodNote": "Those negative words describe the landscape; the author values it for research."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
+ },
+ {
+  "id": "R27-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A natural condition is explained, and then its usefulness to several fields is described.",
+   "A popular theory about deserts is presented, and then evidence against it is given.",
+   "Two deserts are compared, and then the more important one is described in detail.",
+   "A series of scientific discoveries is listed in the order in which they occurred."
+  ],
+  "answer": 0,
+  "explanation": "The passage first explains why the Atacama is so dry (paragraphs 1 and 2) and then shows how planetary science, microbiology and astronomy use it (paragraphs 3 to 5).",
+  "ex": {
+   "hint": "P1-2 = causes of extreme dryness; P3 Mars, P4 microbes, P5 astronomy = uses for several fields",
+   "evidence": "Thus, a landscape that appears barren at first glance has become an indispensable natural laboratory for disciplines ranging from geology to astrophysics.",
+   "keys": [
+    "indispensable natural laboratory",
+    "disciplines ranging from geology to astrophysics"
+   ],
+   "check": "Label each paragraph with one or two words, then read the labels in order.",
+   "why": "The passage first explains why the Atacama is so dry (paragraphs 1 and 2) and then shows how planetary science, microbiology and astronomy use it (paragraphs 3 to 5).",
+   "ws": [
+    [
+     "The first circumstance",
+     "start of the explanation of causes"
+    ],
+    [
+     "for their part",
+     "moves to another field that uses the desert"
+    ],
+    [
+     "also benefits astronomers",
+     "adds one more field"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not present a theory and then argue against it; it explains and builds on its points.",
+    "2": "Only one desert, the Atacama, is discussed.",
+    "3": "The passage is organized by cause and by scientific field, not by the dates of discoveries."
+   },
+   "rule": "For organization questions, summarize each paragraph in a few words and pick the option that matches the order of those summaries.",
+   "trap": {
+    "bad": "A series of discoveries in time order",
+    "badNote": "The passage mentions several discoveries, so a list seems likely.",
+    "good": "A condition, then its uses in several fields",
+    "goodNote": "No dates or time order appear; the structure is causes, then uses."
+   }
+  },
+  "passage": "R27-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -66906,6 +69315,57 @@ const lrPassages = {
    "The airborne route is the better documented of the two. When a leaf is chewed by caterpillars, it typically emits a distinctive blend of volatile organic compounds, substances that evaporate readily and drift away from the plant. Some of these compounds attract predatory insects and parasitic wasps that attack the herbivores, in effect summoning bodyguards. Others appear to be detected by undamaged tissues nearby, which may respond by manufacturing toxins or digestion-inhibiting proteins before any insect arrives. Experiments with lima beans, tomatoes, and wild sagebrush have shown that such \"eavesdropping\" neighbors often sustain less damage, although whether the emitting plant gains anything by alerting its competitors remains an open question.",
    "Below ground, the picture is considerably murkier. Most land plants form partnerships with mycorrhizal fungi, whose microscopic filaments supply water and mineral nutrients in exchange for sugars produced by photosynthesis. Because a single fungus can colonize the roots of several plants simultaneously, it has been proposed that these common mycorrhizal networks link entire forests, allowing large \"mother trees\" to channel carbon to shaded seedlings and to relay warnings of attack. Studies using isotope tracers, many of them conducted in greenhouses, have indeed detected carbon moving between connected plants, and experiments with bean and tomato seedlings suggest that defensive signals may travel along the same routes.",
    "Nevertheless, several recent reviews of the field literature have cautioned that the popular image of a cooperative \"wood wide web\" outpaces the available data. Many field experiments could not rule out alternative pathways, such as compounds diffusing through soil water rather than through fungal threads, and results have been inconsistent across sites and species. Moreover, the fungi are not altruists; they may redistribute resources in ways that serve their own proliferation rather than the welfare of any particular plant. Such critiques do not refute the notion that underground networks matter, but they imply that its most dramatic versions should be treated as hypotheses awaiting rigorous testing rather than as established facts."
+  ],
+  "n": 5
+ },
+ "R27-P1": {
+  "title": "How camels survive the desert",
+  "paragraphs": [
+   "Camels can travel for days across hot, dry deserts with little food or water. Many people once believed that a camel's hump was a tank for storing water, but this belief is a myth. The hump is actually a large mass of fat. When food is scarce, the camel breaks down this fat to obtain energy. Keeping most of its fat in one place also helps the animal stay cool, because the rest of its body is not wrapped in a thick layer that would trap heat.",
+   "Much of the camel's success comes from its ability to save water. Instead of sweating heavily to stay cool, a camel lets its body temperature climb by several degrees during the day and then gives off the extra heat into the cool night air. Its kidneys are also far more efficient than those of humans, producing small amounts of very concentrated urine, and its dung is very dry. In addition, its nose captures moisture from each breath, allowing the animal to retain water that would otherwise be lost.",
+   "Camels can also survive a degree of dehydration that would kill most other mammals. As an animal loses water, its blood grows thicker and flows less easily. A camel's red blood cells, however, are oval rather than round, so they keep moving through narrow blood vessels even when the blood thickens. When a thirsty camel finally reaches water, it can drink an enormous amount in only a few minutes. Its unusual blood cells can then swell as they take in this water without bursting.",
+   "Finally, the camel's body is well protected against sun and sand. A double row of long eyelashes shields its eyes, and it can close its nostrils during a sandstorm. Its broad, padded feet spread out on soft ground, keeping it from sinking into loose sand, while a thick coat on its back blocks the strong rays of the sun. Even its tough lips and mouth are suited to the desert, allowing it to feed on dry, thorny plants that many grazing animals avoid."
+  ],
+  "n": 1
+ },
+ "R27-P2": {
+  "title": "Life Around Deep-Sea Hydrothermal Vents",
+  "paragraphs": [
+   "In 1977, scientists aboard the research submarine Alvin descended more than two kilometers to the Pacific floor near the Galápagos Islands. The team, made up mostly of geologists, was searching for hot springs that, according to theory, should exist along volcanic ridges. The scientists did find the springs, but they also found something that no one had predicted: crowded communities of animals living in total darkness. Because the trip had been planned to study rocks and water, the team had few proper supplies for preserving the animals it collected.",
+   "These openings, now called hydrothermal vents, form when cold seawater seeps down through cracks in the ocean floor and comes close to hot magma beneath the crust. The heated water dissolves minerals from the rock and then rises, pouring out of the seafloor as a shimmering stream. Under the enormous pressure of the deep ocean, this water can become far hotter than the boiling point at the surface without turning to steam. When it meets the near-freezing seawater, dissolved metals and sulfur compounds settle out, sometimes building tall chimneys of rock.",
+   "The discovery puzzled biologists, because almost every community on Earth depends ultimately on sunlight. On land and in the upper ocean, plants and algae capture the energy of light through photosynthesis, and animals eat the plants or one another. Sunlight, however, never reaches the deep seafloor. The vent animals instead rely on bacteria that obtain energy from chemicals, especially hydrogen sulfide, in the vent water. Through a process called chemosynthesis, these microbes use that energy to turn carbon dioxide into food, forming the base of a food web that is largely independent of the sun.",
+   "The most striking vent animal is the giant tube worm, which may grow more than a meter long. As an adult, the worm has no mouth and no digestive system. Instead, billions of bacteria live inside a special organ in its body, and the worm supplies them with oxygen, carbon dioxide, and hydrogen sulfide, which it absorbs from the water through its bright red plume. The bacteria, in turn, produce the nutrients that keep their host alive. Clams, mussels, and crabs also crowd around the vents. Such partnerships have led some researchers to ask whether life on Earth itself might have begun in similar places."
+  ],
+  "n": 2
+ },
+ "R27-P3": {
+  "title": "Life at Antarctic research stations",
+  "paragraphs": [
+   "Antarctica has no permanent inhabitants, yet it is never entirely empty. Dozens of nations maintain research stations on the continent, ranging from small huts on the coast to sprawling settlements with laboratories, workshops, and runways. Under an international treaty, the continent is set aside for peaceful scientific work. The population of these outposts rises and falls with the seasons. During the brief austral summer, when over much of the continent the sun never sets, several thousand people arrive; as winter approaches, most of them depart, leaving small crews behind to keep the stations running until spring.",
+   "Scientists are drawn to Antarctica because it offers conditions found nowhere else. Cores drilled from its ice sheet preserve tiny bubbles of ancient air, allowing researchers to reconstruct how the atmosphere has changed over hundreds of thousands of years. The cold, dry air above the high interior plateau is ideal for certain kinds of astronomy. Measurements at a British station in the 1980s first revealed the thinning of the ozone layer known as the ozone hole. Biologists, meanwhile, study how penguins, seals, and microscopic organisms survive in such a harsh environment.",
+   "Researchers, however, make up only a fraction of each station's population. Most residents are support personnel, such as cooks, mechanics, electricians, pilots, and medical staff, whose labor makes the science possible. Fuel and most food arrive by ship or aircraft during the summer, and drinking water is often obtained by melting snow, a process that itself consumes fuel. Buildings are designed to withstand fierce winds and drifting snow; some newer stations stand on adjustable legs so that snow blows beneath the structure instead of piling up against it. To protect the fragile environment, much of the stations' waste is shipped back off the continent rather than discarded.",
+   "The greatest challenges of station life are often psychological rather than physical. Winter crews may spend months in near-total darkness, cut off from the outside world because aircraft cannot safely land. Confined with the same few colleagues, some residents experience insomnia, irritability, and lapses in memory, and minor disagreements can swell into serious conflicts. For this reason, candidates for winter duty are usually screened with care, and crews cultivate rituals, such as an elaborate midwinter celebration, to sustain morale. Because these conditions resemble those of a long voyage through space, space agencies have studied winter crews to learn how future astronauts might cope with extended isolation."
+  ],
+  "n": 3
+ },
+ "R27-P4": {
+  "title": "How cacti store and save water",
+  "paragraphs": [
+   "Few environments are as hostile to plant life as the hot deserts of the American Southwest, where rain may fall only a few times a year. Most plants lose large quantities of water through their leaves and would quickly wither in such a setting. Cacti, by contrast, flourish there, thanks to a set of adaptations that allow them to collect water rapidly, store it for long periods, and surrender as little of it as possible to the dry air.",
+   "The saguaro of the Sonoran Desert illustrates the first two of these abilities. Most of its roots lie only a few inches below the surface, but they spread outward in every direction, often as far as the plant is tall, so that the saguaro can absorb water from even a light shower before it evaporates. The water is stored in the spongy tissue of the stem, whose surface is folded into vertical ridges like the pleats of an accordion. As the tissue fills, these pleats expand, allowing the stem to swell without splitting; during long droughts, they gradually contract as the reserves are used up.",
+   "Stored water would be of little value if the plant could not retain it, and here the cactus's most conspicuous feature, its spines, plays a part. Spines are highly modified leaves. Being narrow, they lose almost no moisture, whereas broad, flat leaves would expose a vast surface to the sun and wind. Clustered densely, the spines also shade the stem and slow the air moving across it, so that a thin layer of humid air lingers next to the surface. In addition, they deter thirsty animals from biting into the moist flesh.",
+   "Perhaps the most ingenious adaptation, however, is chemical rather than structural. To obtain the carbon dioxide needed for photosynthesis, a plant must open tiny pores called stomata, and whenever the pores open, water vapor escapes. Most plants open them by day, when such losses are greatest. Cacti reverse this schedule through a process called crassulacean acid metabolism, or CAM. Their stomata open in the cool of the night, and the carbon dioxide absorbed is stored as an organic acid. After sunrise the pores close, and the stored gas is released inside the stem, where sunlight powers its conversion into sugar. The strategy is remarkably economical with water, although it limits how much carbon a cactus can capture, one reason saguaros grow so slowly. Yet cacti are not the only desert plants to have hit upon such solutions."
+  ],
+  "n": 4
+ },
+ "R27-P5": {
+  "title": "The Atacama Desert as a Natural Laboratory",
+  "paragraphs": [
+   "Extending along the Pacific coast of northern Chile, the Atacama Desert is frequently described as the driest nonpolar place on Earth. In parts of its interior, weather stations have operated for years without registering measurable rainfall, and some geologists contend that the region's core has remained arid for millions of years. Such extraordinary dryness is not the product of a single factor but of several geographical circumstances that reinforce one another.",
+   "The first circumstance is the cold Humboldt Current, which chills the air directly above the ocean. Because this cool layer lies beneath warmer air, a stable temperature inversion forms, and moist air cannot rise high enough to form rain clouds. To the east, the Andes intercept moisture carried by winds from the Amazon Basin, so the desert lies in a pronounced rain shadow. Finally, the region sits beneath a zone of persistent high pressure, where sinking air grows warmer and drier as it descends. Along the shoreline, the inversion does generate a dense fog, known locally as camanchaca, yet this fog seldom penetrates far inland.",
+   "Paradoxically, the very harshness that makes the Atacama inhospitable to most organisms is precisely what renders the desert valuable to researchers. Planetary scientists regard its hyperarid core as one of the closest terrestrial analogues to the surface of Mars. The soils there are nearly devoid of organic matter and contain oxidizing salts, such as perchlorates, that have also been detected on the Martian surface. Consequently, space agencies have tested rovers and life-detection instruments there before sending comparable equipment to other worlds. If an instrument cannot identify the scant microbes in Atacama soil, investigators reason, it is unlikely to succeed on a planet where life, if present at all, would be even more elusive.",
+   "Microbiologists, for their part, explore the desert to determine the limits of life itself. In certain locations, communities of microorganisms survive inside translucent crusts of rock salt. The salt absorbs water vapor from the humid air that occasionally drifts in, thereby furnishing a thin film of moisture in which these organisms can remain metabolically active. Such discoveries suggest that life may endure in environments once assumed to be entirely sterile.",
+   "The Atacama's aridity also benefits astronomers. At high elevations, the thin, cloudless, and exceptionally dry atmosphere allows telescopes to observe the sky with remarkable clarity, which is why several major observatories have been constructed on its plateaus and mountaintops. Thus, a landscape that appears barren at first glance has become an indispensable natural laboratory for disciplines ranging from geology to astrophysics."
   ],
   "n": 5
  }
@@ -68477,6 +70937,64 @@ const readingPackages = [
    "R26-P5-08",
    "R26-P5-09",
    "R26-P5-10"
+  ]
+ },
+ {
+  "id": 327,
+  "label": "Reading 27",
+  "name": "Reading 27 — Deserts & Extreme Environments",
+  "section": "reading",
+  "questionIds": [
+   "R27-P1-01",
+   "R27-P1-02",
+   "R27-P1-03",
+   "R27-P1-04",
+   "R27-P1-05",
+   "R27-P1-06",
+   "R27-P1-07",
+   "R27-P1-08",
+   "R27-P1-09",
+   "R27-P1-10",
+   "R27-P2-01",
+   "R27-P2-02",
+   "R27-P2-03",
+   "R27-P2-04",
+   "R27-P2-05",
+   "R27-P2-06",
+   "R27-P2-07",
+   "R27-P2-08",
+   "R27-P2-09",
+   "R27-P2-10",
+   "R27-P3-01",
+   "R27-P3-02",
+   "R27-P3-03",
+   "R27-P3-04",
+   "R27-P3-05",
+   "R27-P3-06",
+   "R27-P3-07",
+   "R27-P3-08",
+   "R27-P3-09",
+   "R27-P3-10",
+   "R27-P4-01",
+   "R27-P4-02",
+   "R27-P4-03",
+   "R27-P4-04",
+   "R27-P4-05",
+   "R27-P4-06",
+   "R27-P4-07",
+   "R27-P4-08",
+   "R27-P4-09",
+   "R27-P4-10",
+   "R27-P5-01",
+   "R27-P5-02",
+   "R27-P5-03",
+   "R27-P5-04",
+   "R27-P5-05",
+   "R27-P5-06",
+   "R27-P5-07",
+   "R27-P5-08",
+   "R27-P5-09",
+   "R27-P5-10"
   ]
  }
 ];
