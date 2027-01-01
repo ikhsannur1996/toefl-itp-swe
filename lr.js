@@ -53346,6 +53346,2385 @@ const lrQuestions = [
   },
   "passage": "R21-P5",
   "highlight": null
+ },
+ {
+  "id": "R22-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The way artists used lenses to paint famous pictures",
+   "The lives of the early scholars who studied light",
+   "The chemicals that made the first photographs permanent",
+   "The history of the camera obscura and its link to photography"
+  ],
+  "answer": 3,
+  "explanation": "Every paragraph follows the camera obscura, from how it works and who first noticed it to its improvements and its role as the first photographic camera.",
+  "ex": {
+   "hint": "How it works (P1) → early users (P2) → lens and portable box (P3) → becomes the camera (P4) = history of the camera obscura",
+   "evidence": "When they finally succeeded, the box became the first photographic camera. Modern cameras are far more complex, yet they work on the same simple idea.",
+   "keys": [
+    "became the first photographic camera",
+    "work on the same simple idea"
+   ],
+   "check": "Say in a few words what each paragraph adds, then pick the option that covers all four.",
+   "why": "Every paragraph follows the camera obscura, from how it works and who first noticed it to its improvements and its role as the first photographic camera.",
+   "ws": [
+    [
+     "The effect is called",
+     "names the subject the whole passage follows"
+    ],
+    [
+     "became the first photographic camera",
+     "links the device to photography at the end"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: artists and painters appear only in paragraph 3, and the passage never says they painted with lenses.",
+    "1": "Too narrow: the scholars are named in paragraph 2 only, and their lives are not described.",
+    "2": "Too narrow: the chemicals are mentioned in one sentence of paragraph 4."
+   },
+   "rule": "The main idea must fit every paragraph. An option that matches only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The chemicals that made the first photographs permanent",
+    "badNote": "The ending about photography is memorable, so it seems to be the point.",
+    "good": "The history of the camera obscura",
+    "goodNote": "Three paragraphs are about the device before photography existed."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why does the image in a camera obscura appear upside down?",
+  "options": [
+   "Light moves in straight lines through the hole.",
+   "A lens in the opening bends the light.",
+   "The opposite wall is curved inward.",
+   "The room is kept dark."
+  ],
+  "answer": 0,
+  "explanation": "The author says the flipped picture happens because light travels in straight lines, so rays from the top cross through the hole and land low on the wall.",
+  "ex": {
+   "hint": "\"This happens because\" → the reason follows: light travels in straight lines",
+   "evidence": "This happens because light travels in straight lines, so rays from the top of a tree cross through the hole and land near the bottom of the wall.",
+   "keys": [
+    "This happens because",
+    "light travels in straight lines"
+   ],
+   "check": "Find the sentence right after \"upside down\" that gives a cause.",
+   "why": "The author says the flipped picture happens because light travels in straight lines, so rays from the top cross through the hole and land low on the wall.",
+   "ws": [
+    [
+     "This happens because",
+     "introduces the cause of the upside-down image"
+    ]
+   ],
+   "others": {
+    "1": "The lens is added later, in paragraph 3, and it makes the image brighter and sharper, not upside down.",
+    "2": "The passage never describes the shape of the wall.",
+    "3": "The darkness is needed to see the image, but it is not given as the reason the image is flipped."
+   },
+   "rule": "For a detail question, find the sentence with the cue words from the question and read the cause or fact stated there.",
+   "trap": {
+    "bad": "The room is kept dark.",
+    "badNote": "\"Dark room\" appears in the same paragraph, so it looks familiar.",
+    "good": "Light moves in straight lines.",
+    "goodNote": "Only the sentence starting \"This happens because\" gives the cause."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"observed\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "noticed",
+   "doubted",
+   "predicted",
+   "ignored"
+  ],
+  "answer": 0,
+  "explanation": "Aristotle saw the small images of the sun that formed under the leaves, so \"observed\" means noticed. The paragraph opens with \"The effect was noticed very early,\" which supports this.",
+  "ex": {
+   "hint": "Aristotle observed that sunlight ... made small images → he saw it → noticed",
+   "evidence": "the Greek thinker Aristotle observed that sunlight passing through the gaps between leaves made small images of the sun on the ground",
+   "keys": [
+    "observed that",
+    "made small images"
+   ],
+   "check": "Ask what Aristotle did with the images of the sun on the ground.",
+   "why": "Aristotle saw the small images of the sun that formed under the leaves, so \"observed\" means noticed. The paragraph opens with \"The effect was noticed very early,\" which supports this.",
+   "ws": [
+    [
+     "The effect was noticed very early",
+     "the examples that follow are about people noticing it"
+    ]
+   ],
+   "others": {
+    "1": "Nothing suggests Aristotle questioned the images; he saw them.",
+    "2": "To predict is to say something will happen; he saw something that was already happening.",
+    "3": "To ignore is the opposite of paying attention, but he paid attention to the images."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the sentence and the paragraph's point.",
+   "trap": {
+    "bad": "predicted",
+    "badNote": "Aristotle was a famous thinker, so a scientific-sounding verb seems right.",
+    "good": "noticed",
+    "goodNote": "The paragraph is about people who noticed the effect."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": "observed"
+ },
+ {
+  "id": "R22-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as someone who knew about the camera obscura effect?",
+  "options": [
+   "A Chinese philosopher",
+   "The Greek thinker Aristotle",
+   "A Roman engineer",
+   "The Arab scholar Ibn al-Haytham"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 names a Chinese philosopher, Aristotle and Ibn al-Haytham, but no Roman engineer appears anywhere in the passage.",
+  "ex": {
+   "hint": "Tick each person in paragraph 2: Chinese philosopher ✓, Aristotle ✓, Ibn al-Haytham ✓, Roman engineer ✗",
+   "evidence": "A Chinese philosopher wrote about it more than two thousand years ago, and the Greek thinker Aristotle observed that sunlight passing through the gaps between leaves made small images of the sun on the ground. Centuries later, the Arab scholar Ibn al-Haytham studied it carefully",
+   "keys": [
+    "A Chinese philosopher",
+    "the Greek thinker Aristotle",
+    "the Arab scholar Ibn al-Haytham"
+   ],
+   "check": "Find each person from the options in paragraph 2 and cross out the ones that appear.",
+   "why": "Paragraph 2 names a Chinese philosopher, Aristotle and Ibn al-Haytham, but no Roman engineer appears anywhere in the passage.",
+   "ws": [
+    [
+     "Centuries later",
+     "adds another person to the list of early observers"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: a Chinese philosopher wrote about the effect more than two thousand years ago.",
+    "1": "Mentioned: Aristotle observed small images of the sun under leaves.",
+    "3": "Mentioned: Ibn al-Haytham studied the effect carefully."
+   },
+   "rule": "In a NOT question, check every option against the passage; the answer is the only one you cannot find.",
+   "trap": {
+    "bad": "The Greek thinker Aristotle",
+    "badNote": "Aristotle wrote about leaves and the sun, not a dark room, so he may seem not to count.",
+    "good": "A Roman engineer",
+    "goodNote": "Aristotle's images of the sun are the same effect; a Roman engineer is never mentioned."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention eclipses of the sun in paragraph 2?",
+  "options": [
+   "To explain why the image appears upside down",
+   "To give an example of a practical use of the device",
+   "To show that Aristotle's observation was mistaken",
+   "To suggest that astronomers invented the device"
+  ],
+  "answer": 1,
+  "explanation": "The eclipse sentence shows astronomers using the camera obscura to watch the sun safely, which is a practical use of the device.",
+  "ex": {
+   "hint": "astronomers relied on the device to watch eclipses → a use for it",
+   "evidence": "Astronomers also relied on the device to watch eclipses of the sun without looking directly at it.",
+   "keys": [
+    "relied on the device",
+    "without looking directly at it"
+   ],
+   "check": "Ask what the eclipse sentence adds to the paragraph: a cause, a mistake, an inventor, or a use.",
+   "why": "The eclipse sentence shows astronomers using the camera obscura to watch the sun safely, which is a practical use of the device.",
+   "ws": [
+    [
+     "also relied on",
+     "adds another way people used the effect"
+    ]
+   ],
+   "others": {
+    "0": "The reason for the upside-down image is given in paragraph 1 and has nothing to do with eclipses.",
+    "2": "The author never says Aristotle was wrong.",
+    "3": "The astronomers used the device; the passage does not say they invented it, and it says others knew the effect earlier."
+   },
+   "rule": "For a purpose question, ask what job the mentioned detail does in its paragraph, such as giving an example or a reason.",
+   "trap": {
+    "bad": "To suggest that astronomers invented the device",
+    "badNote": "Astronomers are the last people named in the paragraph, so they seem important.",
+    "good": "A practical use of the device",
+    "goodNote": "\"Relied on the device\" shows they used it, not that they made it."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accurate\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "attractive",
+   "quick",
+   "correct",
+   "colorful"
+  ],
+  "answer": 2,
+  "explanation": "Tracing a projected image of a real scene gives lines that match the real shapes, so \"accurate\" means correct or exact.",
+  "ex": {
+   "hint": "traced the projected image → outlines match the real scene → accurate = correct",
+   "evidence": "Artists traced the projected image onto paper, which helped them draw accurate outlines and perspective.",
+   "keys": [
+    "traced the projected image",
+    "accurate outlines and perspective"
+   ],
+   "check": "Ask what tracing a real scene would help an artist get right.",
+   "why": "Tracing a projected image of a real scene gives lines that match the real shapes, so \"accurate\" means correct or exact.",
+   "ws": [
+    [
+     "traced the projected image",
+     "copying the real scene line by line"
+    ]
+   ],
+   "others": {
+    "0": "Tracing helps with getting shapes right, not with making them beautiful.",
+    "1": "The sentence says nothing about drawing faster.",
+    "3": "Outlines and perspective are about lines and shapes, not color."
+   },
+   "rule": "Use the words around the target word; here the method (tracing a real scene) shows what quality the outlines have.",
+   "trap": {
+    "bad": "attractive",
+    "badNote": "Artists want attractive pictures, so this sounds natural.",
+    "good": "correct",
+    "goodNote": "Tracing a real scene makes the lines true to life."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": "accurate"
+ },
+ {
+  "id": "R22-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the earliest forms of the camera obscura",
+  "options": [
+   "already produced images that were right side up",
+   "were used mainly by painters to make portraits",
+   "could not easily be taken outdoors",
+   "contained glass lenses in their openings"
+  ],
+  "answer": 2,
+  "explanation": "If the device had to shrink from a room into a portable box before it could be carried outdoors, the earlier forms were rooms that could not be moved easily.",
+  "ex": {
+   "hint": "the room had shrunk into a portable box that could be carried outdoors → before that it was a room you could not carry",
+   "evidence": "By the 1600s, the room had shrunk into a portable wooden box that could be carried outdoors.",
+   "keys": [
+    "the room had shrunk",
+    "portable wooden box",
+    "carried outdoors"
+   ],
+   "check": "Compare what the device became by the 1600s with what it was before.",
+   "why": "If the device had to shrink from a room into a portable box before it could be carried outdoors, the earlier forms were rooms that could not be moved easily.",
+   "ws": [
+    [
+     "By the 1600s",
+     "marks a change from an earlier form"
+    ],
+    [
+     "Later",
+     "shows the mirror came after the lens"
+    ]
+   ],
+   "others": {
+    "0": "A mirror was added later to turn the picture right side up, so the early images were upside down.",
+    "1": "Artists are mentioned only after the portable box appeared, and portraits are never mentioned.",
+    "3": "Lenses were placed in the opening during the Renaissance, so the earliest forms used a plain hole."
+   },
+   "rule": "An inference is not stated directly but must follow from the text. Look for a change (shrank, was added) and think about what was true before it.",
+   "trap": {
+    "bad": "contained glass lenses in their openings",
+    "badNote": "Lenses are the first thing paragraph 3 describes, so they seem basic.",
+    "good": "could not easily be taken outdoors",
+    "goodNote": "The lens was added, and the room had to shrink before it was portable."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the claim that certain famous painters used the box can best be described as",
+  "options": [
+   "fully convinced",
+   "careful and undecided",
+   "openly dismissive",
+   "angry and critical"
+  ],
+  "answer": 1,
+  "explanation": "The author reports what some historians believe and then adds that the claim is still debated, so the author is careful and does not decide either way.",
+  "ex": {
+   "hint": "Some historians believe ... although this claim is still debated → reports it without taking sides",
+   "evidence": "Some historians believe that certain famous painters worked with such a box, although this claim is still debated.",
+   "keys": [
+    "Some historians believe",
+    "still debated"
+   ],
+   "check": "Look for words that show how sure the author is, such as \"some,\" \"believe\" and \"debated.\"",
+   "why": "The author reports what some historians believe and then adds that the claim is still debated, so the author is careful and does not decide either way.",
+   "ws": [
+    [
+     "Some historians believe",
+     "the belief belongs to others, not to the author"
+    ],
+    [
+     "although",
+     "adds a limit to the claim"
+    ]
+   ],
+   "others": {
+    "0": "The author says the claim is still debated, so the author is not fully convinced.",
+    "2": "The author does not reject the claim; it is simply reported as unsettled.",
+    "3": "There are no strong or emotional words against the historians."
+   },
+   "rule": "For tone, find the author's hedging or judging words; words like \"some believe\" and \"debated\" show a cautious, neutral view.",
+   "trap": {
+    "bad": "fully convinced",
+    "badNote": "The sentence mentions famous painters and historians, which sounds like strong support.",
+    "good": "careful and undecided",
+    "goodNote": "\"Although this claim is still debated\" holds the claim back."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they finally succeeded\" in paragraph 4 refers to",
+  "options": [
+   "chemicals",
+   "inventors in France and England",
+   "pictures",
+   "modern cameras"
+  ],
+  "answer": 1,
+  "explanation": "The people who searched for the right chemicals are the ones who finally succeeded, so \"they\" refers to the inventors in France and England.",
+  "ex": {
+   "hint": "Who searched and then succeeded? → the inventors who searched for chemicals",
+   "evidence": "In the early nineteenth century, inventors in France and England searched for chemicals that would react to light and hold the image permanently. When they finally succeeded, the box became the first photographic camera.",
+   "keys": [
+    "inventors in France and England searched",
+    "they finally succeeded"
+   ],
+   "check": "Put each option in place of \"they\" and ask who could succeed after searching.",
+   "why": "The people who searched for the right chemicals are the ones who finally succeeded, so \"they\" refers to the inventors in France and England.",
+   "ws": [
+    [
+     "searched for",
+     "the searchers are the ones who later succeed"
+    ]
+   ],
+   "others": {
+    "0": "The chemicals were what the inventors looked for; chemicals do not search or succeed.",
+    "2": "The pictures vanished; they did not try to do anything.",
+    "3": "Modern cameras are mentioned in the next sentence, after \"they finally succeeded.\""
+   },
+   "rule": "A pronoun usually points back to a noun before it. Test each option in its place and keep the one that makes sense with the verb.",
+   "trap": {
+    "bad": "chemicals",
+    "badNote": "\"Chemicals\" is the plural noun closest to \"they.\"",
+    "good": "inventors in France and England",
+    "goodNote": "Only people can search and then succeed."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": "they finally succeeded"
+ },
+ {
+  "id": "R22-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why images from the early device could not be kept?",
+  "options": [
+   "\"Oddly, the picture appears upside down\" (paragraph 1)",
+   "\"Astronomers also relied\" (paragraph 2)",
+   "\"Some historians believe that certain famous painters\" (paragraph 3)",
+   "\"The camera obscura had one obvious limitation\" (paragraph 4)"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says the pictures vanished as soon as the light changed, which is why they could not be kept until chemicals could hold the image permanently.",
+  "ex": {
+   "hint": "could not be kept = pictures vanished the moment the light changed → paragraph 4",
+   "evidence": "The camera obscura had one obvious limitation: its pictures vanished the moment the light changed.",
+   "keys": [
+    "one obvious limitation",
+    "its pictures vanished"
+   ],
+   "check": "Look for a sentence that says the image disappeared or was lost.",
+   "why": "Paragraph 4 says the pictures vanished as soon as the light changed, which is why they could not be kept until chemicals could hold the image permanently.",
+   "ws": [
+    [
+     "limitation",
+     "signals a weakness of the device"
+    ],
+    [
+     "hold the image permanently",
+     "the problem was that images did not last"
+    ]
+   ],
+   "others": {
+    "0": "This sentence describes how the image looks, not why it could not be kept.",
+    "1": "This sentence describes a use of the device for watching eclipses.",
+    "2": "This sentence is about painters who may have used the box, not about keeping images."
+   },
+   "rule": "For a location question, turn the question into key ideas (could not be kept = vanished) and find the sentence that states them.",
+   "trap": {
+    "bad": "\"Oddly, the picture appears upside down\"",
+    "badNote": "An upside-down picture sounds like a problem with the device.",
+    "good": "\"The camera obscura had one obvious limitation\"",
+    "goodNote": "Only this sentence says the pictures vanished."
+   }
+  },
+  "passage": "R22-P1",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The daily work of scribes in medieval monasteries",
+   "The legal dispute between Gutenberg and Johann Fust",
+   "How Gutenberg developed printing with movable type and how it spread",
+   "The earliest uses of movable type in China and Korea"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces Gutenberg's new method, paragraphs 2 and 3 describe how it worked and what he printed, and paragraph 4 explains how it spread across Europe.",
+  "ex": {
+   "hint": "P1 hand-copied books → P2 Gutenberg's system → P3 the Bible and Fust → P4 the spread of printing",
+   "evidence": "In the middle of the fifteenth century, a German craftsman named Johannes Gutenberg developed a method of printing that would gradually transform this situation.",
+   "keys": [
+    "Johannes Gutenberg developed a method of printing",
+    "gradually transform this situation"
+   ],
+   "check": "Read the first and last sentence of each paragraph and find the idea that connects all four.",
+   "why": "Paragraph 1 introduces Gutenberg's new method, paragraphs 2 and 3 describe how it worked and what he printed, and paragraph 4 explains how it spread across Europe.",
+   "ws": [
+    [
+     "would gradually transform this situation",
+     "the rest of the passage explains Gutenberg's method and its effects"
+    ],
+    [
+     "his methods spread with remarkable speed",
+     "the last paragraph turns to the spread of printing"
+    ]
+   ],
+   "others": {
+    "0": "Scribes appear only in paragraph 1 as background to the problem Gutenberg solved.",
+    "1": "The dispute with Fust takes up only a few sentences at the end of paragraph 3, so this is too narrow.",
+    "3": "China and Korea are mentioned in a single sentence in paragraph 4; the passage is about Gutenberg."
+   },
+   "rule": "A main idea answer must cover the whole passage; an option built on one sentence or one paragraph is too narrow.",
+   "trap": {
+    "bad": "The legal dispute between Gutenberg and Johann Fust",
+    "badNote": "The court case is a dramatic, specific detail, so it sticks in the memory.",
+    "good": "How Gutenberg developed printing and how it spread",
+    "goodNote": "Only this option covers the invention, the Bible and the spread of presses."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"costly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "fragile",
+   "expensive",
+   "beautiful",
+   "heavy"
+  ],
+  "answer": 1,
+  "explanation": "Months of skilled labor made each book cost a great deal, which is why mainly wealthy families and institutions owned them, so costly means expensive.",
+  "ex": {
+   "hint": "\"rare and costly\" + only the wealthy owned them → expensive",
+   "evidence": "A skilled scribe might spend months producing a single volume, so books were rare and costly, and most of them belonged to monasteries, universities, and wealthy families.",
+   "keys": [
+    "rare and costly",
+    "wealthy families"
+   ],
+   "check": "Look at the cause (months of work) and the result (only rich owners) around the word.",
+   "why": "Months of skilled labor made each book cost a great deal, which is why mainly wealthy families and institutions owned them, so costly means expensive.",
+   "ws": [
+    [
+     "so books were",
+     "a result of the slow copying follows"
+    ],
+    [
+     "wealthy families",
+     "only rich people could pay for books"
+    ]
+   ],
+   "others": {
+    "0": "Fragile means easily broken; the sentence says nothing about books breaking.",
+    "2": "Many handwritten books were beautiful, but the sentence links the word to the owners' wealth, not to appearance.",
+    "3": "Nothing in the sentence refers to the weight of books."
+   },
+   "rule": "For vocabulary questions, use the logic of the sentence (cause and result) and test each option in place of the word.",
+   "trap": {
+    "bad": "beautiful",
+    "badNote": "Medieval manuscripts are famous for their beauty, so this feels natural.",
+    "good": "expensive",
+    "goodNote": "The clue \"wealthy families\" points to price, not looks."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": "costly"
+ },
+ {
+  "id": "R22-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"identical\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "decorated",
+   "separate",
+   "exactly alike",
+   "very small"
+  ],
+  "answer": 2,
+  "explanation": "The mold solved the problem of letters that were uneven in size, so the letters it produced were exactly alike.",
+  "ex": {
+   "hint": "hand-carved letters were \"uneven in size\" → the mold made letters \"identical\" = exactly alike",
+   "evidence": "Letters carved one at a time by hand would have been slow to produce and uneven in size. His solution was a hand mold that allowed workers to cast large numbers of identical letters from a metal alloy",
+   "keys": [
+    "uneven in size",
+    "identical letters"
+   ],
+   "check": "Find the problem that the hand mold was meant to solve.",
+   "why": "The mold solved the problem of letters that were uneven in size, so the letters it produced were exactly alike.",
+   "ws": [
+    [
+     "His solution was",
+     "what follows answers the problem in the previous sentence"
+    ],
+    [
+     "uneven in size",
+     "the opposite of the highlighted word"
+    ]
+   ],
+   "others": {
+    "0": "Decoration is mentioned only for copies of the Bible in paragraph 3, not for the metal letters.",
+    "1": "Each piece was separate, but that is not the meaning of the word; the contrast is with letters of uneven size.",
+    "3": "The pieces were small, but \"identical\" describes how they compare to each other, not their size."
+   },
+   "rule": "When a sentence offers a solution, the highlighted word often means the opposite of the problem just described.",
+   "trap": {
+    "bad": "separate",
+    "badNote": "Movable type is made of separate pieces, so this sounds true of the letters.",
+    "good": "exactly alike",
+    "goodNote": "The mold fixed uneven sizes, so the letters were the same."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": "identical"
+ },
+ {
+  "id": "R22-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 2 refers to",
+  "options": [
+   "the hand mold",
+   "the metal alloy",
+   "the workers",
+   "the single letter"
+  ],
+  "answer": 1,
+  "explanation": "Only a metal can melt easily and harden quickly, and \"a metal alloy\" stands right before \"which.\"",
+  "ex": {
+   "hint": "\", which melted easily\" → the thing just before the comma: a metal alloy",
+   "evidence": "cast large numbers of identical letters from a metal alloy, which melted easily and hardened quickly",
+   "keys": [
+    "a metal alloy, which melted easily"
+   ],
+   "check": "Look at the noun directly before the comma and ask what can melt and harden.",
+   "why": "Only a metal can melt easily and harden quickly, and \"a metal alloy\" stands right before \"which.\"",
+   "ws": [
+    [
+     "melted easily and hardened quickly",
+     "the thing referred to must be a material that can melt"
+    ]
+   ],
+   "others": {
+    "0": "The hand mold held the metal; the sentence does not say that the mold melted.",
+    "2": "Workers cannot melt or harden; they did the casting.",
+    "3": "The single letter is mentioned in the first sentence of the paragraph and is far from \"which.\""
+   },
+   "rule": "A relative pronoun after a comma usually refers to the noun phrase just before it; check that the meaning fits.",
+   "trap": {
+    "bad": "the hand mold",
+    "badNote": "The mold is the subject of the clause, so it seems to be the main thing described.",
+    "good": "the metal alloy",
+    "goodNote": "Only a metal melts and hardens."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": "which"
+ },
+ {
+  "id": "R22-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of Gutenberg's printing system?",
+  "options": [
+   "A machine that folded and bound the printed pages",
+   "A hand mold for casting letters",
+   "An ink that stuck well to metal",
+   "A press adapted from an older device"
+  ],
+  "answer": 0,
+  "explanation": "The passage describes the hand mold, the oil-based ink and the adapted screw press, but it never mentions a machine for folding or binding pages.",
+  "ex": {
+   "hint": "Mold ✓, oil-based ink ✓, screw press ✓ → folding and binding machine: not in the passage",
+   "evidence": "His solution was a hand mold that allowed workers to cast large numbers of identical letters from a metal alloy, which melted easily and hardened quickly. He also created an oil-based ink that clung to metal better than the inks used by scribes, and he adapted the screw press",
+   "keys": [
+    "a hand mold",
+    "an oil-based ink that clung to metal",
+    "he adapted the screw press"
+   ],
+   "check": "Find each option in paragraph 2 and cross it out when you find it.",
+   "why": "The passage describes the hand mold, the oil-based ink and the adapted screw press, but it never mentions a machine for folding or binding pages.",
+   "ws": [
+    [
+     "He also created",
+     "a second part of the system is added"
+    ],
+    [
+     "and he adapted",
+     "a third part of the system is added"
+    ]
+   ],
+   "others": {
+    "1": "The hand mold for casting letters is stated in paragraph 2.",
+    "2": "The oil-based ink that \"clung to metal\" is stated in paragraph 2.",
+    "3": "The screw press, \"already used to squeeze grapes and olives,\" was adapted by Gutenberg."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "A press adapted from an older device",
+    "badNote": "The words \"older device\" do not appear, so it may look unmentioned.",
+    "good": "A folding and binding machine",
+    "goodNote": "\"Already used to squeeze grapes\" means the press was an older device."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that",
+  "options": [
+   "Gutenberg expected to sell his Bible mainly to scribes",
+   "the Bible project needed more money than Gutenberg himself had",
+   "Fust did not approve of the typeface that Gutenberg chose",
+   "Schoeffer refused to continue printing after the court case"
+  ],
+  "answer": 1,
+  "explanation": "A person borrows heavily only when his own money is not enough, and the loans are linked to the project's trouble, so the work cost more than Gutenberg could pay himself.",
+  "ex": {
+   "hint": "\"borrowed heavily\" + \"the project also brought trouble\" → he could not pay for it himself",
+   "evidence": "Yet the project also brought trouble. Gutenberg had borrowed heavily from a merchant named Johann Fust, and when the loans were not repaid, a court ruled in Fust's favor.",
+   "keys": [
+    "borrowed heavily",
+    "the loans were not repaid"
+   ],
+   "check": "Ask why Gutenberg would need to borrow heavily for the project.",
+   "why": "A person borrows heavily only when his own money is not enough, and the loans are linked to the project's trouble, so the work cost more than Gutenberg could pay himself.",
+   "ws": [
+    [
+     "Yet",
+     "a contrast: the success also had a cost"
+    ],
+    [
+     "borrowed heavily",
+     "he needed large amounts of outside money"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about who bought the Bible, and scribes appear only in paragraph 1 as copyists.",
+    "2": "The passage says nothing about Fust's opinion of the typeface; he was a lender.",
+    "3": "The opposite is stated: Fust \"continued printing with Peter Schoeffer.\""
+   },
+   "rule": "An inference must follow from what the passage says; reject options that add new opinions or contradict the text.",
+   "trap": {
+    "bad": "Schoeffer refused to continue printing after the court case",
+    "badNote": "The court case sounds like the end of the story, so a refusal seems likely.",
+    "good": "The project needed more money than Gutenberg had",
+    "goodNote": "\"Borrowed heavily\" shows he could not fund it alone."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, the pages of Gutenberg's Bible",
+  "options": [
+   "were printed in two columns",
+   "were printed entirely in color",
+   "were written in German",
+   "were decorated by Gutenberg himself"
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that the pages of the Bible were printed in two columns.",
+  "ex": {
+   "hint": "\"Its pages were printed in two columns\" → stated directly",
+   "evidence": "Its pages were printed in two columns in a dark, elegant typeface modeled on the lettering of manuscripts, and many copies were later decorated by hand with colored initials.",
+   "keys": [
+    "printed in two columns"
+   ],
+   "check": "Scan paragraph 3 for the word \"pages\" and read that sentence carefully.",
+   "why": "The passage states directly that the pages of the Bible were printed in two columns.",
+   "ws": [
+    [
+     "Its pages",
+     "the sentence that describes the pages"
+    ],
+    [
+     "later decorated by hand",
+     "color was added afterward, not printed"
+    ]
+   ],
+   "others": {
+    "1": "Only the initials were colored, and they were added by hand later; the printing was in a dark typeface.",
+    "2": "The passage calls it \"a large Latin Bible,\" so it was in Latin.",
+    "3": "Copies were decorated \"by hand,\" but the passage never says that Gutenberg did it."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning; watch for options that twist one word of it.",
+   "trap": {
+    "bad": "were printed entirely in color",
+    "badNote": "The sentence mentions \"colored initials,\" so color seems important.",
+    "good": "were printed in two columns",
+    "goodNote": "Color was added by hand later, and only to the initials."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention that movable type had been used before Gutenberg's time?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says that movable type \"was not entirely new\" and that printers in China and Korea had used it long before.",
+  "ex": {
+   "hint": "\"not entirely new\" + \"long before\" → paragraph 4",
+   "evidence": "Movable type itself was not entirely new; printers in China and Korea had used it long before.",
+   "keys": [
+    "not entirely new",
+    "long before"
+   ],
+   "check": "Scan for time words that point to an earlier period and for the words \"movable type.\"",
+   "why": "Paragraph 4 says that movable type \"was not entirely new\" and that printers in China and Korea had used it long before.",
+   "ws": [
+    [
+     "not entirely new",
+     "the author notes that the idea existed earlier"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes hand-copied books, not earlier movable type.",
+    "1": "Paragraph 2 explains what movable type is and how Gutenberg made it, but not who used it earlier.",
+    "2": "Paragraph 3 is about the Bible and Gutenberg's loans."
+   },
+   "rule": "For location questions, scan for the key words of the question and for signal words such as \"not new\" or \"before.\"",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "Paragraph 2 is where movable type is first explained, so it seems the right place.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 talks about printers before Gutenberg."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"profound\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "sudden",
+   "minor",
+   "far-reaching",
+   "puzzling"
+  ],
+  "answer": 2,
+  "explanation": "The consequences affected learning, religion and the exchange of ideas, three broad areas of life, so they were deep and far-reaching.",
+  "ex": {
+   "hint": "consequences for \"learning, religion, and the exchange of ideas\" → very large effects = far-reaching",
+   "evidence": "This abundance of printed material soon had profound consequences for learning, religion, and the exchange of ideas.",
+   "keys": [
+    "profound consequences",
+    "learning, religion, and the exchange of ideas"
+   ],
+   "check": "Look at how many areas of life the consequences touched.",
+   "why": "The consequences affected learning, religion and the exchange of ideas, three broad areas of life, so they were deep and far-reaching.",
+   "ws": [
+    [
+     "This abundance of printed material",
+     "the cause of the large effects"
+    ],
+    [
+     "learning, religion, and the exchange of ideas",
+     "many areas were affected"
+    ]
+   ],
+   "others": {
+    "0": "\"Soon\" already gives the timing; \"profound\" describes how great the effects were, not how quickly they came.",
+    "1": "Minor means small, the opposite of effects on learning, religion and ideas.",
+    "3": "Nothing suggests the consequences were hard to understand."
+   },
+   "rule": "Use the words around the highlighted word; a list of broad areas shows that the effects were large.",
+   "trap": {
+    "bad": "sudden",
+    "badNote": "\"Soon\" sits just before the word, so a time meaning feels right.",
+    "good": "far-reaching",
+    "goodNote": "The list of areas shows size, not speed."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": "profound"
+ },
+ {
+  "id": "R22-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how medieval scribes trained to copy books",
+   "how Gutenberg designed his hand mold",
+   "the later life of Johann Fust",
+   "how the spread of printed books changed education and religion"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by announcing that printing had great consequences for learning and religion, so the next paragraph would most likely describe those effects.",
+  "ex": {
+   "hint": "Last sentence: \"profound consequences for learning, religion\" → next paragraph = those effects",
+   "evidence": "This abundance of printed material soon had profound consequences for learning, religion, and the exchange of ideas.",
+   "keys": [
+    "profound consequences",
+    "learning, religion"
+   ],
+   "check": "Read the last sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by announcing that printing had great consequences for learning and religion, so the next paragraph would most likely describe those effects.",
+   "ws": [
+    [
+     "had profound consequences for",
+     "a new topic, the effects of printing, is introduced"
+    ]
+   ],
+   "others": {
+    "0": "Scribes were covered at the start of the passage; the passage has moved far beyond them.",
+    "1": "The hand mold was already explained in paragraph 2.",
+    "2": "Fust appears only in paragraph 3, and the passage does not prepare to say more about him."
+   },
+   "rule": "For following-topic questions, use the last sentence; it points forward to what comes next.",
+   "trap": {
+    "bad": "how Gutenberg designed his hand mold",
+    "badNote": "The mold is a key detail, so more about it seems likely.",
+    "good": "how printed books changed education and religion",
+    "goodNote": "The final sentence introduces these effects but does not explain them yet."
+   }
+  },
+  "passage": "R22-P2",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why Niépce's early method failed to attract public attention",
+   "How photographs were first reproduced in printed books",
+   "The chemical reactions that make silver sensitive to light",
+   "Two early photographic processes and how they differed"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 describes Daguerre's method, paragraph 3 describes Talbot's different method, and paragraph 4 compares what became of the two, so the passage is about two early processes and their differences.",
+  "ex": {
+   "hint": "Camera obscura problem (P1) → daguerreotype (P2) → calotype (P3) → which one lasted (P4)",
+   "evidence": "In England, William Henry Fox Talbot had been pursuing a different approach.",
+   "keys": [
+    "a different approach"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "Paragraph 2 describes Daguerre's method, paragraph 3 describes Talbot's different method, and paragraph 4 compares what became of the two, so the passage is about two early processes and their differences.",
+   "ws": [
+    [
+     "a different approach",
+     "a second process is being contrasted with the first"
+    ],
+    [
+     "by contrast",
+     "the author compares the two methods"
+    ]
+   ],
+   "others": {
+    "0": "Niépce appears only in paragraph 1, and nothing is said about public attention to his work.",
+    "1": "Too narrow: The Pencil of Nature is mentioned in only one sentence of paragraph 4.",
+    "2": "Silver compounds and iodine vapor are mentioned, but the chemistry behind them is never explained."
+   },
+   "rule": "A main idea answer must cover the whole passage, not a detail from one paragraph.",
+   "trap": {
+    "bad": "How photographs were first reproduced in printed books",
+    "badNote": "The book in paragraph 4 is a memorable detail near the end.",
+    "good": "Two early photographic processes and how they differed",
+    "goodNote": "Three of the four paragraphs describe or compare the daguerreotype and the calotype."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fleeting\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "colorful",
+   "enlarged",
+   "temporary",
+   "distant"
+  ],
+  "answer": 2,
+  "explanation": "The problem was that the projected image could not be kept, so it lasted only a short time; \"fleeting\" means \"temporary.\"",
+  "ex": {
+   "hint": "\"capture this fleeting image and keep it\" → an image that does not last",
+   "evidence": "For centuries, artists had used the camera obscura to project an image of the outside world, but no one knew how to capture this fleeting image and keep it.",
+   "keys": [
+    "fleeting image and keep it"
+   ],
+   "check": "Ask what problem the sentence describes: the image could be seen but not kept.",
+   "why": "The problem was that the projected image could not be kept, so it lasted only a short time; \"fleeting\" means \"temporary.\"",
+   "ws": [
+    [
+     "keep it",
+     "the image normally did not stay"
+    ],
+    [
+     "but no one knew how",
+     "a problem is being described"
+    ]
+   ],
+   "others": {
+    "0": "The sentence says nothing about the colors of the image.",
+    "1": "The camera obscura projects the image, but the sentence is about keeping it, not its size.",
+    "3": "The image is of the outside world, but \"fleeting\" describes how long it lasts, not how far away it is."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the logic of the sentence.",
+   "trap": {
+    "bad": "distant",
+    "badNote": "The camera shows a view of the outside world, so \"far away\" seems to fit.",
+    "good": "temporary",
+    "goodNote": "\"keep it\" shows the problem was time, not distance."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": "fleeting"
+ },
+ {
+  "id": "R22-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prized\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "priced",
+   "criticized",
+   "awarded",
+   "valued"
+  ],
+  "answer": 3,
+  "explanation": "Because the pictures were astonishingly sharp, people valued them highly for portraits; \"prized\" means \"valued.\"",
+  "ex": {
+   "hint": "\"astonishingly sharp, and ... prized for portraits\" → people liked them",
+   "evidence": "The finished picture was astonishingly sharp, and daguerreotypes were soon prized for portraits.",
+   "keys": [
+    "astonishingly sharp",
+    "prized for portraits"
+   ],
+   "check": "Look at the first half of the sentence: it gives a strong advantage of the pictures.",
+   "why": "Because the pictures were astonishingly sharp, people valued them highly for portraits; \"prized\" means \"valued.\"",
+   "ws": [
+    [
+     "astonishingly sharp",
+     "a positive quality that leads to approval"
+    ]
+   ],
+   "others": {
+    "0": "Sound-alike trap: \"priced\" is about cost, and the passage gives no prices.",
+    "1": "The opposite tone: a sharp picture is a reason for praise, not criticism.",
+    "2": "\"Prize\" can mean an award, but no awards are mentioned; here the word means highly regarded."
+   },
+   "rule": "Watch for options that look or sound like the tested word; choose the meaning the context supports.",
+   "trap": {
+    "bad": "priced",
+    "badNote": "It looks almost the same as \"prized.\"",
+    "good": "valued",
+    "goodNote": "A sharp picture is something people value."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": "prized"
+ },
+ {
+  "id": "R22-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"whose\" in paragraph 2 refers to",
+  "options": [
+   "the plate",
+   "heated mercury",
+   "the camera",
+   "the hidden image"
+  ],
+  "answer": 1,
+  "explanation": "Heated mercury gives off fumes, and those fumes brought out the image, so \"whose\" refers to the heated mercury.",
+  "ex": {
+   "hint": "\"heated mercury, whose fumes\" → the fumes come from the mercury",
+   "evidence": "the plate was held over heated mercury, whose fumes brought out the hidden image",
+   "keys": [
+    "heated mercury, whose fumes"
+   ],
+   "check": "Look at the noun just before \"whose\" and ask what can give off fumes.",
+   "why": "Heated mercury gives off fumes, and those fumes brought out the image, so \"whose\" refers to the heated mercury.",
+   "ws": [
+    [
+     "held over heated mercury",
+     "the noun directly before the pronoun"
+    ],
+    [
+     "fumes",
+     "something that is heated produces vapor"
+    ]
+   ],
+   "others": {
+    "0": "The plate is held over the mercury; it does not produce the fumes.",
+    "2": "The camera was used earlier, for the exposure, and is not in this clause.",
+    "3": "The image is what the fumes brought out, so it cannot be the source of the fumes."
+   },
+   "rule": "For a reference question, check the nearest noun before the pronoun and test it in place of the pronoun.",
+   "trap": {
+    "bad": "the plate",
+    "badNote": "The plate is the subject of the sentence.",
+    "good": "heated mercury",
+    "goodNote": "Only the mercury can have \"fumes.\""
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": "whose"
+ },
+ {
+  "id": "R22-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as steps in making a daguerreotype EXCEPT",
+  "options": [
+   "polishing a silver-coated copper sheet",
+   "exposing the plate to iodine vapor",
+   "treating the plate with gallic acid",
+   "holding the plate over heated mercury"
+  ],
+  "answer": 2,
+  "explanation": "Gallic acid is used in Talbot's calotype process in paragraph 3, not in the daguerreotype, so it is the one step not mentioned for the daguerreotype.",
+  "ex": {
+   "hint": "Find the three daguerreotype steps in paragraph 2; gallic acid belongs to Talbot in paragraph 3",
+   "evidence": "A silver-coated copper sheet was polished to a mirror finish and exposed to iodine vapor, which made its surface sensitive to light. After an exposure in the camera, the plate was held over heated mercury",
+   "keys": [
+    "polished to a mirror finish",
+    "exposed to iodine vapor",
+    "held over heated mercury"
+   ],
+   "check": "List the steps of the daguerreotype in paragraph 2 and cross off each option you find there.",
+   "why": "Gallic acid is used in Talbot's calotype process in paragraph 3, not in the daguerreotype, so it is the one step not mentioned for the daguerreotype.",
+   "ws": [
+    [
+     "developed with a solution containing gallic acid",
+     "a step of the calotype, not the daguerreotype"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the silver-coated copper sheet was polished to a mirror finish.",
+    "1": "Stated: the sheet was exposed to iodine vapor to make it sensitive to light.",
+    "3": "Stated: after the exposure, the plate was held over heated mercury."
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; an option taken from a different part of the passage is a common trap.",
+   "trap": {
+    "bad": "holding the plate over heated mercury",
+    "badNote": "Mercury sounds too dangerous to be a real step.",
+    "good": "treating the plate with gallic acid",
+    "goodNote": "Gallic acid is mentioned, but for Talbot's paper, not Daguerre's plate."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that a customer who wanted identical daguerreotype portraits for several relatives would most likely have needed to",
+  "options": [
+   "pose for more than one exposure",
+   "order paper prints from the negative",
+   "have the plate washed in salt again",
+   "choose a studio with a larger camera"
+  ],
+  "answer": 0,
+  "explanation": "Each plate was unique and could not easily be copied, so several identical portraits would have required several separate sittings in front of the camera.",
+  "ex": {
+   "hint": "No negative + no simple way to copy → each portrait needed its own exposure",
+   "evidence": "Since the process produced no negative, however, each plate was unique, and there was no simple way to copy it.",
+   "keys": [
+    "no negative",
+    "each plate was unique",
+    "no simple way to copy it"
+   ],
+   "check": "Find what the passage says about copying a daguerreotype.",
+   "why": "Each plate was unique and could not easily be copied, so several identical portraits would have required several separate sittings in front of the camera.",
+   "ws": [
+    [
+     "no simple way to copy it",
+     "each picture had to be made separately"
+    ],
+    [
+     "unique",
+     "only one of each plate existed"
+    ]
+   ],
+   "others": {
+    "1": "The daguerreotype produced no negative; paper prints from a negative belong to Talbot's process.",
+    "2": "The salt solution only stopped further change in the image; it did not create copies.",
+    "3": "Camera size is never mentioned, and a larger camera would still make only one plate per exposure."
+   },
+   "rule": "An inference must follow directly from stated facts; do not bring in details that belong to another process or are never mentioned.",
+   "trap": {
+    "bad": "order paper prints from the negative",
+    "badNote": "Making many prints is a key idea in the passage.",
+    "good": "pose for more than one exposure",
+    "goodNote": "Prints from a negative were possible only with the calotype."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did viewers have to tilt a daguerreotype?",
+  "options": [
+   "Its image faded quickly in direct sunlight.",
+   "Its glass cover blurred the fine details.",
+   "From some angles it looked like a negative.",
+   "It was too small to see when held flat."
+  ],
+  "answer": 2,
+  "explanation": "The passage says the mirror-like surface looked like a negative from some angles, and that is why viewers tilted the plate.",
+  "ex": {
+   "hint": "\"looked like a negative from some angles, so viewers had to tilt\" → reason + result",
+   "evidence": "Its mirror-like surface also looked like a negative from some angles, so viewers had to tilt the plate to see the picture properly.",
+   "keys": [
+    "looked like a negative from some angles",
+    "had to tilt the plate"
+   ],
+   "check": "Scan paragraph 2 for \"tilt\" and read the clause just before \"so.\"",
+   "why": "The passage says the mirror-like surface looked like a negative from some angles, and that is why viewers tilted the plate.",
+   "ws": [
+    [
+     "so viewers had to tilt",
+     "\"so\" introduces the result of the reason before it"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says the image faded in sunlight; sunlight is mentioned only for Talbot's prints.",
+    "1": "No glass cover is mentioned in the passage.",
+    "3": "The size of the plates is not discussed."
+   },
+   "rule": "For a stated detail, find the key word from the question in the passage and read the words around it; the answer restates them.",
+   "trap": {
+    "bad": "Its image faded quickly in direct sunlight.",
+    "badNote": "Sunlight appears in the passage, so the option feels familiar.",
+    "good": "From some angles it looked like a negative.",
+    "goodNote": "The sentence with \"tilt\" gives this reason directly."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Talbot's calotype process can best be described as",
+  "options": [
+   "appreciative of its lasting influence",
+   "doubtful about its practical value",
+   "critical of its inventor's methods",
+   "indifferent to its later history"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the calotype the more far-reaching invention and says its principle guided photography for over a century, which shows appreciation of its long-term importance.",
+  "ex": {
+   "hint": "\"proved the more far-reaching invention\" + \"guided photography for well over a century\" → positive",
+   "evidence": "Ultimately, Talbot's modest paper negative proved the more far-reaching invention.",
+   "keys": [
+    "proved the more far-reaching invention"
+   ],
+   "check": "Look for judging words the author uses about the calotype, especially in paragraph 4.",
+   "why": "The author calls the calotype the more far-reaching invention and says its principle guided photography for over a century, which shows appreciation of its long-term importance.",
+   "ws": [
+    [
+     "far-reaching",
+     "the author judges the invention as important"
+    ],
+    [
+     "guided photography for well over a century",
+     "long influence"
+    ]
+   ],
+   "others": {
+    "1": "The author shows its practical value, for example in The Pencil of Nature.",
+    "2": "The author never criticizes Talbot or the way he worked.",
+    "3": "The author discusses its later history in detail, so the author is not indifferent."
+   },
+   "rule": "For tone questions, collect the author's evaluative words and choose the option that matches their direction and strength.",
+   "trap": {
+    "bad": "doubtful about its practical value",
+    "badNote": "The passage admits calotypes were softer and less detailed.",
+    "good": "appreciative of its lasting influence",
+    "goodNote": "The drawback is mentioned, but the author's final judgment is positive."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, calotypes were less detailed than daguerreotypes because",
+  "options": [
+   "they required much longer exposures",
+   "the image formed within the paper's fibers",
+   "gallic acid weakened the faint image",
+   "each print needed a second negative"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the image formed within the fibers of the paper, and this made calotypes softer and less detailed.",
+  "ex": {
+   "hint": "\"Because the image formed within the fibers of the paper\" → the cause is given directly",
+   "evidence": "Because the image formed within the fibers of the paper, however, calotypes were softer and less detailed than daguerreotypes.",
+   "keys": [
+    "Because the image formed within the fibers of the paper",
+    "softer and less detailed"
+   ],
+   "check": "Find \"less detailed\" in paragraph 3 and read the \"Because\" clause in the same sentence.",
+   "why": "The passage says the image formed within the fibers of the paper, and this made calotypes softer and less detailed.",
+   "ws": [
+    [
+     "Because",
+     "introduces the cause"
+    ],
+    [
+     "softer and less detailed",
+     "the effect asked about"
+    ]
+   ],
+   "others": {
+    "0": "The passage compares no exposure times for the calotype and the daguerreotype.",
+    "2": "Gallic acid is mentioned only as the developer; the passage never says it weakened the image.",
+    "3": "One negative could make many prints; no second negative was needed."
+   },
+   "rule": "When a question asks \"why,\" look for cause words such as \"because\" near the key phrase.",
+   "trap": {
+    "bad": "gallic acid weakened the faint image",
+    "badNote": "Gallic acid appears in the same paragraph, so it looks like a possible cause.",
+    "good": "the image formed within the paper's fibers",
+    "goodNote": "The sentence with \"less detailed\" names the fibers as the cause."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention The Pencil of Nature in paragraph 4?",
+  "options": [
+   "To show that Talbot was also a skilled writer",
+   "To illustrate an advantage of the calotype",
+   "To explain why calotypes were less sharp",
+   "To argue that photographs replaced drawings"
+  ],
+  "answer": 1,
+  "explanation": "The book proves that one negative could provide the same picture for many copies, which is the calotype's key advantage over the one-of-a-kind daguerreotype.",
+  "ex": {
+   "hint": "Book with photographs → \"a single negative could supply identical pictures for many copies\" = the calotype's strength",
+   "evidence": "Between 1844 and 1846 he issued The Pencil of Nature, one of the first books illustrated with photographs, showing that a single negative could supply identical pictures for many copies of a publication.",
+   "keys": [
+    "showing that a single negative could supply identical pictures for many copies"
+   ],
+   "check": "Read the words after the book's title: \"showing that ...\" tells you what the example proves.",
+   "why": "The book proves that one negative could provide the same picture for many copies, which is the calotype's key advantage over the one-of-a-kind daguerreotype.",
+   "ws": [
+    [
+     "showing that",
+     "the example's purpose follows"
+    ],
+    [
+     "Ultimately",
+     "paragraph 4 is about why the calotype mattered more"
+    ]
+   ],
+   "others": {
+    "0": "The book is mentioned for its photographs, not for the quality of Talbot's writing.",
+    "2": "The softness of calotypes is explained in paragraph 3, not by this book.",
+    "3": "The title contains \"Pencil,\" but the author never claims photographs replaced drawings."
+   },
+   "rule": "For author's purpose, ask what point the example supports; the sentence around it usually says so with words like \"showing that.\"",
+   "trap": {
+    "bad": "To argue that photographs replaced drawings",
+    "badNote": "The word \"Pencil\" in the title suggests drawing.",
+    "good": "To illustrate an advantage of the calotype",
+    "goodNote": "The sentence says the book showed one negative could supply many copies."
+   }
+  },
+  "passage": "R22-P3",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The career of Andrew Carnegie as a patron of the arts",
+   "The differences between social and circulating libraries",
+   "The growth of libraries that were open to all without charge",
+   "The training of the first professional librarians"
+  ],
+  "answer": 2,
+  "explanation": "The passage moves from fee-based libraries to Peterborough and Boston, then to Carnegie and local efforts, all telling how free public libraries spread.",
+  "ex": {
+   "hint": "Each paragraph = one stage in the spread of free, tax-supported libraries → the big topic",
+   "evidence": "The notion that a community should tax itself to provide books free of charge gained ground only gradually.",
+   "keys": [
+    "provide books free of charge",
+    "gained ground only gradually"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage moves from fee-based libraries to Peterborough and Boston, then to Carnegie and local efforts, all telling how free public libraries spread.",
+   "ws": [
+    [
+     "free of charge",
+     "the key idea of the whole passage"
+    ],
+    [
+     "The most dramatic expansion",
+     "the story continues: growth over time"
+    ]
+   ],
+   "others": {
+    "0": "Carnegie appears only in paragraph 3, and the passage is about libraries, not the arts in general.",
+    "1": "These two types are described only in paragraph 1 as background.",
+    "3": "Librarians are mentioned only briefly at the very end; their training is not discussed."
+   },
+   "rule": "A main-idea answer must cover the whole passage, not one paragraph or one person.",
+   "trap": {
+    "bad": "The career of Andrew Carnegie",
+    "badNote": "Carnegie is the most famous name in the passage, so he seems central.",
+    "good": "The growth of free libraries",
+    "goodNote": "Every paragraph adds a step in that growth."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"flourished\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "declined",
+   "merged",
+   "competed",
+   "thrived"
+  ],
+  "answer": 3,
+  "explanation": "In rich towns, where people could pay dues, these libraries did well, so \"flourished\" means \"thrived.\"",
+  "ex": {
+   "hint": "\"flourished in prosperous towns\" → did well, grew strong",
+   "evidence": "Social libraries, in which members bought shares or paid annual dues to maintain a common collection, flourished in prosperous towns",
+   "keys": [
+    "flourished in prosperous towns"
+   ],
+   "check": "Look at where the libraries flourished: in \"prosperous\" (rich) towns.",
+   "why": "In rich towns, where people could pay dues, these libraries did well, so \"flourished\" means \"thrived.\"",
+   "ws": [
+    [
+     "prosperous",
+     "wealthy places → success"
+    ],
+    [
+     "best-known example",
+     "they were common and successful"
+    ]
+   ],
+   "others": {
+    "0": "\"Declined\" is the opposite; nothing says the libraries were failing.",
+    "1": "Nothing says the libraries joined together.",
+    "2": "The sentence says nothing about rivalry between libraries."
+   },
+   "rule": "Use the words around the target word. A positive setting such as \"prosperous\" points to a positive meaning.",
+   "trap": {
+    "bad": "competed",
+    "badNote": "Many libraries in one town could suggest rivalry.",
+    "good": "thrived",
+    "goodNote": "\"Prosperous towns\" signals success, not competition."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": "flourished"
+ },
+ {
+  "id": "R22-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accountable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "answerable",
+   "available",
+   "attractive",
+   "affordable"
+  ],
+  "answer": 0,
+  "explanation": "Private members and booksellers ran these libraries, so they did not have to answer to the general public; \"accountable\" means \"answerable.\"",
+  "ex": {
+   "hint": "\"neither was accountable to the public\" → neither had to answer to the public",
+   "evidence": "Both arrangements depended on the ability to pay, and neither was accountable to the public at large.",
+   "keys": [
+    "neither was accountable to the public at large"
+   ],
+   "check": "Ask who controlled these libraries: paying members and booksellers, not the public.",
+   "why": "Private members and booksellers ran these libraries, so they did not have to answer to the general public; \"accountable\" means \"answerable.\"",
+   "ws": [
+    [
+     "depended on the ability to pay",
+     "private, not public control"
+    ],
+    [
+     "neither",
+     "a negative point about both kinds"
+    ]
+   ],
+   "others": {
+    "1": "\"Available\" is about access, but the word describes responsibility to the public.",
+    "2": "Nothing in the sentence is about how appealing the libraries were.",
+    "3": "Cost is mentioned in the first half of the sentence, but \"accountable\" is not about price."
+   },
+   "rule": "Do not pick an option only because it fits the general topic. Replace the word with the option and check that the sentence keeps its exact meaning.",
+   "trap": {
+    "bad": "affordable",
+    "badNote": "The sentence talks about paying, so a money word looks right.",
+    "good": "answerable",
+    "goodNote": "\"Accountable to\" someone = must answer to them."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": "accountable"
+ },
+ {
+  "id": "R22-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"Its\" in paragraph 2 refers to",
+  "options": [
+   "the municipal library in Boston",
+   "the town of Peterborough",
+   "the first experiment of its kind",
+   "the community that taxes itself"
+  ],
+  "answer": 0,
+  "explanation": "The sentence before names the Boston municipal library, and the founders' argument about public reading fits that library.",
+  "ex": {
+   "hint": "\"Boston, where a municipal library opened its doors in 1854. Its founders\" → the library just named",
+   "evidence": "A far more ambitious undertaking followed in Boston, where a municipal library opened its doors in 1854. Its founders argued that widespread access to reading would strengthen democratic citizenship",
+   "keys": [
+    "a municipal library opened its doors in 1854",
+    "Its founders"
+   ],
+   "check": "Look at the sentence right before \"Its\" and find the singular noun that could have founders.",
+   "why": "The sentence before names the Boston municipal library, and the founders' argument about public reading fits that library.",
+   "ws": [
+    [
+     "in Boston",
+     "the new subject just before \"Its\""
+    ],
+    [
+     "founders",
+     "people who set up an institution"
+    ]
+   ],
+   "others": {
+    "1": "Peterborough is in the earlier sentence; the Boston sentence has moved to a new library.",
+    "2": "The Peterborough experiment is already finished when the Boston library is introduced.",
+    "3": "This is the general idea from the first sentence, not the thing that had founders in 1854."
+   },
+   "rule": "A possessive pronoun like \"its\" usually points to the closest earlier noun that makes sense with what follows.",
+   "trap": {
+    "bad": "the town of Peterborough",
+    "badNote": "Peterborough is described as the first, so readers link the founders to it.",
+    "good": "the Boston library",
+    "goodNote": "It is named in the sentence just before \"Its founders.\""
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": "Its founders"
+ },
+ {
+  "id": "R22-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, the founders of the Boston library believed that widespread access to reading would",
+  "options": [
+   "increase the sale of books in the city",
+   "lower the cost of running the city government",
+   "help voters make wiser decisions",
+   "attract new residents from other states"
+  ],
+  "answer": 2,
+  "explanation": "The founders said informed voters would govern more wisely, which means reading would help voters make better decisions.",
+  "ex": {
+   "hint": "\"voters who could inform themselves would govern more wisely\" → better political choices",
+   "evidence": "Its founders argued that widespread access to reading would strengthen democratic citizenship, since voters who could inform themselves would govern more wisely.",
+   "keys": [
+    "strengthen democratic citizenship",
+    "govern more wisely"
+   ],
+   "check": "Find the word \"argued\" in paragraph 2 and read the reason that follows \"since.\"",
+   "why": "The founders said informed voters would govern more wisely, which means reading would help voters make better decisions.",
+   "ws": [
+    [
+     "argued",
+     "the founders' belief follows"
+    ],
+    [
+     "since",
+     "the reason is given"
+    ]
+   ],
+   "others": {
+    "0": "Book sales are not mentioned; booksellers appear only in paragraph 1.",
+    "1": "The passage says nothing about saving government money.",
+    "3": "Other cities copied Boston, but nothing says people moved there."
+   },
+   "rule": "For a stated-detail question, find the exact sentence and choose the option that restates it in different words.",
+   "trap": {
+    "bad": "lower the cost of running the city government",
+    "badNote": "\"Govern\" appears in the sentence, so a government option feels close.",
+    "good": "help voters make wiser decisions",
+    "goodNote": "\"Govern more wisely\" is about voters' choices, not costs."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"furnish\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "provide",
+   "decorate",
+   "inspect",
+   "rent"
+  ],
+  "answer": 0,
+  "explanation": "Carnegie paid for the building, and the town had to supply the land for it, so \"furnish\" means \"provide.\"",
+  "ex": {
+   "hint": "\"a town had to furnish the site\" → the town gave the land",
+   "evidence": "His grants came with conditions: a town had to furnish the site and pledge to pay for books, staff, and upkeep every year out of local taxes.",
+   "keys": [
+    "a town had to furnish the site"
+   ],
+   "check": "Read the list of conditions: each one is something the town had to give.",
+   "why": "Carnegie paid for the building, and the town had to supply the land for it, so \"furnish\" means \"provide.\"",
+   "ws": [
+    [
+     "came with conditions",
+     "things the town must give in return"
+    ],
+    [
+     "pledge to pay",
+     "the town supplies what is needed"
+    ]
+   ],
+   "others": {
+    "1": "This is the everyday meaning (furnish a room), but you cannot decorate an empty building site.",
+    "2": "Looking at the site is not a condition; the town must supply it.",
+    "3": "Nothing says the land was rented; the town simply had to supply it."
+   },
+   "rule": "A common word can have a less common meaning. Check which meaning fits the object (here, \"the site\").",
+   "trap": {
+    "bad": "decorate",
+    "badNote": "\"Furnish\" usually means to put furniture in a room.",
+    "good": "provide",
+    "goodNote": "A town furnishes a site by supplying the land."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": "furnish"
+ },
+ {
+  "id": "R22-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a condition of Carnegie's grants?",
+  "options": [
+   "Supplying the land for the building",
+   "Naming the library after Carnegie",
+   "Paying for the library's staff",
+   "Buying books with local taxes"
+  ],
+  "answer": 1,
+  "explanation": "The land, the staff and the books are all in the list of conditions; naming the library after Carnegie is never mentioned.",
+  "ex": {
+   "hint": "Conditions listed: site + books + staff + upkeep → the name is not there",
+   "evidence": "His grants came with conditions: a town had to furnish the site and pledge to pay for books, staff, and upkeep every year out of local taxes.",
+   "keys": [
+    "furnish the site",
+    "books, staff, and upkeep"
+   ],
+   "check": "Find the list after \"conditions:\" and tick off each option that appears in it.",
+   "why": "The land, the staff and the books are all in the list of conditions; naming the library after Carnegie is never mentioned.",
+   "ws": [
+    [
+     "came with conditions",
+     "a list follows"
+    ],
+    [
+     "glorified",
+     "critics' complaint, not a condition"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the town had to \"furnish the site.\"",
+    "2": "Stated: the town had to pay for \"staff.\"",
+    "3": "Stated: the town had to pay for \"books\" out of local taxes."
+   },
+   "rule": "In a NOT question, check each option against the passage. Three are stated; the answer is the one you cannot find.",
+   "trap": {
+    "bad": "Supplying the land for the building",
+    "badNote": "The passage says \"site,\" not \"land,\" so readers miss the match.",
+    "good": "Naming the library after Carnegie",
+    "goodNote": "Critics said the gifts glorified Carnegie, but this was not a condition."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the critics of Carnegie's gifts believed that",
+  "options": [
+   "Carnegie chose only wealthy towns to receive his money",
+   "Carnegie's fortune was linked to the hard lives of his workers",
+   "the conditions on the grants were too costly for towns",
+   "libraries paid for by Carnegie would soon charge fees"
+  ],
+  "answer": 1,
+  "explanation": "By pointing to workers' long hours and low pay, the critics suggested that the money for the libraries came from workers who were treated poorly.",
+  "ex": {
+   "hint": "\"glorified an industrialist whose workers labored long hours for modest wages\" → his wealth came at his workers' cost",
+   "evidence": "Critics objected that such gifts glorified an industrialist whose workers labored long hours for modest wages, and a few towns declined the money on those grounds.",
+   "keys": [
+    "workers labored long hours for modest wages"
+   ],
+   "check": "Ask why critics would mention the workers' hours and wages in a complaint about library gifts.",
+   "why": "By pointing to workers' long hours and low pay, the critics suggested that the money for the libraries came from workers who were treated poorly.",
+   "ws": [
+    [
+     "objected",
+     "a criticism follows"
+    ],
+    [
+     "on those grounds",
+     "the reason for refusing the money"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about how Carnegie chose towns.",
+    "2": "The critics complained that the gifts glorified Carnegie, not that the conditions cost too much.",
+    "3": "The libraries were supported by local taxes; no fees are mentioned."
+   },
+   "rule": "An inference goes one small step beyond the text but must be supported by it. Reject options that go too far or add new facts.",
+   "trap": {
+    "bad": "the conditions were too costly for towns",
+    "badNote": "The conditions come just before the criticism, so readers join the two.",
+    "good": "his fortune was linked to his workers' hard lives",
+    "goodNote": "That is why critics mentioned wages and hours."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that in many early public libraries, patrons",
+  "options": [
+   "had to pay a small fee for each book they borrowed",
+   "were allowed to take only one book home at a time",
+   "preferred reading in the library to borrowing books",
+   "could not freely choose books from the shelves themselves"
+  ],
+  "answer": 3,
+  "explanation": "If the books were behind counters and an attendant had to fetch each one, readers could not walk to the shelves and pick books for themselves.",
+  "ex": {
+   "hint": "\"kept their books behind counters\" + \"request each volume from an attendant\" → no browsing",
+   "evidence": "Many early public libraries still kept their books behind counters, requiring patrons to request each volume from an attendant, and children were frequently excluded altogether.",
+   "keys": [
+    "kept their books behind counters",
+    "request each volume from an attendant"
+   ],
+   "check": "Picture the library described: where are the books, and who hands them to the reader?",
+   "why": "If the books were behind counters and an attendant had to fetch each one, readers could not walk to the shelves and pick books for themselves.",
+   "ws": [
+    [
+     "behind counters",
+     "readers cannot reach the books"
+    ],
+    [
+     "restrictive practices",
+     "rules that limited readers"
+    ]
+   ],
+   "others": {
+    "0": "These were free public libraries; rental fees belong to the circulating libraries in paragraph 1.",
+    "1": "No limit on the number of books is mentioned.",
+    "2": "Nothing is said about where patrons preferred to read."
+   },
+   "rule": "Combine two details in the same sentence to reach a conclusion the author does not state directly.",
+   "trap": {
+    "bad": "had to pay a small fee for each book",
+    "badNote": "Paragraph 1's circulating libraries rented books for a small fee, so a fee sounds familiar.",
+    "good": "could not choose books from the shelves",
+    "goodNote": "Books behind counters means the attendant, not the reader, got them."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the later life and business career of Andrew Carnegie",
+   "changes librarians made to welcome more readers",
+   "the decline of the subscription-based social libraries",
+   "the laws that allowed towns to tax for libraries"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying librarians rethought their restrictive practices, which sets up an explanation of the changes that made libraries welcoming.",
+  "ex": {
+   "hint": "Last sentence: \"Only when librarians began to rethink these restrictive practices...\" → next: how they changed them",
+   "evidence": "Only when librarians began to rethink these restrictive practices did the free library become the inviting institution familiar to Americans today.",
+   "keys": [
+    "began to rethink these restrictive practices",
+    "inviting institution"
+   ],
+   "check": "Read the final sentence closely: what does it promise without explaining?",
+   "why": "The passage ends by saying librarians rethought their restrictive practices, which sets up an explanation of the changes that made libraries welcoming.",
+   "ws": [
+    [
+     "Only when",
+     "a key change is about to be explained"
+    ],
+    [
+     "inviting",
+     "the result of the changes"
+    ]
+   ],
+   "others": {
+    "0": "Carnegie was covered in paragraph 3; the passage has moved on.",
+    "2": "Social libraries were background in paragraph 1 and are not where the passage ends.",
+    "3": "Tax laws were already mentioned in paragraph 2."
+   },
+   "rule": "The last sentence of a passage usually points to the topic of the next paragraph. Avoid topics the passage has already finished.",
+   "trap": {
+    "bad": "the laws that allowed towns to tax for libraries",
+    "badNote": "Tax support runs through the whole passage, so it seems a natural next step.",
+    "good": "changes librarians made to welcome readers",
+    "goodNote": "The final sentence introduces exactly this change."
+   }
+  },
+  "passage": "R22-P4",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How papermaking developed from a hand craft into an industry",
+   "Why Cai Lun is honored as a leading official of the Han court",
+   "How scholars in Baghdad used paper to spread new learning",
+   "The methods librarians use to repair old and damaged books"
+  ],
+  "answer": 0,
+  "explanation": "The passage traces paper from its handmade origins in China, through the Islamic world and Europe, to nineteenth-century machines and wood pulp, so it is about the development of papermaking into an industry.",
+  "ex": {
+   "hint": "P1 origins → P2 spread west → P3 Europe → P4 machines: the whole history of papermaking",
+   "evidence": "Few inventions have shaped the transmission of knowledge as profoundly as paper, yet for most of its history the material was produced entirely by hand.",
+   "keys": [
+    "produced entirely by hand"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what single story they tell together.",
+   "why": "The passage traces paper from its handmade origins in China, through the Islamic world and Europe, to nineteenth-century machines and wood pulp, so it is about the development of papermaking into an industry.",
+   "ws": [
+    [
+     "for most of its history",
+     "sets up a history that will move through time"
+    ],
+    [
+     "Two nineteenth-century innovations finally overcame the constraints of manual production",
+     "shows the end point: hand craft becomes machine production"
+    ]
+   ],
+   "others": {
+    "1": "Cai Lun appears only in paragraph 1, and the passage describes his papermaking report, not his career at court.",
+    "2": "Baghdad's scholars are one detail of paragraph 2; Europe and machines are not about them.",
+    "3": "Librarians are mentioned only in paragraph 4 as facing a task; no repair methods are described."
+   },
+   "rule": "A main-idea answer must cover every paragraph. An option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "How scholars in Baghdad used paper to spread new learning",
+    "badNote": "The output of treatises sounds important, so it looks like a central point.",
+    "good": "The development of papermaking from hand craft to industry",
+    "goodNote": "Check that paragraphs 1, 3 and 4 also fit the option; only this one does."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"refined\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "discovered",
+   "abandoned",
+   "improved",
+   "recorded"
+  ],
+  "answer": 2,
+  "explanation": "Paper existed before Cai Lun, so he did not create the technique but made it better; \"refined\" here means improved.",
+  "ex": {
+   "hint": "\"refined rather than originated\" → he made an existing method better → improved",
+   "evidence": "Archaeological finds of still earlier fragments suggest that Cai Lun refined rather than originated the technique",
+   "keys": [
+    "refined rather than originated",
+    "still earlier fragments"
+   ],
+   "check": "Look at the contrast word \"rather than\": the answer must be the opposite of starting something new.",
+   "why": "Paper existed before Cai Lun, so he did not create the technique but made it better; \"refined\" here means improved.",
+   "ws": [
+    [
+     "rather than originated",
+     "contrast: refined is NOT inventing from nothing"
+    ],
+    [
+     "still earlier fragments",
+     "paper already existed, so he worked on something already there"
+    ]
+   ],
+   "others": {
+    "0": "\"Discovered\" would mean he found it first, which is close to \"originated\", the word it is contrasted with.",
+    "1": "He did not give the method up; his report describes it and the procedure lasted.",
+    "3": "He did record the method, but \"refined\" is contrasted with \"originated\", so it describes changing the method, not writing it down."
+   },
+   "rule": "For vocabulary questions, use the clue words around the word (here a \"rather than\" contrast) and test each option in the sentence.",
+   "trap": {
+    "bad": "recorded",
+    "badNote": "The next clause says his report is the earliest description, so \"recorded\" seems to fit.",
+    "good": "improved",
+    "goodNote": "Put the option in the sentence: \"improved rather than originated\" makes the contrast work."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": "refined"
+ },
+ {
+  "id": "R22-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"durable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "fragile",
+   "profitable",
+   "long-lasting",
+   "complicated"
+  ],
+  "answer": 2,
+  "explanation": "The same basic steps were used for centuries of hand production, so the procedure was long-lasting.",
+  "ex": {
+   "hint": "\"proved remarkably durable\" + the same steps were used for most of paper's handmade history → long-lasting",
+   "evidence": "The basic procedure proved remarkably durable: fibers were soaked and beaten into a pulp, suspended in water, and lifted out on a fine screen",
+   "keys": [
+    "proved remarkably durable"
+   ],
+   "check": "Ask what it means for a method, not an object, to be durable.",
+   "why": "The same basic steps were used for centuries of hand production, so the procedure was long-lasting.",
+   "ws": [
+    [
+     "for most of its history the material was produced entirely by hand",
+     "the hand method stayed in use for a very long time"
+    ]
+   ],
+   "others": {
+    "0": "\"Fragile\" is the opposite of durable.",
+    "1": "The passage says nothing here about money or profit from the procedure.",
+    "3": "The steps listed after the colon are simple, not complicated, and \"durable\" is not about difficulty."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "fragile",
+    "badNote": "Paper itself can tear easily, and test-takers mix up the word with the thing.",
+    "good": "long-lasting",
+    "goodNote": "The sentence is about the procedure, which stayed in use for centuries."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": "durable"
+ },
+ {
+  "id": "R22-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"there\" in paragraph 2 refers to",
+  "options": [
+   "Samarkand",
+   "Baghdad",
+   "Central Asia",
+   "Korea"
+  ],
+  "answer": 1,
+  "explanation": "The sentence just before names Baghdad as a center of production, and \"Scholars there\" means scholars in Baghdad.",
+  "ex": {
+   "hint": "\"there\" → the last place named before it → Baghdad",
+   "evidence": "by about 800 Baghdad had become a center of production. Scholars there found paper far cheaper than parchment",
+   "keys": [
+    "Baghdad",
+    "Scholars there"
+   ],
+   "check": "Find the nearest place named before \"there\" and test it in the sentence.",
+   "why": "The sentence just before names Baghdad as a center of production, and \"Scholars there\" means scholars in Baghdad.",
+   "ws": [
+    [
+     "Baghdad had become a center",
+     "the place \"there\" points back to"
+    ]
+   ],
+   "others": {
+    "0": "Samarkand is named two sentences earlier in the story about prisoners, not just before \"there\".",
+    "2": "Central Asia is where the battle took place, not where the scholars worked.",
+    "3": "Korea is named in the first sentence of paragraph 2, long before \"there\"."
+   },
+   "rule": "A reference word usually points to the nearest earlier noun that fits the meaning. Put your answer in place of the word to check.",
+   "trap": {
+    "bad": "Samarkand",
+    "badNote": "It is the first western city named, so it seems to be the place of papermaking.",
+    "good": "Baghdad",
+    "goodNote": "Read the sentence right before \"there\": Baghdad is the last place named."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": "Scholars there"
+ },
+ {
+  "id": "R22-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the story about Chinese prisoners in Samarkand",
+  "options": [
+   "may not give a complete picture of how paper spread west",
+   "is rejected by all historians as entirely invented",
+   "explains how papermaking first reached Korea and Japan",
+   "was first recorded by scholars working in Baghdad"
+  ],
+  "answer": 0,
+  "explanation": "If the story is a simplification of a slower, wider process, it does not fully explain how paper moved west.",
+  "ex": {
+   "hint": "\"a simplification of a more gradual diffusion\" → the story is too simple, not the whole truth",
+   "evidence": "although many historians regard this story as a simplification of a more gradual diffusion along caravan routes",
+   "keys": [
+    "simplification",
+    "more gradual diffusion"
+   ],
+   "check": "Look at how historians judge the story after \"although\".",
+   "why": "If the story is a simplification of a slower, wider process, it does not fully explain how paper moved west.",
+   "ws": [
+    [
+     "although many historians",
+     "signals doubt about the account"
+    ],
+    [
+     "Whatever its exact path",
+     "the author admits the real route is uncertain"
+    ]
+   ],
+   "others": {
+    "1": "Too strong: the passage says \"many\" historians, not all, and calls it a simplification, not a pure invention.",
+    "2": "The story concerns Samarkand in Central Asia; Korea and Japan received paper earlier, by another path.",
+    "3": "The passage does not say who first recorded the story."
+   },
+   "rule": "An inference must follow from the words in the passage. Reject options with extreme words like \"all\" or \"entirely\" unless the passage is just as strong.",
+   "trap": {
+    "bad": "is rejected by all historians as entirely invented",
+    "badNote": "The passage casts doubt on the story, so a total rejection seems close.",
+    "good": "may not give a complete picture",
+    "goodNote": "\"Simplification\" means partly true but too simple, not false."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an improvement introduced by Italian mills?",
+  "options": [
+   "Pressing sheets between heated metal plates",
+   "Using water power to pound the fibers",
+   "Coating sheets with animal gelatin",
+   "Marking paper with a sign of the mill"
+  ],
+  "answer": 0,
+  "explanation": "The passage lists water-driven hammers, gelatin coating and watermarks; heated metal plates are never mentioned.",
+  "ex": {
+   "hint": "List the three Fabriano refinements: hammers, gelatin, watermarks → heated plates is missing",
+   "evidence": "Water-driven hammers replaced the laborious pounding of fibers, sheets were coated with animal gelatin so that ink would not spread, and wire designs on the molds left watermarks identifying each mill.",
+   "keys": [
+    "Water-driven hammers",
+    "animal gelatin",
+    "watermarks identifying each mill"
+   ],
+   "check": "Find the sentence after \"refinements of their own\" and tick off each option.",
+   "why": "The passage lists water-driven hammers, gelatin coating and watermarks; heated metal plates are never mentioned.",
+   "ws": [
+    [
+     "refinements of their own",
+     "introduces the list of Italian improvements"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"Water-driven hammers replaced the laborious pounding of fibers.\"",
+    "2": "Stated: \"sheets were coated with animal gelatin.\"",
+    "3": "Stated: watermarks were left \"identifying each mill.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the part of the passage that lists the items and cross out each option that is there; the one left is the answer.",
+   "trap": {
+    "bad": "Marking paper with a sign of the mill",
+    "badNote": "The word \"watermark\" does not appear in the option, so it seems unmentioned.",
+    "good": "Pressing sheets between heated metal plates",
+    "goodNote": "A watermark is a sign of the mill, restated; only heated plates is absent."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did European mills sometimes have difficulty meeting demand in the fifteenth century?",
+  "options": [
+   "Italian mills refused to share their methods with others",
+   "The supply of water to power the hammers was unreliable",
+   "They could not obtain enough rags to make paper",
+   "Printers preferred parchment to the new paper"
+  ],
+  "answer": 2,
+  "explanation": "The mills made paper from rags, and the passage says they struggled to secure enough raw material, so the problem was a shortage of rags.",
+  "ex": {
+   "hint": "\"depended on discarded linen and cotton rags\" + \"struggled to secure enough raw material\" → not enough rags",
+   "evidence": "European mills, which depended on discarded linen and cotton rags, periodically struggled to secure enough raw material.",
+   "keys": [
+    "depended on discarded linen and cotton rags",
+    "struggled to secure enough raw material"
+   ],
+   "check": "Find the sentence about the printing press and read what the mills struggled with.",
+   "why": "The mills made paper from rags, and the passage says they struggled to secure enough raw material, so the problem was a shortage of rags.",
+   "ws": [
+    [
+     "insatiable appetite for paper",
+     "demand rose sharply"
+    ],
+    [
+     "struggled to secure enough raw material",
+     "the cause of the difficulty"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says that Italian mills kept their methods secret.",
+    "1": "Water power is mentioned only as an improvement; no problem with water is described.",
+    "3": "The printing press created demand for paper, so printers wanted paper, not parchment."
+   },
+   "rule": "For stated-detail questions, find the exact sentence with the key words of the question and choose the option that restates it.",
+   "trap": {
+    "bad": "The supply of water to power the hammers was unreliable",
+    "badNote": "Water-driven hammers are in the same paragraph, so the option looks connected.",
+    "good": "Not enough rags",
+    "goodNote": "The difficulty is stated directly: \"raw material\" = rags."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that before wood pulp replaced rags, paper was",
+  "options": [
+   "mainly produced in France and England",
+   "too costly for newspapers sold in large numbers",
+   "more acidic than most modern paper",
+   "made only in individual sheets by machines"
+  ],
+  "answer": 1,
+  "explanation": "If wood pulp was what made paper cheap enough for mass-circulation newspapers, rag paper must have been too costly for them.",
+  "ex": {
+   "hint": "Wood pulp made paper \"inexpensive enough for mass-circulation newspapers\" → before, it was too expensive",
+   "evidence": "The second was the substitution of wood pulp for rags, which made paper plentiful and inexpensive enough for mass-circulation newspapers.",
+   "keys": [
+    "substitution of wood pulp for rags",
+    "inexpensive enough for mass-circulation newspapers"
+   ],
+   "check": "Ask what the change to wood pulp made possible, and what that tells you about the time before it.",
+   "why": "If wood pulp was what made paper cheap enough for mass-circulation newspapers, rag paper must have been too costly for them.",
+   "ws": [
+    [
+     "made paper plentiful and inexpensive enough",
+     "implies paper had been scarce and costly before"
+    ]
+   ],
+   "others": {
+    "0": "France and England are mentioned only as places where the machine was developed, not as the main producers of paper.",
+    "2": "The passage links acidity only to paper made from wood pulp, which came after rag paper, so nothing shows that rag paper was more acidic.",
+    "3": "The machine described in paragraph 4 made a continuous roll, not individual sheets, so this contradicts the passage."
+   },
+   "rule": "When a passage says a change \"made\" something possible, you can infer that it was not possible, or was harder, before the change.",
+   "trap": {
+    "bad": "more acidic than most modern paper",
+    "badNote": "Acidity is the big problem in paragraph 4, so it feels connected to old paper.",
+    "good": "too costly for mass-circulation newspapers",
+    "goodNote": "The acid problem came with wood pulp, after rags, not before."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
+ },
+ {
+  "id": "R22-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"daunting\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "minor",
+   "rewarding",
+   "routine",
+   "formidable"
+  ],
+  "answer": 3,
+  "explanation": "Saving millions of crumbling books is a huge and discouraging job, so \"daunting\" means formidable.",
+  "ex": {
+   "hint": "Preserving \"millions of deteriorating volumes\" → a huge, discouraging job → formidable",
+   "evidence": "confronting librarians with the daunting task of preserving millions of deteriorating volumes",
+   "keys": [
+    "daunting task",
+    "millions of deteriorating volumes"
+   ],
+   "check": "Look at the size of the task described right after the word.",
+   "why": "Saving millions of crumbling books is a huge and discouraging job, so \"daunting\" means formidable.",
+   "ws": [
+    [
+     "confronting librarians",
+     "a problem they must face"
+    ],
+    [
+     "millions of deteriorating volumes",
+     "the task is enormous"
+    ]
+   ],
+   "others": {
+    "0": "A task involving millions of books is not minor.",
+    "1": "The sentence presents the task as a hidden cost, not as something pleasant or rewarding.",
+    "2": "Nothing suggests an ordinary, everyday job; the problem is unusual and serious."
+   },
+   "rule": "Use the words around an unfamiliar word (here the size and difficulty of the task) to decide whether its meaning is positive or negative, then pick the exact match.",
+   "trap": {
+    "bad": "rewarding",
+    "badNote": "Saving books sounds worthwhile, so a positive word seems possible.",
+    "good": "formidable",
+    "goodNote": "\"hidden cost\" and \"confronting\" show the word is negative: hard and discouraging."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": "daunting"
+ },
+ {
+  "id": "R22-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward machine-made wood-pulp paper can best be described as",
+  "options": [
+   "wholly enthusiastic about its many advantages",
+   "openly hostile to its use in libraries",
+   "indifferent to its effect on books",
+   "appreciative of its benefits but aware of its drawbacks"
+  ],
+  "answer": 3,
+  "explanation": "The author calls cheap, plentiful paper a \"triumph\" but then points out its \"hidden cost\" of acidic, crumbling pages, so the attitude is balanced.",
+  "ex": {
+   "hint": "\"triumph\" (benefit) + \"hidden cost\" (drawback) → balanced view",
+   "evidence": "This triumph carried a hidden cost, however.",
+   "keys": [
+    "triumph",
+    "hidden cost, however"
+   ],
+   "check": "Look for both positive and negative words the author uses about wood-pulp paper.",
+   "why": "The author calls cheap, plentiful paper a \"triumph\" but then points out its \"hidden cost\" of acidic, crumbling pages, so the attitude is balanced.",
+   "ws": [
+    [
+     "This triumph",
+     "positive judgment of the innovations"
+    ],
+    [
+     "carried a hidden cost, however",
+     "turn to a drawback"
+    ]
+   ],
+   "others": {
+    "0": "Not wholly enthusiastic: the author stresses the yellowing and crumbling of the paper.",
+    "1": "Not hostile: the author calls the change a triumph and never opposes its use.",
+    "2": "Not indifferent: the author clearly cares that millions of volumes are deteriorating."
+   },
+   "rule": "For tone questions, collect the author's evaluative words (triumph, hidden cost). If both praise and criticism appear, choose a balanced option.",
+   "trap": {
+    "bad": "openly hostile to its use in libraries",
+    "badNote": "The last sentences are critical, so the author seems against it.",
+    "good": "appreciative but aware of drawbacks",
+    "goodNote": "\"triumph\" shows real praise; the criticism is balanced, not hostile."
+   }
+  },
+  "passage": "R22-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -54624,6 +57003,56 @@ const lrPassages = {
    "The principle that gas expelled rearward pushes a vehicle forward had long been understood; what was lacking was a practical way to produce such a stream continuously. In Britain, Frank Whittle, a young Royal Air Force officer, patented a turbojet design in 1930, yet the Air Ministry judged the scheme premature, doubting that any available metal could endure the heat inside the engine. Their reservations were not unfounded, since the materials of the day were barely equal to the task, but the reluctance to invest also slowed a project that would later prove its worth. Working independently in Germany, Hans von Ohain gained the support of Ernst Heinkel, and in 1939 a Heinkel aircraft powered by his engine became the first to fly on jet propulsion alone. Whittle's own engine took to the air in 1941.",
    "The turbojet operates as a continuous cycle. Air drawn in through the intake is squeezed by a compressor, a set of rotating blades that sharply raises its pressure. The compressed air then enters a combustion chamber, where fuel is sprayed in and ignited. Intensely heated, the gases expand violently and rush through a turbine, whose blades extract enough energy to drive the compressor by means of a shared shaft. The remaining gases leave through a narrowing nozzle at high velocity, and this rearward jet produces thrust. The cycle is elegantly self-sustaining: once started, the engine powers its own compressor.",
    "Today, most airliners rely on turbofans, in which the turbine also drives a large fan at the front of the engine. Much of the air it moves bypasses the core, yielding thrust more cheaply and quietly than a pure jet. Advances in metallurgy, such as heat-resistant alloys and cooling passages inside turbine blades, now let engines run at temperatures that would have melted Whittle's components. Such incremental gains, rather than any single breakthrough, account for the remarkable reliability that passengers now take for granted."
+  ],
+  "n": 5
+ },
+ "R22-P1": {
+  "title": "The camera obscura",
+  "paragraphs": [
+   "Long before anyone could take a photograph, people knew that light could paint a picture on a wall. The effect is called a camera obscura, a Latin phrase meaning \"dark room.\" When a small hole is made in one wall of a dark room, light from the scene outside passes through the opening and forms an image on the opposite wall. Oddly, the picture appears upside down and reversed from left to right. This happens because light travels in straight lines, so rays from the top of a tree cross through the hole and land near the bottom of the wall.",
+   "The effect was noticed very early. A Chinese philosopher wrote about it more than two thousand years ago, and the Greek thinker Aristotle observed that sunlight passing through the gaps between leaves made small images of the sun on the ground. Centuries later, the Arab scholar Ibn al-Haytham studied it carefully and used it to explain how light behaves. Astronomers also relied on the device to watch eclipses of the sun without looking directly at it.",
+   "During the Renaissance, the camera obscura became far more useful. Inventors placed a glass lens in the opening, making the image brighter and sharper. Later, a mirror was added to turn the picture right side up. By the 1600s, the room had shrunk into a portable wooden box that could be carried outdoors. Artists traced the projected image onto paper, which helped them draw accurate outlines and perspective. Some historians believe that certain famous painters worked with such a box, although this claim is still debated.",
+   "The camera obscura had one obvious limitation: its pictures vanished the moment the light changed. In the early nineteenth century, inventors in France and England searched for chemicals that would react to light and hold the image permanently. When they finally succeeded, the box became the first photographic camera. Modern cameras are far more complex, yet they work on the same simple idea. Every photograph, then, owes its existence to an ancient dark room."
+  ],
+  "n": 1
+ },
+ "R22-P2": {
+  "title": "Gutenberg and the printing press",
+  "paragraphs": [
+   "For most of the Middle Ages, every book in Europe had to be copied by hand. A skilled scribe might spend months producing a single volume, so books were rare and costly, and most of them belonged to monasteries, universities, and wealthy families. In the middle of the fifteenth century, a German craftsman named Johannes Gutenberg developed a method of printing that would gradually transform this situation.",
+   "Gutenberg, a metalworker from Mainz, understood that the key to rapid printing was movable type: small pieces, each bearing a single letter, that could be arranged, printed, and reused. Letters carved one at a time by hand would have been slow to produce and uneven in size. His solution was a hand mold that allowed workers to cast large numbers of identical letters from a metal alloy, which melted easily and hardened quickly. He also created an oil-based ink that clung to metal better than the inks used by scribes, and he adapted the screw press, a device already used to squeeze grapes and olives, to press paper evenly against the type.",
+   "Gutenberg's most famous work is a large Latin Bible, completed around 1455. Its pages were printed in two columns in a dark, elegant typeface modeled on the lettering of manuscripts, and many copies were later decorated by hand with colored initials. Yet the project also brought trouble. Gutenberg had borrowed heavily from a merchant named Johann Fust, and when the loans were not repaid, a court ruled in Fust's favor. Fust took over much of the equipment and continued printing with Peter Schoeffer, a former assistant of Gutenberg's.",
+   "Although Gutenberg earned little fame or wealth in his own lifetime, his methods spread with remarkable speed. Printers trained in Mainz carried the techniques to Italy, France, and beyond, and within a few decades presses were operating in many of Europe's major towns. Movable type itself was not entirely new; printers in China and Korea had used it long before. However, Gutenberg's combination of metal type, durable ink, and a press made books far cheaper and more plentiful than before. This abundance of printed material soon had profound consequences for learning, religion, and the exchange of ideas."
+  ],
+  "n": 2
+ },
+ "R22-P3": {
+  "title": "The first photographs: daguerreotypes and calotypes",
+  "paragraphs": [
+   "For centuries, artists had used the camera obscura to project an image of the outside world, but no one knew how to capture this fleeting image and keep it. In the 1820s, the French inventor Joseph Nicéphore Niépce finally recorded a view from his window on a metal plate coated with light-sensitive asphalt, but the exposure lasted many hours, and the result was faint.",
+   "Niépce's partner, Louis Daguerre, carried on the work and in 1839 presented a far more practical method, the daguerreotype. A silver-coated copper sheet was polished to a mirror finish and exposed to iodine vapor, which made its surface sensitive to light. After an exposure in the camera, the plate was held over heated mercury, whose fumes brought out the hidden image, and it was then washed in a salt solution to prevent further change. The finished picture was astonishingly sharp, and daguerreotypes were soon prized for portraits. Since the process produced no negative, however, each plate was unique, and there was no simple way to copy it. Its mirror-like surface also looked like a negative from some angles, so viewers had to tilt the plate to see the picture properly.",
+   "In England, William Henry Fox Talbot had been pursuing a different approach. In his calotype process, patented in 1841, writing paper was treated with silver compounds, exposed in the camera, and developed with a solution containing gallic acid. The result was a negative, in which light areas appeared dark and dark areas light. By placing this negative on a second sheet of sensitized paper in sunlight, Talbot could make a positive print, and he could repeat the step as often as he wished. Because the image formed within the fibers of the paper, however, calotypes were softer and less detailed than daguerreotypes.",
+   "Ultimately, Talbot's modest paper negative proved the more far-reaching invention. Between 1844 and 1846 he issued The Pencil of Nature, one of the first books illustrated with photographs, showing that a single negative could supply identical pictures for many copies of a publication. The daguerreotype, brilliant as it was, turned out to be a dead end and had largely disappeared by the 1860s. The principle of making many positives from one negative, by contrast, guided photography for well over a century, until digital cameras began to replace film."
+  ],
+  "n": 3
+ },
+ "R22-P4": {
+  "title": "The Rise of Free Public Libraries",
+  "paragraphs": [
+   "For much of the eighteenth and early nineteenth centuries, Americans who wished to borrow books had few options that were genuinely open to all. Social libraries, in which members bought shares or paid annual dues to maintain a common collection, flourished in prosperous towns; the Library Company of Philadelphia, organized in 1731 by Benjamin Franklin and his friends, is the best-known example. Circulating libraries, often run by booksellers, rented popular novels for a small fee. Both arrangements depended on the ability to pay, and neither was accountable to the public at large.",
+   "The notion that a community should tax itself to provide books free of charge gained ground only gradually. In 1833 the town of Peterborough, New Hampshire, voted to devote public funds to a library open to every resident, an experiment often cited as the first of its kind. A far more ambitious undertaking followed in Boston, where a municipal library opened its doors in 1854. Its founders argued that widespread access to reading would strengthen democratic citizenship, since voters who could inform themselves would govern more wisely. Other cities soon emulated Boston, and several states passed laws permitting towns to levy taxes for library support.",
+   "The most dramatic expansion, however, came around the turn of the twentieth century and owed much to the steel magnate Andrew Carnegie. Between the 1880s and about 1920, Carnegie financed more than 1,600 library buildings across the country. His grants came with conditions: a town had to furnish the site and pledge to pay for books, staff, and upkeep every year out of local taxes. Carnegie thereby ensured that the institutions would be sustained by the communities themselves rather than by continuing private charity. Critics objected that such gifts glorified an industrialist whose workers labored long hours for modest wages, and a few towns declined the money on those grounds.",
+   "Local initiative was equally important. In many small towns, women's clubs raised funds, gathered donated books, and campaigned for tax support long before any benefactor appeared. Yet a handsome building did not by itself guarantee that readers would come. Many early public libraries still kept their books behind counters, requiring patrons to request each volume from an attendant, and children were frequently excluded altogether. Only when librarians began to rethink these restrictive practices did the free library become the inviting institution familiar to Americans today."
+  ],
+  "n": 4
+ },
+ "R22-P5": {
+  "title": "Papermaking from Ancient China to the Modern Mill",
+  "paragraphs": [
+   "Few inventions have shaped the transmission of knowledge as profoundly as paper, yet for most of its history the material was produced entirely by hand. Chinese tradition credits its invention to Cai Lun, an official at the Han court who, early in the second century A.D., reported a method of making sheets from tree bark, hemp, old rags, and fishing nets. Archaeological finds of still earlier fragments suggest that Cai Lun refined rather than originated the technique, but his report remains the earliest description of it. The basic procedure proved remarkably durable: fibers were soaked and beaten into a pulp, suspended in water, and lifted out on a fine screen, where they matted into a sheet that was pressed and dried.",
+   "For centuries the craft remained confined to East Asia, reaching Korea and Japan long before it traveled westward. According to a popular account, Chinese artisans taken prisoner after a battle in Central Asia in the eighth century taught their skills to their captors in Samarkand, although many historians regard this story as a simplification of a more gradual diffusion along caravan routes. Whatever its exact path, papermaking flourished in the Islamic world, and by about 800 Baghdad had become a center of production. Scholars there found paper far cheaper than parchment and easier to obtain than papyrus, and its abundance sustained an extraordinary output of treatises.",
+   "Paper entered Europe through Muslim Spain and Sicily, and by the late thirteenth century Italian mills, notably those at Fabriano, had introduced refinements of their own. Water-driven hammers replaced the laborious pounding of fibers, sheets were coated with animal gelatin so that ink would not spread, and wire designs on the molds left watermarks identifying each mill. When the printing press generated an insatiable appetite for paper in the fifteenth century, European mills, which depended on discarded linen and cotton rags, periodically struggled to secure enough raw material.",
+   "Two nineteenth-century innovations finally overcame the constraints of manual production. The first was a machine, devised in France and perfected in England with the backing of the Fourdrinier brothers, that formed paper on a moving belt of wire mesh, yielding a continuous roll rather than individual sheets. The second was the substitution of wood pulp for rags, which made paper plentiful and inexpensive enough for mass-circulation newspapers. This triumph carried a hidden cost, however. Much wood-pulp paper made between the mid-1800s and the late twentieth century was acidic, and it has yellowed and crumbled, confronting librarians with the daunting task of preserving millions of deteriorating volumes."
   ],
   "n": 5
  }
@@ -55905,6 +58334,64 @@ const readingPackages = [
    "R21-P5-08",
    "R21-P5-09",
    "R21-P5-10"
+  ]
+ },
+ {
+  "id": 322,
+  "label": "Reading 22",
+  "name": "Reading 22 — Photography, Printing & Books",
+  "section": "reading",
+  "questionIds": [
+   "R22-P1-01",
+   "R22-P1-02",
+   "R22-P1-03",
+   "R22-P1-04",
+   "R22-P1-05",
+   "R22-P1-06",
+   "R22-P1-07",
+   "R22-P1-08",
+   "R22-P1-09",
+   "R22-P1-10",
+   "R22-P2-01",
+   "R22-P2-02",
+   "R22-P2-03",
+   "R22-P2-04",
+   "R22-P2-05",
+   "R22-P2-06",
+   "R22-P2-07",
+   "R22-P2-08",
+   "R22-P2-09",
+   "R22-P2-10",
+   "R22-P3-01",
+   "R22-P3-02",
+   "R22-P3-03",
+   "R22-P3-04",
+   "R22-P3-05",
+   "R22-P3-06",
+   "R22-P3-07",
+   "R22-P3-08",
+   "R22-P3-09",
+   "R22-P3-10",
+   "R22-P4-01",
+   "R22-P4-02",
+   "R22-P4-03",
+   "R22-P4-04",
+   "R22-P4-05",
+   "R22-P4-06",
+   "R22-P4-07",
+   "R22-P4-08",
+   "R22-P4-09",
+   "R22-P4-10",
+   "R22-P5-01",
+   "R22-P5-02",
+   "R22-P5-03",
+   "R22-P5-04",
+   "R22-P5-05",
+   "R22-P5-06",
+   "R22-P5-07",
+   "R22-P5-08",
+   "R22-P5-09",
+   "R22-P5-10"
   ]
  }
 ];
