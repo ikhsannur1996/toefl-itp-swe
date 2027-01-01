@@ -9934,6 +9934,2429 @@ const lrQuestions = [
   },
   "passage": "R03-P5",
   "highlight": null
+ },
+ {
+  "id": "R04-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How wind builds sand dunes and makes them move",
+   "Why deserts contain such large amounts of loose sand",
+   "The damage that moving sand causes to farmland",
+   "The difference between particles of dust and sand"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 explains how a dune starts, paragraph 2 how wind moves sand, paragraph 3 how a dune advances, and paragraph 4 how fast dunes travel and how people slow them.",
+  "ex": {
+   "hint": "Main idea → the topic every paragraph develops: dunes forming and moving",
+   "evidence": "A dune is a mound or ridge of sand piled up by the wind.",
+   "keys": [
+    "piled up by the wind"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what they have in common.",
+   "why": "Paragraph 1 explains how a dune starts, paragraph 2 how wind moves sand, paragraph 3 how a dune advances, and paragraph 4 how fast dunes travel and how people slow them.",
+   "ws": [
+    [
+     "far from permanent",
+     "the passage will explain how dunes change and move"
+    ],
+    [
+     "the whole dune gradually advances",
+     "the central process of the passage"
+    ]
+   ],
+   "others": {
+    "1": "The passage says a supply of loose sand is needed, but it never explains why deserts have so much of it.",
+    "2": "Damage to farmland is one detail in paragraph 4, not the topic of the whole passage.",
+    "3": "Dust is mentioned in only one sentence of paragraph 2; it is too narrow."
+   },
+   "rule": "For a main-idea question, choose the option that covers the whole passage, not one paragraph or one detail.",
+   "trap": {
+    "bad": "The damage that moving sand causes",
+    "badNote": "The last paragraph is vivid and stays in memory.",
+    "good": "How wind builds dunes and makes them move",
+    "goodNote": "Three of the four paragraphs are about formation and movement."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a condition needed for a dune to form?",
+  "options": [
+   "A large supply of loose sand",
+   "A wind strong enough to move sand",
+   "A layer of damp soil under the sand",
+   "An obstacle where sand can collect"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists loose sand, a strong wind and an obstacle or rough ground; damp soil is never mentioned.",
+  "ex": {
+   "hint": "NOT question → find the list of three conditions and cross out each one that appears",
+   "evidence": "three conditions are usually needed: a large supply of loose sand, a wind strong enough to move it, and an obstacle or a patch of rough ground where the sand can begin to collect",
+   "keys": [
+    "a large supply of loose sand",
+    "a wind strong enough to move it",
+    "an obstacle"
+   ],
+   "check": "Look for the word \"conditions\" in paragraph 1 and read the list after the colon.",
+   "why": "The passage lists loose sand, a strong wind and an obstacle or rough ground; damp soil is never mentioned.",
+   "ws": [
+    [
+     "three conditions",
+     "a list of exactly three items follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"a large supply of loose sand.\"",
+    "1": "Stated: \"a wind strong enough to move it.\"",
+    "3": "Stated: \"an obstacle or a patch of rough ground where the sand can begin to collect.\""
+   },
+   "rule": "For NOT/EXCEPT questions, check every option against the passage; three will be found, and the one that is missing is the answer.",
+   "trap": {
+    "bad": "An obstacle where sand can collect",
+    "badNote": "It sounds less important than sand and wind, so it feels like the odd one out.",
+    "good": "A layer of damp soil under the sand",
+    "goodNote": "Moisture and soil never appear anywhere in paragraph 1."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"distinctive\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "rapid",
+   "dangerous",
+   "visible",
+   "characteristic"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph then describes a particular method, saltation, that belongs to sand; \"distinctive\" means typical of one thing and different from others, so \"characteristic\" fits.",
+  "ex": {
+   "hint": "\"a distinctive way\" → a special way of its own → characteristic",
+   "evidence": "Wind moves sand in a distinctive way.",
+   "keys": [
+    "distinctive way"
+   ],
+   "check": "Read the sentences after the word: they describe the special way sand moves.",
+   "why": "The paragraph then describes a particular method, saltation, that belongs to sand; \"distinctive\" means typical of one thing and different from others, so \"characteristic\" fits.",
+   "ws": [
+    [
+     "saltation",
+     "the name of the special way, which explains \"distinctive\""
+    ]
+   ],
+   "others": {
+    "0": "The grains move in short hops and some are pushed \"slowly\"; the word is not about speed.",
+    "1": "Nothing in paragraph 2 says the way sand moves is harmful.",
+    "2": "The word is about the kind of movement, not about whether people can see it."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the meaning of the nearby sentences.",
+   "trap": {
+    "bad": "rapid",
+    "badNote": "Wind suggests fast movement.",
+    "good": "characteristic",
+    "goodNote": "The paragraph explains a particular method, not a speed."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": "distinctive"
+ },
+ {
+  "id": "R04-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"they travel\" in paragraph 2 refers to",
+  "options": [
+   "the finest particles",
+   "most sand grains",
+   "larger grains",
+   "short hops"
+  ],
+  "answer": 1,
+  "explanation": "The sentence says most sand grains are too heavy to fly as dust, so they, the same grains, move by saltation.",
+  "ex": {
+   "hint": "Pronoun → look back in the same sentence for a plural noun that can travel by saltation",
+   "evidence": "Most sand grains are too heavy for that, so they travel by saltation, a series of short hops close to the ground.",
+   "keys": [
+    "Most sand grains",
+    "they travel"
+   ],
+   "check": "Find the subject of the first half of the same sentence.",
+   "why": "The sentence says most sand grains are too heavy to fly as dust, so they, the same grains, move by saltation.",
+   "ws": [
+    [
+     "too heavy for that",
+     "contrast with the dust in the sentence before; the heavy grains are the subject"
+    ],
+    [
+     "so",
+     "joins the cause (too heavy) to the result (they travel)"
+    ]
+   ],
+   "others": {
+    "0": "The finest particles are carried high into the air as dust; they do not hop.",
+    "2": "Larger grains are introduced later and cannot be lifted at all; they are pushed.",
+    "3": "Short hops are the way of traveling, not the things that travel."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun; the correct noun usually comes just before it and makes the sentence true.",
+   "trap": {
+    "bad": "short hops",
+    "badNote": "It is the nearest plural noun, right after the pronoun.",
+    "good": "most sand grains",
+    "goodNote": "A pronoun usually points back, and only grains can travel."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": "they travel"
+ },
+ {
+  "id": "R04-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens to sand grains that are too large to be lifted by the wind?",
+  "options": [
+   "They are carried high into the air as dust.",
+   "They move forward in a series of short hops.",
+   "They stay completely still on the surface.",
+   "They are pushed along by other grains' impacts."
+  ],
+  "answer": 3,
+  "explanation": "The passage says larger grains are pushed along the surface when hopping grains strike them.",
+  "ex": {
+   "hint": "Detail → scan for \"cannot be lifted\" in paragraph 2",
+   "evidence": "Larger grains that cannot be lifted at all are pushed slowly along the surface by the impacts of the hopping grains.",
+   "keys": [
+    "cannot be lifted at all",
+    "pushed slowly along the surface"
+   ],
+   "check": "Scan paragraph 2 for words that match \"too large to be lifted\".",
+   "why": "The passage says larger grains are pushed along the surface when hopping grains strike them.",
+   "ws": [
+    [
+     "Larger grains",
+     "the key words of the question, restated"
+    ],
+    [
+     "by the impacts",
+     "tells what moves the large grains"
+    ]
+   ],
+   "others": {
+    "0": "Only the finest particles become dust.",
+    "1": "Short hops describe middle-sized grains that can be lifted, not grains that cannot.",
+    "2": "They are not still; they are pushed slowly along."
+   },
+   "rule": "For stated detail, find the words from the question in the passage and read that sentence carefully; the answer restates it.",
+   "trap": {
+    "bad": "They move in short hops.",
+    "badNote": "Saltation is the main idea of the paragraph, so it seems to apply to all grains.",
+    "good": "They are pushed along by impacts.",
+    "goodNote": "The question is only about grains that cannot be lifted."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accumulates\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "shrinks",
+   "hardens",
+   "scatters",
+   "builds up"
+  ],
+  "answer": 3,
+  "explanation": "The sand keeps collecting at the top until the pile is too big and slides; \"accumulates\" means gathers or builds up.",
+  "ex": {
+   "hint": "\"accumulates ... until the pile becomes unstable\" → collects more and more → builds up",
+   "evidence": "Sand accumulates at the top of the slip face until the pile becomes unstable, and then it slides down in small avalanches.",
+   "keys": [
+    "accumulates",
+    "until the pile becomes unstable"
+   ],
+   "check": "Ask what must happen to the sand for a pile to become unstable.",
+   "why": "The sand keeps collecting at the top until the pile is too big and slides; \"accumulates\" means gathers or builds up.",
+   "ws": [
+    [
+     "the pile",
+     "sand is gathering into a heap"
+    ],
+    [
+     "deposited on the slip face",
+     "sand is added there, supporting the meaning \"builds up\""
+    ]
+   ],
+   "others": {
+    "0": "A pile that shrinks would not become unstable and slide.",
+    "1": "Nothing says the sand becomes hard; it slides in avalanches, so it stays loose.",
+    "2": "Scattering is the opposite of gathering into a pile."
+   },
+   "rule": "When a word is new, use the result in the same sentence (here, the pile becomes unstable) to work out its meaning.",
+   "trap": {
+    "bad": "scatters",
+    "badNote": "The sand later slides down, which looks like spreading out.",
+    "good": "builds up",
+    "goodNote": "The sliding happens only after the sand has piled up."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": "accumulates"
+ },
+ {
+  "id": "R04-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that if the wind always blew from the east, a dune would",
+  "options": [
+   "gradually move toward the east",
+   "remain in exactly the same place",
+   "gradually move toward the west",
+   "have its steep side facing east"
+  ],
+  "answer": 2,
+  "explanation": "A wind from the east blows toward the west, and the passage says a dune advances in the direction the wind blows, so it would move west.",
+  "ex": {
+   "hint": "The dune advances in the direction the wind blows → wind from the east blows west",
+   "evidence": "the whole dune gradually advances in the direction the wind blows",
+   "keys": [
+    "advances in the direction the wind blows"
+   ],
+   "check": "Decide which way a wind \"from the east\" pushes sand.",
+   "why": "A wind from the east blows toward the west, and the passage says a dune advances in the direction the wind blows, so it would move west.",
+   "ws": [
+    [
+     "The side that faces the wind",
+     "the gentle windward side would face east"
+    ],
+    [
+     "advances",
+     "the dune moves; it does not stay still"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the direction: a wind from the east carries sand away from the east.",
+    "1": "The passage says sand is constantly moved from one side to the other, so the dune advances.",
+    "3": "The steep slip face is on the side away from the wind, which would be the west side."
+   },
+   "rule": "For an inference, apply what the passage states to a new case; do not add facts the passage does not give.",
+   "trap": {
+    "bad": "move toward the east",
+    "badNote": "\"East\" is the only direction in the question, so it is easy to repeat it.",
+    "good": "move toward the west",
+    "goodNote": "A wind is named for where it comes from, not where it goes."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in paragraph 3 organized?",
+  "options": [
+   "The two sides of a dune are described, and then the dune's movement is explained.",
+   "Several kinds of dunes are compared, and then they are ranked by their size.",
+   "A problem caused by dunes is stated, and then possible solutions are given.",
+   "An early theory about dunes is presented, and then it is shown to be wrong."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 3 first describes the gentle windward slope and the steep slip face, and its last sentence uses both sides to explain how the dune moves forward.",
+  "ex": {
+   "hint": "Windward slope → slip face → \"the whole dune gradually advances\"",
+   "evidence": "As sand is continually removed from the windward side and deposited on the slip face, the whole dune gradually advances in the direction the wind blows.",
+   "keys": [
+    "windward side",
+    "slip face",
+    "the whole dune gradually advances"
+   ],
+   "check": "Follow the paragraph sentence by sentence and note what each part describes.",
+   "why": "Paragraph 3 first describes the gentle windward slope and the steep slip face, and its last sentence uses both sides to explain how the dune moves forward.",
+   "ws": [
+    [
+     "windward slope",
+     "first side described"
+    ],
+    [
+     "slip face",
+     "second side described"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 3 describes one typical dune; it does not compare kinds or rank them by size.",
+    "2": "Problems and solutions are the plan of paragraph 4, not paragraph 3.",
+    "3": "No theory is presented or rejected anywhere in the passage."
+   },
+   "rule": "For an organization question, label what each sentence of the paragraph does, then choose the option that matches that order.",
+   "trap": {
+    "bad": "A problem is stated, then solutions are given.",
+    "badNote": "This is a real pattern in the passage, but in the wrong paragraph.",
+    "good": "Two sides are described, then the movement is explained.",
+    "goodNote": "Check the paragraph number in the question."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that a dune covered with grasses and shrubs would most likely",
+  "options": [
+   "move more slowly than a dune with no plants",
+   "travel faster because roots loosen the sand",
+   "bury nearby roads sooner than a bare dune",
+   "lose its windward slope within a single year"
+  ],
+  "answer": 0,
+  "explanation": "People plant grasses and shrubs to slow dune migration because their roots hold the sand, so a dune covered with plants would probably move more slowly than a bare one.",
+  "ex": {
+   "hint": "Roots \"hold the sand in place\" → less sand moves → the dune moves more slowly",
+   "evidence": "To slow it down, communities plant grasses and shrubs whose roots hold the sand in place",
+   "keys": [
+    "To slow it down",
+    "hold the sand in place"
+   ],
+   "check": "Find why communities plant grasses and shrubs.",
+   "why": "People plant grasses and shrubs to slow dune migration because their roots hold the sand, so a dune covered with plants would probably move more slowly than a bare one.",
+   "ws": [
+    [
+     "To slow it down",
+     "states the purpose of the planting"
+    ],
+    [
+     "hold the sand in place",
+     "the roots stop grains from being blown away"
+    ]
+   ],
+   "others": {
+    "1": "The passage says roots hold the sand; it never says they loosen it.",
+    "2": "Plants are used to prevent sand from burying roads, not to make it happen sooner.",
+    "3": "The passage gives no information about a dune losing its windward slope."
+   },
+   "rule": "An inference must follow logically from the passage; reject options that contradict it or go beyond it.",
+   "trap": {
+    "bad": "bury nearby roads sooner",
+    "badNote": "Roads and burying are words taken from the same paragraph.",
+    "good": "move more slowly",
+    "goodNote": "The stated purpose of planting is to slow dunes down."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward human efforts to control dunes?",
+  "options": [
+   "Strongly critical",
+   "Cautiously positive",
+   "Completely indifferent",
+   "Openly amused"
+  ],
+  "answer": 1,
+  "explanation": "The author says the efforts can influence where dunes go, which is positive, but adds \"sometimes,\" which limits the claim, so the attitude is cautiously positive.",
+  "ex": {
+   "hint": "\"can sometimes influence\" → positive (can) but limited (sometimes) → cautiously positive",
+   "evidence": "These efforts suggest that, although dunes are shaped by natural forces, human action can sometimes influence where they go.",
+   "keys": [
+    "can sometimes influence"
+   ],
+   "check": "Look at the author's final sentence about the efforts and notice the hedging word.",
+   "why": "The author says the efforts can influence where dunes go, which is positive, but adds \"sometimes,\" which limits the claim, so the attitude is cautiously positive.",
+   "ws": [
+    [
+     "sometimes",
+     "a hedge: the author does not claim complete success"
+    ],
+    [
+     "although",
+     "admits that natural forces are still strong"
+    ]
+   ],
+   "others": {
+    "0": "The author never says the efforts are useless or harmful.",
+    "2": "The author judges the efforts in the last sentence, so the author is not indifferent.",
+    "3": "The style is serious and academic; nothing is presented as funny."
+   },
+   "rule": "For tone or attitude, look at the judging words and hedges (can, sometimes, may) the author uses about the subject.",
+   "trap": {
+    "bad": "Strongly critical",
+    "badNote": "\"Although\" and \"natural forces\" seem to downplay human action.",
+    "good": "Cautiously positive",
+    "goodNote": "\"can ... influence\" is approval; \"sometimes\" makes it careful."
+   }
+  },
+  "passage": "R04-P1",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How Benjamin Franklin mapped the Atlantic Ocean",
+   "Why western Europe has mild winters",
+   "How hurricanes gain strength over warm water",
+   "The path, causes, and effects of a major current"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 traces where the current flows, paragraph 2 how sailors used it, paragraph 3 what drives it and what it does, and paragraph 4 its effect on Europe, so the whole passage is about one major current.",
+  "ex": {
+   "hint": "Each paragraph covers one side of the Gulf Stream → route, history, causes, effects",
+   "evidence": "The Gulf Stream is one of the most powerful ocean currents on Earth.",
+   "keys": [
+    "one of the most powerful ocean currents"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Paragraph 1 traces where the current flows, paragraph 2 how sailors used it, paragraph 3 what drives it and what it does, and paragraph 4 its effect on Europe, so the whole passage is about one major current.",
+   "ws": [
+    [
+     "Modern oceanographers know",
+     "signals the causes section"
+    ],
+    [
+     "Popular accounts often claim",
+     "signals a discussion of the current's effects"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Franklin appears only in paragraph 2, and he charted one current, not the whole ocean.",
+    "1": "Too narrow: Europe's winters are discussed only in paragraph 4.",
+    "2": "Too narrow: hurricanes are mentioned in a single clause in paragraph 3."
+   },
+   "rule": "The main idea must cover every paragraph; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "How Benjamin Franklin mapped the Atlantic",
+    "badNote": "The story about Franklin is vivid and easy to remember.",
+    "good": "The path, causes, and effects of the current",
+    "goodNote": "Only this option covers all four paragraphs."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, where does the Gulf Stream turn away from the coast of the United States?",
+  "options": [
+   "In the Straits of Florida",
+   "Near Cape Hatteras, North Carolina",
+   "Where it leaves the Gulf of Mexico",
+   "Along the coast of southern Florida"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the current turns away from the shore near Cape Hatteras and then heads northeast into the open ocean.",
+  "ex": {
+   "hint": "\"turns away from the shore\" = leaves the coast → Cape Hatteras",
+   "evidence": "Near Cape Hatteras, North Carolina, it turns away from the shore and heads northeast across the open Atlantic.",
+   "keys": [
+    "Near Cape Hatteras, North Carolina",
+    "turns away from the shore"
+   ],
+   "check": "Scan paragraph 1 for words that mean leaving the coast.",
+   "why": "The passage says the current turns away from the shore near Cape Hatteras and then heads northeast into the open ocean.",
+   "ws": [
+    [
+     "From there",
+     "moves the description along the route, step by step"
+    ],
+    [
+     "turns away from the shore",
+     "the exact point asked about"
+    ]
+   ],
+   "others": {
+    "0": "The Straits of Florida are where the current passes early on, before it moves north along the coast.",
+    "2": "The Gulf of Mexico is where the current begins, not where it leaves the coast.",
+    "3": "Southern Florida is at the start of the route; the current then follows the coast northward."
+   },
+   "rule": "For a stated detail, find the sentence that restates the question's key words and take the answer from it.",
+   "trap": {
+    "bad": "In the Straits of Florida",
+    "badNote": "It is another place name from the same paragraph.",
+    "good": "Near Cape Hatteras",
+    "goodNote": "Only this place goes with \"turns away from the shore.\""
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Benjamin Franklin in paragraph 2?",
+  "options": [
+   "To argue that Franklin was the first person to discover the current",
+   "To explain how mail was delivered in the American colonies",
+   "To show that sailors used the current before it was scientifically explained",
+   "To suggest that merchant ships were built better than mail ships"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph opens by saying sailors knew the current before science explained it, and the Franklin story shows whalers and, later, other captains using that knowledge to plan their routes.",
+  "ex": {
+   "hint": "Topic sentence \"Sailors noticed the current long before scientists could explain it\" → Franklin is the example",
+   "evidence": "Sailors noticed the current long before scientists could explain it.",
+   "keys": [
+    "long before scientists could explain it"
+   ],
+   "check": "Read the first sentence of paragraph 2; the Franklin story supports it.",
+   "why": "The paragraph opens by saying sailors knew the current before science explained it, and the Franklin story shows whalers and, later, other captains using that knowledge to plan their routes.",
+   "ws": [
+    [
+     "Sailors noticed",
+     "the general point that the example supports"
+    ],
+    [
+     "With such charts",
+     "shows the practical use of the knowledge"
+    ]
+   ],
+   "others": {
+    "0": "Franklin learned about the current from a whaling captain, so the passage does not present him as its discoverer.",
+    "1": "The postal service is only background for Franklin's question; the paragraph is about the current.",
+    "3": "The passage never compares how the ships were built; the difference in travel time came from the current."
+   },
+   "rule": "When asked why an author mentions something, look at the point the paragraph makes, usually in its first sentence; the detail is there to support that point.",
+   "trap": {
+    "bad": "Franklin was the first to discover the current",
+    "badNote": "Famous names suggest a discovery story.",
+    "good": "Sailors used the current before science explained it",
+    "goodNote": "He learned of the current from a whaler, so he was not first."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the mail ships sailing from England to America",
+  "options": [
+   "were much larger than most merchant ships",
+   "used the charts that Franklin had published",
+   "were commanded by experienced whaling captains",
+   "often sailed against the current on their way west"
+  ],
+  "answer": 3,
+  "explanation": "Franklin's question was why the mail ships were slower, and the answer he got was that crews who knew the current kept out of it; the mail ships must therefore have been sailing against it.",
+  "ex": {
+   "hint": "Whalers avoided sailing against the current + mail ships were slower → mail ships did not avoid it",
+   "evidence": "He learned from an experienced whaling captain that whalers knew the current well and avoided sailing against it.",
+   "keys": [
+    "avoided sailing against it"
+   ],
+   "check": "Ask what the whaler's explanation tells you about why the mail ships were slow.",
+   "why": "Franklin's question was why the mail ships were slower, and the answer he got was that crews who knew the current kept out of it; the mail ships must therefore have been sailing against it.",
+   "ws": [
+    [
+     "wondered why",
+     "sets up a puzzle that the next sentence answers"
+    ],
+    [
+     "avoided sailing against it",
+     "what the slow ships were not doing"
+    ]
+   ],
+   "others": {
+    "0": "The size of the ships is never mentioned; the delay is linked to the current.",
+    "1": "The charts were published later, after Franklin had asked his question, so the slow voyages did not use them.",
+    "2": "The whaling captain only gave Franklin information; nothing says whalers commanded the mail ships."
+   },
+   "rule": "An inference must follow from what the passage says, combined step by step; it is never a new fact the passage does not support.",
+   "trap": {
+    "bad": "They used the charts Franklin published",
+    "badNote": "The charts appear in the same paragraph.",
+    "good": "They sailed against the current",
+    "goodNote": "The word \"later\" shows the charts came after the slow trips."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"steer clear of\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "avoid",
+   "follow closely",
+   "measure",
+   "cross quickly"
+  ],
+  "answer": 0,
+  "explanation": "Captains rode the current going east but, as the whalers did, kept away from it going west, so \"steer clear of\" means avoid.",
+  "ex": {
+   "hint": "\"ride the current\" east vs. \"steer clear of it\" west → opposite of riding it",
+   "evidence": "With such charts, captains could ride the current when traveling east and steer clear of it when sailing west.",
+   "keys": [
+    "ride the current",
+    "steer clear of it"
+   ],
+   "check": "Look at the contrast in the same sentence: east and west, ride and steer clear of.",
+   "why": "Captains rode the current going east but, as the whalers did, kept away from it going west, so \"steer clear of\" means avoid.",
+   "ws": [
+    [
+     "and steer clear of",
+     "contrasts with riding the current"
+    ],
+    [
+     "avoided sailing against it",
+     "the earlier sentence uses avoid for the same idea"
+    ]
+   ],
+   "others": {
+    "1": "Following the current closely is riding it, the opposite of what the phrase describes.",
+    "2": "The sentence is about choosing a route, not measuring the current.",
+    "3": "Crossing the current quickly would still put the ship in it; the point is to stay out of it."
+   },
+   "rule": "For vocabulary, find a contrast or a restatement near the word and test each option in the sentence.",
+   "trap": {
+    "bad": "follow closely",
+    "badNote": "\"Steer\" sounds like guiding a ship along a path.",
+    "good": "avoid",
+    "goodNote": "The contrast with \"ride the current\" means staying away."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": "steer clear of"
+ },
+ {
+  "id": "R04-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it becomes\" in paragraph 3 refers to",
+  "options": [
+   "the Earth's spin",
+   "the flow",
+   "the western edge",
+   "the ocean basin"
+  ],
+  "answer": 1,
+  "explanation": "The Earth's spin pushes the flow against the western edge, and there the flow becomes fast and narrow; an edge or a basin cannot move fast.",
+  "ex": {
+   "hint": "What becomes fast and narrow? Only moving water → the flow",
+   "evidence": "the Earth's spin concentrates the flow along the western edge of the ocean basin, where it becomes fast and narrow",
+   "keys": [
+    "concentrates the flow",
+    "it becomes fast and narrow"
+   ],
+   "check": "Put each option in place of \"it\" and see which can become fast and narrow.",
+   "why": "The Earth's spin pushes the flow against the western edge, and there the flow becomes fast and narrow; an edge or a basin cannot move fast.",
+   "ws": [
+    [
+     "where",
+     "points back to the place, the western edge, where the change happens"
+    ],
+    [
+     "fast and narrow",
+     "describes moving water"
+    ]
+   ],
+   "others": {
+    "0": "The Earth's spin causes the change; it is not what becomes fast and narrow.",
+    "2": "The western edge is the place where the change happens, marked by \"where\"; an edge does not move.",
+    "3": "The ocean basin is the whole area, and it does not flow or become narrow."
+   },
+   "rule": "Replace the pronoun with each option; the right antecedent makes sense with the verb and its description.",
+   "trap": {
+    "bad": "the western edge",
+    "badNote": "It is the noun closest to \"it\".",
+    "good": "the flow",
+    "goodNote": "Only the flow can become fast and narrow."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": "it becomes"
+ },
+ {
+  "id": "R04-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an effect of the Gulf Stream's warm water?",
+  "options": [
+   "Giving off heat to the air",
+   "Adding moisture to weather systems",
+   "Making some hurricanes stronger",
+   "Slowing the winds over the Atlantic"
+  ],
+  "answer": 3,
+  "explanation": "The passage lists heat, moisture and stronger hurricanes as effects; winds appear only as a cause that drives the current, and nothing says the current slows them.",
+  "ex": {
+   "hint": "Three effects listed in one sentence: heat, moisture, hurricanes → winds are a cause, not an effect",
+   "evidence": "As the warm water moves north, it gives off heat to the air above it, adds moisture to passing weather systems, and can strengthen hurricanes that cross its path.",
+   "keys": [
+    "gives off heat",
+    "adds moisture",
+    "can strengthen hurricanes"
+   ],
+   "check": "Find the sentence that lists what the warm water does and tick off each option.",
+   "why": "The passage lists heat, moisture and stronger hurricanes as effects; winds appear only as a cause that drives the current, and nothing says the current slows them.",
+   "ws": [
+    [
+     "As the warm water moves north",
+     "introduces the list of effects"
+    ],
+    [
+     "driven mainly by wind",
+     "winds are named as a cause, not an effect"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the water \"gives off heat to the air above it.\"",
+    "1": "Stated: it \"adds moisture to passing weather systems.\"",
+    "2": "Stated: it \"can strengthen hurricanes that cross its path.\""
+   },
+   "rule": "For NOT/EXCEPT, find each option in the passage; the three you find are wrong answers, and the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Giving off heat to the air",
+    "badNote": "Students sometimes pick the first option they recognize without reading the question word NOT.",
+    "good": "Slowing the winds over the Atlantic",
+    "goodNote": "Wind is mentioned, but only as a cause of the current."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prevailing\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "strong",
+   "seasonal",
+   "most common",
+   "warm"
+  ],
+  "answer": 2,
+  "explanation": "Prevailing winds are the usual, dominant winds in a region; here the westerlies regularly carry ocean heat onto land, so \"most common\" fits.",
+  "ex": {
+   "hint": "\"prevailing westerly winds\" = the winds that usually blow there → most common",
+   "evidence": "many climate scientists point out that prevailing westerly winds, which carry warmth from the ocean onto land, are also important",
+   "keys": [
+    "prevailing westerly winds"
+   ],
+   "check": "Think about what kind of winds could carry ocean warmth to land all winter long.",
+   "why": "Prevailing winds are the usual, dominant winds in a region; here the westerlies regularly carry ocean heat onto land, so \"most common\" fits.",
+   "ws": [
+    [
+     "westerly winds",
+     "the usual direction of wind in that region"
+    ],
+    [
+     "which carry warmth",
+     "describes a regular, steady role"
+    ]
+   ],
+   "others": {
+    "0": "Strength is not the idea; prevailing winds are the usual ones, whether strong or not.",
+    "1": "Seasonal means only at certain times of year, but the passage describes a steady pattern.",
+    "3": "The winds carry warmth, but \"prevailing\" does not describe their temperature; \"warm\" comes from the next clause."
+   },
+   "rule": "Test each option in the sentence; an option that borrows a nearby word (warmth) is often a trap.",
+   "trap": {
+    "bad": "strong",
+    "badNote": "\"Prevail\" sounds like winning, so it suggests power.",
+    "good": "most common",
+    "goodNote": "Prevailing winds are the ones that blow most often."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": "prevailing"
+ },
+ {
+  "id": "R04-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "What is the author's attitude toward the claim that the Gulf Stream by itself keeps western Europe mild?",
+  "options": [
+   "The author fully accepts the claim as correct.",
+   "The author thinks the claim is partly true but overstated.",
+   "The author rejects the claim as completely false.",
+   "The author shows no interest in whether the claim is true."
+  ],
+  "answer": 1,
+  "explanation": "The author calls the view \"somewhat exaggerated\" yet agrees that the current \"does carry heat\" toward Europe, so the claim is seen as partly true but too strong.",
+  "ex": {
+   "hint": "\"somewhat exaggerated\" + \"does carry heat ... but ... also important\" → partly true, overstated",
+   "evidence": "This view is somewhat exaggerated. The current does carry heat toward Europe through its extension, the North Atlantic Current, but many climate scientists point out that prevailing westerly winds",
+   "keys": [
+    "somewhat exaggerated",
+    "does carry heat",
+    "but"
+   ],
+   "check": "Look for the author's own judgment words right after the claim.",
+   "why": "The author calls the view \"somewhat exaggerated\" yet agrees that the current \"does carry heat\" toward Europe, so the claim is seen as partly true but too strong.",
+   "ws": [
+    [
+     "somewhat exaggerated",
+     "a mild, qualified criticism"
+    ],
+    [
+     "does carry heat",
+     "the author grants part of the claim"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the view exaggerated, so it is not fully accepted.",
+    "2": "\"Somewhat\" and \"does carry heat\" show the author accepts part of it, so it is not completely false.",
+    "3": "The author gives a clear judgment and reasons, so there is interest."
+   },
+   "rule": "For tone, notice softening words like \"somewhat\" or \"partly\"; they point to a moderate attitude, not an extreme one.",
+   "trap": {
+    "bad": "rejects the claim as completely false",
+    "badNote": "\"Exaggerated\" looks like total disagreement.",
+    "good": "partly true but overstated",
+    "goodNote": "\"Somewhat\" and \"does carry heat\" keep part of the claim."
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how researchers detect changes in the Gulf Stream",
+   "the rest of Benjamin Franklin's scientific career",
+   "why the Gulf Stream starts in the Gulf of Mexico",
+   "how hurricanes form over the Gulf of Mexico"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying researchers watch the current for signs of change, so the next paragraph would most naturally explain how they do this.",
+  "ex": {
+   "hint": "Last sentence: \"watch it closely for signs of change\" → next: how scientists watch for change",
+   "evidence": "researchers continue to watch it closely for signs of change.",
+   "keys": [
+    "watch it closely",
+    "signs of change"
+   ],
+   "check": "Read the last sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by saying researchers watch the current for signs of change, so the next paragraph would most naturally explain how they do this.",
+   "ws": [
+    [
+     "continue to watch",
+     "points forward to ongoing research"
+    ],
+    [
+     "Even so",
+     "turns from the Europe debate to the current's wider importance"
+    ]
+   ],
+   "others": {
+    "1": "Franklin belongs to paragraph 2; the passage has moved on and does not return to him at the end.",
+    "2": "Where the current starts was already covered in paragraph 1.",
+    "3": "Hurricanes were mentioned only briefly in paragraph 3, and the ending does not lead back to them."
+   },
+   "rule": "The following topic continues the idea in the final sentence, not a topic from an earlier paragraph.",
+   "trap": {
+    "bad": "why the Gulf Stream starts in the Gulf of Mexico",
+    "badNote": "It uses the current's name and sounds related.",
+    "good": "how researchers detect changes",
+    "goodNote": "It continues \"watch it closely for signs of change.\""
+   }
+  },
+  "passage": "R04-P2",
+  "highlight": null
+ },
+ {
+  "id": "R04-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why most lightning stays inside storm clouds",
+   "How to judge the distance of an approaching storm",
+   "The history of scientific research on thunderstorms",
+   "How lightning and thunder form and what effects they have"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains how charge builds and lightning strikes, how thunder is made, and how lightning affects nature and people, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "Look at all four paragraphs → charge (1), flash (2), thunder (3), effects (4)",
+   "evidence": "Few natural events are as dramatic as a thunderstorm, yet the processes behind its flashes and booms are still only partly understood.",
+   "keys": [
+    "the processes behind its flashes and booms"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all of them.",
+   "why": "The passage explains how charge builds and lightning strikes, how thunder is made, and how lightning affects nature and people, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "flashes and booms",
+     "the passage is about both lightning and thunder"
+    ],
+    [
+     "plays a useful role",
+     "the last paragraph turns to lightning's effects"
+    ]
+   ],
+   "others": {
+    "0": "Lightning inside clouds is only one sentence at the end of paragraph 2; too narrow.",
+    "1": "Counting seconds to estimate distance is one detail in paragraph 3; too narrow.",
+    "2": "The passage never tells the history of storm research or names scientists."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "How to judge the distance of a storm",
+    "badNote": "It is a memorable, practical detail, so it feels important.",
+    "good": "How lightning and thunder form and their effects",
+    "goodNote": "Check that the option fits paragraphs 1, 2, 3 and 4, not just one."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": null
+ },
+ {
+  "id": "R04-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"acquire\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "lose",
+   "gain",
+   "share",
+   "measure"
+  ],
+  "answer": 1,
+  "explanation": "When ice crystals and graupel collide, charge passes between them, and the crystals come to have a positive charge; so \"acquire\" means \"gain.\"",
+  "ex": {
+   "hint": "\"tend to acquire a positive charge\" → the crystals come to have a charge → gain",
+   "evidence": "The lighter crystals, which tend to acquire a positive charge",
+   "keys": [
+    "acquire a positive charge"
+   ],
+   "check": "Put each option in place of \"acquire\" and see which keeps the meaning of the sentence.",
+   "why": "When ice crystals and graupel collide, charge passes between them, and the crystals come to have a positive charge; so \"acquire\" means \"gain.\"",
+   "ws": [
+    [
+     "charge passes between them",
+     "charge moves from one particle to another, so one side gains it"
+    ],
+    [
+     "carrying a negative charge",
+     "the graupel ends up with the opposite charge"
+    ]
+   ],
+   "others": {
+    "0": "The crystals end up with a positive charge; they do not lose one.",
+    "2": "Nothing says the crystals share the charge; each kind of particle ends up with its own charge.",
+    "3": "The sentence is about the charge the crystals get, not about measuring it."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and choose the one that fits the sentence's logic.",
+   "trap": {
+    "bad": "lose",
+    "badNote": "Charge passes between the particles, so it is easy to think the crystals give charge away.",
+    "good": "gain",
+    "goodNote": "The crystals end up holding a positive charge, so they gain it."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": "acquire"
+ },
+ {
+  "id": "R04-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, the negatively charged particles in a storm cloud are",
+  "options": [
+   "found mainly in the lower and middle parts of the cloud",
+   "carried by updrafts to the top of the cloud",
+   "smaller and lighter than the ice crystals",
+   "formed in air that is above freezing"
+  ],
+  "answer": 0,
+  "explanation": "The graupel carries a negative charge and gathers in the lower and middle regions of the cloud.",
+  "ex": {
+   "hint": "negative charge → heavier graupel → lower and middle regions",
+   "evidence": "The lighter crystals, which tend to acquire a positive charge, are swept toward the top of the cloud, while the heavier graupel, carrying a negative charge, accumulates in the lower and middle regions.",
+   "keys": [
+    "carrying a negative charge",
+    "in the lower and middle regions"
+   ],
+   "check": "Find the words \"negative charge\" and read what the sentence says about those particles.",
+   "why": "The graupel carries a negative charge and gathers in the lower and middle regions of the cloud.",
+   "ws": [
+    [
+     "lighter crystals",
+     "positive charge goes to the top"
+    ],
+    [
+     "heavier graupel",
+     "negative charge stays lower"
+    ]
+   ],
+   "others": {
+    "1": "It is the positively charged crystals that are swept to the top.",
+    "2": "The negative graupel is heavier and larger, not smaller and lighter.",
+    "3": "The droplets are carried into air that is well below freezing."
+   },
+   "rule": "For a stated detail question, find the key word of the question in the passage and match the option to that exact sentence.",
+   "trap": {
+    "bad": "carried by updrafts to the top",
+    "badNote": "Updrafts and the top of the cloud are both in the paragraph, but they describe the positive crystals.",
+    "good": "lower and middle parts",
+    "goodNote": "Match \"negative\" with \"heavier graupel\", not with \"lighter crystals\"."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": null
+ },
+ {
+  "id": "R04-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in the phrase \"streamers of their own\" in paragraph 2 refers to",
+  "options": [
+   "short jumps",
+   "neighboring clouds",
+   "observers",
+   "tall objects"
+  ],
+  "answer": 3,
+  "explanation": "Trees and buildings send up their own streamers to meet the leader, so \"their\" refers to the tall objects.",
+  "ex": {
+   "hint": "Who sends up streamers? → tall objects such as trees and buildings",
+   "evidence": "As it nears the ground, tall objects such as trees and buildings send up streamers of their own",
+   "keys": [
+    "tall objects such as trees and buildings",
+    "streamers of their own"
+   ],
+   "check": "Find the subject of \"send up\"; the owner of the streamers is the same thing.",
+   "why": "Trees and buildings send up their own streamers to meet the leader, so \"their\" refers to the tall objects.",
+   "ws": [
+    [
+     "such as trees and buildings",
+     "examples of the tall objects"
+    ],
+    [
+     "of their own",
+     "the streamers belong to the subject of the same clause"
+    ]
+   ],
+   "others": {
+    "0": "The short jumps describe how the leader moves; jumps do not send up streamers.",
+    "1": "Neighboring clouds appear later, in the last sentence about lightning between clouds.",
+    "2": "Observers only see the flash; they do not send up streamers."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "short jumps",
+    "badNote": "\"short jumps\" is the plural noun just before the sentence, so it looks like the closest antecedent.",
+    "good": "tall objects",
+    "goodNote": "The subject of the same clause, \"tall objects\", is what sends up streamers."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": "streamers of their own"
+ },
+ {
+  "id": "R04-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"surges\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "rushes",
+   "leaks",
+   "pauses",
+   "circles"
+  ],
+  "answer": 0,
+  "explanation": "A powerful current that makes a brilliant flash moves suddenly and with force, so \"surges\" means \"rushes\".",
+  "ex": {
+   "hint": "\"A powerful current then surges\" → moves suddenly and strongly",
+   "evidence": "A powerful current then surges along the channel in what is called the return stroke, producing the brilliant flash that observers see.",
+   "keys": [
+    "A powerful current then surges"
+   ],
+   "check": "Notice \"powerful\" and \"brilliant flash\"; the verb must describe strong, fast movement.",
+   "why": "A powerful current that makes a brilliant flash moves suddenly and with force, so \"surges\" means \"rushes\".",
+   "ws": [
+    [
+     "powerful current",
+     "strong movement is expected"
+    ],
+    [
+     "brilliant flash",
+     "the result is sudden and intense"
+    ]
+   ],
+   "others": {
+    "1": "\"Leaks\" means escapes slowly and weakly, the opposite of a powerful current.",
+    "2": "\"Pauses\" means stops for a moment, but the current flows along the channel.",
+    "3": "The current runs along a path from cloud to ground; it does not go around in circles."
+   },
+   "rule": "Use clue words near the target word (adjectives, results) to decide the strength and direction of its meaning.",
+   "trap": {
+    "bad": "leaks",
+    "badNote": "\"Leaks\" is also about something flowing along a path, so it sounds related.",
+    "good": "rushes",
+    "goodNote": "\"Powerful\" shows the flow is strong and fast, not slow."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": "surges"
+ },
+ {
+  "id": "R04-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as part of a cloud-to-ground lightning strike?",
+  "options": [
+   "A faint channel moving down from the cloud",
+   "A leader that rises from the top of the cloud",
+   "Streamers sent up by objects on the ground",
+   "A strong current that produces a bright flash"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph says the stepped leader moves downward toward the ground; it never mentions a leader rising from the top of the cloud.",
+  "ex": {
+   "hint": "Tick the mentioned ones: leader down ✓, streamers up ✓, return stroke flash ✓ → the rest is the answer",
+   "evidence": "a faint channel of charged air called a stepped leader zigzags downward from the cloud in a series of short jumps. As it nears the ground, tall objects such as trees and buildings send up streamers of their own, and when the two meet, a path is completed. A powerful current then surges along the channel in what is called the return stroke, producing the brilliant flash that observers see.",
+   "keys": [
+    "zigzags downward from the cloud",
+    "send up streamers",
+    "producing the brilliant flash"
+   ],
+   "check": "Find each option in paragraph 2 and cross out the three that are described.",
+   "why": "The paragraph says the stepped leader moves downward toward the ground; it never mentions a leader rising from the top of the cloud.",
+   "ws": [
+    [
+     "zigzags downward",
+     "the leader travels down, not up"
+    ],
+    [
+     "send up",
+     "only the streamers from the ground move upward"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: the stepped leader is a faint channel that zigzags downward from the cloud.",
+    "2": "Mentioned: tall objects such as trees and buildings send up streamers.",
+    "3": "Mentioned: the return stroke is a powerful current that produces the brilliant flash."
+   },
+   "rule": "For NOT/EXCEPT questions, find and cross out the three options the passage states; the one left is the answer.",
+   "trap": {
+    "bad": "Streamers sent up by objects on the ground",
+    "badNote": "\"Up\" appears in the passage, so a reader may mix up which thing goes up.",
+    "good": "A leader that rises from the top of the cloud",
+    "goodNote": "The leader goes downward; only the streamers rise, and they come from the ground."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": null
+ },
+ {
+  "id": "R04-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that if a person sees a flash and hears the thunder about nine seconds later, the lightning struck",
+  "options": [
+   "about nine kilometers away",
+   "less than one kilometer away",
+   "roughly three kilometers away",
+   "directly above the person"
+  ],
+  "answer": 2,
+  "explanation": "The passage says to divide the seconds by three to get kilometers, and nine divided by three is about three kilometers.",
+  "ex": {
+   "hint": "seconds ÷ 3 = kilometers → 9 ÷ 3 = 3 km",
+   "evidence": "By counting the seconds between the two and dividing by three, a listener can roughly estimate the distance to the strike in kilometers.",
+   "keys": [
+    "dividing by three",
+    "in kilometers"
+   ],
+   "check": "Find the rule for estimating distance and apply it to nine seconds.",
+   "why": "The passage says to divide the seconds by three to get kilometers, and nine divided by three is about three kilometers.",
+   "ws": [
+    [
+     "dividing by three",
+     "the number of seconds must be divided"
+    ],
+    [
+     "before the thunder arrives",
+     "the delay grows with distance"
+    ]
+   ],
+   "others": {
+    "0": "This uses the seconds directly as kilometers and forgets to divide by three.",
+    "1": "A nine-second delay means the strike was several kilometers away, not very close.",
+    "3": "A strike directly overhead would give almost no delay between flash and thunder."
+   },
+   "rule": "For an inference question, combine what the passage states with the situation in the question; the answer must follow logically from the text.",
+   "trap": {
+    "bad": "about nine kilometers away",
+    "badNote": "The number nine is in the question, so it is easy to copy it into the answer.",
+    "good": "roughly three kilometers away",
+    "goodNote": "Apply the rule in the passage: divide the seconds by three."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": null
+ },
+ {
+  "id": "R04-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prolong\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "soften",
+   "repeat",
+   "absorb",
+   "extend"
+  ],
+  "answer": 3,
+  "explanation": "The sentence explains why thunder is long and rolling; echoes add to this and make it last even longer, so \"prolong\" means \"extend\".",
+  "ex": {
+   "hint": "\"long, rolling character\" ... \"prolong it further\" → make it last longer",
+   "evidence": "The long, rolling character of thunder arises because sound from different parts of the long channel reaches the listener at slightly different times, and echoes from hills and buildings prolong it further.",
+   "keys": [
+    "The long, rolling character",
+    "prolong it further"
+   ],
+   "check": "See what the sentence explains: why thunder lasts a long time.",
+   "why": "The sentence explains why thunder is long and rolling; echoes add to this and make it last even longer, so \"prolong\" means \"extend\".",
+   "ws": [
+    [
+     "long, rolling character",
+     "the topic is how long thunder lasts"
+    ],
+    [
+     "further",
+     "adds more of the same effect: more length"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says echoes make thunder quieter or gentler.",
+    "1": "Echoes do send sound back, but the point is that the rumble lasts longer, not that the thunder happens again.",
+    "2": "\"Absorb\" means take in; hills that echo send sound back instead of taking it in."
+   },
+   "rule": "When a word connects to an idea stated earlier in the same sentence, use that idea to choose the meaning.",
+   "trap": {
+    "bad": "repeat",
+    "badNote": "Echoes suggest a sound being heard again, so \"repeat\" seems logical.",
+    "good": "extend",
+    "goodNote": "The sentence is about the thunder's length; \"further\" adds to its long, rolling character."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": "prolong"
+ },
+ {
+  "id": "R04-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention nitrogen and oxygen in paragraph 4?",
+  "options": [
+   "To identify the gases that carry charge inside a storm cloud",
+   "To show why lightning often starts wildfires in forests",
+   "To explain one way lightning is helpful to living things",
+   "To describe the gases that produce the sound of thunder"
+  ],
+  "answer": 2,
+  "explanation": "The gases are an example of lightning's useful role: the compounds they form reach the soil and help feed plants.",
+  "ex": {
+   "hint": "\"plays a useful role\" → nitrogen and oxygen combine → compounds nourish plants",
+   "evidence": "Although lightning is often viewed simply as a hazard, it also plays a useful role in the natural world. The intense heat of a stroke causes nitrogen and oxygen in the air to combine, forming compounds that rain carries down to the soil, where they help nourish plants.",
+   "keys": [
+    "plays a useful role",
+    "help nourish plants"
+   ],
+   "check": "Read the sentence before the mention; it tells you what the example is meant to support.",
+   "why": "The gases are an example of lightning's useful role: the compounds they form reach the soil and help feed plants.",
+   "ws": [
+    [
+     "Although lightning is often viewed simply as a hazard",
+     "contrast: now a positive side"
+    ],
+    [
+     "help nourish plants",
+     "the benefit the example shows"
+    ]
+   ],
+   "others": {
+    "0": "Charge in the cloud is carried by ice crystals and graupel (paragraph 1), not by these gases.",
+    "1": "Wildfires are a separate point in the next sentence and are not linked to nitrogen and oxygen.",
+    "3": "Thunder comes from heated air expanding (paragraph 3); these gases are not mentioned as the source of the sound."
+   },
+   "rule": "For an author's purpose question, ask what point the example supports; the topic sentence of the paragraph usually tells you.",
+   "trap": {
+    "bad": "To show why lightning starts wildfires",
+    "badNote": "Wildfires are in the same paragraph, right after the gases.",
+    "good": "To show a helpful effect of lightning",
+    "goodNote": "The gases form compounds that nourish plants, which supports \"a useful role\"."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": "nitrogen and oxygen"
+ },
+ {
+  "id": "R04-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward lightning can best be described as",
+  "options": [
+   "appreciative of its benefits but mindful of its dangers",
+   "mainly fearful of its destructive power",
+   "doubtful that scientists will ever explain it",
+   "indifferent to its effects on people"
+  ],
+  "answer": 0,
+  "explanation": "The author points out lightning's useful role in nature but also says its dangers should never be underestimated, a balanced and respectful view.",
+  "ex": {
+   "hint": "\"useful role\" + \"dangers should never be underestimated\" → balanced view",
+   "evidence": "Although lightning is often viewed simply as a hazard, it also plays a useful role in the natural world.",
+   "keys": [
+    "plays a useful role"
+   ],
+   "check": "Look for the author's own judgments, especially words that show value or warning, in the last paragraph.",
+   "why": "The author points out lightning's useful role in nature but also says its dangers should never be underestimated, a balanced and respectful view.",
+   "ws": [
+    [
+     "plays a useful role",
+     "positive view of lightning's benefits"
+    ],
+    [
+     "Nevertheless, its dangers should never be underestimated",
+     "warning about its risks"
+    ]
+   ],
+   "others": {
+    "1": "The author does not focus only on harm and argues against seeing lightning simply as a hazard.",
+    "2": "The passage says the processes are still only partly understood, which is not doubt that they will ever be explained.",
+    "3": "The author warns about the dangers and passes on safety advice, which shows concern for people, not indifference."
+   },
+   "rule": "For a tone question, collect the author's evaluative words from the whole passage; a balanced passage needs a balanced answer.",
+   "trap": {
+    "bad": "doubtful that scientists will ever explain it",
+    "badNote": "The first sentence says the processes are \"only partly understood\", which sounds doubtful.",
+    "good": "appreciative but mindful of dangers",
+    "goodNote": "\"Partly understood\" is a fact about today, not a doubt about the future; the last paragraph shows both benefit and danger."
+   }
+  },
+  "passage": "R04-P3",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of cave exploration in Slovenia and Italy",
+   "Methods of cleaning groundwater in sandy aquifers",
+   "The growth of stalactites and stalagmites in caves",
+   "How karst terrain and caves form and why they matter"
+  ],
+  "answer": 3,
+  "explanation": "The passage defines karst, explains how acidic water dissolves the rock, shows how caves form and decorate, and ends with why karst aquifers need protection; only this option covers all of it.",
+  "ex": {
+   "hint": "Karst defined in paragraph 1 → its chemistry, its caves and its water problems follow",
+   "evidence": "Geologists call such terrain karst, after a limestone region along the border of Slovenia and Italy where it was first studied in detail",
+   "keys": [
+    "call such terrain karst"
+   ],
+   "check": "Read paragraph 1 for the topic, then check that paragraphs 2-4 (dissolving, caves, water supply) all develop it.",
+   "why": "The passage defines karst, explains how acidic water dissolves the rock, shows how caves form and decorate, and ends with why karst aquifers need protection; only this option covers all of it.",
+   "ws": [
+    [
+     "karst",
+     "the key term the whole passage explains"
+    ],
+    [
+     "more than a scenic curiosity",
+     "the last paragraph turns to why karst matters"
+    ]
+   ],
+   "others": {
+    "0": "Slovenia and Italy appear only to explain where the name comes from; exploration history is not discussed.",
+    "1": "Sandy aquifers are mentioned in one sentence of paragraph 4 only as a contrast with karst.",
+    "2": "Stalactites and stalagmites are one detail at the end of paragraph 3; this is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage. Reject options that match only one sentence or one paragraph.",
+   "trap": {
+    "bad": "The growth of stalactites and stalagmites",
+    "badNote": "These vivid cave formations are easy to remember.",
+    "good": "How soluble rock becomes karst and caves, and why it matters",
+    "goodNote": "Only this idea runs through all four paragraphs."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"pocked\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "flooded",
+   "surrounded",
+   "dotted",
+   "enriched"
+  ],
+  "answer": 2,
+  "explanation": "Fields covered here and there with many small hollows are dotted with them, so \"dotted\" keeps the meaning of the sentence.",
+  "ex": {
+   "hint": "\"pocked with bowl-shaped depressions\" → marked here and there with holes → dotted",
+   "evidence": "fields are pocked with bowl-shaped depressions called sinkholes",
+   "keys": [
+    "pocked with bowl-shaped depressions"
+   ],
+   "check": "Look at what the fields are pocked with: many separate hollows spread across them.",
+   "why": "Fields covered here and there with many small hollows are dotted with them, so \"dotted\" keeps the meaning of the sentence.",
+   "ws": [
+    [
+     "bowl-shaped depressions",
+     "many separate hollows scattered over the surface"
+    ]
+   ],
+   "others": {
+    "0": "The water vanishes into the ground; the sentence does not say the fields are under water.",
+    "1": "The hollows are in the fields, not around their edges.",
+    "3": "Nothing is added to improve the fields; sinkholes are holes, not riches."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the sentence's meaning.",
+   "trap": {
+    "bad": "flooded",
+    "badNote": "The paragraph is full of water words (rivers, streams, springs).",
+    "good": "dotted",
+    "goodNote": "The fields have many separate holes spread over them."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": "pocked"
+ },
+ {
+  "id": "R04-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exploits\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "damages",
+   "avoids",
+   "makes use of",
+   "fills in"
+  ],
+  "answer": 2,
+  "explanation": "The water takes advantage of existing cracks and layers as paths and then widens them, so it makes use of them.",
+  "ex": {
+   "hint": "Water exploits cracks → uses the weak places to move through → makes use of",
+   "evidence": "Water exploits joints and bedding planes, the cracks and layers that divide a rock mass, and gradually enlarges them into channels",
+   "keys": [
+    "exploits",
+    "enlarges them into channels"
+   ],
+   "check": "See what the water does with the joints and bedding planes next: it travels along them and widens them.",
+   "why": "The water takes advantage of existing cracks and layers as paths and then widens them, so it makes use of them.",
+   "ws": [
+    [
+     "The attack is not uniform",
+     "water chooses certain paths, the ones it can use"
+    ],
+    [
+     "gradually enlarges them",
+     "the water follows and widens these paths"
+    ]
+   ],
+   "others": {
+    "0": "The water does widen the cracks later, but \"exploits\" means using them as paths, not harming them.",
+    "1": "The water goes into the cracks, the opposite of avoiding them.",
+    "3": "The cracks become larger channels, not filled ones."
+   },
+   "rule": "Words like \"exploit\" have several meanings; choose the one the context needs, not the most familiar or negative one.",
+   "trap": {
+    "bad": "damages",
+    "badNote": "\"Exploit\" often sounds negative, and the rock is dissolved.",
+    "good": "makes use of",
+    "goodNote": "The water uses the cracks as ready-made routes."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": "exploits"
+ },
+ {
+  "id": "R04-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it reacts\" in paragraph 2 refers to",
+  "options": [
+   "rainwater",
+   "the weak acid solution",
+   "decaying plants",
+   "calcite"
+  ],
+  "answer": 1,
+  "explanation": "Only an acid can be \"feeble compared with laboratory acids,\" and the sentence before names a weak solution of carbonic acid, so \"it\" refers to that solution.",
+  "ex": {
+   "hint": "\"Although feeble compared with laboratory acids, it reacts\" → something that is an acid → the carbonic acid solution",
+   "evidence": "The result is a weak solution of carbonic acid. Although feeble compared with laboratory acids, it reacts readily with calcite",
+   "keys": [
+    "a weak solution of carbonic acid",
+    "it reacts readily with calcite"
+   ],
+   "check": "Go back one sentence and find the noun that can be compared with laboratory acids.",
+   "why": "Only an acid can be \"feeble compared with laboratory acids,\" and the sentence before names a weak solution of carbonic acid, so \"it\" refers to that solution.",
+   "ws": [
+    [
+     "compared with laboratory acids",
+     "the thing meant is itself an acid"
+    ],
+    [
+     "The result is",
+     "introduces the noun the next sentence talks about"
+    ]
+   ],
+   "others": {
+    "0": "Rainwater is the subject of the sentence before, but once it absorbs the gas the passage calls the result an acid solution; rainwater itself is not compared with acids.",
+    "2": "Decaying plants raise carbon dioxide in the soil; it does not react with calcite.",
+    "3": "Calcite is what the acid reacts with, so it cannot also be the thing that reacts."
+   },
+   "rule": "For a pronoun, look at the nearest earlier noun that matches it in number and fits every word of the pronoun's own sentence.",
+   "trap": {
+    "bad": "rainwater",
+    "badNote": "Rainwater is the subject of the sentence just before.",
+    "good": "the weak acid solution",
+    "goodNote": "Only an acid can be compared with laboratory acids."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": "it reacts"
+ },
+ {
+  "id": "R04-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned in paragraph 3 as forms in which calcite is deposited in caves EXCEPT",
+  "options": [
+   "formations that hang from the ceiling",
+   "bowl-shaped hollows in the floor",
+   "formations that build up from the floor",
+   "columns that join the ceiling and floor"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 lists stalactites, stalagmites and columns; bowl-shaped hollows are the sinkholes of paragraph 1, which are holes in the land surface, not calcite deposits.",
+  "ex": {
+   "hint": "List after the colon: stalactites, stalagmites, columns → hollows are not deposits",
+   "evidence": "the mineral is deposited in characteristic forms: stalactites that hang from the ceiling, stalagmites that build upward from the floor, and columns where the two eventually join",
+   "keys": [
+    "stalactites that hang from the ceiling",
+    "stalagmites that build upward from the floor",
+    "columns where the two eventually join"
+   ],
+   "check": "Find the list after \"deposited in characteristic forms\" and tick off each option.",
+   "why": "Paragraph 3 lists stalactites, stalagmites and columns; bowl-shaped hollows are the sinkholes of paragraph 1, which are holes in the land surface, not calcite deposits.",
+   "ws": [
+    [
+     "deposited in characteristic forms",
+     "a list of the deposit types follows"
+    ]
+   ],
+   "others": {
+    "0": "Stalactites \"hang from the ceiling\" are listed.",
+    "2": "Stalagmites \"build upward from the floor\" are listed.",
+    "3": "Columns form \"where the two eventually join\" are listed."
+   },
+   "rule": "For NOT/EXCEPT, find the place where the passage lists the items, cross off each option that appears there, and pick the one left over.",
+   "trap": {
+    "bad": "columns that join the ceiling and floor",
+    "badNote": "Columns come last and are described only briefly, so readers may miss them.",
+    "good": "bowl-shaped hollows in the floor",
+    "goodNote": "These are the sinkholes of paragraph 1, holes in the land, not deposits."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that in a cave with passages at several levels, the highest passages",
+  "options": [
+   "are still being filled with groundwater",
+   "contain no stalactites or stalagmites",
+   "generally formed earlier than the lower ones",
+   "were carved mainly by the nearby river"
+  ],
+  "answer": 2,
+  "explanation": "Passages form at the water table; when it falls, the old ones are left above and new ones form lower down, so upper passages are normally the older ones.",
+  "ex": {
+   "hint": "Water table falls → old passages drain, new ones form lower → upper = older",
+   "evidence": "If a nearby river later cuts its valley deeper, the water table falls, and these passages drain, leaving air-filled galleries while new conduits begin to form at the lower level",
+   "keys": [
+    "the water table falls",
+    "new conduits begin to form at the lower level"
+   ],
+   "check": "Follow the order of events: where do passages form first, and where do the new ones form after the water table drops?",
+   "why": "Passages form at the water table; when it falls, the old ones are left above and new ones form lower down, so upper passages are normally the older ones.",
+   "ws": [
+    [
+     "later",
+     "marks the order of events"
+    ],
+    [
+     "at the lower level",
+     "newer passages are found lower down"
+    ]
+   ],
+   "others": {
+    "0": "Passages left above a falling water table drain and become air-filled; they are not filling with groundwater.",
+    "1": "Decoration begins only after a passage drains, so the high, drained passages are the ones that can hold stalactites.",
+    "3": "The river only deepens its valley and lowers the water table; groundwater dissolves the passages."
+   },
+   "rule": "An inference must follow from the passage's facts without adding new ones; trace cause and effect or time order step by step.",
+   "trap": {
+    "bad": "contain no stalactites or stalagmites",
+    "badNote": "Readers remember that caves decorate only at a certain stage and mix up which stage.",
+    "good": "formed earlier than the lower ones",
+    "goodNote": "New conduits form below after the water table falls."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, calcite is deposited in caves because",
+  "options": [
+   "dripping water gives off carbon dioxide to the cave air",
+   "the water table rises and floods the passages",
+   "river water carries fine sand into the cave",
+   "soil above the cave adds carbon dioxide to the water"
+  ],
+  "answer": 0,
+  "explanation": "The passage says dripping water releases carbon dioxide into the cave air, so it can no longer hold as much calcite, and the mineral is deposited.",
+  "ex": {
+   "hint": "Drip loses CO2 → water can hold less calcite → calcite is left behind",
+   "evidence": "Water dripping from the ceiling releases carbon dioxide into the cave air; having lost the gas, it can hold less dissolved calcite, and the mineral is deposited",
+   "keys": [
+    "releases carbon dioxide into the cave air",
+    "hold less dissolved calcite"
+   ],
+   "check": "Scan paragraph 3 for \"deposited\" and read the cause just before it.",
+   "why": "The passage says dripping water releases carbon dioxide into the cave air, so it can no longer hold as much calcite, and the mineral is deposited.",
+   "ws": [
+    [
+     "having lost the gas",
+     "the cause that leads to deposition"
+    ]
+   ],
+   "others": {
+    "1": "Deposits form after passages drain, when the water table has fallen, not risen.",
+    "2": "No sand from rivers is mentioned; the deposits are calcite.",
+    "3": "Soil carbon dioxide makes water acidic and able to dissolve rock (paragraph 2), the opposite effect."
+   },
+   "rule": "For stated detail, find the key word of the question in the passage and read the sentence around it; the answer restates it.",
+   "trap": {
+    "bad": "soil adds carbon dioxide to the water",
+    "badNote": "Carbon dioxide is mentioned in both paragraphs 2 and 3.",
+    "good": "dripping water gives off carbon dioxide",
+    "goodNote": "Gaining CO2 dissolves rock; losing it deposits calcite."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward karst aquifers as sources of drinking water can best be described as",
+  "options": [
+   "aware of their value but concerned about their vulnerability",
+   "confident that they are naturally protected from pollution",
+   "doubtful that they supply much water to anyone",
+   "eager to see their use expanded without restriction"
+  ],
+  "answer": 0,
+  "explanation": "The author stresses that karst aquifers serve many people and are productive, yet calls them unusually vulnerable and says they need protecting, which shows value plus concern.",
+  "ex": {
+   "hint": "\"so productive\" + \"unusually vulnerable\" → values them but worries",
+   "evidence": "Its fractured rock forms aquifers that supply drinking water to a large share of the world's population, yet the same openings that make these aquifers so productive also make them unusually vulnerable",
+   "keys": [
+    "supply drinking water to a large share",
+    "unusually vulnerable"
+   ],
+   "check": "Look for the author's evaluating words in paragraph 4, on both sides of \"yet\".",
+   "why": "The author stresses that karst aquifers serve many people and are productive, yet calls them unusually vulnerable and says they need protecting, which shows value plus concern.",
+   "ws": [
+    [
+     "yet",
+     "turns from the benefit to the problem"
+    ],
+    [
+     "Protecting such terrain",
+     "the author thinks action is needed"
+    ]
+   ],
+   "others": {
+    "1": "The author says pollutants reach wells within hours almost unaltered, the opposite of being protected.",
+    "2": "The author says they supply a large share of the world's population.",
+    "3": "The author calls for protection, not unlimited use."
+   },
+   "rule": "For tone, collect the author's judging words (adjectives, adverbs, contrast words) and choose the option that matches all of them.",
+   "trap": {
+    "bad": "eager to see their use expanded",
+    "badNote": "The author praises how productive they are.",
+    "good": "valued but vulnerable",
+    "goodNote": "The word \"yet\" adds the worry that follows the praise."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, why are karst aquifers more easily polluted than sandy aquifers?",
+  "options": [
+   "Karst regions use more fertilizer than other regions.",
+   "The water in karst is too acidic to remove contaminants.",
+   "Cavities beneath roads and buildings may collapse.",
+   "Water moves quickly through open channels with little filtering."
+  ],
+  "answer": 3,
+  "explanation": "In sandy aquifers, slow movement through tiny pores filters out contaminants; in karst, water rushes through open conduits in hours, so pollutants arrive almost unchanged.",
+  "ex": {
+   "hint": "Sandy: slow, tiny pores, filtered → karst: open conduits, hours, almost unaltered",
+   "evidence": "In karst, by contrast, runoff can pour down a sinkhole and travel through open conduits to a well or spring within hours, carrying fertilizer, sewage, or spilled chemicals almost unaltered",
+   "keys": [
+    "open conduits",
+    "within hours",
+    "almost unaltered"
+   ],
+   "check": "Compare the two sentences joined by \"by contrast\": how does water move in each kind of aquifer?",
+   "why": "In sandy aquifers, slow movement through tiny pores filters out contaminants; in karst, water rushes through open conduits in hours, so pollutants arrive almost unchanged.",
+   "ws": [
+    [
+     "by contrast",
+     "the difference between the two aquifers follows"
+    ],
+    [
+     "filtered out",
+     "what sandy aquifers do and karst does not"
+    ]
+   ],
+   "others": {
+    "0": "Fertilizer is named as one pollutant carried, not as something karst regions use more of.",
+    "1": "Acidity is discussed in paragraph 2 as the cause of dissolving rock, not as a reason for pollution.",
+    "2": "Collapses are a separate \"further hazard,\" not the reason water is polluted."
+   },
+   "rule": "When a question asks for a reason, find the contrast or cause words; a true fact from the passage is wrong if it answers a different question.",
+   "trap": {
+    "bad": "Cavities beneath roads may collapse",
+    "badNote": "It is true and in the same paragraph.",
+    "good": "fast flow through open channels, little filtering",
+    "goodNote": "Collapse is a \"further hazard,\" not the cause of pollution."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the chemical reaction between carbonic acid and calcite",
+   "famous karst caves that are open to tourists",
+   "how scientists measure the age of stalagmites",
+   "techniques for tracing the underground paths of water"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by announcing that hydrologists have methods for tracing where water goes underground without describing them, so the next paragraph most likely explains those methods.",
+  "ex": {
+   "hint": "Last sentence: \"several ingenious methods for tracing these hidden routes\" → next = those methods",
+   "evidence": "hydrologists have devised several ingenious methods for tracing these hidden routes",
+   "keys": [
+    "several ingenious methods",
+    "tracing these hidden routes"
+   ],
+   "check": "Read the final sentence of the passage and see what it introduces but does not yet explain.",
+   "why": "The passage ends by announcing that hydrologists have methods for tracing where water goes underground without describing them, so the next paragraph most likely explains those methods.",
+   "ws": [
+    [
+     "several ingenious methods",
+     "a new topic is introduced to be explained next"
+    ]
+   ],
+   "others": {
+    "0": "The chemistry was already covered in paragraph 2; the passage has moved past it.",
+    "1": "Tourism is never mentioned, and the final paragraph is about water protection.",
+    "2": "Stalagmites were discussed in paragraph 3; dating them is not prepared by the last sentence."
+   },
+   "rule": "For the following topic, base your answer on the last sentence or two; the next paragraph continues what they introduce.",
+   "trap": {
+    "bad": "the reaction between carbonic acid and calcite",
+    "badNote": "It is a major idea of the passage and feels important.",
+    "good": "techniques for tracing underground water",
+    "goodNote": "The last sentence mentions methods but does not describe them."
+   }
+  },
+  "passage": "R04-P4",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The decline of the anchovy fishery along the coasts of Peru and Ecuador",
+   "The role of the trade winds in creating productive fisheries",
+   "The reasons a warming climate is making El Niño more frequent",
+   "The mechanism, effects, and forecasting of a recurring Pacific climate pattern"
+  ],
+  "answer": 3,
+  "explanation": "The passage introduces ENSO, explains how it works, describes its effects, and discusses how it is predicted, so only the broad option covers the whole passage.",
+  "ex": {
+   "hint": "Each paragraph covers one part: name → mechanism → effects → prediction → whole ENSO system",
+   "evidence": "Because the two are coupled, scientists treat them as a single system, abbreviated ENSO.",
+   "keys": [
+    "a single system",
+    "ENSO"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "The passage introduces ENSO, explains how it works, describes its effects, and discusses how it is predicted, so only the broad option covers the whole passage.",
+   "ws": [
+    [
+     "Under ordinary conditions",
+     "paragraph 2 explains the mechanism"
+    ],
+    [
+     "The consequences",
+     "paragraph 3 turns to effects"
+    ],
+    [
+     "frustrated forecasters",
+     "paragraph 4 turns to prediction"
+    ]
+   ],
+   "others": {
+    "0": "The anchovy decline is only a detail in the first sentence.",
+    "1": "The fisheries are mentioned only as part of the normal pattern in paragraph 2.",
+    "2": "The passage says the effect of a warming climate is still debated; it does not claim El Niño is becoming more frequent."
+   },
+   "rule": "A main idea answer must cover every paragraph; options that match only one sentence are too narrow, and options that add claims are unsupported.",
+   "trap": {
+    "bad": "The decline of the anchovy fishery...",
+    "badNote": "It comes from the very first sentence, so it feels like the topic.",
+    "good": "Mechanism, effects, and forecasting of ENSO",
+    "goodNote": "Check that the option fits paragraphs 2, 3 and 4 too."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did fishermen call the warm current El Niño?",
+  "options": [
+   "Because it brought an unusually large anchovy catch",
+   "Because it first appeared off the coast of Spain",
+   "Because it tended to arrive around Christmas",
+   "Because it was a small and local current"
+  ],
+  "answer": 2,
+  "explanation": "The current appeared around Christmas, and El Niño means \"the Christ child,\" so the name came from the season.",
+  "ex": {
+   "hint": "around the Christmas season + \"the Christ child\" → named for the time it came",
+   "evidence": "fishermen noticed that in certain years a current of unusually warm water appeared around the Christmas season",
+   "keys": [
+    "around the Christmas season"
+   ],
+   "check": "Find the sentence about the fishermen and the sentence that translates the name.",
+   "why": "The current appeared around Christmas, and El Niño means \"the Christ child,\" so the name came from the season.",
+   "ws": [
+    [
+     "Christmas season",
+     "time of year the current came"
+    ],
+    [
+     "the Christ child",
+     "meaning of the name"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the catch declined sharply, not that it was large.",
+    "1": "Spanish is the language of the name; the current appeared off Peru and Ecuador, not Spain.",
+    "3": "The word local is used for the old meaning of the name, not as the reason for it."
+   },
+   "rule": "For a stated detail, find the sentence with the key words of the question and choose the option that restates it.",
+   "trap": {
+    "bad": "Because it first appeared off the coast of Spain",
+    "badNote": "\"Spanish\" makes test-takers think of Spain.",
+    "good": "It came around Christmas",
+    "goodNote": "The name means \"the Christ child,\" linked to the Christmas season."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"inseparable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "impossible to detect",
+   "closely connected",
+   "easily confused",
+   "entirely distinct"
+  ],
+  "answer": 1,
+  "explanation": "The warming and the pressure seesaw cannot be separated; the next sentence says they are coupled, so closely connected fits.",
+  "ex": {
+   "hint": "inseparable = cannot be separated → closely connected; next sentence: \"the two are coupled\"",
+   "evidence": "Meteorologists now recognize that this oceanic warming is inseparable from an atmospheric counterpart",
+   "keys": [
+    "inseparable from"
+   ],
+   "check": "Read the next sentence: it restates the idea with the word coupled.",
+   "why": "The warming and the pressure seesaw cannot be separated; the next sentence says they are coupled, so closely connected fits.",
+   "ws": [
+    [
+     "coupled",
+     "joined together"
+    ],
+    [
+     "a single system",
+     "treated as one"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says the warming cannot be detected.",
+    "2": "Being confused with something is different from being linked to it.",
+    "3": "Entirely distinct is the opposite of inseparable."
+   },
+   "rule": "Break the word into parts (in- + separ- + -able) and test your meaning in the sentence and the sentence after it.",
+   "trap": {
+    "bad": "easily confused",
+    "badNote": "Things that cannot be separated may seem hard to tell apart.",
+    "good": "closely connected",
+    "goodNote": "\"coupled\" in the next sentence confirms a link, not confusion."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": "inseparable"
+ },
+ {
+  "id": "R04-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"maintain it\" in paragraph 2 refers to",
+  "options": [
+   "the El Niño episode",
+   "the temperature gradient",
+   "the warm pool",
+   "the western Pacific"
+  ],
+  "answer": 1,
+  "explanation": "The winds are what keep the temperature difference in place, and a weaker difference weakens those same winds; so it is the temperature gradient.",
+  "ex": {
+   "hint": "the winds that maintain it → the winds keep up the gradient (weaker gradient weakens winds that maintain it)",
+   "evidence": "Once set in motion, the process tends to amplify itself, for a weaker temperature gradient further weakens the winds that maintain it.",
+   "keys": [
+    "a weaker temperature gradient",
+    "the winds that maintain it"
+   ],
+   "check": "Find the singular noun in the same clause that the winds keep in place.",
+   "why": "The winds are what keep the temperature difference in place, and a weaker difference weakens those same winds; so it is the temperature gradient.",
+   "ws": [
+    [
+     "reinforces the winds themselves",
+     "gradient and winds support each other"
+    ],
+    [
+     "weaker temperature gradient",
+     "the noun it points back to"
+    ]
+   ],
+   "others": {
+    "0": "The winds do not maintain the El Niño episode; weaker winds allow it.",
+    "2": "The warm pool drifts eastward when winds slacken; the sentence is about the gradient.",
+    "3": "The western Pacific is a place, not something the winds maintain in this sentence."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the El Niño episode",
+    "badNote": "The sentence is inside the description of an El Niño episode.",
+    "good": "the temperature gradient",
+    "goodNote": "Say \"the winds that maintain the gradient\": it makes sense."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": "maintain it"
+ },
+ {
+  "id": "R04-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"falters\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "weakens",
+   "reverses",
+   "repeats",
+   "intensifies"
+  ],
+  "answer": 0,
+  "explanation": "After the colon, the winds slacken and upwelling is suppressed, so the normal arrangement weakens.",
+  "ex": {
+   "hint": "falters: + winds slacken, upwelling is suppressed → the pattern loses strength",
+   "evidence": "During an El Niño episode, this arrangement falters: the trade winds slacken, the warm pool drifts eastward, and the upwelling of cold water is suppressed.",
+   "keys": [
+    "falters",
+    "slacken",
+    "suppressed"
+   ],
+   "check": "Read what comes after the colon: it gives examples of what falters means.",
+   "why": "After the colon, the winds slacken and upwelling is suppressed, so the normal arrangement weakens.",
+   "ws": [
+    [
+     "slacken",
+     "become weaker"
+    ],
+    [
+     "suppressed",
+     "held down"
+    ]
+   ],
+   "others": {
+    "1": "The pattern weakens; the passage does not say it turns completely backward.",
+    "2": "Nothing is repeated here; the arrangement loses strength.",
+    "3": "Intensifies is the opposite; the passage uses intensification for La Niña."
+   },
+   "rule": "A colon often introduces details that explain the word before it; use them as a definition clue.",
+   "trap": {
+    "bad": "reverses",
+    "badNote": "The warm pool moving east sounds like a reversal.",
+    "good": "weakens",
+    "goodNote": "slacken and suppressed both mean losing strength."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": "falters"
+ },
+ {
+  "id": "R04-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why the trade winds normally stay strong?",
+  "options": [
+   "\"Meteorologists now recognize that this oceanic warming . . .\" (paragraph 1)",
+   "\"Through shifts in the jet streams . . .\" (paragraph 3)",
+   "\"The resulting contrast in temperature reinforces the winds themselves . . .\" (paragraph 2)",
+   "\"This irregularity long frustrated forecasters . . .\" (paragraph 4)"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 says the temperature contrast reinforces the winds because air rises in the west and sinks in the east.",
+  "ex": {
+   "hint": "reinforces the winds themselves → paragraph 2, normal conditions",
+   "evidence": "The resulting contrast in temperature reinforces the winds themselves, since air rises over the warm west and sinks over the cool east.",
+   "keys": [
+    "reinforces the winds themselves",
+    "since"
+   ],
+   "check": "Scan for the trade winds and a word of cause such as since.",
+   "why": "Paragraph 2 says the temperature contrast reinforces the winds because air rises in the west and sinks in the east.",
+   "ws": [
+    [
+     "Under ordinary conditions",
+     "normal pattern"
+    ],
+    [
+     "since",
+     "gives a reason"
+    ]
+   ],
+   "others": {
+    "0": "This sentence links the ocean warming to the Southern Oscillation; it says nothing about the trade winds.",
+    "1": "This sentence describes how El Niño changes weather at higher latitudes, not why the trade winds stay strong.",
+    "3": "This sentence is about how hard ENSO was to forecast, not about the winds."
+   },
+   "rule": "For location questions, scan for the key words of the question and a signal of the needed function (reason, example, contrast).",
+   "trap": {
+    "bad": "\"Meteorologists now recognize that this oceanic warming . . .\" (paragraph 1)",
+    "badNote": "This sentence mentions air pressure, which sounds like wind.",
+    "good": "\"The resulting contrast in temperature reinforces the winds themselves . . .\" (paragraph 2)",
+    "goodNote": "Only this sentence names a force that keeps the winds strong and gives a reason with \"since.\""
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a possible effect of El Niño?",
+  "options": [
+   "Heavy rain and flooding in coastal Peru",
+   "Drought and wildfires in Indonesia",
+   "Milder winters in parts of Canada",
+   "Drier conditions in the southern United States"
+  ],
+  "answer": 3,
+  "explanation": "The passage says El Niño brings wetter conditions to the southern United States, the opposite of drier.",
+  "ex": {
+   "hint": "southern United States → wetter, not drier",
+   "evidence": "regions that are normally arid, such as coastal Peru, may experience torrential downpours and flooding, whereas Indonesia and northern Australia become prone to drought and wildfires. Through shifts in the jet streams, El Niño also alters weather patterns at higher latitudes; it tends, for instance, to bring milder winters to parts of Canada and wetter conditions to the southern United States.",
+   "keys": [
+    "torrential downpours and flooding",
+    "drought and wildfires",
+    "milder winters to parts of Canada",
+    "wetter conditions to the southern United States"
+   ],
+   "check": "Check each option against paragraph 3 and cross out the ones you find.",
+   "why": "The passage says El Niño brings wetter conditions to the southern United States, the opposite of drier.",
+   "ws": [
+    [
+     "whereas",
+     "contrasts the two regions"
+    ],
+    [
+     "for instance",
+     "introduces examples of effects"
+    ]
+   ],
+   "others": {
+    "0": "Stated: coastal Peru may get torrential downpours and flooding.",
+    "1": "Stated: Indonesia becomes prone to drought and wildfires.",
+    "2": "Stated: El Niño tends to bring milder winters to parts of Canada."
+   },
+   "rule": "In NOT/EXCEPT questions, find three options in the passage; the answer is the one missing or changed.",
+   "trap": {
+    "bad": "Milder winters in parts of Canada",
+    "badNote": "Canada and the southern United States appear in the same sentence, so people mix up which region gets which effect.",
+    "good": "Drier conditions in the southern United States",
+    "goodNote": "The south gets wetter conditions, not drier ones."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, how does El Niño affect weather at higher latitudes?",
+  "options": [
+   "By shifting the paths of the jet streams",
+   "By carrying cold water toward the poles",
+   "By strengthening the trade winds",
+   "By spreading smoke from wildfires"
+  ],
+  "answer": 0,
+  "explanation": "The passage says El Niño alters weather at higher latitudes through shifts in the jet streams.",
+  "ex": {
+   "hint": "Through shifts in the jet streams → way El Niño reaches higher latitudes",
+   "evidence": "Through shifts in the jet streams, El Niño also alters weather patterns at higher latitudes",
+   "keys": [
+    "Through shifts in the jet streams",
+    "higher latitudes"
+   ],
+   "check": "Find higher latitudes and look for the word through, which shows the means.",
+   "why": "The passage says El Niño alters weather at higher latitudes through shifts in the jet streams.",
+   "ws": [
+    [
+     "Through",
+     "shows the means or way"
+    ]
+   ],
+   "others": {
+    "1": "Cold water is mentioned for upwelling off South America, not movement toward the poles.",
+    "2": "El Niño weakens the trade winds; it does not strengthen them.",
+    "3": "Wildfires are an effect in Indonesia and Australia, not the way weather changes at higher latitudes."
+   },
+   "rule": "For a how question, look for words that show means, such as through, by or by means of.",
+   "trap": {
+    "bad": "By spreading smoke from wildfires",
+    "badNote": "Wildfires are in the same paragraph, just before.",
+    "good": "Shifts in the jet streams",
+    "goodNote": "Through names the means directly."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that during a La Niña event",
+  "options": [
+   "coastal Peru is likely to stay dry or become even drier",
+   "Indonesia is likely to suffer severe drought",
+   "the trade winds are likely to become much weaker",
+   "the eastern Pacific is likely to be warmer than usual"
+  ],
+  "answer": 0,
+  "explanation": "Coastal Peru is normally arid and gets floods in El Niño; La Niña strengthens the normal pattern and has opposite effects, so Peru should stay dry or become drier.",
+  "ex": {
+   "hint": "La Niña = intensification of the normal pattern + opposite effects → arid Peru stays dry",
+   "evidence": "Its counterpart, La Niña, involves an intensification of the normal pattern, with unusually cool waters in the eastern Pacific and roughly opposite effects.",
+   "keys": [
+    "intensification of the normal pattern",
+    "roughly opposite effects"
+   ],
+   "check": "Combine the La Niña sentence with the El Niño effects and the normal state of coastal Peru.",
+   "why": "Coastal Peru is normally arid and gets floods in El Niño; La Niña strengthens the normal pattern and has opposite effects, so Peru should stay dry or become drier.",
+   "ws": [
+    [
+     "intensification",
+     "the normal pattern becomes stronger"
+    ],
+    [
+     "roughly opposite effects",
+     "reverse the El Niño results"
+    ],
+    [
+     "normally arid",
+     "Peru's usual state is dry"
+    ]
+   ],
+   "others": {
+    "1": "Drought in Indonesia is an El Niño effect; opposite effects would bring more rain there.",
+    "2": "Strengthening the normal pattern means stronger trade winds, not weaker ones.",
+    "3": "The passage says La Niña brings unusually cool waters in the eastern Pacific."
+   },
+   "rule": "An inference joins two stated facts; an option that repeats an El Niño effect for La Niña ignores the word opposite.",
+   "trap": {
+    "bad": "Indonesia is likely to suffer severe drought",
+    "badNote": "It is stated in the same paragraph, but for El Niño.",
+    "good": "Coastal Peru stays dry",
+    "goodNote": "Opposite of El Niño floods plus a normally arid coast."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
+ },
+ {
+  "id": "R04-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author point out a question about ENSO that scientists have not yet settled?",
+  "options": [
+   "\"Meteorologists now recognize that this oceanic warming...\" (paragraph 1)",
+   "\"Nevertheless, how a warming climate will modify...\" (paragraph 4)",
+   "\"Once set in motion, the process tends to amplify...\" (paragraph 2)",
+   "\"This irregularity long frustrated forecasters...\" (paragraph 4)"
+  ],
+  "answer": 1,
+  "explanation": "Only this sentence says that something about ENSO is still being debated now.",
+  "ex": {
+   "hint": "remains a matter of active debate → still unsettled",
+   "evidence": "Nevertheless, how a warming climate will modify the frequency and intensity of ENSO remains a matter of active debate.",
+   "keys": [
+    "remains a matter of active debate"
+   ],
+   "check": "Look for words of present uncertainty, such as remains or debate.",
+   "why": "Only this sentence says that something about ENSO is still being debated now.",
+   "ws": [
+    [
+     "Nevertheless",
+     "contrast with the progress just described"
+    ],
+    [
+     "remains",
+     "still true now"
+    ]
+   ],
+   "others": {
+    "0": "This sentence states something meteorologists now recognize, which is settled.",
+    "2": "This sentence explains how El Niño strengthens itself; it raises no open question.",
+    "3": "Forecasters were frustrated in the past, but the next words say buoys and models now allow forecasts."
+   },
+   "rule": "For location questions, test each quoted sentence against the exact function asked for; past problems that were solved do not count as open questions.",
+   "trap": {
+    "bad": "\"This irregularity long frustrated forecasters...\"",
+    "badNote": "Frustrated sounds like an unsolved problem.",
+    "good": "\"Nevertheless, how a warming climate...\"",
+    "goodNote": "Long frustrated is past; remains a matter of debate is present."
+   }
+  },
+  "passage": "R04-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -10312,6 +12735,56 @@ const lrPassages = {
    "When internal and external time fall out of step, the consequences can be considerable. Travelers crossing several time zones experience jet lag until their clocks adjust, and night-shift workers may remain chronically misaligned. Epidemiological studies have linked such prolonged disruption to sleep disorders and metabolic problems, although establishing direct causation has proved difficult. Late-evening exposure to bright screens may exacerbate the mismatch. Intriguingly, because some drugs work better at certain hours, physicians have begun exploring chronotherapy, timing treatments to match the body's rhythms. Although this approach remains in its infancy, it illustrates how an ancient biological mechanism may yet reshape modern medicine."
   ],
   "n": 5
+ },
+ "R04-P1": {
+  "title": "How sand dunes form and move",
+  "paragraphs": [
+   "Sand dunes are among the most familiar features of deserts and coastlines, yet they are far from permanent. A dune is a mound or ridge of sand piled up by the wind. For a dune to form, three conditions are usually needed: a large supply of loose sand, a wind strong enough to move it, and an obstacle or a patch of rough ground where the sand can begin to collect. Once a small pile has started, it slows the air passing over it, and more grains settle in its shelter.",
+   "Wind moves sand in a distinctive way. Only the finest particles are carried high into the air as dust. Most sand grains are too heavy for that, so they travel by saltation, a series of short hops close to the ground. A grain is lifted, carried forward a short distance, and then falls, striking other grains and knocking them loose. Larger grains that cannot be lifted at all are pushed slowly along the surface by the impacts of the hopping grains.",
+   "These processes give a typical dune its shape. The side that faces the wind, called the windward slope, is long and gentle. Grains are blown up this slope until they reach the crest. The opposite side, known as the slip face, is much steeper. Sand accumulates at the top of the slip face until the pile becomes unstable, and then it slides down in small avalanches. As sand is continually removed from the windward side and deposited on the slip face, the whole dune gradually advances in the direction the wind blows.",
+   "The speed of this movement varies greatly. Small dunes can travel many meters in a single year, while very large ones may shift only slightly. This migration can cause serious problems, since moving sand may bury roads, farmland, and even buildings. To slow it down, communities plant grasses and shrubs whose roots hold the sand in place, or they build fences that trap blowing grains. These efforts suggest that, although dunes are shaped by natural forces, human action can sometimes influence where they go."
+  ],
+  "n": 1
+ },
+ "R04-P2": {
+  "title": "The Gulf Stream",
+  "paragraphs": [
+   "The Gulf Stream is one of the most powerful ocean currents on Earth. It begins where warm water flows out of the Gulf of Mexico and passes through the Straits of Florida, the channel between southern Florida and Cuba. From there, the current moves northward along the eastern coast of the United States. Near Cape Hatteras, North Carolina, it turns away from the shore and heads northeast across the open Atlantic. The Gulf Stream is warm, fast, and relatively narrow, yet it carries far more water than all of the world's rivers combined.",
+   "Sailors noticed the current long before scientists could explain it. In the eighteenth century, Benjamin Franklin, who then served as a postal official in the American colonies, wondered why mail ships sailing from England to America often took much longer than merchant ships making the same trip. He learned from an experienced whaling captain that whalers knew the current well and avoided sailing against it. Franklin later helped publish one of the first printed charts of the Gulf Stream. With such charts, captains could ride the current when traveling east and steer clear of it when sailing west.",
+   "Modern oceanographers know that the Gulf Stream is driven mainly by wind and by the rotation of the Earth. Steady winds push surface water around the North Atlantic in a huge circular pattern, and the Earth's spin concentrates the flow along the western edge of the ocean basin, where it becomes fast and narrow. As the warm water moves north, it gives off heat to the air above it, adds moisture to passing weather systems, and can strengthen hurricanes that cross its path.",
+   "Popular accounts often claim that the Gulf Stream by itself keeps the winters of western Europe mild. This view is somewhat exaggerated. The current does carry heat toward Europe through its extension, the North Atlantic Current, but many climate scientists point out that prevailing westerly winds, which carry warmth from the ocean onto land, are also important. Even so, the Gulf Stream remains a key part of a larger system of ocean circulation, and researchers continue to watch it closely for signs of change."
+  ],
+  "n": 2
+ },
+ "R04-P3": {
+  "title": "Lightning and Thunder",
+  "paragraphs": [
+   "Few natural events are as dramatic as a thunderstorm, yet the processes behind its flashes and booms are still only partly understood. Lightning begins inside towering cumulonimbus clouds, where powerful updrafts carry water droplets high into air that is well below freezing. There, tiny ice crystals collide with larger, softer ice pellets called graupel, and charge passes between them. The lighter crystals, which tend to acquire a positive charge, are swept toward the top of the cloud, while the heavier graupel, carrying a negative charge, accumulates in the lower and middle regions.",
+   "When the imbalance between the charges becomes too great, a faint channel of charged air called a stepped leader zigzags downward from the cloud in a series of short jumps. As it nears the ground, tall objects such as trees and buildings send up streamers of their own, and when the two meet, a path is completed. A powerful current then surges along the channel in what is called the return stroke, producing the brilliant flash that observers see. Most flashes, however, never reach the ground; they travel within a cloud or between neighboring clouds.",
+   "Thunder is produced by the same return stroke. The current heats the air in the channel to temperatures several times hotter than the surface of the Sun. The superheated air expands so violently that it creates a shock wave, which soon weakens into sound. Because light travels far faster than sound, the flash is seen before the thunder arrives. By counting the seconds between the two and dividing by three, a listener can roughly estimate the distance to the strike in kilometers. The long, rolling character of thunder arises because sound from different parts of the long channel reaches the listener at slightly different times, and echoes from hills and buildings prolong it further.",
+   "Although lightning is often viewed simply as a hazard, it also plays a useful role in the natural world. The intense heat of a stroke causes nitrogen and oxygen in the air to combine, forming compounds that rain carries down to the soil, where they help nourish plants. The wildfires it sparks can also help some forests renew themselves. Nevertheless, its dangers should never be underestimated. Because a bolt can strike far from its storm, experts advise that anyone who can hear thunder should seek shelter in a sturdy building or an enclosed vehicle."
+  ],
+  "n": 3
+ },
+ "R04-P4": {
+  "title": "Karst landscapes and the formation of caves",
+  "paragraphs": [
+   "In certain regions, the landscape seems to swallow its own rivers. Streams vanish abruptly into the ground, fields are pocked with bowl-shaped depressions called sinkholes, and water reappears as powerful springs miles away. Geologists call such terrain karst, after a limestone region along the border of Slovenia and Italy where it was first studied in detail. Karst develops wherever soluble bedrock, most commonly limestone but also dolomite and gypsum, lies near the surface.",
+   "The process that produces karst is chemical rather than mechanical. Rainwater absorbs a little carbon dioxide from the air and far more from soil, where decaying plants and respiring roots keep the gas abundant. The result is a weak solution of carbonic acid. Although feeble compared with laboratory acids, it reacts readily with calcite, the mineral that makes up most limestone, and dissolves it. The attack is not uniform. Water exploits joints and bedding planes, the cracks and layers that divide a rock mass, and gradually enlarges them into channels.",
+   "Most large caves originate at or just below the water table, where slowly moving groundwater dissolves limestone along its entire path. Over many millennia, the most efficient routes capture more of the flow and widen into tunnels. If a nearby river later cuts its valley deeper, the water table falls, and these passages drain, leaving air-filled galleries while new conduits begin to form at the lower level. Only then does a cave begin to decorate itself. Water dripping from the ceiling releases carbon dioxide into the cave air; having lost the gas, it can hold less dissolved calcite, and the mineral is deposited in characteristic forms: stalactites that hang from the ceiling, stalagmites that build upward from the floor, and columns where the two eventually join.",
+   "Karst is more than a scenic curiosity. Its fractured rock forms aquifers that supply drinking water to a large share of the world's population, yet the same openings that make these aquifers so productive also make them unusually vulnerable. In ordinary sandy aquifers, water percolates slowly through tiny pores, and many contaminants are filtered out along the way. In karst, by contrast, runoff can pour down a sinkhole and travel through open conduits to a well or spring within hours, carrying fertilizer, sewage, or spilled chemicals almost unaltered. Collapsing cavities pose a further hazard to roads and buildings. Protecting such terrain requires knowing where water enters the ground and where it emerges, and hydrologists have devised several ingenious methods for tracing these hidden routes."
+  ],
+  "n": 4
+ },
+ "R04-P5": {
+  "title": "El Niño and the Southern Oscillation",
+  "paragraphs": [
+   "Along the coasts of Peru and Ecuador, fishermen noticed that in certain years a current of unusually warm water appeared around the Christmas season, bringing a sharp decline in the anchovy catch. They called the phenomenon El Niño, Spanish for \"the Christ child.\" Today the name refers not to a local current but to a periodic warming of surface waters across the central and eastern tropical Pacific. Meteorologists now recognize that this oceanic warming is inseparable from an atmospheric counterpart, a seesaw in air pressure between the eastern and western Pacific known as the Southern Oscillation. Because the two are coupled, scientists treat them as a single system, abbreviated ENSO.",
+   "Under ordinary conditions, the trade winds blow from east to west along the equator, pushing warm surface water toward Indonesia and Australia. As this water accumulates in the western Pacific, cold, nutrient-rich water wells up from the depths off South America to replace it, sustaining rich fisheries. The resulting contrast in temperature reinforces the winds themselves, since air rises over the warm west and sinks over the cool east. During an El Niño episode, this arrangement falters: the trade winds slacken, the warm pool drifts eastward, and the upwelling of cold water is suppressed. Once set in motion, the process tends to amplify itself, for a weaker temperature gradient further weakens the winds that maintain it.",
+   "The consequences extend far beyond the Pacific basin. As the zone of heavy rainfall migrates east with the warm water, regions that are normally arid, such as coastal Peru, may experience torrential downpours and flooding, whereas Indonesia and northern Australia become prone to drought and wildfires. Through shifts in the jet streams, El Niño also alters weather patterns at higher latitudes; it tends, for instance, to bring milder winters to parts of Canada and wetter conditions to the southern United States. Its counterpart, La Niña, involves an intensification of the normal pattern, with unusually cool waters in the eastern Pacific and roughly opposite effects.",
+   "ENSO episodes recur irregularly, typically every two to seven years, and vary greatly in strength. This irregularity long frustrated forecasters, but a network of moored buoys installed across the tropical Pacific by the 1990s enabled researchers to monitor ocean conditions continuously. Combined with satellite data and computer models, these measurements now allow meteorologists to anticipate an emerging El Niño months in advance, giving farmers and water managers time to prepare. Nevertheless, how a warming climate will modify the frequency and intensity of ENSO remains a matter of active debate."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -10547,6 +13020,64 @@ const readingPackages = [
    "R03-P5-08",
    "R03-P5-09",
    "R03-P5-10"
+  ]
+ },
+ {
+  "id": 304,
+  "label": "Reading 04",
+  "name": "Reading 04 — Geology, Oceans & Weather",
+  "section": "reading",
+  "questionIds": [
+   "R04-P1-01",
+   "R04-P1-02",
+   "R04-P1-03",
+   "R04-P1-04",
+   "R04-P1-05",
+   "R04-P1-06",
+   "R04-P1-07",
+   "R04-P1-08",
+   "R04-P1-09",
+   "R04-P1-10",
+   "R04-P2-01",
+   "R04-P2-02",
+   "R04-P2-03",
+   "R04-P2-04",
+   "R04-P2-05",
+   "R04-P2-06",
+   "R04-P2-07",
+   "R04-P2-08",
+   "R04-P2-09",
+   "R04-P2-10",
+   "R04-P3-01",
+   "R04-P3-02",
+   "R04-P3-03",
+   "R04-P3-04",
+   "R04-P3-05",
+   "R04-P3-06",
+   "R04-P3-07",
+   "R04-P3-08",
+   "R04-P3-09",
+   "R04-P3-10",
+   "R04-P4-01",
+   "R04-P4-02",
+   "R04-P4-03",
+   "R04-P4-04",
+   "R04-P4-05",
+   "R04-P4-06",
+   "R04-P4-07",
+   "R04-P4-08",
+   "R04-P4-09",
+   "R04-P4-10",
+   "R04-P5-01",
+   "R04-P5-02",
+   "R04-P5-03",
+   "R04-P5-04",
+   "R04-P5-05",
+   "R04-P5-06",
+   "R04-P5-07",
+   "R04-P5-08",
+   "R04-P5-09",
+   "R04-P5-10"
   ]
  }
 ];
