@@ -50951,6 +50951,2401 @@ const lrQuestions = [
   },
   "passage": "R20-P5",
   "highlight": null
+ },
+ {
+  "id": "R21-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The business career of the Montgolfier family",
+   "The scientific reasons warm air rises above cool air",
+   "The invention of the hot-air balloon and the first flights it made possible",
+   "The differences between hot-air balloons and hydrogen balloons"
+  ],
+  "answer": 2,
+  "explanation": "The passage follows the hot-air balloon from the brothers' first experiments to the animal test and the first human flight, and then explains how it works, so the whole passage is about the invention and its first flights.",
+  "ex": {
+   "hint": "Origin (P1) → test flights (P2) → first human flight (P3) → why it works (P4) = the balloon and its first flights",
+   "evidence": "This invention came from two French brothers, Joseph-Michel and Jacques-Étienne Montgolfier, whose family made paper.",
+   "keys": [
+    "This invention",
+    "two French brothers"
+   ],
+   "check": "Say in a few words what each paragraph adds, then choose the option that covers all four.",
+   "why": "The passage follows the hot-air balloon from the brothers' first experiments to the animal test and the first human flight, and then explains how it works, so the whole passage is about the invention and its first flights.",
+   "ws": [
+    [
+     "This invention",
+     "names the topic the rest of the passage follows"
+    ],
+    [
+     "Later that year",
+     "the story moves on to the next flight"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the family's paper business is mentioned only once, as background in paragraph 1.",
+    "1": "Too narrow: the science of warm air appears only in paragraph 4.",
+    "3": "Hydrogen balloons are mentioned in one sentence; the passage does not compare the two kinds."
+   },
+   "rule": "The main idea must fit every paragraph. An option that matches only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The scientific reasons warm air rises above cool air",
+    "badNote": "The last paragraph gives a clear scientific explanation, so it sticks in the mind.",
+    "good": "The balloon's invention and first flights",
+    "goodNote": "Three of the four paragraphs tell the story of the flights, not the science."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"noticed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "observed",
+   "announced",
+   "proved",
+   "forgot"
+  ],
+  "answer": 0,
+  "explanation": "The brothers first saw that smoke could lift light things, and that observation led them to experiment, so \"noticed\" means observed.",
+  "ex": {
+   "hint": "noticed that ... could lift ... and they began to experiment → they saw it first → observed",
+   "evidence": "The brothers noticed that hot smoke rising from a fire could lift light scraps of paper, and they began to experiment with bags of paper and fabric.",
+   "keys": [
+    "noticed that",
+    "began to experiment"
+   ],
+   "check": "Ask what the brothers did before they began to experiment.",
+   "why": "The brothers first saw that smoke could lift light things, and that observation led them to experiment, so \"noticed\" means observed.",
+   "ws": [
+    [
+     "and they began to experiment",
+     "the experiments came after something they saw"
+    ]
+   ],
+   "others": {
+    "1": "Nothing says they told the public; they simply saw something and then experimented.",
+    "2": "Proving comes later, through experiments; at this point they had only seen the effect.",
+    "3": "The opposite idea: they remembered the effect well enough to build on it."
+   },
+   "rule": "Replace the word with each option and read the whole sentence; the right option keeps the logic of what happens next.",
+   "trap": {
+    "bad": "proved",
+    "badNote": "Inventors are linked in our minds with proving ideas.",
+    "good": "observed",
+    "goodNote": "They experimented because they had only seen the effect, not proved it."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": "noticed"
+ },
+ {
+  "id": "R21-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"spread\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "ended",
+   "changed",
+   "weakened",
+   "traveled"
+  ],
+  "answer": 3,
+  "explanation": "The king heard about the demonstration and invited the brothers, so the news must have moved far from their town; \"spread\" means traveled.",
+  "ex": {
+   "hint": "News ... spread quickly, and the brothers were invited to show ... the king → the news reached far → traveled",
+   "evidence": "News of the event spread quickly, and the brothers were invited to show their balloon to the king of France.",
+   "keys": [
+    "spread quickly",
+    "invited to show their balloon to the king"
+   ],
+   "check": "Look at the result in the second half of the sentence.",
+   "why": "The king heard about the demonstration and invited the brothers, so the news must have moved far from their town; \"spread\" means traveled.",
+   "ws": [
+    [
+     "and the brothers were invited",
+     "result: the news reached the king"
+    ]
+   ],
+   "others": {
+    "0": "If the news had ended, the king would not have heard of the balloon.",
+    "1": "Nothing suggests the story was altered as it was passed on.",
+    "2": "The result is an invitation from the king, which shows the news grew stronger, not weaker."
+   },
+   "rule": "Use the result or effect stated near the word; the meaning must make that result possible.",
+   "trap": {
+    "bad": "changed",
+    "badNote": "News often changes as people repeat it, so it sounds natural.",
+    "good": "traveled",
+    "goodNote": "The point of the sentence is that the news reached the king."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": "spread"
+ },
+ {
+  "id": "R21-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in the phrase \"their safe landing\" in paragraph 2 refers to",
+  "options": [
+   "the Montgolfier brothers",
+   "the people of the hometown",
+   "the three animals",
+   "the king of France"
+  ],
+  "answer": 2,
+  "explanation": "\"All three\" points back to the sheep, the duck, and the rooster, the only passengers on that flight, so the safe landing was theirs.",
+  "ex": {
+   "hint": "All three came back unharmed, and their safe landing → the three passengers → the animals",
+   "evidence": "All three came back unharmed, and their safe landing encouraged the inventors to attempt a flight with people on board.",
+   "keys": [
+    "All three came back unharmed",
+    "their safe landing"
+   ],
+   "check": "Find the noun just before the pronoun that could land after a flight.",
+   "why": "\"All three\" points back to the sheep, the duck, and the rooster, the only passengers on that flight, so the safe landing was theirs.",
+   "ws": [
+    [
+     "All three",
+     "the sheep, the duck, and the rooster named just before"
+    ],
+    [
+     "encouraged the inventors",
+     "the inventors are a different group from \"their\""
+    ]
+   ],
+   "others": {
+    "0": "The brothers are \"the inventors\" in the same sentence; they were encouraged by the landing, not the ones who landed.",
+    "1": "The townspeople watched the first demonstration; they did not fly.",
+    "3": "The king received the balloon; he was not a passenger."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the Montgolfier brothers",
+    "badNote": "The brothers are the main people in the passage, so readers link every \"their\" to them.",
+    "good": "the three animals",
+    "goodNote": "Only the passengers could have a landing; the brothers are named separately as \"the inventors.\""
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": "their safe landing"
+ },
+ {
+  "id": "R21-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following was NOT one of the first passengers carried by the balloon shown to the king?",
+  "options": [
+   "A duck",
+   "A horse",
+   "A sheep",
+   "A rooster"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists exactly three passengers, a sheep, a duck, and a rooster; a horse is never mentioned.",
+  "ex": {
+   "hint": "Passengers listed: sheep, duck, rooster → the one not listed = horse",
+   "evidence": "Because no one knew whether a living creature could survive high above the ground, the first passengers were a sheep, a duck, and a rooster.",
+   "keys": [
+    "a sheep, a duck, and a rooster"
+   ],
+   "check": "Find the list of passengers and tick off each option.",
+   "why": "The passage lists exactly three passengers, a sheep, a duck, and a rooster; a horse is never mentioned.",
+   "ws": [
+    [
+     "the first passengers were",
+     "introduces the complete list"
+    ]
+   ],
+   "others": {
+    "0": "The duck is named in the list of passengers.",
+    "2": "The sheep is the first passenger named.",
+    "3": "The rooster is the last passenger named."
+   },
+   "rule": "For NOT/EXCEPT questions, find the part of the passage that lists the items and cross out the three options that appear there.",
+   "trap": {
+    "bad": "A rooster",
+    "badNote": "The rooster is named last, after 'and', so a reader who stops at 'a duck' may think it is missing.",
+    "good": "A horse",
+    "goodNote": "Check the list word by word instead of guessing what seems likely."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred about the flight made by the animals?",
+  "options": [
+   "It was the brothers' first public demonstration.",
+   "It served as a test of whether people could fly safely.",
+   "It lasted longer than the first flight with people.",
+   "It attracted fewer spectators than the flight over Paris."
+  ],
+  "answer": 1,
+  "explanation": "Animals went first because survival was uncertain, and only after they returned safely did the inventors try a flight with people, so the animal flight was a safety test.",
+  "ex": {
+   "hint": "no one knew whether a living creature could survive ... safe landing encouraged ... people on board → a safety test",
+   "evidence": "Because no one knew whether a living creature could survive high above the ground, the first passengers were a sheep, a duck, and a rooster.",
+   "keys": [
+    "no one knew whether a living creature could survive"
+   ],
+   "check": "Read why animals were chosen and what happened after they landed.",
+   "why": "Animals went first because survival was uncertain, and only after they returned safely did the inventors try a flight with people, so the animal flight was a safety test.",
+   "ws": [
+    [
+     "Because no one knew",
+     "the reason for sending animals: uncertainty about safety"
+    ],
+    [
+     "encouraged the inventors",
+     "the result of the test: they felt safe enough to try with people"
+    ]
+   ],
+   "others": {
+    "0": "The first public demonstration took place earlier, in the brothers' hometown.",
+    "2": "The passage gives no length for the animal flight, so no comparison is possible.",
+    "3": "The size of the crowd at the animal flight is never mentioned."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that need information the passage never gives.",
+   "trap": {
+    "bad": "It was the brothers' first public demonstration.",
+    "badNote": "The animal flight is the first flight described in detail, so it feels like the first one.",
+    "good": "It was a safety test",
+    "goodNote": "\"Because no one knew\" and \"encouraged\" show its purpose."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did the two men keep their balloon in the air over Paris?",
+  "options": [
+   "By adding straw to the fire",
+   "By releasing hydrogen into the bag",
+   "By throwing objects out of the basket",
+   "By turning on propane burners"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the men fed the fire with straw so the air inside stayed hot and the balloon stayed up.",
+  "ex": {
+   "hint": "fed the fire with straw to keep the balloon aloft → adding straw",
+   "evidence": "Drifting over Paris for about twenty-five minutes, the two men fed the fire with straw to keep the balloon aloft, since the craft would sink as soon as the air inside cooled.",
+   "keys": [
+    "fed the fire with straw",
+    "to keep the balloon aloft"
+   ],
+   "check": "Scan paragraph 3 for what the men did during the flight.",
+   "why": "The passage says the men fed the fire with straw so the air inside stayed hot and the balloon stayed up.",
+   "ws": [
+    [
+     "to keep the balloon aloft",
+     "states the purpose of feeding the fire"
+    ]
+   ],
+   "others": {
+    "1": "Hydrogen balloons belonged to other inventors and needed no fire; this balloon used hot air.",
+    "2": "Throwing objects out is never mentioned.",
+    "3": "Propane burners heat modern balloons, not the balloon of the first flight."
+   },
+   "rule": "Stated detail answers are paraphrases of one sentence; make sure the option is about the right time and the right balloon.",
+   "trap": {
+    "bad": "By turning on propane burners",
+    "badNote": "Propane burners appear in the passage as a way of heating balloons.",
+    "good": "Adding straw to the fire",
+    "goodNote": "Propane is for the modern balloon in paragraph 4, not the flight over Paris."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Montgolfier brothers can best be described as",
+  "options": [
+   "critical",
+   "indifferent",
+   "doubtful",
+   "admiring"
+  ],
+  "answer": 3,
+  "explanation": "Although the author points out that the brothers' theory was wrong, the last sentence calls their work \"a remarkable achievement,\" which shows admiration.",
+  "ex": {
+   "hint": "mistaken theory ... takes nothing away from a remarkable achievement → praise → admiring",
+   "evidence": "Their mistaken theory, then, takes nothing away from a remarkable achievement.",
+   "keys": [
+    "takes nothing away",
+    "a remarkable achievement"
+   ],
+   "check": "Look at the author's final judgment, especially words of praise or blame.",
+   "why": "Although the author points out that the brothers' theory was wrong, the last sentence calls their work \"a remarkable achievement,\" which shows admiration.",
+   "ws": [
+    [
+     "remarkable achievement",
+     "positive judgment of the brothers' work"
+    ],
+    [
+     "takes nothing away",
+     "the mistake does not reduce the praise"
+    ]
+   ],
+   "others": {
+    "0": "The author mentions the mistaken theory but says it takes nothing away from their success, so the tone is not critical.",
+    "1": "Calling the work remarkable shows the author cares about it.",
+    "2": "The author does not doubt that the brothers' balloon worked; the flights are presented as facts."
+   },
+   "rule": "For tone questions, look for evaluation words (remarkable, mistaken, still) and weigh the author's overall judgment, not a single negative word.",
+   "trap": {
+    "bad": "critical",
+    "badNote": "The words \"did not fully understand\" and \"mistaken theory\" sound negative.",
+    "good": "admiring",
+    "goodNote": "The final sentence says the mistake takes nothing away from the achievement."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the Montgolfier brothers think their balloon rose?",
+  "options": [
+   "Heated air becomes less dense than cooler air.",
+   "Hydrogen inside the bag was lighter than air.",
+   "The paper of the bag was lighter than smoke.",
+   "The smoke contained a special gas that pushed upward."
+  ],
+  "answer": 3,
+  "explanation": "The passage states that the brothers believed the smoke contained a special gas that pushed the balloon up.",
+  "ex": {
+   "hint": "They believed ... a special gas that pushed the balloon upward → their belief, not the real reason",
+   "evidence": "They believed that the thick smoke contained a special gas that pushed the balloon upward.",
+   "keys": [
+    "They believed",
+    "a special gas that pushed the balloon upward"
+   ],
+   "check": "Separate what the brothers believed from what the author says is the real explanation.",
+   "why": "The passage states that the brothers believed the smoke contained a special gas that pushed the balloon up.",
+   "ws": [
+    [
+     "They believed",
+     "introduces the brothers' own theory"
+    ],
+    [
+     "In fact",
+     "signals the real explanation, which is different"
+    ]
+   ],
+   "others": {
+    "0": "This is the true scientific explanation, which the author gives after \"In fact\"; the brothers did not understand it.",
+    "1": "Hydrogen was used by other inventors, not in the Montgolfiers' balloon.",
+    "2": "The passage never says the brothers compared the paper with smoke."
+   },
+   "rule": "Read the question closely: \"why did they think\" asks for someone's belief, which may differ from the facts the author gives.",
+   "trap": {
+    "bad": "Heated air becomes less dense than cooler air.",
+    "badNote": "It is true and stated in the passage, so it feels correct.",
+    "good": "A special gas in the smoke",
+    "goodNote": "The question asks for the brothers' belief, and \"In fact\" shows the true reason was different."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Two kinds of balloons are compared, and one is shown to be better.",
+   "A scientific theory is stated and then tested with several experiments.",
+   "Early balloon flights are described in time order, and then the science behind them is explained.",
+   "The modern balloon is described first, and then its history is traced backward."
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1-3 tell the story in time order, and paragraph 4 turns to the question of why the balloon worked, so the passage moves from events to the science behind them.",
+  "ex": {
+   "hint": "P1-P3: events in time order (first experiments → 1783 → later that year); P4: why it works",
+   "evidence": "Interestingly, the brothers did not fully understand why their invention worked.",
+   "keys": [
+    "did not fully understand why their invention worked"
+   ],
+   "check": "Notice the time words in paragraphs 1-3 and the change of focus at the start of paragraph 4.",
+   "why": "Paragraphs 1-3 tell the story in time order, and paragraph 4 turns to the question of why the balloon worked, so the passage moves from events to the science behind them.",
+   "ws": [
+    [
+     "Later that year",
+     "time order: the story moves forward"
+    ],
+    [
+     "Interestingly",
+     "a shift from the story to an explanation"
+    ]
+   ],
+   "others": {
+    "0": "Hydrogen balloons are only mentioned; the author never argues that one kind is better.",
+    "1": "No theory is tested; the brothers' theory is simply described as mistaken.",
+    "3": "The modern balloon appears only near the end, not at the beginning."
+   },
+   "rule": "For organization questions, look at the time words and the topic sentence of each paragraph to see how the passage moves from part to part.",
+   "trap": {
+    "bad": "A scientific theory is stated and then tested with several experiments.",
+    "badNote": "The passage mentions experiments and a theory, so the words look familiar.",
+    "good": "Story in time order, then the science",
+    "goodNote": "The experiments come first and the theory last, and no test of the theory is described."
+   }
+  },
+  "passage": "R21-P1",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of bicycle making in Dayton, Ohio",
+   "The reasons newspapers ignored early aircraft",
+   "The design of the first lightweight aircraft engines",
+   "How the Wright brothers achieved controlled, powered flight"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 states the Wrights' key problem of control, and the rest of the passage traces how they solved it, ending with their first controlled, powered flights in 1903.",
+  "ex": {
+   "hint": "P1 problem (control) → P2 wing warping → P3 gliders and wind tunnel → P4 the Flyer's first flights",
+   "evidence": "They believed that the greatest obstacle to flight was not lifting an aircraft off the ground but controlling it once it was in the air.",
+   "keys": [
+    "greatest obstacle to flight",
+    "controlling it once it was in the air"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links them all.",
+   "why": "Paragraph 1 states the Wrights' key problem of control, and the rest of the passage traces how they solved it, ending with their first controlled, powered flights in 1903.",
+   "ws": [
+    [
+     "took a different approach",
+     "the passage will follow the Wrights' own method"
+    ],
+    [
+     "Finally",
+     "the last step of the story, the powered flight"
+    ]
+   ],
+   "others": {
+    "0": "The bicycle shop is a background detail in paragraphs 1 and 2; bicycle making is never described.",
+    "1": "Newspapers appear in only one sentence at the very end, so this is far too narrow.",
+    "2": "The engine is mentioned in one sentence of paragraph 4; it is only one part of the story."
+   },
+   "rule": "A main idea answer must cover the whole passage; an option built on one sentence is too narrow.",
+   "trap": {
+    "bad": "The design of the first lightweight aircraft engines",
+    "badNote": "Engines appear in paragraphs 1 and 4, so the word feels important.",
+    "good": "How the Wrights achieved controlled, powered flight",
+    "goodNote": "Only this covers control, gliders, the wind tunnel and the Flyer."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"obstacle\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "reward",
+   "tool",
+   "goal",
+   "difficulty"
+  ],
+  "answer": 3,
+  "explanation": "The sentence compares two problems, lifting and controlling, and says which one stood most in the way of flight, so an obstacle is a difficulty.",
+  "ex": {
+   "hint": "\"greatest obstacle to flight\" = the biggest thing standing in the way → difficulty",
+   "evidence": "They believed that the greatest obstacle to flight was not lifting an aircraft off the ground but controlling it once it was in the air.",
+   "keys": [
+    "greatest obstacle to flight"
+   ],
+   "check": "Replace the word with each option and see which keeps the meaning of a problem to be solved.",
+   "why": "The sentence compares two problems, lifting and controlling, and says which one stood most in the way of flight, so an obstacle is a difficulty.",
+   "ws": [
+    [
+     "not lifting an aircraft off the ground but controlling it",
+     "two problems are compared; the obstacle is the harder one"
+    ]
+   ],
+   "others": {
+    "0": "A reward is something good you receive; it cannot be something that stands in the way of flight.",
+    "1": "A tool helps you do a job; the sentence is about what made flight hard.",
+    "2": "Flight itself was the goal; the obstacle was what blocked that goal."
+   },
+   "rule": "For vocabulary questions, use the sentence's logic (here, a problem versus a solution) and test each option in place of the word.",
+   "trap": {
+    "bad": "goal",
+    "badNote": "\"Obstacle to flight\" sounds like \"aim of flight\" if you read quickly.",
+    "good": "difficulty",
+    "goodNote": "The brothers wanted to overcome it, not reach it."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": "obstacle"
+ },
+ {
+  "id": "R21-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, how does a bird keep its balance?",
+  "options": [
+   "By changing the angle of its wingtips",
+   "By flapping its wings more quickly",
+   "By spreading out its tail feathers",
+   "By twisting its whole body in the air"
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that a bird keeps its balance by changing the angle of its wingtips.",
+  "ex": {
+   "hint": "Find \"keeps its balance\" in paragraph 2 and read the words after \"by\"",
+   "evidence": "They noticed that a bird keeps its balance by changing the angle of its wingtips.",
+   "keys": [
+    "keeps its balance",
+    "changing the angle of its wingtips"
+   ],
+   "check": "Scan paragraph 2 for the word \"balance.\"",
+   "why": "The passage states directly that a bird keeps its balance by changing the angle of its wingtips.",
+   "ws": [
+    [
+     "by changing",
+     "introduces the method"
+    ]
+   ],
+   "others": {
+    "1": "The speed of flapping is never mentioned.",
+    "2": "Tail feathers are not mentioned anywhere in the passage.",
+    "3": "Twisting is mentioned, but it is the wires twisting the ends of the aircraft's wings, not a bird twisting its body."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "By twisting its whole body in the air",
+    "badNote": "The word \"twisted\" appears in the next sentence.",
+    "good": "By changing the angle of its wingtips",
+    "goodNote": "Only the wingtips change; the twisting describes the Wrights' wires."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"gust\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "light rain",
+   "steady flow",
+   "sudden rush",
+   "low sound"
+  ],
+  "answer": 2,
+  "explanation": "The pilot had to \"recover\" after the wind pushed the aircraft, which suggests a sudden, brief burst of wind, that is, a sudden rush.",
+  "ex": {
+   "hint": "A gust of wind \"pushed it off course\" → a sudden, strong rush of air",
+   "evidence": "This allowed a pilot to tip the aircraft left or right and to recover when a gust of wind pushed it off course.",
+   "keys": [
+    "a gust of wind pushed it off course"
+   ],
+   "check": "Ask what kind of wind would suddenly push an aircraft off course and force the pilot to recover.",
+   "why": "The pilot had to \"recover\" after the wind pushed the aircraft, which suggests a sudden, brief burst of wind, that is, a sudden rush.",
+   "ws": [
+    [
+     "recover when",
+     "something sudden has upset the aircraft"
+    ],
+    [
+     "pushed it off course",
+     "the wind acted with force"
+    ]
+   ],
+   "others": {
+    "0": "Rain is water, but the phrase is \"a gust of wind.\"",
+    "1": "A steady flow would not suddenly push the aircraft off course; \"steady winds\" in paragraph 3 are a different idea.",
+    "3": "Sound has nothing to do with pushing an aircraft off course."
+   },
+   "rule": "Look at what the word does in the sentence (here, it pushes and requires recovery) to find its meaning.",
+   "trap": {
+    "bad": "steady flow",
+    "badNote": "Paragraph 3 talks about \"steady winds,\" so wind and steady seem to go together.",
+    "good": "sudden rush",
+    "goodNote": "A gust is brief and sudden, the opposite of steady."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": "gust"
+ },
+ {
+  "id": "R21-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature that made Kitty Hawk a good place for the Wrights' experiments?",
+  "options": [
+   "Its strong, steady winds",
+   "Its soft sand for landings",
+   "Its small number of onlookers",
+   "Its short distance from Dayton"
+  ],
+  "answer": 3,
+  "explanation": "The passage names winds, sand and few onlookers, but never says Kitty Hawk was near Dayton; in fact the brothers went \"back home\" to Dayton to build the wind tunnel.",
+  "ex": {
+   "hint": "The colon lists three features: winds, sand, few onlookers → distance from Dayton is not one",
+   "evidence": "The site was well suited to their experiments: it had strong, steady winds, soft sand for landings, and few onlookers to disturb the work.",
+   "keys": [
+    "strong, steady winds",
+    "soft sand for landings",
+    "few onlookers"
+   ],
+   "check": "Find the sentence about the site and tick off each option that appears there.",
+   "why": "The passage names winds, sand and few onlookers, but never says Kitty Hawk was near Dayton; in fact the brothers went \"back home\" to Dayton to build the wind tunnel.",
+   "ws": [
+    [
+     "well suited to their experiments:",
+     "a list of reasons follows the colon"
+    ],
+    [
+     "Back home in Dayton",
+     "Dayton was a separate place from the test site"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"strong, steady winds.\"",
+    "1": "Stated: \"soft sand for landings.\"",
+    "2": "Stated: \"few onlookers to disturb the work.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options the passage mentions; the one left over is the answer.",
+   "trap": {
+    "bad": "Its small number of onlookers",
+    "badNote": "\"Onlookers\" is a harder word, so it may not look like \"small number of people watching.\"",
+    "good": "Its short distance from Dayton",
+    "goodNote": "Dayton is mentioned, but never as being close to Kitty Hawk."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the figures published by earlier researchers",
+  "options": [
+   "were used without change in the 1902 glider",
+   "were based on earlier tests at Kitty Hawk",
+   "were not fully accurate",
+   "came from the Wrights' bicycle experiments"
+  ],
+  "answer": 2,
+  "explanation": "Gliders built with the old figures gave less lift than expected, and the Wrights' own wind tunnel results produced a far better glider, so the earlier figures must have been at least partly wrong.",
+  "ex": {
+   "hint": "Less lift than expected → doubt the figures → own tests → far better glider ⇒ the old figures were wrong",
+   "evidence": "Their early gliders produced less lift than they had expected, so the brothers began to doubt the figures published by earlier researchers. Back home in Dayton, they built a small wind tunnel and tested many model wing shapes. The results allowed them to design a far more successful glider in 1902.",
+   "keys": [
+    "less lift than they had expected",
+    "doubt the figures",
+    "far more successful glider"
+   ],
+   "check": "Follow the cause and effect: what happened when the Wrights replaced the old figures with their own results?",
+   "why": "Gliders built with the old figures gave less lift than expected, and the Wrights' own wind tunnel results produced a far better glider, so the earlier figures must have been at least partly wrong.",
+   "ws": [
+    [
+     "so the brothers began to doubt",
+     "a result that questions the old figures"
+    ],
+    [
+     "far more successful",
+     "the new data worked better than the old"
+    ]
+   ],
+   "others": {
+    "0": "The 1902 glider was designed from the Wrights' own wind tunnel results, not the old figures.",
+    "1": "The passage says nothing about earlier researchers working at Kitty Hawk; only the Wrights tested there.",
+    "3": "The figures were \"published by earlier researchers,\" not produced by the Wrights."
+   },
+   "rule": "An inference must follow from what the passage says; link the stated causes and results instead of adding outside facts.",
+   "trap": {
+    "bad": "were used without change in the 1902 glider",
+    "badNote": "The 1902 glider is in the same paragraph, so it seems linked to the figures.",
+    "good": "were not fully accurate",
+    "goodNote": "The Wrights replaced the figures with their own data, and the result was much better."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"each one\" in paragraph 4 refers to each",
+  "options": [
+   "engine",
+   "propeller",
+   "manufacturer",
+   "flight"
+  ],
+  "answer": 1,
+  "explanation": "\"Each one\" picks out the items of the plural noun just before it, \"propellers,\" and a propeller is something that turns like a small wing.",
+  "ex": {
+   "hint": "\"designed their own propellers, treating each one as a small wing\" → one propeller",
+   "evidence": "They also designed their own propellers, treating each one as a small wing that turned.",
+   "keys": [
+    "their own propellers",
+    "each one"
+   ],
+   "check": "Look for the plural noun just before \"each one\" in the same sentence.",
+   "why": "\"Each one\" picks out the items of the plural noun just before it, \"propellers,\" and a propeller is something that turns like a small wing.",
+   "ws": [
+    [
+     "treating each one as",
+     "describes how the Wrights thought about every propeller"
+    ]
+   ],
+   "others": {
+    "0": "The engine is in the previous sentence, and there was only one; \"each one\" needs a plural group.",
+    "2": "Manufacturers could not supply an engine; they are not something that turns like a wing.",
+    "3": "The flights come after this sentence and are not described as wings."
+   },
+   "rule": "A reference word usually points to the nearest noun before it that fits in number and meaning.",
+   "trap": {
+    "bad": "engine",
+    "badNote": "The previous sentence says \"they built one,\" meaning an engine.",
+    "good": "propeller",
+    "goodNote": "\"Each one\" belongs to its own sentence, right after \"propellers.\""
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": "each one"
+ },
+ {
+  "id": "R21-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why the Wrights built their own engine?",
+  "options": [
+   "Paragraph 4",
+   "Paragraph 3",
+   "Paragraph 2",
+   "Paragraph 1"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 gives the reason with \"because\": no company could make a light enough engine, so the brothers built one.",
+  "ex": {
+   "hint": "\"Because no manufacturer could supply an engine that was light enough\" → paragraph 4",
+   "evidence": "Because no manufacturer could supply an engine that was light enough, they built one with the help of their mechanic, Charlie Taylor.",
+   "keys": [
+    "Because no manufacturer could supply an engine",
+    "they built one"
+   ],
+   "check": "Scan for \"engine\" and then for a reason word such as \"because.\"",
+   "why": "Paragraph 4 gives the reason with \"because\": no company could make a light enough engine, so the brothers built one.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 3 is about gliders and the wind tunnel, which had no engines.",
+    "2": "Paragraph 2 is about balance and wing warping, not engines.",
+    "3": "Paragraph 1 mentions that other inventors focused on powerful engines, but it says nothing about the Wrights building one."
+   },
+   "rule": "For a location question, find the key word and then make sure that place really gives the information asked for, not just the word.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "Paragraph 1 uses the word \"engines.\"",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 explains why the Wrights made their own engine."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that, in 1903, most people",
+  "options": [
+   "did not yet understand how important the Wrights' flights were",
+   "expected airplanes to replace bicycles within a few years",
+   "traveled to Kitty Hawk to watch the Flyer take off",
+   "thought that Wilbur's flight was less impressive than Orville's"
+  ],
+  "answer": 0,
+  "explanation": "The flight was a historic first, yet newspapers paid little attention to it, which suggests that most people did not yet see how important it was.",
+  "ex": {
+   "hint": "Historic first flight + \"Newspapers paid little attention at first\" ⇒ the public did not realize its importance",
+   "evidence": "Newspapers paid little attention at first, and the brothers spent the next several years turning their invention into a practical machine.",
+   "keys": [
+    "Newspapers paid little attention at first"
+   ],
+   "check": "Compare how important the flight was with how much notice the newspapers took of it.",
+   "why": "The flight was a historic first, yet newspapers paid little attention to it, which suggests that most people did not yet see how important it was.",
+   "ws": [
+    [
+     "at first",
+     "attitudes changed later"
+    ],
+    [
+     "It was brief, but",
+     "the flight was short but historically important"
+    ]
+   ],
+   "others": {
+    "1": "Nothing in the passage connects airplanes with replacing bicycles; if the press ignored the flights, the public had no such expectation.",
+    "2": "Paragraph 3 says Kitty Hawk had \"few onlookers,\" and nothing suggests crowds came to watch.",
+    "3": "Wilbur's flight lasted much longer, and the passage gives no opinion comparing the two flights."
+   },
+   "rule": "An inference question asks what the author suggests without stating it; choose the option the passage supports, not one that only sounds reasonable.",
+   "trap": {
+    "bad": "traveled to Kitty Hawk to watch the Flyer take off",
+    "badNote": "A famous event seems like something crowds would watch.",
+    "good": "did not yet understand the flights' importance",
+    "goodNote": "Little newspaper attention means little public interest."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how birds use their wingtips to stay balanced",
+   "how the Wrights made their airplane a practical machine",
+   "the early history of the Wrights' bicycle shop",
+   "the methods used to build small wind tunnels"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying the brothers spent the following years making their invention practical, so the next paragraph would most likely describe that work.",
+  "ex": {
+   "hint": "Last sentence: \"spent the next several years turning their invention into a practical machine\" → next: those years",
+   "evidence": "Newspapers paid little attention at first, and the brothers spent the next several years turning their invention into a practical machine.",
+   "keys": [
+    "the next several years",
+    "turning their invention into a practical machine"
+   ],
+   "check": "Read the last sentence; it points to the topic the writer will take up next.",
+   "why": "The passage ends by saying the brothers spent the following years making their invention practical, so the next paragraph would most likely describe that work.",
+   "ws": [
+    [
+     "the next several years",
+     "moves the story forward in time"
+    ]
+   ],
+   "others": {
+    "0": "Birds and wingtips were covered in paragraph 2; the passage has moved past them.",
+    "2": "The bicycle shop is only background from paragraph 1; going back to its history would break the time order.",
+    "3": "The wind tunnel belongs to paragraph 3, and how to build one is never discussed."
+   },
+   "rule": "For a following-topic question, the last sentence of the passage usually introduces what comes next.",
+   "trap": {
+    "bad": "how birds use their wingtips to stay balanced",
+    "badNote": "It is a real, memorable topic from the passage.",
+    "good": "how the Wrights made their airplane practical",
+    "goodNote": "Only this continues from the final sentence."
+   }
+  },
+  "passage": "R21-P2",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why the equal transit time theory of lift is correct",
+   "How pilots are trained to recover from a stall",
+   "How wings produce lift and what affects it",
+   "How the design of airplane wings has changed over time"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces lift and the wing, paragraphs 2 and 3 reject a myth and give the accurate explanation, and paragraph 4 lists the factors that change lift, so the answer covers the whole passage.",
+  "ex": {
+   "hint": "What lift is (P1) → a myth (P2) → the real cause (P3) → what changes lift (P4)",
+   "evidence": "The force that makes this possible is called lift, and it is produced mainly by the wings.",
+   "keys": [
+    "called lift",
+    "produced mainly by the wings"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that runs through all four.",
+   "why": "Paragraph 1 introduces lift and the wing, paragraphs 2 and 3 reject a myth and give the accurate explanation, and paragraph 4 lists the factors that change lift, so the answer covers the whole passage.",
+   "ws": [
+    [
+     "is called lift",
+     "the key term of the passage"
+    ],
+    [
+     "A more accurate explanation",
+     "the author's own explanation of lift"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: the passage calls this theory a myth and gives evidence against it.",
+    "1": "Too narrow: stalls appear in one sentence of paragraph 4, and pilot training is never discussed.",
+    "3": "The passage describes how wings work now; it gives no history of wing design."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one paragraph, and must agree with the author's view.",
+   "trap": {
+    "bad": "Why the equal transit time theory of lift is correct",
+    "badNote": "The theory fills a whole paragraph, so it looks central.",
+    "good": "How wings produce lift and what affects it",
+    "goodNote": "The author presents the theory only to reject it."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sustain\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "lighten",
+   "exceed",
+   "support",
+   "calculate"
+  ],
+  "answer": 2,
+  "explanation": "Lift must be strong enough to hold up the whole weight of the airplane, so \"sustain\" means \"support\" here.",
+  "ex": {
+   "hint": "\"sustain the entire weight\" → hold up the weight",
+   "evidence": "In level flight, lift must be strong enough to sustain the entire weight of the aircraft.",
+   "keys": [
+    "strong enough to sustain the entire weight"
+   ],
+   "check": "Put each option in place of \"sustain\" and see which one keeps the meaning of \"strong enough to ... the weight\".",
+   "why": "Lift must be strong enough to hold up the whole weight of the airplane, so \"sustain\" means \"support\" here.",
+   "ws": [
+    [
+     "strong enough to",
+     "a force that holds something up"
+    ],
+    [
+     "the entire weight",
+     "what the force carries"
+    ]
+   ],
+   "others": {
+    "0": "Lift does not make the airplane lighter; its weight stays the same.",
+    "1": "In level flight lift must match the weight, not go beyond it.",
+    "3": "Lift is a force, not a way of working out numbers."
+   },
+   "rule": "For a vocabulary question, test each option in the sentence and choose the one that fits the context, not just a word that looks related.",
+   "trap": {
+    "bad": "exceed",
+    "badNote": "An airplane rises, so a force larger than the weight seems logical.",
+    "good": "support",
+    "goodNote": "The sentence is about level flight, where lift holds the weight up."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": "sustain"
+ },
+ {
+  "id": "R21-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that the largest passenger jets can weigh several hundred tons?",
+  "options": [
+   "To compare large jets with smaller aircraft",
+   "To explain why large jets need long runways",
+   "To show that heavy airplanes cannot stay in the air for long",
+   "To emphasize how powerful the force of lift must be"
+  ],
+  "answer": 3,
+  "explanation": "The author contrasts the enormous weight with the smooth, long flight and then names lift as the force that makes it possible, which stresses how strong lift must be.",
+  "ex": {
+   "hint": "huge weight + \"yet they rise\" → lift must be very strong",
+   "evidence": "The largest passenger jets can weigh several hundred tons, yet they rise smoothly from the runway and stay aloft for hours.",
+   "keys": [
+    "several hundred tons",
+    "yet they rise smoothly"
+   ],
+   "check": "Look at the contrast word right after the weight and at what the next sentence names.",
+   "why": "The author contrasts the enormous weight with the smooth, long flight and then names lift as the force that makes it possible, which stresses how strong lift must be.",
+   "ws": [
+    [
+     "yet",
+     "contrast: heavy, but still flies"
+    ],
+    [
+     "makes this possible",
+     "points to lift as the powerful force"
+    ]
+   ],
+   "others": {
+    "0": "No smaller aircraft are mentioned, so there is no comparison.",
+    "1": "Long runways appear in paragraph 4 and are linked to thin air, not to the weight in paragraph 1.",
+    "2": "Contradicted: the passage says these jets stay aloft for hours."
+   },
+   "rule": "For an author's purpose question, ask what the detail does for the paragraph's point, usually by reading the sentences around it.",
+   "trap": {
+    "bad": "To explain why large jets need long runways",
+    "badNote": "\"runway\" appears in the same sentence, and long runways appear later.",
+    "good": "To emphasize how powerful lift must be",
+    "goodNote": "The contrast word \"yet\" and the next sentence point to lift."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": "several hundred tons"
+ },
+ {
+  "id": "R21-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in the phrase \"which separate\" in paragraph 2 refers to",
+  "options": [
+   "popular books",
+   "two streams",
+   "the wing",
+   "the trailing edge"
+  ],
+  "answer": 1,
+  "explanation": "It is the two streams of air that separate at the leading edge and are supposed to meet again at the trailing edge.",
+  "ex": {
+   "hint": "\"which\" follows a noun → look just before it",
+   "evidence": "air meeting the wing divides into two streams, which separate at the leading edge",
+   "keys": [
+    "two streams, which separate"
+   ],
+   "check": "Find the noun right before \"which\" and test it in the clause \"... separate at the leading edge\".",
+   "why": "It is the two streams of air that separate at the leading edge and are supposed to meet again at the trailing edge.",
+   "ws": [
+    [
+     "divides into two streams",
+     "the noun the clause describes"
+    ],
+    [
+     "meet again",
+     "only things that separated can meet again"
+    ]
+   ],
+   "others": {
+    "0": "Books are mentioned in the sentence before; they cannot separate at the edge of a wing.",
+    "2": "The air divides around the wing; the wing itself does not separate.",
+    "3": "The trailing edge is where the streams are supposed to meet, not what separates."
+   },
+   "rule": "For a reference question, substitute each option for the word; the right antecedent makes the sentence say exactly what the passage means.",
+   "trap": {
+    "bad": "the wing",
+    "badNote": "\"the wing\" appears in the same sentence just before \"two streams\".",
+    "good": "two streams",
+    "goodNote": "\"which\" describes the nearest noun that can separate and meet again."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": "which separate"
+ },
+ {
+  "id": "R21-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"deflects\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "turns aside",
+   "speeds up",
+   "warms",
+   "measures"
+  ],
+  "answer": 0,
+  "explanation": "The wing changes the direction of the air, sending it down; the same idea returns as \"the downward turning of the air\", so \"deflects\" means \"turns aside\".",
+  "ex": {
+   "hint": "\"deflects the air downward\" → changes the air's direction",
+   "evidence": "a wing deflects the oncoming air downward",
+   "keys": [
+    "deflects",
+    "downward"
+   ],
+   "check": "Notice the direction word \"downward\" after the verb and look for an option about changing direction.",
+   "why": "The wing changes the direction of the air, sending it down; the same idea returns as \"the downward turning of the air\", so \"deflects\" means \"turns aside\".",
+   "ws": [
+    [
+     "downward",
+     "a change of direction"
+    ],
+    [
+     "the downward turning of the air",
+     "the same action restated"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 3 is about the direction of the air, not its speed.",
+    "2": "Temperature is never mentioned in the passage.",
+    "3": "The wing acts on the air; it does not measure it."
+   },
+   "rule": "Use nearby words that repeat or restate the idea (here \"downward turning\") to confirm the meaning of a vocabulary word.",
+   "trap": {
+    "bad": "speeds up",
+    "badNote": "Paragraph 2 talked about air traveling faster, so speed seems related.",
+    "good": "turns aside",
+    "goodNote": "\"downward\" and \"turning\" show a change of direction."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": "deflects"
+ },
+ {
+  "id": "R21-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what happens when a wing pushes air downward?",
+  "options": [
+   "The air pushes the wing upward with an equal force.",
+   "The pressure below the wing becomes lower.",
+   "The angle of attack of the wing decreases.",
+   "The air above the wing begins to slow down."
+  ],
+  "answer": 0,
+  "explanation": "The passage states, citing Newton's third law, that the air pushes the wing up with an equal and opposite force.",
+  "ex": {
+   "hint": "Newton's third law → action down, reaction up",
+   "evidence": "when the wing pushes air down, the air pushes the wing up with an equal and opposite force",
+   "keys": [
+    "the air pushes the wing up",
+    "equal and opposite force"
+   ],
+   "check": "Scan paragraph 3 for the words \"pushes air down\" and read the rest of that sentence.",
+   "why": "The passage states, citing Newton's third law, that the air pushes the wing up with an equal and opposite force.",
+   "ws": [
+    [
+     "Newton's third law",
+     "action and reaction"
+    ],
+    [
+     "equal and opposite",
+     "the answer's key words"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: the passage says the pressure is higher below the wing.",
+    "2": "The angle of attack is one cause of the downward turning; nothing says it decreases.",
+    "3": "Paragraph 3 says nothing about the air above the wing slowing down."
+   },
+   "rule": "For a stated detail question, find the exact sentence in the passage and match the option that restates it without changing any part.",
+   "trap": {
+    "bad": "The pressure below the wing becomes lower.",
+    "badNote": "Pressure and \"below\" both appear in the paragraph.",
+    "good": "The air pushes the wing upward.",
+    "goodNote": "The passage says lower pressure above and higher pressure below."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a factor that affects the amount of lift a wing produces?",
+  "options": [
+   "The angle of attack",
+   "The number of engines",
+   "The speed of the airplane",
+   "The density of the air"
+  ],
+  "answer": 1,
+  "explanation": "The list names angle of attack, speed and air density; engines are never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "Tick off the three factors listed in the first sentence of paragraph 4",
+   "evidence": "The amount of lift a wing produces depends on several factors, including its angle of attack, the speed of the airplane, and the density of the surrounding air.",
+   "keys": [
+    "angle of attack",
+    "the speed of the airplane",
+    "the density of the surrounding air"
+   ],
+   "check": "Find the sentence that lists the factors, then cross out each option that appears in it.",
+   "why": "The list names angle of attack, speed and air density; engines are never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "depends on several factors",
+     "a list follows"
+    ],
+    [
+     "including",
+     "the items of the list"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned first in the list of factors in paragraph 4.",
+    "2": "Mentioned in the list: \"the speed of the airplane\".",
+    "3": "Mentioned in the list: \"the density of the surrounding air\"."
+   },
+   "rule": "For a NOT question, find where the passage lists the items, eliminate the three that are stated, and choose the one that is missing.",
+   "trap": {
+    "bad": "The density of the air",
+    "badNote": "The passage says \"surrounding air\", so the words do not match exactly.",
+    "good": "The number of engines",
+    "goodNote": "Engines never appear; the other three are in one list."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that an airplane taking off where the air is thin",
+  "options": [
+   "produces more lift than it would at sea level",
+   "cannot use its flaps and slats",
+   "must reach a higher speed before it can lift off",
+   "is more likely to fly upside down"
+  ],
+  "answer": 2,
+  "explanation": "If thin air gives less lift at a given speed, the airplane must go faster to get enough lift, and a longer runway gives it room to reach that speed.",
+  "ex": {
+   "hint": "thin air = less lift at the same speed + long runways → more speed needed",
+   "evidence": "Thin air supplies less lift at any given speed, which is why airports at high elevations or in hot climates often have unusually long runways.",
+   "keys": [
+    "less lift at any given speed",
+    "unusually long runways"
+   ],
+   "check": "Combine two facts in paragraph 4: lift grows with speed, and thin air gives less lift at the same speed.",
+   "why": "If thin air gives less lift at a given speed, the airplane must go faster to get enough lift, and a longer runway gives it room to reach that speed.",
+   "ws": [
+    [
+     "at any given speed",
+     "speed can make up for thin air"
+    ],
+    [
+     "unusually long runways",
+     "more distance to speed up"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: thin air supplies less lift, not more.",
+    "1": "Nothing in the passage says flaps and slats fail in thin air.",
+    "3": "Upside-down flight is mentioned only in paragraph 2 and is unrelated to thin air."
+   },
+   "rule": "An inference answer is not stated word for word but follows directly from facts in the passage; reject options that go against or beyond them.",
+   "trap": {
+    "bad": "produces more lift than it would at sea level",
+    "badNote": "It reuses \"lift\" and the idea of altitude.",
+    "good": "must reach a higher speed before lift-off",
+    "goodNote": "Less lift per unit of speed means more speed is needed."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention a design feature that helps wings produce extra lift at low speeds?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Only paragraph 4 describes flaps and slats, which designers add so that wings generate extra lift during slow flight.",
+  "ex": {
+   "hint": "\"extra lift\" + \"slow flight\" → flaps and slats",
+   "evidence": "designers equip many wings with flaps and slats that generate extra lift during slow flight",
+   "keys": [
+    "flaps and slats",
+    "extra lift during slow flight"
+   ],
+   "check": "Scan for words about designers or extra lift and slow flight.",
+   "why": "Only paragraph 4 describes flaps and slats, which designers add so that wings generate extra lift during slow flight.",
+   "ws": [
+    [
+     "designers equip",
+     "a design feature"
+    ],
+    [
+     "slow flight",
+     "low speeds"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the basic airfoil shape, not a feature for low speeds.",
+    "1": "Paragraph 2 explains and rejects the equal transit time myth.",
+    "2": "Paragraph 3 explains how lift is produced, not how designers add extra lift."
+   },
+   "rule": "For a location question, turn the question into key words and their synonyms (low speeds = slow flight), then scan each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "It describes the wing's shape, which sounds like design.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 links a feature to extra lift during slow flight."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": null
+ },
+ {
+  "id": "R21-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention an airplane flying upside down in paragraph 2?",
+  "options": [
+   "To give further evidence that the equal transit time theory is wrong",
+   "To show how much skill stunt pilots need",
+   "To explain how the angle of attack is measured",
+   "To prove that curved wings produce more lift than flat ones"
+  ],
+  "answer": 0,
+  "explanation": "After the wind-tunnel evidence, \"Moreover\" adds one more argument: the theory predicts an inverted airplane would be pushed down, but pilots fly upside down routinely, so the theory must be wrong.",
+  "ex": {
+   "hint": "\"Moreover, if the theory were correct ... yet\" → a second argument against the myth",
+   "evidence": "Moreover, if the theory were correct, an airplane flying upside down, curved side down, would be pushed toward the earth, yet stunt pilots perform this maneuver routinely.",
+   "keys": [
+    "Moreover, if the theory were correct",
+    "yet stunt pilots perform this maneuver routinely"
+   ],
+   "check": "Notice the word \"Moreover\" and what it adds to the sentence before it.",
+   "why": "After the wind-tunnel evidence, \"Moreover\" adds one more argument: the theory predicts an inverted airplane would be pushed down, but pilots fly upside down routinely, so the theory must be wrong.",
+   "ws": [
+    [
+     "Moreover",
+     "adds another argument"
+    ],
+    [
+     "if the theory were correct",
+     "the theory's prediction is tested"
+    ],
+    [
+     "yet",
+     "the prediction fails"
+    ]
+   ],
+   "others": {
+    "1": "Stunt pilots are mentioned only as a fact that disproves the theory, not to praise their skill.",
+    "2": "The angle of attack is introduced in paragraph 3, and its measurement is never discussed.",
+    "3": "The passage makes no claim that curved wings lift more than flat wings."
+   },
+   "rule": "For an author's purpose question, look at signal words such as \"moreover\" or \"for example\" to see how the detail supports the paragraph's main point.",
+   "trap": {
+    "bad": "To show how much skill stunt pilots need",
+    "badNote": "Stunt pilots and a difficult maneuver are named in the sentence.",
+    "good": "Further evidence against the myth",
+    "goodNote": "\"Moreover\" and \"if the theory were correct\" show it is an argument."
+   }
+  },
+  "passage": "R21-P3",
+  "highlight": "flying upside down"
+ },
+ {
+  "id": "R21-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The rivalry between Amelia Earhart and Charles Lindbergh",
+   "The final flight and disappearance of Amelia Earhart",
+   "Amelia Earhart's record flights and the risks of long-distance flying",
+   "The history of organizations that supported women pilots"
+  ],
+  "answer": 2,
+  "explanation": "The passage moves from her first Atlantic crossing to her solo records and ends with the 1937 flight, showing both her achievements and the dangers of long-distance flying.",
+  "ex": {
+   "hint": "Each paragraph = one stage of Earhart's flying career → topic = her record flights + the dangers of long flights",
+   "evidence": "Earhart's record flights were genuine accomplishments, but they also exposed how much long-distance flying depended on navigation and fuel rather than on courage alone.",
+   "keys": [
+    "Earhart's record flights",
+    "long-distance flying"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "The passage moves from her first Atlantic crossing to her solo records and ends with the 1937 flight, showing both her achievements and the dangers of long-distance flying.",
+   "ws": [
+    [
+     "Among the most admired of these aviators",
+     "the passage introduces one pilot as its focus"
+    ],
+    [
+     "These limitations proved decisive",
+     "the last paragraph links her final flight to the risks already described"
+    ]
+   ],
+   "others": {
+    "0": "Lindbergh is mentioned only once, as a date reference; no rivalry is described.",
+    "1": "Her disappearance is only the last paragraph, so this is too narrow.",
+    "3": "The Ninety-Nines appear in a single sentence of paragraph 3; this is a minor detail."
+   },
+   "rule": "The main idea must cover the whole passage, not just one paragraph or one detail; check it against every paragraph.",
+   "trap": {
+    "bad": "The final flight and disappearance",
+    "badNote": "The mystery at the end is the most memorable part, so it feels like the topic.",
+    "good": "her record flights and the risks of long flights",
+    "goodNote": "Three of the four paragraphs are about flights before 1937."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"acclaim\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "praise",
+   "criticism",
+   "payment",
+   "suspicion"
+  ],
+  "answer": 0,
+  "explanation": "The next sentence calls Earhart one of the \"most admired\" of these pilots, so the acclaim they drew was public praise.",
+  "ex": {
+   "hint": "\"set new records\" + \"most admired\" → acclaim = praise",
+   "evidence": "pilots who set new records drew enormous acclaim. Among the most admired of these aviators was Amelia Earhart.",
+   "keys": [
+    "drew enormous acclaim",
+    "most admired"
+   ],
+   "check": "Look at the next sentence: how did the public feel about record-setting pilots?",
+   "why": "The next sentence calls Earhart one of the \"most admired\" of these pilots, so the acclaim they drew was public praise.",
+   "ws": [
+    [
+     "captured the imagination of the public",
+     "the public reaction was positive and excited"
+    ],
+    [
+     "most admired",
+     "restates the meaning of acclaim"
+    ]
+   ],
+   "others": {
+    "1": "Criticism is the opposite of admiration.",
+    "2": "Nothing here is about money; the public gave the pilots approval, not pay.",
+    "3": "Suspicion is negative; the context is admiring."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and use nearby clues (restatements, contrast words) to choose the meaning that fits.",
+   "trap": {
+    "bad": "payment",
+    "badNote": "Record pilots often won prizes, so money seems possible.",
+    "good": "praise",
+    "goodNote": "\"Most admired\" in the next sentence restates the idea."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": "acclaim"
+ },
+ {
+  "id": "R21-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, what was unusual about Earhart's 1928 crossing of the Atlantic?",
+  "options": [
+   "It was the first flight across the ocean by any aircraft.",
+   "She flew the airplane without any help from others.",
+   "She made the trip without piloting the aircraft herself.",
+   "It ended with a landing in a pasture in Ireland."
+  ],
+  "answer": 2,
+  "explanation": "The passage says she crossed as a passenger while two men flew the plane, which is why she later said she felt like baggage.",
+  "ex": {
+   "hint": "\"as a passenger while two men piloted\" → she did not fly the plane",
+   "evidence": "In 1928 she became the first woman to cross the Atlantic Ocean by air, but she did so as a passenger while two men piloted the aircraft.",
+   "keys": [
+    "as a passenger",
+    "two men piloted the aircraft"
+   ],
+   "check": "Find the year 1928 in paragraph 1 and read the whole sentence.",
+   "why": "The passage says she crossed as a passenger while two men flew the plane, which is why she later said she felt like baggage.",
+   "ws": [
+    [
+     "never touched the controls",
+     "she was not the pilot"
+    ],
+    [
+     "but",
+     "introduces the surprising limit on her achievement"
+    ]
+   ],
+   "others": {
+    "0": "She was the first woman to cross by air, not the first to make any crossing; Lindbergh had already flown it.",
+    "1": "This reverses the fact; two men piloted the aircraft.",
+    "3": "The pasture landing belongs to the 1932 solo flight in paragraph 2."
+   },
+   "rule": "For a stated detail, find the key word (here the year) in the named paragraph and match the option to that sentence, not to similar words elsewhere.",
+   "trap": {
+    "bad": "It ended with a landing in a pasture",
+    "badNote": "The pasture landing is a vivid detail from the passage.",
+    "good": "she did not pilot the plane",
+    "goodNote": "The pasture belongs to the 1932 flight, not the 1928 one."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in paragraph 2 refers to",
+  "options": [
+   "the Lockheed Vega",
+   "Newfoundland",
+   "Lindbergh's solo flight",
+   "a series of hazards"
+  ],
+  "answer": 0,
+  "explanation": "The wings belong to the aircraft Earhart was flying, the single-engine Lockheed Vega.",
+  "ex": {
+   "hint": "\"in a single-engine Lockheed Vega ... Ice formed on its wings\" → only a plane has wings",
+   "evidence": "Taking off from Newfoundland in a single-engine Lockheed Vega, Earhart soon encountered a series of hazards. Ice formed on its wings",
+   "keys": [
+    "Lockheed Vega",
+    "its wings"
+   ],
+   "check": "Ask what in the previous sentence could have wings.",
+   "why": "The wings belong to the aircraft Earhart was flying, the single-engine Lockheed Vega.",
+   "ws": [
+    [
+     "single-engine",
+     "describes the airplane just named"
+    ],
+    [
+     "wings",
+     "only an aircraft fits"
+    ]
+   ],
+   "others": {
+    "1": "Newfoundland is the place she took off from; a place has no wings.",
+    "2": "Lindbergh's flight is an event from five years earlier, not an object with wings.",
+    "3": "The hazards are what happened to the plane; ice forming on the wings is one of them."
+   },
+   "rule": "A pronoun refers to a noun that matches it in number and makes sense when substituted; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "a series of hazards",
+    "badNote": "It is the noun closest to \"its\".",
+    "good": "the Lockheed Vega",
+    "goodNote": "\"The Vega's wings\" makes sense; \"the hazards' wings\" does not."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": "its"
+ },
+ {
+  "id": "R21-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a problem Earhart faced during her 1932 flight?",
+  "options": [
+   "Ice forming on the wings",
+   "An altimeter that stopped working",
+   "Flames from a cracked exhaust pipe",
+   "A compass that gave false readings"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 names ice on the wings, a failed altimeter and flames from the exhaust, but it says nothing about a faulty compass.",
+  "ex": {
+   "hint": "List the three hazards in paragraph 2: ice, altimeter, flames → the compass is not one of them",
+   "evidence": "Ice formed on its wings, her altimeter failed, and flames flickered from a cracked exhaust pipe.",
+   "keys": [
+    "Ice formed on its wings",
+    "her altimeter failed",
+    "cracked exhaust pipe"
+   ],
+   "check": "Find the sentence after \"a series of hazards\" and tick off each option.",
+   "why": "Paragraph 2 names ice on the wings, a failed altimeter and flames from the exhaust, but it says nothing about a faulty compass.",
+   "ws": [
+    [
+     "a series of hazards",
+     "a list of problems follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Ice formed on its wings.\"",
+    "1": "Stated: \"her altimeter failed.\"",
+    "2": "Stated: \"flames flickered from a cracked exhaust pipe.\""
+   },
+   "rule": "For NOT/EXCEPT, find where the passage lists the items and cross out each option that is stated; the one left is the answer.",
+   "trap": {
+    "bad": "A compass that gave false readings",
+    "badNote": "A compass is mentioned in the passage, so it feels familiar.",
+    "good": "the compass is not a problem in paragraph 2",
+    "goodNote": "\"Compass heading\" appears in paragraph 3 as part of dead reckoning, not as a failure."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accumulate\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "vanish",
+   "build up",
+   "be corrected",
+   "be noticed"
+  ],
+  "answer": 1,
+  "explanation": "A slight error turns into a miss of many miles, so the error grows or builds up over the flight.",
+  "ex": {
+   "hint": "\"a slight error\" → \"a miss of many miles\" = small grows large → build up",
+   "evidence": "even a slight error could accumulate into a miss of many miles",
+   "keys": [
+    "a slight error",
+    "accumulate into a miss of many miles"
+   ],
+   "check": "Compare the size of the error at the start and at the end of the phrase.",
+   "why": "A slight error turns into a miss of many miles, so the error grows or builds up over the flight.",
+   "ws": [
+    [
+     "slight",
+     "small at first"
+    ],
+    [
+     "many miles",
+     "large at the end, so it grew"
+    ]
+   ],
+   "others": {
+    "0": "If the error vanished, there would be no miss of many miles.",
+    "2": "The sentence is about an error growing, not about fixing it.",
+    "3": "Being noticed would not turn a slight error into a larger one."
+   },
+   "rule": "For a vocabulary question, use the logic of the sentence (here small → large) and test each option in place of the word.",
+   "trap": {
+    "bad": "be corrected",
+    "badNote": "Navigation talk makes people think of fixing mistakes.",
+    "good": "build up",
+    "goodNote": "The result is a bigger miss, so the error grew."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": "accumulate"
+ },
+ {
+  "id": "R21-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that on a flight from Hawaii to California, a pilot",
+  "options": [
+   "could refuel at small islands along the way",
+   "had no visible features below to confirm the plane's position",
+   "was required to carry a trained navigator",
+   "could rely on radio signals from the coast the entire way"
+  ],
+  "answer": 1,
+  "explanation": "The route had no landmarks, and pilots over water relied on dead reckoning, so nothing on the surface could confirm where the plane was.",
+  "ex": {
+   "hint": "\"open ocean without a single landmark\" + dead reckoning → nothing below to check position",
+   "evidence": "a route over more than two thousand miles of open ocean without a single landmark",
+   "keys": [
+    "open ocean",
+    "without a single landmark"
+   ],
+   "check": "Look at how paragraph 3 describes the Hawaii-California route and how pilots found their position over water.",
+   "why": "The route had no landmarks, and pilots over water relied on dead reckoning, so nothing on the surface could confirm where the plane was.",
+   "ws": [
+    [
+     "without a single landmark",
+     "nothing below to see and recognize"
+    ],
+    [
+     "dead reckoning",
+     "position was worked out by calculation"
+    ]
+   ],
+   "others": {
+    "0": "No islands or refueling stops are mentioned; the route is open ocean.",
+    "2": "She made this flight alone, so a navigator was not required.",
+    "3": "The paragraph says pilots relied on dead reckoning, not on radio signals."
+   },
+   "rule": "An inference must follow from what the passage states; reject options that add new facts or contradict the text.",
+   "trap": {
+    "bad": "could rely on radio signals",
+    "badNote": "Radio appears later in the passage, so it seems like a navigation aid.",
+    "good": "no features below to check position",
+    "goodNote": "Paragraph 3 says pilots over water relied on dead reckoning."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Earhart's record flights can best be described as",
+  "options": [
+   "scornful",
+   "indifferent",
+   "admiring but realistic",
+   "openly doubtful"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the flights \"genuine accomplishments\" (admiring) but also points out the real limits of flying at the time (realistic).",
+  "ex": {
+   "hint": "\"genuine accomplishments, but ... exposed\" → praise + honest limits",
+   "evidence": "Earhart's record flights were genuine accomplishments, but they also exposed how much long-distance flying depended on navigation and fuel rather than on courage alone.",
+   "keys": [
+    "genuine accomplishments",
+    "but they also exposed"
+   ],
+   "check": "Find a sentence where the author judges the flights, and note both halves of it.",
+   "why": "The author calls the flights \"genuine accomplishments\" (admiring) but also points out the real limits of flying at the time (realistic).",
+   "ws": [
+    [
+     "genuine accomplishments",
+     "positive judgment"
+    ],
+    [
+     "but they also exposed",
+     "adds a balanced, realistic limit"
+    ]
+   ],
+   "others": {
+    "0": "Scornful means mocking; the author praises the flights as genuine accomplishments.",
+    "1": "The author gives a clear judgment, so the tone is not indifferent.",
+    "3": "The author never doubts that the flights happened or mattered."
+   },
+   "rule": "For tone, look for the author's judgment words (genuine, remarkable, unfortunately) and choose the option that fits all of them, including any contrast.",
+   "trap": {
+    "bad": "openly doubtful",
+    "badNote": "\"but they also exposed\" sounds like a criticism.",
+    "good": "admiring but realistic",
+    "goodNote": "The 'but' clause points to the real limits of long-distance flying at the time, not to any doubt about Earhart's achievements."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that during the final stage of the 1937 flight",
+  "options": [
+   "Earhart chose not to use her radio in order to save fuel",
+   "the Coast Guard vessel had already left Howland Island",
+   "Noonan decided to change the planned destination",
+   "the ship heard Earhart, but she apparently could not hear the ship"
+  ],
+  "answer": 3,
+  "explanation": "The ship received her messages, yet there was never two-way contact, so the missing link must have been from the ship to Earhart.",
+  "ex": {
+   "hint": "ship \"picked up her ... messages\" + \"never able to establish two-way contact\" → one-way only: ship heard her, not the reverse",
+   "evidence": "A Coast Guard vessel stationed near the island picked up her increasingly anxious radio messages, yet the two sides were apparently never able to establish two-way contact",
+   "keys": [
+    "picked up her increasingly anxious radio messages",
+    "never able to establish two-way contact"
+   ],
+   "check": "Ask who heard whom: which direction of the radio contact worked?",
+   "why": "The ship received her messages, yet there was never two-way contact, so the missing link must have been from the ship to Earhart.",
+   "ws": [
+    [
+     "picked up",
+     "the ship received her signals"
+    ],
+    [
+     "yet",
+     "contrast: something in the contact still failed"
+    ],
+    [
+     "two-way",
+     "only one direction worked"
+    ]
+   ],
+   "others": {
+    "0": "She was sending \"increasingly anxious radio messages,\" so she did use her radio.",
+    "1": "The vessel was \"stationed near the island\" and received her messages.",
+    "2": "The passage says nothing about changing the destination; they were heading for Howland Island."
+   },
+   "rule": "An inference combines stated facts to reach a conclusion the author implies but does not say; it must not contradict any detail.",
+   "trap": {
+    "bad": "the Coast Guard vessel had already left",
+    "badNote": "The plane never arrived, so it seems the ship was not there.",
+    "good": "the ship heard her but she could not hear it",
+    "goodNote": "The ship was \"stationed near the island\" and \"picked up\" her messages."
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "theories about what happened to Earhart and Noonan",
+   "Earhart's childhood and early flying lessons",
+   "the design of the single-engine Lockheed Vega",
+   "Lindbergh's solo flight from New York to Paris"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by mentioning competing explanations for the disappearance, so the next paragraph would most likely describe them.",
+  "ex": {
+   "hint": "Last sentence: \"researchers have proposed several competing explanations\" → next paragraph = those explanations",
+   "evidence": "The mystery has never been solved, and in the decades since, researchers have proposed several competing explanations for what became of Earhart and Noonan.",
+   "keys": [
+    "competing explanations",
+    "what became of Earhart and Noonan"
+   ],
+   "check": "Read the last sentence of the passage and ask what it sets up.",
+   "why": "The passage ends by mentioning competing explanations for the disappearance, so the next paragraph would most likely describe them.",
+   "ws": [
+    [
+     "competing explanations",
+     "announces the next topic"
+    ],
+    [
+     "in the decades since",
+     "moves the story forward in time"
+    ]
+   ],
+   "others": {
+    "1": "Her childhood belongs at the start of her story; the passage already ended in 1937.",
+    "2": "The Vega was the 1932 plane; the passage has moved on to the Electra and the mystery.",
+    "3": "Lindbergh's flight is only a brief reference in paragraph 2."
+   },
+   "rule": "For a following-topic question, the last sentence of the passage usually introduces what comes next.",
+   "trap": {
+    "bad": "the design of the Lockheed Vega",
+    "badNote": "Aircraft are named in the passage, so a paragraph about planes seems natural.",
+    "good": "theories about the disappearance",
+    "goodNote": "The final sentence points to \"competing explanations.\""
+   }
+  },
+  "passage": "R21-P4",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The rivalry between British and German aircraft builders before 1939",
+   "The reasons some modern aircraft still rely on propellers",
+   "How the jet engine came about and how it produces thrust",
+   "The role of metallurgy in making air travel safer"
+  ],
+  "answer": 2,
+  "explanation": "The passage explains why the turbojet was needed, who developed it, how its cycle produces thrust, and how it was later refined, so the whole passage is about the jet engine's development and workings.",
+  "ex": {
+   "hint": "P1 = why jets were needed, P2 = who invented them, P3 = how they work, P4 = later changes → invention + workings",
+   "evidence": "The turbojet, which dispensed with the propeller, offered an escape from these constraints, and its emergence in the late 1930s ranks among the most consequential advances in aviation history.",
+   "keys": [
+    "The turbojet",
+    "its emergence in the late 1930s"
+   ],
+   "check": "Read the first sentence of each paragraph and find the option that covers all four paragraphs.",
+   "why": "The passage explains why the turbojet was needed, who developed it, how its cycle produces thrust, and how it was later refined, so the whole passage is about the jet engine's development and workings.",
+   "ws": [
+    [
+     "The turbojet operates as a continuous cycle",
+     "opens the paragraph on how the engine works"
+    ],
+    [
+     "patented a turbojet design in 1930",
+     "marks the paragraph on who invented the engine"
+    ]
+   ],
+   "others": {
+    "0": "Whittle and von Ohain are said to have worked independently; the passage never presents a rivalry between companies.",
+    "1": "Propellers appear only in paragraph 1 as the old technology the jet replaced; the passage does not say why they are still used.",
+    "3": "Metallurgy and reliability are mentioned only in paragraph 4, so this is too narrow to be the main idea."
+   },
+   "rule": "A main-idea answer must cover every paragraph. Reject options that fit only one paragraph or that add ideas the passage never develops.",
+   "trap": {
+    "bad": "The role of metallurgy in making air travel safer",
+    "badNote": "It echoes the final sentences, which readers remember best.",
+    "good": "How the jet engine came about and how it works",
+    "goodNote": "Paragraphs 2 and 3 (invention and operation) are the core of the passage."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"erode\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "measure",
+   "conceal",
+   "diminish",
+   "reverse"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph says propellers grew \"less efficient\" at high speed, so shock waves wear down, or diminish, their effectiveness.",
+  "ex": {
+   "hint": "shock waves ___ their effectiveness → the propeller works worse → erode = diminish",
+   "evidence": "As a propeller spins faster, the tips of its blades approach the speed of sound, where shock waves sharply erode their effectiveness",
+   "keys": [
+    "sharply erode their effectiveness"
+   ],
+   "check": "Ask what shock waves do to a propeller that is becoming less efficient.",
+   "why": "The paragraph says propellers grew \"less efficient\" at high speed, so shock waves wear down, or diminish, their effectiveness.",
+   "ws": [
+    [
+     "less efficient",
+     "tells you the effect is a loss, not a gain"
+    ]
+   ],
+   "others": {
+    "0": "Shock waves do not measure effectiveness; they harm it.",
+    "1": "To conceal is to hide; the effectiveness is reduced, not hidden.",
+    "3": "Reverse would mean the propeller pushed the plane backward, which the passage never says."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the meaning of the whole sentence and the paragraph.",
+   "trap": {
+    "bad": "reverse",
+    "badNote": "It sounds dramatic, like \"sharply\", and suggests a big change.",
+    "good": "diminish",
+    "goodNote": "The paragraph is about propellers becoming \"less efficient\", a reduction."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": "erode"
+ },
+ {
+  "id": "R21-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"consequential\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "important",
+   "expensive",
+   "accidental",
+   "disputed"
+  ],
+  "answer": 0,
+  "explanation": "The turbojet freed aircraft from the limits of propellers, so the author ranks it among the most important, far-reaching developments.",
+  "ex": {
+   "hint": "\"ranks among the most ___ advances in aviation history\" → a major step → important",
+   "evidence": "its emergence in the late 1930s ranks among the most consequential advances in aviation history",
+   "keys": [
+    "ranks among the most consequential advances"
+   ],
+   "check": "Look at what the author says about the turbojet's place in the history of aviation.",
+   "why": "The turbojet freed aircraft from the limits of propellers, so the author ranks it among the most important, far-reaching developments.",
+   "ws": [
+    [
+     "offered an escape from these constraints",
+     "shows the turbojet had large effects"
+    ]
+   ],
+   "others": {
+    "1": "Cost is never discussed in paragraph 1; \"consequential\" refers to the effects of the invention.",
+    "2": "Accidental means happening by chance; nothing suggests the turbojet was an accident.",
+    "3": "Disputed means argued about; paragraph 1 presents the turbojet's significance as clear."
+   },
+   "rule": "A word built on a familiar root (consequence) usually keeps that root's meaning: something consequential has big consequences.",
+   "trap": {
+    "bad": "expensive",
+    "badNote": "Readers may link \"consequences\" with a cost or price.",
+    "good": "important",
+    "goodNote": "\"Ranks among the most ... advances in aviation history\" points to significance."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": "consequential"
+ },
+ {
+  "id": "R21-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it requires\" in paragraph 1 refers to",
+  "options": [
+   "the propeller",
+   "a piston engine",
+   "the thin air",
+   "the speed of sound"
+  ],
+  "answer": 1,
+  "explanation": "The engine is the thing that burns fuel and needs oxygen; the thin air fails to supply that oxygen to the piston engine.",
+  "ex": {
+   "hint": "\"starves a piston engine of the oxygen it requires\" → the thing that needs oxygen = the piston engine",
+   "evidence": "the thin air at high altitude starves a piston engine of the oxygen it requires",
+   "keys": [
+    "a piston engine",
+    "the oxygen it requires"
+   ],
+   "check": "Find the nearest noun before \"it\" that could need oxygen.",
+   "why": "The engine is the thing that burns fuel and needs oxygen; the thin air fails to supply that oxygen to the piston engine.",
+   "ws": [
+    [
+     "starves",
+     "signals that something needed is missing for the engine"
+    ]
+   ],
+   "others": {
+    "0": "The propeller is turned by the engine; it does not burn fuel or need oxygen.",
+    "2": "The thin air is what lacks oxygen; it cannot be what requires the oxygen.",
+    "3": "The speed of sound belongs to the earlier clause about blade tips, not to the oxygen clause."
+   },
+   "rule": "Replace the pronoun with each option. Only one choice makes sense in the sentence; here only an engine can \"require oxygen\".",
+   "trap": {
+    "bad": "the thin air",
+    "badNote": "It is the subject of the clause and sits right before the verb \"starves\".",
+    "good": "a piston engine",
+    "goodNote": "The air starves the engine; the engine is what requires the oxygen."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": "it requires"
+ },
+ {
+  "id": "R21-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "The passage mentions all of the following as problems with propeller-driven aircraft EXCEPT",
+  "options": [
+   "shock waves forming near the tips of the blades",
+   "a shortage of oxygen at high altitude",
+   "declining efficiency at greater speeds",
+   "the great weight of the fuel they carried"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 names lower efficiency, shock waves at the blade tips and lack of oxygen at altitude, but it never says anything about the weight of fuel.",
+  "ex": {
+   "hint": "Find three problems in paragraph 1 → efficiency, shock waves, oxygen → fuel weight is never named",
+   "evidence": "an arrangement that grew less efficient as designers pursued greater speeds and altitudes. As a propeller spins faster, the tips of its blades approach the speed of sound, where shock waves sharply erode their effectiveness, and the thin air at high altitude starves a piston engine of the oxygen it requires.",
+   "keys": [
+    "less efficient",
+    "shock waves",
+    "the thin air at high altitude"
+   ],
+   "check": "Tick off each option against paragraph 1; the one you cannot find is the answer.",
+   "why": "Paragraph 1 names lower efficiency, shock waves at the blade tips and lack of oxygen at altitude, but it never says anything about the weight of fuel.",
+   "ws": [
+    [
+     "As a propeller spins faster",
+     "introduces the list of specific problems"
+    ]
+   ],
+   "others": {
+    "0": "Stated: at the blade tips \"shock waves sharply erode their effectiveness\".",
+    "1": "Stated: \"the thin air at high altitude starves a piston engine of the oxygen it requires\".",
+    "2": "Stated: the arrangement \"grew less efficient as designers pursued greater speeds\"."
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage. Find and cross out each one; the option left over is the answer.",
+   "trap": {
+    "bad": "declining efficiency at greater speeds",
+    "badNote": "It is stated in general words in the first sentence, before the specific problems, so it is easy to overlook.",
+    "good": "the great weight of the fuel they carried",
+    "goodNote": "Fuel is mentioned only in paragraph 3, for the jet engine, never as a propeller problem."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Whittle's engine",
+  "options": [
+   "was copied from the design of von Ohain",
+   "was the first jet engine ever to power an aircraft",
+   "was never officially protected by a patent",
+   "flew after a German jet aircraft had already flown"
+  ],
+  "answer": 3,
+  "explanation": "The German aircraft flew first in 1939 and Whittle's engine did not fly until 1941, so Whittle's engine flew after a German jet had already flown.",
+  "ex": {
+   "hint": "Heinkel jet flew in 1939; Whittle's engine flew in 1941 → Whittle's came second",
+   "evidence": "in 1939 a Heinkel aircraft powered by his engine became the first to fly on jet propulsion alone. Whittle's own engine took to the air in 1941.",
+   "keys": [
+    "in 1939",
+    "became the first to fly",
+    "in 1941"
+   ],
+   "check": "Compare the two dates at the end of paragraph 2.",
+   "why": "The German aircraft flew first in 1939 and Whittle's engine did not fly until 1941, so Whittle's engine flew after a German jet had already flown.",
+   "ws": [
+    [
+     "Working independently",
+     "shows the two inventors did not copy each other"
+    ],
+    [
+     "became the first",
+     "tells you which engine flew first"
+    ]
+   ],
+   "others": {
+    "0": "The passage says von Ohain worked \"independently\", and Whittle's patent came first, so Whittle did not copy him.",
+    "1": "The Heinkel aircraft with von Ohain's engine was \"the first to fly on jet propulsion alone\", not Whittle's.",
+    "2": "Whittle \"patented a turbojet design in 1930\", so his design was protected by a patent."
+   },
+   "rule": "An inference must follow from what the passage states. Combine two stated facts (here, two dates) and reject options that contradict the text.",
+   "trap": {
+    "bad": "was the first jet engine ever to power an aircraft",
+    "badNote": "Whittle's 1930 patent is earlier than anything else in the paragraph.",
+    "good": "flew after a German jet had already flown",
+    "goodNote": "First patent does not mean first flight: 1939 comes before 1941."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what drives the compressor in a turbojet?",
+  "options": [
+   "The rearward jet leaving the nozzle",
+   "The turbine, through a shared shaft",
+   "The air entering through the intake",
+   "The large fan at the front of the engine"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 says the turbine's spinning blades take energy from the hot gases and use it to drive the compressor through a shared shaft.",
+  "ex": {
+   "hint": "\"turbine ... drive the compressor by means of a shared shaft\" → answer stated directly",
+   "evidence": "rush through a turbine, whose blades extract enough energy to drive the compressor by means of a shared shaft",
+   "keys": [
+    "a turbine",
+    "drive the compressor",
+    "a shared shaft"
+   ],
+   "check": "Scan paragraph 3 for the word \"compressor\" and read what powers it.",
+   "why": "Paragraph 3 says the turbine's spinning blades take energy from the hot gases and use it to drive the compressor through a shared shaft.",
+   "ws": [
+    [
+     "by means of",
+     "introduces how the power reaches the compressor"
+    ]
+   ],
+   "others": {
+    "0": "The rearward jet produces thrust; it leaves the engine and does not turn the compressor.",
+    "2": "Incoming air is what the compressor squeezes, not what drives it.",
+    "3": "The fan belongs to turbofans in paragraph 4, and it is driven by the turbine; it does not drive the compressor."
+   },
+   "rule": "For a stated-detail question, find the key word of the question in the passage and read the whole sentence around it; the answer is usually a paraphrase.",
+   "trap": {
+    "bad": "The large fan at the front of the engine",
+    "badNote": "The fan is at the front, near the compressor, and \"drives\" appears in the same sentence.",
+    "good": "The turbine, through a shared shaft",
+    "goodNote": "In paragraph 4 the turbine drives the fan too; the turbine is the power source."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Air Ministry's doubts about Whittle's design can best be described as",
+  "options": [
+   "scornful, because the officials had no technical knowledge",
+   "approving, because the doubts prevented a costly failure",
+   "indifferent, because the doubts had no effect on events",
+   "balanced, seeing the doubts as reasonable but costly"
+  ],
+  "answer": 3,
+  "explanation": "The author says the doubts were \"not unfounded\" because the materials were weak, but also that they slowed a worthwhile project, so the view is balanced.",
+  "ex": {
+   "hint": "\"not unfounded ... but ... slowed a project\" → partly agrees, partly criticizes → balanced",
+   "evidence": "Their reservations were not unfounded, since the materials of the day were barely equal to the task, but the reluctance to invest also slowed a project that would later prove its worth.",
+   "keys": [
+    "not unfounded",
+    "but the reluctance to invest also slowed a project"
+   ],
+   "check": "Look for the sentence in which the author judges the officials' reservations, and notice the word \"but\".",
+   "why": "The author says the doubts were \"not unfounded\" because the materials were weak, but also that they slowed a worthwhile project, so the view is balanced.",
+   "ws": [
+    [
+     "not unfounded",
+     "double negative = the doubts had some basis"
+    ],
+    [
+     "but the reluctance",
+     "contrast: the author also sees a cost"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the doubts \"not unfounded\" and explains their technical basis, which is not scornful.",
+    "1": "The author says the reluctance \"slowed a project that would later prove its worth\", which is not approval.",
+    "2": "The author says the doubts slowed the project, so they did have an effect, and the author clearly takes a view."
+   },
+   "rule": "For attitude questions, find the author's evaluative words and any contrast words (but, yet, although). A judgment with both praise and criticism is balanced or mixed.",
+   "trap": {
+    "bad": "approving, because the doubts prevented a costly failure",
+    "badNote": "\"Not unfounded\" sounds like agreement if you stop reading at the comma.",
+    "good": "balanced: reasonable but costly",
+    "goodNote": "Read past \"but\": the author also notes the delay."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
+ },
+ {
+  "id": "R21-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"incremental\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "accidental",
+   "gradual",
+   "expensive",
+   "temporary"
+  ],
+  "answer": 1,
+  "explanation": "The gains are contrasted with \"any single breakthrough\", so they came in small steps over time, which means gradual.",
+  "ex": {
+   "hint": "\"___ gains, rather than any single breakthrough\" → many small steps → gradual",
+   "evidence": "Such incremental gains, rather than any single breakthrough, account for the remarkable reliability that passengers now take for granted.",
+   "keys": [
+    "incremental gains",
+    "rather than any single breakthrough"
+   ],
+   "check": "Use the contrast \"rather than any single breakthrough\" to find the opposite idea.",
+   "why": "The gains are contrasted with \"any single breakthrough\", so they came in small steps over time, which means gradual.",
+   "ws": [
+    [
+     "rather than any single breakthrough",
+     "contrast clue: the word means the opposite of one sudden leap"
+    ],
+    [
+     "Advances in metallurgy",
+     "several improvements built up over time, not one leap"
+    ]
+   ],
+   "others": {
+    "0": "The improvements came from deliberate research in metallurgy and design, not by accident.",
+    "2": "Cost is not discussed; the contrast is between small steps and one big leap.",
+    "3": "The gains produced lasting reliability, so they were not temporary."
+   },
+   "rule": "When a sentence contrasts the word with something (rather than, unlike, instead of), its meaning is usually the opposite of that thing.",
+   "trap": {
+    "bad": "temporary",
+    "badNote": "Both words describe time, so \"temporary\" feels close.",
+    "good": "gradual",
+    "goodNote": "The opposite of \"a single breakthrough\" is many small steps, not short-lived ones."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": "incremental"
+ },
+ {
+  "id": "R21-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the tone of the passage as a whole?",
+  "options": [
+   "Informative and measured",
+   "Nostalgic and sentimental",
+   "Skeptical and critical",
+   "Urgent and alarmed"
+  ],
+  "answer": 0,
+  "explanation": "The author explains history and mechanics in a calm textbook style; even the judgments, such as \"not unfounded\" and \"remarkable reliability\", are moderate, so the tone is informative and measured.",
+  "ex": {
+   "hint": "Facts, dates and a step-by-step explanation, with calm judgments → informative and measured",
+   "evidence": "The turbojet operates as a continuous cycle. Air drawn in through the intake is squeezed by a compressor, a set of rotating blades that sharply raises its pressure.",
+   "keys": [
+    "operates as a continuous cycle",
+    "squeezed by a compressor"
+   ],
+   "check": "Ask whether the author mainly explains, praises, attacks or warns, and whether the language is calm or emotional.",
+   "why": "The author explains history and mechanics in a calm textbook style; even the judgments, such as \"not unfounded\" and \"remarkable reliability\", are moderate, so the tone is informative and measured.",
+   "ws": [
+    [
+     "not unfounded",
+     "careful, moderate judgment rather than strong emotion"
+    ],
+    [
+     "elegantly self-sustaining",
+     "mild appreciation inside an explanation, not sentiment"
+    ]
+   ],
+   "others": {
+    "1": "The author does not long for the era of propellers or early jets; the past is described, not missed.",
+    "2": "The author praises the engine's design and reliability, so the passage is not skeptical of the jet engine.",
+    "3": "Nothing in the passage warns of danger or calls for quick action."
+   },
+   "rule": "For the tone of a whole passage, consider the author's purpose and word choice across all paragraphs. Textbook passages are usually objective, informative or measured.",
+   "trap": {
+    "bad": "Skeptical and critical",
+    "badNote": "Paragraph 2 reports the officials' doubts, which can be mistaken for the author's own view.",
+    "good": "Informative and measured",
+    "goodNote": "The doubts belong to the Air Ministry; the author explains and judges calmly."
+   }
+  },
+  "passage": "R21-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -52181,6 +54576,56 @@ const lrPassages = {
    "The applications have not ended there. Heat-stable enzymes from thermophiles are now incorporated into laundry detergents and used in industrial processes that convert plant material into fuel, where high temperatures accelerate the reactions involved. Astrobiologists, meanwhile, regard these organisms as tantalizing clues to the origins of life; some researchers contend that the earliest cells may have arisen in comparably hot environments on the young Earth. Whether or not that conjecture proves correct, the discovery of thermophiles has compelled scientists to reconsider just how narrow the boundaries of habitability really are."
   ],
   "n": 5
+ },
+ "R21-P1": {
+  "title": "Hot-air balloons and the first human flights",
+  "paragraphs": [
+   "For thousands of years, people dreamed of rising into the sky like birds, but the first humans to leave the ground did not use wings at all. They rode beneath a bag of hot air. This invention came from two French brothers, Joseph-Michel and Jacques-Étienne Montgolfier, whose family made paper. The brothers noticed that hot smoke rising from a fire could lift light scraps of paper, and they began to experiment with bags of paper and fabric.",
+   "In 1783, the Montgolfiers gave a public demonstration in the brothers' hometown. A large balloon, lifted by the heat of a fire below it, rose high into the air and came down several minutes later some distance away. News of the event spread quickly, and the brothers were invited to show their balloon to the king of France. Because no one knew whether a living creature could survive high above the ground, the first passengers were a sheep, a duck, and a rooster. All three came back unharmed, and their safe landing encouraged the inventors to attempt a flight with people on board.",
+   "Later that year, a science teacher and an army officer made the first free flight in human history. Drifting over Paris for about twenty-five minutes, the two men fed the fire with straw to keep the balloon aloft, since the craft would sink as soon as the air inside cooled. Amazed crowds watched from the streets and rooftops.",
+   "Interestingly, the brothers did not fully understand why their invention worked. They believed that the thick smoke contained a special gas that pushed the balloon upward. In fact, when air is heated, it expands and becomes less dense than the cooler air around it, so it rises. Around the same time, other inventors filled balloons with hydrogen, a gas that is lighter than air and needs no fire. Still, the modern hot-air balloon, which is heated by propane burners, works on the same principle the Montgolfiers put to use. Their mistaken theory, then, takes nothing away from a remarkable achievement."
+  ],
+  "n": 1
+ },
+ "R21-P2": {
+  "title": "The Wright brothers and controlled flight",
+  "paragraphs": [
+   "Around 1900, many inventors were trying to build a machine that could carry a person through the air. Most of them concentrated on making powerful engines and large wings. Wilbur and Orville Wright, two brothers who ran a bicycle shop in Dayton, Ohio, took a different approach. They believed that the greatest obstacle to flight was not lifting an aircraft off the ground but controlling it once it was in the air.",
+   "The brothers found part of the answer by watching birds. They noticed that a bird keeps its balance by changing the angle of its wingtips. To copy this motion, the Wrights developed a method called wing warping, in which wires twisted the ends of the wings in opposite directions. This allowed a pilot to tip the aircraft left or right and to recover when a gust of wind pushed it off course. Their experience with bicycles also helped, since riding a bicycle requires the same kind of constant, small adjustments.",
+   "Between 1900 and 1902, the Wrights tested a series of gliders at Kitty Hawk, North Carolina. The site was well suited to their experiments: it had strong, steady winds, soft sand for landings, and few onlookers to disturb the work. Their early gliders produced less lift than they had expected, so the brothers began to doubt the figures published by earlier researchers. Back home in Dayton, they built a small wind tunnel and tested many model wing shapes. The results allowed them to design a far more successful glider in 1902.",
+   "Finally, the brothers built a powered aircraft called the Flyer. Because no manufacturer could supply an engine that was light enough, they built one with the help of their mechanic, Charlie Taylor. They also designed their own propellers, treating each one as a small wing that turned. On December 17, 1903, Orville made a twelve-second flight. It was brief, but it was the first time a piloted, engine-powered airplane had taken off, moved forward, and landed under control. Later that day, Wilbur stayed aloft for nearly a minute. Newspapers paid little attention at first, and the brothers spent the next several years turning their invention into a practical machine."
+  ],
+  "n": 2
+ },
+ "R21-P3": {
+  "title": "How Airplane Wings Create Lift",
+  "paragraphs": [
+   "The largest passenger jets can weigh several hundred tons, yet they rise smoothly from the runway and stay aloft for hours. The force that makes this possible is called lift, and it is produced mainly by the wings. In level flight, lift must be strong enough to sustain the entire weight of the aircraft. Most wings have a shape known as an airfoil, with a rounded front edge, a thin rear edge, and a curved upper surface.",
+   "A simple explanation of lift often appears in popular books. According to this account, air meeting the wing divides into two streams, which separate at the leading edge and must meet again at the trailing edge at the same moment. Because the curved upper path is longer, the upper air must travel faster, and faster air has lower pressure. This equal transit time theory is a myth. Nothing in physics requires the streams to reunite, and wind-tunnel tests show that air over the top reaches the rear of the wing first. Moreover, if the theory were correct, an airplane flying upside down, curved side down, would be pushed toward the earth, yet stunt pilots perform this maneuver routinely.",
+   "A more accurate explanation begins with the fact that a wing deflects the oncoming air downward, because of its shape and its angle of attack, the wing's slight upward tilt. By Newton's third law, when the wing pushes air down, the air pushes the wing up with an equal and opposite force. At the same time, the flow creates lower pressure above the wing and higher pressure below it. These are not rival theories: the pressure difference and the downward turning of the air are parts of the same flow.",
+   "The amount of lift a wing produces depends on several factors, including its angle of attack, the speed of the airplane, and the density of the surrounding air. Raising the nose increases lift, but only up to a critical angle; beyond it, the air breaks away from the upper surface, and lift drops suddenly in a stall. Because lift falls as speed falls, designers equip many wings with flaps and slats that generate extra lift during slow flight. Thin air supplies less lift at any given speed, which is why airports at high elevations or in hot climates often have unusually long runways."
+  ],
+  "n": 3
+ },
+ "R21-P4": {
+  "title": "Amelia Earhart and long-distance flying",
+  "paragraphs": [
+   "Between the two world wars, long-distance flying captured the imagination of the public, and pilots who set new records drew enormous acclaim. Among the most admired of these aviators was Amelia Earhart. Her national fame, however, began with a flight in which she never touched the controls. In 1928 she became the first woman to cross the Atlantic Ocean by air, but she did so as a passenger while two men piloted the aircraft. Earhart later remarked that she had been carried along like baggage, and the experience left her determined to make the crossing on her own.",
+   "Her opportunity came in 1932, five years after Charles Lindbergh's solo flight from New York to Paris. Taking off from Newfoundland in a single-engine Lockheed Vega, Earhart soon encountered a series of hazards. Ice formed on its wings, her altimeter failed, and flames flickered from a cracked exhaust pipe. After about fifteen hours in the air, she landed in a pasture in Northern Ireland, becoming the first woman and only the second person to fly solo across the Atlantic.",
+   "Earhart used her celebrity to promote aviation, especially among women. She lectured widely and helped found the Ninety-Nines, an organization of women pilots. In 1935 she became the first person to fly alone from Hawaii to California, a route over more than two thousand miles of open ocean without a single landmark. Earhart's record flights were genuine accomplishments, but they also exposed how much long-distance flying depended on navigation and fuel rather than on courage alone. Over water, a pilot relied largely on dead reckoning, estimating position from speed, compass heading, and elapsed time, and even a slight error could accumulate into a miss of many miles.",
+   "These limitations proved decisive in her most ambitious venture. In 1937 Earhart and the navigator Fred Noonan set out to circle the globe near the equator in a twin-engine Lockheed Electra. After completing most of the journey, the pair left New Guinea for Howland Island, a tiny speck of land in the central Pacific where they planned to refuel. A Coast Guard vessel stationed near the island picked up her increasingly anxious radio messages, yet the two sides were apparently never able to establish two-way contact, and the Electra failed to arrive. An extensive search found no confirmed trace of the plane or the aviators. The mystery has never been solved, and in the decades since, researchers have proposed several competing explanations for what became of Earhart and Noonan."
+  ],
+  "n": 4
+ },
+ "R21-P5": {
+  "title": "The Jet Engine: Invention and Operation",
+  "paragraphs": [
+   "For decades after the first powered flights, aircraft were pulled by propellers turned by piston engines, an arrangement that grew less efficient as designers pursued greater speeds and altitudes. As a propeller spins faster, the tips of its blades approach the speed of sound, where shock waves sharply erode their effectiveness, and the thin air at high altitude starves a piston engine of the oxygen it requires. The turbojet, which dispensed with the propeller, offered an escape from these constraints, and its emergence in the late 1930s ranks among the most consequential advances in aviation history.",
+   "The principle that gas expelled rearward pushes a vehicle forward had long been understood; what was lacking was a practical way to produce such a stream continuously. In Britain, Frank Whittle, a young Royal Air Force officer, patented a turbojet design in 1930, yet the Air Ministry judged the scheme premature, doubting that any available metal could endure the heat inside the engine. Their reservations were not unfounded, since the materials of the day were barely equal to the task, but the reluctance to invest also slowed a project that would later prove its worth. Working independently in Germany, Hans von Ohain gained the support of Ernst Heinkel, and in 1939 a Heinkel aircraft powered by his engine became the first to fly on jet propulsion alone. Whittle's own engine took to the air in 1941.",
+   "The turbojet operates as a continuous cycle. Air drawn in through the intake is squeezed by a compressor, a set of rotating blades that sharply raises its pressure. The compressed air then enters a combustion chamber, where fuel is sprayed in and ignited. Intensely heated, the gases expand violently and rush through a turbine, whose blades extract enough energy to drive the compressor by means of a shared shaft. The remaining gases leave through a narrowing nozzle at high velocity, and this rearward jet produces thrust. The cycle is elegantly self-sustaining: once started, the engine powers its own compressor.",
+   "Today, most airliners rely on turbofans, in which the turbine also drives a large fan at the front of the engine. Much of the air it moves bypasses the core, yielding thrust more cheaply and quietly than a pure jet. Advances in metallurgy, such as heat-resistant alloys and cooling passages inside turbine blades, now let engines run at temperatures that would have melted Whittle's components. Such incremental gains, rather than any single breakthrough, account for the remarkable reliability that passengers now take for granted."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -53402,6 +55847,64 @@ const readingPackages = [
    "R20-P5-08",
    "R20-P5-09",
    "R20-P5-10"
+  ]
+ },
+ {
+  "id": 321,
+  "label": "Reading 21",
+  "name": "Reading 21 — Aviation & Flight",
+  "section": "reading",
+  "questionIds": [
+   "R21-P1-01",
+   "R21-P1-02",
+   "R21-P1-03",
+   "R21-P1-04",
+   "R21-P1-05",
+   "R21-P1-06",
+   "R21-P1-07",
+   "R21-P1-08",
+   "R21-P1-09",
+   "R21-P1-10",
+   "R21-P2-01",
+   "R21-P2-02",
+   "R21-P2-03",
+   "R21-P2-04",
+   "R21-P2-05",
+   "R21-P2-06",
+   "R21-P2-07",
+   "R21-P2-08",
+   "R21-P2-09",
+   "R21-P2-10",
+   "R21-P3-01",
+   "R21-P3-02",
+   "R21-P3-03",
+   "R21-P3-04",
+   "R21-P3-05",
+   "R21-P3-06",
+   "R21-P3-07",
+   "R21-P3-08",
+   "R21-P3-09",
+   "R21-P3-10",
+   "R21-P4-01",
+   "R21-P4-02",
+   "R21-P4-03",
+   "R21-P4-04",
+   "R21-P4-05",
+   "R21-P4-06",
+   "R21-P4-07",
+   "R21-P4-08",
+   "R21-P4-09",
+   "R21-P4-10",
+   "R21-P5-01",
+   "R21-P5-02",
+   "R21-P5-03",
+   "R21-P5-04",
+   "R21-P5-05",
+   "R21-P5-06",
+   "R21-P5-07",
+   "R21-P5-08",
+   "R21-P5-09",
+   "R21-P5-10"
   ]
  }
 ];
