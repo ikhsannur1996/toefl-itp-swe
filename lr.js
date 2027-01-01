@@ -77413,6 +77413,2444 @@ const lrQuestions = [
   },
   "passage": "R31-P5",
   "highlight": null
+ },
+ {
+  "id": "R32-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of bread as one of the oldest foods",
+   "The different kinds of flour that bakers use",
+   "How yeast, gluten, and gas work together to make bread rise",
+   "Why bakers often knead dough by machine"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 says the lightness of bread comes from yeast, gluten, and gas working together, and paragraphs 2-4 explain each part of that process.",
+  "ex": {
+   "hint": "Paragraph 1 names three things working together → yeast, gluten, gas → whole passage",
+   "evidence": "It is the result of three things working together: a living organism called yeast, a network of proteins called gluten, and the gas that the yeast produces.",
+   "keys": [
+    "three things working together",
+    "yeast",
+    "gluten",
+    "the gas"
+   ],
+   "check": "Read the end of paragraph 1, then check that each later paragraph develops the same idea.",
+   "why": "Paragraph 1 says the lightness of bread comes from yeast, gluten, and gas working together, and paragraphs 2-4 explain each part of that process.",
+   "ws": [
+    [
+     "three things working together",
+     "the plan for the whole passage"
+    ],
+    [
+     "This lightness",
+     "the topic: why bread is light"
+    ]
+   ],
+   "others": {
+    "0": "Bread being an old food is mentioned only in the first sentence; it is not the topic.",
+    "1": "Only wheat flour is mentioned; the passage does not compare kinds of flour.",
+    "3": "Machines are mentioned once in paragraph 3 as one way to knead; this is too narrow."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that match only one sentence or go beyond the passage.",
+   "trap": {
+    "bad": "The history of bread",
+    "badNote": "It repeats the first words of the passage.",
+    "good": "How bread rises",
+    "goodNote": "Every paragraph explains a step of rising."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"lump\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "bowl",
+   "mass",
+   "layer",
+   "slice"
+  ],
+  "answer": 1,
+  "explanation": "A lump of dough is a heavy, shapeless piece of it, so \"mass\" fits the meaning.",
+  "ex": {
+   "hint": "\"heavy lump of dough\" → a shapeless piece → mass",
+   "evidence": "these ingredients begin a process that can turn a heavy lump of dough into a soft, airy loaf",
+   "keys": [
+    "heavy lump of dough"
+   ],
+   "check": "Put each option in place of \"lump\" and see which still describes raw dough before it rises.",
+   "why": "A lump of dough is a heavy, shapeless piece of it, so \"mass\" fits the meaning.",
+   "ws": [
+    [
+     "heavy",
+     "a solid piece with weight"
+    ],
+    [
+     "into a soft, airy loaf",
+     "contrast with the shape before baking"
+    ]
+   ],
+   "others": {
+    "0": "A bowl holds dough; the dough itself is not a bowl.",
+    "2": "A layer is thin and flat; the sentence describes a heavy shapeless piece.",
+    "3": "A slice is cut from a finished loaf, not raw dough before it rises."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the whole sentence.",
+   "trap": {
+    "bad": "slice",
+    "badNote": "Slices are linked to bread in general.",
+    "good": "mass",
+    "goodNote": "Raw dough is a heavy, shapeless mass."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": "lump"
+ },
+ {
+  "id": "R32-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"releases\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "gives off",
+   "stores up",
+   "takes in",
+   "breaks down"
+  ],
+  "answer": 0,
+  "explanation": "The yeast produces gas that leaves its cells and fills the dough, so it gives off the gas.",
+  "ex": {
+   "hint": "yeast \"releases\" gas → the gas comes out of it → gives off",
+   "evidence": "As it digests these sugars, it releases carbon dioxide gas and a small amount of alcohol.",
+   "keys": [
+    "releases carbon dioxide gas"
+   ],
+   "check": "Ask whether the gas goes into the yeast or comes out of it.",
+   "why": "The yeast produces gas that leaves its cells and fills the dough, so it gives off the gas.",
+   "ws": [
+    [
+     "digests these sugars",
+     "food goes in, products come out"
+    ],
+    [
+     "This process is known as fermentation",
+     "gas is produced"
+    ]
+   ],
+   "others": {
+    "1": "The gas is not kept inside the yeast; it goes into the dough.",
+    "2": "\"Takes in\" is the opposite: the yeast takes in sugars, not gas.",
+    "3": "\"Breaks down\" describes what happens to the sugars (digests), not the gas."
+   },
+   "rule": "Check the direction of the action in the sentence before choosing a synonym.",
+   "trap": {
+    "bad": "breaks down",
+    "badNote": "Digesting does break sugars down, so the phrase seems related.",
+    "good": "gives off",
+    "goodNote": "The gas comes out of the yeast."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": "releases"
+ },
+ {
+  "id": "R32-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that dough left to rise in a cold kitchen would most likely",
+  "options": [
+   "stop fermenting completely",
+   "rise faster than usual",
+   "rise more slowly than dough in a warm place",
+   "lose the yeast cells it contains"
+  ],
+  "answer": 2,
+  "explanation": "Cold slows fermentation, so less gas is made in the same time and the dough rises more slowly than in a warm place.",
+  "ex": {
+   "hint": "warmth speeds up, cold slows down → cold dough rises slowly",
+   "evidence": "Warmth speeds fermentation up, which is why bakers often leave dough to rise in a warm place, while cold slows it down.",
+   "keys": [
+    "Warmth speeds fermentation up",
+    "cold slows it down"
+   ],
+   "check": "Find what the passage says about temperature and fermentation.",
+   "why": "Cold slows fermentation, so less gas is made in the same time and the dough rises more slowly than in a warm place.",
+   "ws": [
+    [
+     "slows it down",
+     "slower, not stopped"
+    ],
+    [
+     "Warmth speeds",
+     "contrast between warm and cold"
+    ]
+   ],
+   "others": {
+    "0": "The passage says cold slows fermentation, not that it stops it; this is too strong.",
+    "1": "This reverses the relation: warmth, not cold, speeds fermentation.",
+    "3": "Nothing says cold removes yeast; heat in the oven kills yeast, not a cold kitchen."
+   },
+   "rule": "An inference must follow directly from what is stated. Avoid options that are stronger than the text or reverse it.",
+   "trap": {
+    "bad": "stop fermenting completely",
+    "badNote": "It sounds like the logical extreme of \"slows\".",
+    "good": "rise more slowly",
+    "goodNote": "\"Slows down\" means slower, not stopped."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens when the two proteins in wheat flour are combined with water?",
+  "options": [
+   "They produce carbon dioxide gas.",
+   "They join to form gluten.",
+   "They become firm and set the shape.",
+   "They are eaten by the yeast."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 states directly that the two proteins join to form gluten when they are combined with water.",
+  "ex": {
+   "hint": "two proteins + water → join → gluten",
+   "evidence": "Wheat flour contains two proteins that join to form gluten when they are combined with water.",
+   "keys": [
+    "two proteins that join to form gluten",
+    "combined with water"
+   ],
+   "check": "Scan paragraph 3 for \"proteins\" and \"water\".",
+   "why": "Paragraph 3 states directly that the two proteins join to form gluten when they are combined with water.",
+   "ws": [
+    [
+     "join to form",
+     "what the proteins become"
+    ]
+   ],
+   "others": {
+    "0": "Carbon dioxide is produced by yeast, not by the proteins.",
+    "2": "Gluten becomes firm in the oven, not at the moment the proteins meet water.",
+    "3": "The yeast feeds on sugars in the flour, not on these proteins."
+   },
+   "rule": "For a stated detail, find the key words of the question in the passage and read that sentence closely.",
+   "trap": {
+    "bad": "They become firm and set the shape.",
+    "badNote": "Gluten does become firm, but only later in the oven.",
+    "good": "They join to form gluten.",
+    "goodNote": "Match the exact moment: proteins + water."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "the bubbles of gas",
+   "hands and machines",
+   "the gluten strands",
+   "the sugars in the flour"
+  ],
+  "answer": 2,
+  "explanation": "The gluten strands grow longer and stronger, and together they form the stretchy web that holds the gas.",
+  "ex": {
+   "hint": "\"Together they create a stretchy web\" → the nearest plural noun before it → gluten strands",
+   "evidence": "As the dough is kneaded, or pressed and folded by hand or by machine, the gluten strands grow longer and stronger. Together they create a stretchy web that traps the bubbles of gas.",
+   "keys": [
+    "the gluten strands grow longer and stronger",
+    "Together they create a stretchy web"
+   ],
+   "check": "Look at the sentence just before \"they\" and find the plural noun that can make a web.",
+   "why": "The gluten strands grow longer and stronger, and together they form the stretchy web that holds the gas.",
+   "ws": [
+    [
+     "Together",
+     "the strands join as a group"
+    ],
+    [
+     "stretchy web",
+     "made of strands"
+    ]
+   ],
+   "others": {
+    "0": "The bubbles are what the web traps, so they cannot be the web itself.",
+    "1": "Hands and machines knead the dough; they do not form a web inside it.",
+    "3": "Sugars are mentioned in paragraph 2 as food for yeast, not in this sentence."
+   },
+   "rule": "A pronoun usually refers to the closest earlier noun that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "the bubbles of gas",
+    "badNote": "\"Bubbles\" is plural and appears in the same sentence.",
+    "good": "the gluten strands",
+    "goodNote": "The web traps the bubbles, so the web is made of strands."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": "Together they"
+ },
+ {
+  "id": "R32-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that dough that is not kneaded would probably",
+  "options": [
+   "hold less gas and rise less",
+   "produce more carbon dioxide",
+   "rise faster in the oven",
+   "contain no gluten at all"
+  ],
+  "answer": 0,
+  "explanation": "Kneading makes the gluten strands longer and stronger so they can trap gas; without it the web is weaker, so less gas is held and the dough rises less.",
+  "ex": {
+   "hint": "kneading → strands longer and stronger → web traps gas; no kneading → weaker web → less rise",
+   "evidence": "As the dough is kneaded, or pressed and folded by hand or by machine, the gluten strands grow longer and stronger. Together they create a stretchy web that traps the bubbles of gas.",
+   "keys": [
+    "kneaded",
+    "grow longer and stronger",
+    "traps the bubbles of gas"
+   ],
+   "check": "Follow the chain: what does kneading do to gluten, and what does gluten do to the gas?",
+   "why": "Kneading makes the gluten strands longer and stronger so they can trap gas; without it the web is weaker, so less gas is held and the dough rises less.",
+   "ws": [
+    [
+     "If nothing held it in",
+     "gas escapes without a strong web"
+    ],
+    [
+     "grow longer and stronger",
+     "effect of kneading"
+    ]
+   ],
+   "others": {
+    "1": "Gas comes from yeast; the passage does not link kneading to the amount of gas produced.",
+    "2": "A weaker web would hold gas less well, so faster rising does not follow.",
+    "3": "Gluten forms when the proteins meet water; kneading only makes it stronger, so some gluten would still exist."
+   },
+   "rule": "For an inference, link two stated facts into a cause-and-effect chain, and reject options that go beyond it.",
+   "trap": {
+    "bad": "contain no gluten at all",
+    "badNote": "It seems logical if kneading were what makes gluten.",
+    "good": "hold less gas and rise less",
+    "goodNote": "Gluten forms with water; kneading strengthens it."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as happening in the oven EXCEPT",
+  "options": [
+   "the yeast is killed",
+   "the alcohol is driven off",
+   "the trapped gas expands quickly",
+   "the gluten strands grow longer"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 mentions the gas expanding, the yeast being killed and the alcohol being driven off, but gluten strands grow longer during kneading, as described in paragraph 3.",
+  "ex": {
+   "hint": "paragraph 4 lists the oven changes; gluten strands growing longer = kneading in paragraph 3",
+   "evidence": "As the dough heats up, the trapped gas expands quickly, and the loaf grows one last time. At the same time, the heat kills the yeast and drives off the alcohol.",
+   "keys": [
+    "the trapped gas expands quickly",
+    "kills the yeast",
+    "drives off the alcohol"
+   ],
+   "check": "Tick off each option in paragraph 4; the one you cannot find there is the answer.",
+   "why": "Paragraph 4 mentions the gas expanding, the yeast being killed and the alcohol being driven off, but gluten strands grow longer during kneading, as described in paragraph 3.",
+   "ws": [
+    [
+     "The final step takes place in the oven",
+     "the paragraph that lists oven changes"
+    ],
+    [
+     "At the same time",
+     "adds more oven changes"
+    ]
+   ],
+   "others": {
+    "0": "Stated in paragraph 4: the heat kills the yeast.",
+    "1": "Stated in paragraph 4: the heat drives off the alcohol.",
+    "2": "Stated in paragraph 4: the trapped gas expands quickly."
+   },
+   "rule": "For NOT/EXCEPT, find three options stated in the right part of the passage; the answer is the one that is missing or belongs to another stage.",
+   "trap": {
+    "bad": "the trapped gas expands quickly",
+    "badNote": "Gas also expands in paragraph 3, so it may seem to belong to rising only.",
+    "good": "the gluten strands grow longer",
+    "goodNote": "That happens during kneading, not in the oven."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Several kinds of bread are compared, and the best one is chosen.",
+   "A result is described, and then the stages that produce it are explained in order.",
+   "A common belief about baking is stated and then shown to be false.",
+   "The history of bread is traced from ancient times to the present."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 describes a light loaf full of holes, and paragraphs 2-4 explain in order the steps that produce it, ending with \"The final step\" in the oven.",
+  "ex": {
+   "hint": "P1 light loaf (result) → P2 yeast → P3 gluten → P4 oven (\"The final step\")",
+   "evidence": "The final step takes place in the oven.",
+   "keys": [
+    "The final step"
+   ],
+   "check": "Sum up each paragraph in a few words, then match the pattern.",
+   "why": "Paragraph 1 describes a light loaf full of holes, and paragraphs 2-4 explain in order the steps that produce it, ending with \"The final step\" in the oven.",
+   "ws": [
+    [
+     "This lightness does not happen by accident",
+     "a result that will be explained"
+    ],
+    [
+     "The final step",
+     "the steps are in order"
+    ]
+   ],
+   "others": {
+    "0": "Only one kind of bread is discussed; nothing is compared or ranked.",
+    "2": "No belief is presented as false; the passage simply explains a process.",
+    "3": "Only the first sentence mentions that bread is old; there is no history."
+   },
+   "rule": "For organization questions, label what each paragraph does and choose the option that matches the whole sequence.",
+   "trap": {
+    "bad": "The history of bread is traced",
+    "badNote": "The passage opens with \"one of the oldest prepared foods\".",
+    "good": "result, then stages in order",
+    "goodNote": "Look at what paragraphs 2-4 do, not only the first sentence."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain what the small holes inside a finished loaf actually are?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "The last sentence of paragraph 4 explains that the holes are the spaces left by the bubbles of gas.",
+  "ex": {
+   "hint": "holes = spaces where gas bubbles once were → last sentence of paragraph 4",
+   "evidence": "The small holes that remain inside the finished loaf are simply the spaces where the bubbles of gas once were.",
+   "keys": [
+    "small holes",
+    "the spaces where the bubbles of gas once were"
+   ],
+   "check": "Find where \"holes\" is not just mentioned but explained.",
+   "why": "The last sentence of paragraph 4 explains that the holes are the spaces left by the bubbles of gas.",
+   "ws": [
+    [
+     "once were",
+     "an explanation of what remains"
+    ],
+    [
+     "finished loaf",
+     "after baking"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 says a good loaf is full of small holes but does not explain what they are.",
+    "1": "Paragraph 2 explains how yeast produces gas; it does not mention holes.",
+    "2": "Paragraph 3 explains how gluten traps bubbles in the dough, but not the holes in the finished loaf."
+   },
+   "rule": "For location questions, separate a paragraph that only mentions a word from the one that actually explains it.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "It contains the words \"small holes\".",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 says what the holes are."
+   }
+  },
+  "passage": "R32-P1",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and research of Louis-Camille Maillard",
+   "A chemical process that makes cooked food turn brown",
+   "The health risks of frying starchy foods",
+   "The differences between boiling and searing meat"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces the Maillard reaction as the cause of browning, paragraph 2 explains its chemistry, paragraph 3 the conditions that speed it up, and paragraph 4 how it differs from caramelization and its drawbacks, so the whole passage is about this browning process.",
+  "ex": {
+   "hint": "Main idea → the idea in EVERY paragraph: the Maillard reaction = why food browns",
+   "evidence": "Much of this color, along with a great deal of flavor, comes from a set of chemical changes known as the Maillard reaction.",
+   "keys": [
+    "chemical changes",
+    "the Maillard reaction"
+   ],
+   "check": "Read the first sentence of each paragraph and find the topic they all share.",
+   "why": "Paragraph 1 introduces the Maillard reaction as the cause of browning, paragraph 2 explains its chemistry, paragraph 3 the conditions that speed it up, and paragraph 4 how it differs from caramelization and its drawbacks, so the whole passage is about this browning process.",
+   "ws": [
+    [
+     "known as the Maillard reaction",
+     "the topic is named in paragraph 1"
+    ],
+    [
+     "Several conditions affect",
+     "paragraph 3 = still the same reaction"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Maillard is mentioned in only one sentence of paragraph 1.",
+    "2": "Too narrow: acrylamide and fried potatoes appear only at the end of paragraph 4.",
+    "3": "Too narrow: boiled and seared meat are one example in paragraph 3."
+   },
+   "rule": "A main-idea answer must cover the whole passage. Reject options that match only one sentence or one paragraph.",
+   "trap": {
+    "bad": "The life and research of Louis-Camille Maillard",
+    "badNote": "The chemist's name is in the name of the reaction, so it looks central.",
+    "good": "A chemical process that makes cooked food turn brown",
+    "goodNote": "Every paragraph talks about the reaction itself, not the person."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"described\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "explained",
+   "invented",
+   "doubted",
+   "tasted"
+  ],
+  "answer": 0,
+  "explanation": "A chemist who studies a process and then \"describes\" it gives an account of how it works, so \"explained\" is the closest meaning.",
+  "ex": {
+   "hint": "\"described it ... while studying\" → a scientist reports what was observed → explained",
+   "evidence": "a French chemist who described it in the early twentieth century while studying how amino acids and sugars behave when they are heated together",
+   "keys": [
+    "described",
+    "while studying"
+   ],
+   "check": "Ask what a chemist does with a process under study.",
+   "why": "A chemist who studies a process and then \"describes\" it gives an account of how it works, so \"explained\" is the closest meaning.",
+   "ws": [
+    [
+     "while studying",
+     "scientific work → reporting results"
+    ]
+   ],
+   "others": {
+    "1": "A chemical reaction in food is not invented; it happens naturally, and Maillard only studied it.",
+    "2": "Nothing suggests Maillard questioned the reaction; the chemist studied and reported it.",
+    "3": "\"Tasted\" fits the kitchen theme but not the work of a chemist studying molecules."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep only the one that fits the whole sentence.",
+   "trap": {
+    "bad": "invented",
+    "badNote": "The reaction carries the chemist's name, so it sounds like Maillard created it.",
+    "good": "explained",
+    "goodNote": "The chemist was studying something that already happens, then gave an account of it."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": "described"
+ },
+ {
+  "id": "R32-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"noticeably\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "slightly",
+   "rarely",
+   "secretly",
+   "clearly"
+  ],
+  "answer": 3,
+  "explanation": "Because the reaction makes hundreds of different compounds, the foods taste very different, so the difference is one people can easily notice, which means \"clearly.\"",
+  "ex": {
+   "hint": "\"so many products\" → each food tastes different → a difference you can notice → clearly",
+   "evidence": "Because so many products are formed, the flavor of toasted bread differs noticeably from that of roasted coffee or fried onions",
+   "keys": [
+    "so many products",
+    "differs noticeably"
+   ],
+   "check": "Look at the cause given at the start of the sentence.",
+   "why": "Because the reaction makes hundreds of different compounds, the foods taste very different, so the difference is one people can easily notice, which means \"clearly.\"",
+   "ws": [
+    [
+     "Because so many products",
+     "cause → big, easy-to-notice difference"
+    ]
+   ],
+   "others": {
+    "0": "Opposite idea: \"slightly\" means a small difference, but the sentence stresses many different products.",
+    "1": "\"Rarely\" is about how often, not how much two flavors differ.",
+    "2": "Nothing is hidden; the flavors are meant to be noticed."
+   },
+   "rule": "Use the logic of the sentence (here a cause with \"Because\") to decide the direction and strength of the word's meaning.",
+   "trap": {
+    "bad": "slightly",
+    "badNote": "Readers may think bread, coffee and onions taste only a little different because the same chemistry is at work in each.",
+    "good": "clearly",
+    "goodNote": "\"Notice\" is inside the word: the difference is easy to notice."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": "noticeably"
+ },
+ {
+  "id": "R32-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"others\" in paragraph 2 refers to",
+  "options": [
+   "sugar molecules",
+   "amino acids",
+   "browned foods",
+   "compounds"
+  ],
+  "answer": 3,
+  "explanation": "The sentence divides the compounds into two groups: some give aroma, and others (other compounds) join to form brown molecules.",
+  "ex": {
+   "hint": "\"Some of these compounds ..., while others ...\" → some compounds / other compounds",
+   "evidence": "Some of these compounds give browned foods their rich, roasted aroma, while others link together to form large brown molecules that color the surface.",
+   "keys": [
+    "Some of these compounds",
+    "others"
+   ],
+   "check": "Find the \"Some ... others\" pair in the same sentence.",
+   "why": "The sentence divides the compounds into two groups: some give aroma, and others (other compounds) join to form brown molecules.",
+   "ws": [
+    [
+     "Some of these compounds ... others",
+     "a split of one group into two parts"
+    ]
+   ],
+   "others": {
+    "0": "Sugar molecules are in the first step of the reaction, not in this sentence's \"Some ... others\" pair.",
+    "1": "Amino acids are mentioned in the sentence before, but the pair here is about the products.",
+    "2": "\"Browned foods\" is the object of \"give\"; foods do not link together into molecules."
+   },
+   "rule": "\"Some ... others\" always splits ONE group: the noun after \"Some of\" is what \"others\" refers to.",
+   "trap": {
+    "bad": "browned foods",
+    "badNote": "It is the nearest plural noun before \"others.\"",
+    "good": "compounds",
+    "goodNote": "Only compounds can \"link together to form large brown molecules.\""
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": "others"
+ },
+ {
+  "id": "R32-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following foods is NOT mentioned in paragraph 2 as an example of the Maillard reaction?",
+  "options": [
+   "Grilled fish",
+   "Toasted bread",
+   "Roasted coffee",
+   "Fried onions"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 names toasted bread, roasted coffee and fried onions; grilled fish is not mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "NOT question → find the list in paragraph 2 and cross off each food in it",
+   "evidence": "the flavor of toasted bread differs noticeably from that of roasted coffee or fried onions, even though the same basic chemistry is at work in each",
+   "keys": [
+    "toasted bread",
+    "roasted coffee",
+    "fried onions"
+   ],
+   "check": "Find the sentence in paragraph 2 that lists several foods.",
+   "why": "Paragraph 2 names toasted bread, roasted coffee and fried onions; grilled fish is not mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "the same basic chemistry is at work in each",
+     "the list of examples"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"toasted bread\" is in the list.",
+    "2": "Stated: \"roasted coffee\" is in the list.",
+    "3": "Stated: \"fried onions\" is in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Toasted bread",
+    "badNote": "Bread is also in paragraph 1, so readers may think it is a different example.",
+    "good": "Grilled fish",
+    "goodNote": "The passage mentions a grilled steak, not fish; \"grilled\" is the look-alike word."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that meat cooked in boiling water",
+  "options": [
+   "browns more quickly than seared meat",
+   "reaches a higher temperature than fried meat",
+   "develops little browning on its surface",
+   "loses all of its amino acids"
+  ],
+  "answer": 2,
+  "explanation": "The reaction needs temperatures much higher than the boiling point of water, and boiled meat stays gray because its wet surface cannot get that hot, so it does not brown much.",
+  "ex": {
+   "hint": "\"boiled meat stays gray\" + surface stays near 100 °C → little browning",
+   "evidence": "This explains why boiled meat stays gray: as long as water covers the surface, the temperature there cannot rise much above 100 degrees Celsius.",
+   "keys": [
+    "boiled meat stays gray",
+    "cannot rise much above 100 degrees Celsius"
+   ],
+   "check": "Find what the paragraph says happens to boiled meat, and why.",
+   "why": "The reaction needs temperatures much higher than the boiling point of water, and boiled meat stays gray because its wet surface cannot get that hot, so it does not brown much.",
+   "ws": [
+    [
+     "stays gray",
+     "= does not turn brown"
+    ],
+    [
+     "cannot rise",
+     "limit on temperature → slow reaction"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: boiled meat stays gray, while searing is what browns meat.",
+    "1": "Opposite: water keeps the surface near 100 °C, lower than the temperatures that cause browning.",
+    "3": "Too strong: the passage never says boiling removes amino acids; it only explains the temperature limit."
+   },
+   "rule": "An inference must follow directly from stated facts. Reject options that reverse the facts or go far beyond them.",
+   "trap": {
+    "bad": "reaches a higher temperature than fried meat",
+    "badNote": "Readers connect \"boiling\" with very hot.",
+    "good": "develops little browning on its surface",
+    "goodNote": "The water limits the temperature, so the meat \"stays gray.\""
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why do cooks pat meat dry before searing it?",
+  "options": [
+   "To keep the juices inside the meat",
+   "To let the surface of the meat heat up quickly",
+   "To remove the extra salt from the meat",
+   "To make the surface of the meat alkaline"
+  ],
+  "answer": 1,
+  "explanation": "The passage says cooks dry the meat \"so that its surface can heat up rapidly,\" because water keeps the surface near 100 °C.",
+  "ex": {
+   "hint": "\"pat meat dry ... so that its surface can heat up rapidly\" → \"so that\" = purpose",
+   "evidence": "For this reason, cooks pat meat dry before searing it, so that its surface can heat up rapidly.",
+   "keys": [
+    "pat meat dry",
+    "so that its surface can heat up rapidly"
+   ],
+   "check": "Scan paragraph 3 for \"pat meat dry\" and read the words after \"so that.\"",
+   "why": "The passage says cooks dry the meat \"so that its surface can heat up rapidly,\" because water keeps the surface near 100 °C.",
+   "ws": [
+    [
+     "so that",
+     "signals the purpose"
+    ],
+    [
+     "For this reason",
+     "links to the water/temperature limit"
+    ]
+   ],
+   "others": {
+    "0": "Juices are never mentioned in the passage.",
+    "2": "Salt is never mentioned in the passage.",
+    "3": "An alkaline environment is a different factor, used with pretzel dough, not with drying meat."
+   },
+   "rule": "For a stated detail, find the key phrase from the question in the passage and read the sentence around it; the answer restates it.",
+   "trap": {
+    "bad": "To make the surface of the meat alkaline",
+    "badNote": "\"Alkaline\" is the next factor in the same paragraph.",
+    "good": "To let the surface of the meat heat up quickly",
+    "goodNote": "It restates \"so that its surface can heat up rapidly.\""
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that a food that contains sugar but no amino acids",
+  "options": [
+   "could caramelize but would not undergo the Maillard reaction",
+   "would brown at lower temperatures than foods with proteins",
+   "would produce large amounts of acrylamide when fried",
+   "would not change in color at any cooking temperature"
+  ],
+  "answer": 0,
+  "explanation": "The Maillard reaction needs both sugars and amino acids, but caramelization needs only sugar, so a food with sugar and no amino acids could caramelize but could not go through the Maillard reaction.",
+  "ex": {
+   "hint": "Caramelization = sugar alone; Maillard = sugar AND amino acids → no amino acids = no Maillard",
+   "evidence": "Caramelization involves sugar alone and generally requires even higher temperatures, whereas the Maillard reaction depends on both sugars and amino acids.",
+   "keys": [
+    "sugar alone",
+    "depends on both sugars and amino acids"
+   ],
+   "check": "Compare what each process needs, using the contrast word \"whereas.\"",
+   "why": "The Maillard reaction needs both sugars and amino acids, but caramelization needs only sugar, so a food with sugar and no amino acids could caramelize but could not go through the Maillard reaction.",
+   "ws": [
+    [
+     "whereas",
+     "contrast between the two processes"
+    ],
+    [
+     "depends on both",
+     "both are required"
+    ]
+   ],
+   "others": {
+    "1": "Opposite: caramelization, the only browning left, requires even higher temperatures.",
+    "2": "Acrylamide is linked to the Maillard reaction in starchy foods, which needs amino acids.",
+    "3": "Too strong: such a food could still caramelize and turn brown at high temperatures."
+   },
+   "rule": "Combine two stated facts to reach a conclusion the passage does not say in words; reject options that go too far.",
+   "trap": {
+    "bad": "would not change in color at any cooking temperature",
+    "badNote": "It seems logical if you forget caramelization.",
+    "good": "could caramelize but would not undergo the Maillard reaction",
+    "goodNote": "Sugar alone is enough for caramelization."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"welcome\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "familiar",
+   "visible",
+   "desirable",
+   "rapid"
+  ],
+  "answer": 2,
+  "explanation": "\"Although\" contrasts a good effect (more attractive) with a bad one (harmful products such as acrylamide), so \"not always welcome\" means not always wanted, that is, not always desirable.",
+  "ex": {
+   "hint": "\"Although ... more attractive, it is not always welcome\" → good side vs. bad side → desirable",
+   "evidence": "Although browning makes food more attractive, it is not always welcome.",
+   "keys": [
+    "Although",
+    "not always welcome"
+   ],
+   "check": "Use the contrast word \"Although\" and the problem described in the next sentence.",
+   "why": "\"Although\" contrasts a good effect (more attractive) with a bad one (harmful products such as acrylamide), so \"not always welcome\" means not always wanted, that is, not always desirable.",
+   "ws": [
+    [
+     "Although",
+     "contrast: good point vs. problem"
+    ],
+    [
+     "acrylamide",
+     "the problem that makes browning unwanted"
+    ]
+   ],
+   "others": {
+    "0": "Browning is common in cooking; the contrast is about whether it is good, not whether it is known.",
+    "1": "Browning is always visible; the sentence is about whether it is wanted.",
+    "3": "Speed is discussed in paragraph 3, not in this sentence."
+   },
+   "rule": "When a vocabulary word sits in a contrast (Although, but, however), choose the option that completes the contrast.",
+   "trap": {
+    "bad": "visible",
+    "badNote": "Browning is about color, so a word about seeing seems to fit.",
+    "good": "desirable",
+    "goodNote": "The next sentence gives a reason to NOT want browning."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": "welcome"
+ },
+ {
+  "id": "R32-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how Louis-Camille Maillard first discovered the reaction",
+   "why bakers dip pretzel dough in alkaline solutions",
+   "the temperatures needed for caramelization to occur",
+   "methods for limiting the formation of acrylamide in foods"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying researchers are studying ways to reduce harmful products such as acrylamide, so the next paragraph would most likely describe those methods.",
+  "ex": {
+   "hint": "Last sentence → \"researchers continue to study ways to reduce them\" → next: ways to reduce acrylamide",
+   "evidence": "researchers continue to study ways to reduce them",
+   "keys": [
+    "study ways to reduce them"
+   ],
+   "check": "Read the very last sentence and ask what it promises to talk about next.",
+   "why": "The passage ends by saying researchers are studying ways to reduce harmful products such as acrylamide, so the next paragraph would most likely describe those methods.",
+   "ws": [
+    [
+     "continue to study ways to reduce",
+     "points forward to methods"
+    ]
+   ],
+   "others": {
+    "0": "Maillard's discovery was covered in paragraph 1; the passage has moved on.",
+    "1": "Pretzels were already explained in paragraph 3.",
+    "2": "Caramelization temperatures were mentioned at the start of paragraph 4 and are not where the passage ends."
+   },
+   "rule": "The following topic continues the idea in the LAST sentence; topics already covered earlier are wrong.",
+   "trap": {
+    "bad": "the temperatures needed for caramelization to occur",
+    "badNote": "Caramelization is in the same paragraph, so it feels like the current topic.",
+    "good": "methods for limiting the formation of acrylamide in foods",
+    "goodNote": "The final words \"ways to reduce them\" point straight to it."
+   }
+  },
+  "passage": "R32-P2",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The scientific principles that allow machines to produce cold",
+   "How ways of keeping food cold developed and changed eating habits",
+   "The rise and decline of the ice trade in New England",
+   "Traditional methods of preserving meat and vegetables"
+  ],
+  "answer": 1,
+  "explanation": "Each paragraph describes one stage in keeping food cold, from preservation without cooling to the electric refrigerator, and the last paragraph explains how these changes affected what and how people ate.",
+  "ex": {
+   "hint": "Passage moves: no cooling → natural ice → machines → electric refrigerator and its effects on diet",
+   "evidence": "The electric household refrigerator appeared in the early twentieth century and spread rapidly once prices fell in the 1920s and 1930s. Its effects on daily life were profound.",
+   "keys": [
+    "electric household refrigerator",
+    "Its effects on daily life were profound"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "Each paragraph describes one stage in keeping food cold, from preservation without cooling to the electric refrigerator, and the last paragraph explains how these changes affected what and how people ate.",
+   "ws": [
+    [
+     "Before the age of mechanical cooling",
+     "starting point of a historical sequence"
+    ],
+    [
+     "Its effects on daily life",
+     "the passage's focus on how eating changed"
+    ]
+   ],
+   "others": {
+    "0": "Machines that compress and expand a gas are mentioned in only one sentence of paragraph 3; the passage does not explain the science.",
+    "2": "The New England ice trade is the topic of paragraph 2 only, and its decline is not described in detail.",
+    "3": "Salting, smoking, drying, and pickling appear only in paragraph 1 as the situation before cooling."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph; options that match a single paragraph are too narrow.",
+   "trap": {
+    "bad": "The rise and decline of the ice trade",
+    "badNote": "Paragraph 2 is long and detailed, so it feels like the main subject.",
+    "good": "How food cooling developed and changed eating",
+    "goodNote": "Only this option fits paragraphs 1, 2, 3 and 4 together."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"consumed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "purchased",
+   "prepared",
+   "eaten",
+   "preserved"
+  ],
+  "answer": 2,
+  "explanation": "Fresh milk, fish, and fruit spoil fast without cooling, so they had to be eaten soon; the next clause even uses \"ate.\"",
+  "ex": {
+   "hint": "\"had to be consumed within a day or two\" → food must be eaten quickly",
+   "evidence": "Fresh milk, fish, and fruit had to be consumed within a day or two, so most people ate what was grown or caught close to home",
+   "keys": [
+    "had to be consumed within a day or two",
+    "most people ate"
+   ],
+   "check": "Put each option in place of \"consumed\" and see which fits food that spoils quickly.",
+   "why": "Fresh milk, fish, and fruit spoil fast without cooling, so they had to be eaten soon; the next clause even uses \"ate.\"",
+   "ws": [
+    [
+     "within a day or two",
+     "a time limit before spoiling"
+    ],
+    [
+     "ate",
+     "same meaning as the tested word"
+    ]
+   ],
+   "others": {
+    "0": "Buying food does not stop it from spoiling; the time limit is about eating it before it goes bad.",
+    "1": "Preparing food is not the point; the problem is that the food would spoil if it were kept.",
+    "3": "Preserved is the opposite idea here: these foods could not be kept, so they had to be eaten quickly."
+   },
+   "rule": "For vocabulary questions, use the sentence and the words around it; a nearby synonym (here \"ate\") often confirms the meaning.",
+   "trap": {
+    "bad": "preserved",
+    "badNote": "The paragraph is about preserving food, so the word seems to fit the topic.",
+    "good": "eaten",
+    "goodNote": "Foods that could not be preserved had to be eaten within a day or two."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": "consumed"
+ },
+ {
+  "id": "R32-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "large blocks of ice",
+   "workers in New England",
+   "frozen lakes and ponds",
+   "insulated icehouses"
+  ],
+  "answer": 0,
+  "explanation": "The workers cut large blocks of ice and then packed those blocks in sawdust so they would melt more slowly.",
+  "ex": {
+   "hint": "\"cut large blocks ... packed them in sawdust\" → them = the blocks",
+   "evidence": "Each winter, workers in New England cut large blocks from frozen lakes and ponds, packed them in sawdust to slow melting, and stored them in insulated icehouses.",
+   "keys": [
+    "cut large blocks",
+    "packed them in sawdust"
+   ],
+   "check": "Find the plural noun before \"them\" that could be packed in sawdust to slow melting.",
+   "why": "The workers cut large blocks of ice and then packed those blocks in sawdust so they would melt more slowly.",
+   "ws": [
+    [
+     "to slow melting",
+     "only ice can melt, so them = blocks of ice"
+    ]
+   ],
+   "others": {
+    "1": "The workers are the ones doing the packing, the subject of the verbs, not the thing packed.",
+    "2": "Lakes and ponds cannot be packed in sawdust; the blocks were cut from them.",
+    "3": "The icehouses come later in the sentence and are where the blocks were stored, not what was packed."
+   },
+   "rule": "Replace the pronoun with each option; the right one agrees in number and makes sense with the verb (\"packed ___ in sawdust to slow melting\").",
+   "trap": {
+    "bad": "frozen lakes and ponds",
+    "badNote": "It is the plural noun closest to \"them.\"",
+    "good": "large blocks of ice",
+    "goodNote": "Only blocks of ice can be packed in sawdust and melt."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": "packed them"
+ },
+ {
+  "id": "R32-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, how did an icebox keep food cold?",
+  "options": [
+   "Its tin or zinc walls froze the food placed inside it.",
+   "It was filled with sawdust that blocked warm air.",
+   "Cold air from ice placed above the food flowed down over it.",
+   "The iceman packed fresh ice around the food every day."
+  ],
+  "answer": 2,
+  "explanation": "The ice sat in the upper part of the icebox, and its cold air moved down onto the food kept underneath.",
+  "ex": {
+   "hint": "ice in \"an upper compartment\" + cold air \"sank over the food stored below\"",
+   "evidence": "a wooden icebox lined with tin or zinc held a block of ice in an upper compartment, and the cold air from the melting ice sank over the food stored below",
+   "keys": [
+    "upper compartment",
+    "sank over the food stored below"
+   ],
+   "check": "Find the sentence about the icebox and notice where the ice and the food were placed.",
+   "why": "The ice sat in the upper part of the icebox, and its cold air moved down onto the food kept underneath.",
+   "ws": [
+    [
+     "upper compartment",
+     "the ice was above"
+    ],
+    [
+     "below",
+     "the food was underneath"
+    ]
+   ],
+   "others": {
+    "0": "Tin or zinc lined the box, but the passage does not say the walls froze anything; the ice did the cooling.",
+    "1": "Sawdust was used to pack ice blocks during storage, not inside the household icebox.",
+    "3": "The iceman delivered blocks several times a week, not every day, and he did not pack ice around the food."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning; reject options that mix in details from other sentences.",
+   "trap": {
+    "bad": "It was filled with sawdust",
+    "badNote": "Sawdust appears in the same paragraph in connection with keeping ice cold.",
+    "good": "Cold air from ice above flowed down",
+    "goodNote": "The icebox sentence says the ice was in an upper compartment and the cold air sank."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a destination for ice from New England?",
+  "options": [
+   "cities in the United States",
+   "ports in Europe",
+   "the Caribbean",
+   "Asia"
+  ],
+  "answer": 1,
+  "explanation": "The sentence names cities in the United States, the Caribbean, and Asia as destinations; Europe is not mentioned in the passage.",
+  "ex": {
+   "hint": "Listed: United States, Caribbean, Asia → Europe is not there",
+   "evidence": "Merchants then shipped the ice by rail and by sea to cities across the United States and even to ports in the Caribbean and Asia.",
+   "keys": [
+    "cities across the United States",
+    "the Caribbean and Asia"
+   ],
+   "check": "Find the list of destinations and cross out each option that appears in it.",
+   "why": "The sentence names cities in the United States, the Caribbean, and Asia as destinations; Europe is not mentioned in the passage.",
+   "ws": [
+    [
+     "shipped the ice",
+     "introduces the list of destinations"
+    ],
+    [
+     "even to ports",
+     "adds far-away places to the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"to cities across the United States.\"",
+    "2": "Stated: \"to ports in the Caribbean.\"",
+    "3": "Stated: \"and Asia.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; check each one off and choose the one left over.",
+   "trap": {
+    "bad": "Asia",
+    "badNote": "Asia seems too far away for ice to travel, so it looks like the one not mentioned.",
+    "good": "ports in Europe",
+    "goodNote": "The passage names ports only in the Caribbean and Asia; Europe is not mentioned."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"the iceman\" in paragraph 2?",
+  "options": [
+   "To explain why natural ice often carried disease",
+   "To show that ice was too costly for most families",
+   "To introduce the inventors of cooling machines",
+   "To show how ice delivery became part of everyday city life"
+  ],
+  "answer": 3,
+  "explanation": "By saying the iceman came several times a week and was familiar in neighborhoods, the author shows how common ice delivery had become in ordinary urban life.",
+  "ex": {
+   "hint": "\"became a familiar figure in city neighborhoods\" → ice was part of daily life",
+   "evidence": "The iceman, who delivered fresh blocks several times a week, became a familiar figure in city neighborhoods.",
+   "keys": [
+    "delivered fresh blocks several times a week",
+    "a familiar figure in city neighborhoods"
+   ],
+   "check": "Ask what the sentence about the iceman adds to the paragraph's description of the ice trade.",
+   "why": "By saying the iceman came several times a week and was familiar in neighborhoods, the author shows how common ice delivery had become in ordinary urban life.",
+   "ws": [
+    [
+     "familiar figure",
+     "something seen regularly in daily life"
+    ],
+    [
+     "several times a week",
+     "a routine, frequent service"
+    ]
+   ],
+   "others": {
+    "0": "Disease from polluted ice is discussed in paragraph 3, not in connection with the iceman.",
+    "1": "The passage says nothing about the price of ice; regular delivery suggests many homes used it.",
+    "2": "The inventors appear in paragraph 3; the iceman delivered ice and did not invent machines."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in its paragraph, not just what it says.",
+   "trap": {
+    "bad": "To explain why natural ice carried disease",
+    "badNote": "The next paragraph begins with the problems of natural ice, so it seems connected.",
+    "good": "To show ice delivery was part of everyday life",
+    "goodNote": "The iceman sentence is about routine delivery and familiarity, not problems."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": "The iceman"
+ },
+ {
+  "id": "R32-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, why did inventors turn to machines that produced cold?",
+  "options": [
+   "Breweries refused to buy ice that was cut from rivers.",
+   "Electric refrigerators had become too expensive to build.",
+   "New England had run out of lakes that could be harvested.",
+   "Natural ice was unreliable and was sometimes unsafe."
+  ],
+  "answer": 3,
+  "explanation": "A mild winter could ruin the harvest (unreliable) and ice from polluted rivers could carry disease (unsafe), and \"therefore\" shows these problems led inventors to machines.",
+  "ex": {
+   "hint": "\"drawbacks\" (mild winter, polluted rivers) + \"therefore\" → machines",
+   "evidence": "Natural ice, however, had serious drawbacks. A mild winter could ruin the harvest, and ice cut from polluted rivers sometimes carried disease. Inventors therefore turned to machines",
+   "keys": [
+    "A mild winter could ruin the harvest",
+    "sometimes carried disease",
+    "therefore"
+   ],
+   "check": "Look for the cause-and-effect word before \"turned to machines\" and read what comes just before it.",
+   "why": "A mild winter could ruin the harvest (unreliable) and ice from polluted rivers could carry disease (unsafe), and \"therefore\" shows these problems led inventors to machines.",
+   "ws": [
+    [
+     "therefore",
+     "the reason comes just before"
+    ],
+    [
+     "drawbacks",
+     "introduces the problems"
+    ]
+   ],
+   "others": {
+    "0": "Breweries are mentioned only as places that used the new machines, not as refusing ice.",
+    "1": "Electric refrigerators came later, in paragraph 4, and the passage says their prices fell.",
+    "2": "The passage says a mild winter could ruin a harvest, not that the lakes were used up."
+   },
+   "rule": "For \"why\" detail questions, look for signal words such as therefore, because, or so, and read the reason right before or after them.",
+   "trap": {
+    "bad": "Breweries refused to buy river ice",
+    "badNote": "Breweries and polluted rivers both appear in paragraph 3.",
+    "good": "Natural ice was unreliable and sometimes unsafe",
+    "goodNote": "Both problems are listed right before \"therefore.\""
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before refrigerated railroad cars were used,",
+  "options": [
+   "fresh beef from Chicago could not easily be sold in East Coast markets",
+   "most beef in the United States was slaughtered on the East Coast",
+   "meatpacking plants in Chicago depended on breweries for ice",
+   "East Coast markets sold only salted or smoked beef from Europe"
+  ],
+  "answer": 0,
+  "explanation": "If the cars made it possible for Chicago beef to arrive unspoiled, then without them such beef would usually spoil before it reached East Coast markets.",
+  "ex": {
+   "hint": "Cars \"allowed\" beef to reach the East Coast \"without spoiling\" → before, it spoiled on the way",
+   "evidence": "allowed beef slaughtered in Chicago to reach markets on the East Coast without spoiling",
+   "keys": [
+    "allowed",
+    "without spoiling"
+   ],
+   "check": "Ask what \"allowed\" implies was not possible before the refrigerated cars.",
+   "why": "If the cars made it possible for Chicago beef to arrive unspoiled, then without them such beef would usually spoil before it reached East Coast markets.",
+   "ws": [
+    [
+     "allowed",
+     "something new became possible"
+    ],
+    [
+     "without spoiling",
+     "the earlier problem was spoilage"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not say where most beef was slaughtered; it mentions only beef from Chicago.",
+    "2": "Breweries and meatpacking plants both used cooling machines, but nothing links them as suppliers of ice.",
+    "3": "Europe is never mentioned, and \"only\" goes far beyond what the passage supports."
+   },
+   "rule": "An inference must follow directly from the passage; a word like \"allowed\" implies that the thing was hard or impossible before.",
+   "trap": {
+    "bad": "only salted or smoked beef from Europe",
+    "badNote": "Salting and smoking appear in paragraph 1, so it sounds connected.",
+    "good": "Chicago beef could not easily reach East Coast markets fresh",
+    "goodNote": "It is the direct opposite of what the new cars \"allowed.\""
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"profound\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "temporary",
+   "far-reaching",
+   "surprising",
+   "harmful"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph lists major, lasting changes in shopping, diet, and health, so \"profound\" means deep and far-reaching.",
+  "ex": {
+   "hint": "\"effects ... were profound\" followed by many big changes → far-reaching",
+   "evidence": "Its effects on daily life were profound. Families no longer needed to shop every day",
+   "keys": [
+    "Its effects on daily life were profound",
+    "no longer needed to shop every day"
+   ],
+   "check": "Read the sentences after \"profound\" and judge how big the changes they describe are.",
+   "why": "The paragraph lists major, lasting changes in shopping, diet, and health, so \"profound\" means deep and far-reaching.",
+   "ws": [
+    [
+     "no longer",
+     "a lasting change in habits"
+    ],
+    [
+     "Perhaps most important",
+     "more large effects follow"
+    ]
+   ],
+   "others": {
+    "0": "The changes lasted, such as the growth of supermarkets, so they were not temporary.",
+    "2": "The author stresses the size of the effects, not that anyone was surprised by them.",
+    "3": "The effects described are positive, such as fewer illnesses, not harmful."
+   },
+   "rule": "When a word describes something that the next sentences explain, use those examples to judge the word's meaning.",
+   "trap": {
+    "bad": "surprising",
+    "badNote": "Big changes can be surprising, so it seems to fit the mood.",
+    "good": "far-reaching",
+    "goodNote": "The examples show how wide and deep the effects were, not how unexpected."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": "profound"
+ },
+ {
+  "id": "R32-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward household refrigeration in paragraph 4?",
+  "options": [
+   "Skeptical",
+   "Indifferent",
+   "Appreciative",
+   "Nostalgic"
+  ],
+  "answer": 2,
+  "explanation": "The author praises refrigeration for reducing illness and calls it a \"remarkable\" advance, which shows appreciation of its benefits.",
+  "ex": {
+   "hint": "\"remarkable advances in public health\" → positive, appreciative",
+   "evidence": "Perhaps most important, refrigeration sharply reduced illnesses caused by spoiled food, making it one of the quiet but remarkable advances in public health.",
+   "keys": [
+    "sharply reduced illnesses",
+    "remarkable advances in public health"
+   ],
+   "check": "Look for evaluative words such as \"remarkable\" and \"most important\" that reveal the author's feelings.",
+   "why": "The author praises refrigeration for reducing illness and calls it a \"remarkable\" advance, which shows appreciation of its benefits.",
+   "ws": [
+    [
+     "remarkable",
+     "strong positive judgment"
+    ],
+    [
+     "Perhaps most important",
+     "the author values this benefit"
+    ]
+   ],
+   "others": {
+    "0": "The author does not doubt the benefits; every effect mentioned is presented as real and good.",
+    "1": "Words like \"profound\" and \"remarkable\" show the author cares; the tone is not neutral or uninterested.",
+    "3": "Nostalgic would mean longing for the past, but the author presents the change from the past as an improvement."
+   },
+   "rule": "For tone questions, collect the author's judgment words (adjectives and phrases like \"most important\") and choose the option that matches them.",
+   "trap": {
+    "bad": "Nostalgic",
+    "badNote": "The passage is about history, so a longing-for-the-past tone seems possible.",
+    "good": "Appreciative",
+    "goodNote": "The author praises the new technology rather than missing the old ways."
+   }
+  },
+  "passage": "R32-P3",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The wars that led France to reward new inventions",
+   "The research of Louis Pasteur on food spoilage",
+   "The origins and early development of food canning",
+   "The reasons canned food became popular with civilians"
+  ],
+  "answer": 2,
+  "explanation": "The passage moves from the need for better preservation to Appert's bottling method, its scientific explanation, and the first tin cans, so it traces how canning began and developed.",
+  "ex": {
+   "hint": "P1 = the problem + prize; P2 = Appert's method; P3 = prize + why it worked; P4 = tin cans → the birth of canning",
+   "evidence": "its government offered a substantial cash prize to anyone who could devise a better way of preserving food for its soldiers and sailors",
+   "keys": [
+    "a better way of preserving food"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what topic links all four.",
+   "why": "The passage moves from the need for better preservation to Appert's bottling method, its scientific explanation, and the first tin cans, so it traces how canning began and developed.",
+   "ws": [
+    [
+     "The prize attracted the attention of Nicolas Appert",
+     "paragraph 2 introduces the inventor"
+    ],
+    [
+     "Appert's glass containers, however",
+     "paragraph 4 shows the next step: tin cans"
+    ]
+   ],
+   "others": {
+    "0": "The wars are only the background in paragraph 1; the passage is about the preservation method, not the wars.",
+    "1": "Pasteur appears in one sentence of paragraph 3 to explain why Appert's method worked; he is not the main subject.",
+    "3": "The last sentence says canned food remained a costly novelty for civilians; its popularity is not discussed."
+   },
+   "rule": "The main idea must fit every paragraph. An answer built on a single sentence is too narrow.",
+   "trap": {
+    "bad": "The research of Louis Pasteur on food spoilage",
+    "badNote": "Pasteur is a famous name and his finding sounds important.",
+    "good": "How canning began and developed",
+    "goodNote": "Pasteur fills one sentence; Appert and canning fill the whole passage."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"acute\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "recent",
+   "puzzling",
+   "temporary",
+   "severe"
+  ],
+  "answer": 3,
+  "explanation": "Armies and navies had to feed many people far from any food supply for long periods, so the problem was especially serious for them; acute means severe.",
+  "ex": {
+   "hint": "\"especially acute for armies\" that feed thousands \"for months at a time\" → the problem was worst for them = severe",
+   "evidence": "The problem was especially acute for armies and navies, which had to feed thousands of men far from farms and markets for months at a time.",
+   "keys": [
+    "especially acute",
+    "feed thousands of men far from farms and markets"
+   ],
+   "check": "Read the reason given after \"which\": why would the problem matter more to armies and navies?",
+   "why": "Armies and navies had to feed many people far from any food supply for long periods, so the problem was especially serious for them; acute means severe.",
+   "ws": [
+    [
+     "especially",
+     "the problem was greater for this group"
+    ],
+    [
+     "far from farms and markets",
+     "explains why it was worse"
+    ]
+   ],
+   "others": {
+    "0": "The first sentence calls the problem persistent \"for most of human history\", so it was not recent.",
+    "1": "The passage does not say armies found the problem hard to understand; they simply suffered from it more.",
+    "2": "The problem lasted for months at a time and for centuries; nothing suggests it was temporary."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that fits the reason the sentence gives.",
+   "trap": {
+    "bad": "puzzling",
+    "badNote": "A \"problem\" is often something to solve, so puzzling seems to fit.",
+    "good": "severe",
+    "goodNote": "The \"which\" clause explains why the problem was worse, not why it was confusing."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": "acute"
+ },
+ {
+  "id": "R32-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"painstaking\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "expensive",
+   "secretive",
+   "hurried",
+   "extremely careful"
+  ],
+  "answer": 3,
+  "explanation": "Appert spent years testing and retesting his ideas, which describes work done with great care and effort; painstaking means extremely careful.",
+  "ex": {
+   "hint": "\"painstaking trial and error\" after \"years experimenting\" → slow, thorough work = extremely careful",
+   "evidence": "a Parisian confectioner who had already spent years experimenting with ways of storing food. Through painstaking trial and error, he arrived at a procedure",
+   "keys": [
+    "spent years experimenting",
+    "painstaking trial and error"
+   ],
+   "check": "Look at how long Appert worked and how he worked before the word.",
+   "why": "Appert spent years testing and retesting his ideas, which describes work done with great care and effort; painstaking means extremely careful.",
+   "ws": [
+    [
+     "spent years experimenting",
+     "long, patient effort"
+    ],
+    [
+     "trial and error",
+     "repeated testing"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about the cost of Appert's experiments.",
+    "1": "Appert later made his technique public; nothing suggests he worked in secret.",
+    "2": "Years of experiments are the opposite of hurried work."
+   },
+   "rule": "Use the surrounding clues (time, effort, result) to choose the meaning; do not pick a word just because it sounds like part of the original (\"pain\").",
+   "trap": {
+    "bad": "expensive",
+    "badNote": "\"Pain\" suggests something that costs a lot, in money or effort.",
+    "good": "extremely careful",
+    "goodNote": "\"Years experimenting\" + \"trial and error\" describe careful, thorough work."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": "painstaking"
+ },
+ {
+  "id": "R32-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"opened them\" in paragraph 2 refers to",
+  "options": [
+   "naval officials",
+   "the sealed bottles",
+   "long voyages",
+   "Appert's methods"
+  ],
+  "answer": 1,
+  "explanation": "The officials carried the bottles and later opened them to find the food inside, so \"them\" means the sealed bottles.",
+  "ex": {
+   "hint": "They carried the bottles ... and opened them → what was carried and then opened = the bottles",
+   "evidence": "they carried the bottles on long voyages and opened them months later, discovering that the meat, vegetables, and soups inside were still wholesome",
+   "keys": [
+    "carried the bottles",
+    "opened them months later"
+   ],
+   "check": "Find the plural noun just before \"them\" that can be opened and has food inside.",
+   "why": "The officials carried the bottles and later opened them to find the food inside, so \"them\" means the sealed bottles.",
+   "ws": [
+    [
+     "inside",
+     "what was opened held food"
+    ]
+   ],
+   "others": {
+    "0": "The naval officials are the ones doing the opening (\"they\"), not the thing opened.",
+    "2": "A voyage cannot be opened, and the food was not \"inside\" the voyages.",
+    "3": "The officials tested the method, but a method is not something with soups inside it."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; only the true antecedent keeps the sentence logical.",
+   "trap": {
+    "bad": "long voyages",
+    "badNote": "It is the plural noun nearest to \"them\".",
+    "good": "the sealed bottles",
+    "goodNote": "Only bottles can be opened and hold meat and soups \"inside\"."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": "opened them"
+ },
+ {
+  "id": "R32-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of Appert's procedure?",
+  "options": [
+   "Adding salt to the food",
+   "Sealing the bottles with corks",
+   "Heating the bottles in boiling water",
+   "Packing the food into glass bottles"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 lists packing, corking and boiling, but salt is never part of Appert's method; salting is one of the traditional techniques in paragraph 1.",
+  "ex": {
+   "hint": "Procedure = pack in glass → cork + wire + wax → boil. Salt belongs to the old methods in paragraph 1",
+   "evidence": "Food was packed into thick glass bottles, which were sealed tightly with corks held in place by wire and wax. The sealed bottles were then immersed in boiling water",
+   "keys": [
+    "packed into thick glass bottles",
+    "sealed tightly with corks",
+    "immersed in boiling water"
+   ],
+   "check": "Find the sentences in paragraph 2 that describe the steps, and tick off each option you find.",
+   "why": "Paragraph 2 lists packing, corking and boiling, but salt is never part of Appert's method; salting is one of the traditional techniques in paragraph 1.",
+   "ws": [
+    [
+     "Food was packed into",
+     "start of the list of steps"
+    ],
+    [
+     "then immersed",
+     "a later step in the procedure"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the bottles \"were sealed tightly with corks held in place by wire and wax\".",
+    "2": "Stated: \"The sealed bottles were then immersed in boiling water\".",
+    "3": "Stated: \"Food was packed into thick glass bottles\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one left over is the answer. Watch for an idea taken from another part of the passage.",
+   "trap": {
+    "bad": "Sealing the bottles with corks",
+    "badNote": "The corks sit inside a long clause about wire and wax, so they are easy to miss, while salting is a word you remember from paragraph 1.",
+    "good": "Adding salt to the food",
+    "goodNote": "Salting is a traditional method in paragraph 1, not a step in Appert's procedure."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that in Appert's time it was not yet understood that",
+  "options": [
+   "heat could help slow the spoiling of food",
+   "tiny living organisms cause most spoilage",
+   "food could be stored in sealed glass bottles",
+   "an invention could be described in a book"
+  ],
+  "answer": 1,
+  "explanation": "If Pasteur showed the role of microorganisms about fifty years after Appert, that fact was not yet known in Appert's time; Appert himself thought heat and the lack of air were the cause.",
+  "ex": {
+   "hint": "\"without understanding why\" + \"Only about half a century later did ... Pasteur show\" → the germ cause was unknown then",
+   "evidence": "Only about half a century later did the research of Louis Pasteur show that spoilage is caused largely by microorganisms",
+   "keys": [
+    "Only about half a century later",
+    "caused largely by microorganisms"
+   ],
+   "check": "Look for what was discovered only after Appert's work.",
+   "why": "If Pasteur showed the role of microorganisms about fifty years after Appert, that fact was not yet known in Appert's time; Appert himself thought heat and the lack of air were the cause.",
+   "ws": [
+    [
+     "without understanding why",
+     "Appert lacked the explanation"
+    ],
+    [
+     "Only about half a century later",
+     "the explanation came much later"
+    ]
+   ],
+   "others": {
+    "0": "Appert already used heat and believed it prevented spoiling, so this was understood.",
+    "2": "Appert stored food in sealed glass bottles himself, so this was clearly known.",
+    "3": "Appert published a detailed account of his technique in 1810, so this was possible then."
+   },
+   "rule": "An inference must follow from the passage's words; check that each wrong option is contradicted by a fact the passage states.",
+   "trap": {
+    "bad": "heat could help slow the spoiling of food",
+    "badNote": "Pasteur's finding also involves heat, so it seems new.",
+    "good": "tiny living organisms cause most spoilage",
+    "goodNote": "Appert used heat already; what he lacked was the idea of microorganisms."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, Peter Durand is known for",
+  "options": [
+   "inventing the first practical can opener",
+   "patenting a process that used tin-plated iron containers",
+   "opening the first canning factory in France",
+   "improving the glass bottles that Appert had used"
+  ],
+  "answer": 1,
+  "explanation": "The passage says Durand patented a process like Appert's that used containers of tin-plated iron, which is a restatement of the correct option.",
+  "ex": {
+   "hint": "Durand → \"patented a similar process that used containers made of tin-plated iron\"",
+   "evidence": "In Britain, Peter Durand soon patented a similar process that used containers made of tin-plated iron",
+   "keys": [
+    "Peter Durand soon patented",
+    "tin-plated iron"
+   ],
+   "check": "Scan paragraph 4 for the name Durand and read that sentence.",
+   "why": "The passage says Durand patented a process like Appert's that used containers of tin-plated iron, which is a restatement of the correct option.",
+   "ws": [
+    [
+     "however",
+     "paragraph 4 turns to a weakness of glass"
+    ],
+    [
+     "In Britain",
+     "the next development happened outside France"
+    ]
+   ],
+   "others": {
+    "0": "The passage says a practical can opener came decades later and does not credit Durand with it.",
+    "2": "Durand worked in Britain, and the factories mentioned were British, not French.",
+    "3": "Durand replaced glass with tin-plated iron; he did not improve the glass bottles."
+   },
+   "rule": "For stated detail questions, scan for the key name, then choose the option that restates that sentence; reject options that mix in details from nearby sentences.",
+   "trap": {
+    "bad": "improving the glass bottles that Appert had used",
+    "badNote": "The paragraph begins with Appert's glass containers, so it seems Durand fixed them.",
+    "good": "a process with tin-plated iron containers",
+    "goodNote": "Durand changed the material; he did not improve the glass."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A need is described, followed by one person's solution, its explanation, and later improvements",
+   "Two national methods of preserving food are compared and one is judged superior",
+   "A scientific theory is presented and then tested against historical evidence",
+   "Several causes of food spoilage are listed in order of their importance"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 presents the need for better preservation, paragraph 2 Appert's solution, paragraph 3 the later scientific explanation, and paragraph 4 the improvement of tin cans.",
+  "ex": {
+   "hint": "P1 need/prize → P2 Appert's solution → P3 why it worked → P4 tin cans = need, solution, explanation, improvement",
+   "evidence": "Appert's success thus illustrates how a practical invention can precede, rather than follow, the scientific theory that explains it.",
+   "keys": [
+    "a practical invention can precede",
+    "the scientific theory that explains it"
+   ],
+   "check": "Write a two-word label for each paragraph, then match the sequence of labels to an option.",
+   "why": "Paragraph 1 presents the need for better preservation, paragraph 2 Appert's solution, paragraph 3 the later scientific explanation, and paragraph 4 the improvement of tin cans.",
+   "ws": [
+    [
+     "The prize attracted",
+     "from the problem to the solution"
+    ],
+    [
+     "Only about half a century later",
+     "the explanation comes later"
+    ],
+    [
+     "however",
+     "paragraph 4 turns to a weakness and its fix"
+    ]
+   ],
+   "others": {
+    "1": "British cans are presented as a development of Appert's idea, not as a rival method judged better or worse.",
+    "2": "The passage starts with a practical problem, and the theory comes after the invention, not before it.",
+    "3": "Only one cause of spoilage (microorganisms) is named, and it appears in a single paragraph."
+   },
+   "rule": "For organization questions, label each paragraph's job first, then choose the option whose order matches all the labels.",
+   "trap": {
+    "bad": "A scientific theory ... tested against historical evidence",
+    "badNote": "Pasteur's research and Appert's history both appear, so this sounds right.",
+    "good": "Need → solution → explanation → improvement",
+    "goodNote": "The author stresses that the invention came before the theory."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Nicolas Appert can best be described as",
+  "options": [
+   "dismissive, because his explanation of his method was mistaken",
+   "neutral, because the author offers no judgment of his work",
+   "critical, because his bottles were too fragile to be useful",
+   "admiring, while noting the limits of his understanding"
+  ],
+  "answer": 3,
+  "explanation": "The author praises Appert's method as \"ingenious\" and calls his success remarkable, yet also points out that he did not know why the method worked.",
+  "ex": {
+   "hint": "\"ingenious in its simplicity\" + \"Remarkably\" = praise; \"without understanding why\" = a limit",
+   "evidence": "Remarkably, he had achieved his results without understanding why they worked.",
+   "keys": [
+    "Remarkably",
+    "without understanding why they worked"
+   ],
+   "check": "Look for evaluative words the author uses about Appert and his method.",
+   "why": "The author praises Appert's method as \"ingenious\" and calls his success remarkable, yet also points out that he did not know why the method worked.",
+   "ws": [
+    [
+     "ingenious in its simplicity",
+     "praise for the method"
+    ],
+    [
+     "Remarkably",
+     "the author is impressed"
+    ],
+    [
+     "without understanding why",
+     "a limitation is noted"
+    ]
+   ],
+   "others": {
+    "0": "The author mentions the mistaken explanation but calls his achievement remarkable, so the tone is not dismissive.",
+    "1": "Words such as \"ingenious\" and \"Remarkably\" show a clear positive judgment.",
+    "2": "The bottles were fragile, but naval tests showed they worked, and the author does not criticize Appert for it."
+   },
+   "rule": "For tone questions, collect the author's judgment words (adjectives and adverbs) and choose the option that matches all of them, including any mixed feelings.",
+   "trap": {
+    "bad": "dismissive, because his explanation was mistaken",
+    "badNote": "The passage does say Appert's theory was wrong.",
+    "good": "admiring, with a noted limitation",
+    "goodNote": "\"Remarkably\" shows the author is impressed despite the mistaken theory."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the life of Nicolas Appert before he became a confectioner",
+   "the experiments Louis Pasteur performed on microorganisms",
+   "how the mass production of cans made canned food affordable",
+   "the traditional methods of drying, salting, and smoking food"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying canned food became an everyday staple only after can making was mechanized, so the next paragraph most likely explains how mass production lowered the cost.",
+  "ex": {
+   "hint": "Last sentence: \"had to await the mechanization of can manufacturing later in the century\" → next = machines make cans cheap",
+   "evidence": "canned food long remained a costly novelty for most civilians, and its transformation into an everyday staple had to await the mechanization of can manufacturing later in the century",
+   "keys": [
+    "costly novelty",
+    "had to await the mechanization of can manufacturing"
+   ],
+   "check": "Read the last sentence of the passage and ask what the author is about to explain.",
+   "why": "The passage ends by saying canned food became an everyday staple only after can making was mechanized, so the next paragraph most likely explains how mass production lowered the cost.",
+   "ws": [
+    [
+     "Even so",
+     "moves to what happened next"
+    ],
+    [
+     "had to await",
+     "signals the next development"
+    ]
+   ],
+   "others": {
+    "0": "The passage has already moved past Appert's early life to later developments in Britain.",
+    "1": "Pasteur's research was covered briefly in paragraph 3; the passage has moved on from it.",
+    "3": "The traditional methods were introduced in paragraph 1 as background and are not where the passage is heading."
+   },
+   "rule": "For following-topic questions, the last sentence usually points forward; choose the option that continues it, not one that returns to earlier material.",
+   "trap": {
+    "bad": "the experiments Louis Pasteur performed",
+    "badNote": "Pasteur's finding is interesting and seems worth expanding.",
+    "good": "mass production makes cans affordable",
+    "goodNote": "The final sentence, not paragraph 3, points to what comes next."
+   }
+  },
+  "passage": "R32-P4",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The discovery of umami by a Japanese chemist",
+   "How research has changed ideas about how people perceive taste and flavor",
+   "Why the tongue is a more sensitive organ than the nose",
+   "Techniques that cooks use to make food more aromatic"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph shows an older or simpler idea of taste being corrected or widened: the tongue map, the list of four tastes, and the belief that the tongue alone creates flavor.",
+  "ex": {
+   "hint": "Tongue map corrected (P1-P2) + umami added (P2) + smell shapes flavor (P3-P4) → the whole picture of taste revised",
+   "evidence": "Contemporary research has thoroughly discredited this scheme.",
+   "keys": [
+    "thoroughly discredited"
+   ],
+   "check": "Look for the idea that links all four paragraphs, not just one example.",
+   "why": "Every paragraph shows an older or simpler idea of taste being corrected or widened: the tongue map, the list of four tastes, and the belief that the tongue alone creates flavor.",
+   "ws": [
+    [
+     "discredited",
+     "an old idea is rejected"
+    ],
+    [
+     "has itself been revised",
+     "a second correction"
+    ],
+    [
+     "in short",
+     "the final summary: flavor is a composite"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: umami is covered in only part of paragraph 2.",
+    "2": "Reversed: the passage says the nose can tell apart far more odors than the tongue can detect tastes.",
+    "3": "Too narrow: cooks are mentioned in only one sentence of paragraph 4."
+   },
+   "rule": "The main idea must cover the whole passage; reject options that describe only one paragraph or one example.",
+   "trap": {
+    "bad": "The discovery of umami",
+    "badNote": "Umami is a memorable, named detail in the middle of the passage.",
+    "good": "Changing ideas about taste and flavor",
+    "goodNote": "Umami is only one of three corrections the passage describes."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"discrete\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "hidden",
+   "tiny",
+   "sensitive",
+   "separate"
+  ],
+  "answer": 3,
+  "explanation": "The map divided the tongue into distinct areas, each with its own taste, so \"discrete\" means separate.",
+  "ex": {
+   "hint": "discrete zones → distinct, clearly divided areas (not \"discreet\" = careful, hidden)",
+   "evidence": "divided the human tongue into discrete zones, assigning sweetness to the tip, bitterness to the back, and sourness and saltiness to the sides",
+   "keys": [
+    "divided",
+    "discrete zones"
+   ],
+   "check": "Look at the verb before the word: the tongue was \"divided\" into these zones.",
+   "why": "The map divided the tongue into distinct areas, each with its own taste, so \"discrete\" means separate.",
+   "ws": [
+    [
+     "divided",
+     "split into parts"
+    ],
+    [
+     "rigid boundaries",
+     "the zones had clear borders"
+    ]
+   ],
+   "others": {
+    "0": "Sound-alike trap: \"discreet\" (careful, not noticed) is a different word.",
+    "1": "The zones are the tip, back and sides, which are large areas, not tiny ones.",
+    "2": "Sensitivity is discussed later, but it is not the meaning of \"discrete\"."
+   },
+   "rule": "For vocabulary, replace the word with each option and keep the one that fits the clue words around it.",
+   "trap": {
+    "bad": "hidden",
+    "badNote": "It confuses \"discrete\" with the sound-alike \"discreet\".",
+    "good": "separate",
+    "goodNote": "\"Divided into ... zones\" shows distinct, clearly divided parts."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": "discrete"
+ },
+ {
+  "id": "R32-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the original research on which the tongue map was based found that",
+  "options": [
+   "each basic taste could be detected in only one area",
+   "sensitivity to tastes varied only slightly around the tongue",
+   "the back of the tongue could not detect sweetness",
+   "the tip of the tongue was most sensitive to bitterness"
+  ],
+  "answer": 1,
+  "explanation": "The passage states that the early paper reported only slight differences in sensitivity; the strict zones were an exaggeration added later.",
+  "ex": {
+   "hint": "Original paper = \"merely slight variations\"; rigid zones came later, in the redrawing",
+   "evidence": "which reported merely slight variations in sensitivity around the edge of the tongue",
+   "keys": [
+    "merely slight variations"
+   ],
+   "check": "Separate what the original paper said from what later redrawings claimed.",
+   "why": "The passage states that the early paper reported only slight differences in sensitivity; the strict zones were an exaggeration added later.",
+   "ws": [
+    [
+     "merely",
+     "only a small amount"
+    ],
+    [
+     "exaggerated",
+     "later versions overstated the data"
+    ]
+   ],
+   "others": {
+    "0": "This is the exaggerated later map, not what the original research found.",
+    "2": "The passage never says the back of the tongue could not detect sweetness.",
+    "3": "The map placed sweetness at the tip and bitterness at the back, so this mixes up the zones."
+   },
+   "rule": "For stated detail, find the sentence about the exact thing asked (here: the original paper) and match its meaning, not nearby ideas.",
+   "trap": {
+    "bad": "each taste detected in only one area",
+    "badNote": "It describes the famous map, which is mentioned right next to the paper.",
+    "good": "only slight variations",
+    "goodNote": "The passage contrasts the modest original data with the rigid map."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in the phrase \"its original data\" in paragraph 1 refers to",
+  "options": [
+   "the German researcher's paper",
+   "the human tongue",
+   "the resulting illustration",
+   "the authority"
+  ],
+  "answer": 2,
+  "explanation": "The sentence says the illustration gained more authority than the data it was drawn from could justify, so \"its\" is the illustration.",
+  "ex": {
+   "hint": "\"the resulting illustration acquired an authority that its original data never warranted\" → the illustration's data",
+   "evidence": "the resulting illustration acquired an authority that its original data never warranted",
+   "keys": [
+    "the resulting illustration",
+    "its original data"
+   ],
+   "check": "Find the subject of the clause (who acquired the authority) and ask whether it could own \"original data\".",
+   "why": "The sentence says the illustration gained more authority than the data it was drawn from could justify, so \"its\" is the illustration.",
+   "ws": [
+    [
+     "resulting",
+     "the redrawn illustration is the subject of the clause"
+    ],
+    [
+     "never warranted",
+     "the data did not justify that authority"
+    ]
+   ],
+   "others": {
+    "0": "The paper produced the data; it did not acquire undeserved authority in this clause.",
+    "1": "The tongue is the subject of the map, not the thing whose data failed to justify the authority.",
+    "3": "\"Its\" cannot refer to authority: an authority that its own data never warranted makes no sense here."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check that the sentence keeps its meaning and grammar.",
+   "trap": {
+    "bad": "the authority",
+    "badNote": "It is the nearest noun before \"its\".",
+    "good": "the illustration",
+    "goodNote": "The illustration is the subject that acquired authority; the data was its source."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": "its original data"
+ },
+ {
+  "id": "R32-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a place where taste buds are found?",
+  "options": [
+   "The lips",
+   "The palate",
+   "The throat",
+   "The surface of the tongue"
+  ],
+  "answer": 0,
+  "explanation": "The passage names the tongue's surface, the palate and the throat, but never the lips.",
+  "ex": {
+   "hint": "Listed: upper surface and edges of the tongue + palate + throat → lips not listed",
+   "evidence": "distributed across the upper surface and edges of the tongue as well as parts of the palate and throat",
+   "keys": [
+    "upper surface and edges of the tongue",
+    "palate and throat"
+   ],
+   "check": "Find the sentence that lists where taste buds are, and tick off each option.",
+   "why": "The passage names the tongue's surface, the palate and the throat, but never the lips.",
+   "ws": [
+    [
+     "as well as",
+     "adds more locations to the list"
+    ],
+    [
+     "distributed across",
+     "introduces the list of places"
+    ]
+   ],
+   "others": {
+    "1": "The palate is named: \"parts of the palate\".",
+    "2": "The throat is named: \"palate and throat\".",
+    "3": "The tongue's surface is named: \"the upper surface and edges of the tongue\"."
+   },
+   "rule": "For NOT/EXCEPT, find where the passage lists the items, cross out the three that appear, and choose the one left.",
+   "trap": {
+    "bad": "The palate",
+    "badNote": "The palate is a less familiar place for taste, so readers may doubt it is listed.",
+    "good": "The lips",
+    "goodNote": "Only the tongue, palate and throat are named."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a broth made from kelp\" in paragraph 2?",
+  "options": [
+   "To suggest that Japanese cooking uses more seaweed than Western cooking",
+   "To give an example of a food that tastes mainly bitter",
+   "To explain why Western researchers doubted Ikeda's idea",
+   "To identify the food that led Ikeda to propose a new taste"
+  ],
+  "answer": 3,
+  "explanation": "The savory broth puzzled Ikeda, and by finding what made it savory (glutamate) he arrived at the idea of umami.",
+  "ex": {
+   "hint": "Ikeda was \"intrigued by\" the kelp broth → it started his search → glutamate → umami",
+   "evidence": "intrigued by the savory character of a broth made from kelp, identified glutamate as its source and proposed a fifth taste",
+   "keys": [
+    "intrigued by",
+    "identified glutamate as its source"
+   ],
+   "check": "Ask what role the broth plays in Ikeda's story.",
+   "why": "The savory broth puzzled Ikeda, and by finding what made it savory (glutamate) he arrived at the idea of umami.",
+   "ws": [
+    [
+     "intrigued by",
+     "the broth caught his interest and started the work"
+    ],
+    [
+     "its source",
+     "glutamate caused the broth's savory taste"
+    ]
+   ],
+   "others": {
+    "0": "No comparison between Japanese and Western cooking is made.",
+    "1": "The broth is described as savory, not bitter.",
+    "2": "The broth is not the reason for the doubt; the passage gives no reason for the skepticism."
+   },
+   "rule": "For author's purpose, ask what job the detail does in its paragraph (example, cause, contrast) rather than what it is.",
+   "trap": {
+    "bad": "explain why Western researchers doubted",
+    "badNote": "The skepticism appears in the very next sentence.",
+    "good": "the food that led to umami",
+    "goodNote": "The broth is the starting point of Ikeda's discovery."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": "a broth made from kelp"
+ },
+ {
+  "id": "R32-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 2 about Ikeda's proposal of a fifth taste?",
+  "options": [
+   "It was quickly added to textbooks in the West.",
+   "It was based on a study of bitter foods.",
+   "It was not widely accepted in the West until long after he made it.",
+   "It was later shown to support the tongue map."
+  ],
+  "answer": 2,
+  "explanation": "Ikeda proposed umami in 1908, but Western scientists stayed doubtful until receptor evidence came around the turn of the twenty-first century, so acceptance came many decades later.",
+  "ex": {
+   "hint": "1908 proposal + \"long regarded ... with skepticism\" + accepted only after receptors found near 2000 → accepted much later",
+   "evidence": "Western investigators long regarded the notion with skepticism, but the discovery of receptors on the tongue that respond specifically to glutamate, reported around the turn of the twenty-first century, persuaded most scientists",
+   "keys": [
+    "long regarded the notion with skepticism",
+    "around the turn of the twenty-first century"
+   ],
+   "check": "Compare the date of Ikeda's proposal with the time when most scientists were persuaded.",
+   "why": "Ikeda proposed umami in 1908, but Western scientists stayed doubtful until receptor evidence came around the turn of the twenty-first century, so acceptance came many decades later.",
+   "ws": [
+    [
+     "long regarded",
+     "doubt lasted a long time"
+    ],
+    [
+     "but",
+     "contrast: doubt, then acceptance"
+    ],
+    [
+     "persuaded",
+     "acceptance came only with new evidence"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: Western investigators were skeptical for a long time.",
+    "1": "The proposal came from a savory kelp broth, not bitter foods.",
+    "3": "Nothing links umami to the tongue map; receptors are found across the tongue, which goes against the map."
+   },
+   "rule": "For inference, combine two stated facts (here, a date and a long period of doubt) and choose what must follow; reject what merely sounds possible.",
+   "trap": {
+    "bad": "quickly added to textbooks",
+    "badNote": "Textbooks are mentioned in paragraph 1, and the idea sounds plausible.",
+    "good": "accepted only much later",
+    "goodNote": "\"Long ... skepticism\" and the later date show slow acceptance."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why people are usually unaware of the nose's role in flavor?",
+  "options": [
+   "In the discussion of retronasal olfaction",
+   "In the account of where the tongue map came from",
+   "In the description of Ikeda's work on umami",
+   "In the discussion of people whose sense of smell is impaired"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 3 gives the reason: smell reaching the nose from the back of the mouth feels as if it comes from the mouth, so people credit the tongue.",
+  "ex": {
+   "hint": "\"Because ... seems to originate in the mouth, the brain attributes it to the tongue\" → P3 gives the reason",
+   "evidence": "Because the resulting sensation seems to originate in the mouth, the brain attributes it to the tongue, and diners rarely suspect that the nose is doing much of the work.",
+   "keys": [
+    "Because the resulting sensation seems to originate in the mouth",
+    "rarely suspect"
+   ],
+   "check": "Look for a cause signal (because) next to an idea of people not noticing the nose.",
+   "why": "Paragraph 3 gives the reason: smell reaching the nose from the back of the mouth feels as if it comes from the mouth, so people credit the tongue.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ],
+    [
+     "rarely suspect",
+     "people are unaware"
+    ]
+   ],
+   "others": {
+    "1": "The account of the tongue map (paragraph 1) is about an old diagram and its history, not about smell.",
+    "2": "Ikeda's work on umami (paragraph 2) concerns a basic taste detected by the tongue; the nose is not discussed.",
+    "3": "The discussion of people with an impaired sense of smell (paragraph 4) describes what happens when smell fails, not why people normally overlook the nose."
+   },
+   "rule": "For location questions, turn the question into key words (here: reason + unaware + nose) and find the part of the passage that contains all of them.",
+   "trap": {
+    "bad": "In the discussion of people whose sense of smell is impaired",
+    "badNote": "It is about smell and bland food, so it seems to explain the nose's hidden role.",
+    "good": "In the discussion of retronasal olfaction",
+    "goodNote": "Only the part on retronasal olfaction explains, with \"Because\", why people credit the tongue instead of the nose."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
+ },
+ {
+  "id": "R32-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"composite\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "a mystery",
+   "an imitation",
+   "a combination",
+   "a byproduct"
+  ],
+  "answer": 2,
+  "explanation": "Flavor is contrasted with a single sense and is built from three things, so a composite is a combination of parts.",
+  "ex": {
+   "hint": "composite ... constructs from taste, smell, and texture → made of several parts",
+   "evidence": "Flavor, in short, is not the product of a single sense but a composite that the brain constructs from taste, smell, and texture.",
+   "keys": [
+    "not the product of a single sense",
+    "constructs from taste, smell, and texture"
+   ],
+   "check": "Use the contrast \"not ... a single sense but ...\" and the list that follows.",
+   "why": "Flavor is contrasted with a single sense and is built from three things, so a composite is a combination of parts.",
+   "ws": [
+    [
+     "not ... but",
+     "the word means the opposite of \"single\""
+    ],
+    [
+     "constructs from",
+     "built out of several parts"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says flavor is hard to understand; the passage explains how it is built.",
+    "1": "Flavor is not a copy of something else.",
+    "3": "A byproduct is a side result; here taste, smell and texture are the parts of flavor, not causes of a side effect."
+   },
+   "rule": "Contrast signals such as \"not ... but\" tell you the unknown word means the opposite of the first idea.",
+   "trap": {
+    "bad": "a byproduct",
+    "badNote": "\"Product\" appears in the same sentence, so \"byproduct\" looks related.",
+    "good": "a combination",
+    "goodNote": "Three senses are put together, the opposite of \"a single sense\"."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": "composite"
+ },
+ {
+  "id": "R32-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Two theories of taste are compared, and one of them is rejected.",
+   "A single scientific discovery is traced from its beginning to its acceptance.",
+   "A series of experiments on smell is described in the order they were done.",
+   "A mistaken belief is corrected, and the account of taste is then broadened to include smell."
+  ],
+  "answer": 3,
+  "explanation": "Paragraphs 1 and 2 correct the tongue map, and paragraph 3 turns from the tongue to smell, widening the account, which paragraph 4 sums up.",
+  "ex": {
+   "hint": "P1 myth → P2 correction + umami → P3 smell's role → P4 consequences and summary",
+   "evidence": "Even an accurate account of the tongue, however, explains only a fraction of what people commonly call taste.",
+   "keys": [
+    "Even an accurate account of the tongue",
+    "only a fraction"
+   ],
+   "check": "Label each paragraph in two or three words, then find the sequence that fits.",
+   "why": "Paragraphs 1 and 2 correct the tongue map, and paragraph 3 turns from the tongue to smell, widening the account, which paragraph 4 sums up.",
+   "ws": [
+    [
+     "discredited",
+     "the old belief is corrected"
+    ],
+    [
+     "however",
+     "turn from the tongue to a wider view"
+    ],
+    [
+     "in short",
+     "conclusion"
+    ]
+   ],
+   "others": {
+    "0": "The tongue map is not a rival theory weighed against another; it is simply shown to be wrong.",
+    "1": "Umami's discovery fills only part of paragraph 2, not the whole passage.",
+    "2": "Only one simple demonstration with a jelly bean is described, not a series of experiments."
+   },
+   "rule": "For organization, write a short label for each paragraph and pick the option that matches the whole sequence, not just one part.",
+   "trap": {
+    "bad": "A single discovery is traced",
+    "badNote": "The umami story has a beginning and an acceptance, like a history.",
+    "good": "Belief corrected, then account broadened",
+    "goodNote": "The word \"however\" in paragraph 3 marks the widening to smell."
+   }
+  },
+  "passage": "R32-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -79194,6 +81632,56 @@ const lrPassages = {
    "The most celebrated toolmakers among corvids are New Caledonian crows, native to islands in the southwestern Pacific. In the wild, these birds fashion hooked tools from forked twigs, trimming away the side branches and sculpting the joint into a hook, and they cut tapered probes from the serrated leaves of pandanus plants. With such implements they extract beetle larvae from crevices in dead wood, a food source that would otherwise be largely inaccessible to them. Strikingly, pandanus tool designs differ between regions, which some researchers interpret as evidence of cultural transmission, since young crows stay with their parents for an extended period, apparently learning by observation.",
    "Laboratory studies have extended these observations. In one well-known case, a captive New Caledonian crow given only a straight wire bent it into a hook and used it to lift a small bucket of food from a tube. In other experiments, crows employed a short stick to retrieve a longer one, which they then used to reach food, an accomplishment known as metatool use. Rooks and New Caledonian crows have also reenacted an ancient fable by dropping stones into a narrow tube of water until a floating morsel rose within reach, with the crows preferring objects that sink to those that float.",
    "Ravens, the largest corvids, display a different but equally impressive repertoire. Confronted with meat dangling from a perch on a long string, some wild-caught ravens hauled it up by pulling a length of string with the beak, pinning the loop underfoot, and repeating the sequence, occasionally succeeding on their first attempt without any evident trial and error. More recent studies suggest that ravens can also plan for the future, selecting and saving a tool that will be useful only later, a capacity once presumed to be uniquely human. Taken together, such findings have led many scientists to abandon the notion that intelligence follows a single evolutionary path; instead, sophisticated cognition appears to have arisen independently in lineages as distant as birds and mammals."
+  ],
+  "n": 5
+ },
+ "R32-P1": {
+  "title": "Why Bread Rises",
+  "paragraphs": [
+   "Bread is one of the oldest prepared foods, and a good loaf is light and full of small holes. This lightness does not happen by accident. It is the result of three things working together: a living organism called yeast, a network of proteins called gluten, and the gas that the yeast produces. When a baker mixes flour, water, salt, and yeast, these ingredients begin a process that can turn a heavy lump of dough into a soft, airy loaf.",
+   "Yeast is a tiny, single-celled fungus. Although it is too small to be seen without a microscope, a single spoonful of baker's yeast contains billions of cells. When yeast is mixed into dough, it feeds on sugars in the flour. As it digests these sugars, it releases carbon dioxide gas and a small amount of alcohol. This process is known as fermentation. Warmth speeds fermentation up, which is why bakers often leave dough to rise in a warm place, while cold slows it down.",
+   "The gas alone, however, cannot make bread rise. If nothing held it in, the carbon dioxide would simply escape into the air. This is where gluten becomes important. Wheat flour contains two proteins that join to form gluten when they are combined with water. As the dough is kneaded, or pressed and folded by hand or by machine, the gluten strands grow longer and stronger. Together they create a stretchy web that traps the bubbles of gas. As more gas is produced, the bubbles expand, and the dough slowly swells.",
+   "The final step takes place in the oven. As the dough heats up, the trapped gas expands quickly, and the loaf grows one last time. At the same time, the heat kills the yeast and drives off the alcohol. The gluten and the starch in the flour then become firm, which sets the shape of the bread. The small holes that remain inside the finished loaf are simply the spaces where the bubbles of gas once were."
+  ],
+  "n": 1
+ },
+ "R32-P2": {
+  "title": "The Maillard Reaction and Browning",
+  "paragraphs": [
+   "Few kitchen sights are as appealing as the golden crust on a loaf of bread or the dark surface of a grilled steak. Much of this color, along with a great deal of flavor, comes from a set of chemical changes known as the Maillard reaction. The process is named after Louis-Camille Maillard, a French chemist who described it in the early twentieth century while studying how amino acids and sugars behave when they are heated together.",
+   "The reaction begins when a sugar molecule combines with an amino acid, one of the small units that make up proteins. This first step is followed by a chain of further reactions that produce hundreds of different compounds. Some of these compounds give browned foods their rich, roasted aroma, while others link together to form large brown molecules that color the surface. Because so many products are formed, the flavor of toasted bread differs noticeably from that of roasted coffee or fried onions, even though the same basic chemistry is at work in each.",
+   "Several conditions affect how quickly the reaction proceeds, and heat is the most important of them. At room temperature the Maillard reaction is extremely slow, but it speeds up greatly once food becomes much hotter than the boiling point of water. This explains why boiled meat stays gray: as long as water covers the surface, the temperature there cannot rise much above 100 degrees Celsius. For this reason, cooks pat meat dry before searing it, so that its surface can heat up rapidly. Moisture is not the only factor, however. A slightly alkaline environment also encourages browning, which is why bakers dip pretzel dough in an alkaline solution to give the pretzels their deep brown color.",
+   "The Maillard reaction is often confused with caramelization, but the two are different processes. Caramelization involves sugar alone and generally requires even higher temperatures, whereas the Maillard reaction depends on both sugars and amino acids. In many foods both occur at the same time. Although browning makes food more attractive, it is not always welcome. Food scientists have found that certain products of the reaction, such as acrylamide, can form when starchy foods like potatoes are fried or baked at high temperatures, and researchers continue to study ways to reduce them."
+  ],
+  "n": 2
+ },
+ "R32-P3": {
+  "title": "How Refrigeration Changed the Way People Eat",
+  "paragraphs": [
+   "Before the age of mechanical cooling, keeping food fresh was a constant struggle. Households relied on salting, smoking, drying, and pickling to slow spoilage, methods that preserved meat and vegetables but also changed their flavor and texture. Fresh milk, fish, and fruit had to be consumed within a day or two, so most people ate what was grown or caught close to home and adjusted their diets to the seasons.",
+   "In the early nineteenth century, a commercial trade in natural ice began to ease these limits. Each winter, workers in New England cut large blocks from frozen lakes and ponds, packed them in sawdust to slow melting, and stored them in insulated icehouses. Merchants then shipped the ice by rail and by sea to cities across the United States and even to ports in the Caribbean and Asia. In many homes, a wooden icebox lined with tin or zinc held a block of ice in an upper compartment, and the cold air from the melting ice sank over the food stored below. The iceman, who delivered fresh blocks several times a week, became a familiar figure in city neighborhoods.",
+   "Natural ice, however, had serious drawbacks. A mild winter could ruin the harvest, and ice cut from polluted rivers sometimes carried disease. Inventors therefore turned to machines that produced cold artificially by compressing and expanding a gas. By the late 1800s, such equipment was operating in breweries and meatpacking plants, and refrigerated railroad cars, at first cooled with ice, allowed beef slaughtered in Chicago to reach markets on the East Coast without spoiling.",
+   "The electric household refrigerator appeared in the early twentieth century and spread rapidly once prices fell in the 1920s and 1930s. Its effects on daily life were profound. Families no longer needed to shop every day, so they could buy larger quantities less often, a change that encouraged the growth of supermarkets. Leftovers could be saved, and foods such as fresh milk, ice cream, and salad greens became ordinary parts of the diet rather than occasional treats. Perhaps most important, refrigeration sharply reduced illnesses caused by spoiled food, making it one of the quiet but remarkable advances in public health."
+  ],
+  "n": 3
+ },
+ "R32-P4": {
+  "title": "Nicolas Appert and the invention of canning",
+  "paragraphs": [
+   "For most of human history, keeping food edible for long periods was a persistent challenge. Traditional techniques such as drying, salting, and smoking slowed decay, but they often altered the flavor and texture of food, and none of them worked well for every kind of provision. The problem was especially acute for armies and navies, which had to feed thousands of men far from farms and markets for months at a time. In the 1790s, while France was engaged in long and costly wars, its government offered a substantial cash prize to anyone who could devise a better way of preserving food for its soldiers and sailors.",
+   "The prize attracted the attention of Nicolas Appert, a Parisian confectioner who had already spent years experimenting with ways of storing food. Through painstaking trial and error, he arrived at a procedure that was ingenious in its simplicity. Food was packed into thick glass bottles, which were sealed tightly with corks held in place by wire and wax. The sealed bottles were then immersed in boiling water and heated for a length of time that depended on their contents. When naval officials tested his method, they carried the bottles on long voyages and opened them months later, discovering that the meat, vegetables, and soups inside were still wholesome and palatable.",
+   "In 1810 Appert received the prize on the condition that he make his technique public, and he soon published a detailed account of it. Remarkably, he had achieved his results without understanding why they worked. Appert believed that heat and the exclusion of air somehow prevented food from spoiling. Only about half a century later did the research of Louis Pasteur show that spoilage is caused largely by microorganisms, which heating destroys and an airtight seal keeps out. Appert's success thus illustrates how a practical invention can precede, rather than follow, the scientific theory that explains it.",
+   "Appert's glass containers, however, were fragile and awkward to transport. In Britain, Peter Durand soon patented a similar process that used containers made of tin-plated iron, and within a few years British factories were supplying canned provisions to the Royal Navy. These early cans were so heavy and thick that sailors sometimes had to open them with a hammer and chisel; a practical can opener did not appear until decades later. Even so, canned food long remained a costly novelty for most civilians, and its transformation into an everyday staple had to await the mechanization of can manufacturing later in the century."
+  ],
+  "n": 4
+ },
+ "R32-P5": {
+  "title": "The Science of Taste and Smell",
+  "paragraphs": [
+   "For decades, textbooks reproduced a diagram that divided the human tongue into discrete zones, assigning sweetness to the tip, bitterness to the back, and sourness and saltiness to the sides. This so-called tongue map is usually traced to an early paper by a German researcher, which reported merely slight variations in sensitivity around the edge of the tongue. When those findings were later translated and redrawn, modest differences were exaggerated into rigid boundaries, and the resulting illustration acquired an authority that its original data never warranted.",
+   "Contemporary research has thoroughly discredited this scheme. Taste buds are distributed across the upper surface and edges of the tongue as well as parts of the palate and throat, and virtually every region containing them can register all of the basic qualities. The list of those qualities has itself been revised. In 1908 the Japanese chemist Kikunae Ikeda, intrigued by the savory character of a broth made from kelp, identified glutamate as its source and proposed a fifth taste, which he named umami. Western investigators long regarded the notion with skepticism, but the discovery of receptors on the tongue that respond specifically to glutamate, reported around the turn of the twenty-first century, persuaded most scientists that umami is as fundamental as the other four.",
+   "Even an accurate account of the tongue, however, explains only a fraction of what people commonly call taste. The tongue detects a mere handful of qualities, whereas the nose can discriminate among an enormous variety of odors. When food is chewed, volatile molecules are released and drift upward from the back of the mouth into the nasal cavity, a pathway known as retronasal olfaction. Because the resulting sensation seems to originate in the mouth, the brain attributes it to the tongue, and diners rarely suspect that the nose is doing much of the work. The illusion becomes apparent when the nostrils are pinched shut: a jelly bean still tastes sweet, yet its distinctive fruit flavor largely vanishes, only to return the moment the nose is released.",
+   "This interdependence has practical consequences. People whose sense of smell is impaired, whether by a cold or by injury, frequently complain that food has become bland, even though their capacity to perceive the basic tastes remains intact. Cooks exploit the same principle: herbs, toasted spices, and browned meats owe much of their appeal to volatile compounds experienced chiefly through the nose. Flavor, in short, is not the product of a single sense but a composite that the brain constructs from taste, smell, and texture."
   ],
   "n": 5
  }
@@ -81055,6 +83543,64 @@ const readingPackages = [
    "R31-P5-08",
    "R31-P5-09",
    "R31-P5-10"
+  ]
+ },
+ {
+  "id": 332,
+  "label": "Reading 32",
+  "name": "Reading 32 — Food Science & Cooking",
+  "section": "reading",
+  "questionIds": [
+   "R32-P1-01",
+   "R32-P1-02",
+   "R32-P1-03",
+   "R32-P1-04",
+   "R32-P1-05",
+   "R32-P1-06",
+   "R32-P1-07",
+   "R32-P1-08",
+   "R32-P1-09",
+   "R32-P1-10",
+   "R32-P2-01",
+   "R32-P2-02",
+   "R32-P2-03",
+   "R32-P2-04",
+   "R32-P2-05",
+   "R32-P2-06",
+   "R32-P2-07",
+   "R32-P2-08",
+   "R32-P2-09",
+   "R32-P2-10",
+   "R32-P3-01",
+   "R32-P3-02",
+   "R32-P3-03",
+   "R32-P3-04",
+   "R32-P3-05",
+   "R32-P3-06",
+   "R32-P3-07",
+   "R32-P3-08",
+   "R32-P3-09",
+   "R32-P3-10",
+   "R32-P4-01",
+   "R32-P4-02",
+   "R32-P4-03",
+   "R32-P4-04",
+   "R32-P4-05",
+   "R32-P4-06",
+   "R32-P4-07",
+   "R32-P4-08",
+   "R32-P4-09",
+   "R32-P4-10",
+   "R32-P5-01",
+   "R32-P5-02",
+   "R32-P5-03",
+   "R32-P5-04",
+   "R32-P5-05",
+   "R32-P5-06",
+   "R32-P5-07",
+   "R32-P5-08",
+   "R32-P5-09",
+   "R32-P5-10"
   ]
  }
 ];
