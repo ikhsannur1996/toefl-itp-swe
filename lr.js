@@ -36475,6 +36475,2428 @@ const lrQuestions = [
   },
   "passage": "R14-P5",
   "highlight": "an open padlock"
+ },
+ {
+  "id": "R15-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The goals, route, and results of an early journey across the American West",
+   "The purchase of the Louisiana Territory from France",
+   "The role of Sacagawea among the Shoshone people",
+   "The search for a water route to the Pacific Ocean"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 gives the goals, paragraphs 2 and 3 follow the route to the Pacific, and paragraph 4 gives the results, so the whole passage is about the expedition from start to finish.",
+  "ex": {
+   "hint": "Each paragraph = one stage (goals → trip up the river → mountains and coast → results) → whole journey",
+   "evidence": "Jefferson gave the explorers several goals.",
+   "keys": [
+    "several goals"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "Paragraph 1 gives the goals, paragraphs 2 and 3 follow the route to the Pacific, and paragraph 4 gives the results, so the whole passage is about the expedition from start to finish.",
+   "ws": [
+    [
+     "Jefferson gave the explorers several goals",
+     "start of the story: the purpose"
+    ],
+    [
+     "The expedition returned to St. Louis",
+     "end of the story: the results"
+    ]
+   ],
+   "others": {
+    "1": "The purchase is only the background in the first sentence.",
+    "2": "Sacagawea appears in paragraphs 2 and 3 only; she is a detail, not the topic.",
+    "3": "The water route is one goal; the passage covers much more, and the route was never found."
+   },
+   "rule": "A main idea answer must cover every paragraph, not just the first sentence or one detail.",
+   "trap": {
+    "bad": "The search for a water route to the Pacific Ocean",
+    "badNote": "It is mentioned in paragraphs 1 and 4, so it looks central.",
+    "good": "The goals, route, and results of the journey",
+    "goodNote": "Only this option includes the travel in paragraphs 2 and 3."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"vast\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "distant",
+   "empty",
+   "valuable",
+   "enormous"
+  ],
+  "answer": 3,
+  "explanation": "A territory that doubled the size of the nation, and is next called \"this huge region\", is very large, so \"vast\" means enormous.",
+  "ex": {
+   "hint": "\"vast\" ... \"doubling the size\" ... \"this huge region\" → very large",
+   "evidence": "In 1803 the United States bought the vast Louisiana Territory from France, roughly doubling the size of the young nation.",
+   "keys": [
+    "vast",
+    "roughly doubling the size"
+   ],
+   "check": "Look for words nearby that describe the same territory.",
+   "why": "A territory that doubled the size of the nation, and is next called \"this huge region\", is very large, so \"vast\" means enormous.",
+   "ws": [
+    [
+     "roughly doubling the size",
+     "the land is very big"
+    ],
+    [
+     "this huge region",
+     "a synonym in the next sentence"
+    ]
+   ],
+   "others": {
+    "0": "The land was far from the East, but the word describes its size, not its distance.",
+    "1": "Nothing says the land had no people; the passage mentions Native American nations there.",
+    "2": "The land was bought, but the context stresses size, not worth."
+   },
+   "rule": "For a vocabulary question, test each option in the sentence and use nearby synonyms or explanations as clues.",
+   "trap": {
+    "bad": "distant",
+    "badNote": "The West was far away, so \"distant\" seems to fit.",
+    "good": "enormous",
+    "goodNote": "\"doubling the size\" and \"huge\" are about size."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": "vast"
+ },
+ {
+  "id": "R15-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as one of the goals Jefferson gave the explorers?",
+  "options": [
+   "To search for a water route to the Pacific Ocean",
+   "To record the plants and animals of the region",
+   "To form friendly relations with Native American nations",
+   "To build forts to defend the new territory"
+  ],
+  "answer": 3,
+  "explanation": "The list of goals has a water route, a record of nature, and friendly relations; defending the territory with forts is not one of them.",
+  "ex": {
+   "hint": "List the three goals in paragraph 1 → cross out each option found → the one left is the answer",
+   "evidence": "They were to search for a practical water route to the Pacific Ocean, to record the plants, animals, and landscapes they encountered, and to establish friendly relations with the Native American nations of the West.",
+   "keys": [
+    "search for a practical water route",
+    "record the plants, animals, and landscapes",
+    "establish friendly relations"
+   ],
+   "check": "Find the sentence that lists the goals and match each option to it.",
+   "why": "The list of goals has a water route, a record of nature, and friendly relations; defending the territory with forts is not one of them.",
+   "ws": [
+    [
+     "several goals",
+     "a list of goals follows"
+    ],
+    [
+     "to search ... to record ... to establish",
+     "the three listed goals"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"search for a practical water route to the Pacific Ocean.\"",
+    "1": "Stated: \"record the plants, animals, and landscapes.\"",
+    "2": "Stated: \"establish friendly relations with the Native American nations.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "To build forts to defend the new territory",
+    "badNote": "Paragraph 2 says the party \"built a fort\", so it feels mentioned.",
+    "good": "Building forts was not a goal",
+    "goodNote": "The fort at the Mandan villages was only a winter camp, not one of Jefferson's goals."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 2 refers to",
+  "options": [
+   "the party",
+   "the Missouri River",
+   "the strong current",
+   "North Dakota"
+  ],
+  "answer": 0,
+  "explanation": "Only the party, the group of travelers, could build a fort and spend the winter there.",
+  "ex": {
+   "hint": "\"it built a fort and spent the winter\" → who can build and stay? → the party",
+   "evidence": "By late autumn the party had reached the villages of the Mandan people in what is now North Dakota, where it built a fort and spent the winter.",
+   "keys": [
+    "the party",
+    "it built a fort"
+   ],
+   "check": "Find the singular noun before \"it\" that can build a fort and spend a winter.",
+   "why": "Only the party, the group of travelers, could build a fort and spend the winter there.",
+   "ws": [
+    [
+     "the party had reached",
+     "the subject of the sentence"
+    ],
+    [
+     "built a fort and spent the winter",
+     "actions only people can do"
+    ]
+   ],
+   "others": {
+    "1": "A river cannot build a fort; it is also in the earlier sentence, not this one.",
+    "2": "The current was in the previous sentence and cannot build anything.",
+    "3": "North Dakota is the place where the fort was built, not the builder."
+   },
+   "rule": "Replace the pronoun with each option; the right antecedent agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "North Dakota",
+    "badNote": "It is the singular noun just before \"it\".",
+    "good": "the party",
+    "goodNote": "A place cannot build; the party did."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": "it built a fort"
+ },
+ {
+  "id": "R15-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exhausting\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "dangerous",
+   "expensive",
+   "tiring",
+   "boring"
+  ],
+  "answer": 2,
+  "explanation": "Moving heavy boats against a strong current takes a lot of energy, so the travel was very tiring.",
+  "ex": {
+   "hint": "boats going up a river \"against the strong current\" → hard physical work → tiring",
+   "evidence": "Progress against the strong current was slow and exhausting.",
+   "keys": [
+    "against the strong current",
+    "exhausting"
+   ],
+   "check": "Think about what rowing or pulling boats against a current does to people.",
+   "why": "Moving heavy boats against a strong current takes a lot of energy, so the travel was very tiring.",
+   "ws": [
+    [
+     "against the strong current",
+     "hard physical effort"
+    ],
+    [
+     "slow and",
+     "pairs with a word about difficulty"
+    ]
+   ],
+   "others": {
+    "0": "The sentence is about effort, not risk.",
+    "1": "Nothing in the sentence is about money.",
+    "3": "Slow work can be dull, but the strong current points to physical effort."
+   },
+   "rule": "Use the cause in the sentence (here, the strong current) to decide the meaning of an adjective.",
+   "trap": {
+    "bad": "boring",
+    "badNote": "\"slow\" suggests dull travel.",
+    "good": "tiring",
+    "goodNote": "Fighting a strong current uses up energy."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": "exhausting"
+ },
+ {
+  "id": "R15-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the explorers hired Charbonneau and Sacagawea because",
+  "options": [
+   "they knew the fastest route up the Missouri River",
+   "the Mandan would not let the party stay without them",
+   "they were skilled at building boats and forts",
+   "the explorers expected to meet peoples whose languages they did not speak"
+  ],
+  "answer": 3,
+  "explanation": "An interpreter helps people who speak different languages understand each other, so the explorers must have expected to meet nations whose languages they could not speak.",
+  "ex": {
+   "hint": "hired \"as interpreters\" → interpreters translate → explorers needed help with languages",
+   "evidence": "There the explorers hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, as interpreters.",
+   "keys": [
+    "as interpreters"
+   ],
+   "check": "Look at the job the two people were hired for.",
+   "why": "An interpreter helps people who speak different languages understand each other, so the explorers must have expected to meet nations whose languages they could not speak.",
+   "ws": [
+    [
+     "as interpreters",
+     "their job: translating"
+    ]
+   ],
+   "others": {
+    "0": "The passage names their job as interpreters, not guides; nothing says they knew a route.",
+    "1": "The passage says nothing about the Mandan setting any condition.",
+    "2": "The party built its own fort; the two were hired as interpreters, not builders."
+   },
+   "rule": "An inference must follow from a specific word in the passage; here the job title tells you the reason.",
+   "trap": {
+    "bad": "they knew the fastest route up the Missouri River",
+    "badNote": "Local people often act as guides, so it sounds likely.",
+    "good": "the explorers needed help with languages",
+    "goodNote": "The passage names their role: \"interpreters\"."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did the Shoshone give the expedition?",
+  "options": [
+   "Canoes for the trip down the Columbia River",
+   "Maps of the trails through the mountains",
+   "Horses for crossing the mountains",
+   "Shelter in their villages for the winter"
+  ],
+  "answer": 2,
+  "explanation": "The passage states directly that the Shoshone supplied horses for crossing the Rocky Mountains.",
+  "ex": {
+   "hint": "Shoshone → \"supplied the horses needed for the mountain crossing\"",
+   "evidence": "When the party met a band of Shoshone, she recognized its leader as her own brother, and the Shoshone supplied the horses needed for the mountain crossing.",
+   "keys": [
+    "supplied the horses needed for the mountain crossing"
+   ],
+   "check": "Scan paragraph 3 for the word \"Shoshone\" and the verb that follows.",
+   "why": "The passage states directly that the Shoshone supplied horses for crossing the Rocky Mountains.",
+   "ws": [
+    [
+     "supplied",
+     "what was given"
+    ]
+   ],
+   "others": {
+    "0": "The explorers built the canoes themselves after the crossing.",
+    "1": "No maps from the Shoshone are mentioned; the maps in paragraph 4 were made by Lewis and Clark.",
+    "3": "The winter in villages was with the Mandan, in paragraph 2."
+   },
+   "rule": "For a stated detail, find the key name in the passage and read the exact sentence; do not mix up details from other paragraphs.",
+   "trap": {
+    "bad": "Canoes for the trip down the Columbia River",
+    "badNote": "Canoes appear in the next sentence.",
+    "good": "Horses for crossing the mountains",
+    "goodNote": "The canoes were built by the explorers."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why the expedition did not find an easy water route?",
+  "options": [
+   "Paragraph 4",
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 says the expedition did not find the route \"because none existed\", which is the explanation.",
+  "ex": {
+   "hint": "\"did not find\" + \"because none existed\" → reason → paragraph 4",
+   "evidence": "Although it did not find an easy water route across the continent, because none existed, the journey was a remarkable achievement.",
+   "keys": [
+    "did not find an easy water route",
+    "because none existed"
+   ],
+   "check": "Look for a reason word such as \"because\" next to the water route.",
+   "why": "Paragraph 4 says the expedition did not find the route \"because none existed\", which is the explanation.",
+   "ws": [
+    [
+     "because none existed",
+     "the reason"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 names the water route as a goal but gives no reason for failing.",
+    "2": "Paragraph 2 describes the trip up the Missouri River, not the result.",
+    "3": "Paragraph 3 describes the mountain crossing and reaching the coast."
+   },
+   "rule": "For a location question, find the paragraph that does exactly what the question says (here, gives a reason), not just one that mentions the same words.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "The water route is first mentioned there.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 gives the reason: \"because none existed\"."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that before the expedition, most Americans",
+  "options": [
+   "believed that no water route to the Pacific existed",
+   "had little accurate information about the western lands",
+   "had already settled in large numbers in the West",
+   "were familiar with most western plants and animals"
+  ],
+  "answer": 1,
+  "explanation": "If the journals gave Americans their \"first detailed picture\" of the West, they had not had detailed, accurate information before.",
+  "ex": {
+   "hint": "\"their first detailed picture\" → before, no detailed picture → little accurate information",
+   "evidence": "The journals and maps that Lewis and Clark produced described many species that were new to science and gave Americans their first detailed picture of the western lands.",
+   "keys": [
+    "their first detailed picture of the western lands"
+   ],
+   "check": "Ask what the word \"first\" tells you about the time before the journals.",
+   "why": "If the journals gave Americans their \"first detailed picture\" of the West, they had not had detailed, accurate information before.",
+   "ws": [
+    [
+     "first detailed picture",
+     "nothing like it existed before"
+    ],
+    [
+     "new to science",
+     "these species were unknown"
+    ]
+   ],
+   "others": {
+    "0": "The water route was a goal, so people expected one might exist; the passage only says later that none did.",
+    "2": "The records \"encouraged later traders and settlers to move west\", so large settlement came after.",
+    "3": "The species were \"new to science\", so they were not familiar."
+   },
+   "rule": "Words such as \"first\", \"new\" and \"later\" let you infer what was true before an event.",
+   "trap": {
+    "bad": "believed that no water route to the Pacific existed",
+    "badNote": "The passage says none existed, and this sounds like a fact people knew.",
+    "good": "had little accurate information about the West",
+    "goodNote": "The search for a route shows people did not know; \"first detailed picture\" confirms it."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the Lewis and Clark expedition can best be described as",
+  "options": [
+   "disappointed, because it failed in one of its main goals",
+   "admiring, while noting what it did not achieve",
+   "doubtful about the value of its journals and maps",
+   "critical of the way Jefferson planned it"
+  ],
+  "answer": 1,
+  "explanation": "The author calls the journey \"a remarkable achievement\" and stresses its records, while admitting it did not find a water route, so the attitude is admiring with a note of its limit.",
+  "ex": {
+   "hint": "\"Although it did not find ... , the journey was a remarkable achievement\" → admits a failure but praises",
+   "evidence": "Although it did not find an easy water route across the continent, because none existed, the journey was a remarkable achievement.",
+   "keys": [
+    "Although it did not find",
+    "a remarkable achievement"
+   ],
+   "check": "Find the evaluation words the author uses about the expedition.",
+   "why": "The author calls the journey \"a remarkable achievement\" and stresses its records, while admitting it did not find a water route, so the attitude is admiring with a note of its limit.",
+   "ws": [
+    [
+     "remarkable achievement",
+     "positive judgment"
+    ],
+    [
+     "Although",
+     "concession: a weakness is admitted before the praise"
+    ]
+   ],
+   "others": {
+    "0": "The failure is in the \"Although\" clause; the main clause praises the journey.",
+    "2": "The author says the journals and maps gave a \"first detailed picture\" and encouraged settlement, so they are valued.",
+    "3": "The author never criticizes Jefferson's planning."
+   },
+   "rule": "For tone questions, look for evaluative words and notice which idea is in the main clause after \"although\".",
+   "trap": {
+    "bad": "disappointed, because it failed in one of its main goals",
+    "badNote": "The passage does say the water route was not found.",
+    "good": "admiring, while noting what it did not achieve",
+    "goodNote": "The main clause says \"a remarkable achievement\"."
+   }
+  },
+  "passage": "R15-P1",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why latitude was easier to measure than longitude",
+   "How the problem of finding longitude at sea was solved",
+   "The voyages of Captain James Cook in the Pacific",
+   "How pendulum clocks were built in the eighteenth century"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph follows the longitude problem: why it was hard, which methods were tried, and how Harrison's timekeepers finally made it a routine task.",
+  "ex": {
+   "hint": "P1 longitude is a problem → P2 why: time → P3 lunar method vs. Harrison's clocks → P4 chronometers become standard → solving longitude",
+   "evidence": "Finding longitude, a ship's position east or west, was a far more stubborn problem.",
+   "keys": [
+    "Finding longitude",
+    "a far more stubborn problem"
+   ],
+   "check": "Read the first and last sentence of each paragraph and find the one idea that links all four.",
+   "why": "Every paragraph follows the longitude problem: why it was hard, which methods were tried, and how Harrison's timekeepers finally made it a routine task.",
+   "ws": [
+    [
+     "a far more stubborn problem",
+     "the passage sets up the problem it will follow"
+    ],
+    [
+     "the lunar method gradually fell out of use",
+     "the passage ends with the problem solved"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: latitude is only the starting point in paragraph 1; the passage is about longitude.",
+    "2": "Too narrow: Cook appears in one sentence of paragraph 4 as an example.",
+    "3": "Wrong focus: pendulum clocks are mentioned only as a failed option; their construction is not described."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one example.",
+   "trap": {
+    "bad": "Why latitude was easier to measure",
+    "badNote": "Paragraph 1 opens with latitude, so it looks like the topic.",
+    "good": "How sailors learned to find longitude",
+    "goodNote": "Latitude is only the contrast; paragraphs 2-4 are all about longitude."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stubborn\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "familiar",
+   "ancient",
+   "persistent",
+   "expensive"
+  ],
+  "answer": 2,
+  "explanation": "A stubborn problem is one that resists solutions and lasts a long time; because it could not be solved, captains kept having to guess, so persistent fits.",
+  "ex": {
+   "hint": "\"stubborn problem\" = a problem that will not go away → persistent",
+   "evidence": "Finding longitude, a ship's position east or west, was a far more stubborn problem. Without it, captains often had to guess",
+   "keys": [
+    "stubborn",
+    "captains often had to guess"
+   ],
+   "check": "Read the sentence after the word: what happened because the problem could not be solved?",
+   "why": "A stubborn problem is one that resists solutions and lasts a long time; because it could not be solved, captains kept having to guess, so persistent fits.",
+   "ws": [
+    [
+     "far more",
+     "contrast with latitude, which was found with little difficulty"
+    ],
+    [
+     "had to guess",
+     "the problem continued without a solution"
+    ]
+   ],
+   "others": {
+    "0": "Familiar means well known; the passage stresses how hard the problem was, not how well known it was.",
+    "1": "Ancient is about age; nothing in the sentence says the problem was old rather than hard.",
+    "3": "Expensive is a result of errors (lost cargo), not the meaning of the word describing the problem."
+   },
+   "rule": "For vocabulary in context, use the contrast and the result around the word, then test each option in its place.",
+   "trap": {
+    "bad": "familiar",
+    "badNote": "Sailors met the problem on every voyage, so it seems familiar.",
+    "good": "persistent",
+    "goodNote": "The contrast with 'little difficulty' shows the word means hard to solve and lasting."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": "stubborn"
+ },
+ {
+  "id": "R15-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a result of mistakes in estimating longitude?",
+  "options": [
+   "Lost cargo",
+   "Long delays",
+   "Shipwrecks",
+   "Illness among the crew"
+  ],
+  "answer": 3,
+  "explanation": "The passage lists lost cargo, long delays and shipwrecks; illness among sailors is never mentioned.",
+  "ex": {
+   "hint": "Find the list of results in paragraph 1; the option missing from it is the answer",
+   "evidence": "mistakes in their estimates led to lost cargo, long delays, and shipwrecks",
+   "keys": [
+    "lost cargo",
+    "long delays",
+    "shipwrecks"
+   ],
+   "check": "Locate the sentence that lists what the mistakes led to and tick off each option.",
+   "why": "The passage lists lost cargo, long delays and shipwrecks; illness among sailors is never mentioned.",
+   "ws": [
+    [
+     "led to",
+     "introduces the list of results"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: lost cargo is the first result in the list.",
+    "1": "Mentioned: long delays is the second result in the list.",
+    "2": "Mentioned: shipwrecks is the last result in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items, check off three, and choose the one left over.",
+   "trap": {
+    "bad": "Long delays",
+    "badNote": "Delays sound like a minor inconvenience rather than a \"mistake\" result, but they are in the list.",
+    "good": "Illness among the crew",
+    "goodNote": "It may have happened at sea, but the passage never says so."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"reveals\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "conceals",
+   "shows",
+   "predicts",
+   "increases"
+  ],
+  "answer": 1,
+  "explanation": "The time difference lets the navigator know the ship's east-west position, so reveals means shows.",
+  "ex": {
+   "hint": "the time difference \"reveals how far ... the vessel has traveled\" → it shows the distance",
+   "evidence": "the difference between local time on a ship and the time at the home port reveals how far east or west the vessel has traveled",
+   "keys": [
+    "reveals how far east or west"
+   ],
+   "check": "Ask what the time difference does for the navigator: hide, change or make known the distance?",
+   "why": "The time difference lets the navigator know the ship's east-west position, so reveals means shows.",
+   "ws": [
+    [
+     "Because the earth turns",
+     "explains why the time difference gives information"
+    ]
+   ],
+   "others": {
+    "0": "Conceals means hides, the opposite of what the time difference does.",
+    "2": "Predicts is about the future; the sentence is about distance already traveled ('has traveled').",
+    "3": "Increases makes no sense: the time difference does not make the distance larger."
+   },
+   "rule": "Replace the word with each option; the right one keeps the meaning of the whole sentence.",
+   "trap": {
+    "bad": "predicts",
+    "badNote": "Navigation sounds like planning ahead, so 'predicts' seems natural.",
+    "good": "shows",
+    "goodNote": "'Has traveled' is past: the difference makes known where the ship already is."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": "reveals"
+ },
+ {
+  "id": "R15-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "changes in temperature and humidity",
+   "navigators",
+   "stations on shore",
+   "the pendulum clocks"
+  ],
+  "answer": 3,
+  "explanation": "The sentence contrasts clocks that worked on land with clocks made useless at sea, so them means the pendulum clocks.",
+  "ex": {
+   "hint": "\"made them useless at sea\" → what worked on land but failed at sea? the clocks",
+   "evidence": "The pendulum clocks of the period worked well on land, yet the rolling of a ship, along with changes in temperature and humidity, made them useless at sea.",
+   "keys": [
+    "The pendulum clocks",
+    "worked well on land",
+    "made them useless at sea"
+   ],
+   "check": "Find the plural noun earlier in the sentence that can be 'useless at sea' after working 'well on land'.",
+   "why": "The sentence contrasts clocks that worked on land with clocks made useless at sea, so them means the pendulum clocks.",
+   "ws": [
+    [
+     "worked well on land, yet",
+     "contrast: the same clocks fail at sea"
+    ]
+   ],
+   "others": {
+    "0": "Changes in temperature and humidity are what made the clocks useless; they are the cause, not the thing affected.",
+    "1": "Navigators are mentioned in the previous sentence, but the sentence is about a device failing, not people.",
+    "2": "Stations on shore appear only in paragraph 4 and have nothing to do with this sentence."
+   },
+   "rule": "A pronoun usually refers to a noun before it that fits the verb; plug each option into the sentence.",
+   "trap": {
+    "bad": "changes in temperature and humidity",
+    "badNote": "It is the plural noun closest to 'them'.",
+    "good": "the pendulum clocks",
+    "goodNote": "The changes did the damage; the clocks are what became useless."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": "them useless"
+ },
+ {
+  "id": "R15-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was a disadvantage of the lunar distance method?",
+  "options": [
+   "It was based on unsound science.",
+   "It required precise tables and long calculations.",
+   "It could be used only in the Caribbean.",
+   "It depended on an accurate pendulum clock."
+  ],
+  "answer": 1,
+  "explanation": "The passage says the method was sound but demanded precise tables and hours of hard calculation, which is its disadvantage.",
+  "ex": {
+   "hint": "\"scientifically sound, but it demanded precise tables and hours of difficult calculation\" → the weak point comes after \"but\"",
+   "evidence": "This approach was scientifically sound, but it demanded precise tables and hours of difficult calculation.",
+   "keys": [
+    "but it demanded precise tables",
+    "hours of difficult calculation"
+   ],
+   "check": "Find the sentence about the lunar method and look for the word that introduces its drawback.",
+   "why": "The passage says the method was sound but demanded precise tables and hours of hard calculation, which is its disadvantage.",
+   "ws": [
+    [
+     "but",
+     "introduces the disadvantage after a strength"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: the passage says the method was scientifically sound.",
+    "2": "The Caribbean is where Harrison's fourth timekeeper was tested, not a limit of the lunar method.",
+    "3": "The lunar method used the moon as a 'clock in the sky' instead of a mechanical clock."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning, not just its words.",
+   "trap": {
+    "bad": "It was based on unsound science.",
+    "badNote": "The word 'scientifically' is in the sentence, so it looks related.",
+    "good": "It required precise tables and long calculations.",
+    "goodNote": "'Sound' means reliable; the problem comes after 'but'."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred about Harrison's first three timekeepers?",
+  "options": [
+   "They were larger than his fourth design.",
+   "They kept more accurate time than his fourth design.",
+   "They were designed with the help of astronomers.",
+   "They relied on the position of the moon."
+  ],
+  "answer": 0,
+  "explanation": "The first three clocks are called large and heavy, and the fourth was only the size of a large pocket watch, so the first three were larger than the fourth.",
+  "ex": {
+   "hint": "\"three large, heavy sea clocks\" + fourth = \"large pocket watch\" → the earlier ones were bigger",
+   "evidence": "Over several decades he built three large, heavy sea clocks before turning to a far smaller design.",
+   "keys": [
+    "three large, heavy sea clocks",
+    "a far smaller design"
+   ],
+   "check": "Look at how the passage describes the first three clocks and then the fourth design.",
+   "why": "The first three clocks are called large and heavy, and the fourth was only the size of a large pocket watch, so the first three were larger than the fourth.",
+   "ws": [
+    [
+     "three large, heavy sea clocks",
+     "the first three were big"
+    ],
+    [
+     "resembled a large pocket watch",
+     "the fourth was small"
+    ]
+   ],
+   "others": {
+    "1": "Not supported: the passage praises the fourth design for 'remarkably steady time' and says nothing better about the earlier ones.",
+    "2": "Contradicted: Harrison was self-taught and 'chose a different path' from the astronomers.",
+    "3": "Confuses the two methods: the moon's position belongs to the astronomers' lunar method, not Harrison's clocks."
+   },
+   "rule": "An inference must follow from what the passage states; combine two facts and reject options the passage contradicts or never supports.",
+   "trap": {
+    "bad": "They relied on the position of the moon.",
+    "badNote": "The moon is described as 'a kind of clock in the sky', so it seems linked to timekeepers.",
+    "good": "They were larger than his fourth design.",
+    "goodNote": "\"Large, heavy\" clocks came before the pocket-watch-sized fourth design."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Captain James Cook in paragraph 4?",
+  "options": [
+   "To explain who invented the lunar distance method",
+   "To name an official who refused to pay Harrison",
+   "To show that Harrison's design proved dependable on a long voyage",
+   "To describe the lands that were discovered in the Pacific"
+  ],
+  "answer": 2,
+  "explanation": "After saying chronometers became standard equipment, the author uses Cook's praise on a long Pacific voyage as proof that the design was reliable.",
+  "ex": {
+   "hint": "Cook + \"praised its reliability\" → evidence that the watch worked on a real voyage",
+   "evidence": "Captain James Cook carried a copy of Harrison's watch on his second voyage to the Pacific and praised its reliability.",
+   "keys": [
+    "praised its reliability"
+   ],
+   "check": "Look at the sentences around Cook: what point is the paragraph making about Harrison's ideas?",
+   "why": "After saying chronometers became standard equipment, the author uses Cook's praise on a long Pacific voyage as proof that the design was reliable.",
+   "ws": [
+    [
+     "In time, however",
+     "turns from doubt to success"
+    ],
+    [
+     "praised its reliability",
+     "the example supports the success"
+    ]
+   ],
+   "others": {
+    "0": "The lunar method is linked to astronomers in paragraph 3; Cook is not said to have invented anything.",
+    "1": "The officials who doubted Harrison are a different group; Cook praised the watch.",
+    "3": "The passage says nothing about what Cook discovered; the example is about the watch."
+   },
+   "rule": "For author's purpose questions, ask what point the example supports in its paragraph, not what the example is about by itself.",
+   "trap": {
+    "bad": "To describe the lands discovered in the Pacific",
+    "badNote": "Cook is famous as an explorer, so outside knowledge pulls readers here.",
+    "good": "To show the design was dependable",
+    "goodNote": "The sentence is about the watch's reliability, not about new lands."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Harrison's achievement can best be described as",
+  "options": [
+   "appreciative",
+   "critical",
+   "doubtful",
+   "indifferent"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the fourth design's timekeeping remarkable and shows that his ideas became standard equipment, a clearly positive view.",
+  "ex": {
+   "hint": "\"kept remarkably steady time\" → positive words = appreciative",
+   "evidence": "His fourth design, which resembled a large pocket watch, kept remarkably steady time during a trial voyage to the Caribbean.",
+   "keys": [
+    "remarkably steady time"
+   ],
+   "check": "Look for evaluative words the author chooses when describing Harrison's work.",
+   "why": "The author calls the fourth design's timekeeping remarkable and shows that his ideas became standard equipment, a clearly positive view.",
+   "ws": [
+    [
+     "remarkably",
+     "the author is impressed"
+    ],
+    [
+     "became standard equipment",
+     "the author presents the work as a lasting success"
+    ]
+   ],
+   "others": {
+    "1": "The author does not criticize Harrison; the only doubt in the passage belongs to the officials.",
+    "2": "Doubt is the officials' attitude in paragraph 4, not the author's.",
+    "3": "The author is not indifferent: words like 'remarkably' show interest and approval."
+   },
+   "rule": "For tone questions, separate the author's own words from the opinions of people the author describes.",
+   "trap": {
+    "bad": "doubtful",
+    "badNote": "Paragraph 4 says officials 'doubted' the instrument, and readers take that as the author's view.",
+    "good": "appreciative",
+    "goodNote": "The doubt belongs to the officials; the author's own word is 'remarkably'."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how radio time signals helped sailors find longitude",
+   "Harrison's early life as a carpenter in England",
+   "how astronomers prepared tables of the moon's position",
+   "why pendulum clocks failed in changing temperatures"
+  ],
+  "answer": 0,
+  "explanation": "The final sentence introduces radio time signals as a later development without explaining them, so the next paragraph would most likely describe them.",
+  "ex": {
+   "hint": "Last sentence: \"Later developments, such as time signals sent by radio\" → next paragraph = radio signals",
+   "evidence": "Later developments, such as time signals sent by radio from stations on shore, would make the task easier still.",
+   "keys": [
+    "Later developments",
+    "time signals sent by radio"
+   ],
+   "check": "Read the last sentence of the passage and see what new idea it introduces but does not explain.",
+   "why": "The final sentence introduces radio time signals as a later development without explaining them, so the next paragraph would most likely describe them.",
+   "ws": [
+    [
+     "Later developments",
+     "points forward to a new topic"
+    ],
+    [
+     "would make the task easier still",
+     "promises more explanation"
+    ]
+   ],
+   "others": {
+    "1": "Harrison's background was covered in paragraph 3; the passage has moved past him.",
+    "2": "The lunar method is said to have fallen out of use, so returning to its tables is unlikely.",
+    "3": "Pendulum clocks were already discussed in paragraph 2; the passage does not go back to them."
+   },
+   "rule": "The following paragraph usually develops the new idea introduced in the passage's last sentence.",
+   "trap": {
+    "bad": "Harrison's early life as a carpenter",
+    "badNote": "Harrison is the main figure, so more about him seems likely.",
+    "good": "How radio time signals helped sailors",
+    "goodNote": "The last sentence opens this new topic with 'Later developments'."
+   }
+  },
+  "passage": "R15-P2",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and career of the geologist Marie Tharp",
+   "How echo sounding was first used by navies",
+   "Why the ocean floor is flatter than scientists expected",
+   "How methods of mapping the seafloor have developed"
+  ],
+  "answer": 3,
+  "explanation": "Each paragraph describes a different stage in measuring and mapping the seafloor, from weighted ropes to echo sounding, Tharp's maps, and modern sonar and satellites.",
+  "ex": {
+   "hint": "Weighted lines (P1) → echo sounding (P2) → Tharp's maps (P3) → sonar and satellites today (P4)",
+   "evidence": "Today, research ships use multibeam sonar, which sends out a fan of sound beams and maps a wide strip of the seafloor at once.",
+   "keys": [
+    "Today",
+    "maps a wide strip of the seafloor"
+   ],
+   "check": "Look at the first sentence of each paragraph and notice the time words that move from the past to today.",
+   "why": "Each paragraph describes a different stage in measuring and mapping the seafloor, from weighted ropes to echo sounding, Tharp's maps, and modern sonar and satellites.",
+   "ws": [
+    [
+     "For most of history",
+     "the story starts with the oldest method"
+    ],
+    [
+     "A major advance came",
+     "a new stage in the same story"
+    ],
+    [
+     "Today",
+     "the story ends with present methods"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Tharp appears only in paragraph 3, and her life is not described.",
+    "1": "Navies are never mentioned; echo sounding is discussed as a scientific tool in one paragraph.",
+    "2": "Reversed: the passage says the seafloor turned out to be rugged, not flat."
+   },
+   "rule": "The main idea must cover every paragraph; an answer about one person or one paragraph is too narrow.",
+   "trap": {
+    "bad": "The life and career of Marie Tharp",
+    "badNote": "She is the only person described in detail, so her name stands out.",
+    "good": "How seafloor mapping methods developed",
+    "goodNote": "Tharp is one step in a longer history that runs through all four paragraphs."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"scattered\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "carefully chosen",
+   "widely separated",
+   "frequently repeated",
+   "badly damaged"
+  ],
+  "answer": 1,
+  "explanation": "The points left large gaps, so the seafloor between them could not be seen; scattered here means spread far apart, or widely separated.",
+  "ex": {
+   "hint": "\"scattered points\" ... \"could not show the shape ... between them\" → far apart",
+   "evidence": "Such scattered points could indicate general depths, but they could not show the shape of the seafloor between them.",
+   "keys": [
+    "scattered points",
+    "between them"
+   ],
+   "check": "Read the rest of the sentence: what problem do the points have?",
+   "why": "The points left large gaps, so the seafloor between them could not be seen; scattered here means spread far apart, or widely separated.",
+   "ws": [
+    [
+     "only a few hundred",
+     "very few points for a whole ocean"
+    ],
+    [
+     "between them",
+     "there were gaps between the points"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says the places were carefully selected; the point is that there were few of them.",
+    "2": "The measurements were few, not repeated often.",
+    "3": "The points are measurements, not objects, so they cannot be damaged."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "carefully chosen",
+    "badNote": "A famous expedition sounds careful, so this seems to fit.",
+    "good": "widely separated",
+    "goodNote": "\"between them\" shows large gaps between the points."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": "scattered"
+ },
+ {
+  "id": "R15-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, one problem with measuring depth with a weighted line was that",
+  "options": [
+   "the rope often broke before it reached the bottom",
+   "the method worked only in shallow coastal water",
+   "the line needed sound equipment to be read",
+   "moving water could make the reading inaccurate"
+  ],
+  "answer": 3,
+  "explanation": "The passage says currents could push the line sideways, which gave a reading that was too deep; currents are moving water.",
+  "ex": {
+   "hint": "\"currents could push the line sideways\" → wrong reading",
+   "evidence": "currents could push the line sideways, producing a reading that was far too deep",
+   "keys": [
+    "currents could push the line sideways",
+    "far too deep"
+   ],
+   "check": "Find the sentence that explains why the method was a problem.",
+   "why": "The passage says currents could push the line sideways, which gave a reading that was too deep; currents are moving water.",
+   "ws": [
+    [
+     "painfully slow",
+     "the start of a list of problems"
+    ],
+    [
+     "currents",
+     "moving water in the sea"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says that the rope broke.",
+    "1": "Challenger used the method for deep-sea soundings in every major ocean.",
+    "2": "Sound is part of echo sounding, the later method in paragraph 2."
+   },
+   "rule": "For stated detail questions, find the exact place in the passage and choose the option that restates it in different words.",
+   "trap": {
+    "bad": "the method worked only in shallow coastal water",
+    "badNote": "\"deep water could take hours\" makes deep water sound impossible.",
+    "good": "moving water could make the reading inaccurate",
+    "goodNote": "It was slow in deep water, not impossible; the error came from currents."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"rugged\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "frozen",
+   "rough and uneven",
+   "newly formed",
+   "dark and cold"
+  ],
+  "answer": 1,
+  "explanation": "The terrain is full of trenches, volcanoes and mountains and is contrasted with a flat plain, so rugged means rough and uneven.",
+  "ex": {
+   "hint": "\"rugged terrain\" of trenches, volcanoes, mountains vs. \"flat, featureless plain\" → rough",
+   "evidence": "These profiles revealed a rugged terrain of deep trenches, isolated underwater volcanoes, and long mountain chains rather than the flat, featureless plain that many had imagined.",
+   "keys": [
+    "rugged terrain",
+    "rather than the flat, featureless plain"
+   ],
+   "check": "Look for the contrast word \"rather than\" and the opposite idea after it.",
+   "why": "The terrain is full of trenches, volcanoes and mountains and is contrasted with a flat plain, so rugged means rough and uneven.",
+   "ws": [
+    [
+     "rather than",
+     "the opposite of the word comes next"
+    ],
+    [
+     "flat, featureless",
+     "the opposite of rugged"
+    ]
+   ],
+   "others": {
+    "0": "Temperature or ice is not discussed in the sentence.",
+    "2": "The sentence says nothing about the age of the features.",
+    "3": "Darkness and cold may be true of the deep sea, but the sentence is about shape."
+   },
+   "rule": "A contrast signal such as \"rather than\" or \"instead of\" often gives the opposite of an unknown word.",
+   "trap": {
+    "bad": "dark and cold",
+    "badNote": "It describes the deep ocean, so it feels true.",
+    "good": "rough and uneven",
+    "goodNote": "The contrast with \"flat\" shows the word is about shape."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": "rugged"
+ },
+ {
+  "id": "R15-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a feature revealed by echo sounding?",
+  "options": [
+   "Deep trenches",
+   "Underwater volcanoes",
+   "Underwater caves",
+   "Long mountain chains"
+  ],
+  "answer": 2,
+  "explanation": "The sentence lists deep trenches, underwater volcanoes and long mountain chains; caves are never mentioned.",
+  "ex": {
+   "hint": "List: trenches, volcanoes, mountain chains → caves are missing",
+   "evidence": "These profiles revealed a rugged terrain of deep trenches, isolated underwater volcanoes, and long mountain chains",
+   "keys": [
+    "deep trenches",
+    "isolated underwater volcanoes",
+    "long mountain chains"
+   ],
+   "check": "Find the list of features in paragraph 2 and tick off each option.",
+   "why": "The sentence lists deep trenches, underwater volcanoes and long mountain chains; caves are never mentioned.",
+   "ws": [
+    [
+     "revealed",
+     "the list of features follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"deep trenches\".",
+    "1": "Stated: \"isolated underwater volcanoes\".",
+    "3": "Stated: \"long mountain chains\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage, cross out each option that appears in it, and choose the one left.",
+   "trap": {
+    "bad": "Underwater volcanoes",
+    "badNote": "\"isolated\" is an unusual word, so readers may think the volcanoes are not in the list.",
+    "good": "Underwater caves",
+    "goodNote": "Only caves are absent from the list."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"interpreted it\" in paragraph 3 refers to",
+  "options": [
+   "the North Atlantic",
+   "a deep valley",
+   "the Mid-Atlantic Ridge",
+   "a detailed map"
+  ],
+  "answer": 1,
+  "explanation": "Tharp noticed a valley along the ridge's crest and then explained it as a rift, a crack where the crust splits; the valley is what she interpreted.",
+  "ex": {
+   "hint": "\"noticed a deep valley\" → \"interpreted it as a rift\"",
+   "evidence": "she noticed a deep valley running along the crest of the Mid-Atlantic Ridge. She interpreted it as a rift where the crust was being pulled apart",
+   "keys": [
+    "a deep valley",
+    "interpreted it as a rift"
+   ],
+   "check": "Look in the sentence before the pronoun for a thing that could be \"a rift where the crust was being pulled apart\".",
+   "why": "Tharp noticed a valley along the ridge's crest and then explained it as a rift, a crack where the crust splits; the valley is what she interpreted.",
+   "ws": [
+    [
+     "noticed",
+     "what she saw is the thing she then explained"
+    ],
+    [
+     "running along the crest",
+     "the valley lies on top of the ridge"
+    ]
+   ],
+   "others": {
+    "0": "The North Atlantic is the large area she mapped, not the feature she explained.",
+    "2": "The ridge is where the valley runs; the rift is the valley on its crest, not the whole mountain chain.",
+    "3": "A map cannot be a rift in the crust."
+   },
+   "rule": "Replace the pronoun with each option; the right one makes the sentence true and matches the passage.",
+   "trap": {
+    "bad": "the Mid-Atlantic Ridge",
+    "badNote": "It is the nearest noun before \"She interpreted it\".",
+    "good": "a deep valley",
+    "goodNote": "The valley, not the ridge, is the rift where the crust pulls apart."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": "interpreted it"
+ },
+ {
+  "id": "R15-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that Bruce Heezen",
+  "options": [
+   "drew the maps of the North Atlantic by himself",
+   "invented the echo sounders that produced the profiles",
+   "opposed the theory of plate tectonics all his life",
+   "eventually accepted Tharp's explanation of the valley"
+  ],
+  "answer": 3,
+  "explanation": "Saying Heezen dismissed the idea \"at first\" implies that he later changed his view, and the idea proved correct.",
+  "ex": {
+   "hint": "\"including Heezen at first, dismissed\" → later he changed his mind",
+   "evidence": "an idea that many scientists, including Heezen at first, dismissed",
+   "keys": [
+    "including Heezen at first"
+   ],
+   "check": "Notice the small phrase \"at first\" and think about what it suggests about later.",
+   "why": "Saying Heezen dismissed the idea \"at first\" implies that he later changed his view, and the idea proved correct.",
+   "ws": [
+    [
+     "at first",
+     "a change came later"
+    ],
+    [
+     "proved correct",
+     "the idea was accepted in the end"
+    ]
+   ],
+   "others": {
+    "0": "Tharp drew the maps while working with Heezen.",
+    "1": "The passage does not say who invented echo sounding.",
+    "2": "\"At first\" suggests his doubt did not last, so \"all his life\" goes too far."
+   },
+   "rule": "An inference must follow from a specific phrase in the passage; small words like \"at first\" or \"still\" often carry it.",
+   "trap": {
+    "bad": "opposed the theory of plate tectonics all his life",
+    "badNote": "He dismissed the idea, so he seems to be an opponent.",
+    "good": "eventually accepted Tharp's explanation",
+    "goodNote": "\"at first\" shows his doubt was only early."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Marie Tharp's interpretation can best be described as",
+  "options": [
+   "critical",
+   "indifferent",
+   "appreciative",
+   "skeptical"
+  ],
+  "answer": 2,
+  "explanation": "The author calls her idea a bold insight that proved correct and gave crucial support to an important theory, which shows appreciation.",
+  "ex": {
+   "hint": "\"bold insight\" + \"crucial support\" → positive",
+   "evidence": "Her bold insight proved correct, and it provided crucial support for the theory of plate tectonics.",
+   "keys": [
+    "bold insight",
+    "proved correct",
+    "crucial support"
+   ],
+   "check": "Look for the author's own evaluative words about Tharp's idea.",
+   "why": "The author calls her idea a bold insight that proved correct and gave crucial support to an important theory, which shows appreciation.",
+   "ws": [
+    [
+     "insight",
+     "a positive word for an idea"
+    ],
+    [
+     "crucial",
+     "very important"
+    ]
+   ],
+   "others": {
+    "0": "The author praises the idea and finds no fault with it.",
+    "1": "Words like \"bold\" and \"crucial\" show the author cares about it.",
+    "3": "Other scientists were doubtful at first, not the author, who says the idea proved correct."
+   },
+   "rule": "For tone questions, separate the author's own words from the opinions of people the author describes.",
+   "trap": {
+    "bad": "skeptical",
+    "badNote": "The passage says many scientists dismissed the idea.",
+    "good": "appreciative",
+    "goodNote": "That doubt belongs to other scientists; the author calls it a bold insight."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, satellites help map the seafloor by",
+  "options": [
+   "measuring small differences in the height of the sea surface",
+   "photographing the seafloor through clear water",
+   "sending beams of sound down toward the bottom",
+   "detecting the heat given off by underwater volcanoes"
+  ],
+  "answer": 0,
+  "explanation": "Satellites measure tiny bumps in the sea surface, that is, small differences in its height caused by the gravity of underwater mountains.",
+  "ex": {
+   "hint": "\"measure tiny bumps in the sea surface\" → height differences",
+   "evidence": "They cannot see through water, but they can measure tiny bumps in the sea surface caused by the gravity of large underwater mountains.",
+   "keys": [
+    "cannot see through water",
+    "measure tiny bumps in the sea surface"
+   ],
+   "check": "Find the sentence about satellites and read what they can and cannot do.",
+   "why": "Satellites measure tiny bumps in the sea surface, that is, small differences in its height caused by the gravity of underwater mountains.",
+   "ws": [
+    [
+     "cannot see through water",
+     "rules out photographing the bottom"
+    ],
+    [
+     "tiny bumps",
+     "small changes in surface height"
+    ]
+   ],
+   "others": {
+    "1": "The passage says satellites cannot see through water.",
+    "2": "Sound beams are used by multibeam sonar on ships, not by satellites.",
+    "3": "Heat is not mentioned; the bumps come from gravity."
+   },
+   "rule": "For stated detail questions, match the option to a paraphrase of the passage, and watch for details that belong to a different method.",
+   "trap": {
+    "bad": "sending beams of sound down toward the bottom",
+    "badNote": "Sound beams are described just before satellites in the same paragraph.",
+    "good": "measuring small height differences in the sea surface",
+    "goodNote": "Sound belongs to ships' sonar; satellites measure surface bumps."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": null
+ },
+ {
+  "id": "R15-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the surface of Mars in paragraph 4?",
+  "options": [
+   "To stress how much of the ocean floor is still poorly mapped",
+   "To suggest that satellites should be used to study other planets",
+   "To compare the mountains of Mars with those beneath the sea",
+   "To show that space research has been more expensive than ocean research"
+  ],
+  "answer": 0,
+  "explanation": "After saying that detailed surveys cover only a small part of the ocean floor, the author uses Mars as a striking comparison to show how incomplete ocean maps still are.",
+  "ex": {
+   "hint": "\"only ... a modest fraction\" → \"As a result\" → Mars is better mapped",
+   "evidence": "Yet satellite maps show only the largest features, and detailed sonar surveys still cover just a modest fraction of the ocean floor. As a result, the surface of Mars is in some respects better mapped than the bottom of our own oceans.",
+   "keys": [
+    "just a modest fraction",
+    "As a result",
+    "better mapped than the bottom of our own oceans"
+   ],
+   "check": "Read the sentence before the Mars comparison and ask what point the comparison completes.",
+   "why": "After saying that detailed surveys cover only a small part of the ocean floor, the author uses Mars as a striking comparison to show how incomplete ocean maps still are.",
+   "ws": [
+    [
+     "Yet",
+     "a limitation is coming"
+    ],
+    [
+     "As a result",
+     "the Mars comparison follows from that limitation"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not recommend any new use of satellites.",
+    "2": "No mountains on Mars are described; the comparison is about how well each surface is mapped.",
+    "3": "Cost is never mentioned in the passage."
+   },
+   "rule": "For author's purpose questions, ask what point the example supports in its context, not what the example is about.",
+   "trap": {
+    "bad": "To compare the mountains of Mars with those beneath the sea",
+    "badNote": "Underwater mountains appear in the same paragraph, and Mars is compared with the ocean bottom.",
+    "good": "To stress how poorly mapped the ocean floor is",
+    "goodNote": "The comparison is about the amount of mapping, not about mountains."
+   }
+  },
+  "passage": "R15-P3",
+  "highlight": "the surface of Mars"
+ },
+ {
+  "id": "R15-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The contrasting methods and fates of two expeditions competing for the South Pole",
+   "The scientific discoveries made by Scott's expedition in Antarctica",
+   "The reasons Amundsen abandoned his plan to reach the North Pole",
+   "The early use of motor vehicles for travel across polar ice"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph compares the British and Norwegian parties: who they were, how they traveled, how each journey ended, and how each is remembered.",
+  "ex": {
+   "hint": "P1 = two rival expeditions; P2 = different methods; P3 = success vs. disaster; P4 = how they are judged → the whole race",
+   "evidence": "by 1910 two expeditions were preparing to claim it",
+   "keys": [
+    "two expeditions",
+    "preparing to claim it"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what ties them all together.",
+   "why": "Every paragraph compares the British and Norwegian parties: who they were, how they traveled, how each journey ended, and how each is remembered.",
+   "ws": [
+    [
+     "two expeditions",
+     "the passage is about both parties"
+    ],
+    [
+     "strikingly different methods",
+     "paragraph 2 compares them"
+    ],
+    [
+     "by contrast",
+     "paragraph 4 compares them again"
+    ]
+   ],
+   "others": {
+    "1": "Scott's scientific program appears in only one sentence of paragraph 4.",
+    "2": "Amundsen's change of plans is a detail in paragraph 1, not the topic of the passage.",
+    "3": "Motor sledges are mentioned only briefly as one of Scott's tools, and they broke down early."
+   },
+   "rule": "The main idea must fit every paragraph; an answer that matches only one sentence is too narrow.",
+   "trap": {
+    "bad": "The scientific discoveries made by Scott's expedition",
+    "badNote": "The final paragraph praises the specimens, so it feels like the point.",
+    "good": "Two rival expeditions: methods and outcomes",
+    "goodNote": "Paragraphs 1-4 all compare Scott and Amundsen."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"seasoned\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "ambitious",
+   "respected",
+   "youthful",
+   "experienced"
+  ],
+  "answer": 3,
+  "explanation": "A seasoned navigator is one with long practice; the passage later mentions his earlier voyage in the Arctic, which fits the meaning experienced.",
+  "ex": {
+   "hint": "seasoned navigator → has done it many times → experienced",
+   "evidence": "Roald Amundsen, a seasoned polar navigator who had originally announced plans to drift toward the North Pole",
+   "keys": [
+    "a seasoned polar navigator"
+   ],
+   "check": "Look at what the passage says about Amundsen's past before and after the word.",
+   "why": "A seasoned navigator is one with long practice; the passage later mentions his earlier voyage in the Arctic, which fits the meaning experienced.",
+   "ws": [
+    [
+     "who had learned from Arctic peoples during an earlier voyage",
+     "he had long polar experience"
+    ]
+   ],
+   "others": {
+    "0": "Ambitious describes a strong desire to succeed, not long practice.",
+    "1": "Respected is about how others see him, not about his experience.",
+    "2": "Youthful is nearly the opposite: a seasoned person has spent years at the work."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the clues around it.",
+   "trap": {
+    "bad": "respected",
+    "badNote": "Experienced people are often respected, so the two ideas feel linked.",
+    "good": "experienced",
+    "goodNote": "Seasoned means having long practice, as with seasoned wood or a seasoned traveler."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": "seasoned"
+ },
+ {
+  "id": "R15-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"grueling\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "unusual",
+   "exhausting",
+   "dangerous",
+   "traditional"
+  ],
+  "answer": 1,
+  "explanation": "Dragging heavy sledges by harness is hard, tiring work, so grueling means exhausting.",
+  "ex": {
+   "hint": "grueling practice = men dragging heavy sledges → very tiring → exhausting",
+   "evidence": "man-hauling, the grueling practice of men dragging heavy sledges by harness",
+   "keys": [
+    "the grueling practice",
+    "dragging heavy sledges"
+   ],
+   "check": "Read the definition that follows the word: what is it like to drag heavy sledges?",
+   "why": "Dragging heavy sledges by harness is hard, tiring work, so grueling means exhausting.",
+   "ws": [
+    [
+     "dragging heavy sledges",
+     "hard physical work"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says man-hauling was rare; the passage describes a standard practice.",
+    "2": "The work may have been risky, but the word stresses the effort involved, not danger.",
+    "3": "Traditional is about custom; the clue heavy sledges points to effort."
+   },
+   "rule": "When a word is followed by a definition or description, use that description to find the meaning.",
+   "trap": {
+    "bad": "dangerous",
+    "badNote": "Polar travel was deadly, so dangerous seems to fit the story.",
+    "good": "exhausting",
+    "goodNote": "The clue is the effort of dragging heavy sledges."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": "grueling"
+ },
+ {
+  "id": "R15-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"themselves\" in paragraph 2 refers to",
+  "options": [
+   "Arctic peoples",
+   "loose fur clothes",
+   "sled dogs",
+   "Amundsen's men"
+  ],
+  "answer": 2,
+  "explanation": "Both verbs belong to the clause that begins \"which\" after sled dogs: the dogs crossed snow and could also be eaten by the remaining animals and men.",
+  "ex": {
+   "hint": "which could cross snow ... could themselves be used as food → the sled dogs",
+   "evidence": "teams of sled dogs, which could cross snow swiftly and could themselves be used as food for the remaining animals and men",
+   "keys": [
+    "teams of sled dogs",
+    "could themselves be used as food"
+   ],
+   "check": "Find the subject of \"could themselves be used\": it is the same as the subject of \"could cross snow\".",
+   "why": "Both verbs belong to the clause that begins \"which\" after sled dogs: the dogs crossed snow and could also be eaten by the remaining animals and men.",
+   "ws": [
+    [
+     "which could cross snow swiftly",
+     "the clause describes the sled dogs"
+    ],
+    [
+     "remaining animals and men",
+     "the food is for others, not the dogs' own subject"
+    ]
+   ],
+   "others": {
+    "0": "Arctic peoples taught Amundsen; they were not used as food on the journey.",
+    "1": "Clothing cannot cross snow or be used as food.",
+    "3": "The men are the ones who would eat; they are not what was used as food."
+   },
+   "rule": "A -self pronoun such as themselves points back to the subject of its own clause; trace the verb back to that subject.",
+   "trap": {
+    "bad": "Amundsen's men",
+    "badNote": "The word men appears right after themselves in the same sentence.",
+    "good": "sled dogs",
+    "goodNote": "\"which could cross snow ... and could themselves be used\" describes the dogs."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": "themselves"
+ },
+ {
+  "id": "R15-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something Amundsen relied on?",
+  "options": [
+   "Motor sledges",
+   "Skis",
+   "Fur clothing",
+   "Sled dogs"
+  ],
+  "answer": 0,
+  "explanation": "Motor sledges are named in the next sentence as part of Scott's plan, not Amundsen's.",
+  "ex": {
+   "hint": "Amundsen: skis + fur clothing + sled dogs; motor sledges = Scott",
+   "evidence": "relied on skis, loose fur clothing, and teams of sled dogs",
+   "keys": [
+    "skis",
+    "loose fur clothing",
+    "teams of sled dogs"
+   ],
+   "check": "Find the list of Amundsen's methods and tick off each option.",
+   "why": "Motor sledges are named in the next sentence as part of Scott's plan, not Amundsen's.",
+   "ws": [
+    [
+     "Scott placed greater trust in motor sledges",
+     "motor sledges belong to Scott"
+    ]
+   ],
+   "others": {
+    "1": "Skis are the first item in the list of what Amundsen relied on.",
+    "2": "Loose fur clothing is in the same list.",
+    "3": "Teams of sled dogs complete that list."
+   },
+   "rule": "For NOT questions, find the sentence that lists the items and check each option against it; the answer is the one missing or belonging to someone else.",
+   "trap": {
+    "bad": "Sled dogs",
+    "badNote": "Dogs are discussed at length, so a quick reader may think they are the odd one out.",
+    "good": "Motor sledges",
+    "goodNote": "They appear in the sentence about Scott, not Amundsen."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that, after their ponies were gone, Scott's men",
+  "options": [
+   "borrowed sled dogs from the Norwegian party",
+   "repaired the motor sledges to cross the plateau",
+   "relied largely on their own strength to move their loads",
+   "turned back before reaching the high plateau"
+  ],
+  "answer": 2,
+  "explanation": "Scott's plan used motor sledges, ponies and man-hauling; the sledges broke down early and the ponies were shot, so the men had to pull the sledges themselves.",
+  "ex": {
+   "hint": "motor sledges broke down + ponies shot → only man-hauling left",
+   "evidence": "Scott placed greater trust in motor sledges and Siberian ponies, supplemented by man-hauling, the grueling practice of men dragging heavy sledges by harness. The motor sledges broke down early, and the ponies, which sank in soft snow, proved poorly suited to the conditions; all of them had been shot before the British reached the high polar plateau",
+   "keys": [
+    "supplemented by man-hauling",
+    "all of them had been shot",
+    "reached the high polar plateau"
+   ],
+   "check": "Ask which of Scott's three methods was still working once the sledges and ponies were gone.",
+   "why": "Scott's plan used motor sledges, ponies and man-hauling; the sledges broke down early and the ponies were shot, so the men had to pull the sledges themselves.",
+   "ws": [
+    [
+     "supplemented by man-hauling",
+     "the third method"
+    ],
+    [
+     "broke down early",
+     "the motor sledges were no help"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests any contact with the Norwegians before the pole; Scott only found their tent there.",
+    "1": "The passage says the sledges broke down early and says nothing of repairs.",
+    "3": "The sentence says the British reached the plateau, and paragraph 3 says Scott reached the pole."
+   },
+   "rule": "An inference must follow from stated facts; combine the facts in the paragraph and reject options that add new events.",
+   "trap": {
+    "bad": "turned back before reaching the high plateau",
+    "badNote": "The ponies were lost before the plateau, so the journey seems to stop there.",
+    "good": "man-hauling on foot",
+    "goodNote": "The British reached the plateau and the pole, pulling the loads themselves."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what did Scott's party find when it reached the pole?",
+  "options": [
+   "A supply depot the Norwegians had left for them",
+   "Proof that the Norwegians had arrived there first",
+   "Members of Amundsen's party still camped at the spot",
+   "Amundsen's diary describing his route to the pole"
+  ],
+  "answer": 1,
+  "explanation": "A Norwegian tent and flag at the pole showed that Amundsen's party had got there first.",
+  "ex": {
+   "hint": "found a Norwegian tent and flag already marking the spot → Norway was first",
+   "evidence": "only to find a Norwegian tent and flag already marking the spot",
+   "keys": [
+    "a Norwegian tent and flag",
+    "already marking the spot"
+   ],
+   "check": "Scan paragraph 3 for the word find or found.",
+   "why": "A Norwegian tent and flag at the pole showed that Amundsen's party had got there first.",
+   "ws": [
+    [
+     "only to find",
+     "signals a disappointing discovery"
+    ],
+    [
+     "already",
+     "someone came earlier"
+    ]
+   ],
+   "others": {
+    "0": "The supply depot in paragraph 3 is on the return route, and it was not left by the Norwegians.",
+    "2": "Amundsen's men had arrived about five weeks earlier and were heading safely home; only their tent remained.",
+    "3": "The diaries in the paragraph are Scott's, found later by a search party."
+   },
+   "rule": "For stated-detail questions, find the exact sentence; wrong options often reuse nearby words such as depot or diaries.",
+   "trap": {
+    "bad": "Members of Amundsen's party still camped at the spot",
+    "badNote": "A tent suggests people might be inside it.",
+    "good": "Proof the Norwegians came first",
+    "goodNote": "Amundsen had reached the pole five weeks earlier; the tent and flag were left behind."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, where did the last members of Scott's polar party die?",
+  "options": [
+   "Inside the Norwegian tent at the pole",
+   "At their coastal base while awaiting rescue",
+   "On board the ship that was to carry them home",
+   "In a tent not far from a store of supplies"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the last three died in their tent only a short distance from a large supply depot, that is, near a store of supplies.",
+  "ex": {
+   "hint": "the last three perished in their tent only a short distance from a large supply depot",
+   "evidence": "the last three perished in their tent only a short distance from a large supply depot",
+   "keys": [
+    "perished in their tent",
+    "a short distance from a large supply depot"
+   ],
+   "check": "Look for perished or died in paragraph 3.",
+   "why": "The passage says the last three died in their tent only a short distance from a large supply depot, that is, near a store of supplies.",
+   "ws": [
+    [
+     "perished",
+     "died"
+    ],
+    [
+     "a large supply depot",
+     "a store of supplies"
+    ]
+   ],
+   "others": {
+    "0": "The Norwegian tent was what they found at the pole; they died later, on the return march, in their own tent.",
+    "1": "The coastal base is where Amundsen's party returned safely; Scott's men never reached theirs.",
+    "2": "No ship is mentioned in connection with their deaths."
+   },
+   "rule": "Restated details: the correct option uses synonyms (depot → store of supplies, perished → died).",
+   "trap": {
+    "bad": "At their coastal base while awaiting rescue",
+    "badNote": "A search party found them, so it seems they were waiting at base.",
+    "good": "in a tent near a supply depot",
+    "goodNote": "The search party found them on the route, short of the depot."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that earlier views of Amundsen's achievement",
+  "options": [
+   "praised him more highly than they praised Scott",
+   "gave him less credit for careful preparation than later views do",
+   "were based mainly on his own published diaries",
+   "focused chiefly on the scientific value of his journey"
+  ],
+  "answer": 1,
+  "explanation": "Earlier, his triumph was dismissed as a mere sporting feat; now historians credit his careful planning, so earlier views gave him less credit for preparation.",
+  "ex": {
+   "hint": "once dismissed as a sporting feat → now credited to meticulous planning → earlier views gave less credit",
+   "evidence": "Many now attribute Amundsen's success less to luck than to meticulous planning",
+   "keys": [
+    "Many now attribute",
+    "less to luck than to meticulous planning"
+   ],
+   "check": "Compare what people said \"for decades afterward\" with what historians say \"now\".",
+   "why": "Earlier, his triumph was dismissed as a mere sporting feat; now historians credit his careful planning, so earlier views gave him less credit for preparation.",
+   "ws": [
+    [
+     "sometimes dismissed as a mere sporting feat",
+     "earlier views played down his work"
+    ],
+    [
+     "Many now attribute",
+     "a newer, different view"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the passage: Scott was the one celebrated as a hero in Britain.",
+    "2": "The diaries mentioned in the passage are Scott's, not Amundsen's.",
+    "3": "The scientific program belonged to Scott's expedition; Amundsen focused on the pole itself."
+   },
+   "rule": "Words like now and later historians signal a change in opinion; infer what the older opinion lacked.",
+   "trap": {
+    "bad": "praised him more highly than they praised Scott",
+    "badNote": "Amundsen won, so one expects him to have been praised more.",
+    "good": "less credit for planning",
+    "goodNote": "The earlier view called his success a mere sporting feat or luck."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the geological specimens collected by Scott's men",
+   "the later expeditions Amundsen led to the Arctic",
+   "the search party that found Scott's tent",
+   "examples of how lessons from the race have been used in other fields"
+  ],
+  "answer": 3,
+  "explanation": "The final sentence introduces a new idea, that the race's lessons are used in mountaineering and business, so the next paragraph would most likely give examples of this.",
+  "ex": {
+   "hint": "last sentence: lessons applied in fields from mountaineering to business → next: examples of that",
+   "evidence": "its lessons have been applied well beyond the polar regions, in fields ranging from mountaineering to business management",
+   "keys": [
+    "applied well beyond the polar regions",
+    "from mountaineering to business management"
+   ],
+   "check": "Read the very last sentence of the passage: what new idea does it open?",
+   "why": "The final sentence introduces a new idea, that the race's lessons are used in mountaineering and business, so the next paragraph would most likely give examples of this.",
+   "ws": [
+    [
+     "well beyond the polar regions",
+     "opens a wider topic"
+    ],
+    [
+     "ranging from",
+     "examples are coming"
+    ]
+   ],
+   "others": {
+    "0": "The specimens were already discussed earlier in paragraph 4.",
+    "1": "Amundsen's later career is never introduced, so nothing points forward to it.",
+    "2": "The search party was covered at the end of paragraph 3."
+   },
+   "rule": "The following paragraph usually develops the idea introduced in the last sentence, not one already discussed.",
+   "trap": {
+    "bad": "the geological specimens collected by Scott's men",
+    "badNote": "They appear in the final paragraph, so they seem to lead on.",
+    "good": "lessons used in other fields",
+    "goodNote": "The last sentence opens this new idea and lists fields."
+   }
+  },
+  "passage": "R15-P4",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The engineering methods used to control floods along large rivers",
+   "The ways rivers wear away, carry and deposit material to create landforms",
+   "The reasons oxbow lakes slowly fill with silt and disappear",
+   "The history of how the delta of the Nile received its name"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 states the central idea (rivers move sediment), and the rest of the passage follows that work from valley cutting to meanders, deltas and human interference, so the broad option about erosion, transport and deposition fits.",
+  "ex": {
+   "hint": "Topic sentence + each paragraph = one stage of a river's work (cut, meander, delta, human effects) → whole-passage answer",
+   "evidence": "A river is not merely a channel that conveys rainfall to the sea; it is also a conveyor belt for sediment, detaching particles in one place and depositing them elsewhere.",
+   "keys": [
+    "conveyor belt for sediment",
+    "detaching particles in one place and depositing them elsewhere"
+   ],
+   "check": "Read the first sentence of each paragraph and find the option that covers all four.",
+   "why": "Paragraph 1 states the central idea (rivers move sediment), and the rest of the passage follows that work from valley cutting to meanders, deltas and human interference, so the broad option about erosion, transport and deposition fits.",
+   "ws": [
+    [
+     "not merely",
+     "introduces the passage's main claim about rivers"
+    ],
+    [
+     "thus",
+     "sums up the delta discussion as part of the same theme"
+    ]
+   ],
+   "others": {
+    "0": "Levees and dams appear only in paragraph 4, as one consequence; the passage is not about engineering methods.",
+    "2": "Oxbow lakes are mentioned in one sentence of paragraph 2; too narrow.",
+    "3": "The Nile's name is one detail in paragraph 3; too narrow."
+   },
+   "rule": "A main-idea answer must cover every paragraph; options built on one detail are too narrow.",
+   "trap": {
+    "bad": "The history of how the delta of the Nile received its name",
+    "badNote": "Herodotus and the Nile are memorable names, so they seem important.",
+    "good": "How rivers erode, carry and deposit material",
+    "goodNote": "Every paragraph describes one part of this work."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"incising\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "cutting into",
+   "filling in",
+   "widening",
+   "concealing"
+  ],
+  "answer": 0,
+  "explanation": "The stream spends its energy \"cutting downward,\" and incising restates that action: it cuts narrow valleys into the rock.",
+  "ex": {
+   "hint": "\"cutting downward\" right before → incising = cutting into",
+   "evidence": "a stream expends much of its energy cutting downward, incising the narrow, V-shaped valleys characteristic of youthful landscapes",
+   "keys": [
+    "cutting downward",
+    "incising"
+   ],
+   "check": "Look at the words just before \"incising\" that describe what the stream is doing.",
+   "why": "The stream spends its energy \"cutting downward,\" and incising restates that action: it cuts narrow valleys into the rock.",
+   "ws": [
+    [
+     "cutting downward",
+     "a synonym clue placed right before the word"
+    ],
+    [
+     "narrow",
+     "the valleys are deep and thin, not wide"
+    ]
+   ],
+   "others": {
+    "1": "Filling in is the opposite; the stream removes rock here instead of adding it.",
+    "2": "The valleys are called narrow, so the stream is not widening them.",
+    "3": "Nothing is being hidden; the stream is carving valleys."
+   },
+   "rule": "For vocabulary questions, test each option in the sentence and use nearby restatements as clues.",
+   "trap": {
+    "bad": "widening",
+    "badNote": "Rivers make valleys bigger, so widening sounds natural.",
+    "good": "cutting into",
+    "goodNote": "The valleys are narrow and the stream cuts downward."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": "incising"
+ },
+ {
+  "id": "R15-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"separating them\" in paragraph 2 refers to",
+  "options": [
+   "two neighboring bends",
+   "sand and gravel",
+   "the banks",
+   "point bars"
+  ],
+  "answer": 0,
+  "explanation": "The neck of land lies between two neighboring bends; when the river breaks through it, the two bends join and one loop is abandoned.",
+  "ex": {
+   "hint": "\"Two neighboring bends ... the narrow neck of land separating them\" → them = the two bends",
+   "evidence": "Two neighboring bends may grow so pronounced that, during a flood, the river breaks through the narrow neck of land separating them and abandons the loop",
+   "keys": [
+    "Two neighboring bends",
+    "separating them"
+   ],
+   "check": "Find the plural noun at the start of the same sentence.",
+   "why": "The neck of land lies between two neighboring bends; when the river breaks through it, the two bends join and one loop is abandoned.",
+   "ws": [
+    [
+     "Two neighboring bends",
+     "the plural subject that \"them\" points back to"
+    ],
+    [
+     "neck of land",
+     "land lying between two curves of the river"
+    ]
+   ],
+   "others": {
+    "1": "Sand and gravel are deposited on the inside of a bend; land does not separate them.",
+    "2": "The banks belong to earlier sentences; the neck of land lies between two bends, not between banks.",
+    "3": "Point bars are in the earlier sentence and are deposits, not the things the neck of land divides."
+   },
+   "rule": "A pronoun usually refers to a noun of matching number earlier in the same sentence or the one before.",
+   "trap": {
+    "bad": "the banks",
+    "badNote": "\"Bank\" appears twice in the sentence before, so it feels close.",
+    "good": "two neighboring bends",
+    "goodNote": "They are the plural noun in the same sentence."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": "separating them"
+ },
+ {
+  "id": "R15-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, a point bar forms where",
+  "options": [
+   "the fastest water strikes the outer bank of a bend",
+   "a river breaks through a narrow neck of land",
+   "the current on the inside of a bend loses speed",
+   "two meanders join during a flood"
+  ],
+  "answer": 2,
+  "explanation": "The passage says sand and gravel build up on the inside of a bend, where the flow is slow, and that deposit is a point bar.",
+  "ex": {
+   "hint": "\"on the inside, where the flow slackens\" → deposit = point bar",
+   "evidence": "on the inside, where the flow slackens, sand and gravel accumulate in a crescent-shaped deposit called a point bar",
+   "keys": [
+    "on the inside",
+    "where the flow slackens",
+    "called a point bar"
+   ],
+   "check": "Scan paragraph 2 for \"point bar\" and read the words before it.",
+   "why": "The passage says sand and gravel build up on the inside of a bend, where the flow is slow, and that deposit is a point bar.",
+   "ws": [
+    [
+     "On the outside ... on the inside",
+     "a contrast between erosion and deposition"
+    ],
+    [
+     "called",
+     "introduces the name of a feature"
+    ]
+   ],
+   "others": {
+    "0": "The outer bank is where erosion happens, the opposite side from the point bar.",
+    "1": "Breaking through the neck of land creates an oxbow lake, not a point bar.",
+    "3": "Joining bends during a flood is how a loop is abandoned, not how a point bar forms."
+   },
+   "rule": "For detail questions, find the key term in the passage and match the option to the words around it.",
+   "trap": {
+    "bad": "the fastest water strikes the outer bank of a bend",
+    "badNote": "It is in the same sentence, just before the point bar.",
+    "good": "inside of a bend, slow current",
+    "goodNote": "The semicolon separates the outside (erosion) from the inside (deposit)."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"slackens\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "rises",
+   "reverses",
+   "deepens",
+   "slows down"
+  ],
+  "answer": 3,
+  "explanation": "The sentence contrasts the fastest water on the outside with the inside, where sediment settles, so the flow there must slow down.",
+  "ex": {
+   "hint": "Contrast: outside = \"fastest water\" ↔ inside = flow slackens → slows down",
+   "evidence": "On the outside of each bend, the fastest water undercuts the bank; on the inside, where the flow slackens, sand and gravel accumulate",
+   "keys": [
+    "the fastest water",
+    "where the flow slackens",
+    "accumulate"
+   ],
+   "check": "Compare what the water does on the outside with what it does on the inside.",
+   "why": "The sentence contrasts the fastest water on the outside with the inside, where sediment settles, so the flow there must slow down.",
+   "ws": [
+    [
+     "fastest",
+     "the opposite of the tested word"
+    ],
+    [
+     "accumulate",
+     "material settles where water is slow"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about the water level going up.",
+    "1": "The water keeps flowing downstream; it does not change direction.",
+    "2": "Deposits build up on the inside, which makes the water shallower, not deeper."
+   },
+   "rule": "When a sentence is built on a contrast, the unknown word often means the opposite of the word on the other side.",
+   "trap": {
+    "bad": "reverses",
+    "badNote": "The river bends, so a change of direction seems possible.",
+    "good": "slows down",
+    "goodNote": "It is the opposite of \"fastest\" on the outside."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": "slackens"
+ },
+ {
+  "id": "R15-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that clay settles farther from a river's mouth than coarse grains do because clay particles",
+  "options": [
+   "are carried back toward the coast by ocean waves",
+   "are heavier than the grains that settle near the mouth",
+   "are fine enough to remain suspended for a longer time",
+   "are deposited only when the river is in flood"
+  ],
+  "answer": 2,
+  "explanation": "The river loses speed and can no longer hold its load; the coarse grains drop first, while the fine clay keeps drifting before it sinks, which implies that small particles stay in suspension longer.",
+  "ex": {
+   "hint": "Coarse settles first, fine clay drifts farther → small particles stay suspended longer",
+   "evidence": "The coarsest grains settle close to the mouth, while finer clay drifts farther out before it, too, sinks",
+   "keys": [
+    "The coarsest grains settle close to the mouth",
+    "finer clay drifts farther out"
+   ],
+   "check": "Connect the size words (coarsest, finer) with where each kind of particle settles.",
+   "why": "The river loses speed and can no longer hold its load; the coarse grains drop first, while the fine clay keeps drifting before it sinks, which implies that small particles stay in suspension longer.",
+   "ws": [
+    [
+     "coarsest ... finer",
+     "a size contrast that explains the different distances"
+    ],
+    [
+     "can no longer hold its load",
+     "slower water drops heavy material first"
+    ]
+   ],
+   "others": {
+    "0": "The passage says clay drifts farther out, not that waves return it to the coast.",
+    "1": "Clay is called finer, the opposite of heavier; heavy grains settle first near the mouth.",
+    "3": "Floods are not mentioned in paragraph 3; clay settling is described as part of every delta's growth."
+   },
+   "rule": "An inference must follow from the stated facts; look for the reason that links two stated details.",
+   "trap": {
+    "bad": "are heavier than the grains that settle near the mouth",
+    "badNote": "Going farther can sound like having more force or weight.",
+    "good": "fine enough to stay suspended longer",
+    "goodNote": "\"Finer\" means smaller and lighter, so it is carried farther."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Herodotus in paragraph 3?",
+  "options": [
+   "To show that ancient writers understood how sediment settles",
+   "To explain the origin of the name given to a certain landform",
+   "To suggest that the Nile has the largest delta in the world",
+   "To argue that every delta has a triangular shape"
+  ],
+  "answer": 1,
+  "explanation": "The sentence tells where the word delta came from: Herodotus compared the Nile's landform to the Greek letter, and the name stayed.",
+  "ex": {
+   "hint": "\"likening ... to the triangular letter delta, and the name has endured\" → origin of the word delta",
+   "evidence": "The Greek historian Herodotus is traditionally credited with likening the landform at the mouth of the Nile to the triangular letter delta, and the name has endured.",
+   "keys": [
+    "likening the landform",
+    "the triangular letter delta",
+    "the name has endured"
+   ],
+   "check": "Read the whole sentence about Herodotus and ask what it adds to the paragraph.",
+   "why": "The sentence tells where the word delta came from: Herodotus compared the Nile's landform to the Greek letter, and the name stayed.",
+   "ws": [
+    [
+     "the name has endured",
+     "the point of the sentence is a name"
+    ],
+    [
+     "Yet not every delta",
+     "the next sentence limits the triangle idea"
+    ]
+   ],
+   "others": {
+    "0": "The settling of sediment is explained in the sentence before, and it is not credited to Herodotus.",
+    "2": "The passage never compares the size of the Nile's delta with others.",
+    "3": "The next sentence says the opposite: not every delta has that tidy outline."
+   },
+   "rule": "For purpose questions, ask what job the mentioned item does in its paragraph, not what it is about in general.",
+   "trap": {
+    "bad": "To argue that every delta has a triangular shape",
+    "badNote": "The triangle is mentioned in the Herodotus sentence.",
+    "good": "To explain where the name delta comes from",
+    "goodNote": "\"the name has endured\"; the next sentence rejects the all-triangle idea."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": "Herodotus"
+ },
+ {
+  "id": "R15-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a factor that determines the shape of a delta?",
+  "options": [
+   "the amount of sediment the river supplies",
+   "the temperature of the water the river enters",
+   "the strength of the waves along the shore",
+   "the range of the tides"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists only sediment supply, wave strength and tidal range; water temperature is never mentioned.",
+  "ex": {
+   "hint": "Final sentence of paragraph 3 lists 3 factors: sediment, waves, tides → temperature is missing",
+   "evidence": "The final shape of a delta thus reflects a contest among the river's supply of sediment, the strength of waves, and the range of the tides.",
+   "keys": [
+    "the river's supply of sediment",
+    "the strength of waves",
+    "the range of the tides"
+   ],
+   "check": "Find the sentence that lists the factors and tick off each option.",
+   "why": "The passage lists only sediment supply, wave strength and tidal range; water temperature is never mentioned.",
+   "ws": [
+    [
+     "reflects a contest among",
+     "introduces a list of competing factors"
+    ],
+    [
+     "thus",
+     "summarizes the paragraph's examples"
+    ]
+   ],
+   "others": {
+    "0": "Stated as \"the river's supply of sediment.\"",
+    "2": "Stated as \"the strength of waves\" and shown by the arc-shaped and bird's-foot examples.",
+    "3": "Stated as \"the range of the tides.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and eliminate the three options that appear in it.",
+   "trap": {
+    "bad": "the strength of the waves along the shore",
+    "badNote": "Some test-takers remember that the Mississippi's waves are weak and think waves do not matter.",
+    "good": "the temperature of the water",
+    "goodNote": "It is the only item missing from the list."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the loss of marshland in parts of the Mississippi delta would probably slow if",
+  "options": [
+   "the waves along the gulf coast became stronger",
+   "additional levees were built along the lower river",
+   "the river carried its sediment more quickly into deep water",
+   "more of the river's sediment reached the wetlands"
+  ],
+  "answer": 3,
+  "explanation": "The marshes are disappearing partly because sediment no longer reaches them, so delivering more sediment to the wetlands would logically slow the loss.",
+  "ex": {
+   "hint": "Cause of loss = sediment trapped or funneled away → fix = sediment reaching the marshes",
+   "evidence": "marshes are now being lost to the sea, partly because sediment that once nourished the wetlands is trapped behind dams or funneled by levees into deep water",
+   "keys": [
+    "being lost to the sea",
+    "once nourished the wetlands",
+    "trapped behind dams or funneled by levees into deep water"
+   ],
+   "check": "Find the stated cause of the marsh loss, then choose the option that removes that cause.",
+   "why": "The marshes are disappearing partly because sediment no longer reaches them, so delivering more sediment to the wetlands would logically slow the loss.",
+   "ws": [
+    [
+     "partly because",
+     "gives the cause the answer must reverse"
+    ],
+    [
+     "once nourished",
+     "the sediment used to feed the marshes"
+    ]
+   ],
+   "others": {
+    "0": "Strong waves only spread sediment along the shore; they bring no new sediment, so nothing suggests they would help.",
+    "1": "More levees would funnel even more sediment into deep water and make the loss worse.",
+    "2": "Sending sediment into deep water is the cause of the problem, not a cure."
+   },
+   "rule": "For a cause-and-effect inference, the answer reverses or removes the cause that the passage states.",
+   "trap": {
+    "bad": "additional levees were built along the lower river",
+    "badNote": "Levees protect land from floods, so they sound helpful.",
+    "good": "more sediment reaching the wetlands",
+    "goodNote": "Paragraph 4 blames levees for sending sediment away."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
+ },
+ {
+  "id": "R15-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Several competing theories of river erosion are presented and then evaluated.",
+   "The landforms of a single river are described in the order in which they appeared.",
+   "A problem caused by dams is stated first, and its geological causes are traced afterward.",
+   "A river's work is followed from its upper course to its mouth, and then human effects on that work are considered."
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 is about mountain headwaters, paragraph 2 about gentler terrain, paragraph 3 about the mouth, and only paragraph 4 turns to how levees and dams interfere with the river's work.",
+  "ex": {
+   "hint": "P1 headwaters → P2 gentler terrain → P3 mouth → P4 levees and dams = upstream-to-mouth, then human impact",
+   "evidence": "Levees and dams built to protect towns often deprive downstream areas of the sediment that would otherwise replenish the land.",
+   "keys": [
+    "Levees and dams",
+    "deprive downstream areas of the sediment"
+   ],
+   "check": "Note where along the river each paragraph takes place and when people enter the discussion.",
+   "why": "Paragraph 1 is about mountain headwaters, paragraph 2 about gentler terrain, paragraph 3 about the mouth, and only paragraph 4 turns to how levees and dams interfere with the river's work.",
+   "ws": [
+    [
+     "In mountainous headwaters",
+     "the starting point upstream"
+    ],
+    [
+     "On gentler terrain",
+     "the next stage downstream"
+    ],
+    [
+     "When a river enters a lake or the ocean",
+     "the final stage at the mouth"
+    ]
+   ],
+   "others": {
+    "0": "The passage presents accepted processes, not rival theories that are weighed against each other.",
+    "1": "Several rivers are mentioned (the Nile, the Mississippi), and the order is by location, not by time.",
+    "2": "Dams appear only in the last paragraph, after the geological processes, not at the start."
+   },
+   "rule": "For organization questions, label what each paragraph does and pick the option that matches that sequence.",
+   "trap": {
+    "bad": "A problem caused by dams is stated first, and its geological causes are traced afterward.",
+    "badNote": "It names real content from the passage but reverses the order.",
+    "good": "upstream to mouth, then human effects",
+    "goodNote": "Dams come only in the final paragraph."
+   }
+  },
+  "passage": "R15-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -37403,6 +39825,56 @@ const lrPassages = {
    "The conceptual breakthrough came in the 1970s, when Whitfield Diffie and Martin Hellman proposed that encryption and decryption need not use the same key. In a public-key system, each user holds a mathematically linked pair: a public key, which anyone may use to encrypt a message, and a private key, kept secret, which alone can decrypt it. The arrangement resembles an open padlock that anyone may snap shut but only its owner can unlock. The RSA scheme rests on a striking computational asymmetry: multiplying two large primes is trivial for a computer, whereas recovering those primes from their product is, with known methods, prohibitively laborious."
   ],
   "n": 5
+ },
+ "R15-P1": {
+  "title": "The Lewis and Clark expedition",
+  "paragraphs": [
+   "In 1803 the United States bought the vast Louisiana Territory from France, roughly doubling the size of the young nation. Very little was known about this huge region, so President Thomas Jefferson asked his personal secretary, Meriwether Lewis, to lead an expedition across it. Lewis invited William Clark, a former army officer, to share the command. Jefferson gave the explorers several goals. They were to search for a practical water route to the Pacific Ocean, to record the plants, animals, and landscapes they encountered, and to establish friendly relations with the Native American nations of the West.",
+   "The group, known as the Corps of Discovery, left the St. Louis area in May 1804 and traveled up the Missouri River in a large keelboat and two smaller boats. Progress against the strong current was slow and exhausting. By late autumn the party had reached the villages of the Mandan people in what is now North Dakota, where it built a fort and spent the winter. There the explorers hired a French-Canadian trader, Toussaint Charbonneau, and his young Shoshone wife, Sacagawea, as interpreters.",
+   "The hardest part of the journey came in 1805, when the travelers had to cross the Rocky Mountains. Food was scarce, snow covered the trails, and the men grew weak. Sacagawea's presence proved valuable. When the party met a band of Shoshone, she recognized its leader as her own brother, and the Shoshone supplied the horses needed for the mountain crossing. After descending the western slopes, the explorers built canoes and followed the Columbia River to the Pacific coast, which they reached in November 1805.",
+   "The expedition returned to St. Louis in September 1806. Although it did not find an easy water route across the continent, because none existed, the journey was a remarkable achievement. The journals and maps that Lewis and Clark produced described many species that were new to science and gave Americans their first detailed picture of the western lands. These records also encouraged later traders and settlers to move west."
+  ],
+  "n": 1
+ },
+ "R15-P2": {
+  "title": "Finding Longitude at Sea",
+  "paragraphs": [
+   "For centuries, sailors who crossed the open ocean could determine how far north or south they were with little difficulty. By measuring the height of the sun at noon or of the Pole Star at night, a navigator could calculate latitude with reasonable accuracy. Finding longitude, a ship's position east or west, was a far more stubborn problem. Without it, captains often had to guess, and mistakes in their estimates led to lost cargo, long delays, and shipwrecks.",
+   "The difficulty was closely tied to time. Because the earth turns fifteen degrees every hour, the difference between local time on a ship and the time at the home port reveals how far east or west the vessel has traveled. A navigator could find local time by observing the sun, but knowing the time at home required a clock that stayed accurate throughout a long voyage. The pendulum clocks of the period worked well on land, yet the rolling of a ship, along with changes in temperature and humidity, made them useless at sea.",
+   "In 1714 the British government offered a large reward to anyone who could devise a practical method. Many astronomers favored the lunar distance method, in which the position of the moon against the background stars served as a kind of clock in the sky. This approach was scientifically sound, but it demanded precise tables and hours of difficult calculation. John Harrison, a self-taught carpenter and clockmaker, chose a different path. Over several decades he built three large, heavy sea clocks before turning to a far smaller design. His fourth design, which resembled a large pocket watch, kept remarkably steady time during a trial voyage to the Caribbean.",
+   "Even so, Harrison struggled for years to receive full payment from officials who doubted that a single instrument could solve so vast a problem. In time, however, chronometers based on his ideas became standard equipment. Captain James Cook carried a copy of Harrison's watch on his second voyage to the Pacific and praised its reliability. As such instruments grew cheaper and more common, the lunar method gradually fell out of use. Later developments, such as time signals sent by radio from stations on shore, would make the task easier still."
+  ],
+  "n": 2
+ },
+ "R15-P3": {
+  "title": "Mapping the Ocean Floor",
+  "paragraphs": [
+   "Although oceans cover most of the surface of the Earth, the landscape beneath them remained largely unknown until surprisingly recently. For most of history, the only way to measure the depth of the sea was to lower a weighted rope or wire until it touched bottom. This method was painfully slow: a single measurement in deep water could take hours, and currents could push the line sideways, producing a reading that was far too deep. Even the famous British expedition aboard HMS Challenger in the 1870s, which crossed every major ocean, gathered only a few hundred deep-sea soundings. Such scattered points could indicate general depths, but they could not show the shape of the seafloor between them.",
+   "A major advance came in the early twentieth century with the development of echo sounding. A ship equipped with this device sends a pulse of sound toward the bottom and records how long the echo takes to return. Since the speed of sound in seawater is known, the time can easily be converted into depth. Because a vessel could now take readings continuously while it moved, researchers soon collected long profiles of the seafloor. These profiles revealed a rugged terrain of deep trenches, isolated underwater volcanoes, and long mountain chains rather than the flat, featureless plain that many had imagined.",
+   "In the 1950s, the geologist Marie Tharp used such profiles to draw detailed maps of the North Atlantic. Working with her colleague Bruce Heezen, she noticed a deep valley running along the crest of the Mid-Atlantic Ridge. She interpreted it as a rift where the crust was being pulled apart, an idea that many scientists, including Heezen at first, dismissed. Her bold insight proved correct, and it provided crucial support for the theory of plate tectonics.",
+   "Today, research ships use multibeam sonar, which sends out a fan of sound beams and maps a wide strip of the seafloor at once. Satellites contribute as well. They cannot see through water, but they can measure tiny bumps in the sea surface caused by the gravity of large underwater mountains. Yet satellite maps show only the largest features, and detailed sonar surveys still cover just a modest fraction of the ocean floor. As a result, the surface of Mars is in some respects better mapped than the bottom of our own oceans."
+  ],
+  "n": 3
+ },
+ "R15-P4": {
+  "title": "The race to the South Pole",
+  "paragraphs": [
+   "In the first decade of the twentieth century, the South Pole was one of the last great geographical prizes, and by 1910 two expeditions were preparing to claim it. The British party was led by Robert Falcon Scott, a naval officer who had already led an earlier Antarctic expedition. The Norwegian party was commanded by Roald Amundsen, a seasoned polar navigator who had originally announced plans to drift toward the North Pole. When word arrived that American explorers had already claimed the northern goal, Amundsen quietly redirected his ship southward and informed Scott of the change only after he had sailed.",
+   "The two leaders adopted strikingly different methods of travel. Amundsen, who had learned from Arctic peoples during an earlier voyage, relied on skis, loose fur clothing, and teams of sled dogs, which could cross snow swiftly and could themselves be used as food for the remaining animals and men. Scott placed greater trust in motor sledges and Siberian ponies, supplemented by man-hauling, the grueling practice of men dragging heavy sledges by harness. The motor sledges broke down early, and the ponies, which sank in soft snow, proved poorly suited to the conditions; all of them had been shot before the British reached the high polar plateau.",
+   "Amundsen's party reached the pole in mid-December 1911 and returned safely to its coastal base. Scott and four companions arrived about five weeks later, only to find a Norwegian tent and flag already marking the spot, a bitter discovery recorded in Scott's journal. The return march became a catastrophe. Weakened by hunger, frostbite, and unusually severe cold, the men died one by one; the last three perished in their tent only a short distance from a large supply depot. Their bodies, along with Scott's diaries, were found by a search party the following spring.",
+   "For decades afterward, Scott was celebrated in Britain as a tragic hero embodying national ideals, while Amundsen's triumph was sometimes dismissed as a mere sporting feat. Later historians have reassessed both men. Many now attribute Amundsen's success less to luck than to meticulous planning, a readiness to adopt indigenous techniques, and a single-minded focus on the pole itself. Scott's expedition, by contrast, pursued an ambitious scientific program alongside the polar journey, and the geological specimens his men hauled to the very end have proved valuable to researchers. The contrast between the two ventures has thus become a classic case study, and its lessons have been applied well beyond the polar regions, in fields ranging from mountaineering to business management."
+  ],
+  "n": 4
+ },
+ "R15-P5": {
+  "title": "How Rivers Shape the Land",
+  "paragraphs": [
+   "Few forces reshape the land as thoroughly as running water. A river is not merely a channel that conveys rainfall to the sea; it is also a conveyor belt for sediment, detaching particles in one place and depositing them elsewhere. In mountainous headwaters, where gradients are steep, a stream expends much of its energy cutting downward, incising the narrow, V-shaped valleys characteristic of youthful landscapes. Pebbles dragged along the bed serve as abrasive tools that deepen the channel.",
+   "On gentler terrain, the current swings across a broad floodplain, and its course develops sinuous bends known as meanders. On the outside of each bend, the fastest water undercuts the bank; on the inside, where the flow slackens, sand and gravel accumulate in a crescent-shaped deposit called a point bar. Because material is removed from one bank and added to the other, a meander slowly migrates across the valley. Two neighboring bends may grow so pronounced that, during a flood, the river breaks through the narrow neck of land separating them and abandons the loop, which survives as an oxbow lake.",
+   "When a river enters a lake or the ocean, its velocity drops abruptly, and it can no longer hold its load. The coarsest grains settle close to the mouth, while finer clay drifts farther out before it, too, sinks, building new land layer by layer. The Greek historian Herodotus is traditionally credited with likening the landform at the mouth of the Nile to the triangular letter delta, and the name has endured. Yet not every delta shares that tidy outline. Where waves are powerful, sediment is redistributed along the shore into a smooth, arc-like front, whereas the Mississippi, which overwhelms the weak waves of its gulf, pushes long fingers of land seaward, forming a bird's-foot delta. The final shape of a delta thus reflects a contest among the river's supply of sediment, the strength of waves, and the range of the tides.",
+   "Blanketed with fertile silt renewed by periodic flooding, floodplains and deltas have long attracted human settlement. Yet the same dynamism poses formidable challenges. Levees and dams built to protect towns often deprive downstream areas of the sediment that would otherwise replenish the land. In parts of the Mississippi delta, marshes are now being lost to the sea, partly because sediment that once nourished the wetlands is trapped behind dams or funneled by levees into deep water. Such consequences illustrate a broader lesson: a river is a system in dynamic equilibrium, and interference at one point can reverberate far downstream."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -38276,6 +40748,64 @@ const readingPackages = [
    "R14-P5-08",
    "R14-P5-09",
    "R14-P5-10"
+  ]
+ },
+ {
+  "id": 315,
+  "label": "Reading 15",
+  "name": "Reading 15 — Exploration & Geography",
+  "section": "reading",
+  "questionIds": [
+   "R15-P1-01",
+   "R15-P1-02",
+   "R15-P1-03",
+   "R15-P1-04",
+   "R15-P1-05",
+   "R15-P1-06",
+   "R15-P1-07",
+   "R15-P1-08",
+   "R15-P1-09",
+   "R15-P1-10",
+   "R15-P2-01",
+   "R15-P2-02",
+   "R15-P2-03",
+   "R15-P2-04",
+   "R15-P2-05",
+   "R15-P2-06",
+   "R15-P2-07",
+   "R15-P2-08",
+   "R15-P2-09",
+   "R15-P2-10",
+   "R15-P3-01",
+   "R15-P3-02",
+   "R15-P3-03",
+   "R15-P3-04",
+   "R15-P3-05",
+   "R15-P3-06",
+   "R15-P3-07",
+   "R15-P3-08",
+   "R15-P3-09",
+   "R15-P3-10",
+   "R15-P4-01",
+   "R15-P4-02",
+   "R15-P4-03",
+   "R15-P4-04",
+   "R15-P4-05",
+   "R15-P4-06",
+   "R15-P4-07",
+   "R15-P4-08",
+   "R15-P4-09",
+   "R15-P4-10",
+   "R15-P5-01",
+   "R15-P5-02",
+   "R15-P5-03",
+   "R15-P5-04",
+   "R15-P5-05",
+   "R15-P5-06",
+   "R15-P5-07",
+   "R15-P5-08",
+   "R15-P5-09",
+   "R15-P5-10"
   ]
  }
 ];
