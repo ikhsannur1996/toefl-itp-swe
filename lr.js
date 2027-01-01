@@ -70140,6 +70140,2434 @@ const lrQuestions = [
   },
   "passage": "R28-P5",
   "highlight": null
+ },
+ {
+  "id": "R29-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the alphabet developed from Egyptian signs into Greek letters",
+   "Why Egyptian hieroglyphs were so difficult to learn",
+   "The trade routes used by Phoenician merchants",
+   "The differences between the Greek and Latin alphabets"
+  ],
+  "answer": 0,
+  "explanation": "The passage traces the alphabet step by step, from Egyptian signs to the first sound-based signs, then to the Phoenician and Greek letters, so it is about how the alphabet developed.",
+  "ex": {
+   "hint": "P1 hieroglyphs → P2 first alphabet signs → P3 Phoenician letters → P4 Greek letters → how the alphabet grew over time",
+   "evidence": "The story of how the alphabet grew out of these signs covers more than a thousand years and several different peoples.",
+   "keys": [
+    "how the alphabet grew out of these signs",
+    "several different peoples"
+   ],
+   "check": "Find the sentence that announces the topic, then check that every paragraph follows it.",
+   "why": "The passage traces the alphabet step by step, from Egyptian signs to the first sound-based signs, then to the Phoenician and Greek letters, so it is about how the alphabet developed.",
+   "ws": [
+    [
+     "The story of how the alphabet grew",
+     "announces the topic of the whole passage"
+    ],
+    [
+     "The first step toward the alphabet",
+     "starts a step-by-step history"
+    ]
+   ],
+   "others": {
+    "1": "The difficulty of hieroglyphs is only one point in paragraph 1; too narrow.",
+    "2": "Phoenician merchants are mentioned in one sentence of paragraph 3 to explain how the script spread; too narrow.",
+    "3": "The Latin alphabet appears only in the last sentence, and the passage never compares it with the Greek letters."
+   },
+   "rule": "The main idea answer must cover all the paragraphs, not just one people or one detail.",
+   "trap": {
+    "bad": "Why Egyptian hieroglyphs were so difficult to learn",
+    "badNote": "The passage opens with hieroglyphs, so the first paragraph can look like the topic.",
+    "good": "How the alphabet developed from Egyptian signs into Greek letters",
+    "goodNote": "Paragraph 1 is only the starting point; paragraphs 2-4 follow the alphabet forward in time."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"required\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "avoided",
+   "demanded",
+   "repeated",
+   "shortened"
+  ],
+  "answer": 1,
+  "explanation": "Because learning hundreds of symbols needed years of training, only a few people could read and write; \"required\" means \"demanded\" or \"needed.\"",
+  "ex": {
+   "hint": "\"required\" years of training → so only a small group could read → the symbols needed a lot of training → demanded",
+   "evidence": "Learning so many symbols required years of training, so reading and writing remained the skills of a small group of professional scribes.",
+   "keys": [
+    "required years of training",
+    "a small group of professional scribes"
+   ],
+   "check": "Read the result after \"so\": only a few trained scribes could read and write.",
+   "why": "Because learning hundreds of symbols needed years of training, only a few people could read and write; \"required\" means \"demanded\" or \"needed.\"",
+   "ws": [
+    [
+     "so",
+     "shows the result: few people learned because the training was long"
+    ],
+    [
+     "so many symbols",
+     "explains why long training was needed"
+    ]
+   ],
+   "others": {
+    "0": "\"Avoided\" is the opposite idea; the learners could not escape the training.",
+    "2": "\"Repeated\" does not fit; the sentence is about what learning needed, not doing something again.",
+    "3": "\"Shortened\" is the opposite; so many symbols made the training longer, not shorter."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that fits the logic of the sentence.",
+   "trap": {
+    "bad": "shortened",
+    "badNote": "\"Years of training\" is about time, so a time word can seem to fit.",
+    "good": "demanded",
+    "goodNote": "The symbols needed years of training; they did not make it shorter."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": "required"
+ },
+ {
+  "id": "R29-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did the early Semitic writers use the signs they took from Egyptian writing?",
+  "options": [
+   "They used the signs in the same way Egyptian scribes did.",
+   "Each sign stood for a complete word, such as \"ox.\"",
+   "Each sign stood for the first sound of a word in their language.",
+   "They combined the signs with hundreds of other Egyptian symbols."
+  ],
+  "answer": 2,
+  "explanation": "The passage says each sign represented only the first sound of the word it pictured in the writers' own language, as with the ox's head.",
+  "ex": {
+   "hint": "\"each sign stood for only the first sound\" → a sign = one sound, not a whole word",
+   "evidence": "Instead, each sign stood for only the first sound of the word it showed in their own language.",
+   "keys": [
+    "only the first sound",
+    "in their own language"
+   ],
+   "check": "Look in paragraph 2 for the sentence that starts with \"Instead\" after the writers' method is contrasted with the Egyptian way.",
+   "why": "The passage says each sign represented only the first sound of the word it pictured in the writers' own language, as with the ox's head.",
+   "ws": [
+    [
+     "Instead",
+     "introduces the writers' new way of using the signs"
+    ],
+    [
+     "did not use these pictures in the Egyptian way",
+     "rules out copying the Egyptian method"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the writers did not use the pictures in the Egyptian way.",
+    "1": "The ox's head stood for the first sound of the word for \"ox,\" not the whole word.",
+    "3": "The writers used a small number of signs; the hundreds of signs belong to the Egyptian system."
+   },
+   "rule": "For stated detail questions, find the exact sentence in the passage and choose the option that restates it, not one that only repeats its words.",
+   "trap": {
+    "bad": "Each sign stood for a complete word, such as \"ox.\"",
+    "badNote": "The word \"ox\" appears in the passage, so the option looks familiar.",
+    "good": "Each sign stood for the first sound of a word",
+    "goodNote": "The example says \"the first sound of the word,\" not the word itself."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"borrowed\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "purchased",
+   "returned",
+   "simplified",
+   "adopted"
+  ],
+  "answer": 3,
+  "explanation": "The writers took pictures from Egyptian writing and used them in their own system, so \"borrowed\" here means \"adopted.\"",
+  "ex": {
+   "hint": "pictures \"borrowed\" from Egyptian writing → taken from another system and used → adopted",
+   "evidence": "use a small number of simple pictures borrowed from Egyptian writing",
+   "keys": [
+    "borrowed from Egyptian writing"
+   ],
+   "check": "Ask where the pictures came from and what the writers did with them.",
+   "why": "The writers took pictures from Egyptian writing and used them in their own system, so \"borrowed\" here means \"adopted.\"",
+   "ws": [
+    [
+     "borrowed from",
+     "shows the pictures came from another writing system"
+    ],
+    [
+     "did not use these pictures in the Egyptian way",
+     "the pictures were taken over for a new use"
+    ]
+   ],
+   "others": {
+    "0": "\"Purchased\" means bought with money; nothing was bought.",
+    "1": "\"Returned\" is the opposite of taking something over; the signs were not given back.",
+    "2": "The pictures are described as \"simple,\" but \"borrowed\" tells where they came from, not how they were changed."
+   },
+   "rule": "A word can have a special meaning in context; here \"borrow\" means taking an idea or form from another culture, not a loan.",
+   "trap": {
+    "bad": "simplified",
+    "badNote": "The same sentence calls the pictures \"simple,\" so \"simplified\" seems to match.",
+    "good": "adopted",
+    "goodNote": "\"Borrowed from\" answers the question \"Where did the pictures come from?\""
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": "borrowed"
+ },
+ {
+  "id": "R29-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"traveled with them\" in paragraph 3 refers to",
+  "options": [
+   "vowel sounds",
+   "Phoenician merchants",
+   "ports",
+   "twenty-two letters"
+  ],
+  "answer": 1,
+  "explanation": "The script spread because Phoenician merchants sailed to many ports; the script went wherever the merchants went, so \"them\" means the merchants.",
+  "ex": {
+   "hint": "merchants sailed → their script traveled with \"them\" → the merchants",
+   "evidence": "Because Phoenician merchants sailed to ports throughout the Mediterranean, their script traveled with them.",
+   "keys": [
+    "Phoenician merchants sailed",
+    "traveled with them"
+   ],
+   "check": "Find the people who moved from place to place in the same sentence.",
+   "why": "The script spread because Phoenician merchants sailed to many ports; the script went wherever the merchants went, so \"them\" means the merchants.",
+   "ws": [
+    [
+     "Because",
+     "the cause (merchants sailing) explains the result (the script traveling)"
+    ],
+    [
+     "their script",
+     "\"their\" and \"them\" point to the same people"
+    ]
+   ],
+   "others": {
+    "0": "Vowel sounds were supplied by readers; they did not carry a script anywhere.",
+    "2": "Ports are the places the merchants reached; a script cannot travel with a port.",
+    "3": "The twenty-two letters are the script itself; a script cannot travel with its own letters - it traveled with the people who carried it."
+   },
+   "rule": "For reference questions, replace the pronoun with each option and keep the one that makes sense; the antecedent is usually a nearby noun that agrees in number.",
+   "trap": {
+    "bad": "ports",
+    "badNote": "\"Ports\" is the plural noun closest to the pronoun.",
+    "good": "Phoenician merchants",
+    "goodNote": "Only people can sail and carry a script with them."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": "traveled with them"
+ },
+ {
+  "id": "R29-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature of the Phoenician alphabet?",
+  "options": [
+   "It had twenty-two letters.",
+   "It was written from right to left.",
+   "It was used mainly by priests and royal officials.",
+   "It had no letters for vowels."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 mentions the twenty-two letters, the right-to-left direction and the lack of vowel letters, but it never says who mainly used the script; it links the script to merchants, not priests.",
+  "ex": {
+   "hint": "22 letters ✓, right to left ✓, no vowels ✓ → priests and officials ✗",
+   "evidence": "were using a standard set of twenty-two letters. The Phoenician alphabet was written from right to left, and it had no letters for vowels",
+   "keys": [
+    "twenty-two letters",
+    "from right to left",
+    "no letters for vowels"
+   ],
+   "check": "Check each option against paragraph 3 and cross out the three that are stated.",
+   "why": "Paragraph 3 mentions the twenty-two letters, the right-to-left direction and the lack of vowel letters, but it never says who mainly used the script; it links the script to merchants, not priests.",
+   "ws": [
+    [
+     "twenty-two letters",
+     "matches the first option"
+    ],
+    [
+     "from right to left",
+     "matches the second option"
+    ],
+    [
+     "no letters for vowels",
+     "matches the last option"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the Phoenicians used \"a standard set of twenty-two letters.\"",
+    "1": "Stated: \"The Phoenician alphabet was written from right to left.\"",
+    "3": "Stated: \"it had no letters for vowels.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "It had no letters for vowels.",
+    "badNote": "It sounds like a missing feature, so the word NOT seems to point to it.",
+    "good": "It was used mainly by priests and royal officials.",
+    "goodNote": "The passage connects the script with merchants, never with priests or officials."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that a reader of Phoenician writing",
+  "options": [
+   "read each line from left to right",
+   "had to memorize hundreds of signs",
+   "usually worked as a sailor or merchant",
+   "needed to know the language well"
+  ],
+  "answer": 3,
+  "explanation": "Since the letters showed only consonants, readers had to add the vowels themselves, which was possible only if they already knew the language well.",
+  "ex": {
+   "hint": "no vowel letters → readers added vowels \"from their knowledge of the language\" → they had to know the language",
+   "evidence": "it had no letters for vowels; readers supplied the vowel sounds from their knowledge of the language",
+   "keys": [
+    "no letters for vowels",
+    "from their knowledge of the language"
+   ],
+   "check": "Ask how a reader could read words that were written without vowels.",
+   "why": "Since the letters showed only consonants, readers had to add the vowels themselves, which was possible only if they already knew the language well.",
+   "ws": [
+    [
+     "supplied",
+     "readers had to add something that was not written"
+    ],
+    [
+     "knowledge of the language",
+     "points to what the reader needed"
+    ]
+   ],
+   "others": {
+    "0": "The passage says Phoenician was written from right to left.",
+    "1": "Hundreds of signs belong to Egyptian hieroglyphs; the Phoenician alphabet had only twenty-two letters.",
+    "2": "Merchants spread the script, but nothing suggests that every reader was a sailor or merchant."
+   },
+   "rule": "An inference must follow directly from what the passage says; reject options that contradict it or go beyond it.",
+   "trap": {
+    "bad": "usually worked as a sailor or merchant",
+    "badNote": "Merchants are mentioned in the same paragraph, right after the readers.",
+    "good": "needed to know the language well",
+    "goodNote": "Readers filled in the vowels \"from their knowledge of the language.\""
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward the change the Greeks made to the alphabet?",
+  "options": [
+   "The author considers it a significant advance.",
+   "The author doubts that it actually happened.",
+   "The author believes it made writing harder.",
+   "The author treats it as a minor detail."
+  ],
+  "answer": 0,
+  "explanation": "The author calls the Greek change \"especially important\" and stresses that for the first time an alphabet showed both consonants and vowels, so the author sees it as a significant advance.",
+  "ex": {
+   "hint": "\"especially important change\" + \"For the first time\" → the author sees it as a major step forward",
+   "evidence": "made one especially important change",
+   "keys": [
+    "especially important"
+   ],
+   "check": "Look for evaluative words the author uses about the Greek change in paragraph 4.",
+   "why": "The author calls the Greek change \"especially important\" and stresses that for the first time an alphabet showed both consonants and vowels, so the author sees it as a significant advance.",
+   "ws": [
+    [
+     "especially important",
+     "a strong positive judgment by the author"
+    ],
+    [
+     "For the first time",
+     "marks the change as a new achievement"
+    ]
+   ],
+   "others": {
+    "1": "The author states the change as fact; \"probably\" refers only to the date, not to whether the change happened.",
+    "2": "The change made Greek easier to read, since Greek words could not easily be read without vowels.",
+    "3": "The author calls it \"especially important,\" the opposite of a minor detail."
+   },
+   "rule": "For tone questions, look for the author's own judging words (important, remarkable, unfortunately) rather than the facts alone.",
+   "trap": {
+    "bad": "The author doubts that it actually happened.",
+    "badNote": "The word \"probably\" appears in the same sentence.",
+    "good": "The author considers it a significant advance.",
+    "goodNote": "\"Probably\" hedges only the date; the change itself is called \"especially important.\""
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the Phoenician letter that became alpha",
+  "options": [
+   "was invented by the Greeks without any model",
+   "originally stood for a consonant sound",
+   "was used by the Phoenicians for a vowel",
+   "stood for a sound that was common in Greek"
+  ],
+  "answer": 1,
+  "explanation": "Aleph is given as an example of a Phoenician letter for a consonant sound that the Greeks turned into a vowel, so before it became alpha it stood for a consonant.",
+  "ex": {
+   "hint": "Greeks took letters \"for consonant sounds\" and used them for vowels → aleph became alpha → aleph was first a consonant",
+   "evidence": "the Greeks took several Phoenician letters for consonant sounds that did not exist in Greek and used them for vowels instead. The letter aleph, for example, became alpha",
+   "keys": [
+    "Phoenician letters for consonant sounds",
+    "used them for vowels instead",
+    "for example, became alpha"
+   ],
+   "check": "Connect the general statement about reused letters with the example that follows it.",
+   "why": "Aleph is given as an example of a Phoenician letter for a consonant sound that the Greeks turned into a vowel, so before it became alpha it stood for a consonant.",
+   "ws": [
+    [
+     "for example",
+     "aleph is one case of the letters just described"
+    ],
+    [
+     "instead",
+     "the letter's use changed from consonant to vowel"
+    ]
+   ],
+   "others": {
+    "0": "Alpha came from the Phoenician letter aleph, so the Greeks had a model.",
+    "2": "The Phoenician alphabet had no letters for vowels, so aleph could not have been a vowel letter.",
+    "3": "The letters the Greeks reused stood for consonant sounds that did not exist in Greek, so the sound was not common in Greek."
+   },
+   "rule": "When a passage gives a general statement followed by \"for example,\" what is true of the general group is also true of the example.",
+   "trap": {
+    "bad": "was used by the Phoenicians for a vowel",
+    "badNote": "Alpha is a vowel, so it is easy to assume aleph was one too.",
+    "good": "originally stood for a consonant sound",
+    "goodNote": "The Greeks changed consonant letters into vowels; aleph is the example."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": null
+ },
+ {
+  "id": "R29-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the word \"alphabet\" in paragraph 4?",
+  "options": [
+   "To explain why the Greeks needed letters for vowels",
+   "To give an example of a word with no vowels",
+   "To show that the origin of the letters is preserved in the name used for them",
+   "To prove that English was the first language to use the alphabet"
+  ],
+  "answer": 2,
+  "explanation": "The author points out that \"alphabet\" comes from alpha and beta, the first two Greek letters, to show that the story of the letters is preserved in the name itself.",
+  "ex": {
+   "hint": "\"Even the word 'alphabet' reflects this history\" → the name comes from alpha + beta → the letters' origin is kept in their name",
+   "evidence": "Even the word \"alphabet\" reflects this history: it comes from alpha and beta, the first two letters of the Greek system.",
+   "keys": [
+    "reflects this history",
+    "alpha and beta"
+   ],
+   "check": "Read the words right after the colon: they tell what point the example makes.",
+   "why": "The author points out that \"alphabet\" comes from alpha and beta, the first two Greek letters, to show that the story of the letters is preserved in the name itself.",
+   "ws": [
+    [
+     "Even",
+     "adds one more, surprising piece of evidence"
+    ],
+    [
+     "reflects this history",
+     "states the purpose of the example"
+    ]
+   ],
+   "others": {
+    "0": "The reason for vowels is given in an earlier sentence (Greek words could not easily be read without them), not by the word \"alphabet.\"",
+    "1": "\"Alphabet\" contains vowels, and the author never uses it as an example of a word without them.",
+    "3": "The passage says only that the Latin alphabet is used for English today, not that English was the first to use the alphabet."
+   },
+   "rule": "For author's purpose questions, ask what point the detail supports; the answer is usually stated in the words around it.",
+   "trap": {
+    "bad": "To explain why the Greeks needed letters for vowels",
+    "badNote": "The vowel change is discussed in the same paragraph, just before the word \"alphabet.\"",
+    "good": "To show that the origin of the letters is preserved in their name",
+    "goodNote": "\"Reflects this history\" means the name keeps a record of where the letters came from."
+   }
+  },
+  "passage": "R29-P1",
+  "highlight": "Even the word \"alphabet\" reflects this history"
+ },
+ {
+  "id": "R29-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The first school for blind children in Paris",
+   "How soldiers communicated at night without light",
+   "How Louis Braille created a practical system of reading by touch",
+   "Why sighted teachers rejected new methods of instruction"
+  ],
+  "answer": 2,
+  "explanation": "Every paragraph builds toward Braille's six-dot code: the problem it solved, the inventor, how he made it, and why it worked.",
+  "ex": {
+   "hint": "P1 old raised letters fail → P2 Braille's life → P3 he simplifies Barbier's dots → P4 advantages and acceptance → Braille's reading system",
+   "evidence": "he had simplified it into a system in which each letter was formed from a cell of only six dots",
+   "keys": [
+    "simplified it into a system",
+    "a cell of only six dots"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that links all four.",
+   "why": "Every paragraph builds toward Braille's six-dot code: the problem it solved, the inventor, how he made it, and why it worked.",
+   "ws": [
+    [
+     "would solve this problem",
+     "the passage is about a solution to the reading problem"
+    ],
+    [
+     "The advantages of the new code",
+     "the last paragraph evaluates Braille's system"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the school is background in paragraphs 1 and 2, not the main subject.",
+    "1": "Too narrow: Barbier's military code is one detail in paragraph 3.",
+    "3": "Too narrow: the teachers' distrust is mentioned in only one sentence of paragraph 4."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one detail.",
+   "trap": {
+    "bad": "The first school for blind children",
+    "badNote": "Paragraph 1 opens with the school, so it looks like the topic.",
+    "good": "Braille's system of reading by touch",
+    "goodNote": "The problem, the inventor and the code run through all four paragraphs."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"drawbacks\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "benefits",
+   "purposes",
+   "disadvantages",
+   "supporters"
+  ],
+  "answer": 2,
+  "explanation": "\"Although\" sets a good point against a bad one, and the next sentences list problems (slow reading, heavy costly books), so drawbacks are disadvantages.",
+  "ex": {
+   "hint": "\"Although\" it worked, it had serious drawbacks → then a list of problems → disadvantages",
+   "evidence": "Although this method allowed blind students to read, it had serious drawbacks.",
+   "keys": [
+    "Although",
+    "serious drawbacks"
+   ],
+   "check": "Look at the contrast word before the highlighted word and at the sentences that follow it.",
+   "why": "\"Although\" sets a good point against a bad one, and the next sentences list problems (slow reading, heavy costly books), so drawbacks are disadvantages.",
+   "ws": [
+    [
+     "Although",
+     "contrast: a positive point, then a negative one"
+    ],
+    [
+     "Moreover",
+     "adds another problem to the list"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: benefits are good points, but the contrast after \"Although\" calls for bad points.",
+    "1": "The sentence is about weaknesses of the method, not its aims or purposes.",
+    "3": "Supporters are people; the method had problems, not people who favored it."
+   },
+   "rule": "For vocabulary in context, use the logic of the sentence (contrast, examples, lists) to test each option in place of the word.",
+   "trap": {
+    "bad": "benefits",
+    "badNote": "Readers who miss \"Although\" think the sentence continues the praise of the method.",
+    "good": "disadvantages",
+    "goodNote": "The following sentences list only problems with raised letters."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": "drawbacks"
+ },
+ {
+  "id": "R29-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned in paragraph 1 as problems with books in raised letters EXCEPT:",
+  "options": [
+   "Each letter had to be read slowly.",
+   "The books were expensive to make.",
+   "Students could not easily write in the same form.",
+   "The letters were too small for fingers to feel."
+  ],
+  "answer": 3,
+  "explanation": "The passage says the books used \"large raised letters\", so small letters were never a problem; the other three problems are all stated.",
+  "ex": {
+   "hint": "Tick off each option in paragraph 1 → slow, costly, no writing are stated → the letters were \"large\", not small",
+   "evidence": "Each letter had to be felt slowly, and the books were so heavy and costly to produce that the school owned only a few of them. Moreover, students had no practical way to write in the same form.",
+   "keys": [
+    "felt slowly",
+    "costly to produce",
+    "no practical way to write"
+   ],
+   "check": "Find the list of problems in paragraph 1 and cross out each option that appears there.",
+   "why": "The passage says the books used \"large raised letters\", so small letters were never a problem; the other three problems are all stated.",
+   "ws": [
+    [
+     "drawbacks",
+     "a list of problems follows"
+    ],
+    [
+     "Moreover",
+     "one more item in the same list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Each letter had to be felt slowly.\"",
+    "1": "Stated: the books were \"so heavy and costly to produce\".",
+    "2": "Stated: \"students had no practical way to write in the same form.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the answer is the one that is not stated or that the passage contradicts.",
+   "trap": {
+    "bad": "The books were expensive to make",
+    "badNote": "\"costly\" is reworded as \"expensive\", so it may not look stated.",
+    "good": "The letters were too small",
+    "goodNote": "The passage calls them \"large raised letters\"."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did Louis Braille lose his sight?",
+  "options": [
+   "He was born without sight in either eye.",
+   "He was hurt in an accident at the Paris school.",
+   "An injury to one eye led to an infection that spread to the other.",
+   "A long illness slowly damaged both of his eyes in his teens."
+  ],
+  "answer": 2,
+  "explanation": "The passage says he injured one eye with a sharp tool and an infection then spread to the other eye, leaving him blind.",
+  "ex": {
+   "hint": "Paragraph 2: injured one eye with a tool → infection spread to the other → blind",
+   "evidence": "he injured one eye with a sharp tool in his father's leather workshop, and an infection soon spread to the other eye",
+   "keys": [
+    "injured one eye",
+    "an infection soon spread to the other eye"
+   ],
+   "check": "Scan paragraph 2 for the words about his eyes and read the whole sentence.",
+   "why": "The passage says he injured one eye with a sharp tool and an infection then spread to the other eye, leaving him blind.",
+   "ws": [
+    [
+     "At the age of three",
+     "marks when and how the injury happened"
+    ],
+    [
+     "soon spread",
+     "shows the second step: from one eye to the other"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: he became blind after an injury at age three, not at birth.",
+    "1": "Wrong place: the accident happened in his father's workshop, not at the school.",
+    "3": "Wrong cause and time: it was an injury and infection at age three, not an illness in his teens."
+   },
+   "rule": "For stated detail questions, find the exact place in the passage and pick the option that restates it without changing any fact.",
+   "trap": {
+    "bad": "He was hurt in an accident at the Paris school",
+    "badNote": "The Paris school is mentioned in the same paragraph.",
+    "good": "An injury led to an infection in the other eye",
+    "goodNote": "The accident was in the father's leather workshop."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"their position\" in paragraph 3 refers to the position of",
+  "options": [
+   "the soldiers",
+   "the dots",
+   "the fingertips",
+   "the students"
+  ],
+  "answer": 0,
+  "explanation": "A lamp at night would show the enemy where the soldiers were, so \"their\" refers to the soldiers.",
+  "ex": {
+   "hint": "\"soldiers could read ... a lamp that might reveal their position\" → the soldiers' position",
+   "evidence": "a code of raised dots that soldiers could read in the dark without lighting a lamp that might reveal their position",
+   "keys": [
+    "soldiers",
+    "reveal their position"
+   ],
+   "check": "Look back in the same sentence for a plural noun that a lamp could give away.",
+   "why": "A lamp at night would show the enemy where the soldiers were, so \"their\" refers to the soldiers.",
+   "ws": [
+    [
+     "in the dark",
+     "the code is for people who must stay hidden at night"
+    ],
+    [
+     "reveal",
+     "something is hidden: the soldiers' location"
+    ]
+   ],
+   "others": {
+    "1": "Dots are plural, but a lamp does not reveal where dots are.",
+    "2": "Fingertips are mentioned later in the paragraph, not before the pronoun.",
+    "3": "Students are not in this sentence; Barbier's code was for soldiers."
+   },
+   "rule": "For reference questions, find the nearest noun before the pronoun that agrees in number and makes sense when you put it in place of the pronoun.",
+   "trap": {
+    "bad": "the dots",
+    "badNote": "\"dots\" is a plural noun earlier in the same sentence and is the topic of the paragraph.",
+    "good": "the soldiers",
+    "goodNote": "Replace \"their\" with \"the soldiers'\": the sentence makes sense."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": "their position"
+ },
+ {
+  "id": "R29-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"promise\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "pledge",
+   "potential",
+   "reward",
+   "agreement"
+  ],
+  "answer": 1,
+  "explanation": "Promise is set against flaws, and Braille went on to improve the code, so he saw its potential: what it could become.",
+  "ex": {
+   "hint": "recognized its promise \"but also its flaws\" → good possibilities vs. faults → potential",
+   "evidence": "the young Braille recognized its promise but also its flaws. By the age of fifteen, he had simplified it",
+   "keys": [
+    "its promise but also its flaws"
+   ],
+   "check": "Notice what \"promise\" is contrasted with, and what Braille did next.",
+   "why": "Promise is set against flaws, and Braille went on to improve the code, so he saw its potential: what it could become.",
+   "ws": [
+    [
+     "but also its flaws",
+     "contrast: promise is a good quality"
+    ],
+    [
+     "simplified it",
+     "he developed the code because he saw its possibilities"
+    ]
+   ],
+   "others": {
+    "0": "Pledge is the everyday meaning of \"promise\" (a vow), but a code cannot make a vow.",
+    "2": "A reward is something given after success; the code had not succeeded yet.",
+    "3": "An agreement is between people; nothing here is agreed."
+   },
+   "rule": "A common word may have a less common meaning in context. Replace the word with each option and keep the one that fits the sentence.",
+   "trap": {
+    "bad": "pledge",
+    "badNote": "It is the most familiar meaning of \"promise\".",
+    "good": "potential",
+    "goodNote": "\"Promise ... but also its flaws\" means its good possibilities."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": "promise"
+ },
+ {
+  "id": "R29-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 3 about Barbier's night writing?",
+  "options": [
+   "It was already based on six-dot cells.",
+   "It was not originally designed for blind readers.",
+   "It was easy for blind students to read quickly.",
+   "It was invented by Braille's teachers at the school."
+  ],
+  "answer": 1,
+  "explanation": "Barbier made the code so that soldiers could read at night; it was only later introduced at the school, so it was not first intended for blind people.",
+  "ex": {
+   "hint": "Barbier's dots were for \"soldiers\" in \"the dark\" → made for the army → not first made for the blind",
+   "evidence": "Charles Barbier, a former French army officer, had designed a code of raised dots that soldiers could read in the dark",
+   "keys": [
+    "army officer",
+    "soldiers could read in the dark"
+   ],
+   "check": "Ask who Barbier's code was made for before it came to the school.",
+   "why": "Barbier made the code so that soldiers could read at night; it was only later introduced at the school, so it was not first intended for blind people.",
+   "ws": [
+    [
+     "came from an unexpected source",
+     "the idea did not start in schools for the blind"
+    ],
+    [
+     "soldiers",
+     "the code's first users"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: Barbier's symbols could have up to twelve dots; Braille reduced them to six.",
+    "2": "Contradicted: its symbols had too many dots for a fingertip to feel at once.",
+    "3": "Contradicted: Barbier was a former army officer, not a teacher at the school."
+   },
+   "rule": "An inference must follow from the passage; reject options that the passage contradicts or does not support.",
+   "trap": {
+    "bad": "It was already based on six-dot cells",
+    "badNote": "Dots and cells appear in the same paragraph.",
+    "good": "It was not first designed for blind readers",
+    "goodNote": "It was made for soldiers reading in the dark."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a simple slate and a pointed stylus\" in paragraph 4?",
+  "options": [
+   "To describe how Barbier's soldiers sent messages",
+   "To explain why some teachers distrusted the code",
+   "To show how raised-letter books were printed",
+   "To illustrate that students could write the new code themselves"
+  ],
+  "answer": 3,
+  "explanation": "The tools show how students could write Braille's code, an advantage that raised letters lacked (paragraph 1 says students could not write in that form).",
+  "ex": {
+   "hint": "\"Just as important, students could write the code themselves with\" the slate and stylus → example of writing",
+   "evidence": "Just as important, students could write the code themselves with a simple slate and a pointed stylus.",
+   "keys": [
+    "students could write the code themselves"
+   ],
+   "check": "Read the whole sentence around the phrase and ask what point it supports.",
+   "why": "The tools show how students could write Braille's code, an advantage that raised letters lacked (paragraph 1 says students could not write in that form).",
+   "ws": [
+    [
+     "Just as important",
+     "adds another advantage of the new code"
+    ],
+    [
+     "write the code themselves",
+     "the point the tools illustrate"
+    ]
+   ],
+   "others": {
+    "0": "The soldiers appear in paragraph 3; the slate and stylus are in a list of advantages of Braille's code.",
+    "1": "The teachers' distrust comes later and is about reading the script, not about the tools.",
+    "2": "Raised-letter books belong to paragraph 1; the tools here are for writing the new code."
+   },
+   "rule": "For author's purpose questions, ask what point the detail supports in its paragraph, not just what it is.",
+   "trap": {
+    "bad": "To explain why some teachers distrusted the code",
+    "badNote": "The teachers are mentioned in the same paragraph.",
+    "good": "Students could write the code themselves",
+    "goodNote": "The phrase follows \"students could write the code themselves with\"."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": "a simple slate and a pointed stylus"
+ },
+ {
+  "id": "R29-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that for some time after Braille created his code,",
+  "options": [
+   "books in raised letters were still used at his school",
+   "Braille stopped teaching because the school rejected his idea",
+   "sighted teachers were the first to learn the new code",
+   "other countries used the code before his school approved it"
+  ],
+  "answer": 0,
+  "explanation": "If the school discouraged the new code for a time, it must have kept using its older method, the raised-letter books described in paragraph 1.",
+  "ex": {
+   "hint": "code \"slow to win official acceptance\" + school \"discouraged its use\" → the old raised letters stayed in use",
+   "evidence": "Yet the system was slow to win official acceptance. Some sighted teachers distrusted a script they could not read easily, and for a time the school even discouraged its use.",
+   "keys": [
+    "slow to win official acceptance",
+    "the school even discouraged its use"
+   ],
+   "check": "Ask what the school must have used while it discouraged Braille's code.",
+   "why": "If the school discouraged the new code for a time, it must have kept using its older method, the raised-letter books described in paragraph 1.",
+   "ws": [
+    [
+     "Yet",
+     "contrast: advantages, but slow acceptance"
+    ],
+    [
+     "for a time",
+     "the old situation continued for a period"
+    ]
+   ],
+   "others": {
+    "1": "Contradicted: Braille \"later taught at the school\".",
+    "2": "Contradicted: sighted teachers \"distrusted a script they could not read easily\".",
+    "3": "Contradicted: its spread to other countries \"took even longer\" than approval at his school, which came after Braille's death."
+   },
+   "rule": "A hard inference combines two facts in the passage; check that no sentence contradicts the option.",
+   "trap": {
+    "bad": "other countries used it first",
+    "badNote": "\"other countries\" appears in the last sentence.",
+    "good": "raised-letter books were still used",
+    "goodNote": "Discouraging the new code means keeping the old method."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how Braille's code came to be accepted outside France",
+   "how Barbier served in the French army",
+   "how books in raised letters were printed",
+   "how Braille was injured in his father's workshop"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying the code's spread to other countries took even longer, so the next paragraph most likely describes that spread.",
+  "ex": {
+   "hint": "last sentence: \"Its spread to other countries took even longer.\" → next: acceptance in other countries",
+   "evidence": "Its spread to other countries took even longer.",
+   "keys": [
+    "spread to other countries"
+   ],
+   "check": "Read the last sentence of the passage: it opens the next topic.",
+   "why": "The passage ends by saying the code's spread to other countries took even longer, so the next paragraph most likely describes that spread.",
+   "ws": [
+    [
+     "took even longer",
+     "signals a new, later stage of the story"
+    ]
+   ],
+   "others": {
+    "1": "Barbier's career was covered briefly in paragraph 3; the passage has moved on.",
+    "2": "Raised-letter books were the topic of paragraph 1, not the ending.",
+    "3": "The injury was already explained in paragraph 2."
+   },
+   "rule": "The following topic continues from the last sentence; options about earlier paragraphs are already finished.",
+   "trap": {
+    "bad": "how raised-letter books were printed",
+    "badNote": "It is a detail from the start of the passage.",
+    "good": "acceptance outside France",
+    "goodNote": "The last sentence points to other countries."
+   }
+  },
+  "passage": "R29-P2",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The career of Samuel Morse as a portrait painter",
+   "The scientific discoveries of Joseph Henry about electromagnets",
+   "How Morse's telegraph and code were developed and put into use",
+   "The differences between American and European telegraph systems"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 gives Morse's motive, paragraph 2 his idea and helpers, paragraph 3 the code, and paragraph 4 the first line and the telegraph's spread, so the passage traces how the telegraph came to be and came into use.",
+  "ex": {
+   "hint": "Follow Morse from idea (P2) → code (P3) → first line and spread (P4) → the telegraph's development",
+   "evidence": "Morse became convinced that pulses of current sent along a wire could carry information over great distances.",
+   "keys": [
+    "pulses of current sent along a wire",
+    "carry information over great distances"
+   ],
+   "check": "Look at what each paragraph adds: motive, idea and helpers, the code, then funding and the first line.",
+   "why": "Paragraph 1 gives Morse's motive, paragraph 2 his idea and helpers, paragraph 3 the code, and paragraph 4 the first line and the telegraph's spread, so the passage traces how the telegraph came to be and came into use.",
+   "ws": [
+    [
+     "most ingenious feature",
+     "the code is one part of the larger story"
+    ],
+    [
+     "first official message",
+     "the invention is put into real use"
+    ]
+   ],
+   "others": {
+    "0": "His painting career is mentioned only in paragraph 1 as background; it is too narrow.",
+    "1": "Henry appears in one clause of paragraph 2 as one of Morse's helpers.",
+    "3": "European systems are mentioned in a single contrast in paragraph 3; this is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage; a detail from one paragraph is too narrow.",
+   "trap": {
+    "bad": "The career of Samuel Morse as a portrait painter",
+    "badNote": "The passage opens with Morse's life as a painter, so it looks like a biography.",
+    "good": "The telegraph's development and use",
+    "goodNote": "Paragraphs 2-4 are all about the invention, the code and the first line."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sparked\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "burned",
+   "delayed",
+   "limited",
+   "triggered"
+  ],
+  "answer": 3,
+  "explanation": "A passenger's talk about electromagnets first caused Morse's interest, so \"sparked\" means started or triggered.",
+  "ex": {
+   "hint": "\"sparked\" interest → something started it → triggered",
+   "evidence": "Morse's interest in electricity was sparked in 1832, during a voyage home from Europe, when a fellow passenger described recent experiments with electromagnets.",
+   "keys": [
+    "was sparked in 1832",
+    "a fellow passenger described recent experiments"
+   ],
+   "check": "Ask what the passenger's description did to Morse's interest.",
+   "why": "A passenger's talk about electromagnets first caused Morse's interest, so \"sparked\" means started or triggered.",
+   "ws": [
+    [
+     "when a fellow passenger described",
+     "the event that caused the interest to begin"
+    ]
+   ],
+   "others": {
+    "0": "\"Burned\" is the literal fire meaning of a spark, which does not fit interest.",
+    "1": "The interest began at that moment; nothing was postponed.",
+    "2": "The description made his interest grow, not shrink."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the sentence's cause-and-effect logic, not the word's literal meaning.",
+   "trap": {
+    "bad": "burned",
+    "badNote": "A spark is linked to fire, and the passage is about electricity.",
+    "good": "triggered",
+    "goodNote": "The sentence tells what started Morse's interest."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": "sparked"
+ },
+ {
+  "id": "R29-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"one\" in the phrase \"build one\" in paragraph 2 refers to",
+  "options": [
+   "a wire",
+   "a fellow passenger",
+   "a great distance",
+   "such a device"
+  ],
+  "answer": 3,
+  "explanation": "Morse lacked the knowledge to build the device he imagined, so \"one\" stands for \"such a device.\"",
+  "ex": {
+   "hint": "\"one\" = a thing that can be built → the device just named",
+   "evidence": "He was not, however, the first to imagine such a device, and he lacked much of the scientific knowledge needed to build one.",
+   "keys": [
+    "imagine such a device",
+    "needed to build one"
+   ],
+   "check": "Find the singular noun just before \"one\" that can be built.",
+   "why": "Morse lacked the knowledge to build the device he imagined, so \"one\" stands for \"such a device.\"",
+   "ws": [
+    [
+     "such a device",
+     "the noun that \"one\" replaces"
+    ]
+   ],
+   "others": {
+    "0": "A wire is part of the system, but Morse did not lack the knowledge to make a wire; the sentence is about the whole device.",
+    "1": "A passenger is a person and cannot be built.",
+    "2": "A distance cannot be built; it is what the information travels over."
+   },
+   "rule": "A pronoun usually points back to the nearest earlier noun that fits its number and meaning.",
+   "trap": {
+    "bad": "a wire",
+    "badNote": "\"A wire\" is a concrete object in the previous sentence.",
+    "good": "such a device",
+    "goodNote": "It is the noun in the same sentence, and a device is what one builds."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": "build one"
+ },
+ {
+  "id": "R29-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a contribution made by Morse's helpers?",
+  "options": [
+   "Paying for the experimental line",
+   "Refining the equipment",
+   "Helping to shape the code",
+   "Showing how electromagnets could work over long circuits"
+  ],
+  "answer": 0,
+  "explanation": "Henry's research and Vail's work on the equipment and code are all stated; the money for the line came from Congress, not from the helpers.",
+  "ex": {
+   "hint": "Check each option against the Henry/Vail sentence → money is not there",
+   "evidence": "He relied heavily on others, especially the physicist Joseph Henry, whose research showed how to make electromagnets work over long circuits, and the machinist Alfred Vail, who refined the equipment and helped shape the code that bears Morse's name.",
+   "keys": [
+    "electromagnets work over long circuits",
+    "refined the equipment",
+    "helped shape the code"
+   ],
+   "check": "Find the sentence about Henry and Vail and tick off each option.",
+   "why": "Henry's research and Vail's work on the equipment and code are all stated; the money for the line came from Congress, not from the helpers.",
+   "ws": [
+    [
+     "relied heavily on others",
+     "the list of helpers' contributions follows"
+    ],
+    [
+     "Congress granted",
+     "the money came from the government"
+    ]
+   ],
+   "others": {
+    "1": "Vail \"refined the equipment.\"",
+    "2": "Vail \"helped shape the code that bears Morse's name.\"",
+    "3": "Henry's research \"showed how to make electromagnets work over long circuits.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items, cross out the three that are there, and choose the one left.",
+   "trap": {
+    "bad": "Refining the equipment",
+    "badNote": "Vail's equipment work is easy to overlook in a long sentence, so it may seem unstated.",
+    "good": "Paying for the experimental line",
+    "goodNote": "The passage says Congress granted the money, not Henry or Vail."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did Morse's design differ from some European systems?",
+  "options": [
+   "It pointed to letters on a board.",
+   "It needed only a single circuit.",
+   "It used several separate wires.",
+   "It was built without electromagnets."
+  ],
+  "answer": 1,
+  "explanation": "The sentence contrasts the European systems' several wires and needles with Morse's design, which needed only a single circuit.",
+  "ex": {
+   "hint": "\"Whereas\" contrast → Morse's design needed only a single circuit",
+   "evidence": "Whereas some European systems used several wires and a set of needles that pointed to letters on a board, Morse's design needed only a single circuit.",
+   "keys": [
+    "Whereas",
+    "needed only a single circuit"
+   ],
+   "check": "Find the word \"Whereas\" in paragraph 3 and read the part after the comma.",
+   "why": "The sentence contrasts the European systems' several wires and needles with Morse's design, which needed only a single circuit.",
+   "ws": [
+    [
+     "Whereas",
+     "contrast between the two systems"
+    ]
+   ],
+   "others": {
+    "0": "Pointing to letters on a board describes the European needle systems, not Morse's.",
+    "2": "Several wires are what the European systems used; this reverses the contrast.",
+    "3": "Morse's idea was based on electromagnets, as paragraph 2 explains."
+   },
+   "rule": "In a contrast sentence, check which side each detail belongs to before you choose.",
+   "trap": {
+    "bad": "It used several separate wires.",
+    "badNote": "\"Several wires\" appears in the same sentence.",
+    "good": "It needed only a single circuit.",
+    "goodNote": "The words after \"Morse's design\" give Morse's side of the contrast."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"economy\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "wealth",
+   "business",
+   "saving of money",
+   "efficiency"
+  ],
+  "answer": 3,
+  "explanation": "Giving the most common letters the shortest signals avoids wasted effort and time, so \"economy\" here means efficiency.",
+  "ex": {
+   "hint": "\"This economy\" = shortest patterns for common letters → efficiency",
+   "evidence": "the most common letters received the shortest patterns; E, for example, is a single dot. This economy allowed skilled operators to work remarkably quickly",
+   "keys": [
+    "shortest patterns",
+    "This economy",
+    "remarkably quickly"
+   ],
+   "check": "Look at what \"This economy\" refers back to in the previous sentence.",
+   "why": "Giving the most common letters the shortest signals avoids wasted effort and time, so \"economy\" here means efficiency.",
+   "ws": [
+    [
+     "This economy",
+     "refers back to the short patterns for common letters"
+    ],
+    [
+     "remarkably quickly",
+     "the result of the efficient code"
+    ]
+   ],
+   "others": {
+    "0": "Wealth is the financial sense of the word; the sentence is about signals, not riches.",
+    "1": "\"Business\" is a related everyday meaning but says nothing about short patterns.",
+    "2": "The passage does not say the code saved money; it saved signals and time."
+   },
+   "rule": "Words like \"economy\" have several meanings; choose the one that fits what \"this\" points back to.",
+   "trap": {
+    "bad": "saving of money",
+    "badNote": "\"Economy\" often means saving money, and cost appears later in the passage.",
+    "good": "efficiency",
+    "goodNote": "The short patterns let operators work quickly with little wasted effort."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": "economy"
+ },
+ {
+  "id": "R29-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that experienced telegraph operators",
+  "options": [
+   "often did not need to read the paper tape",
+   "preferred the European needle systems",
+   "used longer signals for common letters",
+   "could not send messages very quickly"
+  ],
+  "answer": 0,
+  "explanation": "If operators understood the clicks by listening, they did not have to read the marks on the tape, so the tape was often not needed.",
+  "ex": {
+   "hint": "Learned to interpret \"by ear rather than reading\" the tape → tape often unnecessary",
+   "evidence": "many soon learned to interpret the clicking signals by ear rather than reading them from the paper tape the receiver produced",
+   "keys": [
+    "by ear",
+    "rather than reading them from the paper tape"
+   ],
+   "check": "Read the last sentence of paragraph 3 and ask what \"by ear\" makes unnecessary.",
+   "why": "If operators understood the clicks by listening, they did not have to read the marks on the tape, so the tape was often not needed.",
+   "ws": [
+    [
+     "rather than",
+     "one method replaces the other"
+    ],
+    [
+     "by ear",
+     "listening instead of reading"
+    ]
+   ],
+   "others": {
+    "1": "Nothing suggests operators preferred European systems; the passage praises Morse's code.",
+    "2": "This reverses the passage: common letters had the shortest patterns.",
+    "3": "The passage says operators worked \"remarkably quickly.\""
+   },
+   "rule": "An inference must follow directly from the words in the passage; do not add ideas the passage does not support.",
+   "trap": {
+    "bad": "could not send messages very quickly",
+    "badNote": "Learning a new skill might sound slow.",
+    "good": "often did not need to read the paper tape",
+    "goodNote": "\"By ear rather than reading\" means listening replaced reading."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the line between Washington and Baltimore was intended to",
+  "options": [
+   "carry the first newspaper stories by wire",
+   "connect the nation's main railroads",
+   "test whether the telegraph would work in practice",
+   "replace the Bible as a source of messages"
+  ],
+  "answer": 2,
+  "explanation": "An \"experimental\" line is built to try something out, so the line was meant to show whether the telegraph would really work.",
+  "ex": {
+   "hint": "\"experimental line\" → built to test the system",
+   "evidence": "Finally, in 1843, Congress granted thirty thousand dollars for an experimental line between Washington and Baltimore.",
+   "keys": [
+    "experimental line"
+   ],
+   "check": "Notice the adjective that describes the line.",
+   "why": "An \"experimental\" line is built to try something out, so the line was meant to show whether the telegraph would really work.",
+   "ws": [
+    [
+     "experimental",
+     "a trial or test"
+    ],
+    [
+     "Persuading the government",
+     "officials first needed proof"
+    ]
+   ],
+   "others": {
+    "0": "Newspapers are mentioned only later, when lines spread across the country.",
+    "1": "Railroads are also part of the later spread, not the purpose of this first line.",
+    "3": "The first message was a phrase from the Bible, but the line was not meant to replace anything."
+   },
+   "rule": "For inference questions, look for a key word (here an adjective) that implies more than it states.",
+   "trap": {
+    "bad": "connect the nation's main railroads",
+    "badNote": "Railroads appear in the same paragraph.",
+    "good": "test whether the telegraph would work",
+    "goodNote": "\"Experimental\" means it was a trial of the system."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"in vain\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "with pride",
+   "without success",
+   "with great care",
+   "without permission"
+  ],
+  "answer": 1,
+  "explanation": "Morse searched for money for years while lawmakers mocked him, and only \"finally\" got it, so his earlier efforts were without success.",
+  "ex": {
+   "hint": "\"For years ... in vain\" + \"Finally\" → he did not succeed at first",
+   "evidence": "For years Morse sought funding in vain, and some lawmakers openly mocked the idea. Finally, in 1843, Congress granted thirty thousand dollars",
+   "keys": [
+    "in vain",
+    "openly mocked",
+    "Finally"
+   ],
+   "check": "Read on to the word \"Finally\" to see whether the early efforts worked.",
+   "why": "Morse searched for money for years while lawmakers mocked him, and only \"finally\" got it, so his earlier efforts were without success.",
+   "ws": [
+    [
+     "Finally",
+     "success came only after a long failure"
+    ],
+    [
+     "openly mocked",
+     "lawmakers did not support him"
+    ]
+   ],
+   "others": {
+    "0": "\"Vain\" can mean proud of oneself, but that meaning does not fit \"sought funding.\"",
+    "2": "Nothing says how carefully he asked; the point is that he failed.",
+    "3": "Permission is not discussed; he needed money, not approval to ask."
+   },
+   "rule": "Use the context (here the contrast word \"Finally\") to decide which meaning of a word with several senses is intended.",
+   "trap": {
+    "bad": "with pride",
+    "badNote": "A \"vain\" person is proud of his or her looks, so this meaning comes to mind first.",
+    "good": "without success",
+    "goodNote": "\"In vain\" is an idiom: his search failed until 1843."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": "in vain"
+ },
+ {
+  "id": "R29-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward the importance of the telegraph?",
+  "options": [
+   "Convinced that it was a historic turning point",
+   "Doubtful that it changed communication much",
+   "Critical of the government for funding it",
+   "Neutral about its effects on society"
+  ],
+  "answer": 0,
+  "explanation": "The author says it is \"hardly an exaggeration\" that the telegraph \"marked the moment\" communication separated from transportation, which shows a firm belief in its historic importance.",
+  "ex": {
+   "hint": "\"hardly an exaggeration\" + \"first became separated from transportation\" → a turning point",
+   "evidence": "It is hardly an exaggeration to say that the telegraph marked the moment when communication first became separated from transportation.",
+   "keys": [
+    "hardly an exaggeration",
+    "marked the moment"
+   ],
+   "check": "Read the author's own judgment in the last sentence of the passage.",
+   "why": "The author says it is \"hardly an exaggeration\" that the telegraph \"marked the moment\" communication separated from transportation, which shows a firm belief in its historic importance.",
+   "ws": [
+    [
+     "hardly an exaggeration",
+     "the author strongly supports the claim"
+    ],
+    [
+     "marked the moment",
+     "a turning point in history"
+    ]
+   ],
+   "others": {
+    "1": "The author stresses how greatly it changed communication, so doubt is the opposite attitude.",
+    "2": "The author never criticizes Congress; the lawmakers who mocked Morse are only reported.",
+    "3": "Calling the change \"hardly an exaggeration\" is a clear opinion, not a neutral one."
+   },
+   "rule": "Tone answers come from evaluative words (hardly, remarkably, ingenious), not from facts the author reports.",
+   "trap": {
+    "bad": "Neutral about its effects on society",
+    "badNote": "Most of the passage reports facts, so it can seem neutral.",
+    "good": "Convinced it was a turning point",
+    "goodNote": "The final sentence gives the author's strong personal judgment."
+   }
+  },
+  "passage": "R29-P3",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the Rosetta Stone helped scholars learn to read Egyptian hieroglyphs",
+   "The rivalry between Britain and France in the early 1800s",
+   "The scientific career of the English physician Thomas Young",
+   "The differences between the Demotic and Greek scripts"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph follows the effort to read hieroglyphs with the help of the stone: its discovery, Young's first steps, Champollion's breakthrough and the dispute over credit.",
+  "ex": {
+   "hint": "P1 = stone with 3 scripts; P2 = Young's start; P3 = Champollion's breakthrough; P4 = who gets credit → reading hieroglyphs via the stone",
+   "evidence": "scholars recognized at once that the stone might furnish the key to a script no one had read for centuries",
+   "keys": [
+    "furnish the key to a script"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Every paragraph follows the effort to read hieroglyphs with the help of the stone: its discovery, Young's first steps, Champollion's breakthrough and the dispute over credit.",
+   "ws": [
+    [
+     "The first real progress",
+     "paragraph 2 starts the story of decipherment"
+    ],
+    [
+     "The decisive breakthrough",
+     "paragraph 3 continues the same story"
+    ]
+   ],
+   "others": {
+    "1": "The rivalry between Britain and France is mentioned only once, in paragraph 4, as a reason the quarrel grew sharper.",
+    "2": "Young's research on light is a brief detail; the passage discusses him only as an early decipherer.",
+    "3": "The passage names the scripts in paragraph 1 but never compares Demotic with Greek."
+   },
+   "rule": "The main idea must cover every paragraph; an option about one detail or one person is too narrow.",
+   "trap": {
+    "bad": "The scientific career of Thomas Young",
+    "badNote": "Young is named and praised, so he seems like a central figure.",
+    "good": "The decipherment of hieroglyphs",
+    "goodNote": "Young appears only as one step in the larger story of reading the stone."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"furnish\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "decorate",
+   "conceal",
+   "provide",
+   "replace"
+  ],
+  "answer": 2,
+  "explanation": "Since the Greek text could be read, the stone could give scholars a way into the unknown script; to furnish the key is to provide it.",
+  "ex": {
+   "hint": "stone might furnish the key → might give scholars the key → provide",
+   "evidence": "Because Greek was still well understood, scholars recognized at once that the stone might furnish the key to a script no one had read for centuries.",
+   "keys": [
+    "might furnish the key"
+   ],
+   "check": "Ask what the stone could do for scholars who could already read Greek.",
+   "why": "Since the Greek text could be read, the stone could give scholars a way into the unknown script; to furnish the key is to provide it.",
+   "ws": [
+    [
+     "Because",
+     "gives the reason the stone was useful"
+    ],
+    [
+     "the key to",
+     "something that is given or supplied"
+    ]
+   ],
+   "others": {
+    "0": "\"Decorate\" fits furnishing a room, but a stone cannot decorate a key to a script.",
+    "1": "The stone was valuable because it could reveal the script, not hide it.",
+    "3": "Nothing was being replaced; the stone would supply a key that scholars did not have."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the logic of the whole sentence, not a common meaning of the word.",
+   "trap": {
+    "bad": "decorate",
+    "badNote": "\"Furnish\" is often used for putting furniture in a room.",
+    "good": "provide",
+    "goodNote": "Here the stone gives scholars something they need: the key to the script."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": "furnish"
+ },
+ {
+  "id": "R29-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did scholars believe the stone could help them read hieroglyphs?",
+  "options": [
+   "Its hieroglyphic section was the best preserved of the three.",
+   "The soldiers who found it were able to read Demotic.",
+   "One of its three versions was in a language that could still be read.",
+   "It listed the sound value of every hieroglyphic sign."
+  ],
+  "answer": 2,
+  "explanation": "The same decree appeared in Greek, which scholars could still read, so the Greek gave them a known text to compare with the hieroglyphs.",
+  "ex": {
+   "hint": "Greek was still well understood → a readable version of the same decree",
+   "evidence": "Because Greek was still well understood, scholars recognized at once that the stone might furnish the key",
+   "keys": [
+    "Because Greek was still well understood"
+   ],
+   "check": "Look for the word \"Because\" near the point where scholars first saw the stone's value.",
+   "why": "The same decree appeared in Greek, which scholars could still read, so the Greek gave them a known text to compare with the hieroglyphs.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ],
+    [
+     "three times",
+     "the same decree in three scripts"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says which section was best preserved; the stone was valuable because its Greek version could still be read.",
+    "1": "The soldiers are described only as finding the stone; nothing says they could read any script.",
+    "3": "The stone gave no list of sound values; Young and Champollion had to work them out."
+   },
+   "rule": "For stated detail questions, find the sentence that answers the question and choose the option that restates it.",
+   "trap": {
+    "bad": "It listed the sound value of every sign",
+    "badNote": "\"Sound values\" appear later in the passage, so the phrase feels familiar.",
+    "good": "One version was in readable Greek",
+    "goodNote": "The sound values were worked out by scholars, not written on the stone."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to the passage, the decree on the Rosetta Stone was written in all of the following EXCEPT",
+  "options": [
+   "hieroglyphs",
+   "Demotic",
+   "ancient Greek",
+   "Coptic"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 names exactly three versions of the decree; Coptic is mentioned later only as a language Champollion knew, not as a script on the stone.",
+  "ex": {
+   "hint": "P1 lists 3 scripts: hieroglyphs, Demotic, Greek; Coptic appears only in P3 as Champollion's knowledge",
+   "evidence": "written out three times: in hieroglyphs, the pictorial script of monuments; in Demotic, a cursive script for everyday documents; and in ancient Greek",
+   "keys": [
+    "in hieroglyphs",
+    "in Demotic",
+    "in ancient Greek"
+   ],
+   "check": "Find the sentence that lists the versions of the decree and cross off each option you see there.",
+   "why": "Paragraph 1 names exactly three versions of the decree; Coptic is mentioned later only as a language Champollion knew, not as a script on the stone.",
+   "ws": [
+    [
+     "three times",
+     "signals a list of exactly three scripts"
+    ],
+    [
+     "a thorough command of Coptic",
+     "Coptic belongs to Champollion's knowledge"
+    ]
+   ],
+   "others": {
+    "0": "Hieroglyphs are the first of the three versions listed in paragraph 1.",
+    "1": "Demotic is the second version, described as a cursive script for everyday documents.",
+    "2": "Ancient Greek is the third version, the language of the ruling dynasty."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are stated in the passage; the answer is the one that is missing or said about something else.",
+   "trap": {
+    "bad": "Coptic is on the stone",
+    "badNote": "Coptic is in the passage and is linked to Greek, so it seems to belong to the stone.",
+    "good": "Coptic was Champollion's tool",
+    "goodNote": "The list in paragraph 1 stops at three scripts, and Coptic is not one of them."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"formidable\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "difficult",
+   "impressive",
+   "lengthy",
+   "expensive"
+  ],
+  "answer": 0,
+  "explanation": "The following sentence gives an obstacle, a mistaken belief about hieroglyphs, so the task was harder than expected; formidable means difficult.",
+  "ex": {
+   "hint": "more formidable than expected + scholars held a wrong belief → harder than expected → difficult",
+   "evidence": "The task proved far more formidable than early enthusiasts had expected. Most European scholars assumed that hieroglyphs were purely symbolic",
+   "keys": [
+    "far more formidable than early enthusiasts had expected",
+    "assumed that hieroglyphs were purely symbolic"
+   ],
+   "check": "Read the next sentence to see what made the task different from what people expected.",
+   "why": "The following sentence gives an obstacle, a mistaken belief about hieroglyphs, so the task was harder than expected; formidable means difficult.",
+   "ws": [
+    [
+     "than early enthusiasts had expected",
+     "contrast between hope and reality"
+    ],
+    [
+     "Most European scholars assumed",
+     "introduces an obstacle"
+    ]
+   ],
+   "others": {
+    "1": "\"Impressive\" is another meaning of formidable, but the paragraph describes obstacles, not admiration.",
+    "2": "Nothing in the sentence is about how long the task took.",
+    "3": "Money is never mentioned in the paragraph."
+   },
+   "rule": "A word with several meanings takes the one that fits its context; check the sentences around it.",
+   "trap": {
+    "bad": "impressive",
+    "badNote": "A formidable person or army is often impressive, so the meaning seems familiar.",
+    "good": "difficult",
+    "goodNote": "The task met an obstacle, so it was hard, not admirable."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": "formidable"
+ },
+ {
+  "id": "R29-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Young identified the signs in Ptolemy's name mainly by",
+  "options": [
+   "reading the name in Coptic",
+   "studying cartouches from older temples",
+   "matching the hieroglyphic text against the Greek version",
+   "consulting earlier scholars who thought the signs were symbolic"
+  ],
+  "answer": 2,
+  "explanation": "Young linked the name that recurred in the Greek text with a cartouche that recurred in the hieroglyphs, so he worked by comparing the two versions.",
+  "ex": {
+   "hint": "Greek mentions Ptolemy often + a cartouche recurs → he matched the two texts",
+   "evidence": "Since the Greek version mentioned Ptolemy repeatedly, he concluded that a recurring cartouche must spell that king's name",
+   "keys": [
+    "the Greek version mentioned Ptolemy repeatedly",
+    "a recurring cartouche"
+   ],
+   "check": "Look for the reason Young gave for deciding which cartouche was Ptolemy's.",
+   "why": "Young linked the name that recurred in the Greek text with a cartouche that recurred in the hieroglyphs, so he worked by comparing the two versions.",
+   "ws": [
+    [
+     "Since",
+     "introduces Young's reasoning"
+    ],
+    [
+     "repeatedly",
+     "a pattern he could match"
+    ]
+   ],
+   "others": {
+    "0": "Coptic is Champollion's advantage in paragraph 3; the passage says his rival, Young, lacked it.",
+    "1": "Cartouches from older temples are used by Champollion in paragraph 3, not by Young.",
+    "3": "Scholars who thought hieroglyphs were symbolic held the belief that blocked progress; Young did not rely on them."
+   },
+   "rule": "For an inference question, choose the idea the passage strongly supports without stating it in the same words.",
+   "trap": {
+    "bad": "studying cartouches from older temples",
+    "badNote": "Cartouches and temples both appear in the passage, so the option sounds right.",
+    "good": "matching the stone's two versions",
+    "goodNote": "Older temples belong to Champollion's work in paragraph 3, not to Young's."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 3 refers to",
+  "options": [
+   "the obelisk from Philae",
+   "the name of Cleopatra",
+   "the Greek alphabet",
+   "his list of sound values"
+  ],
+  "answer": 3,
+  "explanation": "Champollion applied his list of sound values to new cartouches, and the list produced, or spelled, the pharaohs' names.",
+  "ex": {
+   "hint": "applied this list ... found that it spelled → the list spelled the names",
+   "evidence": "When he applied this list to cartouches copied from far older temples, he found that it spelled the names of native pharaohs",
+   "keys": [
+    "applied this list",
+    "it spelled"
+   ],
+   "check": "Find the singular noun just before \"it\" that can spell names when applied to cartouches.",
+   "why": "Champollion applied his list of sound values to new cartouches, and the list produced, or spelled, the pharaohs' names.",
+   "ws": [
+    [
+     "this list",
+     "points back to \"his list of sound values\""
+    ],
+    [
+     "When he applied",
+     "the thing he applied is what \"it\" refers to"
+    ]
+   ],
+   "others": {
+    "0": "The obelisk held Cleopatra's name; it was not applied to the temple cartouches.",
+    "1": "Cleopatra's name was one source of the list, but it could not spell other names.",
+    "2": "The Greek alphabet is mentioned only as the origin of Coptic writing."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense when you put it in the pronoun's place.",
+   "trap": {
+    "bad": "the name of Cleopatra",
+    "badNote": "It is a nearby singular noun in the same paragraph.",
+    "good": "his list of sound values",
+    "goodNote": "Only the list could be applied to new cartouches and spell names."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": "it spelled"
+ },
+ {
+  "id": "R29-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the names Ramesses and Thutmose were important to Champollion's argument because they",
+  "options": [
+   "appeared in the Greek section of the Rosetta Stone",
+   "showed that sound signs were not used only for foreign rulers",
+   "were written in Coptic rather than in hieroglyphs",
+   "proved that the obelisk was older than the stone"
+  ],
+  "answer": 1,
+  "explanation": "Young thought sound signs were used mainly for foreign names; finding them in the names of native Egyptian kings from before Greek rule showed that they were a normal part of the script.",
+  "ex": {
+   "hint": "native pharaohs, long before Greek rule + spelled with sound signs → phonetic signs not only for foreign names (Young's view)",
+   "evidence": "he found that it spelled the names of native pharaohs such as Ramesses and Thutmose, who had reigned long before Greek rule",
+   "keys": [
+    "native pharaohs",
+    "long before Greek rule"
+   ],
+   "check": "Compare this discovery with Young's belief at the end of paragraph 2.",
+   "why": "Young thought sound signs were used mainly for foreign names; finding them in the names of native Egyptian kings from before Greek rule showed that they were a normal part of the script.",
+   "ws": [
+    [
+     "native",
+     "Egyptian, not foreign"
+    ],
+    [
+     "long before Greek rule",
+     "before the Greek-speaking rulers existed"
+    ]
+   ],
+   "others": {
+    "0": "The names were read from cartouches copied from older temples, not from the Greek text of the stone.",
+    "2": "The names were found in hieroglyphic cartouches; Coptic is only the language Champollion knew.",
+    "3": "The passage never compares the age of the obelisk with the age of the stone."
+   },
+   "rule": "Some inferences join two parts of the passage; link a new fact to an earlier belief it challenges.",
+   "trap": {
+    "bad": "proved the obelisk was older",
+    "badNote": "\"far older temples\" suggests a question about age.",
+    "good": "sound signs also wrote native names",
+    "goodNote": "The age matters only because these kings ruled before the Greeks, unlike the foreign rulers Young described."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the long rivalry between Britain and France?",
+  "options": [
+   "To explain why the stone was found by French soldiers",
+   "To help account for the bitterness of the dispute over credit",
+   "To suggest that Champollion worked for the French government",
+   "To show that Young refused to share his results with Champollion"
+  ],
+  "answer": 1,
+  "explanation": "The author says the rivalry sharpened the quarrel between the two men's supporters, so it is mentioned to explain why the dispute over credit became so intense.",
+  "ex": {
+   "hint": "the quarrel was sharpened by the rivalry → the rivalry made the dispute worse",
+   "evidence": "and the quarrel was sharpened by the long rivalry between Britain and France",
+   "keys": [
+    "the quarrel was sharpened by"
+   ],
+   "check": "Look at what the rivalry does in its sentence.",
+   "why": "The author says the rivalry sharpened the quarrel between the two men's supporters, so it is mentioned to explain why the dispute over credit became so intense.",
+   "ws": [
+    [
+     "sharpened",
+     "made stronger or more bitter"
+    ],
+    [
+     "did not go unchallenged",
+     "the paragraph is about a dispute"
+    ]
+   ],
+   "others": {
+    "0": "The finding of the stone is in paragraph 1; the rivalry is mentioned only in connection with the quarrel.",
+    "2": "The passage never says Champollion worked for any government.",
+    "3": "Nothing says Young hid his results; his supporters claimed he laid the foundations for Champollion."
+   },
+   "rule": "For author's purpose, ask what job the detail does in its sentence and paragraph, not whether it is true.",
+   "trap": {
+    "bad": "To explain why French soldiers found the stone",
+    "badNote": "France is named in paragraph 1, so the two ideas seem linked.",
+    "good": "To explain the bitter dispute",
+    "goodNote": "The rivalry appears in paragraph 4, in the sentence about the quarrel."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the Rosetta Stone was discovered by French soldiers",
+   "the early education of Thomas Young",
+   "why scholars once thought hieroglyphs were symbolic",
+   "how scholars worked out the grammar and vocabulary of ancient Egyptian"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying that reconstructing the grammar and vocabulary of Egyptian had only begun, so the next paragraph most likely describes that work.",
+  "ex": {
+   "hint": "last sentence: reading signs ≠ understanding the language; grammar work \"had only begun\" → next: that work",
+   "evidence": "the labor of reconstructing the grammar and vocabulary of ancient Egyptian had only begun",
+   "keys": [
+    "had only begun"
+   ],
+   "check": "Read the last sentence of the passage and ask what it sets up.",
+   "why": "The passage ends by saying that reconstructing the grammar and vocabulary of Egyptian had only begun, so the next paragraph most likely describes that work.",
+   "ws": [
+    [
+     "Yet",
+     "turns to a new problem"
+    ],
+    [
+     "had only begun",
+     "points forward to later work"
+    ]
+   ],
+   "others": {
+    "0": "The discovery of the stone was already covered in paragraph 1.",
+    "1": "Young's education is never mentioned, and the passage has moved past his role.",
+    "2": "The symbolic view was already explained in paragraph 2."
+   },
+   "rule": "The following paragraph usually develops the idea introduced in the last sentence of the passage.",
+   "trap": {
+    "bad": "why hieroglyphs were thought symbolic",
+    "badNote": "It is a real topic from the passage, so it feels like a natural continuation.",
+    "good": "grammar and vocabulary of Egyptian",
+    "goodNote": "The last sentence points forward to work that \"had only begun\"."
+   }
+  },
+  "passage": "R29-P4",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why sign languages are considered complete languages and how one of them arose",
+   "How schools in Nicaragua taught spoken Spanish to deaf children",
+   "The historical connection between American and French Sign Language",
+   "The research career of the linguist William Stokoe"
+  ],
+  "answer": 0,
+  "explanation": "Each paragraph supports the claim that sign languages are full languages, and paragraphs 3 and 4 show how Nicaraguan Sign Language came into being.",
+  "ex": {
+   "hint": "Myth rejected (P1) → structure (P2) → Nicaragua (P3-4) → more evidence (P5) → sign languages are full languages",
+   "evidence": "Other findings reinforce the conclusion that sign languages are linguistically equivalent to spoken ones.",
+   "keys": [
+    "reinforce the conclusion",
+    "linguistically equivalent to spoken ones"
+   ],
+   "check": "Look for the idea that every paragraph supports, not a detail from one paragraph.",
+   "why": "Each paragraph supports the claim that sign languages are full languages, and paragraphs 3 and 4 show how Nicaraguan Sign Language came into being.",
+   "ws": [
+    [
+     "Other findings reinforce the conclusion",
+     "restates the main claim of the whole passage"
+    ],
+    [
+     "Linguists have thoroughly discredited both assumptions",
+     "the passage argues against a common belief"
+    ]
+   ],
+   "others": {
+    "1": "The teachers' spoken-Spanish lessons had little success and are mentioned only in passing in paragraph 3.",
+    "2": "The link between ASL and French Sign Language is one example in paragraph 1, not the main topic.",
+    "3": "Stokoe appears only in paragraph 2 as the starting point of sign language research."
+   },
+   "rule": "The main idea covers the whole passage; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The research career of William Stokoe",
+    "badNote": "His name and the date 1960 stand out in paragraph 2.",
+    "good": "Sign languages are complete languages, and one was seen arising",
+    "goodNote": "All five paragraphs return to this idea."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"discredited\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "examined",
+   "popularized",
+   "refuted",
+   "overlooked"
+  ],
+  "answer": 2,
+  "explanation": "The next sentences show that the assumptions are wrong, so linguists have proved them false, which is what \"refuted\" means.",
+  "ex": {
+   "hint": "false assumptions → linguists discredited them → shown to be wrong → refuted",
+   "evidence": "Linguists have thoroughly discredited both assumptions. Sign languages are not universal",
+   "keys": [
+    "thoroughly discredited",
+    "Sign languages are not universal"
+   ],
+   "check": "Read the sentences after the word: do they support or reject the assumptions?",
+   "why": "The next sentences show that the assumptions are wrong, so linguists have proved them false, which is what \"refuted\" means.",
+   "ws": [
+    [
+     "Many people assume",
+     "a belief that the author will challenge"
+    ],
+    [
+     "are not universal",
+     "evidence that the belief is false"
+    ]
+   ],
+   "others": {
+    "0": "Examining something does not show that it is false; the passage says the assumptions have been proved wrong.",
+    "1": "Linguists did not spread the assumptions; they showed them to be mistaken.",
+    "3": "The linguists did not ignore the assumptions; they answered them directly with evidence."
+   },
+   "rule": "For vocabulary, use the sentences around the word; here the evidence that follows shows rejection.",
+   "trap": {
+    "bad": "examined",
+    "badNote": "Linguists study things, so a word about research seems natural.",
+    "good": "refuted",
+    "goodNote": "The following sentences prove the assumptions wrong."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": "discredited"
+ },
+ {
+  "id": "R29-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"the movement it makes\" in paragraph 2 refers to",
+  "options": [
+   "a handshape",
+   "a sign",
+   "the location",
+   "the inventory"
+  ],
+  "answer": 1,
+  "explanation": "The sentence lists three features of one thing, a sign; the sign is what is produced at a location and what makes a movement.",
+  "ex": {
+   "hint": "A sign can be analyzed by ITS handshape ... the movement IT makes → it = a sign",
+   "evidence": "A sign can be analyzed by its handshape, the location at which it is produced, and the movement it makes",
+   "keys": [
+    "A sign can be analyzed",
+    "the movement it makes"
+   ],
+   "check": "Find the singular noun at the start of the sentence that has a handshape, a location and a movement.",
+   "why": "The sentence lists three features of one thing, a sign; the sign is what is produced at a location and what makes a movement.",
+   "ws": [
+    [
+     "A sign can be analyzed by its",
+     "the sign is the subject that \"its\" and \"it\" keep pointing back to"
+    ]
+   ],
+   "others": {
+    "0": "A handshape is one of the features of the sign; it does not itself make the movement.",
+    "2": "The location is where the sign is produced, not the thing that moves.",
+    "3": "\"Inventory\" comes later in the sentence and means the list of parts, which makes no movement."
+   },
+   "rule": "A pronoun usually refers to a noun before it that agrees in number and makes sense when substituted.",
+   "trap": {
+    "bad": "a handshape",
+    "badNote": "It is the nearest singular noun before the pronoun list starts.",
+    "good": "a sign",
+    "goodNote": "Substitute: \"the movement the sign makes\" makes sense."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": "the movement it makes"
+ },
+ {
+  "id": "R29-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a component by which a sign can be analyzed?",
+  "options": [
+   "Handshape",
+   "The number of hands used",
+   "The location where it is produced",
+   "Palm orientation"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph lists handshape, location, movement and palm orientation, but it never mentions how many hands a sign uses.",
+  "ex": {
+   "hint": "Listed: handshape, location, movement, palm orientation → number of hands = not listed",
+   "evidence": "A sign can be analyzed by its handshape, the location at which it is produced, and the movement it makes; later researchers added palm orientation to this inventory.",
+   "keys": [
+    "its handshape",
+    "the location at which it is produced",
+    "palm orientation"
+   ],
+   "check": "Find the sentence that lists the parts of a sign and tick off each option.",
+   "why": "The paragraph lists handshape, location, movement and palm orientation, but it never mentions how many hands a sign uses.",
+   "ws": [
+    [
+     "added palm orientation to this inventory",
+     "the list of components ends here"
+    ]
+   ],
+   "others": {
+    "0": "Handshape is the first component named in the list.",
+    "2": "\"The location at which it is produced\" is stated directly.",
+    "3": "Later researchers added palm orientation to the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and eliminate every option that appears in it.",
+   "trap": {
+    "bad": "Palm orientation",
+    "badNote": "It was not part of Stokoe's original list, so it seems missing.",
+    "good": "The number of hands used",
+    "goodNote": "Orientation was added later; hand number never appears."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"intricate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "informal",
+   "ancient",
+   "unwritten",
+   "complex"
+  ],
+  "answer": 3,
+  "explanation": "The examples describe several detailed grammatical devices, showing that the grammar has many interacting parts, so \"intricate\" means \"complex.\"",
+  "ex": {
+   "hint": "intricate grammar → facial questions + verbs moving in space → many detailed rules → complex",
+   "evidence": "Sign languages also possess an intricate grammar. Particular facial expressions, such as raised eyebrows, mark certain kinds of questions, and many verbs move through space",
+   "keys": [
+    "an intricate grammar",
+    "Particular facial expressions",
+    "many verbs move through space"
+   ],
+   "check": "Read the examples after the word: what do they show about the grammar?",
+   "why": "The examples describe several detailed grammatical devices, showing that the grammar has many interacting parts, so \"intricate\" means \"complex.\"",
+   "ws": [
+    [
+     "also",
+     "adds another sign of full linguistic structure"
+    ],
+    [
+     "such as",
+     "examples that illustrate the word"
+    ]
+   ],
+   "others": {
+    "0": "The examples show precise rules, not casual or loose usage.",
+    "1": "Nothing in the paragraph concerns the age of the grammar.",
+    "2": "Whether the grammar is written down is never discussed; the examples are about detail."
+   },
+   "rule": "When examples follow a word, ask what quality the examples share; that quality is the meaning.",
+   "trap": {
+    "bad": "unwritten",
+    "badNote": "Sign languages are often not written, so the idea feels true.",
+    "good": "complex",
+    "goodNote": "The examples show many detailed rules."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": "intricate"
+ },
+ {
+  "id": "R29-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did the children in the new Nicaraguan schools begin to develop their language?",
+  "options": [
+   "By learning signs that their teachers demonstrated in class",
+   "By adopting a sign language already used by deaf adults",
+   "By translating lessons in spoken Spanish into gestures",
+   "By communicating with one another outside of formal lessons"
+  ],
+  "answer": 3,
+  "explanation": "The children signed with each other on buses and in schoolyards, that is, outside their lessons.",
+  "ex": {
+   "hint": "teachers → spoken Spanish, little success; children → signing among themselves on buses and in schoolyards",
+   "evidence": "Although their teachers emphasized lip-reading and spoken Spanish with little success, the children began signing among themselves on buses and in schoolyards",
+   "keys": [
+    "signing among themselves",
+    "on buses and in schoolyards"
+   ],
+   "check": "Find where the children started signing and with whom.",
+   "why": "The children signed with each other on buses and in schoolyards, that is, outside their lessons.",
+   "ws": [
+    [
+     "Although",
+     "contrasts the teachers' method with what the children actually did"
+    ],
+    [
+     "among themselves",
+     "the children learned from each other"
+    ]
+   ],
+   "others": {
+    "0": "The teachers emphasized lip-reading and spoken Spanish, not signs.",
+    "1": "Deaf Nicaraguans had been isolated, so there was no adult signing community to copy.",
+    "2": "The spoken-Spanish lessons had little success; the signing grew up separately."
+   },
+   "rule": "For stated detail, find the sentence with the key idea and match its meaning, not just its words.",
+   "trap": {
+    "bad": "By translating lessons in spoken Spanish into gestures",
+    "badNote": "\"Spoken Spanish\" appears in the same sentence.",
+    "good": "By communicating outside lessons",
+    "goodNote": "\"on buses and in schoolyards\" = outside class."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how deaf Nicaraguans were first brought into regular contact with one another?",
+  "options": [
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4",
+   "Paragraph 5"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 says deaf Nicaraguans had been isolated until new schools in Managua brought students together.",
+  "ex": {
+   "hint": "isolated → new schools in Managua → brought together for the first time → Paragraph 3",
+   "evidence": "When new schools for deaf children opened in Managua, large numbers of students were brought together for the first time.",
+   "keys": [
+    "new schools for deaf children opened",
+    "brought together for the first time"
+   ],
+   "check": "Scan for words about isolation ending and people meeting.",
+   "why": "Paragraph 3 says deaf Nicaraguans had been isolated until new schools in Managua brought students together.",
+   "ws": [
+    [
+     "largely isolated from one another",
+     "the situation before contact"
+    ],
+    [
+     "for the first time",
+     "marks the start of contact"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 is about Stokoe and the structure of signs, not Nicaragua.",
+    "2": "Paragraph 4 describes what younger children did after the schools already existed.",
+    "3": "Paragraph 5 gives evidence from child development and brain damage."
+   },
+   "rule": "For location questions, turn the question into key words and scan each paragraph's topic.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It says younger children \"entered the schools.\"",
+    "good": "Paragraph 3",
+    "goodNote": "The first meeting is described there."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the younger Nicaraguan signers",
+  "options": [
+   "added grammatical patterns that no one had explicitly taught them",
+   "learned their language chiefly from hearing relatives at home",
+   "relied on holistic gestures more often than older signers did",
+   "rejected the signs of the first group and invented new ones"
+  ],
+  "answer": 0,
+  "explanation": "The regularities were not used consistently by the older signers, and the teachers did not teach signing, so the younger children must have introduced the patterns themselves.",
+  "ex": {
+   "hint": "not merely adopt → refined it → imposing regularities older signers never used → new structure came from the children",
+   "evidence": "they did not merely adopt the system they encountered; they refined it, imposing regularities that their older schoolmates had never used consistently",
+   "keys": [
+    "did not merely adopt",
+    "they refined it",
+    "never used consistently"
+   ],
+   "check": "Ask where the new regularities came from if the older signers did not use them.",
+   "why": "The regularities were not used consistently by the older signers, and the teachers did not teach signing, so the younger children must have introduced the patterns themselves.",
+   "ws": [
+    [
+     "did not merely",
+     "they did more than copy"
+    ],
+    [
+     "by contrast",
+     "younger signers differ from older ones"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 3 says home signs were idiosyncratic and used before the schools; the new structure arose among schoolchildren.",
+    "2": "This reverses the passage: older signers used single holistic gestures, younger signers split events into parts.",
+    "3": "They refined the existing system, they did not throw it away."
+   },
+   "rule": "An inference must follow from the passage; reject options that reverse a comparison or go beyond what is said.",
+   "trap": {
+    "bad": "rejected the signs of the first group",
+    "badNote": "\"Did not merely adopt\" sounds like they refused the old system.",
+    "good": "added patterns no one taught them",
+    "goodNote": "\"refined it\" = kept it and improved it."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
+ },
+ {
+  "id": "R29-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"reinforce\" in paragraph 5 is closest in meaning to",
+  "options": [
+   "weaken",
+   "announce",
+   "strengthen",
+   "complicate"
+  ],
+  "answer": 2,
+  "explanation": "The findings about milestones and brain damage all support the conclusion, so they make it stronger.",
+  "ex": {
+   "hint": "other findings + more parallels → support the same conclusion → strengthen",
+   "evidence": "Other findings reinforce the conclusion that sign languages are linguistically equivalent to spoken ones.",
+   "keys": [
+    "Other findings reinforce the conclusion"
+   ],
+   "check": "Do the findings that follow agree with or go against the conclusion?",
+   "why": "The findings about milestones and brain damage all support the conclusion, so they make it stronger.",
+   "ws": [
+    [
+     "Moreover",
+     "adds more support"
+    ],
+    [
+     "Such parallels suggest",
+     "the evidence points the same way"
+    ]
+   ],
+   "others": {
+    "0": "This is the opposite: the findings support the conclusion rather than undermine it.",
+    "1": "The findings provide support; they do not merely declare the conclusion.",
+    "3": "The evidence makes the conclusion clearer and more certain, not harder to accept."
+   },
+   "rule": "Check the direction of the evidence around the word; supporting evidence points to a meaning like \"support\" or \"strengthen.\"",
+   "trap": {
+    "bad": "weaken",
+    "badNote": "It is the antonym, chosen when readers recognize the topic but not the direction.",
+    "good": "strengthen",
+    "goodNote": "\"Moreover\" keeps adding support."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": "reinforce"
+ },
+ {
+  "id": "R29-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Two sign languages are compared, and the older one is shown to be more complex.",
+   "The history of sign language research is traced in order from ancient times.",
+   "A theory about the origin of Nicaraguan Sign Language is proposed and then disproved.",
+   "A widespread belief is rejected, and several kinds of evidence against it are presented."
+  ],
+  "answer": 3,
+  "explanation": "The passage opens by rejecting common assumptions about sign languages and then gives structural, historical and neurological evidence that they are full languages.",
+  "ex": {
+   "hint": "P1 myths discredited → P2 structure → P3-4 Nicaragua → P5 brain and child evidence",
+   "evidence": "Many people assume that the sign languages used by deaf communities are little more than elaborate systems of gesture, or that they are simply manual versions of the spoken languages around them. Linguists have thoroughly discredited both assumptions.",
+   "keys": [
+    "Many people assume",
+    "thoroughly discredited both assumptions"
+   ],
+   "check": "Read the first paragraph for the passage's purpose, then note what each later paragraph adds.",
+   "why": "The passage opens by rejecting common assumptions about sign languages and then gives structural, historical and neurological evidence that they are full languages.",
+   "ws": [
+    [
+     "Many people assume",
+     "sets up a belief to be challenged"
+    ],
+    [
+     "Other findings",
+     "adds another kind of evidence"
+    ]
+   ],
+   "others": {
+    "0": "No two sign languages are compared for complexity, and none is called older or more complex.",
+    "1": "Research is traced only from 1960, and the passage is not a chronological history.",
+    "2": "The Nicaraguan case is presented as evidence, not as a theory that is disproved."
+   },
+   "rule": "For whole-passage organization, describe the role of the first paragraph and how the others relate to it.",
+   "trap": {
+    "bad": "A theory about Nicaraguan Sign Language is proposed and then disproved",
+    "badNote": "Two paragraphs discuss Nicaragua and the word \"discredited\" appears early.",
+    "good": "A belief is rejected, then evidence is given",
+    "goodNote": "What is discredited is the assumption in paragraph 1."
+   }
+  },
+  "passage": "R29-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -71770,6 +74198,57 @@ const lrPassages = {
    "Carothers approached the controversy methodically. Rather than dissecting natural fibers, he set out to assemble long chains deliberately, linking small molecules end to end through reactions that released water as a by-product. These experiments furnished persuasive evidence that polymers were indeed macromolecules, and the same work yielded practical discoveries as well. In 1930 a member of his group, Julian Hill, noticed that a sticky polymer could be drawn from a flask into a fine filament and that stretching the cooled strand made it markedly stronger and more lustrous. This process, later termed cold drawing, aligns the chains so that they lie parallel to one another. The earliest fibers, however, melted at temperatures too low to withstand washing and ironing, and for a time the project languished.",
    "In 1935 Carothers's team synthesized a polyamide from two compounds, hexamethylenediamine and adipic acid, that proved sturdy, elastic, and resistant to heat. DuPont then spent several years devising ways to produce the ingredients cheaply and to spin the polymer on an industrial scale. Carothers died in 1937 and consequently never witnessed the commercial fruits of his labor. The company announced the new fiber, which it called nylon, in 1938 and exhibited it at the 1939 New York World's Fair.",
    "DuPont's executives selected women's hosiery as the first major application, a shrewd decision because the American market depended heavily on silk imported from Japan, and political relations between the two countries were deteriorating. When nylon stockings went on general sale in 1940, customers formed long lines outside department stores, and millions of pairs were purchased within days. After the United States entered the Second World War, however, the government diverted the fiber to parachutes, ropes, and tents, and stockings became so scarce that some women painted imitation seams on their bare legs. The postwar return of nylon hosiery provoked crowds so unruly that newspapers reported \"nylon riots.\" In retrospect, the episode illustrates how research initially undertaken to settle a theoretical dispute could transform ordinary consumer habits."
+  ],
+  "n": 5
+ },
+ "R29-P1": {
+  "title": "The origins of the alphabet",
+  "paragraphs": [
+   "Writing is much older than the alphabet: Egyptian hieroglyphs were used for many centuries before the first alphabet appeared. The hieroglyphic system contained hundreds of signs. Learning so many symbols required years of training, so reading and writing remained the skills of a small group of professional scribes. The story of how the alphabet grew out of these signs covers more than a thousand years and several different peoples.",
+   "The first step toward the alphabet was probably taken by Semitic-speaking workers in Egypt and the nearby Sinai Peninsula. Scholars have found short inscriptions there that use a small number of simple pictures borrowed from Egyptian writing. The writers, however, did not use these pictures in the Egyptian way. Instead, each sign stood for only the first sound of the word it showed in their own language. A drawing of an ox's head, for instance, represented the first sound of the word for \"ox.\" With so few signs to remember, a person could learn to write far more quickly than before.",
+   "This system slowly spread and changed. By about 1000 B.C., the Phoenicians, traders on the eastern Mediterranean coast, were using a standard set of twenty-two letters. The Phoenician alphabet was written from right to left, and it had no letters for vowels; readers supplied the vowel sounds from their knowledge of the language. Because Phoenician merchants sailed to ports throughout the Mediterranean, their script traveled with them.",
+   "The Greeks adopted the Phoenician letters, probably in the eighth century B.C., and made one especially important change. Greek words could not easily be read without vowels, so the Greeks took several Phoenician letters for consonant sounds that did not exist in Greek and used them for vowels instead. The letter aleph, for example, became alpha, the Greek letter A. For the first time, an alphabet showed both consonants and vowels. Even the word \"alphabet\" reflects this history: it comes from alpha and beta, the first two letters of the Greek system. Through Italy, the Greek alphabet later became the Latin alphabet used for English today."
+  ],
+  "n": 1
+ },
+ "R29-P2": {
+  "title": "Louis Braille and Reading by Touch",
+  "paragraphs": [
+   "Before the nineteenth century, few blind people could read on their own. The first school for blind children, founded in Paris, printed its books in large raised letters that students traced with their fingers. Although this method allowed blind students to read, it had serious drawbacks. Each letter had to be felt slowly, and the books were so heavy and costly to produce that the school owned only a few of them. Moreover, students had no practical way to write in the same form.",
+   "Louis Braille, the boy who would solve this problem, was born in 1809 in a French village near Paris. At the age of three, he injured one eye with a sharp tool in his father's leather workshop, and an infection soon spread to the other eye, leaving him blind. A bright pupil, he won a place at the Paris school at about ten.",
+   "The key to a better method came from an unexpected source. Charles Barbier, a former French army officer, had designed a code of raised dots that soldiers could read in the dark without lighting a lamp that might reveal their position. In Barbier's \"night writing,\" a single symbol could contain as many as twelve dots, too many for a fingertip to feel at once. When the code reached the school, the young Braille recognized its promise but also its flaws. By the age of fifteen, he had simplified it into a system in which each letter was formed from a cell of only six dots, arranged in two columns of three.",
+   "The advantages of the new code were considerable. Because a whole cell fit beneath one fingertip, readers could move smoothly along a line. The six dots allowed sixty-three patterns, enough for letters, punctuation, numbers, and even musical notes. Just as important, students could write the code themselves with a simple slate and a pointed stylus. Yet the system was slow to win official acceptance. Some sighted teachers distrusted a script they could not read easily, and for a time the school even discouraged its use. Braille, who later taught at the school, died two years before it formally approved his code. Its spread to other countries took even longer."
+  ],
+  "n": 2
+ },
+ "R29-P3": {
+  "title": "Samuel Morse and the electric telegraph",
+  "paragraphs": [
+   "For most of human history, a message could travel no faster than the person, animal, or ship that carried it. Samuel F. B. Morse, the American most closely associated with changing that situation, began his career not as a scientist but as a painter. Even in those years, he was troubled by the slowness of communication. According to a frequently told story, in 1825 a letter bearing news of his wife's sudden illness reached him so slowly that she had already been buried by the time he returned home.",
+   "Morse's interest in electricity was sparked in 1832, during a voyage home from Europe, when a fellow passenger described recent experiments with electromagnets. Morse became convinced that pulses of current sent along a wire could carry information over great distances. He was not, however, the first to imagine such a device, and he lacked much of the scientific knowledge needed to build one. He relied heavily on others, especially the physicist Joseph Henry, whose research showed how to make electromagnets work over long circuits, and the machinist Alfred Vail, who refined the equipment and helped shape the code that bears Morse's name.",
+   "That code was the system's most ingenious feature. Whereas some European systems used several wires and a set of needles that pointed to letters on a board, Morse's design needed only a single circuit. Each letter and number became a pattern of short and long signals, known as dots and dashes, and the most common letters received the shortest patterns; E, for example, is a single dot. This economy allowed skilled operators to work remarkably quickly, and many soon learned to interpret the clicking signals by ear rather than reading them from the paper tape the receiver produced.",
+   "Persuading the government proved harder than solving the technical problems. For years Morse sought funding in vain, and some lawmakers openly mocked the idea. Finally, in 1843, Congress granted thirty thousand dollars for an experimental line between Washington and Baltimore. On May 24, 1844, Morse sent the first official message along it: \"What hath God wrought.\" Within a few years, telegraph lines linked newspapers, railroads, and businesses across much of the country. It is hardly an exaggeration to say that the telegraph marked the moment when communication first became separated from transportation."
+  ],
+  "n": 3
+ },
+ "R29-P4": {
+  "title": "Deciphering the Rosetta Stone (Young and Champollion)",
+  "paragraphs": [
+   "In 1799, French soldiers rebuilding a fort near the town of Rosetta, in the Nile Delta, unearthed an inscribed slab of dark stone. It bore a decree issued by Egyptian priests in 196 B.C. to honor King Ptolemy V, written out three times: in hieroglyphs, the pictorial script of monuments; in Demotic, a cursive script for everyday documents; and in ancient Greek, the language of the dynasty then ruling Egypt. Because Greek was still well understood, scholars recognized at once that the stone might furnish the key to a script no one had read for centuries.",
+   "The task proved far more formidable than early enthusiasts had expected. Most European scholars assumed that hieroglyphs were purely symbolic, each sign standing for an idea rather than a sound. The first real progress was made by Thomas Young, an English physician and scientist. Young noticed that certain groups of hieroglyphs were enclosed in oval rings, now called cartouches. Since the Greek version mentioned Ptolemy repeatedly, he concluded that a recurring cartouche must spell that king's name, and he assigned sound values to several of its signs. Nevertheless, Young remained persuaded that such phonetic spellings were an exception, used chiefly for foreign names like those of the Greek-speaking rulers.",
+   "The decisive breakthrough came from Jean-François Champollion, a young French scholar. Champollion had an advantage his rival lacked: a thorough command of Coptic, the final stage of the Egyptian language, written in an alphabet derived from Greek. Comparing the name of Ptolemy with that of Cleopatra, preserved on an obelisk from Philae, he identified the signs the two names shared and steadily enlarged his list of sound values. When he applied this list to cartouches copied from far older temples, he found that it spelled the names of native pharaohs such as Ramesses and Thutmose, who had reigned long before Greek rule. In 1822 he announced his breakthrough and soon showed that hieroglyphic writing combined phonetic signs with signs that conveyed meaning directly.",
+   "Champollion's achievement did not go unchallenged. Young's supporters insisted that the Englishman had laid the foundations on which the Frenchman built, while Champollion tended to minimize his predecessor's contribution, and the quarrel was sharpened by the long rivalry between Britain and France. Most historians now credit Young with valuable early insights but recognize that Champollion alone grasped how the entire system worked. Yet identifying the signs was not the same as understanding the language they recorded, and the labor of reconstructing the grammar and vocabulary of ancient Egyptian had only begun."
+  ],
+  "n": 4
+ },
+ "R29-P5": {
+  "title": "How sign languages develop",
+  "paragraphs": [
+   "Many people assume that the sign languages used by deaf communities are little more than elaborate systems of gesture, or that they are simply manual versions of the spoken languages around them. Linguists have thoroughly discredited both assumptions. Sign languages are not universal, and their histories seldom follow those of nearby spoken languages: American Sign Language (ASL), for instance, is more closely related to French Sign Language than to British Sign Language.",
+   "Modern research on sign languages is usually traced to William Stokoe, who argued in 1960 that ASL signs are not indivisible pictures but combinations of a limited set of meaningless parts. A sign can be analyzed by its handshape, the location at which it is produced, and the movement it makes; later researchers added palm orientation to this inventory. Altering a single component can yield an entirely different sign. Sign languages also possess an intricate grammar. Particular facial expressions, such as raised eyebrows, mark certain kinds of questions, and many verbs move through space to show who did what to whom.",
+   "Striking evidence about how such languages arise comes from Nicaragua. Before the late 1970s, deaf Nicaraguans were largely isolated from one another, communicating with hearing relatives through idiosyncratic home signs. When new schools for deaf children opened in Managua, large numbers of students were brought together for the first time. Although their teachers emphasized lip-reading and spoken Spanish with little success, the children began signing among themselves on buses and in schoolyards, pooling their gestures into a serviceable but inconsistent system.",
+   "As younger children entered the schools, they did not merely adopt the system they encountered; they refined it, imposing regularities that their older schoolmates had never used consistently. For example, older signers describing something rolling down a hill tended to convey the motion in a single holistic gesture. Younger signers, by contrast, split the event into separate signs for manner and path, as spoken languages typically do. Within little more than a generation, a rudimentary communication system had become a full-fledged language.",
+   "Other findings reinforce the conclusion that sign languages are linguistically equivalent to spoken ones. Deaf children exposed to signing from birth reach developmental milestones on roughly the same schedule as hearing children learning speech. Moreover, damage to the left hemisphere of the brain, which typically disrupts spoken language, impairs signing in comparable ways, whereas injuries that hinder the recognition of ordinary visual scenes may leave signing largely intact. Such parallels suggest that the human capacity for language is not tied to any single sensory channel."
   ],
   "n": 5
  }
@@ -73457,6 +75936,64 @@ const readingPackages = [
    "R28-P5-08",
    "R28-P5-09",
    "R28-P5-10"
+  ]
+ },
+ {
+  "id": 329,
+  "label": "Reading 29",
+  "name": "Reading 29 — Writing & Communication",
+  "section": "reading",
+  "questionIds": [
+   "R29-P1-01",
+   "R29-P1-02",
+   "R29-P1-03",
+   "R29-P1-04",
+   "R29-P1-05",
+   "R29-P1-06",
+   "R29-P1-07",
+   "R29-P1-08",
+   "R29-P1-09",
+   "R29-P1-10",
+   "R29-P2-01",
+   "R29-P2-02",
+   "R29-P2-03",
+   "R29-P2-04",
+   "R29-P2-05",
+   "R29-P2-06",
+   "R29-P2-07",
+   "R29-P2-08",
+   "R29-P2-09",
+   "R29-P2-10",
+   "R29-P3-01",
+   "R29-P3-02",
+   "R29-P3-03",
+   "R29-P3-04",
+   "R29-P3-05",
+   "R29-P3-06",
+   "R29-P3-07",
+   "R29-P3-08",
+   "R29-P3-09",
+   "R29-P3-10",
+   "R29-P4-01",
+   "R29-P4-02",
+   "R29-P4-03",
+   "R29-P4-04",
+   "R29-P4-05",
+   "R29-P4-06",
+   "R29-P4-07",
+   "R29-P4-08",
+   "R29-P4-09",
+   "R29-P4-10",
+   "R29-P5-01",
+   "R29-P5-02",
+   "R29-P5-03",
+   "R29-P5-04",
+   "R29-P5-05",
+   "R29-P5-06",
+   "R29-P5-07",
+   "R29-P5-08",
+   "R29-P5-09",
+   "R29-P5-10"
   ]
  }
 ];
