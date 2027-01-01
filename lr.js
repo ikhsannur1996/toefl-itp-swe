@@ -72568,6 +72568,2429 @@ const lrQuestions = [
   },
   "passage": "R29-P5",
   "highlight": null
+ },
+ {
+  "id": "R30-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and career of Jacques de Vaucanson",
+   "The development of chess-playing computers",
+   "The methods clockmakers used to repair watches",
+   "Famous moving mechanical figures of the 1700s"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 introduces automatons of the 1700s, and paragraphs 2, 3 and 4 describe famous examples (the flute player and duck, the Writer, the chess machine), so the whole passage is about these figures.",
+  "ex": {
+   "hint": "Subject shared by all four paragraphs → clockwork figures of the 1700s",
+   "evidence": "the 1700s are often called the golden age of automatons",
+   "keys": [
+    "golden age of automatons"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject they all share.",
+   "why": "Paragraph 1 introduces automatons of the 1700s, and paragraphs 2, 3 and 4 describe famous examples (the flute player and duck, the Writer, the chess machine), so the whole passage is about these figures.",
+   "ws": [
+    [
+     "golden age of automatons",
+     "the topic of the whole passage"
+    ],
+    [
+     "One of the most famous builders",
+     "the start of the examples"
+    ]
+   ],
+   "others": {
+    "0": "Vaucanson appears only in paragraph 2; this option is too narrow for the whole passage.",
+    "1": "The chess machine in paragraph 4 was a hoax with a hidden player, and computers are mentioned only once in paragraph 3.",
+    "2": "Clockmakers are mentioned as builders of figures, but repairing watches is never discussed."
+   },
+   "rule": "A main idea answer must cover every paragraph. Reject options that fit only one paragraph or only a detail.",
+   "trap": {
+    "bad": "The life and career of Jacques de Vaucanson",
+    "badNote": "He is the first builder named and gets a whole paragraph.",
+    "good": "Famous mechanical figures of the 1700s",
+    "goodNote": "Vaucanson is only one of three builders in the passage."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prized\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "borrowed",
+   "treasured",
+   "ordinary",
+   "unfinished"
+  ],
+  "answer": 1,
+  "explanation": "People paid to see the figures and rulers collected them, which shows they were highly valued, so \"prized\" means \"treasured.\"",
+  "ex": {
+   "hint": "kings and nobles collected them + \"prized\" → highly valued",
+   "evidence": "Crowds paid to see them, and kings and nobles collected them as prized possessions.",
+   "keys": [
+    "prized possessions"
+   ],
+   "check": "Look at who collected the figures and why people paid to see them.",
+   "why": "People paid to see the figures and rulers collected them, which shows they were highly valued, so \"prized\" means \"treasured.\"",
+   "ws": [
+    [
+     "Crowds paid to see them",
+     "the figures were valued"
+    ],
+    [
+     "collected",
+     "kept as something special"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says the nobles borrowed the figures; they collected and owned them.",
+    "2": "\"Ordinary\" is the opposite idea; the figures seemed almost alive and drew paying crowds.",
+    "3": "The figures worked and were shown to crowds, so they were not unfinished."
+   },
+   "rule": "For vocabulary in context, put each option in place of the word and keep the one that fits the sentence and the sentences around it.",
+   "trap": {
+    "bad": "ordinary",
+    "badNote": "\"Possessions\" makes people think of everyday things they own.",
+    "good": "treasured",
+    "goodNote": "Kings and nobles collected them, so they were special, not everyday."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": "prized"
+ },
+ {
+  "id": "R30-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in the phrase \"It could flap\" in paragraph 2 refers to",
+  "options": [
+   "the flute player",
+   "the mechanical duck",
+   "the music box",
+   "the flute"
+  ],
+  "answer": 1,
+  "explanation": "The sentence just before names a mechanical duck, and only a duck has wings and can appear to eat grain, so \"It\" means the mechanical duck.",
+  "ex": {
+   "hint": "\"It could flap its wings\" → the thing named just before with wings",
+   "evidence": "His best-known work, however, was a mechanical duck. It could flap its wings, stretch its neck, and appear to eat grain and digest it.",
+   "keys": [
+    "a mechanical duck",
+    "It could flap its wings"
+   ],
+   "check": "Find the singular noun in the sentence just before \"It\" and test it with \"flap its wings.\"",
+   "why": "The sentence just before names a mechanical duck, and only a duck has wings and can appear to eat grain, so \"It\" means the mechanical duck.",
+   "ws": [
+    [
+     "however",
+     "a new work is introduced"
+    ],
+    [
+     "flap its wings",
+     "only a bird fits"
+    ]
+   ],
+   "others": {
+    "0": "The flute player is described earlier; it had fingers and played music, not wings.",
+    "2": "The music box is something Vaucanson did not use, so it cannot flap or eat.",
+    "3": "The flute is an instrument the figure played; it cannot move its wings or neck."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense with the verb that follows.",
+   "trap": {
+    "bad": "the flute player",
+    "badNote": "It is the first machine in the paragraph and also a figure that moves.",
+    "good": "the mechanical duck",
+    "goodNote": "Wings, a neck and grain all describe a bird."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": "It could flap"
+ },
+ {
+  "id": "R30-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did Vaucanson's flute player produce music?",
+  "options": [
+   "A music box hidden inside the figure played the tunes.",
+   "A musician behind a curtain played a real flute.",
+   "The figure blew air through a flute and moved its fingers.",
+   "Small hammers inside the figure struck a row of bells."
+  ],
+  "answer": 2,
+  "explanation": "The passage says Vaucanson made the figure blow air through the flute while its fingers covered and uncovered the holes, so the figure itself played the instrument.",
+  "ex": {
+   "hint": "\"Instead of hiding a music box\" → the figure really blew and fingered the flute",
+   "evidence": "Instead of hiding a music box inside, Vaucanson made the figure blow air through the flute while its fingers opened and closed the holes.",
+   "keys": [
+    "blow air through the flute",
+    "its fingers opened and closed the holes"
+   ],
+   "check": "Find the sentence right after the flute player is introduced.",
+   "why": "The passage says Vaucanson made the figure blow air through the flute while its fingers covered and uncovered the holes, so the figure itself played the instrument.",
+   "ws": [
+    [
+     "Instead of",
+     "rejects one method and gives the real one"
+    ]
+   ],
+   "others": {
+    "0": "The passage says Vaucanson did not hide a music box inside; this is the opposite of what is stated.",
+    "1": "A hidden human is mentioned only for the chess machine in paragraph 4, not the flute player.",
+    "3": "Hammers and bells are never mentioned in the passage."
+   },
+   "rule": "For a stated detail question, find the exact sentence that answers it and choose the option that restates it, not one that repeats words from it.",
+   "trap": {
+    "bad": "A music box hidden inside the figure",
+    "badNote": "The words \"music box\" appear in the very sentence about the flute player.",
+    "good": "The figure blew air and moved its fingers",
+    "goodNote": "\"Instead of\" tells you the music box was not used."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"interchangeable\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "delicate",
+   "decorative",
+   "identical",
+   "replaceable"
+  ],
+  "answer": 3,
+  "explanation": "Because the pieces can be exchanged for others, the Writer can be set up to write different messages, so \"interchangeable\" means \"replaceable.\"",
+  "ex": {
+   "hint": "\"interchangeable\" pieces → the figure can be set up to write different messages → pieces can be swapped",
+   "evidence": "Inside the Writer, a wheel holds interchangeable pieces that control each letter, so the figure can be set up to write different short messages.",
+   "keys": [
+    "interchangeable pieces",
+    "write different short messages"
+   ],
+   "check": "Read the result clause after \"so\" to see what the pieces make possible.",
+   "why": "Because the pieces can be exchanged for others, the Writer can be set up to write different messages, so \"interchangeable\" means \"replaceable.\"",
+   "ws": [
+    [
+     "so the figure can be set up",
+     "result of the pieces being swappable"
+    ],
+    [
+     "Because its behavior can be changed",
+     "the pieces allow change"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about the pieces being easy to break.",
+    "1": "The pieces are inside the figure and control letters; they are working parts, not decorations.",
+    "2": "If all the pieces were identical, the figure could not write different letters and messages."
+   },
+   "rule": "Use the clue words around the word (here the result after \"so\") to check which option keeps the meaning of the sentence.",
+   "trap": {
+    "bad": "identical",
+    "badNote": "\"Inter-\" and \"change\" seem to suggest pieces that are all the same.",
+    "good": "replaceable",
+    "goodNote": "Different messages are possible only if pieces can be swapped."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": "interchangeable"
+ },
+ {
+  "id": "R30-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an activity performed by the figures of Jaquet-Droz?",
+  "options": [
+   "drawing pictures",
+   "singing songs",
+   "playing an organ",
+   "writing with a pen"
+  ],
+  "answer": 1,
+  "explanation": "The three figures draw, play an organ and write; no figure sings, so singing songs is the activity not mentioned.",
+  "ex": {
+   "hint": "List of three figures → draws, plays an organ, writes → singing is missing",
+   "evidence": "One draws pictures, another plays a small organ, and the third, known as the Writer, dips a pen in ink and writes on paper.",
+   "keys": [
+    "draws pictures",
+    "plays a small organ",
+    "writes on paper"
+   ],
+   "check": "Find the sentence that lists what each of the three figures does and tick off each option.",
+   "why": "The three figures draw, play an organ and write; no figure sings, so singing songs is the activity not mentioned.",
+   "ws": [
+    [
+     "One ... another ... the third",
+     "a list of exactly three figures"
+    ]
+   ],
+   "others": {
+    "0": "Drawing is stated: \"One draws pictures.\"",
+    "2": "Playing an organ is stated: \"another plays a small organ.\"",
+    "3": "Writing is stated: the Writer \"dips a pen in ink and writes on paper.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the three you find are wrong answers, and the one you cannot find is correct.",
+   "trap": {
+    "bad": "playing an organ",
+    "badNote": "Music makes people think of singing, so they mix up which musical activity is listed.",
+    "good": "singing songs",
+    "goodNote": "The list has music from an organ, but no voice."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that many people who watched the chess-playing machine",
+  "options": [
+   "did not know that a person was hidden inside it",
+   "had been told the secret before the games began",
+   "believed it was controlled by a set of magnets",
+   "were unwilling to play against such a machine"
+  ],
+  "answer": 0,
+  "explanation": "The audiences wondered how a machine could think, and \"In fact\" shows the truth was a hidden human player, so they did not know about the person inside.",
+  "ex": {
+   "hint": "\"wondered how a machine could think\" + player hidden inside → they did not know the secret",
+   "evidence": "For decades, audiences wondered how a machine could think. In fact, a skilled chess player was hidden inside the cabinet and moved the figure's arm.",
+   "keys": [
+    "audiences wondered how a machine could think",
+    "In fact",
+    "hidden inside the cabinet"
+   ],
+   "check": "Compare what the audiences believed with what \"In fact\" reveals.",
+   "why": "The audiences wondered how a machine could think, and \"In fact\" shows the truth was a hidden human player, so they did not know about the person inside.",
+   "ws": [
+    [
+     "wondered",
+     "they did not understand it"
+    ],
+    [
+     "In fact",
+     "the hidden truth follows"
+    ]
+   ],
+   "others": {
+    "1": "If they had known the secret, they would not have wondered how a machine could think.",
+    "2": "Magnets are never mentioned; the passage gives no theory the audiences held.",
+    "3": "The machine \"defeated many human opponents,\" so many people did play against it."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that add new facts or contradict the text.",
+   "trap": {
+    "bad": "were unwilling to play against such a machine",
+    "badNote": "A mysterious thinking machine sounds frightening.",
+    "good": "did not know a person was inside",
+    "goodNote": "They wondered how it thought, so the hidden player was unknown to them."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author link an early automaton to the later development of computers?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 says some historians see the Writer as a distant ancestor of the modern computer because its behavior can be changed.",
+  "ex": {
+   "hint": "Look for \"computer\" → the Writer in paragraph 3",
+   "evidence": "some historians see the Writer as a distant ancestor of the modern computer",
+   "keys": [
+    "distant ancestor of the modern computer"
+   ],
+   "check": "Scan each paragraph for the word \"computer\" or a link to later technology.",
+   "why": "Paragraph 3 says some historians see the Writer as a distant ancestor of the modern computer because its behavior can be changed.",
+   "ws": [
+    [
+     "distant ancestor",
+     "a link to a later invention"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 defines automatons and describes the 1700s; it does not mention computers.",
+    "1": "Paragraph 2 describes the flute player and the duck; no link to computers is made.",
+    "3": "Paragraph 4 mentions later inventors and a chess machine, but it does not mention computers, and the chess machine was a hoax."
+   },
+   "rule": "For a location question, scan for the key idea or a synonym of it and check that the paragraph really says it, not just something close.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "A chess-playing machine sounds like a modern chess computer, and the paragraph mentions later inventors.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 uses the word \"computer.\""
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the figures made by Jaquet-Droz can best be described as",
+  "options": [
+   "admiring",
+   "doubtful",
+   "amused",
+   "critical"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the figures lifelike, stresses their clever design and says \"Remarkably\" they still work, which shows admiration.",
+  "ex": {
+   "hint": "\"lifelike\" + \"Remarkably, ... still work today\" → positive, impressed",
+   "evidence": "Remarkably, all three figures still work today.",
+   "keys": [
+    "Remarkably",
+    "still work today"
+   ],
+   "check": "Look for adjectives and adverbs the author uses about the Jaquet-Droz figures.",
+   "why": "The author calls the figures lifelike, stresses their clever design and says \"Remarkably\" they still work, which shows admiration.",
+   "ws": [
+    [
+     "Remarkably",
+     "the author is impressed"
+    ],
+    [
+     "lifelike",
+     "positive description"
+    ]
+   ],
+   "others": {
+    "1": "The author points out tricks only in Vaucanson's duck (paragraph 2) and the chess machine (paragraph 4), never in the Jaquet-Droz figures.",
+    "2": "Nothing in paragraph 3 is treated as funny; the tone is respectful.",
+    "3": "The author never points out any fault in these figures."
+   },
+   "rule": "For tone questions, collect the author's own judgment words (remarkable, clever, mistaken) about the exact thing the question names.",
+   "trap": {
+    "bad": "doubtful",
+    "badNote": "Paragraph 4 is about a hoax, so the whole passage can seem suspicious.",
+    "good": "admiring",
+    "goodNote": "The doubt belongs to the duck's digestion and the chess machine; the Jaquet-Droz figures are praised."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A type of machine is defined, and then several famous examples are described.",
+   "Two inventors are compared to show which of them was more skilled.",
+   "A problem in clockmaking is stated, and possible solutions are listed.",
+   "Modern robots are described, and then their history is traced backward."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 defines an automaton and sets the period, and paragraphs 2, 3 and 4 each describe famous examples, so the passage moves from a definition to examples.",
+  "ex": {
+   "hint": "Paragraph 1 = definition of automaton; paragraphs 2-4 = examples",
+   "evidence": "An automaton is a machine that moves by itself, and it is often made to look like a person or an animal.",
+   "keys": [
+    "An automaton is a machine that moves by itself"
+   ],
+   "check": "Say in a few words what each paragraph does, then match that pattern to an option.",
+   "why": "Paragraph 1 defines an automaton and sets the period, and paragraphs 2, 3 and 4 each describe famous examples, so the passage moves from a definition to examples.",
+   "ws": [
+    [
+     "An automaton is",
+     "a definition opens the passage"
+    ],
+    [
+     "One of the most famous builders",
+     "examples begin"
+    ]
+   ],
+   "others": {
+    "1": "Three builders are described, and the author never judges which one was more skilled.",
+    "2": "No problem in clockmaking is presented; clockmakers are simply the builders of the figures.",
+    "3": "Modern robots are never described; the passage focuses on figures of the 1700s and does not trace any history backward."
+   },
+   "rule": "For organization questions, label the job of each paragraph (define, give example, contrast, conclude) and choose the option that matches the whole pattern.",
+   "trap": {
+    "bad": "Two inventors are compared",
+    "badNote": "Vaucanson and Jaquet-Droz get one paragraph each, which looks like a comparison.",
+    "good": "A definition followed by examples",
+    "goodNote": "The author describes each builder but never compares them."
+   }
+  },
+  "passage": "R30-P1",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How James Watt made the steam engine far more efficient",
+   "Why deep mines in Britain often flooded",
+   "The business career of Matthew Boulton",
+   "How steam engines powered British factories"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph is about the fuel problem of the old engine and how Watt's separate condenser solved it and made steam power cheaper to use.",
+  "ex": {
+   "hint": "P1 Newcomen wastes fuel → P2 Watt's separate condenser → P3 partnership and savings → P4 more economical → Watt's efficient engine",
+   "evidence": "Watt's separate condenser did not create a new kind of power, but it made an existing one far more economical.",
+   "keys": [
+    "separate condenser",
+    "far more economical"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that links all four.",
+   "why": "Every paragraph is about the fuel problem of the old engine and how Watt's separate condenser solved it and made steam power cheaper to use.",
+   "ws": [
+    [
+     "this problem",
+     "paragraph 2 turns from the old engine's waste to Watt's solution"
+    ],
+    [
+     "far more economical",
+     "the last paragraph sums up what Watt achieved"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: flooding is only the reason mines needed pumps, mentioned once in paragraph 1.",
+    "2": "Too narrow: Boulton appears only in paragraph 3 as Watt's partner.",
+    "3": "Too broad and not covered: factories are only hinted at in the last sentence as work still ahead."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or that go beyond what the passage actually covers.",
+   "trap": {
+    "bad": "How steam engines powered British factories",
+    "badNote": "It sounds like the big historical story of steam power.",
+    "good": "How Watt made the engine more efficient",
+    "goodNote": "The passage never describes factories; it focuses on fuel savings from the condenser."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"immense\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "small",
+   "enormous",
+   "exact",
+   "unknown"
+  ],
+  "answer": 1,
+  "explanation": "\"But\" sets a serious weakness against the fact that the engine worked, and reheating the cylinder on every stroke wastes a very large amount of fuel.",
+  "ex": {
+   "hint": "\"wasted an immense amount of fuel\" + reheated every stroke → a very large amount → enormous",
+   "evidence": "The design worked, but it wasted an immense amount of fuel.",
+   "keys": [
+    "but it wasted",
+    "immense amount"
+   ],
+   "check": "Look at the contrast word \"but\" and at the next sentence, which explains why so much fuel was lost.",
+   "why": "\"But\" sets a serious weakness against the fact that the engine worked, and reheating the cylinder on every stroke wastes a very large amount of fuel.",
+   "ws": [
+    [
+     "but",
+     "a problem follows"
+    ],
+    [
+     "Each time",
+     "the waste was repeated again and again, so it was large"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: a small waste would not be a serious weakness worth a \"but\".",
+    "2": "Does not fit: an \"exact amount\" says nothing about the engine's weakness.",
+    "3": "Not supported: the passage explains clearly where the fuel went."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the sentence and its neighbors.",
+   "trap": {
+    "bad": "exact",
+    "badNote": "\"an exact amount\" is a common phrase, so it sounds natural.",
+    "good": "enormous",
+    "goodNote": "\"but\" signals a problem, and only a huge waste is a problem."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": "immense"
+ },
+ {
+  "id": "R30-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"puzzled\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "pleased",
+   "confused",
+   "frightened",
+   "bored"
+  ],
+  "answer": 1,
+  "explanation": "Watt did not understand why the model used so much steam, so he experimented until he \"realized\" the cause; he was confused by it.",
+  "ex": {
+   "hint": "puzzled that it used steam so quickly → months of experiments to find out why → confused",
+   "evidence": "He was puzzled that the model used up steam so quickly. After months of experiments, he realized that the cylinder should never be cooled at all.",
+   "keys": [
+    "puzzled",
+    "After months of experiments",
+    "he realized"
+   ],
+   "check": "Look at what Watt did next: he spent months finding an explanation.",
+   "why": "Watt did not understand why the model used so much steam, so he experimented until he \"realized\" the cause; he was confused by it.",
+   "ws": [
+    [
+     "After months of experiments",
+     "he was trying to understand something"
+    ],
+    [
+     "he realized",
+     "the confusion was finally cleared up"
+    ]
+   ],
+   "others": {
+    "0": "Does not fit: wasting steam was a problem, not something to be pleased about.",
+    "2": "Too strong: nothing suggests fear or danger.",
+    "3": "Opposite: he was interested enough to experiment for months."
+   },
+   "rule": "Use the sentences around the word: what the person does next often shows the feeling the word describes.",
+   "trap": {
+    "bad": "frightened",
+    "badNote": "A machine using steam quickly may sound dangerous.",
+    "good": "confused",
+    "goodNote": "He experimented to find an answer, which shows he did not understand."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": "puzzled"
+ },
+ {
+  "id": "R30-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they saved\" in paragraph 3 refers to",
+  "options": [
+   "the engines",
+   "the partners",
+   "the cylinders",
+   "the mine owners"
+  ],
+  "answer": 3,
+  "explanation": "The mine owners ran the engines and paid for coal, so they are the ones who saved money on fuel and paid a share of it.",
+  "ex": {
+   "hint": "mine owners pay a share of the money they saved on fuel → the ones buying fuel = mine owners",
+   "evidence": "Instead of charging a single fixed price, the partners asked mine owners to pay a yearly share of the money they saved on fuel.",
+   "keys": [
+    "mine owners",
+    "they saved on fuel"
+   ],
+   "check": "Find the nouns before \"they\" and ask who buys fuel and pays the share.",
+   "why": "The mine owners ran the engines and paid for coal, so they are the ones who saved money on fuel and paid a share of it.",
+   "ws": [
+    [
+     "pay a yearly share",
+     "the payers are the people who saved the money"
+    ]
+   ],
+   "others": {
+    "0": "Engines burn fuel; they do not save or pay money.",
+    "1": "The partners received the share; they did not save on their own fuel.",
+    "2": "Cylinders are machine parts mentioned earlier, not people who pay."
+   },
+   "rule": "For reference questions, test each noun in place of the pronoun and keep the one that makes logical sense in the sentence.",
+   "trap": {
+    "bad": "the partners",
+    "badNote": "\"the partners\" is the subject of the sentence, so it is the nearest plural subject.",
+    "good": "the mine owners",
+    "goodNote": "Only the engine users saved money on fuel and paid a share."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": "they saved"
+ },
+ {
+  "id": "R30-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of Watt's design?",
+  "options": [
+   "A condenser that was kept cold",
+   "A jacket of steam around the cylinder",
+   "Steam at very high pressure",
+   "A pump that removed water and air"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists the cold condenser, the steam jacket and the pump, but it never says Watt used high-pressure steam.",
+  "ex": {
+   "hint": "list: condenser kept cold ✓, cylinder wrapped in steam jacket ✓, pump removed water and air ✓ → high pressure ✗",
+   "evidence": "In Watt's design, the condenser was kept cold, the cylinder was wrapped in a jacket of steam to keep it hot, and a pump removed the water and air that collected in the condenser.",
+   "keys": [
+    "the condenser was kept cold",
+    "a jacket of steam",
+    "a pump removed the water and air"
+   ],
+   "check": "Find the sentence that lists the parts of Watt's design and tick off each option.",
+   "why": "The passage lists the cold condenser, the steam jacket and the pump, but it never says Watt used high-pressure steam.",
+   "ws": [
+    [
+     "In Watt's design",
+     "a list of features follows"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: \"the condenser was kept cold.\"",
+    "1": "Mentioned: \"the cylinder was wrapped in a jacket of steam.\"",
+    "3": "Mentioned: \"a pump removed the water and air.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that the passage states; the answer is the one left over.",
+   "trap": {
+    "bad": "A jacket of steam around the cylinder",
+    "badNote": "It sounds too unusual to be real, so it seems unmentioned.",
+    "good": "Steam at very high pressure",
+    "goodNote": "\"pressure\" appears only for the outside air in paragraph 1, not for Watt's design."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that Boulton and Watt",
+  "options": [
+   "charged every customer the same fixed price",
+   "were confident their engines would save customers money",
+   "earned little money from their partnership",
+   "built engines that burned more coal than Newcomen's"
+  ],
+  "answer": 1,
+  "explanation": "Their income depended on the owners' fuel savings, so they would only choose this plan if they were sure the savings would be real and large.",
+  "ex": {
+   "hint": "payment = share of fuel savings → no savings, no income → they expected big savings",
+   "evidence": "Instead of charging a single fixed price, the partners asked mine owners to pay a yearly share of the money they saved on fuel.",
+   "keys": [
+    "Instead of charging a single fixed price",
+    "a yearly share of the money they saved"
+   ],
+   "check": "Ask what the partners would earn if their engines saved no fuel at all.",
+   "why": "Their income depended on the owners' fuel savings, so they would only choose this plan if they were sure the savings would be real and large.",
+   "ws": [
+    [
+     "Instead of",
+     "the usual way (a fixed price) was not used"
+    ],
+    [
+     "share of the money they saved",
+     "income depends on savings"
+    ]
+   ],
+   "others": {
+    "0": "Contradicted: they did not charge \"a single fixed price.\"",
+    "2": "Contradicted: the arrangement \"proved lucrative, and both men grew rich.\"",
+    "3": "Contradicted: their engines \"burned far less coal than Newcomen's.\""
+   },
+   "rule": "An inference is not stated directly but must follow from the passage. Reject options that the passage contradicts.",
+   "trap": {
+    "bad": "charged every customer the same fixed price",
+    "badNote": "\"fixed price\" appears in the sentence, so it looks familiar.",
+    "good": "confident their engines would save money",
+    "goodNote": "The sentence says \"Instead of\" a fixed price; payment came from savings."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did Matthew Boulton contribute to the partnership?",
+  "options": [
+   "The idea for the separate condenser",
+   "A better method of pumping water from mines",
+   "His skill as an instrument maker",
+   "Money and a well-equipped factory"
+  ],
+  "answer": 3,
+  "explanation": "The passage says Boulton \"supplied capital and a well-equipped factory\"; capital means money for a business.",
+  "ex": {
+   "hint": "Boulton = wealthy manufacturer who supplied capital + factory → money and a factory",
+   "evidence": "His fortunes changed when he formed a partnership with Matthew Boulton, a wealthy manufacturer who supplied capital and a well-equipped factory.",
+   "keys": [
+    "supplied capital",
+    "a well-equipped factory"
+   ],
+   "check": "Scan paragraph 3 for Boulton's name and read what he \"supplied.\"",
+   "why": "The passage says Boulton \"supplied capital and a well-equipped factory\"; capital means money for a business.",
+   "ws": [
+    [
+     "supplied",
+     "what Boulton gave follows"
+    ],
+    [
+     "Watt had little money",
+     "Watt needed a partner with money"
+    ]
+   ],
+   "others": {
+    "0": "Wrong person: the condenser was Watt's own idea (paragraph 2).",
+    "1": "Not stated: nothing says Boulton improved pumping methods.",
+    "2": "Wrong person: Watt, not Boulton, was the instrument maker."
+   },
+   "rule": "For stated-detail questions, find the key name in the passage and match the option to what the sentence actually says, often in different words.",
+   "trap": {
+    "bad": "His skill as an instrument maker",
+    "badNote": "The skill is mentioned in the passage, but it belongs to Watt.",
+    "good": "Money and a well-equipped factory",
+    "goodNote": "\"capital\" = money; the factory is named directly."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Watt's separate condenser can best be described as",
+  "options": [
+   "appreciative",
+   "critical",
+   "indifferent",
+   "doubtful"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the idea \"simple but brilliant\" and says it made steam power \"far more economical,\" which shows admiration.",
+  "ex": {
+   "hint": "\"simple but brilliant\" + \"far more economical\" → positive → appreciative",
+   "evidence": "The solution was simple but brilliant: the steam would be condensed in a separate chamber connected to the cylinder.",
+   "keys": [
+    "simple but brilliant"
+   ],
+   "check": "Look for evaluative words the author uses about the invention itself.",
+   "why": "The author calls the idea \"simple but brilliant\" and says it made steam power \"far more economical,\" which shows admiration.",
+   "ws": [
+    [
+     "brilliant",
+     "strong praise"
+    ],
+    [
+     "far more economical",
+     "the author values the result"
+    ]
+   ],
+   "others": {
+    "1": "The author criticizes Newcomen's wasteful design, not Watt's condenser.",
+    "2": "The author gives clear praise, so the attitude is not neutral or uninterested.",
+    "3": "The author never questions whether the condenser worked; it made engines cheaper to run."
+   },
+   "rule": "For tone questions, collect the adjectives and judgment words the author uses about the topic; do not confuse the author's view of one thing with another.",
+   "trap": {
+    "bad": "critical",
+    "badNote": "The passage describes waste and problems, which sound negative.",
+    "good": "appreciative",
+    "goodNote": "The problems belong to the old engine; Watt's idea is called \"brilliant.\""
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"lucrative\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "risky",
+   "unfair",
+   "profitable",
+   "temporary"
+  ],
+  "answer": 2,
+  "explanation": "The arrangement made both men rich, so it produced a lot of money; it was profitable.",
+  "ex": {
+   "hint": "proved lucrative, and both men grew rich → made money → profitable",
+   "evidence": "The arrangement proved lucrative, and both men grew rich.",
+   "keys": [
+    "lucrative",
+    "both men grew rich"
+   ],
+   "check": "Read the words joined to it by \"and\": they tell you the result of the arrangement.",
+   "why": "The arrangement made both men rich, so it produced a lot of money; it was profitable.",
+   "ws": [
+    [
+     "grew rich",
+     "the arrangement earned a lot of money"
+    ]
+   ],
+   "others": {
+    "0": "Does not fit: the result was wealth, so the plan turned out well, not dangerous.",
+    "1": "Not supported: nothing suggests the owners were treated badly.",
+    "3": "Not supported: the payments were yearly and the men grew rich; nothing says the plan was short."
+   },
+   "rule": "For vocabulary questions, use the clue linked by \"and\" or \"so\": it often restates or explains the word.",
+   "trap": {
+    "bad": "risky",
+    "badNote": "Payment that depends on savings sounds like a gamble.",
+    "good": "profitable",
+    "goodNote": "\"both men grew rich\" shows the result, not the risk."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": "lucrative"
+ },
+ {
+  "id": "R30-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the design of Newcomen's first engine",
+   "the problem of flooding in deep mines",
+   "Boulton's life before he met Watt",
+   "how Watt made his engine turn wheels"
+  ],
+  "answer": 3,
+  "explanation": "The final sentence says Watt's next task was to make the engine turn wheels, so the following paragraph would most likely explain how he did it.",
+  "ex": {
+   "hint": "last sentence: \"most important work was still ahead\" = make the engine turn wheels → next paragraph",
+   "evidence": "Yet his most important work was still ahead: finding a way to make the engine turn wheels rather than simply move a pump up and down.",
+   "keys": [
+    "still ahead",
+    "turn wheels"
+   ],
+   "check": "Read the last sentence of the passage and see what it introduces but does not yet explain.",
+   "why": "The final sentence says Watt's next task was to make the engine turn wheels, so the following paragraph would most likely explain how he did it.",
+   "ws": [
+    [
+     "still ahead",
+     "a new topic is coming next"
+    ]
+   ],
+   "others": {
+    "0": "Already covered: Newcomen's engine is described in paragraph 1.",
+    "1": "Already covered: flooding mines are mentioned in paragraph 1 as background.",
+    "2": "Not set up: the passage ends on Watt's future work, not on Boulton's past."
+   },
+   "rule": "For following-topic questions, the last sentence usually names the next subject; earlier topics have already been discussed.",
+   "trap": {
+    "bad": "the design of Newcomen's first engine",
+    "badNote": "It is a major topic of the passage, so it feels important.",
+    "good": "how Watt made his engine turn wheels",
+    "goodNote": "\"still ahead\" points forward, not back."
+   }
+  },
+  "passage": "R30-P2",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The use of lifting platforms in mines and warehouses",
+   "How a safety device made tall buildings practical",
+   "The reasons early elevator ropes broke so often",
+   "The development of electric motors for elevators"
+  ],
+  "answer": 1,
+  "explanation": "The passage explains the danger of early lifts, Otis's brake, how he proved it, and how it allowed buildings to grow taller, so its subject is a safety device that made tall buildings practical.",
+  "ex": {
+   "hint": "Story of Otis's brake → its result: the modern skyline",
+   "evidence": "It is hardly an exaggeration, however, to claim that his modest safety catch made the modern skyline possible.",
+   "keys": [
+    "modest safety catch",
+    "made the modern skyline possible"
+   ],
+   "check": "Look at what every paragraph builds toward, especially the last sentence.",
+   "why": "The passage explains the danger of early lifts, Otis's brake, how he proved it, and how it allowed buildings to grow taller, so its subject is a safety device that made tall buildings practical.",
+   "ws": [
+    [
+     "made the modern skyline possible",
+     "the author's main point"
+    ],
+    [
+     "consequences of his work",
+     "the effect on buildings"
+    ]
+   ],
+   "others": {
+    "0": "Mines and warehouses appear only in paragraph 1 as background; too narrow.",
+    "2": "The passage says ropes could break but never explains why they broke.",
+    "3": "Electric motors are mentioned only once, in paragraph 4, as a later addition."
+   },
+   "rule": "A main-idea answer must cover the whole passage, not one detail or one paragraph.",
+   "trap": {
+    "bad": "The use of lifting platforms in mines and warehouses",
+    "badNote": "These words appear in paragraph 1, so the option feels familiar.",
+    "good": "How a safety device made tall buildings practical",
+    "goodNote": "All four paragraphs lead to Otis's brake and its effect on buildings."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"haul\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "sell",
+   "store",
+   "weigh",
+   "carry"
+  ],
+  "answer": 3,
+  "explanation": "Hoisting platforms lift and move loads, so to haul coal and grain means to carry them.",
+  "ex": {
+   "hint": "Platforms \"used ... to haul coal\" up and down → carry",
+   "evidence": "Simple hoisting platforms had long been used in mines and warehouses to haul coal, grain, and other heavy goods",
+   "keys": [
+    "hoisting platforms",
+    "haul",
+    "heavy goods"
+   ],
+   "check": "Ask what a hoisting platform does with heavy goods.",
+   "why": "Hoisting platforms lift and move loads, so to haul coal and grain means to carry them.",
+   "ws": [
+    [
+     "hoisting platforms",
+     "machines that lift and move things"
+    ],
+    [
+     "heavy goods",
+     "the things being moved"
+    ]
+   ],
+   "others": {
+    "0": "Selling is trade, not something a platform does.",
+    "1": "Warehouses store goods, but the platforms move them.",
+    "2": "Nothing in the sentence is about measuring weight; \"heavy\" is a trap."
+   },
+   "rule": "Replace the word with each option and keep the one that fits what the subject of the sentence actually does.",
+   "trap": {
+    "bad": "store",
+    "badNote": "\"Warehouses\" in the same sentence suggests storing.",
+    "good": "carry",
+    "goodNote": "The subject is platforms, and platforms move loads."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": "haul"
+ },
+ {
+  "id": "R30-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, before the safety elevator the upper floors of most buildings were",
+  "options": [
+   "the cheapest to rent",
+   "reserved for heavy goods",
+   "the best lit and quietest",
+   "too weak to be used safely"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 says the upper floors were rented for the lowest prices, so they were the cheapest to rent.",
+  "ex": {
+   "hint": "\"least desirable\" + \"lowest prices\" → cheapest",
+   "evidence": "the upper floors, reached only after an exhausting ascent, were the least desirable and therefore rented for the lowest prices",
+   "keys": [
+    "least desirable",
+    "lowest prices"
+   ],
+   "check": "Find the words \"upper floors\" in paragraph 1 and read what follows.",
+   "why": "Paragraph 1 says the upper floors were rented for the lowest prices, so they were the cheapest to rent.",
+   "ws": [
+    [
+     "therefore",
+     "the low rents are the result of the climb"
+    ]
+   ],
+   "others": {
+    "1": "Heavy goods were moved in mines and warehouses; nothing says upper floors held them.",
+    "2": "Light, quiet, and views are praised in paragraph 4, after elevators changed things.",
+    "3": "Paragraph 1 says height was limited less by the strength of walls than by the stairs."
+   },
+   "rule": "For a stated-detail question, find the exact place the passage mentions the item and match the option to those words, not to another paragraph.",
+   "trap": {
+    "bad": "the best lit and quietest",
+    "badNote": "Paragraph 4 praises top floors for light and quiet.",
+    "good": "the cheapest to rent",
+    "goodNote": "That praise describes the time after elevators; paragraph 1 is about before."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the guide rails",
+   "the ratchets",
+   "the rope and spring",
+   "the metal bars"
+  ],
+  "answer": 3,
+  "explanation": "The spring pushes two metal bars outward until they catch in the ratchet teeth, so \"they\" means the metal bars.",
+  "ex": {
+   "hint": "What was pushed outward and caught in the teeth? → the bars",
+   "evidence": "pushing two metal bars outward until they caught in the teeth of ratchets fixed along the guide rails",
+   "keys": [
+    "two metal bars",
+    "they caught"
+   ],
+   "check": "Look just before \"they\" for a plural noun that can catch in something.",
+   "why": "The spring pushes two metal bars outward until they catch in the ratchet teeth, so \"they\" means the metal bars.",
+   "ws": [
+    [
+     "pushing two metal bars outward",
+     "the moving parts named just before the pronoun"
+    ]
+   ],
+   "others": {
+    "0": "The guide rails are fixed in place; the bars catch on them, not the reverse.",
+    "1": "The bars catch in the teeth of the ratchets, so the ratchets cannot be what catches.",
+    "2": "The rope has snapped and the spring only straightens; neither catches in the teeth."
+   },
+   "rule": "Put each option in place of the pronoun; only the true antecedent makes the sentence say what the passage describes.",
+   "trap": {
+    "bad": "the ratchets",
+    "badNote": "It is the nearest plural noun after the pronoun.",
+    "good": "the metal bars",
+    "goodNote": "The bars catch in the ratchets' teeth, so they are the ones doing the action."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": "they caught"
+ },
+ {
+  "id": "R30-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of Otis's safety device?",
+  "options": [
+   "An electric motor",
+   "A steel spring",
+   "Two metal bars",
+   "Teeth along the guide rails"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 names the spring, the bars, and the ratchet teeth on the guide rails; electric motors appear only in paragraph 4 as a later change in buildings, not as part of the brake.",
+  "ex": {
+   "hint": "Tick off spring, bars, teeth in paragraph 2 → motor is left",
+   "evidence": "He fastened a steel wagon spring to the top of the platform and attached the lifting rope to it, so that the rope's tension kept the spring bent. If the rope snapped, the spring suddenly straightened, pushing two metal bars outward until they caught in the teeth of ratchets fixed along the guide rails on either side of the shaft.",
+   "keys": [
+    "steel wagon spring",
+    "two metal bars",
+    "teeth of ratchets"
+   ],
+   "check": "Read the description of the device in paragraph 2 and cross out each part you find.",
+   "why": "Paragraph 2 names the spring, the bars, and the ratchet teeth on the guide rails; electric motors appear only in paragraph 4 as a later change in buildings, not as part of the brake.",
+   "ws": [
+    [
+     "If the rope snapped",
+     "the device's parts are described in action"
+    ],
+    [
+     "later, with electric motors",
+     "motors came after, separately"
+    ]
+   ],
+   "others": {
+    "1": "\"He fastened a steel wagon spring to the top of the platform.\"",
+    "2": "The spring pushed \"two metal bars outward.\"",
+    "3": "The bars \"caught in the teeth of ratchets fixed along the guide rails.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items, cross out the three that are there, and choose the one left.",
+   "trap": {
+    "bad": "Teeth along the guide rails",
+    "badNote": "The word \"teeth\" sounds odd for a machine, so it seems made up.",
+    "good": "An electric motor",
+    "goodNote": "Motors are in the passage, but in paragraph 4 and not as part of the brake."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that Otis had the only rope cut while he stood on the platform?",
+  "options": [
+   "To explain why the exhibition attracted few visitors",
+   "To show how boldly Otis proved that his device could be trusted",
+   "To suggest that Otis's assistant had acted carelessly",
+   "To describe the opening of the first passenger elevator"
+  ],
+  "answer": 1,
+  "explanation": "Otis needed people to trust the brake, so he risked his own safety in front of a crowd; the detail shows how boldly he proved it worked.",
+  "ex": {
+   "hint": "\"an invention nobody trusted\" → risky public test to win trust",
+   "evidence": "Otis understood that an invention nobody trusted would find few buyers, so in the mid-1850s he staged a dramatic demonstration at an exhibition in New York. Standing on a platform raised high above a watching crowd, he ordered an assistant to cut the only rope with an ax.",
+   "keys": [
+    "nobody trusted",
+    "dramatic demonstration",
+    "cut the only rope"
+   ],
+   "check": "Read the sentence before the rope cutting to see what Otis wanted to achieve.",
+   "why": "Otis needed people to trust the brake, so he risked his own safety in front of a crowd; the detail shows how boldly he proved it worked.",
+   "ws": [
+    [
+     "so",
+     "the demonstration was the answer to the trust problem"
+    ],
+    [
+     "watching crowd",
+     "the test was meant to be seen"
+    ]
+   ],
+   "others": {
+    "0": "The passage mentions \"a watching crowd\" and never says visitors were few.",
+    "2": "The assistant cut the rope because Otis ordered it; no carelessness is suggested.",
+    "3": "The first passenger elevator came \"a few years later\" in a store, not at the exhibition."
+   },
+   "rule": "For author's-purpose questions, ask what the detail does for the point of the paragraph, usually found in the sentence just before or after it.",
+   "trap": {
+    "bad": "To describe the opening of the first passenger elevator",
+    "badNote": "Both events happen in New York in the same paragraph.",
+    "good": "To show how boldly Otis proved that his device could be trusted",
+    "goodNote": "The rope was cut at an exhibition; the elevator came years later in a store."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that when the first passenger elevator was installed,",
+  "options": [
+   "most New York stores already had one",
+   "shoppers refused to ride in it",
+   "riding an elevator was still a novelty",
+   "Otis's brake had not been tested in public"
+  ],
+  "answer": 2,
+  "explanation": "People came out of curiosity just to see or ride it, which suggests that an elevator ride was still a new and unusual experience.",
+  "ex": {
+   "hint": "\"drew curious visitors\" → elevators were still new and unusual",
+   "evidence": "The first passenger elevator equipped with his brake was installed a few years later in a five-story store in New York, where it drew curious visitors as well as shoppers.",
+   "keys": [
+    "first passenger elevator",
+    "drew curious visitors"
+   ],
+   "check": "Ask why visitors who were not shoppers would come to see an elevator.",
+   "why": "People came out of curiosity just to see or ride it, which suggests that an elevator ride was still a new and unusual experience.",
+   "ws": [
+    [
+     "curious visitors",
+     "people came because it was new"
+    ],
+    [
+     "first passenger elevator",
+     "nothing like it existed before"
+    ]
+   ],
+   "others": {
+    "0": "It was the first passenger elevator, so other stores could not already have one.",
+    "1": "It attracted visitors; nothing says anyone refused to ride it.",
+    "3": "The public demonstration came earlier; the store elevator came \"a few years later.\""
+   },
+   "rule": "An inference must follow from the passage's words without adding new facts; reject options that contradict a stated detail.",
+   "trap": {
+    "bad": "shoppers refused to ride in it",
+    "badNote": "Paragraph 1 says the public distrusted platforms, so refusal seems likely.",
+    "good": "riding an elevator was still a novelty",
+    "goodNote": "Paragraph 3 says it drew curious visitors, the opposite of refusal."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"coveted\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "crowded",
+   "desired",
+   "neglected",
+   "protected"
+  ],
+  "answer": 1,
+  "explanation": "The floors changed from being avoided to being \"prized,\" so \"coveted\" means strongly desired.",
+  "ex": {
+   "hint": "\"once shunned\" ↔ \"most coveted\" + \"prized\" → desired",
+   "evidence": "the top floors, once shunned, became the most coveted spaces in a building, prized for their light, quiet, and views",
+   "keys": [
+    "once shunned",
+    "most coveted",
+    "prized"
+   ],
+   "check": "Notice the contrast between \"once shunned\" and what the floors became.",
+   "why": "The floors changed from being avoided to being \"prized,\" so \"coveted\" means strongly desired.",
+   "ws": [
+    [
+     "once shunned",
+     "the meaning before the change (avoided)"
+    ],
+    [
+     "prized",
+     "a synonym that follows"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says how many people were on the top floors.",
+    "2": "\"Neglected\" is close to \"shunned,\" the opposite of what the floors became.",
+    "3": "Safety or protection of the spaces is not discussed."
+   },
+   "rule": "When a word is set against a contrasting word (here \"once shunned\"), choose the option with the opposite meaning of that contrast.",
+   "trap": {
+    "bad": "neglected",
+    "badNote": "It matches the nearby word \"shunned.\"",
+    "good": "desired",
+    "goodNote": "\"Shunned\" describes the old situation; \"coveted\" describes the reverse."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": "coveted"
+ },
+ {
+  "id": "R30-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe how Otis tried to convince people that his device was safe?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 tells how Otis staged a public demonstration to win the trust of buyers.",
+  "ex": {
+   "hint": "Convincing people = public demonstration → paragraph 3",
+   "evidence": "Otis understood that an invention nobody trusted would find few buyers, so in the mid-1850s he staged a dramatic demonstration at an exhibition in New York.",
+   "keys": [
+    "nobody trusted",
+    "dramatic demonstration"
+   ],
+   "check": "Separate how the device worked from how Otis showed it to the public.",
+   "why": "Paragraph 3 tells how Otis staged a public demonstration to win the trust of buyers.",
+   "ws": [
+    [
+     "staged a dramatic demonstration",
+     "his way of convincing people"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the public's suspicion before Otis, not his efforts to overcome it.",
+    "1": "Paragraph 2 explains how the device worked, not how he persuaded anyone.",
+    "3": "Paragraph 4 is about the later results of the invention."
+   },
+   "rule": "For location questions, decide the job of each paragraph first, then match the job named in the question.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It describes the safety device in the most detail.",
+    "good": "Paragraph 3",
+    "goodNote": "Explaining a device is different from persuading people to trust it."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Otis's contribution can best be described as",
+  "options": [
+   "dismissive, since lifting platforms existed before him",
+   "uncertain, since the facts about him are disputed",
+   "appreciative but careful not to overstate it",
+   "unreservedly admiring, calling him the inventor of the elevator"
+  ],
+  "answer": 2,
+  "explanation": "The author gives Otis great credit for the modern skyline but first denies that he invented the elevator, so the attitude is appreciative yet measured.",
+  "ex": {
+   "hint": "\"would be an exaggeration\" + \"hardly an exaggeration\" → praise with limits",
+   "evidence": "It would be an exaggeration to say that Otis invented the elevator, since lifting platforms existed long before him. It is hardly an exaggeration, however, to claim that his modest safety catch made the modern skyline possible.",
+   "keys": [
+    "would be an exaggeration",
+    "hardly an exaggeration",
+    "made the modern skyline possible"
+   ],
+   "check": "Read the last two sentences and notice both the limit and the praise.",
+   "why": "The author gives Otis great credit for the modern skyline but first denies that he invented the elevator, so the attitude is appreciative yet measured.",
+   "ws": [
+    [
+     "would be an exaggeration",
+     "the author limits the claim"
+    ],
+    [
+     "however",
+     "the praise that follows"
+    ]
+   ],
+   "others": {
+    "0": "The author mentions earlier platforms only to limit the claim, then praises Otis strongly.",
+    "1": "The author states the facts confidently; no dispute is mentioned.",
+    "3": "The author says it \"would be an exaggeration\" to call Otis the elevator's inventor."
+   },
+   "rule": "For tone questions, look for qualifying words (hardly, however, exaggeration) that show both what the author praises and what the author holds back.",
+   "trap": {
+    "bad": "unreservedly admiring, calling him the inventor of the elevator",
+    "badNote": "The passage clearly admires Otis.",
+    "good": "appreciative but careful not to overstate it",
+    "goodNote": "The author explicitly refuses to call him the inventor."
+   }
+  },
+  "passage": "R30-P3",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The career of the inventor George Devol",
+   "How industrial robots developed from their first factory use to the present",
+   "Why electric motors replaced hydraulic power in robots",
+   "The safety rules that govern work in modern factories"
+  ],
+  "answer": 1,
+  "explanation": "The passage follows industrial robots from Unimate in 1961, through the caged robots of the 1980s, to today's collaborative robots, so it traces their whole development.",
+  "ex": {
+   "hint": "1961 Unimate → 1980s caged robots → today's cobots = history of factory robots",
+   "evidence": "In 1961, a machine unlike any seen before began work at a General Motors plant in New Jersey.",
+   "keys": [
+    "In 1961",
+    "a machine unlike any seen before"
+   ],
+   "check": "Read the first sentence of each paragraph and notice that they move forward in time.",
+   "why": "The passage follows industrial robots from Unimate in 1961, through the caged robots of the 1980s, to today's collaborative robots, so it traces their whole development.",
+   "ws": [
+    [
+     "In 1961",
+     "start of a history"
+    ],
+    [
+     "By the 1980s",
+     "next stage"
+    ],
+    [
+     "In recent years",
+     "the present day"
+    ]
+   ],
+   "others": {
+    "0": "Devol is mentioned only once in paragraph 1; the passage is not about his career.",
+    "2": "The change to electric motors is one detail in paragraph 3, too narrow for the main idea.",
+    "3": "Cages and barriers appear in paragraph 3, but the passage does not discuss factory safety rules in general."
+   },
+   "rule": "The main idea must cover every paragraph; a detail from one paragraph is too narrow.",
+   "trap": {
+    "bad": "The career of George Devol",
+    "badNote": "He is named early, in the first paragraph.",
+    "good": "The history of industrial robots",
+    "goodNote": "Each paragraph is a new period in that history."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"surrender\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "defeat",
+   "delay",
+   "refuse",
+   "give up"
+  ],
+  "answer": 3,
+  "explanation": "Workers were happy to hand this unpleasant job over to a machine, so \"surrender\" means give up.",
+  "ex": {
+   "hint": "workers were glad to surrender a grueling, hazardous job → glad to give it up",
+   "evidence": "precisely the sort of work that managers found hard to staff and workers were glad to surrender",
+   "keys": [
+    "glad to surrender"
+   ],
+   "check": "Ask what workers would happily do with a hot, dangerous, boring job.",
+   "why": "Workers were happy to hand this unpleasant job over to a machine, so \"surrender\" means give up.",
+   "ws": [
+    [
+     "grueling, monotonous, and hazardous",
+     "a job people do not want"
+    ],
+    [
+     "glad",
+     "happy to lose it"
+    ]
+   ],
+   "others": {
+    "0": "\"Defeat\" is linked to the military sense of surrender, but workers did not beat the job.",
+    "1": "Workers were glad to stop doing the work, not to put it off until later.",
+    "2": "\"Refuse\" means say no to something offered; the workers already had the job and let it go."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the sentence and its context.",
+   "trap": {
+    "bad": "defeat",
+    "badNote": "Surrender is often used for armies and battles.",
+    "good": "give up",
+    "goodNote": "Here workers hand over a job they dislike."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": "surrender"
+ },
+ {
+  "id": "R30-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"him\" in paragraph 1 refers to",
+  "options": [
+   "Joseph Engelberger",
+   "George Devol",
+   "a factory manager",
+   "a worker at the plant"
+  ],
+  "answer": 0,
+  "explanation": "The promotion belonged to Engelberger, and that promotion earned him the title, so \"him\" is Joseph Engelberger.",
+  "ex": {
+   "hint": "Engelberger's tireless promotion ... earned him → Engelberger",
+   "evidence": "Engelberger's tireless promotion later earned him the title \"father of robotics.\"",
+   "keys": [
+    "Engelberger's",
+    "earned him"
+   ],
+   "check": "Find whose promotion earned the title; the same person receives it.",
+   "why": "The promotion belonged to Engelberger, and that promotion earned him the title, so \"him\" is Joseph Engelberger.",
+   "ws": [
+    [
+     "Engelberger's",
+     "the owner of the promotion"
+    ],
+    [
+     "father of robotics",
+     "the title he received"
+    ]
+   ],
+   "others": {
+    "1": "Devol invented the device, but the sentence with \"him\" is about Engelberger's promotion.",
+    "2": "Managers are mentioned earlier only as people who found the job hard to staff.",
+    "3": "Workers are mentioned as people glad to give up the job, not as people given a title."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense; check that the meaning fits.",
+   "trap": {
+    "bad": "George Devol",
+    "badNote": "He is called the inventor, so he seems a natural \"father.\"",
+    "good": "Joseph Engelberger",
+    "goodNote": "The sentence says it was Engelberger's promotion."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": "earned him"
+ },
+ {
+  "id": "R30-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, what made Unimate different from earlier automatic machinery?",
+  "options": [
+   "It was the first machine to be powered by hydraulics.",
+   "It could be given a new task without being rebuilt.",
+   "It could carry out several operations at the same time.",
+   "It was quieter than a conventional machine tool."
+  ],
+  "answer": 1,
+  "explanation": "Old machines had to be rebuilt to change their operation, while Unimate could simply be reprogrammed for a new task.",
+  "ex": {
+   "hint": "could be reprogrammed vs. rebuilding the machine → new task, no rebuilding",
+   "evidence": "What set Unimate apart from earlier automatic machinery was that it could be reprogrammed. A conventional machine tool was built to carry out a single operation, and changing that operation meant rebuilding it.",
+   "keys": [
+    "set Unimate apart",
+    "could be reprogrammed",
+    "meant rebuilding it"
+   ],
+   "check": "Look for the words that signal a difference: \"set ... apart\" and \"by contrast.\"",
+   "why": "Old machines had to be rebuilt to change their operation, while Unimate could simply be reprogrammed for a new task.",
+   "ws": [
+    [
+     "set Unimate apart",
+     "the difference is stated here"
+    ],
+    [
+     "by contrast",
+     "Unimate vs. old machines"
+    ]
+   ],
+   "others": {
+    "0": "Unimate used hydraulic power, but the passage never says it was the first machine to do so.",
+    "2": "It repeated one stored sequence of movements; nothing says it did several operations at once.",
+    "3": "The passage says the hydraulics made Unimate noisy, the opposite of quieter."
+   },
+   "rule": "Stated detail answers restate the passage in new words; find the sentence first, then match the meaning.",
+   "trap": {
+    "bad": "first machine powered by hydraulics",
+    "badNote": "Hydraulics are mentioned in the same paragraph.",
+    "good": "reprogrammable, no rebuilding",
+    "goodNote": "\"Set apart\" introduces reprogramming, not hydraulics."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"elaborate\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "costly",
+   "brief",
+   "complicated",
+   "accurate"
+  ],
+  "answer": 2,
+  "explanation": "Microprocessors let robots handle many more detailed steps than before, so the instructions became more complicated.",
+  "ex": {
+   "hint": "microprocessors → far more elaborate instructions = far more complicated",
+   "evidence": "microprocessors allowed robots to follow far more elaborate instructions",
+   "keys": [
+    "microprocessors",
+    "far more elaborate instructions"
+   ],
+   "check": "Ask what new computer chips would let a robot do compared with a simple magnetic drum.",
+   "why": "Microprocessors let robots handle many more detailed steps than before, so the instructions became more complicated.",
+   "ws": [
+    [
+     "microprocessors",
+     "more computing power"
+    ],
+    [
+     "far more",
+     "a big increase in detail"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about price or cost.",
+    "1": "Better computers allowed longer, more detailed programs, the opposite of brief ones.",
+    "3": "Unimate was already precise; the new point is how detailed the instructions could be, not their accuracy."
+   },
+   "rule": "Use the cause in the sentence (here, better computers) to decide which meaning fits.",
+   "trap": {
+    "bad": "accurate",
+    "badNote": "Robots are known for precision, and paragraph 2 says \"great precision.\"",
+    "good": "complicated",
+    "goodNote": "Elaborate means having many detailed parts."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": "elaborate"
+ },
+ {
+  "id": "R30-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 4, industrial robots are used today in all of the following industries EXCEPT",
+  "options": [
+   "electronics",
+   "food",
+   "pharmaceuticals",
+   "textiles"
+  ],
+  "answer": 3,
+  "explanation": "Electronics, food, and pharmaceuticals are all named in the list, but textiles are never mentioned in the passage.",
+  "ex": {
+   "hint": "list: automobile, electronics, food, pharmaceutical → textiles missing",
+   "evidence": "Today, industrial robots are found not only in automobile plants but also in the electronics, food, and pharmaceutical industries",
+   "keys": [
+    "electronics, food, and pharmaceutical industries"
+   ],
+   "check": "Find the list of industries and tick off each option.",
+   "why": "Electronics, food, and pharmaceuticals are all named in the list, but textiles are never mentioned in the passage.",
+   "ws": [
+    [
+     "not only ... but also",
+     "introduces a list of industries"
+    ]
+   ],
+   "others": {
+    "0": "Electronics is named in the list in paragraph 4.",
+    "1": "Food is named in the list in paragraph 4.",
+    "2": "The pharmaceutical industry is named in the list in paragraph 4."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the one left over is the answer.",
+   "trap": {
+    "bad": "food",
+    "badNote": "Food factories may seem too hands-on for robots, so it looks unlikely to be listed.",
+    "good": "textiles",
+    "goodNote": "Food is named in the list; textiles never appear."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that one reason manufacturers used robots for spray painting was to",
+  "options": [
+   "protect workers from a risk to their health",
+   "reduce the amount of paint used on each car",
+   "speed up the welding of car bodies",
+   "replace machines that had leaked fluid"
+  ],
+  "answer": 0,
+  "explanation": "The author describes spray painting as a job that exposed workers to toxic fumes, which implies that robots were useful because they took people out of that danger.",
+  "ex": {
+   "hint": "spray painting = a job that exposed workers to toxic fumes → robots keep people away from the danger",
+   "evidence": "later for spray painting, a job that exposed workers to toxic fumes",
+   "keys": [
+    "exposed workers to toxic fumes"
+   ],
+   "check": "Notice what the author adds right after \"spray painting.\"",
+   "why": "The author describes spray painting as a job that exposed workers to toxic fumes, which implies that robots were useful because they took people out of that danger.",
+   "ws": [
+    [
+     "toxic fumes",
+     "a health danger"
+    ],
+    [
+     "exposed",
+     "people were put at risk"
+    ]
+   ],
+   "others": {
+    "1": "The passage says nothing about how much paint robots or people used.",
+    "2": "Welding is a separate task in the same sentence; painting was not done to speed it up.",
+    "3": "Leaking fluid was a problem of Unimate's hydraulics, not a reason for using robots to paint."
+   },
+   "rule": "An inference is not stated directly but follows from the author's words; look at descriptive phrases the author adds.",
+   "trap": {
+    "bad": "speed up welding",
+    "badNote": "Welding is mentioned in the same sentence as painting.",
+    "good": "protect workers' health",
+    "goodNote": "The added phrase about toxic fumes explains the choice."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why workers were kept away from robots?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 gives the reason: robots were fast and strong but could not sense people, so workers were kept out of their reach.",
+  "ex": {
+   "hint": "Because ... could not detect a person ... enclosed in cages → paragraph 3",
+   "evidence": "Because they moved with great speed and force and could not detect a person in their path, they were typically enclosed in cages or behind safety barriers, and employees were kept out of reach while the machines operated.",
+   "keys": [
+    "Because",
+    "could not detect a person",
+    "employees were kept out of reach"
+   ],
+   "check": "Look for a cause word such as \"Because\" next to the idea of keeping people away.",
+   "why": "Paragraph 3 gives the reason: robots were fast and strong but could not sense people, so workers were kept out of their reach.",
+   "ws": [
+    [
+     "Because",
+     "a reason is given"
+    ],
+    [
+     "kept out of reach",
+     "workers kept away"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes Unimate's first job and its inventors, not safety barriers.",
+    "1": "Paragraph 2 explains reprogramming and the spread of robots, not why people were kept away.",
+    "3": "Paragraph 4 refers back to \"this separation\" and says it is ending; it does not explain its cause."
+   },
+   "rule": "For location questions, find the paragraph that actually contains the idea, not one that only refers back to it.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It mentions \"this separation\" and working beside people.",
+    "good": "Paragraph 3",
+    "goodNote": "The reason (\"Because ...\") is stated there."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that collaborative robots differ from most earlier industrial robots in that they",
+  "options": [
+   "can share a workspace with people without barriers",
+   "have completely replaced caged robots in factories",
+   "move with greater speed and force",
+   "are used mainly in automobile plants"
+  ],
+  "answer": 0,
+  "explanation": "Earlier robots were kept behind cages because they could not sense people; cobots can sense contact and stop, so they can work right beside workers without that separation.",
+  "ex": {
+   "hint": "this separation has begun to erode + work beside people + sense contact and stop → no cage needed",
+   "evidence": "Such machines can work beside people, handing over parts or holding components steady for a worker.",
+   "keys": [
+    "work beside people"
+   ],
+   "check": "Connect \"this separation\" in paragraph 4 with the cages described in paragraph 3.",
+   "why": "Earlier robots were kept behind cages because they could not sense people; cobots can sense contact and stop, so they can work right beside workers without that separation.",
+   "ws": [
+    [
+     "this separation",
+     "the cages and barriers of paragraph 3"
+    ],
+    [
+     "begun to erode",
+     "is starting to disappear"
+    ],
+    [
+     "work beside people",
+     "no barrier between robot and worker"
+    ]
+   ],
+   "others": {
+    "1": "The separation has only \"begun to erode\"; nothing says caged robots have disappeared.",
+    "2": "Cobots slow down or stop near people; the passage never says they are faster or stronger.",
+    "3": "Paragraph 4 lists many industries, and it does not say where cobots are used most."
+   },
+   "rule": "A good inference stays close to the text; reject options that are too extreme (\"completely\") or not supported.",
+   "trap": {
+    "bad": "have completely replaced caged robots",
+    "badNote": "The passage says the separation is ending.",
+    "good": "work beside people without barriers",
+    "goodNote": "\"Begun to erode\" means the change is only starting."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how Unimate was installed at the General Motors plant",
+   "evidence about how automation affects employment",
+   "the differences between hydraulic and electric motors",
+   "the early life of the inventor George Devol"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by raising the debate over whether automation destroys or shifts jobs, so the next paragraph most likely looks at that question.",
+  "ex": {
+   "hint": "last sentence: renewed debate about whether automation destroys jobs → next: the jobs debate",
+   "evidence": "Their growth has renewed an old debate about whether automation destroys jobs or mainly shifts workers toward tasks that machines still cannot perform.",
+   "keys": [
+    "renewed an old debate",
+    "destroys jobs"
+   ],
+   "check": "Read the last sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by raising the debate over whether automation destroys or shifts jobs, so the next paragraph most likely looks at that question.",
+   "ws": [
+    [
+     "debate",
+     "a new topic that needs discussion"
+    ],
+    [
+     "whether",
+     "two sides to explain"
+    ]
+   ],
+   "others": {
+    "0": "Unimate's installation was already covered in paragraph 1.",
+    "2": "Hydraulic and electric power belong to the earlier history in paragraphs 2 and 3.",
+    "3": "Devol appears only briefly at the start; the passage has moved far beyond him."
+   },
+   "rule": "The following paragraph usually develops the idea introduced in the last sentence of the passage.",
+   "trap": {
+    "bad": "how Unimate was installed",
+    "badNote": "Unimate is the best-known name in the passage.",
+    "good": "the jobs debate",
+    "goodNote": "The last sentence opens this new topic."
+   }
+  },
+  "passage": "R30-P4",
+  "highlight": null
+ },
+ {
+  "id": "R30-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The scientific discoveries made by the rover Curiosity",
+   "The reasons radio signals travel slowly between planets",
+   "The differences in size among the rovers sent to Mars",
+   "How Mars rovers have been designed to cope with a signal delay"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 presents the delay as the central difficulty, and each later paragraph shows a rover that handles it with more independence, so the passage is about coping with the delay.",
+  "ex": {
+   "hint": "P1 problem (signal delay) → P2-P4 each rover handles it with more autonomy → topic = coping with the delay",
+   "evidence": "since the gulf between the planets cannot be narrowed, engineers have instead entrusted their machines with an ever-larger share of judgment",
+   "keys": [
+    "cannot be narrowed",
+    "ever-larger share of judgment"
+   ],
+   "check": "Find the problem introduced in paragraph 1 and see how each later paragraph connects to it.",
+   "why": "Paragraph 1 presents the delay as the central difficulty, and each later paragraph shows a rover that handles it with more independence, so the passage is about coping with the delay.",
+   "ws": [
+    [
+     "confronted a difficulty",
+     "the problem the whole passage is built around"
+    ],
+    [
+     "In this sense",
+     "the conclusion that sums up the passage"
+    ]
+   ],
+   "others": {
+    "0": "Curiosity's laboratory is mentioned only briefly in paragraph 4; its discoveries are not discussed.",
+    "1": "The passage says radio signals travel at the speed of light; it does not explain them as slow, and this is only background.",
+    "2": "Size is mentioned in passing (a microwave oven, a far heavier vehicle), but it is not the main subject."
+   },
+   "rule": "The main idea covers every paragraph; an option that fits only one paragraph or one detail is too narrow.",
+   "trap": {
+    "bad": "The scientific discoveries made by Curiosity",
+    "badNote": "Curiosity is named in the last paragraph, which makes it feel like the conclusion's focus.",
+    "good": "Coping with the signal delay",
+    "goodNote": "All four paragraphs link back to the delay described in paragraph 1."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": null
+ },
+ {
+  "id": "R30-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fluctuates\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "disappears",
+   "varies",
+   "shortens",
+   "accumulates"
+  ],
+  "answer": 1,
+  "explanation": "As the planets move, the distance between them changes, so the delay becomes longer or shorter; \"varies\" matches this change in both directions.",
+  "ex": {
+   "hint": "delay fluctuates as Earth and Mars move along their orbits → goes up and down → varies",
+   "evidence": "the delay fluctuates considerably as Earth and Mars move along their orbits",
+   "keys": [
+    "fluctuates considerably",
+    "move along their orbits"
+   ],
+   "check": "Ask what happens to the delay as the two planets change positions.",
+   "why": "As the planets move, the distance between them changes, so the delay becomes longer or shorter; \"varies\" matches this change in both directions.",
+   "ws": [
+    [
+     "as Earth and Mars move",
+     "a cause of changing distance"
+    ],
+    [
+     "several minutes",
+     "the delay always exists, so it cannot vanish"
+    ]
+   ],
+   "others": {
+    "0": "The delay never disappears; the passage says it always takes several minutes and that real-time steering is impossible.",
+    "2": "\"Shortens\" gives only one direction; the delay gets both longer and shorter as the planets move.",
+    "3": "\"Accumulates\" means builds up steadily, but the delay rises and falls with the orbits."
+   },
+   "rule": "For vocabulary in context, test each option in the sentence and pick the one that fits the cause the sentence gives.",
+   "trap": {
+    "bad": "shortens",
+    "badNote": "Moving planets sometimes come closer, so a one-way change seems possible.",
+    "good": "varies",
+    "goodNote": "Orbits bring the planets closer and farther, so the delay goes both ways."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": "fluctuates"
+ },
+ {
+  "id": "R30-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a remote-controlled car\" in paragraph 1?",
+  "options": [
+   "To contrast a familiar kind of control with what the delay makes impossible",
+   "To suggest that rovers were first tested as toy vehicles",
+   "To explain how Sojourner was steered across the Martian surface",
+   "To show that rovers move faster than engineers expected"
+  ],
+  "answer": 0,
+  "explanation": "The car is an everyday example of steering in real time, and the sentence says that this kind of steering is impossible on Mars because of the delay.",
+  "ex": {
+   "hint": "as one might drive a remote-controlled car → is consequently impossible → comparison to show what cannot be done",
+   "evidence": "Steering such a vehicle in real time, as one might drive a remote-controlled car, is consequently impossible.",
+   "keys": [
+    "as one might drive a remote-controlled car",
+    "impossible"
+   ],
+   "check": "Read the whole sentence and see whether the car is given as a model to follow or to reject.",
+   "why": "The car is an everyday example of steering in real time, and the sentence says that this kind of steering is impossible on Mars because of the delay.",
+   "ws": [
+    [
+     "as one might",
+     "a comparison with something familiar"
+    ],
+    [
+     "consequently impossible",
+     "the familiar method is ruled out"
+    ]
+   ],
+   "others": {
+    "1": "The passage says nothing about testing rovers as toys; the car is only a comparison.",
+    "2": "Sojourner was not steered like a car; paragraph 2 says it was given a destination and moved on its own.",
+    "3": "Speed is not discussed; the sentence is about the impossibility of real-time control."
+   },
+   "rule": "For author's purpose, look at what the example does in its sentence: here it illustrates, by contrast, the point being made.",
+   "trap": {
+    "bad": "How Sojourner was steered",
+    "badNote": "The car and Sojourner are both small vehicles, so the link seems natural.",
+    "good": "A contrast with what is impossible",
+    "goodNote": "The sentence ends with \"is consequently impossible\"."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": "a remote-controlled car"
+ },
+ {
+  "id": "R30-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"negotiate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "bargain over",
+   "measure",
+   "find a way across",
+   "photograph"
+  ],
+  "answer": 2,
+  "explanation": "The rover has a destination and must get over the ground in between while avoiding hazards, so \"negotiate\" here means to find a way across.",
+  "ex": {
+   "hint": "negotiate the intervening terrain on its own → travel over the ground → find a way across",
+   "evidence": "a rover could be given a destination and left to negotiate the intervening terrain on its own, halting whenever its sensors detected a hazard",
+   "keys": [
+    "given a destination",
+    "negotiate the intervening terrain"
+   ],
+   "check": "Notice what the object of the verb is: terrain between the rover and its destination.",
+   "why": "The rover has a destination and must get over the ground in between while avoiding hazards, so \"negotiate\" here means to find a way across.",
+   "ws": [
+    [
+     "given a destination",
+     "movement toward a goal"
+    ],
+    [
+     "detected a hazard",
+     "obstacles on the way"
+    ]
+   ],
+   "others": {
+    "0": "\"Bargain over\" is the common meaning of negotiate, but a rover does not bargain with the ground.",
+    "1": "Measuring the terrain is not the point; the rover has to travel over it to reach the destination.",
+    "3": "Taking pictures does not get the rover to its destination."
+   },
+   "rule": "A common word can have a less common meaning in context; choose the meaning that fits the object (here, terrain).",
+   "trap": {
+    "bad": "bargain over",
+    "badNote": "It is the most familiar meaning of \"negotiate\".",
+    "good": "find a way across",
+    "goodNote": "You negotiate terrain by moving through it around obstacles."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": "negotiate"
+ },
+ {
+  "id": "R30-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did Sojourner do when its sensors detected a hazard?",
+  "options": [
+   "It sent an image to Earth and asked for new instructions",
+   "It stopped moving",
+   "It returned to its landing craft",
+   "It built a three-dimensional map of the ground"
+  ],
+  "answer": 1,
+  "explanation": "The passage says Sojourner kept \"halting whenever its sensors detected a hazard\", and to halt means to stop.",
+  "ex": {
+   "hint": "halting whenever its sensors detected a hazard → halting = stopping",
+   "evidence": "left to negotiate the intervening terrain on its own, halting whenever its sensors detected a hazard",
+   "keys": [
+    "halting whenever its sensors detected a hazard"
+   ],
+   "check": "Scan paragraph 2 for the word \"hazard\" and read the verb next to it.",
+   "why": "The passage says Sojourner kept \"halting whenever its sensors detected a hazard\", and to halt means to stop.",
+   "ws": [
+    [
+     "halting",
+     "stopping"
+    ],
+    [
+     "whenever",
+     "each time the condition happens"
+    ]
+   ],
+   "others": {
+    "0": "Sojourner worked on its own; controllers sent commands only once a day, and the passage does not say it asked for help at each hazard.",
+    "2": "The passage says it stayed near the landing craft, not that it went back there when it met a hazard.",
+    "3": "Three-dimensional maps are mentioned for Spirit and Opportunity in paragraph 3, not for Sojourner."
+   },
+   "rule": "For stated detail, find the key word from the question in the passage and match a paraphrase of the words around it.",
+   "trap": {
+    "bad": "It built a three-dimensional map",
+    "badNote": "Map-making is also about avoiding hazards, so it seems to fit.",
+    "good": "It stopped moving",
+    "goodNote": "That map detail belongs to Spirit and Opportunity in paragraph 3."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": null
+ },
+ {
+  "id": "R30-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they could construct\" in paragraph 3 refers to",
+  "options": [
+   "stereo cameras",
+   "safe paths",
+   "human controllers",
+   "Spirit and Opportunity"
+  ],
+  "answer": 3,
+  "explanation": "The things equipped with cameras that build maps and choose paths are the rovers named in the sentence before, Spirit and Opportunity.",
+  "ex": {
+   "hint": "The twin rovers ... Equipped with stereo cameras, they → the rovers carry the cameras",
+   "evidence": "The twin rovers Spirit and Opportunity, which landed in 2004, extended this approach considerably. Equipped with stereo cameras, they could construct three-dimensional maps",
+   "keys": [
+    "The twin rovers Spirit and Opportunity",
+    "Equipped with stereo cameras, they"
+   ],
+   "check": "Ask who is \"equipped with\" the cameras and who selects paths without human approval.",
+   "why": "The things equipped with cameras that build maps and choose paths are the rovers named in the sentence before, Spirit and Opportunity.",
+   "ws": [
+    [
+     "Equipped with",
+     "the subject carries the thing named"
+    ],
+    [
+     "without waiting for human approval",
+     "the subject is not human"
+    ]
+   ],
+   "others": {
+    "0": "The cameras are what \"they\" are equipped with, so they cannot be the same thing as \"they\".",
+    "1": "Safe paths are what \"they\" select, the object of the verb, not the subject.",
+    "2": "The sentence says \"without waiting for human approval\", so the subject is something other than the humans."
+   },
+   "rule": "For reference, the pronoun's antecedent must make sense as the subject of the verb; an opening phrase like \"Equipped with ...\" describes that subject.",
+   "trap": {
+    "bad": "stereo cameras",
+    "badNote": "It is the nearest plural noun before \"they\".",
+    "good": "Spirit and Opportunity",
+    "goodNote": "The rovers are equipped with the cameras, so the rovers are the subject."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": "they could construct"
+ },
+ {
+  "id": "R30-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned about Spirit and Opportunity EXCEPT that they",
+  "options": [
+   "could choose safe routes without human approval",
+   "lasted much longer than originally expected",
+   "carried laboratories for analyzing soil samples",
+   "were sent to Mars as a pair"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 mentions the twin rovers choosing safe paths and outlasting their estimate, but the onboard laboratory is described in paragraph 4 as a feature of Curiosity.",
+  "ex": {
+   "hint": "maps + safe paths ✓, outlasted estimate ✓, twin rovers ✓ → onboard laboratory = Curiosity",
+   "evidence": "The twin rovers Spirit and Opportunity, which landed in 2004, extended this approach considerably. Equipped with stereo cameras, they could construct three-dimensional maps of the ground ahead and select safe paths without waiting for human approval. Although each was expected to operate for only about three months, both far outlasted that estimate",
+   "keys": [
+    "The twin rovers",
+    "select safe paths without waiting for human approval",
+    "both far outlasted that estimate"
+   ],
+   "check": "Check each option against paragraph 3 only, and notice which detail belongs to another rover.",
+   "why": "Paragraph 3 mentions the twin rovers choosing safe paths and outlasting their estimate, but the onboard laboratory is described in paragraph 4 as a feature of Curiosity.",
+   "ws": [
+    [
+     "twin",
+     "a pair"
+    ],
+    [
+     "far outlasted",
+     "lasted much longer than expected"
+    ],
+    [
+     "onboard laboratory",
+     "a Curiosity detail, not the twins'"
+    ]
+   ],
+   "others": {
+    "0": "Stated: they could \"select safe paths without waiting for human approval\".",
+    "1": "Stated: \"both far outlasted that estimate\" of about three months.",
+    "3": "Stated: they are called \"the twin rovers\", so they were sent as a pair."
+   },
+   "rule": "For NOT/EXCEPT, find three options in the passage; the answer is often a true fact about a different subject.",
+   "trap": {
+    "bad": "were sent to Mars as a pair",
+    "badNote": "The word \"pair\" is not in the passage, so it looks unstated.",
+    "good": "carried laboratories for analyzing soil samples",
+    "goodNote": "\"Twin rovers\" means a pair; the laboratory belongs to Curiosity."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": null
+ },
+ {
+  "id": "R30-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that Curiosity",
+  "options": [
+   "no longer needs any instructions from scientists on Earth",
+   "was the first rover able to avoid hazards on its own",
+   "still has to work with the same signal delay as earlier rovers",
+   "receives commands more quickly because of its greater size"
+  ],
+  "answer": 2,
+  "explanation": "The passage says Curiosity's complexity did not remove the constraint of distance, which causes the delay, so it still faces the same delay as earlier rovers.",
+  "ex": {
+   "hint": "complexity has not eliminated the fundamental constraint of distance → the delay remains",
+   "evidence": "Its greater complexity has not eliminated the fundamental constraint of distance, however; it has merely shifted the balance of labor between human and machine.",
+   "keys": [
+    "has not eliminated the fundamental constraint of distance",
+    "merely shifted the balance of labor"
+   ],
+   "check": "Look for what Curiosity's advanced design did NOT change.",
+   "why": "The passage says Curiosity's complexity did not remove the constraint of distance, which causes the delay, so it still faces the same delay as earlier rovers.",
+   "ws": [
+    [
+     "has not eliminated",
+     "the problem is still there"
+    ],
+    [
+     "merely shifted",
+     "only the division of work changed"
+    ]
+   ],
+   "others": {
+    "0": "Scientists \"still select promising targets and review the data\", so Curiosity still gets guidance from Earth.",
+    "1": "Sojourner already halted at hazards on its own in 1997, and Spirit and Opportunity chose safe paths before Curiosity.",
+    "3": "Size cannot change how fast signals travel; the passage says the distance constraint remains."
+   },
+   "rule": "An inference must follow from what is stated; reject options that go further than the text (\"no longer needs any\") or contradict earlier paragraphs.",
+   "trap": {
+    "bad": "no longer needs any instructions",
+    "badNote": "The rover \"increasingly decides for itself\", which sounds like full independence.",
+    "good": "still faces the same delay",
+    "goodNote": "\"Increasingly\" is not \"completely\", and the distance constraint was not eliminated."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": null
+ },
+ {
+  "id": "R30-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"ingenious\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "temporary",
+   "expensive",
+   "reluctant",
+   "clever"
+  ],
+  "answer": 3,
+  "explanation": "Since the distance cannot be changed, engineers found a smart alternative by giving the machines more judgment, so the compromise is clever.",
+  "ex": {
+   "hint": "problem cannot be fixed (gulf cannot be narrowed) → smart alternative solution → clever",
+   "evidence": "illustrates an ingenious compromise: since the gulf between the planets cannot be narrowed, engineers have instead entrusted their machines with an ever-larger share of judgment",
+   "keys": [
+    "ingenious compromise",
+    "instead entrusted their machines"
+   ],
+   "check": "Read the explanation after the colon: what kind of solution is described?",
+   "why": "Since the distance cannot be changed, engineers found a smart alternative by giving the machines more judgment, so the compromise is clever.",
+   "ws": [
+    [
+     "cannot be narrowed",
+     "the direct fix is impossible"
+    ],
+    [
+     "instead",
+     "a different, inventive solution"
+    ]
+   ],
+   "others": {
+    "0": "The approach has grown over decades from Sojourner to Curiosity; nothing suggests it is temporary.",
+    "1": "Cost is never discussed in the passage.",
+    "2": "\"Reluctant\" describes an unwilling attitude; the passage presents the solution positively, not unwillingly."
+   },
+   "rule": "For vocabulary, use the explanation that follows the word (here, after the colon) to decide its meaning.",
+   "trap": {
+    "bad": "reluctant",
+    "badNote": "A \"compromise\" is often accepted unwillingly, so the pairing seems logical.",
+    "good": "clever",
+    "goodNote": "The word describes how smart the solution is, not how willing the engineers were."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": "ingenious"
+ },
+ {
+  "id": "R30-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the engineers' approach to the signal delay can best be described as",
+  "options": [
+   "admiring",
+   "skeptical",
+   "indifferent",
+   "disapproving"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the solution an \"ingenious compromise\" and praises the rovers' long service, which shows admiration for the engineers' approach.",
+  "ex": {
+   "hint": "\"remarkably\", \"patience\", \"ingenious compromise\" → positive words → admiring",
+   "evidence": "In this sense, the history of Martian exploration illustrates an ingenious compromise",
+   "keys": [
+    "ingenious compromise"
+   ],
+   "check": "Collect the evaluative words the author uses, especially in the conclusion.",
+   "why": "The author calls the solution an \"ingenious compromise\" and praises the rovers' long service, which shows admiration for the engineers' approach.",
+   "ws": [
+    [
+     "ingenious",
+     "strong praise"
+    ],
+    [
+     "remarkably",
+     "the author is impressed"
+    ],
+    [
+     "patience of their operators",
+     "a positive quality"
+    ]
+   ],
+   "others": {
+    "1": "The author never doubts that the approach works; the rovers far outlasted their estimates.",
+    "2": "Words such as \"ingenious\" and \"remarkably\" show that the author cares about the topic.",
+    "3": "The author criticizes nothing; every evaluation of the approach is positive."
+   },
+   "rule": "For tone, look for adjectives and adverbs that judge; a textbook passage can still be positive if it uses words of praise.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "Academic writing sounds neutral and factual on the surface.",
+    "good": "admiring",
+    "goodNote": "\"Ingenious\" and \"remarkably\" are clear signs of approval."
+   }
+  },
+  "passage": "R30-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -74249,6 +76672,56 @@ const lrPassages = {
    "Striking evidence about how such languages arise comes from Nicaragua. Before the late 1970s, deaf Nicaraguans were largely isolated from one another, communicating with hearing relatives through idiosyncratic home signs. When new schools for deaf children opened in Managua, large numbers of students were brought together for the first time. Although their teachers emphasized lip-reading and spoken Spanish with little success, the children began signing among themselves on buses and in schoolyards, pooling their gestures into a serviceable but inconsistent system.",
    "As younger children entered the schools, they did not merely adopt the system they encountered; they refined it, imposing regularities that their older schoolmates had never used consistently. For example, older signers describing something rolling down a hill tended to convey the motion in a single holistic gesture. Younger signers, by contrast, split the event into separate signs for manner and path, as spoken languages typically do. Within little more than a generation, a rudimentary communication system had become a full-fledged language.",
    "Other findings reinforce the conclusion that sign languages are linguistically equivalent to spoken ones. Deaf children exposed to signing from birth reach developmental milestones on roughly the same schedule as hearing children learning speech. Moreover, damage to the left hemisphere of the brain, which typically disrupts spoken language, impairs signing in comparable ways, whereas injuries that hinder the recognition of ordinary visual scenes may leave signing largely intact. Such parallels suggest that the human capacity for language is not tied to any single sensory channel."
+  ],
+  "n": 5
+ },
+ "R30-P1": {
+  "title": "Early Automatons",
+  "paragraphs": [
+   "An automaton is a machine that moves by itself, and it is often made to look like a person or an animal. Simple moving figures had existed for centuries, but the 1700s are often called the golden age of automatons. During this period, skilled clockmakers in Europe used springs, gears, and turning drums to build figures that seemed almost alive. Crowds paid to see them, and kings and nobles collected them as prized possessions.",
+   "One of the most famous builders was the French inventor Jacques de Vaucanson. In the late 1730s, he displayed a life-sized flute player that could perform real tunes. Instead of hiding a music box inside, Vaucanson made the figure blow air through the flute while its fingers opened and closed the holes. His best-known work, however, was a mechanical duck. It could flap its wings, stretch its neck, and appear to eat grain and digest it. Later investigators found that the digestion was a trick, because the waste had been stored inside the bird in advance.",
+   "Several decades later, the Swiss watchmaker Pierre Jaquet-Droz and his partners created three lifelike figures. One draws pictures, another plays a small organ, and the third, known as the Writer, dips a pen in ink and writes on paper. Inside the Writer, a wheel holds interchangeable pieces that control each letter, so the figure can be set up to write different short messages. Because its behavior can be changed in this way, some historians see the Writer as a distant ancestor of the modern computer. Remarkably, all three figures still work today.",
+   "Not every famous automaton was genuine. In 1770, Wolfgang von Kempelen presented a chess-playing machine dressed as a Turkish figure, and it defeated many human opponents. For decades, audiences wondered how a machine could think. In fact, a skilled chess player was hidden inside the cabinet and moved the figure's arm. Hoaxes aside, the clockwork figures of the 1700s showed how far mechanical skill could go, and they encouraged later inventors to build useful machines."
+  ],
+  "n": 1
+ },
+ "R30-P2": {
+  "title": "James Watt and the Separate Condenser",
+  "paragraphs": [
+   "In the early eighteenth century, the most widely used steam engine in Britain was one designed by Thomas Newcomen. Its main job was to pump water out of deep mines, which otherwise flooded as workers dug lower. In a Newcomen engine, steam filled a large cylinder. Cold water was then sprayed inside, turning the steam back into water and creating a partial vacuum, so that the pressure of the outside air pushed a piston down. The design worked, but it wasted an immense amount of fuel. Each time the cylinder was cooled, it had to be heated up again by fresh steam before the next stroke could begin.",
+   "James Watt, a skilled instrument maker at the University of Glasgow, began studying this problem in the 1760s, when he was asked to repair a small model of a Newcomen engine. He was puzzled that the model used up steam so quickly. After months of experiments, he realized that the cylinder should never be cooled at all. The solution was simple but brilliant: the steam would be condensed in a separate chamber connected to the cylinder. In Watt's design, the condenser was kept cold, the cylinder was wrapped in a jacket of steam to keep it hot, and a pump removed the water and air that collected in the condenser.",
+   "Turning the idea into a dependable machine took years. Watt had little money, and the cylinders made in his day were often too rough to hold steam tightly. His fortunes changed when he formed a partnership with Matthew Boulton, a wealthy manufacturer who supplied capital and a well-equipped factory. Their engines burned far less coal than Newcomen's. Instead of charging a single fixed price, the partners asked mine owners to pay a yearly share of the money they saved on fuel. The arrangement proved lucrative, and both men grew rich.",
+   "Watt's separate condenser did not create a new kind of power, but it made an existing one far more economical. For the first time, steam engines were worth running even far from coal fields, where fuel was expensive. Yet his most important work was still ahead: finding a way to make the engine turn wheels rather than simply move a pump up and down."
+  ],
+  "n": 2
+ },
+ "R30-P3": {
+  "title": "Otis's Safety Elevator",
+  "paragraphs": [
+   "For most of the nineteenth century, the height of a building was limited less by the strength of its walls than by the patience of those who climbed its stairs. Few buildings rose higher than five or six stories, and the upper floors, reached only after an exhausting ascent, were the least desirable and therefore rented for the lowest prices. Simple hoisting platforms had long been used in mines and warehouses to haul coal, grain, and other heavy goods, but the public regarded them with suspicion. If the single rope holding such a platform broke, the platform plunged to the bottom of the shaft.",
+   "Elisha Otis, a mechanic at a New York bedstead factory, confronted this danger in the early 1850s. Instead of a stronger rope, he designed a device that acted automatically whenever a rope failed. He fastened a steel wagon spring to the top of the platform and attached the lifting rope to it, so that the rope's tension kept the spring bent. If the rope snapped, the spring suddenly straightened, pushing two metal bars outward until they caught in the teeth of ratchets fixed along the guide rails on either side of the shaft.",
+   "Otis understood that an invention nobody trusted would find few buyers, so in the mid-1850s he staged a dramatic demonstration at an exhibition in New York. Standing on a platform raised high above a watching crowd, he ordered an assistant to cut the only rope with an ax. The platform dropped a few inches and stopped, and Otis reportedly called out, \"All safe, gentlemen, all safe.\" Even so, orders came in slowly. The first passenger elevator equipped with his brake was installed a few years later in a five-story store in New York, where it drew curious visitors as well as shoppers.",
+   "The consequences of his work were enormous. Once his brake was combined with steel-frame construction and, later, with electric motors, buildings could rise to once unimaginable heights. The elevator also reversed the old logic of rents: the top floors, once shunned, became the most coveted spaces in a building, prized for their light, quiet, and views. It would be an exaggeration to say that Otis invented the elevator, since lifting platforms existed long before him. It is hardly an exaggeration, however, to claim that his modest safety catch made the modern skyline possible."
+  ],
+  "n": 3
+ },
+ "R30-P4": {
+  "title": "Industrial robots in factories (Unimate to cobots)",
+  "paragraphs": [
+   "In 1961, a machine unlike any seen before began work at a General Motors plant in New Jersey. Called Unimate, it was a heavy mechanical arm that lifted hot pieces of freshly cast metal from a die-casting machine and stacked them nearby. The task was grueling, monotonous, and hazardous, precisely the sort of work that managers found hard to staff and workers were glad to surrender. Unimate was the creation of the inventor George Devol, who had sought a patent on the idea in the 1950s, and the engineer Joseph Engelberger, who recognized its commercial promise and founded a company to build it. Engelberger's tireless promotion later earned him the title \"father of robotics.\"",
+   "What set Unimate apart from earlier automatic machinery was that it could be reprogrammed. A conventional machine tool was built to carry out a single operation, and changing that operation meant rebuilding it. Unimate, by contrast, stored a sequence of movements on a magnetic drum; an operator led the arm through each step of a task, and the arm could then repeat those motions thousands of times with great precision. Its joints were driven by hydraulic power, which made the arm strong but also noisy and prone to leaking fluid. Carmakers soon saw its value. Over the following decades, robots spread through car factories, especially in Japan, where they were used above all for welding car bodies and later for spray painting, a job that exposed workers to toxic fumes.",
+   "By the 1980s, electric motors had largely replaced hydraulics, and microprocessors allowed robots to follow far more elaborate instructions. Yet most industrial robots remained blind to their surroundings. Because they moved with great speed and force and could not detect a person in their path, they were typically enclosed in cages or behind safety barriers, and employees were kept out of reach while the machines operated. The factory floor was thus split between machines and people.",
+   "In recent years, this separation has begun to erode. Advances in sensors and software have produced so-called collaborative robots, or \"cobots,\" which can sense contact with a human and slow down or stop. Such machines can work beside people, handing over parts or holding components steady for a worker. Today, industrial robots are found not only in automobile plants but also in the electronics, food, and pharmaceutical industries, and millions are in use worldwide. Their growth has renewed an old debate about whether automation destroys jobs or mainly shifts workers toward tasks that machines still cannot perform."
+  ],
+  "n": 4
+ },
+ "R30-P5": {
+  "title": "Mars rovers and the signal delay",
+  "paragraphs": [
+   "When engineers began designing machines to explore the surface of Mars, they confronted a difficulty that no earthbound robot had ever posed. Radio signals, although they travel at the speed of light, require several minutes to cross the distance between the two planets, and the delay fluctuates considerably as Earth and Mars move along their orbits. A command transmitted from a control room therefore reaches a rover long after the situation that prompted it has changed, and any image the rover returns depicts conditions that are already out of date. Steering such a vehicle in real time, as one might drive a remote-controlled car, is consequently impossible.",
+   "The first rover to confront this obstacle was Sojourner, a modest six-wheeled vehicle roughly the size of a microwave oven that arrived in 1997 as part of the Mars Pathfinder mission. Sojourner never ventured far from its landing craft, yet it demonstrated a crucial principle: a rover could be given a destination and left to negotiate the intervening terrain on its own, halting whenever its sensors detected a hazard. Rather than issuing a continuous stream of instructions, controllers composed a sequence of commands once each Martian day and then waited, sometimes anxiously, to learn the outcome.",
+   "The twin rovers Spirit and Opportunity, which landed in 2004, extended this approach considerably. Equipped with stereo cameras, they could construct three-dimensional maps of the ground ahead and select safe paths without waiting for human approval. Although each was expected to operate for only about three months, both far outlasted that estimate; Opportunity, remarkably, continued working for more than fourteen years and traveled a distance greater than a marathon. Their longevity owed much to the patience of their operators, who learned to plan cautiously and to treat each drive as an experiment whose results would not be known until the next transmission.",
+   "Curiosity, a far heavier vehicle that touched down in 2012, carries an onboard laboratory capable of analyzing rock and soil samples. Its greater complexity has not eliminated the fundamental constraint of distance, however; it has merely shifted the balance of labor between human and machine. Scientists on Earth still select promising targets and review the data, but the rover increasingly decides for itself how to reach them. In this sense, the history of Martian exploration illustrates an ingenious compromise: since the gulf between the planets cannot be narrowed, engineers have instead entrusted their machines with an ever-larger share of judgment."
   ],
   "n": 5
  }
@@ -75994,6 +78467,64 @@ const readingPackages = [
    "R29-P5-08",
    "R29-P5-09",
    "R29-P5-10"
+  ]
+ },
+ {
+  "id": 330,
+  "label": "Reading 30",
+  "name": "Reading 30 — Machines & Robots",
+  "section": "reading",
+  "questionIds": [
+   "R30-P1-01",
+   "R30-P1-02",
+   "R30-P1-03",
+   "R30-P1-04",
+   "R30-P1-05",
+   "R30-P1-06",
+   "R30-P1-07",
+   "R30-P1-08",
+   "R30-P1-09",
+   "R30-P1-10",
+   "R30-P2-01",
+   "R30-P2-02",
+   "R30-P2-03",
+   "R30-P2-04",
+   "R30-P2-05",
+   "R30-P2-06",
+   "R30-P2-07",
+   "R30-P2-08",
+   "R30-P2-09",
+   "R30-P2-10",
+   "R30-P3-01",
+   "R30-P3-02",
+   "R30-P3-03",
+   "R30-P3-04",
+   "R30-P3-05",
+   "R30-P3-06",
+   "R30-P3-07",
+   "R30-P3-08",
+   "R30-P3-09",
+   "R30-P3-10",
+   "R30-P4-01",
+   "R30-P4-02",
+   "R30-P4-03",
+   "R30-P4-04",
+   "R30-P4-05",
+   "R30-P4-06",
+   "R30-P4-07",
+   "R30-P4-08",
+   "R30-P4-09",
+   "R30-P4-10",
+   "R30-P5-01",
+   "R30-P5-02",
+   "R30-P5-03",
+   "R30-P5-04",
+   "R30-P5-05",
+   "R30-P5-06",
+   "R30-P5-07",
+   "R30-P5-08",
+   "R30-P5-09",
+   "R30-P5-10"
   ]
  }
 ];
