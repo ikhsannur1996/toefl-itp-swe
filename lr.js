@@ -46156,6 +46156,2382 @@ const lrQuestions = [
   },
   "passage": "R18-P5",
   "highlight": null
+ },
+ {
+  "id": "R19-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The causes and treatment of childbed fever in modern hospitals",
+   "A doctor's discovery about handwashing and how it was received",
+   "The differences between doctors and midwives in nineteenth-century Vienna",
+   "The role of Louis Pasteur in the discovery of germs"
+  ],
+  "answer": 1,
+  "explanation": "The passage introduces Semmelweis, explains how he found that handwashing saved mothers' lives, and then describes how other doctors rejected and later accepted his idea.",
+  "ex": {
+   "hint": "Paragraph 1 introduces Semmelweis → 2-3 discovery → 4 reaction → the whole story",
+   "evidence": "One of the first physicians to prove otherwise was Ignaz Semmelweis, a Hungarian doctor who worked at the General Hospital in Vienna, Austria, during the 1840s.",
+   "keys": [
+    "One of the first physicians to prove otherwise"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that connects all four.",
+   "why": "The passage introduces Semmelweis, explains how he found that handwashing saved mothers' lives, and then describes how other doctors rejected and later accepted his idea.",
+   "ws": [
+    [
+     "prove otherwise",
+     "introduces the person the passage is about"
+    ],
+    [
+     "rejected his findings",
+     "shows the passage also covers the reaction to his work"
+    ]
+   ],
+   "others": {
+    "0": "The passage is about a nineteenth-century hospital, not modern hospitals, and it does not discuss treatment.",
+    "2": "Doctors and midwives appear only in paragraph 2 as part of the story; this is too narrow.",
+    "3": "Pasteur is mentioned only in the last sentence; this is a minor detail."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one sentence.",
+   "trap": {
+    "bad": "The differences between doctors and midwives",
+    "badNote": "Paragraph 2 compares the two clinics in detail, so it feels central.",
+    "good": "Semmelweis's handwashing discovery and its reception",
+    "goodNote": "Every paragraph connects to Semmelweis and his idea."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, who ran the second maternity clinic?",
+  "options": [
+   "Medical students",
+   "Doctors from the autopsy room",
+   "Midwives",
+   "Semmelweis himself"
+  ],
+  "answer": 2,
+  "explanation": "The passage states directly that midwives ran the second clinic, while doctors and students worked in the first.",
+  "ex": {
+   "hint": "\"while midwives ran the second\" → midwives",
+   "evidence": "Doctors and medical students worked in the first, while midwives ran the second.",
+   "keys": [
+    "midwives ran the second"
+   ],
+   "check": "Scan paragraph 2 for the words \"the second\" and see who is linked to it.",
+   "why": "The passage states directly that midwives ran the second clinic, while doctors and students worked in the first.",
+   "ws": [
+    [
+     "while",
+     "contrasts the staff of the first clinic with the staff of the second"
+    ]
+   ],
+   "others": {
+    "0": "Medical students worked in the first clinic, not the second.",
+    "1": "The doctors who came from the autopsy room worked in the first clinic.",
+    "3": "Semmelweis studied both clinics; the passage never says he ran the second one."
+   },
+   "rule": "For stated detail questions, find the exact sentence that answers the question and match it to an option with the same meaning.",
+   "trap": {
+    "bad": "Medical students",
+    "badNote": "Students are mentioned in the same sentence, so the eye picks them up first.",
+    "good": "Midwives",
+    "goodNote": "\"While\" separates the first clinic (doctors and students) from the second (midwives)."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"troubling\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "complicated",
+   "ordinary",
+   "temporary",
+   "worrying"
+  ],
+  "answer": 3,
+  "explanation": "The pattern was that many more mothers were dying in one clinic, which is a worrying thing to notice.",
+  "ex": {
+   "hint": "\"troubling pattern\" = more mothers died → worrying",
+   "evidence": "Semmelweis noticed a troubling pattern: far more mothers died of childbed fever, a serious infection that can follow giving birth, in the first clinic than in the second.",
+   "keys": [
+    "troubling pattern",
+    "far more mothers died"
+   ],
+   "check": "Read what comes after the colon; it explains what the pattern was.",
+   "why": "The pattern was that many more mothers were dying in one clinic, which is a worrying thing to notice.",
+   "ws": [
+    [
+     ":",
+     "the colon introduces an explanation of the pattern"
+    ]
+   ],
+   "others": {
+    "0": "The pattern was simple to see (more deaths in one clinic); it was not complicated.",
+    "1": "A large difference in deaths is not ordinary; it caught his attention.",
+    "2": "Nothing suggests the pattern was short-lived; it continued until handwashing began."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "complicated",
+    "badNote": "A problem that took time to solve can seem complicated.",
+    "good": "worrying",
+    "goodNote": "Mothers dying is a cause for concern, which is what \"troubling\" means."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": "troubling"
+ },
+ {
+  "id": "R19-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"pleaded\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "agreed",
+   "paid",
+   "waited",
+   "begged"
+  ],
+  "answer": 3,
+  "explanation": "Knowing the first clinic was more dangerous, the women strongly and emotionally asked to go to the second one; that is begging.",
+  "ex": {
+   "hint": "Women wanted badly to avoid the first clinic → pleaded = begged",
+   "evidence": "The difference was so well known that some women pleaded to be admitted to the second clinic instead.",
+   "keys": [
+    "pleaded to be admitted",
+    "so well known"
+   ],
+   "check": "Ask why the women would act this way if they knew more mothers died in the first clinic.",
+   "why": "Knowing the first clinic was more dangerous, the women strongly and emotionally asked to go to the second one; that is begging.",
+   "ws": [
+    [
+     "so well known that",
+     "shows a result: the women acted because they knew the danger"
+    ],
+    [
+     "instead",
+     "shows they wanted the other clinic"
+    ]
+   ],
+   "others": {
+    "0": "\"Agreed\" means accepting someone else's plan; the women were asking for something.",
+    "1": "Nothing in the passage mentions money or paying to enter a clinic.",
+    "2": "\"Waited\" does not show the strong desire the sentence describes."
+   },
+   "rule": "Use the situation around the word: here, fear of the first clinic explains a strong request.",
+   "trap": {
+    "bad": "waited",
+    "badNote": "Patients in hospitals often wait, so it sounds natural.",
+    "good": "begged",
+    "goodNote": "The women knew the danger, so they asked urgently, not patiently."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": "pleaded"
+ },
+ {
+  "id": "R19-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the women who asked to enter the second clinic",
+  "options": [
+   "had worked there as midwives",
+   "preferred to be treated by medical students",
+   "believed they were less likely to die there",
+   "did not know about childbed fever"
+  ],
+  "answer": 2,
+  "explanation": "Fewer mothers died in the second clinic and people knew this, so the women must have believed they would be safer there.",
+  "ex": {
+   "hint": "Fewer deaths in clinic 2 + \"well known\" → they thought it was safer",
+   "evidence": "The difference was so well known that some women pleaded to be admitted to the second clinic instead.",
+   "keys": [
+    "so well known",
+    "the second clinic instead"
+   ],
+   "check": "Connect the sentence about the death rates with the sentence about the women's request.",
+   "why": "Fewer mothers died in the second clinic and people knew this, so the women must have believed they would be safer there.",
+   "ws": [
+    [
+     "so well known that",
+     "links the women's request to what they knew about the deaths"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about these women being midwives; they were mothers about to give birth.",
+    "1": "Medical students worked in the first clinic, the one the women wanted to avoid.",
+    "3": "The opposite is true: the difference was well known, so they knew about the danger."
+   },
+   "rule": "An inference must follow from what the passage says; combine two stated facts and do not go beyond them.",
+   "trap": {
+    "bad": "did not know about childbed fever",
+    "badNote": "Readers may think patients in the 1840s knew little about disease.",
+    "good": "believed they were less likely to die there",
+    "goodNote": "\"So well known\" shows the women knew exactly which clinic was more dangerous."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they were carrying\" in paragraph 3 refers to",
+  "options": [
+   "the mothers",
+   "the midwives",
+   "the dead bodies",
+   "the doctors and students"
+  ],
+  "answer": 3,
+  "explanation": "The previous sentence says the doctors and students came from the autopsy room, and they are the ones who could carry particles on their hands.",
+  "ex": {
+   "hint": "Who came from the autopsy room? → the doctors and students → they",
+   "evidence": "Semmelweis realized that the doctors and students often came directly from the autopsy room to the delivery room. He reasoned that they were carrying tiny particles from dead bodies on their hands.",
+   "keys": [
+    "the doctors and students",
+    "they were carrying"
+   ],
+   "check": "Look at the sentence just before the pronoun and find a plural noun that could carry something on its hands.",
+   "why": "The previous sentence says the doctors and students came from the autopsy room, and they are the ones who could carry particles on their hands.",
+   "ws": [
+    [
+     "came directly from the autopsy room",
+     "explains where the particles came from and who carried them"
+    ]
+   ],
+   "others": {
+    "0": "The mothers were the patients who became sick, not the people carrying particles from the autopsy room.",
+    "1": "The midwives worked in the second clinic and are not mentioned in paragraph 3.",
+    "2": "The particles came from the dead bodies; the bodies could not carry anything to the delivery room."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that matches it in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "the dead bodies",
+    "badNote": "\"Dead bodies\" appears in the same sentence, right after the pronoun.",
+    "good": "the doctors and students",
+    "goodNote": "Only living people with hands can carry particles from one room to another."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": "they were carrying"
+ },
+ {
+  "id": "R19-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did Semmelweis order the hospital staff to do?",
+  "options": [
+   "Wash their hands in a special solution before seeing patients",
+   "Stop examining dead bodies in the hospital",
+   "Move all mothers from the first clinic to the second",
+   "Send written reports about fever cases to him"
+  ],
+  "answer": 0,
+  "explanation": "The passage says he ordered staff to wash their hands in chlorinated lime before examining patients, which is a special solution.",
+  "ex": {
+   "hint": "\"ordered all staff to wash their hands\" → option about washing",
+   "evidence": "He therefore ordered all staff to wash their hands in a solution of chlorinated lime before examining patients.",
+   "keys": [
+    "ordered all staff to wash their hands",
+    "before examining patients"
+   ],
+   "check": "Scan paragraph 3 for the word \"ordered\".",
+   "why": "The passage says he ordered staff to wash their hands in chlorinated lime before examining patients, which is a special solution.",
+   "ws": [
+    [
+     "therefore",
+     "introduces the action he took as a result of his reasoning"
+    ]
+   ],
+   "others": {
+    "1": "He did not stop autopsies; he only required washing afterward.",
+    "2": "The passage never says he moved the mothers between clinics.",
+    "3": "Written reports are not mentioned; letters appear only in paragraph 4, and they were his letters to critics."
+   },
+   "rule": "Look for the option that restates the passage in different words (\"solution of chlorinated lime\" = \"special solution\").",
+   "trap": {
+    "bad": "Stop examining dead bodies in the hospital",
+    "badNote": "Since autopsies caused the problem, stopping them seems logical.",
+    "good": "Wash their hands before seeing patients",
+    "goodNote": "The passage describes a washing rule, not a ban on autopsies."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a reason that Semmelweis's ideas were not accepted?",
+  "options": [
+   "His handwashing method was too expensive for the hospital.",
+   "Some doctors were offended by the suggestion that they spread disease.",
+   "He could not explain exactly how the particles caused illness.",
+   "He was slow to make his results public."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 mentions the doctors' hurt pride, his lack of an explanation and his slow publishing, but it never says the method cost too much.",
+  "ex": {
+   "hint": "Paragraph 4 lists: insulted + could not explain + slow to publish → cost is not there",
+   "evidence": "Some felt insulted by the idea that they themselves were spreading disease. Others pointed out that Semmelweis could not explain exactly how the particles caused illness, since germs had not yet been identified. Semmelweis was also slow to publish his results",
+   "keys": [
+    "felt insulted",
+    "could not explain exactly how",
+    "slow to publish his results"
+   ],
+   "check": "Find each option in paragraph 4 and cross out the three that appear.",
+   "why": "Paragraph 4 mentions the doctors' hurt pride, his lack of an explanation and his slow publishing, but it never says the method cost too much.",
+   "ws": [
+    [
+     "Some",
+     "first reason"
+    ],
+    [
+     "Others",
+     "second reason"
+    ],
+    [
+     "also",
+     "adds another reason"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"Some felt insulted by the idea that they themselves were spreading disease.\"",
+    "2": "Stated: \"Semmelweis could not explain exactly how the particles caused illness.\"",
+    "3": "Stated: \"Semmelweis was also slow to publish his results.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; find and eliminate them, and the one left is the answer.",
+   "trap": {
+    "bad": "He was slow to make his results public.",
+    "badNote": "It is worded differently from \"slow to publish,\" so it may look unmentioned.",
+    "good": "The method was too expensive",
+    "goodNote": "Cost is never mentioned anywhere in the passage."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's use of the word \"Surprisingly\" in paragraph 4 suggests that the author views the doctors' rejection of Semmelweis's findings as",
+  "options": [
+   "natural, given the science of the time",
+   "hard to understand, given his clear results",
+   "amusing, given how simple his idea was",
+   "fully justified, given his angry letters"
+  ],
+  "answer": 1,
+  "explanation": "After the death rate fell sharply, the author calls the rejection surprising, showing that the author finds it hard to understand in light of such clear evidence.",
+  "ex": {
+   "hint": "Death rate \"fell sharply\" → then \"Surprisingly\" rejected → unexpected",
+   "evidence": "Surprisingly, many leading doctors rejected his findings.",
+   "keys": [
+    "Surprisingly"
+   ],
+   "check": "Connect the word \"Surprisingly\" with the result described at the end of paragraph 3.",
+   "why": "After the death rate fell sharply, the author calls the rejection surprising, showing that the author finds it hard to understand in light of such clear evidence.",
+   "ws": [
+    [
+     "Surprisingly",
+     "the author did not expect this reaction"
+    ],
+    [
+     "fell sharply",
+     "the strong result that makes the rejection unexpected"
+    ]
+   ],
+   "others": {
+    "0": "\"Natural\" means expected, which is the opposite of \"surprisingly.\"",
+    "2": "The author treats the story seriously; nothing suggests the author finds it funny.",
+    "3": "The author gives the doctors' reasons but calls the rejection surprising, not completely justified."
+   },
+   "rule": "Attitude words such as \"surprisingly,\" \"unfortunately\" or \"remarkably\" show the author's own opinion; use them to judge tone.",
+   "trap": {
+    "bad": "natural, given the science of the time",
+    "badNote": "The passage does say germs were unknown, which seems to excuse the doctors.",
+    "good": "hard to understand, given his clear results",
+    "goodNote": "The author chose \"Surprisingly,\" which signals an unexpected reaction."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": "Surprisingly"
+ },
+ {
+  "id": "R19-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward Semmelweis?",
+  "options": [
+   "Respectful, while also noting some of his weaknesses",
+   "Critical of both his methods and his conclusions",
+   "Sympathetic to the doctors who rejected his ideas",
+   "Admiring, without mentioning any of his faults"
+  ],
+  "answer": 0,
+  "explanation": "The author presents his discovery as correct and important, yet also mentions that he published slowly and wrote angry letters, so the attitude is respectful but balanced.",
+  "ex": {
+   "hint": "\"his simple discovery finally appreciated\" (praise) + \"angry letters\" (fault) → respectful but balanced",
+   "evidence": "Semmelweis was also slow to publish his results, and he often answered critics with angry letters. He died in 1865, largely unrecognized. Only later, when the work of Louis Pasteur and Joseph Lister showed that microorganisms cause infection, was his simple discovery finally appreciated.",
+   "keys": [
+    "angry letters",
+    "largely unrecognized",
+    "finally appreciated"
+   ],
+   "check": "Look for words that praise Semmelweis and words that point out his faults.",
+   "why": "The author presents his discovery as correct and important, yet also mentions that he published slowly and wrote angry letters, so the attitude is respectful but balanced.",
+   "ws": [
+    [
+     "prove otherwise",
+     "presents him as someone who was right"
+    ],
+    [
+     "finally appreciated",
+     "shows respect for his discovery"
+    ],
+    [
+     "angry letters",
+     "a weakness the author admits"
+    ]
+   ],
+   "others": {
+    "1": "The author shows that his handwashing method worked and that he was proved right; the author is not critical of his conclusions.",
+    "2": "The author calls the doctors' rejection \"surprising\" and says his discovery was finally appreciated, so the author sides with Semmelweis, not with his critics.",
+    "3": "The author does mention his faults: he was slow to publish and answered critics with angry letters."
+   },
+   "rule": "To judge the author's overall attitude, combine all the positive and negative words about the subject, not just one sentence.",
+   "trap": {
+    "bad": "Critical of both his methods and his conclusions",
+    "badNote": "Paragraph 4 mentions his slow publishing and angry letters, which sound critical.",
+    "good": "Respectful, while noting some weaknesses",
+    "goodNote": "The faults are minor; the author clearly values his discovery."
+   }
+  },
+  "passage": "R19-P1",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why cholera was the most feared disease in nineteenth-century Europe",
+   "How the miasma theory explained the spread of cholera",
+   "How John Snow linked a cholera outbreak to a contaminated water source",
+   "How London built its first public water system"
+  ],
+  "answer": 2,
+  "explanation": "All four paragraphs follow Snow as he suspected water, mapped the 1854 deaths, found the Broad Street pump and was later honored, so the passage is about how he connected the outbreak to contaminated water.",
+  "ex": {
+   "hint": "Problem (cholera) → Snow's idea (water) → map + pump → later recognition = Snow traces cholera to water",
+   "evidence": "found that most deaths had occurred near a public water pump on Broad Street, from which many local families drew their drinking water.",
+   "keys": [
+    "most deaths had occurred near a public water pump"
+   ],
+   "check": "Look at what every paragraph is about: Snow's theory, his map, his evidence and his later reputation.",
+   "why": "All four paragraphs follow Snow as he suspected water, mapped the 1854 deaths, found the Broad Street pump and was later honored, so the passage is about how he connected the outbreak to contaminated water.",
+   "ws": [
+    [
+     "John Snow doubted this explanation",
+     "the passage turns to Snow's own idea"
+    ],
+    [
+     "Convinced by this evidence",
+     "his investigation leads to a conclusion"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the fear of cholera is only background in the first sentence.",
+    "1": "The miasma theory is mentioned only as the idea Snow rejected, not as the topic.",
+    "3": "The passage mentions a pump and water companies but says nothing about building a water system."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one sentence or one paragraph, or that name a topic the passage never develops.",
+   "trap": {
+    "bad": "How the miasma theory explained the spread of cholera",
+    "badNote": "\"Miasma theory\" is explained in detail in paragraph 1, so it looks central.",
+    "good": "Snow linked the outbreak to contaminated water",
+    "goodNote": "The miasma theory is only the old view that Snow's work challenges."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"doubted\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "accepted",
+   "questioned",
+   "explained",
+   "repeated"
+  ],
+  "answer": 1,
+  "explanation": "Snow offers a different cause (something swallowed in water), so he did not believe the poisonous-air idea; he questioned it.",
+  "ex": {
+   "hint": "\"doubted this explanation\" + he reasoned something else → questioned",
+   "evidence": "A London doctor named John Snow doubted this explanation. Because the disease attacked the digestive system rather than the lungs, he reasoned that people must be swallowing it",
+   "keys": [
+    "doubted this explanation",
+    "he reasoned"
+   ],
+   "check": "Read the next sentence to see whether Snow agreed with the miasma idea or offered a different one.",
+   "why": "Snow offers a different cause (something swallowed in water), so he did not believe the poisonous-air idea; he questioned it.",
+   "ws": [
+    [
+     "rather than the lungs",
+     "Snow's reasoning goes against the air theory"
+    ]
+   ],
+   "others": {
+    "0": "This is the opposite: most physicians accepted the miasma idea, but Snow did not.",
+    "2": "Snow did not explain the miasma theory; he replaced it with his own idea.",
+    "3": "Nothing shows Snow repeating the explanation to others."
+   },
+   "rule": "For vocabulary in context, test each option in the sentence and check it against the sentences around the word.",
+   "trap": {
+    "bad": "accepted",
+    "badNote": "The sentence just before says most physicians believed the miasma idea.",
+    "good": "questioned",
+    "goodNote": "Snow is contrasted with those physicians: he thought the cause was something swallowed."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": "doubted"
+ },
+ {
+  "id": "R19-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dense\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "dark",
+   "heavy",
+   "confusing",
+   "tightly packed"
+  ],
+  "answer": 3,
+  "explanation": "A dense cluster is a group of many marks crowded close together, which showed that deaths were concentrated near the pump.",
+  "ex": {
+   "hint": "\"dense cluster around a pump\" → many marks close together → tightly packed",
+   "evidence": "the marks formed a dense cluster around the pump.",
+   "keys": [
+    "dense cluster",
+    "around the pump"
+   ],
+   "check": "Picture the map: how are the death marks arranged around the pump?",
+   "why": "A dense cluster is a group of many marks crowded close together, which showed that deaths were concentrated near the pump.",
+   "ws": [
+    [
+     "cluster around",
+     "many things grouped close to one point"
+    ]
+   ],
+   "others": {
+    "0": "The color of the marks is not described; dense is about how close they are.",
+    "1": "\"Heavy\" is a meaning of dense for materials, but marks on a map have no weight.",
+    "2": "The pattern was clear, not confusing; it pointed Snow to the pump."
+   },
+   "rule": "Many words have several dictionary meanings; choose the one that fits the thing being described in this sentence.",
+   "trap": {
+    "bad": "heavy",
+    "badNote": "Dense can describe heavy materials such as metal or wood.",
+    "good": "tightly packed",
+    "goodNote": "With \"cluster,\" dense means many items close together."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": "dense"
+ },
+ {
+  "id": "R19-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"from which\" in paragraph 2 refers to",
+  "options": [
+   "a public water pump",
+   "a map of the neighborhood",
+   "the Soho district",
+   "a dense cluster"
+  ],
+  "answer": 0,
+  "explanation": "\"From which\" comes right after \"a public water pump on Broad Street,\" and drinking water is drawn from a pump.",
+  "ex": {
+   "hint": "families \"drew their drinking water\" from ... → the pump",
+   "evidence": "a public water pump on Broad Street, from which many local families drew their drinking water.",
+   "keys": [
+    "a public water pump",
+    "drew their drinking water"
+   ],
+   "check": "Ask what families could take drinking water from, then find the nearest noun that fits.",
+   "why": "\"From which\" comes right after \"a public water pump on Broad Street,\" and drinking water is drawn from a pump.",
+   "ws": [
+    [
+     "drew their drinking water",
+     "the referent must be a water source"
+    ]
+   ],
+   "others": {
+    "1": "A map shows deaths; no one draws water from a map.",
+    "2": "The Soho district is mentioned earlier, and families drew water from a specific pump, not from the whole district.",
+    "3": "The cluster is made of death marks on the map, not a source of water."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and check that the sentence still makes sense; the referent is usually a nearby noun.",
+   "trap": {
+    "bad": "a dense cluster",
+    "badNote": "\"Cluster\" is also a noun near \"from which.\"",
+    "good": "a public water pump",
+    "goodNote": "Only a pump can supply drinking water."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": "from which"
+ },
+ {
+  "id": "R19-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as evidence that supported Snow's theory EXCEPT",
+  "options": [
+   "brewery workers, whose brewery had its own well, were mostly unharmed",
+   "a workhouse with a separate water supply had few deaths",
+   "residents who boiled their water before drinking it stayed healthy",
+   "some distant victims had drunk water from the Broad Street pump"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 mentions the brewery, the workhouse and the distant victims, but it never mentions anyone boiling water.",
+  "ex": {
+   "hint": "Brewery ✓, workhouse ✓, distant victims ✓, boiling water ✗ (never mentioned)",
+   "evidence": "Workers at a nearby brewery, for instance, were largely spared; they were given beer to drink, and the brewery had its own well. Similarly, few deaths occurred in a large workhouse that had a separate water supply. Meanwhile, several victims who lived farther away turned out to have drunk water from the Broad Street pump",
+   "keys": [
+    "Workers at a nearby brewery",
+    "a large workhouse",
+    "victims who lived farther away"
+   ],
+   "check": "Find the list of exceptions in paragraph 3 and tick off each option.",
+   "why": "Paragraph 3 mentions the brewery, the workhouse and the distant victims, but it never mentions anyone boiling water.",
+   "ws": [
+    [
+     "for instance",
+     "start of the list of examples"
+    ],
+    [
+     "Similarly",
+     "another example"
+    ],
+    [
+     "Meanwhile",
+     "a third example"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the brewery workers \"were largely spared\" and the brewery \"had its own well.\"",
+    "1": "Stated: \"few deaths occurred in a large workhouse that had a separate water supply.\"",
+    "3": "Stated: victims who lived farther away \"turned out to have drunk water from the Broad Street pump.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the answer is the one you cannot find, even if it sounds reasonable.",
+   "trap": {
+    "bad": "residents who boiled their water stayed healthy",
+    "badNote": "It sounds like good evidence for a water theory, so it feels familiar.",
+    "good": "boiling water is never mentioned",
+    "goodNote": "Check the passage, not common sense."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that removing the pump handle",
+  "options": [
+   "stopped cholera throughout London within a day",
+   "may not have been the main reason the outbreak ended",
+   "was opposed by the workers at the brewery",
+   "was carried out against Snow's advice"
+  ],
+  "answer": 1,
+  "explanation": "The outbreak was already getting smaller when the handle was removed, so it was probably ending on its own at least partly; the removal may not have been the main cause.",
+  "ex": {
+   "hint": "\"already declining\" before the handle was removed → it was not the only cause of the end",
+   "evidence": "Snow persuaded local officials to remove the handle of the pump. The outbreak, which was already declining, soon came to an end.",
+   "keys": [
+    "already declining",
+    "soon came to an end"
+   ],
+   "check": "Look at what the outbreak was doing at the moment the handle was taken off.",
+   "why": "The outbreak was already getting smaller when the handle was removed, so it was probably ending on its own at least partly; the removal may not have been the main cause.",
+   "ws": [
+    [
+     "already declining",
+     "the change began before the action"
+    ]
+   ],
+   "others": {
+    "0": "The passage speaks of one outbreak in Soho that \"soon\" ended, not all of London within a day.",
+    "2": "Nothing says the brewery workers objected to anything.",
+    "3": "The reverse is true: Snow himself \"persuaded local officials to remove the handle.\""
+   },
+   "rule": "An inference must follow from the passage's words; reject options that go beyond what is stated or reverse the order of events.",
+   "trap": {
+    "bad": "stopped cholera throughout London within a day",
+    "badNote": "Readers assume a famous action must have had a dramatic result.",
+    "good": "may not have been the main reason",
+    "goodNote": "\"Already declining\" tells you the outbreak was fading first."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was later found to have polluted the water at the Broad Street well?",
+  "options": [
+   "Waste from the nearby brewery",
+   "Poisonous air from the filthy streets",
+   "A leaking cesspool close to the well",
+   "Pipes belonging to a water company"
+  ],
+  "answer": 2,
+  "explanation": "The passage states directly that a leaking cesspool only a few feet from the pump's well had polluted the water.",
+  "ex": {
+   "hint": "\"Later investigators discovered\" → a leaking cesspool a few feet from the well",
+   "evidence": "Later investigators discovered that a leaking cesspool only a few feet from the pump's well had polluted the water.",
+   "keys": [
+    "a leaking cesspool",
+    "only a few feet from the pump's well"
+   ],
+   "check": "Scan paragraph 4 for \"later\" and \"polluted.\"",
+   "why": "The passage states directly that a leaking cesspool only a few feet from the pump's well had polluted the water.",
+   "ws": [
+    [
+     "Later investigators discovered",
+     "the answer to the question comes next"
+    ]
+   ],
+   "others": {
+    "0": "The brewery is mentioned only because its workers were spared; it is not named as a source of pollution.",
+    "1": "Poisonous air is the miasma theory, the idea Snow rejected.",
+    "3": "Water companies appear only in the last sentence, about a different comparison."
+   },
+   "rule": "For stated-detail questions, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "Poisonous air from the filthy streets",
+    "badNote": "\"Filthy streets\" appears in paragraph 1.",
+    "good": "A leaking cesspool close to the well",
+    "goodNote": "Paragraph 4 names the cesspool as the later discovery; \"filthy streets\" belongs to the old miasma belief."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"celebrated\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "festive",
+   "renowned",
+   "recent",
+   "disputed"
+  ],
+  "answer": 1,
+  "explanation": "Snow is now honored as a founder of epidemiology, and his map is a well-known, admired example; \"celebrated\" here means renowned.",
+  "ex": {
+   "hint": "\"remains a celebrated example\" + \"regarded as one of the founders\" → famous, admired → renowned",
+   "evidence": "Today, Snow is regarded as one of the founders of epidemiology, the study of how diseases spread through populations. His map remains a celebrated example of using careful observation to solve a medical mystery.",
+   "keys": [
+    "regarded as one of the founders",
+    "a celebrated example"
+   ],
+   "check": "Read the sentence before: how do people view Snow today?",
+   "why": "Snow is now honored as a founder of epidemiology, and his map is a well-known, admired example; \"celebrated\" here means renowned.",
+   "ws": [
+    [
+     "Today, Snow is regarded",
+     "the author describes his present reputation"
+    ]
+   ],
+   "others": {
+    "0": "\"Festive\" fits celebrating a party or holiday, not a famous example.",
+    "2": "The map was made in 1854, so it is not recent.",
+    "3": "The sentence praises the map; \"disputed\" would mean people argue about it."
+   },
+   "rule": "When a word has a common everyday meaning, check whether the context uses a different, academic meaning.",
+   "trap": {
+    "bad": "festive",
+    "badNote": "\"Celebrate\" usually brings to mind parties.",
+    "good": "renowned",
+    "goodNote": "A \"celebrated example\" is a famous, admired one."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": "celebrated"
+ },
+ {
+  "id": "R19-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe how Snow's work is viewed today?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says that today Snow is regarded as a founder of epidemiology and that his map remains a celebrated example.",
+  "ex": {
+   "hint": "\"Today, Snow is regarded as...\" → paragraph 4",
+   "evidence": "Today, Snow is regarded as one of the founders of epidemiology",
+   "keys": [
+    "Today",
+    "regarded as one of the founders"
+   ],
+   "check": "Look for a time word about the present, such as \"today\" or \"now.\"",
+   "why": "Paragraph 4 says that today Snow is regarded as a founder of epidemiology and that his map remains a celebrated example.",
+   "ws": [
+    [
+     "Today",
+     "a shift to the present day"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 gives the beliefs of the mid-1800s and Snow's early idea.",
+    "1": "Paragraph 2 describes the 1854 outbreak and the map.",
+    "2": "Paragraph 3 gives Snow's evidence and the removal of the pump handle."
+   },
+   "rule": "For location questions, use the one-line topic of each paragraph and look for the signal words that the question describes.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "The map is introduced in paragraph 2.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 talks about the map's reputation today."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "Snow's comparison of households supplied by two different water companies",
+   "the way local officials removed the handle of the Broad Street pump",
+   "the origins of the belief that disease spreads through poisonous air",
+   "modern methods that doctors use to draw maps of disease"
+  ],
+  "answer": 0,
+  "explanation": "The final sentence introduces a second body of evidence, the comparison of two water companies, without explaining it, so the next paragraph would most likely describe it.",
+  "ex": {
+   "hint": "Last sentence: \"he also gathered evidence by comparing ... two different water companies\" → next topic",
+   "evidence": "Yet the Broad Street investigation was only part of his argument; he also gathered evidence by comparing the health of households served by two different water companies.",
+   "keys": [
+    "only part of his argument",
+    "two different water companies"
+   ],
+   "check": "Read the last sentence: does it open a new topic that has not been explained yet?",
+   "why": "The final sentence introduces a second body of evidence, the comparison of two water companies, without explaining it, so the next paragraph would most likely describe it.",
+   "ws": [
+    [
+     "only part of his argument",
+     "more of the argument is still to come"
+    ],
+    [
+     "also",
+     "a new item is being added"
+    ]
+   ],
+   "others": {
+    "1": "The removal of the handle was already covered in paragraph 3.",
+    "2": "The miasma belief is described in paragraph 1 only as the view Snow rejected; the passage does not lead into its origins.",
+    "3": "The passage praises Snow's map but does not point toward modern mapping methods."
+   },
+   "rule": "The following topic is usually introduced but not developed in the last sentence of the passage.",
+   "trap": {
+    "bad": "modern methods that doctors use to draw maps of disease",
+    "badNote": "The map and \"today\" appear near the end of the passage.",
+    "good": "the comparison of two water companies",
+    "goodNote": "The very last sentence opens this topic and leaves it unexplained."
+   }
+  },
+  "passage": "R19-P2",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The work of the scientists Louis Pasteur and Robert Koch",
+   "The reasons cholera spread faster than typhoid fever",
+   "How treating city water supplies helped reduce disease",
+   "The differences between slow and rapid sand filters"
+  ],
+  "answer": 2,
+  "explanation": "The passage moves from contaminated city water to the discovery of its link to disease and then to filtration and chlorination, which lowered illness and death.",
+  "ex": {
+   "hint": "Whole passage: dirty water → germs identified → filtration + chlorination → less disease",
+   "evidence": "Within a few decades, the combination of filtering and chlorinating had become standard practice across the United States.",
+   "keys": [
+    "filtering and chlorinating",
+    "standard practice"
+   ],
+   "check": "Look at what every paragraph has in common: city water and disease.",
+   "why": "The passage moves from contaminated city water to the discovery of its link to disease and then to filtration and chlorination, which lowered illness and death.",
+   "ws": [
+    [
+     "filtration",
+     "paragraph 3 topic"
+    ],
+    [
+     "Chlorination added a second barrier",
+     "paragraph 4 topic"
+    ]
+   ],
+   "others": {
+    "0": "Pasteur and Koch are named only once, in paragraph 2, as scientists behind the germ theory; they are not the subject of the whole passage.",
+    "1": "Cholera and typhoid are both mentioned, but their speed of spread is never compared.",
+    "3": "The two kinds of filters are described only in paragraph 3; this is too narrow."
+   },
+   "rule": "The main idea must cover all the paragraphs, not only one detail or one paragraph.",
+   "trap": {
+    "bad": "slow and rapid sand filters",
+    "badNote": "It is a detailed, memorable part of the passage.",
+    "good": "treating city water to reduce disease",
+    "goodNote": "Filters are only one part; chlorination and the history are also covered."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prevailed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "weakened",
+   "dominated",
+   "was disputed",
+   "was revised"
+  ],
+  "answer": 1,
+  "explanation": "Officials ignored water quality while the miasma theory was the main accepted belief, so \"prevailed\" means \"dominated\" or was widely held.",
+  "ex": {
+   "hint": "\"As long as this theory prevailed\" → as long as most people believed it → dominated",
+   "evidence": "As long as this theory prevailed, city officials saw little reason to question the purity of water that looked clear.",
+   "keys": [
+    "As long as this theory prevailed"
+   ],
+   "check": "Ask what must be true of the theory for officials to see no reason to question the water.",
+   "why": "Officials ignored water quality while the miasma theory was the main accepted belief, so \"prevailed\" means \"dominated\" or was widely held.",
+   "ws": [
+    [
+     "As long as",
+     "a condition that lasted for some time"
+    ],
+    [
+     "saw little reason to question",
+     "the theory was generally accepted"
+    ]
+   ],
+   "others": {
+    "0": "If the theory had weakened, officials would have begun to question the water; this is the opposite.",
+    "2": "A disputed theory would not stop officials from questioning the water.",
+    "3": "Nothing says the theory was changed; it simply held sway."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the sentence.",
+   "trap": {
+    "bad": "weakened",
+    "badNote": "Readers who know the theory was later abandoned may pick its later fate.",
+    "good": "dominated",
+    "goodNote": "At that time the theory was still the main belief."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": "prevailed"
+ },
+ {
+  "id": "R19-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that many city officials in the early nineteenth century",
+  "options": [
+   "tested drinking water regularly for bacteria",
+   "blamed epidemics on contaminated wells",
+   "moved water supplies away from crowded areas",
+   "judged the safety of water mainly by its appearance"
+  ],
+  "answer": 3,
+  "explanation": "Officials did not question water as long as it looked clear, which suggests they judged its safety mostly by how it looked.",
+  "ex": {
+   "hint": "\"water that looked clear\" was not questioned → looks decided safety",
+   "evidence": "city officials saw little reason to question the purity of water that looked clear",
+   "keys": [
+    "little reason to question",
+    "water that looked clear"
+   ],
+   "check": "Find what officials thought about clear-looking water.",
+   "why": "Officials did not question water as long as it looked clear, which suggests they judged its safety mostly by how it looked.",
+   "ws": [
+    [
+     "looked clear",
+     "appearance was the test"
+    ],
+    [
+     "miasma",
+     "disease was blamed on air, not water"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests any testing; germ theory came later, so officials did not look for bacteria.",
+    "1": "Physicians blamed epidemics on bad air (miasma), not on wells.",
+    "2": "The passage never says officials moved any water supplies."
+   },
+   "rule": "An inference must follow from the stated words; choose the option the passage supports without adding new facts.",
+   "trap": {
+    "bad": "blamed epidemics on contaminated wells",
+    "badNote": "Wells and contamination are both mentioned in the paragraph.",
+    "good": "judged water by its appearance",
+    "goodNote": "The officials blamed air, and trusted water that looked clear."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that \"engineers had a clear target\" in paragraph 2?",
+  "options": [
+   "To show that knowing the cause of disease told engineers what to remove from water",
+   "To suggest that engineers developed the germ theory before scientists did",
+   "To explain why physicians continued to believe in the miasma theory",
+   "To indicate that cities competed with one another to build water systems"
+  ],
+  "answer": 0,
+  "explanation": "Once germ theory showed that organisms in water caused illness, engineers knew exactly what they had to get rid of; the phrase links this discovery to the treatments described in paragraphs 3 and 4.",
+  "ex": {
+   "hint": "germs in water cause illness → engineers now knew what to remove → filters and chlorine follow",
+   "evidence": "microscopic organisms carried in water could transmit illness from one person to another. Once this link was accepted, engineers had a clear target.",
+   "keys": [
+    "microscopic organisms carried in water",
+    "engineers had a clear target"
+   ],
+   "check": "Read what comes just before the phrase (germs in water) and what paragraph 3 describes right after it (the first remedy).",
+   "why": "Once germ theory showed that organisms in water caused illness, engineers knew exactly what they had to get rid of; the phrase links this discovery to the treatments described in paragraphs 3 and 4.",
+   "ws": [
+    [
+     "Once this link was accepted",
+     "the cause of illness is now known"
+    ],
+    [
+     "The first widely adopted remedy",
+     "paragraph 3 turns to what engineers did"
+    ]
+   ],
+   "others": {
+    "1": "Pasteur and Koch, who were scientists, advanced the germ theory; engineers only acted on it afterward.",
+    "2": "The phrase comes after the miasma idea had been replaced; it says nothing about why physicians held on to it.",
+    "3": "No competition between cities is described anywhere in the passage."
+   },
+   "rule": "For purpose questions, ask what point the phrase helps the author make and how it connects the paragraphs around it.",
+   "trap": {
+    "bad": "engineers developed the germ theory",
+    "badNote": "Engineers and germ theory appear in the same paragraph.",
+    "good": "the cause told engineers what to remove",
+    "goodNote": "Scientists found the cause; engineers then aimed at removing it."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": "engineers had a clear target"
+ },
+ {
+  "id": "R19-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, how does slow sand filtration remove harmful bacteria?",
+  "options": [
+   "A layer of microorganisms on the sand traps or consumes them.",
+   "Chemicals added to the sand kill them before they settle.",
+   "They are forced to clump together into large particles.",
+   "They are carried away quickly through coarse sand."
+  ],
+  "answer": 0,
+  "explanation": "The passage says a sticky layer of microorganisms forms on the sand and traps or consumes the bacteria.",
+  "ex": {
+   "hint": "slow sand → sticky layer of microorganisms → traps or consumes bacteria",
+   "evidence": "In slow sand filtration, water passes gradually through thick beds of fine sand, where a sticky layer of microorganisms forms on the surface and traps or consumes many harmful bacteria.",
+   "keys": [
+    "sticky layer of microorganisms",
+    "traps or consumes many harmful bacteria"
+   ],
+   "check": "Find the sentence that begins \"In slow sand filtration.\"",
+   "why": "The passage says a sticky layer of microorganisms forms on the sand and traps or consumes the bacteria.",
+   "ws": [
+    [
+     "In slow sand filtration",
+     "start of the needed detail"
+    ],
+    [
+     "Later, rapid filtration",
+     "the next method, a different process"
+    ]
+   ],
+   "others": {
+    "1": "Chemicals are used in rapid filtration, and they make particles clump; they are not said to kill bacteria in the sand.",
+    "2": "Clumping is part of rapid filtration, not slow sand filtration.",
+    "3": "Coarse sand belongs to rapid filtration, and slow filtration passes water gradually, not quickly."
+   },
+   "rule": "For detail questions, find the exact sentence and match the option that restates it; watch for details taken from a nearby sentence.",
+   "trap": {
+    "bad": "forced to clump together",
+    "badNote": "Clumping appears in the same paragraph.",
+    "good": "trapped or eaten by microorganisms",
+    "goodNote": "Clumping belongs to rapid filtration, the next sentence."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they could be removed\" in paragraph 3 refers to",
+  "options": [
+   "harmful bacteria",
+   "tiny particles",
+   "chemicals",
+   "rapid filtration systems"
+  ],
+  "answer": 1,
+  "explanation": "The chemicals make the tiny particles clump together so that those particles can be removed more quickly from the water.",
+  "ex": {
+   "hint": "chemicals made tiny particles clump so that they (= the particles) could be removed",
+   "evidence": "Later, rapid filtration systems combined coarser sand with chemicals that caused tiny particles to clump together so that they could be removed more quickly.",
+   "keys": [
+    "tiny particles to clump together",
+    "they could be removed"
+   ],
+   "check": "Put each option in place of \"they\" and ask what is removed after clumping.",
+   "why": "The chemicals make the tiny particles clump together so that those particles can be removed more quickly from the water.",
+   "ws": [
+    [
+     "clump together so that",
+     "the clumped things are the ones removed"
+    ],
+    [
+     "tiny particles",
+     "the noun just before the pronoun"
+    ]
+   ],
+   "others": {
+    "0": "Bacteria are mentioned in the previous sentence about slow filtration, not in this clause.",
+    "2": "The chemicals cause the clumping; the point is to remove the particles, not the chemicals.",
+    "3": "The systems do the removing; they are not what is removed."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense in its place; test each option in the sentence.",
+   "trap": {
+    "bad": "chemicals",
+    "badNote": "It is the subject of the clause that starts with \"that caused.\"",
+    "good": "tiny particles",
+    "goodNote": "The particles clump so that they can be taken out."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": "they could be removed"
+ },
+ {
+  "id": "R19-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sharp\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "painful",
+   "steep",
+   "slight",
+   "clever"
+  ],
+  "answer": 1,
+  "explanation": "A sharp decline in deaths is a large, fast drop, so \"steep\" is the closest meaning.",
+  "ex": {
+   "hint": "\"sharp declines in typhoid deaths\" → large and sudden drops → steep",
+   "evidence": "Cities that installed filters often recorded sharp declines in typhoid deaths within a few years.",
+   "keys": [
+    "sharp declines"
+   ],
+   "check": "Notice what \"sharp\" describes: a decline in numbers.",
+   "why": "A sharp decline in deaths is a large, fast drop, so \"steep\" is the closest meaning.",
+   "ws": [
+    [
+     "declines in typhoid deaths",
+     "a change in numbers"
+    ],
+    [
+     "within a few years",
+     "the drop was fast"
+    ]
+   ],
+   "others": {
+    "0": "\"Painful\" is a meaning of sharp for pain, not for a fall in numbers.",
+    "2": "\"Slight\" means small, the opposite of a large, fast drop in deaths.",
+    "3": "\"Clever\" describes a sharp mind, not a drop in deaths."
+   },
+   "rule": "Many words have several meanings; choose the one that fits what the word describes in this sentence.",
+   "trap": {
+    "bad": "painful",
+    "badNote": "It is a common meaning of \"sharp\" (a sharp pain).",
+    "good": "steep",
+    "goodNote": "Here \"sharp\" describes how much and how fast numbers fell."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": "sharp"
+ },
+ {
+  "id": "R19-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an advantage of chlorine?",
+  "options": [
+   "It improved the taste of the water.",
+   "It cost relatively little.",
+   "It was simple to use.",
+   "It worked even in small quantities."
+  ],
+  "answer": 0,
+  "explanation": "The passage praises chlorine for being cheap, easy to apply and effective in small amounts, but it says nothing about taste.",
+  "ex": {
+   "hint": "inexpensive ✓ easy to apply ✓ small amounts ✓ taste ✗",
+   "evidence": "The chemical was inexpensive and easy to apply, and even small amounts killed most bacteria that survived filtration.",
+   "keys": [
+    "inexpensive",
+    "easy to apply",
+    "even small amounts"
+   ],
+   "check": "Find the sentence that lists chlorine's qualities and tick off each option.",
+   "why": "The passage praises chlorine for being cheap, easy to apply and effective in small amounts, but it says nothing about taste.",
+   "ws": [
+    [
+     "The chemical was",
+     "the list of chlorine's qualities starts"
+    ]
+   ],
+   "others": {
+    "1": "Stated: chlorine was \"inexpensive.\"",
+    "2": "Stated: chlorine was \"easy to apply.\"",
+    "3": "Stated: \"even small amounts killed most bacteria.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options the passage states; the remaining option is the answer.",
+   "trap": {
+    "bad": "It worked even in small quantities.",
+    "badNote": "Readers may miss the short phrase \"even small amounts.\"",
+    "good": "It improved the taste.",
+    "goodNote": "Taste is never mentioned."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Two competing theories of disease are compared and then evaluated.",
+   "A series of epidemics is described in the order in which they occurred.",
+   "The work of several scientists is summarized one by one.",
+   "A health problem is introduced, its cause is identified, and remedies are described."
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 presents contaminated water and epidemics, paragraph 2 explains that germs in water caused illness, and paragraphs 3 and 4 describe filtration and chlorination as solutions.",
+  "ex": {
+   "hint": "P1 problem (dirty water, epidemics) → P2 cause (germs in water) → P3-4 solutions (filters, chlorine)",
+   "evidence": "Once this link was accepted, engineers had a clear target.",
+   "keys": [
+    "Once this link was accepted",
+    "a clear target"
+   ],
+   "check": "Give each paragraph a one-word label and see how they connect.",
+   "why": "Paragraph 1 presents contaminated water and epidemics, paragraph 2 explains that germs in water caused illness, and paragraphs 3 and 4 describe filtration and chlorination as solutions.",
+   "ws": [
+    [
+     "Once this link was accepted",
+     "turn from cause to solution"
+    ],
+    [
+     "The first widely adopted remedy",
+     "solution 1"
+    ],
+    [
+     "a second barrier",
+     "solution 2"
+    ]
+   ],
+   "others": {
+    "0": "Miasma and germ theory both appear, but the passage does not compare and evaluate them; it focuses on water treatment.",
+    "1": "Epidemics are mentioned only in general terms in paragraph 1; no sequence of particular outbreaks is described.",
+    "2": "Pasteur and Koch are mentioned only briefly in paragraph 2; most of the passage is about water treatment."
+   },
+   "rule": "For organization questions, label each paragraph's job and choose the option that matches the whole sequence.",
+   "trap": {
+    "bad": "Two competing theories are compared",
+    "badNote": "Miasma and germ theory are both named.",
+    "good": "problem → cause → remedies",
+    "goodNote": "The theories only lead up to the real topic, water treatment."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": null
+ },
+ {
+  "id": "R19-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"infants and young children\" in paragraph 4?",
+  "options": [
+   "To warn that chlorine was unsafe for some groups",
+   "To explain why life expectancy rose so slowly",
+   "To point out a group that especially benefited from clean water",
+   "To contrast the health of children in cities and on farms"
+  ],
+  "answer": 2,
+  "explanation": "The author says clean water raised life expectancy especially by reducing deaths of infants and young children, so the phrase names the group that gained most.",
+  "ex": {
+   "hint": "\"particularly by lowering the death rate among\" → the group helped most",
+   "evidence": "particularly by lowering the death rate among infants and young children",
+   "keys": [
+    "particularly",
+    "lowering the death rate"
+   ],
+   "check": "Look at the word just before the phrase: \"particularly.\"",
+   "why": "The author says clean water raised life expectancy especially by reducing deaths of infants and young children, so the phrase names the group that gained most.",
+   "ws": [
+    [
+     "particularly",
+     "singles out one group"
+    ],
+    [
+     "dramatic increase in life expectancy",
+     "the benefit being explained"
+    ]
+   ],
+   "others": {
+    "0": "Chlorine is never called unsafe; children are mentioned as beneficiaries.",
+    "1": "The passage calls the rise in life expectancy \"dramatic,\" not slow.",
+    "3": "Farms and rural children are not mentioned at all."
+   },
+   "rule": "Signal words such as \"particularly\" or \"for example\" show how a detail supports the author's point.",
+   "trap": {
+    "bad": "chlorine was unsafe for some groups",
+    "badNote": "Readers may link children with warnings about chemicals.",
+    "good": "a group that especially benefited",
+    "goodNote": "The death rate among children fell."
+   }
+  },
+  "passage": "R19-P3",
+  "highlight": "infants and young children"
+ },
+ {
+  "id": "R19-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The symptoms and spread of smallpox",
+   "Edward Jenner's discovery of a vaccine against smallpox",
+   "The World Health Organization's campaigns against many diseases",
+   "The process by which smallpox was eliminated worldwide"
+  ],
+  "answer": 3,
+  "explanation": "Each paragraph moves toward one outcome: early protection, the global campaign, its methods, and the final declaration that smallpox had been eradicated.",
+  "ex": {
+   "hint": "Story runs from feared disease → vaccine → 1967 campaign → declared eradicated → whole passage = how smallpox was wiped out",
+   "evidence": "In 1980 the World Health Assembly formally declared smallpox eradicated, the first and so far the only human disease to be eliminated worldwide.",
+   "keys": [
+    "declared smallpox eradicated",
+    "eliminated worldwide"
+   ],
+   "check": "Look at what every paragraph contributes, not just the first one.",
+   "why": "Each paragraph moves toward one outcome: early protection, the global campaign, its methods, and the final declaration that smallpox had been eradicated.",
+   "ws": [
+    [
+     "eradication",
+     "the central idea the passage builds toward"
+    ],
+    [
+     "eradicated",
+     "the outcome the whole passage explains"
+    ]
+   ],
+   "others": {
+    "0": "Symptoms appear only briefly in paragraph 1; the passage is about ending the disease.",
+    "1": "Jenner is one step in paragraph 1, too narrow for the whole passage.",
+    "2": "Only one campaign, against smallpox alone, is described; this is too broad."
+   },
+   "rule": "A main idea answer must cover all the paragraphs; reject options that fit only one paragraph or go beyond the passage.",
+   "trap": {
+    "bad": "Edward Jenner's discovery",
+    "badNote": "Jenner is a famous name and appears early, so it looks central.",
+    "good": "how smallpox was eliminated",
+    "goodNote": "Jenner is only the first step; paragraphs 2-4 are about the campaign and its success."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"hazardous\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "expensive",
+   "unfamiliar",
+   "dangerous",
+   "slow"
+  ],
+  "answer": 2,
+  "explanation": "The sentence explains that variolation could cause severe illness and new outbreaks, so it was dangerous.",
+  "ex": {
+   "hint": "\"effective but hazardous, since it could ... provoke severe illness\" → risky = dangerous",
+   "evidence": "The technique was effective but hazardous, since it could itself provoke severe illness and spark new outbreaks.",
+   "keys": [
+    "effective but hazardous",
+    "provoke severe illness"
+   ],
+   "check": "Read the reason given right after the word (\"since ...\").",
+   "why": "The sentence explains that variolation could cause severe illness and new outbreaks, so it was dangerous.",
+   "ws": [
+    [
+     "but",
+     "contrast with \"effective\": a negative quality follows"
+    ],
+    [
+     "since",
+     "gives the reason: it could cause illness"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence mentions cost.",
+    "1": "The technique was long practiced, not unfamiliar; the sentence is about risk.",
+    "3": "Speed is not discussed; the problem was illness and outbreaks."
+   },
+   "rule": "For vocabulary in context, use the clue in the same sentence (contrast words, reasons, examples) and test each option in place of the word.",
+   "trap": {
+    "bad": "unfamiliar",
+    "badNote": "It sounds like a possible weakness of an old technique.",
+    "good": "dangerous",
+    "goodNote": "The \"since\" clause names harm, not newness."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": "hazardous"
+ },
+ {
+  "id": "R19-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, what was the main drawback of variolation?",
+  "options": [
+   "It required material taken from infected cattle.",
+   "It was practiced only by physicians in Europe.",
+   "It could cause serious illness and new outbreaks.",
+   "It gave protection that lasted for only a short time."
+  ],
+  "answer": 2,
+  "explanation": "The passage says variolation could itself bring on severe illness and start new outbreaks, which is its drawback.",
+  "ex": {
+   "hint": "Drawback = \"hazardous, since it could itself provoke severe illness and spark new outbreaks\"",
+   "evidence": "The technique was effective but hazardous, since it could itself provoke severe illness and spark new outbreaks.",
+   "keys": [
+    "provoke severe illness",
+    "spark new outbreaks"
+   ],
+   "check": "Find the sentence that gives the weakness of the technique.",
+   "why": "The passage says variolation could itself bring on severe illness and start new outbreaks, which is its drawback.",
+   "ws": [
+    [
+     "effective but",
+     "a weakness is about to be named"
+    ]
+   ],
+   "others": {
+    "0": "Material from cattle (cowpox) belongs to Jenner's later method; variolation used a patient's sores.",
+    "1": "The passage says it was practiced in Asia and Africa, not only in Europe.",
+    "3": "It was done in the hope of lasting protection; a short effect is never stated."
+   },
+   "rule": "For stated detail, locate the exact sentence in the named paragraph and pick the option that restates it.",
+   "trap": {
+    "bad": "material from infected cattle",
+    "badNote": "Cowpox appears in the same paragraph, so readers mix the two methods.",
+    "good": "could cause serious illness",
+    "goodNote": "Variolation used \"material from a patient's sores\"; cowpox was Jenner's safer alternative."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"in which it could persist\" in paragraph 2 refers to",
+  "options": [
+   "an animal reservoir",
+   "the virus",
+   "human transmission",
+   "the rash"
+  ],
+  "answer": 1,
+  "explanation": "A reservoir is a place where the virus survives; the sentence says the virus had no such place in which it could persist.",
+  "ex": {
+   "hint": "\"the virus had no animal reservoir in which it could persist\" → the thing that persists = the virus",
+   "evidence": "Unlike many pathogens, the virus had no animal reservoir in which it could persist, so interrupting human transmission would remove it permanently.",
+   "keys": [
+    "the virus had no animal reservoir in which it could persist"
+   ],
+   "check": "Ask what could survive inside an animal reservoir.",
+   "why": "A reservoir is a place where the virus survives; the sentence says the virus had no such place in which it could persist.",
+   "ws": [
+    [
+     "in which",
+     "refers back to the reservoir as the place; \"it\" is what lives there"
+    ]
+   ],
+   "others": {
+    "0": "The reservoir is the place \"in which\"; it cannot persist inside itself.",
+    "2": "Transmission is mentioned after the pronoun and is what gets interrupted, not what persists.",
+    "3": "The rash is mentioned in the next sentence and does not live in an animal."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the right one makes sense and usually comes before it.",
+   "trap": {
+    "bad": "an animal reservoir",
+    "badNote": "It is the nearest noun before \"it\".",
+    "good": "the virus",
+    "goodNote": "\"in which\" already points to the reservoir as the place, so \"it\" must be the virus living there."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": "in which it could persist"
+ },
+ {
+  "id": "R19-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conspicuous\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "easily noticed",
+   "extremely painful",
+   "short-lived",
+   "widely feared"
+  ],
+  "answer": 0,
+  "explanation": "A rash that makes people easy to identify must be one that is easily seen or noticed.",
+  "ex": {
+   "hint": "\"easy to identify because of the conspicuous rash\" → visible, easily noticed",
+   "evidence": "Infected people were easy to identify because of the conspicuous rash, and those who recovered were immune for life.",
+   "keys": [
+    "easy to identify because of the conspicuous rash"
+   ],
+   "check": "See why the rash made patients easy to identify.",
+   "why": "A rash that makes people easy to identify must be one that is easily seen or noticed.",
+   "ws": [
+    [
+     "easy to identify because of",
+     "the word explains why patients were easy to spot"
+    ]
+   ],
+   "others": {
+    "1": "Pain would not make patients easier to identify.",
+    "2": "A short-lived rash would make identification harder, not easier.",
+    "3": "The disease was feared (paragraph 1), but fear does not explain easy identification."
+   },
+   "rule": "Use the logic of the sentence: the meaning must fit the reason or result the sentence gives.",
+   "trap": {
+    "bad": "widely feared",
+    "badNote": "Paragraph 1 calls smallpox one of the most feared afflictions.",
+    "good": "easily noticed",
+    "goodNote": "The sentence links the word to identifying patients, which needs visibility."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": "conspicuous"
+ },
+ {
+  "id": "R19-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a feature that made smallpox a realistic target for eradication?",
+  "options": [
+   "The virus did not survive in any animal host.",
+   "A reliable drug could cure people who were already ill.",
+   "Infected people could be recognized by a visible rash.",
+   "People who recovered were protected for life."
+  ],
+  "answer": 1,
+  "explanation": "The paragraph names the lack of an animal reservoir, the visible rash, and lifelong immunity; it never mentions any drug that cured patients.",
+  "ex": {
+   "hint": "Features listed: no animal reservoir, easy-to-see rash, lifelong immunity → no cure is mentioned",
+   "evidence": "Unlike many pathogens, the virus had no animal reservoir in which it could persist, so interrupting human transmission would remove it permanently. Infected people were easy to identify because of the conspicuous rash, and those who recovered were immune for life.",
+   "keys": [
+    "no animal reservoir",
+    "easy to identify",
+    "immune for life"
+   ],
+   "check": "Tick off each feature listed after \"several features\" in paragraph 2.",
+   "why": "The paragraph names the lack of an animal reservoir, the visible rash, and lifelong immunity; it never mentions any drug that cured patients.",
+   "ws": [
+    [
+     "several features",
+     "a list of reasons follows"
+    ],
+    [
+     "Unlike many pathogens",
+     "first feature"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the virus had no animal reservoir.",
+    "2": "Stated: people were easy to identify because of the rash.",
+    "3": "Stated: those who recovered were immune for life."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and cross out each option that is in it; the one left is the answer.",
+   "trap": {
+    "bad": "The virus did not survive in any animal host.",
+    "badNote": "The wording differs from \"no animal reservoir\", so it may look unmentioned.",
+    "good": "A reliable drug could cure people",
+    "goodNote": "The campaign relied on vaccination and isolation; no cure appears anywhere."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before the bifurcated needle was introduced,",
+  "options": [
+   "the vaccine could not be kept in tropical regions at all",
+   "only physicians were allowed to give vaccinations",
+   "the vaccine was swallowed rather than injected",
+   "each vaccination used considerably more vaccine"
+  ],
+  "answer": 3,
+  "explanation": "If the needle needed only a fraction of the vaccine \"previously required\", earlier methods must have used much more vaccine per dose.",
+  "ex": {
+   "hint": "Needle used \"only a fraction of the vaccine previously required\" → earlier doses used much more",
+   "evidence": "A freeze-dried vaccine could be stored without refrigeration in tropical heat, and the bifurcated needle allowed workers with minimal training to administer a dose using only a fraction of the vaccine previously required.",
+   "keys": [
+    "only a fraction of the vaccine previously required"
+   ],
+   "check": "Look for a comparison between the needle and earlier methods.",
+   "why": "If the needle needed only a fraction of the vaccine \"previously required\", earlier methods must have used much more vaccine per dose.",
+   "ws": [
+    [
+     "previously required",
+     "compares the new method with the old one"
+    ],
+    [
+     "only a fraction",
+     "the new amount was much smaller"
+    ]
+   ],
+   "others": {
+    "0": "Storage in heat is credited to the freeze-dried vaccine, and nothing says earlier vaccine could never be kept there.",
+    "1": "\"Minimal training\" suggests easier use, but nothing says vaccinating was limited to physicians by rule.",
+    "2": "The passage never says how vaccine was given before; a needle does not imply an earlier oral method."
+   },
+   "rule": "An inference must follow directly from the text; reject options that go further than the words allow.",
+   "trap": {
+    "bad": "only physicians were allowed",
+    "badNote": "\"workers with minimal training\" suggests earlier workers were more skilled.",
+    "good": "more vaccine per dose",
+    "goodNote": "\"only a fraction of the vaccine previously required\" directly supports it; the physician idea is too strong."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 4 about the declaration that smallpox had been eradicated?",
+  "options": [
+   "It was made immediately after the case in Somalia.",
+   "It was made only after officials had strong evidence.",
+   "It came before the last natural case was recorded.",
+   "It was followed by the destruction of all virus samples."
+  ],
+  "answer": 1,
+  "explanation": "Specialists searched rigorously for two more years and certified the end of transmission before the 1980 declaration, so they wanted solid evidence first.",
+  "ex": {
+   "hint": "\"after two further years of rigorous searching\" → they waited for proof before declaring",
+   "evidence": "The last naturally acquired case was recorded in Somalia in 1977, and after two further years of rigorous searching, international specialists certified that transmission had ceased.",
+   "keys": [
+    "after two further years of rigorous searching",
+    "certified that transmission had ceased"
+   ],
+   "check": "Notice what happened between the last case and the declaration.",
+   "why": "Specialists searched rigorously for two more years and certified the end of transmission before the 1980 declaration, so they wanted solid evidence first.",
+   "ws": [
+    [
+     "after two further years",
+     "a waiting period before the decision"
+    ],
+    [
+     "rigorous",
+     "careful, thorough checking"
+    ]
+   ],
+   "others": {
+    "0": "There were two more years of searching, so it was not immediate.",
+    "2": "The last case was in 1977 and the declaration in 1980, so it came after.",
+    "3": "Samples are \"still retained\" in two laboratories, so not all were destroyed."
+   },
+   "rule": "Base inferences on clear signals in the text such as time words and cause-effect; check dates and order carefully.",
+   "trap": {
+    "bad": "made immediately after the case",
+    "badNote": "Readers link 1977 directly to the declaration.",
+    "good": "only after strong evidence",
+    "goodNote": "\"two further years of rigorous searching\" shows a deliberate wait for proof."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the smallpox eradication campaign can best be described as",
+  "options": [
+   "admiring",
+   "skeptical",
+   "indifferent",
+   "disapproving"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the result an \"achievement\" and a \"powerful demonstration\" of international effort, which shows admiration.",
+  "ex": {
+   "hint": "\"a powerful demonstration of what coordinated international effort can accomplish\" → praise",
+   "evidence": "The achievement remains a powerful demonstration of what coordinated international effort can accomplish",
+   "keys": [
+    "powerful demonstration",
+    "can accomplish"
+   ],
+   "check": "Look for evaluative words the author uses about the campaign's result.",
+   "why": "The author calls the result an \"achievement\" and a \"powerful demonstration\" of international effort, which shows admiration.",
+   "ws": [
+    [
+     "achievement",
+     "positive judgment"
+    ],
+    [
+     "succeeded more swiftly",
+     "the campaign beat expectations"
+    ]
+   ],
+   "others": {
+    "1": "The author does not doubt the result; it succeeded faster than predicted.",
+    "2": "Words like \"powerful\" and \"achievement\" show the author cares about the outcome.",
+    "3": "No criticism of the campaign appears; the only debate concerns stored samples."
+   },
+   "rule": "For tone questions, collect the author's value words (praise, doubt, criticism) and choose the option that matches them.",
+   "trap": {
+    "bad": "skeptical",
+    "badNote": "The last clause mentions debate, which sounds doubtful.",
+    "good": "admiring",
+    "goodNote": "The debate is about the virus samples, not about the campaign, which the author praises."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the symptoms that distinguish smallpox from other diseases",
+   "Edward Jenner's early experiments with cowpox",
+   "arguments about whether the stored virus samples should be destroyed",
+   "the founding of the World Health Organization"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by raising an unresolved debate about the stored samples, so the next paragraph would most likely explain that debate.",
+  "ex": {
+   "hint": "Last words: samples kept in two labs, \"their fate continues to provoke debate\" → next: that debate",
+   "evidence": "although samples of the virus are still retained in two high-security laboratories, and their fate continues to provoke debate.",
+   "keys": [
+    "still retained in two high-security laboratories",
+    "their fate continues to provoke debate"
+   ],
+   "check": "Read the final sentence and see what topic it opens but does not finish.",
+   "why": "The passage ends by raising an unresolved debate about the stored samples, so the next paragraph would most likely explain that debate.",
+   "ws": [
+    [
+     "continues to provoke debate",
+     "an open issue the next paragraph can take up"
+    ]
+   ],
+   "others": {
+    "0": "Symptoms were covered in paragraph 1; the passage has moved far past them.",
+    "1": "Jenner belongs to the early history in paragraph 1, not the end of the story.",
+    "3": "The WHO's origin is never raised and would not follow the final sentence."
+   },
+   "rule": "For the following topic, look at the last sentence; the next paragraph usually develops the idea it introduces.",
+   "trap": {
+    "bad": "Jenner's early experiments",
+    "badNote": "He is a key figure and readers expect more about him.",
+    "good": "the debate over the stored samples",
+    "goodNote": "The final sentence, not the first paragraph, sets up what comes next."
+   }
+  },
+  "passage": "R19-P4",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How widespread immunity protects a community and what can weaken that protection",
+   "Why measles spreads more easily than most other infectious diseases",
+   "How vaccines train the immune system to recognize specific pathogens",
+   "Why public health agencies disagree about the value of vaccination"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 defines herd immunity, paragraph 2 explains the threshold, paragraph 3 gives factors that weaken it, and paragraph 4 explains why coverage is kept high, so the passage is about this protection and its weaknesses.",
+  "ex": {
+   "hint": "All four paragraphs → herd immunity: what it is, how it is measured, its limits, why it matters",
+   "evidence": "the indirect protection that a population acquires when a sufficiently large proportion of its members have become immune",
+   "keys": [
+    "indirect protection",
+    "sufficiently large proportion of its members"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties them together.",
+   "why": "Paragraph 1 defines herd immunity, paragraph 2 explains the threshold, paragraph 3 gives factors that weaken it, and paragraph 4 explains why coverage is kept high, so the passage is about this protection and its weaknesses.",
+   "ws": [
+    [
+     "Epidemiologists explain the phenomenon",
+     "paragraph 2 explains how herd immunity works"
+    ],
+    [
+     "an idealization rather than a guarantee",
+     "paragraph 3 turns to its limits"
+    ],
+    [
+     "These complications",
+     "paragraph 4 draws conclusions from those limits"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: measles is only one example in paragraph 2.",
+    "2": "The passage never explains how vaccines work inside the body.",
+    "3": "No disagreement among agencies is described; paragraph 4 says they aim to keep coverage high."
+   },
+   "rule": "The main idea must cover the whole passage, not a single example or a detail from one paragraph.",
+   "trap": {
+    "bad": "Why measles spreads so easily",
+    "badNote": "Measles and 'ninety percent' are memorable details.",
+    "good": "Herd immunity and its limits",
+    "goodNote": "Measles appears in only one sentence as an example."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"acquires\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "loses",
+   "shares",
+   "gains",
+   "requires"
+  ],
+  "answer": 2,
+  "explanation": "The population comes to have protection once enough members are immune, so \"gains\" fits.",
+  "ex": {
+   "hint": "acquires = comes to have → gains",
+   "evidence": "the indirect protection that a population acquires when a sufficiently large proportion of its members have become immune",
+   "keys": [
+    "acquires"
+   ],
+   "check": "Replace the word with each option and see which keeps the sentence's meaning.",
+   "why": "The population comes to have protection once enough members are immune, so \"gains\" fits.",
+   "ws": [
+    [
+     "when a sufficiently large proportion",
+     "the protection appears as a result of enough immunity"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: the population obtains protection, it does not lose it.",
+    "1": "The sentence is about receiving protection, not dividing it with others.",
+    "3": "Sound-alike trap: \"requires\" looks like \"acquires\" but means \"needs\"."
+   },
+   "rule": "For vocabulary questions, substitute each option into the sentence; the right one keeps the meaning and the logic of the context.",
+   "trap": {
+    "bad": "requires",
+    "badNote": "It looks and sounds like \"acquires\".",
+    "good": "gains",
+    "goodNote": "The population ends up with protection it did not have."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": "acquires"
+ },
+ {
+  "id": "R19-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 1 refers to",
+  "options": [
+   "chains of transmission",
+   "susceptible hosts",
+   "most people in a community",
+   "the individuals who possess immunity"
+  ],
+  "answer": 0,
+  "explanation": "The chains of transmission are broken before the chains can spread widely; only chains of transmission can logically \"propagate\" here.",
+  "ex": {
+   "hint": "they → the plural noun that could \"propagate widely\" = chains of transmission",
+   "evidence": "so chains of transmission are repeatedly broken before they can propagate widely",
+   "keys": [
+    "chains of transmission",
+    "they can propagate"
+   ],
+   "check": "Find the nearest plural noun before the pronoun and test it in the pronoun's place.",
+   "why": "The chains of transmission are broken before the chains can spread widely; only chains of transmission can logically \"propagate\" here.",
+   "ws": [
+    [
+     "repeatedly broken before",
+     "the same subject is broken before it can spread"
+    ]
+   ],
+   "others": {
+    "1": "Hosts are few in number; the sentence does not say that hosts propagate.",
+    "2": "Resistant people stop the spread; they are not what spreads.",
+    "3": "These individuals are mentioned in the previous sentence and are not what is broken or spreads."
+   },
+   "rule": "A pronoun usually refers to a nearby noun that agrees in number and makes sense when put in its place.",
+   "trap": {
+    "bad": "susceptible hosts",
+    "badNote": "It is the closest plural noun before \"they\".",
+    "good": "chains of transmission",
+    "goodNote": "Only chains of infection can be broken and then propagate."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": "they"
+ },
+ {
+  "id": "R19-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"shielded\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "exposed",
+   "identified",
+   "protected",
+   "treated"
+  ],
+  "answer": 2,
+  "explanation": "Because the pathogen finds few hosts, people without immunity are kept safe from infection, which means they are protected.",
+  "ex": {
+   "hint": "shielded = kept safe from harm → protected",
+   "evidence": "people who cannot be immunized themselves, including newborn infants too young to receive certain vaccines, individuals with severe allergies to vaccine ingredients, and patients whose immune systems have been suppressed by chemotherapy, are shielded to a considerable degree",
+   "keys": [
+    "are shielded to a considerable degree"
+   ],
+   "check": "Connect the word to the idea of \"indirect protection\" in the first sentence.",
+   "why": "Because the pathogen finds few hosts, people without immunity are kept safe from infection, which means they are protected.",
+   "ws": [
+    [
+     "Consequently",
+     "the result of broken chains of transmission is safety for vulnerable people"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: they are kept away from the disease, not exposed to it.",
+    "1": "The sentence is about safety, not about finding or recognizing people.",
+    "3": "These people are kept from getting sick; the word does not refer to medical treatment."
+   },
+   "rule": "Use the logic of the sentence (cause and result) to confirm a word's meaning.",
+   "trap": {
+    "bad": "treated",
+    "badNote": "Chemotherapy and patients suggest medical treatment.",
+    "good": "protected",
+    "goodNote": "\"Consequently\" links the word to the protection described earlier."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": "shielded"
+ },
+ {
+  "id": "R19-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 1 as a group that benefits from herd immunity?",
+  "options": [
+   "Infants who are too young for some vaccines",
+   "People who are allergic to vaccine ingredients",
+   "Patients whose immunity has been weakened by chemotherapy",
+   "Travelers who have recently returned from abroad"
+  ],
+  "answer": 3,
+  "explanation": "Infants, allergic individuals and chemotherapy patients are all named; travelers are never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "List the three groups in paragraph 1 → the one missing is the answer",
+   "evidence": "including newborn infants too young to receive certain vaccines, individuals with severe allergies to vaccine ingredients, and patients whose immune systems have been suppressed by chemotherapy",
+   "keys": [
+    "newborn infants",
+    "severe allergies to vaccine ingredients",
+    "suppressed by chemotherapy"
+   ],
+   "check": "Find the list after \"including\" and tick off each option that appears in it.",
+   "why": "Infants, allergic individuals and chemotherapy patients are all named; travelers are never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "including",
+     "a list of examples follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"newborn infants too young to receive certain vaccines\".",
+    "1": "Stated: \"individuals with severe allergies to vaccine ingredients\".",
+    "2": "Stated: \"patients whose immune systems have been suppressed by chemotherapy\"."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; eliminate each one you can find, and the remaining option is the answer.",
+   "trap": {
+    "bad": "Patients weakened by chemotherapy",
+    "badNote": "\"Suppressed\" is a harder word, so the option seems unstated.",
+    "good": "Travelers returning from abroad",
+    "goodNote": "Travelers are not in the list or anywhere in the passage."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the basic reproduction number refers to",
+  "options": [
+   "the share of a population that must be immune to stop an outbreak",
+   "the average number of people one case would infect where no one is immune",
+   "the number of cases needed before an outbreak is officially declared",
+   "the number of years that protection from a vaccine usually lasts"
+  ],
+  "answer": 1,
+  "explanation": "The passage defines R0 as the average number of new cases that one infected person produces when nobody is immune, which is what this option restates.",
+  "ex": {
+   "hint": "R0 \"denotes\" → definition follows: average secondary cases in a population with no immunity",
+   "evidence": "which denotes the average number of secondary cases that a single infected person would generate in a population with no immunity at all",
+   "keys": [
+    "average number of secondary cases",
+    "no immunity at all"
+   ],
+   "check": "Find where R0 is introduced and read the clause that defines it.",
+   "why": "The passage defines R0 as the average number of new cases that one infected person produces when nobody is immune, which is what this option restates.",
+   "ws": [
+    [
+     "denotes",
+     "introduces a definition"
+    ]
+   ],
+   "others": {
+    "0": "That is the herd immunity threshold, a different quantity in the same paragraph.",
+    "2": "The passage never mentions officially declaring an outbreak.",
+    "3": "Waning protection is discussed in paragraph 3 and has nothing to do with R0."
+   },
+   "rule": "For stated-detail questions, locate the key term and choose the option that restates the passage's own words.",
+   "trap": {
+    "bad": "share that must be immune",
+    "badNote": "It is also a number defined in paragraph 2.",
+    "good": "average infections from one case",
+    "goodNote": "R0 counts secondary cases; the threshold is a fraction of the population."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that high national vaccination rates",
+  "options": [
+   "guarantee that measles cannot return to a country",
+   "are usually achieved first in schools and congregations",
+   "make unvaccinated people more likely to move to cities",
+   "may hide local areas where an outbreak could still occur"
+  ],
+  "answer": 3,
+  "explanation": "If an outbreak can happen in a pocket while the national rate looks fine, then a good national figure can conceal local danger.",
+  "ex": {
+   "hint": "\"even when national coverage appears adequate\" → the national figure can hide risky pockets",
+   "evidence": "Within such pockets, the local proportion of susceptible persons may be high enough to sustain an outbreak even when national coverage appears adequate.",
+   "keys": [
+    "local proportion of susceptible persons",
+    "even when national coverage appears adequate"
+   ],
+   "check": "Compare what the paragraph says about local groups with what it says about national coverage.",
+   "why": "If an outbreak can happen in a pocket while the national rate looks fine, then a good national figure can conceal local danger.",
+   "ws": [
+    [
+     "in practice",
+     "contrasts the ideal with reality"
+    ],
+    [
+     "even when",
+     "the outbreak happens despite good national numbers"
+    ]
+   ],
+   "others": {
+    "0": "Contradicts the paragraph: the threshold is \"an idealization rather than a guarantee\".",
+    "1": "Schools and congregations are named as places where unvaccinated people cluster, not where coverage is highest.",
+    "2": "Nothing is said about people moving to cities."
+   },
+   "rule": "An inference must follow directly from what the passage states; reject options that add new facts or contradict the text.",
+   "trap": {
+    "bad": "guarantee that measles cannot return",
+    "badNote": "High coverage sounds like complete safety.",
+    "good": "may hide local risk",
+    "goodNote": "The paragraph says outbreaks occur in pockets despite adequate national coverage."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"influenza viruses\" in paragraph 3?",
+  "options": [
+   "To name the most contagious disease discussed in the passage",
+   "To show that natural infection gives stronger protection than vaccines",
+   "To give an example of a disease for which herd immunity is impossible",
+   "To illustrate how changes in a pathogen can reduce existing immunity"
+  ],
+  "answer": 3,
+  "explanation": "Influenza is given as an example of pathogens that mutate quickly, so that immunity to one strain protects only partly against a new one.",
+  "ex": {
+   "hint": "\"notably\" → example of pathogens that mutate so fast that old immunity only partly works",
+   "evidence": "certain pathogens, notably influenza viruses, mutate so rapidly that immunity against one strain may offer only partial defense against the next",
+   "keys": [
+    "notably influenza viruses",
+    "only partial defense against the next"
+   ],
+   "check": "Ask what general point the example is supporting in its sentence.",
+   "why": "Influenza is given as an example of pathogens that mutate quickly, so that immunity to one strain protects only partly against a new one.",
+   "ws": [
+    [
+     "notably",
+     "introduces an example"
+    ],
+    [
+     "Furthermore",
+     "adds another factor that weakens herd immunity"
+    ]
+   ],
+   "others": {
+    "0": "Measles, not influenza, is described as exceptionally contagious.",
+    "1": "The passage does not compare natural infection with vaccines; it says both can wane.",
+    "2": "Too strong: the passage says immunity offers \"partial defense\", not that herd immunity is impossible."
+   },
+   "rule": "For purpose questions, decide what point the mentioned detail supports; the detail is usually an example of the sentence's general claim.",
+   "trap": {
+    "bad": "herd immunity is impossible",
+    "badNote": "The paragraph is about limits, so an extreme claim seems to fit.",
+    "good": "changes reduce existing immunity",
+    "goodNote": "The text says only \"partial defense\", a limit, not impossibility."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": "influenza viruses"
+ },
+ {
+  "id": "R19-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that health agencies aim for coverage above the threshold because",
+  "options": [
+   "the threshold cannot be calculated for viruses that mutate",
+   "vaccine protection lasts longer than protection from infection",
+   "the problems in paragraph 3 could let disease spread even at the threshold",
+   "the threshold for most diseases is higher than ninety percent"
+  ],
+  "answer": 2,
+  "explanation": "The complications in paragraph 3 mean that the ideal threshold may not stop spread in real conditions, so agencies add a safety margin above it.",
+  "ex": {
+   "hint": "\"These complications\" (clusters, waning, mutation) → spread is still possible at the threshold → aim higher",
+   "evidence": "These complications help explain why public health agencies attempt to keep vaccination coverage comfortably above the calculated threshold rather than merely at it.",
+   "keys": [
+    "These complications",
+    "comfortably above the calculated threshold rather than merely at it"
+   ],
+   "check": "Work out what \"These complications\" refers back to before answering.",
+   "why": "The complications in paragraph 3 mean that the ideal threshold may not stop spread in real conditions, so agencies add a safety margin above it.",
+   "ws": [
+    [
+     "These complications",
+     "refers back to the problems in paragraph 3"
+    ],
+    [
+     "rather than merely at it",
+     "the threshold alone is not enough"
+    ]
+   ],
+   "others": {
+    "0": "Mutation is said to weaken immunity against the next strain, not to make the threshold impossible to calculate.",
+    "1": "Paragraph 3 says protection from some vaccines and from natural infection both wane; it never says one lasts longer.",
+    "3": "Only for measles is the threshold said to exceed ninety percent; for less transmissible infections it is considerably lower."
+   },
+   "rule": "When a sentence begins with a summary word like \"These complications\", link it to the previous paragraph to find the unstated reason.",
+   "trap": {
+    "bad": "the threshold for most diseases is higher than ninety percent",
+    "badNote": "\"Ninety percent\" appears in paragraph 2, but only for measles.",
+    "good": "spread is possible even at the threshold",
+    "goodNote": "The reason comes from the complications listed in paragraph 3."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
+ },
+ {
+  "id": "R19-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain that the level of immunity needed depends on how contagious a disease is?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 links the threshold to R0 and contrasts highly contagious measles with less transmissible infections, which is exactly this idea.",
+  "ex": {
+   "hint": "\"threshold ... rises as R0 rises\" → paragraph 2",
+   "evidence": "the fraction of a population that must be immune in order to halt sustained spread, often termed the herd immunity threshold, rises as R0 rises",
+   "keys": [
+    "rises as R0 rises"
+   ],
+   "check": "Scan each paragraph for words about contagiousness and the fraction that must be immune.",
+   "why": "Paragraph 2 links the threshold to R0 and contrasts highly contagious measles with less transmissible infections, which is exactly this idea.",
+   "ws": [
+    [
+     "From this relationship it follows",
+     "the dependence of the threshold on R0 is stated"
+    ],
+    [
+     "less transmissible infections",
+     "contrast between more and less contagious diseases"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 defines herd immunity and says who it protects, with no mention of contagiousness levels.",
+    "2": "Paragraph 3 discusses uneven coverage, waning and mutation, not how contagiousness sets the level.",
+    "3": "Paragraph 4 mentions the threshold but only to say agencies aim above it."
+   },
+   "rule": "For location questions, find the paragraph whose own words express the idea, not one that only mentions a related term.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "It also uses the word \"threshold\".",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 connects the threshold to how contagious a disease is."
+   }
+  },
+  "passage": "R19-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -47286,6 +49662,56 @@ const lrPassages = {
    "Joinery also rendered buildings remarkably amenable to repair. Since no fastener had to be pried out, a decayed member could be withdrawn and replaced with a freshly cut copy, and an entire structure could, in principle, be dismantled and reassembled elsewhere. The Grand Shrine at Ise, whose main sanctuaries have been ritually rebuilt at intervals of roughly twenty years for many centuries, has served as a living school in which each generation of carpenters transmits its techniques to the next. Today, although power tools and steel connectors have become ubiquitous, a small number of master carpenters continue to cut these joints by hand, and their painstaking work has attracted renewed admiration from architects and furniture makers abroad."
   ],
   "n": 5
+ },
+ "R19-P1": {
+  "title": "Ignaz Semmelweis and handwashing",
+  "paragraphs": [
+   "Today, washing hands is one of the most basic rules in any hospital. In the middle of the nineteenth century, however, few doctors believed that clean hands had anything to do with health. One of the first physicians to prove otherwise was Ignaz Semmelweis, a Hungarian doctor who worked at the General Hospital in Vienna, Austria, during the 1840s.",
+   "The hospital had two maternity clinics. Doctors and medical students worked in the first, while midwives ran the second. Semmelweis noticed a troubling pattern: far more mothers died of childbed fever, a serious infection that can follow giving birth, in the first clinic than in the second. The difference was so well known that some women pleaded to be admitted to the second clinic instead. Semmelweis studied the two clinics closely, but factors such as crowding and the weather could not explain the gap.",
+   "The answer came after a tragic event. In 1847, a colleague of his was accidentally cut by a student's knife while examining a dead body, and he soon died. His illness looked very much like childbed fever. Semmelweis realized that the doctors and students often came directly from the autopsy room to the delivery room. He reasoned that they were carrying tiny particles from dead bodies on their hands. He therefore ordered all staff to wash their hands in a solution of chlorinated lime before examining patients. Within months, the death rate in the first clinic fell sharply.",
+   "Surprisingly, many leading doctors rejected his findings. Some felt insulted by the idea that they themselves were spreading disease. Others pointed out that Semmelweis could not explain exactly how the particles caused illness, since germs had not yet been identified. Semmelweis was also slow to publish his results, and he often answered critics with angry letters. He died in 1865, largely unrecognized. Only later, when the work of Louis Pasteur and Joseph Lister showed that microorganisms cause infection, was his simple discovery finally appreciated."
+  ],
+  "n": 1
+ },
+ "R19-P2": {
+  "title": "John Snow and the Broad Street Pump",
+  "paragraphs": [
+   "In the middle of the nineteenth century, cholera was one of the most feared diseases in the crowded cities of Europe. The illness struck suddenly and could kill a healthy adult within a day. Most physicians of the time believed that cholera was spread by a miasma, or poisonous air, that rose from rotting garbage and filthy streets. A London doctor named John Snow doubted this explanation. Because the disease attacked the digestive system rather than the lungs, he reasoned that people must be swallowing it, most likely in contaminated water.",
+   "In 1854, a violent outbreak of cholera swept through the Soho district of London, giving Snow a chance to test his idea. In little more than a week, hundreds of residents died. Snow collected the victims' addresses and found that most deaths had occurred near a public water pump on Broad Street, from which many local families drew their drinking water. When he later marked each death on a map of the neighborhood, the marks formed a dense cluster around the pump.",
+   "Snow also examined cases that seemed to contradict this pattern, and these exceptions turned out to support his theory. Workers at a nearby brewery, for instance, were largely spared; they were given beer to drink, and the brewery had its own well. Similarly, few deaths occurred in a large workhouse that had a separate water supply. Meanwhile, several victims who lived farther away turned out to have drunk water from the Broad Street pump, some because they preferred its taste. Convinced by this evidence, Snow persuaded local officials to remove the handle of the pump. The outbreak, which was already declining, soon came to an end.",
+   "Snow's conclusions were not widely accepted during his lifetime. Later investigators discovered that a leaking cesspool only a few feet from the pump's well had polluted the water. Today, Snow is regarded as one of the founders of epidemiology, the study of how diseases spread through populations. His map remains a celebrated example of using careful observation to solve a medical mystery. Yet the Broad Street investigation was only part of his argument; he also gathered evidence by comparing the health of households served by two different water companies."
+  ],
+  "n": 2
+ },
+ "R19-P3": {
+  "title": "Filtered and chlorinated city water",
+  "paragraphs": [
+   "In the early nineteenth century, the rapidly growing cities of Europe and North America drew most of their drinking water from rivers, shallow wells, and springs that were easily contaminated by human and animal waste. Epidemics of cholera and typhoid fever swept through crowded neighborhoods again and again, yet many physicians attributed these outbreaks to \"miasma,\" a foul-smelling air believed to rise from decaying matter. As long as this theory prevailed, city officials saw little reason to question the purity of water that looked clear.",
+   "Attitudes began to shift in the 1850s, when a few physicians began to suspect that water itself, rather than foul air, might carry certain diseases from one household to the next. Later in the century, the germ theory of disease, advanced by scientists such as Louis Pasteur and Robert Koch, provided a convincing explanation: microscopic organisms carried in water could transmit illness from one person to another. Once this link was accepted, engineers had a clear target.",
+   "The first widely adopted remedy was filtration. In slow sand filtration, water passes gradually through thick beds of fine sand, where a sticky layer of microorganisms forms on the surface and traps or consumes many harmful bacteria. Later, rapid filtration systems combined coarser sand with chemicals that caused tiny particles to clump together so that they could be removed more quickly. Cities that installed filters often recorded sharp declines in typhoid deaths within a few years.",
+   "Chlorination added a second barrier. In 1908, Jersey City, New Jersey, became one of the first American cities to disinfect its public supply with chlorine on a continuous basis. The chemical was inexpensive and easy to apply, and even small amounts killed most bacteria that survived filtration. Within a few decades, the combination of filtering and chlorinating had become standard practice across the United States. Public health historians have argued that clean water contributed substantially to the dramatic increase in life expectancy during the early twentieth century, particularly by lowering the death rate among infants and young children."
+  ],
+  "n": 3
+ },
+ "R19-P4": {
+  "title": "The eradication of smallpox",
+  "paragraphs": [
+   "For most of recorded history, smallpox ranked among the most feared of human afflictions. Caused by the variola virus, the disease spread from person to person through respiratory droplets and close contact, producing fever and a distinctive rash of fluid-filled pustules. Long before viruses were understood, healers in Asia and Africa practiced variolation, deliberately introducing material from a patient's sores into a healthy person in the hope of inducing a mild case and lasting protection. The technique was effective but hazardous, since it could itself provoke severe illness and spark new outbreaks. A far safer alternative emerged at the end of the eighteenth century, when the English physician Edward Jenner demonstrated that inoculation with cowpox, a related but much milder infection, conferred immunity against smallpox.",
+   "Vaccination spread widely during the nineteenth century, and by the mid-twentieth century smallpox had vanished from many industrialized nations. Yet it remained entrenched across much of Africa, South Asia, and South America. In 1967 the World Health Organization launched an intensified global campaign to eliminate the disease entirely. Its planners recognized that smallpox possessed several features that made eradication a realistic goal. Unlike many pathogens, the virus had no animal reservoir in which it could persist, so interrupting human transmission would remove it permanently. Infected people were easy to identify because of the conspicuous rash, and those who recovered were immune for life.",
+   "Equally important were practical innovations. A freeze-dried vaccine could be stored without refrigeration in tropical heat, and the bifurcated needle allowed workers with minimal training to administer a dose using only a fraction of the vaccine previously required. Even so, immunizing entire populations in densely settled regions proved impractical. Field teams therefore adopted a strategy known as surveillance and containment: rather than attempting to reach everyone, they searched intensively for new cases, isolated the patients, and vaccinated all of their contacts, forming a protective ring that the virus could not breach.",
+   "The approach succeeded more swiftly than many experts had predicted. The last naturally acquired case was recorded in Somalia in 1977, and after two further years of rigorous searching, international specialists certified that transmission had ceased. In 1980 the World Health Assembly formally declared smallpox eradicated, the first and so far the only human disease to be eliminated worldwide. The achievement remains a powerful demonstration of what coordinated international effort can accomplish, although samples of the virus are still retained in two high-security laboratories, and their fate continues to provoke debate."
+  ],
+  "n": 4
+ },
+ "R19-P5": {
+  "title": "Herd immunity and how it protects a population",
+  "paragraphs": [
+   "Herd immunity describes the indirect protection that a population acquires when a sufficiently large proportion of its members have become immune to an infectious disease. Such immunity may arise either from recovery after infection or from vaccination, and its benefits extend well beyond the individuals who possess it. When most people in a community are resistant, a pathogen that enters the group encounters few susceptible hosts, so chains of transmission are repeatedly broken before they can propagate widely. Consequently, people who cannot be immunized themselves, including newborn infants too young to receive certain vaccines, individuals with severe allergies to vaccine ingredients, and patients whose immune systems have been suppressed by chemotherapy, are shielded to a considerable degree.",
+   "Epidemiologists explain the phenomenon with the aid of a quantity known as the basic reproduction number, commonly written R0, which denotes the average number of secondary cases that a single infected person would generate in a population with no immunity at all. If the number of new cases produced by each infection remains above one, an outbreak tends to expand; if it falls below one, the outbreak gradually subsides. From this relationship it follows that the fraction of a population that must be immune in order to halt sustained spread, often termed the herd immunity threshold, rises as R0 rises. For an exceptionally contagious disease such as measles, the threshold is estimated to exceed ninety percent, whereas for less transmissible infections it is considerably lower.",
+   "The threshold, however, is an idealization rather than a guarantee. It presumes that immune individuals are distributed evenly, yet in practice unvaccinated people often cluster in particular neighborhoods, schools, or congregations. Within such pockets, the local proportion of susceptible persons may be high enough to sustain an outbreak even when national coverage appears adequate. Furthermore, the protection conferred by some vaccines or by natural infection wanes over the years, and certain pathogens, notably influenza viruses, mutate so rapidly that immunity against one strain may offer only partial defense against the next.",
+   "These complications help explain why public health agencies attempt to keep vaccination coverage comfortably above the calculated threshold rather than merely at it. They also illuminate the ethical dimension of immunization: a person's decision to be vaccinated affects not only that person's own risk but also the safety of neighbors who cannot be protected directly. Herd immunity thus constitutes a collective good, one that is sustained only through the cumulative choices of many individuals and that can erode quietly when enough of them decline to participate."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -48391,6 +50817,64 @@ const readingPackages = [
    "R18-P5-08",
    "R18-P5-09",
    "R18-P5-10"
+  ]
+ },
+ {
+  "id": 319,
+  "label": "Reading 19",
+  "name": "Reading 19 — Public Health",
+  "section": "reading",
+  "questionIds": [
+   "R19-P1-01",
+   "R19-P1-02",
+   "R19-P1-03",
+   "R19-P1-04",
+   "R19-P1-05",
+   "R19-P1-06",
+   "R19-P1-07",
+   "R19-P1-08",
+   "R19-P1-09",
+   "R19-P1-10",
+   "R19-P2-01",
+   "R19-P2-02",
+   "R19-P2-03",
+   "R19-P2-04",
+   "R19-P2-05",
+   "R19-P2-06",
+   "R19-P2-07",
+   "R19-P2-08",
+   "R19-P2-09",
+   "R19-P2-10",
+   "R19-P3-01",
+   "R19-P3-02",
+   "R19-P3-03",
+   "R19-P3-04",
+   "R19-P3-05",
+   "R19-P3-06",
+   "R19-P3-07",
+   "R19-P3-08",
+   "R19-P3-09",
+   "R19-P3-10",
+   "R19-P4-01",
+   "R19-P4-02",
+   "R19-P4-03",
+   "R19-P4-04",
+   "R19-P4-05",
+   "R19-P4-06",
+   "R19-P4-07",
+   "R19-P4-08",
+   "R19-P4-09",
+   "R19-P4-10",
+   "R19-P5-01",
+   "R19-P5-02",
+   "R19-P5-03",
+   "R19-P5-04",
+   "R19-P5-05",
+   "R19-P5-06",
+   "R19-P5-07",
+   "R19-P5-08",
+   "R19-P5-09",
+   "R19-P5-10"
   ]
  }
 ];
