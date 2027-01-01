@@ -58132,6 +58132,2450 @@ const lrQuestions = [
   },
   "passage": "R23-P5",
   "highlight": null
+ },
+ {
+  "id": "R24-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The foods that were served at the 1621 harvest meal",
+   "The career of Sarah Josepha Hale as a magazine editor",
+   "How Thanksgiving grew from a colonial harvest meal into a national holiday",
+   "The role of prayer in the daily lives of the Plymouth colonists"
+  ],
+  "answer": 2,
+  "explanation": "The passage moves from the 1621 celebration at Plymouth to Hale's campaign and Lincoln's 1863 proclamation, so it traces how Thanksgiving became a national holiday.",
+  "ex": {
+   "hint": "1621 meal → Hale's campaign → Lincoln's proclamation = the history of the holiday",
+   "evidence": "Thanksgiving is one of the most widely celebrated holidays in the United States, but it did not become a national holiday until the middle of the nineteenth century.",
+   "keys": [
+    "did not become a national holiday until the middle of the nineteenth century"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what connects all four paragraphs.",
+   "why": "The passage moves from the 1621 celebration at Plymouth to Hale's campaign and Lincoln's 1863 proclamation, so it traces how Thanksgiving became a national holiday.",
+   "ws": [
+    [
+     "Its roots are usually traced to",
+     "the passage is about origins"
+    ],
+    [
+     "finally rewarded",
+     "the story ends with the holiday being created"
+    ]
+   ],
+   "others": {
+    "0": "The food is only one detail in paragraph 2, so this is too narrow.",
+    "1": "Hale appears in paragraphs 3 and 4, but only for her campaign for the holiday, not her whole career.",
+    "3": "Prayer is mentioned once, to explain what the colonists meant by a day of thanksgiving; it is not the main subject."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph or one detail.",
+   "trap": {
+    "bad": "The foods served at the 1621 meal",
+    "badNote": "The deer and wild birds are vivid details, so they stick in the memory.",
+    "good": "How Thanksgiving became a national holiday",
+    "goodNote": "Every paragraph adds a step in the holiday's history, from 1621 to 1863."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did the Wampanoag guests bring to the 1621 meal?",
+  "options": [
+   "Wild birds they had hunted",
+   "Corn from their own fields",
+   "Deer to add to the meal",
+   "Fish caught along the coast"
+  ],
+  "answer": 2,
+  "explanation": "The letter says the guests, the Wampanoag, brought deer, while the wild birds came from the colonists.",
+  "ex": {
+   "hint": "guests brought deer; colonists provided wild birds",
+   "evidence": "According to a letter written by one of the colonists, the guests brought deer to add to the meal, and the colonists provided wild birds they had hunted.",
+   "keys": [
+    "the guests brought deer",
+    "the colonists provided wild birds"
+   ],
+   "check": "Find who brought what in paragraph 2 and keep the two groups apart.",
+   "why": "The letter says the guests, the Wampanoag, brought deer, while the wild birds came from the colonists.",
+   "ws": [
+    [
+     "the guests",
+     "the Wampanoag visitors"
+    ],
+    [
+     "and the colonists provided",
+     "a second group and a second food"
+    ]
+   ],
+   "others": {
+    "0": "The wild birds were provided by the colonists, not by the Wampanoag guests.",
+    "1": "Corn is not mentioned anywhere in the passage.",
+    "3": "Fish is not mentioned anywhere in the passage."
+   },
+   "rule": "For a stated detail, find the exact sentence and check that the option matches who did what, not just the words.",
+   "trap": {
+    "bad": "Wild birds they had hunted",
+    "badNote": "These words are in the same sentence, so they look right.",
+    "good": "Deer to add to the meal",
+    "goodNote": "The wild birds belong to the colonists, the deer to the guests."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"solemn\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "serious",
+   "cheerful",
+   "brief",
+   "private"
+  ],
+  "answer": 0,
+  "explanation": "A day spent in prayer and contrasted with a feast with games is a serious occasion, so \"solemn\" means \"serious.\"",
+  "ex": {
+   "hint": "\"solemn\" + religious + spent in prayer, not a feast → serious",
+   "evidence": "To them, a day of thanksgiving was a solemn religious occasion spent in prayer, not a feast with food and games.",
+   "keys": [
+    "solemn religious occasion",
+    "not a feast with food and games"
+   ],
+   "check": "Look at the contrast after the word: prayer versus a feast with food and games.",
+   "why": "A day spent in prayer and contrasted with a feast with games is a serious occasion, so \"solemn\" means \"serious.\"",
+   "ws": [
+    [
+     "spent in prayer",
+     "a quiet, serious activity"
+    ],
+    [
+     "not a feast",
+     "contrast: the opposite of a fun party"
+    ]
+   ],
+   "others": {
+    "1": "\"Cheerful\" fits the feast with games, which the sentence says the day was NOT.",
+    "2": "Nothing in the sentence speaks of how long the day was.",
+    "3": "The sentence does not say the day was kept secret or held alone; it describes its mood."
+   },
+   "rule": "For vocabulary in context, try each option in the sentence and use contrast words such as \"not\" to test the meaning.",
+   "trap": {
+    "bad": "cheerful",
+    "badNote": "Thanksgiving today is a happy holiday, so a cheerful meaning seems natural.",
+    "good": "serious",
+    "goodNote": "The word \"not\" shows the day was the opposite of a feast with games."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": "solemn"
+ },
+ {
+  "id": "R24-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"To them\" in paragraph 2 refers to",
+  "options": [
+   "the Wampanoag guests",
+   "the people at Plymouth",
+   "the wild birds",
+   "the food and games"
+  ],
+  "answer": 1,
+  "explanation": "The sentence before says the people at Plymouth did not think of the gathering as a thanksgiving; \"To them\" goes on to explain what they meant by the word.",
+  "ex": {
+   "hint": "\"To them\" looks back to the subject of the sentence before: the people at Plymouth",
+   "evidence": "Interestingly, the people at Plymouth probably did not think of this gathering as a \"thanksgiving.\" To them, a day of thanksgiving was a solemn religious occasion spent in prayer",
+   "keys": [
+    "the people at Plymouth",
+    "To them"
+   ],
+   "check": "Look at the sentence just before \"To them\" and find the group whose way of thinking is described.",
+   "why": "The sentence before says the people at Plymouth did not think of the gathering as a thanksgiving; \"To them\" goes on to explain what they meant by the word.",
+   "ws": [
+    [
+     "did not think of this gathering",
+     "whose opinion is being explained"
+    ],
+    [
+     "Interestingly",
+     "a new point about the colonists' view"
+    ]
+   ],
+   "others": {
+    "0": "The Wampanoag are named earlier, but the sentences around \"To them\" describe how the colonists thought.",
+    "2": "Birds cannot have ideas about a religious occasion.",
+    "3": "Food and games come after the phrase and are things, not the people who held the view."
+   },
+   "rule": "For reference questions, go back to the nearest noun before the pronoun that makes sense when you put it in the pronoun's place.",
+   "trap": {
+    "bad": "the Wampanoag guests",
+    "badNote": "They are the other group of people in the paragraph.",
+    "good": "the people at Plymouth",
+    "goodNote": "Replace \"them\" with each option: only \"the people at Plymouth\" continues the sentence before."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": "To them"
+ },
+ {
+  "id": "R24-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a fact about the 1621 gathering?",
+  "options": [
+   "It lasted about three days.",
+   "About ninety Wampanoag men took part.",
+   "The Wampanoag leader, Massasoit, was there.",
+   "It ended with a formal religious service."
+  ],
+  "answer": 3,
+  "explanation": "The passage never says the gathering ended with a religious service; in fact, it says the colonists probably did not think of it as a \"thanksgiving,\" which to them meant a solemn day of prayer.",
+  "ex": {
+   "hint": "three days + ninety men + Massasoit are all in one sentence; a religious service is not",
+   "evidence": "The event lasted about three days and was shared with roughly ninety men of the Wampanoag people and their leader, Massasoit.",
+   "keys": [
+    "lasted about three days",
+    "roughly ninety men",
+    "their leader, Massasoit"
+   ],
+   "check": "Tick off each option against the first sentence of paragraph 2.",
+   "why": "The passage never says the gathering ended with a religious service; in fact, it says the colonists probably did not think of it as a \"thanksgiving,\" which to them meant a solemn day of prayer.",
+   "ws": [
+    [
+     "spent in prayer",
+     "describes a thanksgiving day in general, not what happened in 1621"
+    ],
+    [
+     "probably did not think",
+     "the colonists probably did not see the 1621 event as a religious day"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"The event lasted about three days.\"",
+    "1": "Stated: it was shared with \"roughly ninety men of the Wampanoag people.\"",
+    "2": "Stated: the guests came with \"their leader, Massasoit.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "It lasted about three days.",
+    "badNote": "Small numbers are easy to skim past, so a stated fact can seem unmentioned.",
+    "good": "It ended with a formal religious service.",
+    "goodNote": "Prayer is mentioned only to explain what a thanksgiving day meant, not as part of the 1621 event."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that Hale's appeals for a national holiday",
+  "options": [
+   "were ignored because few people knew who she was",
+   "led Congress to create the holiday in the 1840s",
+   "were directed only at leaders in Massachusetts",
+   "took many years to produce the result she wanted"
+  ],
+  "answer": 3,
+  "explanation": "Hale began writing in the 1840s, but the holiday came only in 1863, and \"finally\" signals a long wait, so her appeals took many years to succeed.",
+  "ex": {
+   "hint": "began in the 1840s + \"finally rewarded\" in 1863 → it took many years",
+   "evidence": "Hale's persistence was finally rewarded during the Civil War.",
+   "keys": [
+    "persistence",
+    "finally rewarded"
+   ],
+   "check": "Compare when Hale began (paragraph 3) with when she succeeded (paragraph 4).",
+   "why": "Hale began writing in the 1840s, but the holiday came only in 1863, and \"finally\" signals a long wait, so her appeals took many years to succeed.",
+   "ws": [
+    [
+     "Beginning in the 1840s",
+     "the start of her campaign"
+    ],
+    [
+     "finally",
+     "after a long time"
+    ],
+    [
+     "In 1863",
+     "the year success came"
+    ]
+   ],
+   "others": {
+    "0": "The passage calls her \"influential\" and the editor of a popular magazine, so she was well known.",
+    "1": "The holiday came from Lincoln's proclamation in 1863, not from Congress in the 1840s.",
+    "2": "She wrote to \"governors and presidents,\" so her appeals were national, not limited to one state."
+   },
+   "rule": "An inference must follow from what the passage says; link clues such as dates and time words, but do not add new facts.",
+   "trap": {
+    "bad": "led Congress to create the holiday in the 1840s",
+    "badNote": "The 1840s are mentioned, and a national holiday sounds like a law.",
+    "good": "took many years to succeed",
+    "goodNote": "1840s to 1863 plus \"finally\" shows a long campaign."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, Lincoln's proclamation asked Americans to give thanks on",
+  "options": [
+   "the day of the first harvest",
+   "the last Thursday of November",
+   "the first Monday in November",
+   "the anniversary of the Mayflower's arrival"
+  ],
+  "answer": 1,
+  "explanation": "The passage says Lincoln called on Americans to observe the last Thursday of November as a day of thanksgiving.",
+  "ex": {
+   "hint": "proclamation → \"the last Thursday of November\"",
+   "evidence": "In 1863, President Abraham Lincoln issued a proclamation calling on Americans to observe the last Thursday of November as a day of thanksgiving.",
+   "keys": [
+    "the last Thursday of November"
+   ],
+   "check": "Scan paragraph 4 for a day and a month.",
+   "why": "The passage says Lincoln called on Americans to observe the last Thursday of November as a day of thanksgiving.",
+   "ws": [
+    [
+     "calling on Americans to observe",
+     "what the proclamation asked for"
+    ]
+   ],
+   "others": {
+    "0": "The 1621 harvest is where the holiday's roots are traced, not the date Lincoln chose.",
+    "2": "A Monday is never mentioned; the day named is Thursday.",
+    "3": "The Mayflower's arrival is mentioned in paragraph 1 only as background, not as a holiday date."
+   },
+   "rule": "For a stated detail, scan for the key words of the question and read that one sentence carefully.",
+   "trap": {
+    "bad": "the day of the first harvest",
+    "badNote": "The passage connects Thanksgiving with the 1621 harvest.",
+    "good": "the last Thursday of November",
+    "goodNote": "The question asks about Lincoln's proclamation, which names a fixed day."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"persistence\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "talent",
+   "determination",
+   "wealth",
+   "popularity"
+  ],
+  "answer": 1,
+  "explanation": "Hale kept writing editorials and letters from the 1840s until 1863, so what was rewarded was her refusal to give up, her determination.",
+  "ex": {
+   "hint": "years of letters + \"finally rewarded\" → refusing to give up = determination",
+   "evidence": "Hale's persistence was finally rewarded during the Civil War.",
+   "keys": [
+    "persistence",
+    "finally rewarded"
+   ],
+   "check": "Remember what Hale did in paragraph 3: she kept writing for years.",
+   "why": "Hale kept writing editorials and letters from the 1840s until 1863, so what was rewarded was her refusal to give up, her determination.",
+   "ws": [
+    [
+     "finally",
+     "after a long effort"
+    ],
+    [
+     "Beginning in the 1840s",
+     "she kept going for a long time"
+    ]
+   ],
+   "others": {
+    "0": "Hale was a skilled editor, but the sentence is about her long effort, not her natural ability.",
+    "2": "Money is never mentioned in connection with Hale.",
+    "3": "Her magazine was popular, but \"persistence\" describes her continued effort, not how well liked she was."
+   },
+   "rule": "For vocabulary in context, use what the passage said before the word, not only the word's own sentence.",
+   "trap": {
+    "bad": "popularity",
+    "badNote": "Paragraph 3 says her magazine was popular.",
+    "good": "determination",
+    "goodNote": "\"Finally rewarded\" points to a long effort that did not stop."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": "persistence"
+ },
+ {
+  "id": "R24-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Sarah Josepha Hale can best be described as",
+  "options": [
+   "appreciative of her role in creating the holiday",
+   "critical of the methods she used",
+   "doubtful about how much influence she had",
+   "uninterested in her part in the story"
+  ],
+  "answer": 0,
+  "explanation": "The author says the holiday \"owes much\" to Hale and calls her \"influential,\" which gives her credit, so the attitude is appreciative.",
+  "ex": {
+   "hint": "\"owes much to\" + \"influential\" + \"persistence was finally rewarded\" → positive",
+   "evidence": "The idea of a single national holiday owes much to Sarah Josepha Hale, the influential editor of a popular women's magazine.",
+   "keys": [
+    "owes much to",
+    "influential"
+   ],
+   "check": "Look at the words the author chooses when describing Hale: are they positive, negative or neutral?",
+   "why": "The author says the holiday \"owes much\" to Hale and calls her \"influential,\" which gives her credit, so the attitude is appreciative.",
+   "ws": [
+    [
+     "owes much to",
+     "gives her credit"
+    ],
+    [
+     "finally rewarded",
+     "her effort is presented as deserving success"
+    ]
+   ],
+   "others": {
+    "1": "The author describes her editorials and letters without any criticism.",
+    "2": "The author calls her \"influential\" and says the idea owes much to her, the opposite of doubt.",
+    "3": "The author gives her a whole paragraph and links her to the holiday's creation, so she is not treated as unimportant."
+   },
+   "rule": "For tone questions, collect the author's judging words (praise, doubt, criticism) and choose the option that matches them.",
+   "trap": {
+    "bad": "doubtful about how much influence she had",
+    "badNote": "The holiday was actually created by Lincoln, so readers may think the author doubts her role.",
+    "good": "appreciative of her role",
+    "goodNote": "\"Owes much to\" and \"influential\" show the author gives her real credit."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in the passage organized?",
+  "options": [
+   "Events are described in the order in which they happened.",
+   "A problem is stated, and several solutions are compared.",
+   "A general rule is given, and then exceptions are listed.",
+   "Two holidays are compared point by point."
+  ],
+  "answer": 0,
+  "explanation": "The passage begins in 1621, moves through the next two centuries and Hale's campaign in the 1840s, and ends with Lincoln's 1863 proclamation and the present, so it follows time order.",
+  "ex": {
+   "hint": "1621 → more than two hundred years → 1840s → 1863 → today = time order",
+   "evidence": "For more than two hundred years afterward, days of thanksgiving were declared irregularly by individual colonies and, later, by states",
+   "keys": [
+    "For more than two hundred years afterward",
+    "later"
+   ],
+   "check": "Note the dates and time words at the start of each paragraph.",
+   "why": "The passage begins in 1621, moves through the next two centuries and Hale's campaign in the 1840s, and ends with Lincoln's 1863 proclamation and the present, so it follows time order.",
+   "ws": [
+    [
+     "1621",
+     "the starting point"
+    ],
+    [
+     "Beginning in the 1840s",
+     "the next stage"
+    ],
+    [
+     "In 1863",
+     "the final stage"
+    ]
+   ],
+   "others": {
+    "1": "The scattered dates of the holiday could look like a problem, but only one solution, a national day, is described, and nothing is compared.",
+    "2": "No general rule with exceptions is presented.",
+    "3": "Only one holiday, Thanksgiving, is discussed."
+   },
+   "rule": "For organization questions, look at how each paragraph begins; dates and time words such as \"afterward\" and \"after that\" signal chronological order.",
+   "trap": {
+    "bad": "A problem is stated, and several solutions are compared.",
+    "badNote": "Different dates in different places sounds like a problem that needed a fix.",
+    "good": "Events in the order they happened",
+    "goodNote": "Each paragraph moves forward in time, from 1621 to 1863."
+   }
+  },
+  "passage": "R24-P1",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of lanterns in several festivals across East Asia",
+   "The history of electric lighting in East Asian cities",
+   "The ways lanterns are made from paper, silk, and bamboo",
+   "The origins and customs of the Chinese Lantern Festival"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 says lanterns became the centerpiece of festivals, and paragraphs 2 to 4 each describe a lantern festival in a different East Asian country.",
+  "ex": {
+   "hint": "P1 lanterns as symbols → P2 China → P3 Korea → P4 Japan = lanterns in festivals around the region",
+   "evidence": "lanterns became a natural centerpiece for festivals that mark important moments in the year",
+   "keys": [
+    "natural centerpiece for festivals"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties all four together.",
+   "why": "Paragraph 1 says lanterns became the centerpiece of festivals, and paragraphs 2 to 4 each describe a lantern festival in a different East Asian country.",
+   "ws": [
+    [
+     "Across East Asia",
+     "the passage covers the whole region, not one country"
+    ],
+    [
+     "In China",
+     "one example among several (Korea and Japan follow)"
+    ]
+   ],
+   "others": {
+    "1": "Electric lights are mentioned only once, in paragraph 1, to show that lanterns used to be needed for light.",
+    "2": "Paper, silk, and bamboo are named in one sentence; the passage never explains how lanterns are made.",
+    "3": "The Chinese festival is only paragraph 2; Korea and Japan are covered too, so this is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage; an option built on one paragraph or one detail is too narrow.",
+   "trap": {
+    "bad": "The origins and customs of the Chinese Lantern Festival",
+    "badNote": "It is the first and most detailed example, so it feels like the topic.",
+    "good": "Lanterns in several East Asian festivals",
+    "goodNote": "Only this option includes China, Korea, and Japan."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"cherished\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "dearly loved",
+   "newly created",
+   "widely criticized",
+   "rarely observed"
+  ],
+  "answer": 0,
+  "explanation": "The celebrations are long-standing, important festivals, so \"cherished\" means greatly valued or dearly loved.",
+  "ex": {
+   "hint": "\"cherished celebrations\" = celebrations people love and value → dearly loved",
+   "evidence": "the glow of lanterns is closely tied to some of the region's most cherished celebrations",
+   "keys": [
+    "most cherished celebrations"
+   ],
+   "check": "Replace the word with each option and see which one fits a festival people look forward to every year.",
+   "why": "The celebrations are long-standing, important festivals, so \"cherished\" means greatly valued or dearly loved.",
+   "ws": [
+    [
+     "most cherished",
+     "a positive word: the best-loved celebrations"
+    ],
+    [
+     "important moments in the year",
+     "the festivals matter deeply to people"
+    ]
+   ],
+   "others": {
+    "1": "The festivals are old traditions kept \"over the centuries,\" not new ones.",
+    "2": "Nothing in the passage criticizes the festivals; the tone is positive.",
+    "3": "The festivals draw \"large crowds\" and happen every year, so they are not rarely observed."
+   },
+   "rule": "For vocabulary in context, plug each option into the sentence and keep the one that fits the meaning and the tone of the passage.",
+   "trap": {
+    "bad": "rarely observed",
+    "badNote": "\"Cherished\" can suggest something special, and special things can seem rare.",
+    "good": "dearly loved",
+    "goodNote": "The passage describes popular yearly festivals that people value."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": "cherished"
+ },
+ {
+  "id": "R24-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"ingenious\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "ancient",
+   "lengthy",
+   "clever",
+   "serious"
+  ],
+  "answer": 2,
+  "explanation": "The riddles depend on wordplay and tricks with written characters, so they are cleverly made; \"ingenious\" means clever and inventive.",
+  "ex": {
+   "hint": "riddles built on puns and character shapes need \"a playful mind\" → ingenious = clever",
+   "evidence": "The riddles can be surprisingly ingenious. Because the answer often turns on a pun or on the shape of a written character, guessing correctly requires a playful mind",
+   "keys": [
+    "surprisingly ingenious",
+    "turns on a pun",
+    "a playful mind"
+   ],
+   "check": "Read the next sentence: it explains what makes the riddles ingenious.",
+   "why": "The riddles depend on wordplay and tricks with written characters, so they are cleverly made; \"ingenious\" means clever and inventive.",
+   "ws": [
+    [
+     "Because",
+     "the next sentence gives the reason the riddles are ingenious"
+    ],
+    [
+     "pun",
+     "wordplay = cleverness"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about how old the riddles are.",
+    "1": "Nothing suggests the riddles are long; they fit on \"slips of paper.\"",
+    "3": "The riddles call for \"a playful mind,\" which is the opposite of serious."
+   },
+   "rule": "Use the sentence after a vocabulary word: writers often explain or give an example of the word right after it.",
+   "trap": {
+    "bad": "serious",
+    "badNote": "A hard riddle can seem serious or demanding.",
+    "good": "clever",
+    "goodNote": "Puns and a \"playful mind\" point to cleverness, not seriousness."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": "ingenious"
+ },
+ {
+  "id": "R24-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "animals",
+   "riddles",
+   "streets",
+   "lanterns"
+  ],
+  "answer": 3,
+  "explanation": "People admire the lanterns and guess riddles on paper slips attached to those same lanterns, so \"them\" means the lanterns.",
+  "ex": {
+   "hint": "riddles written on slips of paper attached to them → attached to the lanterns",
+   "evidence": "People admire lanterns shaped like animals and flowers, try to guess riddles written on slips of paper attached to them",
+   "keys": [
+    "lanterns shaped like animals",
+    "attached to them"
+   ],
+   "check": "Find the plural noun before \"them\" that the slips of paper could be hung on.",
+   "why": "People admire the lanterns and guess riddles on paper slips attached to those same lanterns, so \"them\" means the lanterns.",
+   "ws": [
+    [
+     "admire lanterns",
+     "lanterns is the main plural noun of the sentence"
+    ],
+    [
+     "attached to",
+     "the paper slips hang on an object: the lanterns"
+    ]
+   ],
+   "others": {
+    "0": "The animals are only the shapes of the lanterns; the slips are not attached to real animals.",
+    "1": "The riddles are written on the slips, so the slips cannot be attached to the riddles.",
+    "2": "The streets are in an earlier sentence, and the slips hang on the lanterns, not on the streets."
+   },
+   "rule": "Try each option in place of the pronoun; the right antecedent makes the sentence logical, and it is usually the nearest noun that fits.",
+   "trap": {
+    "bad": "animals",
+    "badNote": "\"Animals\" is the plural noun closest to \"them\" before the riddles.",
+    "good": "lanterns",
+    "goodNote": "Riddles are hung on lanterns; \"shaped like animals\" only describes the lanterns."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": "attached to them"
+ },
+ {
+  "id": "R24-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of the Lantern Festival in China?",
+  "options": [
+   "Watching dragon dances in the streets",
+   "Trying to guess riddles written on paper",
+   "Eating sweet, round dumplings",
+   "Viewing lanterns shaped like animals"
+  ],
+  "answer": 0,
+  "explanation": "Dragon dances may be part of some real celebrations, but the passage never mentions them; the other three activities are all in the same sentence.",
+  "ex": {
+   "hint": "Sentence lists: lanterns shaped like animals + riddles + round dumplings. Dances? Not there.",
+   "evidence": "People admire lanterns shaped like animals and flowers, try to guess riddles written on slips of paper attached to them, and eat sweet, round dumplings made of sticky rice",
+   "keys": [
+    "lanterns shaped like animals",
+    "guess riddles",
+    "sweet, round dumplings"
+   ],
+   "check": "Find the sentence in paragraph 2 that lists what people do and tick off each option.",
+   "why": "Dragon dances may be part of some real celebrations, but the passage never mentions them; the other three activities are all in the same sentence.",
+   "ws": [
+    [
+     "People admire",
+     "start of the list of festival activities"
+    ],
+    [
+     "and eat",
+     "last item of the list"
+    ]
+   ],
+   "others": {
+    "1": "Stated: people \"try to guess riddles written on slips of paper.\"",
+    "2": "Stated: people \"eat sweet, round dumplings made of sticky rice.\"",
+    "3": "Stated: people \"admire lanterns shaped like animals and flowers.\""
+   },
+   "rule": "For NOT/EXCEPT, find where the passage lists the items and check each option; the answer is the one the passage never states, even if it is true in real life.",
+   "trap": {
+    "bad": "Watching dragon dances is mentioned",
+    "badNote": "Many people know dragon dances from Chinese festivals, so it feels stated.",
+    "good": "Dragon dances are NOT in the passage",
+    "goodNote": "Only answer from what the passage says, not from outside knowledge."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the lantern riddles",
+  "options": [
+   "are written mainly for young children",
+   "have the same answers every year",
+   "were first created to teach people to read",
+   "would be hard for someone who cannot read Chinese characters"
+  ],
+  "answer": 3,
+  "explanation": "If the answers depend on written characters and on a solid knowledge of the language, a person who cannot read Chinese characters would have great difficulty solving them.",
+  "ex": {
+   "hint": "answer turns on \"the shape of a written character\" + needs \"knowledge of the language\" → hard without reading Chinese",
+   "evidence": "Because the answer often turns on a pun or on the shape of a written character, guessing correctly requires a playful mind as well as a solid knowledge of the language.",
+   "keys": [
+    "the shape of a written character",
+    "a solid knowledge of the language"
+   ],
+   "check": "Look at what the passage says is needed to guess a riddle correctly.",
+   "why": "If the answers depend on written characters and on a solid knowledge of the language, a person who cannot read Chinese characters would have great difficulty solving them.",
+   "ws": [
+    [
+     "requires",
+     "what a solver must have"
+    ],
+    [
+     "written character",
+     "the riddles depend on reading the written language"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says who the riddles are for; needing \"a solid knowledge of the language\" suggests adults can find them hard.",
+    "1": "Nothing is said about whether the riddles or their answers change from year to year.",
+    "2": "The passage does not mention how or why the riddles began."
+   },
+   "rule": "An inference must follow directly from the passage's words; reject options that need information the passage does not give.",
+   "trap": {
+    "bad": "were first created to teach people to read",
+    "badNote": "The mention of written characters and language knowledge suggests learning.",
+    "good": "hard for someone who cannot read Chinese characters",
+    "goodNote": "The passage speaks of what the riddles require now, not of their origin."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what does the light of each lantern express for Buddhists?",
+  "options": [
+   "The return of the spirits of departed relatives",
+   "The arrival of warm spring weather",
+   "The long history of the city of Seoul",
+   "The hope that wisdom will overcome ignorance"
+  ],
+  "answer": 3,
+  "explanation": "The passage states that the light expresses the hope that wisdom will dispel, or drive out, ignorance.",
+  "ex": {
+   "hint": "\"expresses the hope that wisdom will dispel ignorance\" → wisdom overcomes ignorance",
+   "evidence": "For Buddhists, the light of each lantern expresses the hope that wisdom will dispel ignorance, just as a flame chases away the night.",
+   "keys": [
+    "expresses the hope that wisdom will dispel ignorance"
+   ],
+   "check": "Scan paragraph 3 for the words \"For Buddhists\" and read that sentence.",
+   "why": "The passage states that the light expresses the hope that wisdom will dispel, or drive out, ignorance.",
+   "ws": [
+    [
+     "For Buddhists",
+     "the sentence that gives the meaning for Buddhists"
+    ],
+    [
+     "expresses the hope",
+     "what the light stands for"
+    ]
+   ],
+   "others": {
+    "0": "Spirits of ancestors belong to Obon in Japan (paragraph 4), not to the Korean festival.",
+    "1": "The festival is held in spring, but the light is not said to stand for the weather.",
+    "2": "Seoul is only where the parade takes place; its history is not mentioned."
+   },
+   "rule": "For stated detail, find the key words of the question in the paragraph and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "The arrival of warm spring weather",
+    "badNote": "\"Held each spring\" is in the same paragraph.",
+    "good": "Wisdom will overcome ignorance",
+    "goodNote": "\"Dispel ignorance\" = drive ignorance away = overcome it."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in paragraphs 2 through 4 organized?",
+  "options": [
+   "The festivals are compared in order of their size.",
+   "The festivals are presented from the oldest to the newest.",
+   "Each paragraph describes a lantern tradition in a different country.",
+   "One festival is followed as it spread from one country to another."
+  ],
+  "answer": 2,
+  "explanation": "Each of the three paragraphs starts with a different country (China, Korea, Japan) and describes a separate festival there.",
+  "ex": {
+   "hint": "P2 \"In China\" → P3 \"In Korea\" → P4 \"In Japan\" = one country per paragraph",
+   "evidence": "In Korea, lanterns take center stage during Yeondeunghoe",
+   "keys": [
+    "In Korea"
+   ],
+   "check": "Look at how paragraphs 2, 3, and 4 begin.",
+   "why": "Each of the three paragraphs starts with a different country (China, Korea, Japan) and describes a separate festival there.",
+   "ws": [
+    [
+     "In China",
+     "paragraph 2 = China"
+    ],
+    [
+     "In Korea",
+     "paragraph 3 = Korea"
+    ],
+    [
+     "In Japan",
+     "paragraph 4 = Japan"
+    ]
+   ],
+   "others": {
+    "0": "The passage gives no sizes to compare; it never ranks the festivals as larger or smaller.",
+    "1": "No dates of origin are given, so the paragraphs cannot be in order of age.",
+    "3": "The festivals are separate traditions (the New Year, the Buddha's birthday, ancestors); no spreading between countries is described."
+   },
+   "rule": "For organization questions, look at the opening words of each paragraph; repeated patterns (In China... In Korea... In Japan...) show the plan.",
+   "trap": {
+    "bad": "One festival spread from one country to another",
+    "badNote": "All three use lanterns, so they can look like one tradition moving around.",
+    "good": "A different tradition in each country",
+    "goodNote": "Each festival has its own date and purpose."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why are lanterns set afloat during toro nagashi?",
+  "options": [
+   "To welcome the spirits when they first arrive home",
+   "To guide the spirits of ancestors back to the world of the dead",
+   "To carry the wishes of the living to the sea",
+   "To mark the beginning of the summer season"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the floating lanterns are meant to guide the spirits back to the world of the dead at the end of Obon.",
+  "ex": {
+   "hint": "\"At the end of Obon\" + \"guide the spirits safely back\" → sending spirits back, not welcoming them",
+   "evidence": "The drifting lights are meant to guide the spirits safely back to the world of the dead.",
+   "keys": [
+    "guide the spirits safely back"
+   ],
+   "check": "Find the sentence after the one that names toro nagashi and read its purpose words \"meant to\".",
+   "why": "The passage says the floating lanterns are meant to guide the spirits back to the world of the dead at the end of Obon.",
+   "ws": [
+    [
+     "are meant to",
+     "signals the purpose"
+    ],
+    [
+     "At the end of Obon",
+     "the ceremony says goodbye, it does not welcome"
+    ]
+   ],
+   "others": {
+    "0": "The ceremony is held \"at the end of Obon,\" when the spirits leave, not when they arrive.",
+    "2": "Wishes of the living are not mentioned; the lanterns are for the spirits.",
+    "3": "Obon is a summer period, but the ceremony comes at its end, not at the start of summer."
+   },
+   "rule": "Reason questions are answered by purpose signals such as \"meant to,\" \"in order to,\" and \"so that\"; watch for options that reverse the timing.",
+   "trap": {
+    "bad": "To welcome the spirits when they first arrive",
+    "badNote": "The paragraph first says the spirits \"return home,\" so welcoming seems right.",
+    "good": "To guide the spirits back",
+    "goodNote": "The lanterns float \"at the end,\" sending the spirits away."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the history of papermaking in Japan",
+   "the effects on the environment of lanterns left after the festivals",
+   "other festivals that celebrate the birthday of the Buddha",
+   "the steps used to build lotus-shaped lanterns"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by raising a concern about what happens to thousands of lanterns and their materials after the events, so the next paragraph most likely discusses the environmental effects of this leftover material.",
+  "ex": {
+   "hint": "last sentence: \"a new concern: what becomes of the thousands of lanterns ... once the celebrations are over?\" → next = what happens to the used lanterns",
+   "evidence": "the growing popularity of lantern events across the region has raised a new concern: what becomes of the thousands of lanterns, and the materials they are made from, once the celebrations are over?",
+   "keys": [
+    "a new concern",
+    "what becomes of the thousands of lanterns"
+   ],
+   "check": "Read the last sentence of the passage: it asks a question that the next paragraph should answer.",
+   "why": "The passage ends by raising a concern about what happens to thousands of lanterns and their materials after the events, so the next paragraph most likely discusses the environmental effects of this leftover material.",
+   "ws": [
+    [
+     "raised a new concern",
+     "a new problem is introduced at the end"
+    ],
+    [
+     "once the celebrations are over",
+     "the topic moves to what happens after the festivals"
+    ]
+   ],
+   "others": {
+    "0": "Paper lanterns are mentioned, but the last sentence points to a concern, not to the history of papermaking.",
+    "2": "The Buddha's birthday was covered in paragraph 3; the passage has moved on to a regional concern.",
+    "3": "Lotus lanterns belong to paragraph 3; the ending asks about lanterns after the festivals, not how they are built."
+   },
+   "rule": "For a following-topic question, use the last sentence; a question or a newly raised concern at the end is what the next paragraph answers.",
+   "trap": {
+    "bad": "other festivals that celebrate the Buddha's birthday",
+    "badNote": "It continues a topic that the passage already discussed.",
+    "good": "environmental effects of leftover lanterns",
+    "goodNote": "Only this matches the new concern raised in the final sentence."
+   }
+  },
+  "passage": "R24-P2",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The religious rules that believers follow during Lent",
+   "The history of masks in European festivals",
+   "The shared origin of Carnival and how it differs in three cities",
+   "The competition among samba schools in Rio de Janeiro"
+  ],
+  "answer": 2,
+  "explanation": "The passage first explains where Carnival comes from and then describes how Venice, Rio de Janeiro, and New Orleans each celebrate it in their own way, as the final sentence sums up.",
+  "ex": {
+   "hint": "P1 common origin → P2 Venice → P3 Rio → P4 New Orleans + summary = one custom, three local versions",
+   "evidence": "In all three cities, then, a single seasonal custom has been reshaped by local history into something unmistakably its own.",
+   "keys": [
+    "In all three cities",
+    "a single seasonal custom",
+    "reshaped by local history"
+   ],
+   "check": "Read the first sentence of each paragraph and the concluding sentence of the passage.",
+   "why": "The passage first explains where Carnival comes from and then describes how Venice, Rio de Janeiro, and New Orleans each celebrate it in their own way, as the final sentence sums up.",
+   "ws": [
+    [
+     "Although Carnival shares this common origin",
+     "moves from the shared origin to local differences"
+    ],
+    [
+     "yet another variation",
+     "a third version of the same festival"
+    ],
+    [
+     "In all three cities, then",
+     "conclusion that sums up the whole passage"
+    ]
+   ],
+   "others": {
+    "0": "Lent is explained only briefly in paragraph 1 as background; the passage is about Carnival, not Lent's rules.",
+    "1": "Masks are discussed only in paragraph 2 about Venice; this is too narrow.",
+    "3": "The samba school parade is described only in paragraph 3; this is too narrow."
+   },
+   "rule": "For main idea questions, choose the option that covers every paragraph, not just one detail or one paragraph.",
+   "trap": {
+    "bad": "The competition among samba schools",
+    "badNote": "Paragraph 3 gives many vivid details about the samba parade, so it seems important.",
+    "good": "One shared origin, three local versions",
+    "goodNote": "Check that the answer includes Venice and New Orleans too."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"customarily\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "traditionally",
+   "rarely",
+   "secretly",
+   "officially"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 says believers \"have traditionally fasted\" or given up foods during Lent; foods set aside this way by long habit are set aside traditionally, so \"customarily\" means \"traditionally.\"",
+  "ex": {
+   "hint": "foods \"customarily set aside during Lent\" = given up every year by long habit → traditionally",
+   "evidence": "The name itself is often traced to Latin words meaning \"to remove meat,\" a reference to foods customarily set aside during Lent.",
+   "keys": [
+    "to remove meat",
+    "foods customarily set aside during Lent"
+   ],
+   "check": "Ask how people came to give up meat during Lent: by rule, by chance, in secret, or by long habit.",
+   "why": "Paragraph 1 says believers \"have traditionally fasted\" or given up foods during Lent; foods set aside this way by long habit are set aside traditionally, so \"customarily\" means \"traditionally.\"",
+   "ws": [
+    [
+     "have traditionally fasted",
+     "the same idea said earlier in the paragraph"
+    ],
+    [
+     "customarily set aside",
+     "done each year out of custom"
+    ]
+   ],
+   "others": {
+    "1": "\"Rarely\" is the opposite: the passage presents giving up these foods as a regular Lenten practice.",
+    "2": "Nothing suggests people hid what they gave up; Lent is described as a public religious season.",
+    "3": "The passage speaks of custom and tradition, not of an official rule or order."
+   },
+   "rule": "For vocabulary in context, look for a word with the same meaning nearby; here \"traditionally\" appears two sentences earlier.",
+   "trap": {
+    "bad": "officially",
+    "badNote": "Lent is a religious season, so a formal rule seems likely.",
+    "good": "traditionally",
+    "goodNote": "\"Customarily\" comes from custom, the same idea as \"have traditionally fasted.\""
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": "customarily"
+ },
+ {
+  "id": "R24-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the term \"Mardi Gras\" refers to",
+  "options": [
+   "the first day of Lent",
+   "a Latin phrase about giving up meat",
+   "the last day of the Carnival festival",
+   "a sweet pastry eaten during the season"
+  ],
+  "answer": 2,
+  "explanation": "The passage states that Mardi Gras, or \"Fat Tuesday,\" refers to the last day of the festival, when rich foods were used up.",
+  "ex": {
+   "hint": "\"Mardi Gras ... refers to the last day of the festival\" → stated directly",
+   "evidence": "refers to the last day of the festival, when households used up rich foods such as butter, eggs, and fat.",
+   "keys": [
+    "refers to the last day of the festival"
+   ],
+   "check": "Scan paragraph 1 for the words \"Mardi Gras\" and read the rest of that sentence.",
+   "why": "The passage states that Mardi Gras, or \"Fat Tuesday,\" refers to the last day of the festival, when rich foods were used up.",
+   "ws": [
+    [
+     "refers to",
+     "introduces the meaning of the term"
+    ]
+   ],
+   "others": {
+    "0": "Mardi Gras is the last day before Lent, not the first day of Lent.",
+    "1": "The Latin words about removing meat are linked to the name \"Carnival,\" not \"Mardi Gras,\" which is French.",
+    "3": "The sweet pastry is the king cake, mentioned in paragraph 4."
+   },
+   "rule": "For stated detail questions, find the key term in the passage and read the words right around it.",
+   "trap": {
+    "bad": "a Latin phrase about giving up meat",
+    "badNote": "The Latin phrase appears in the sentence just before Mardi Gras.",
+    "good": "the last day of the festival",
+    "goodNote": "The Latin words explain \"Carnival\"; \"Mardi Gras\" is a French term for the final day."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the Venetian Carnival masks",
+  "options": [
+   "were worn only by members of the upper classes",
+   "made it difficult to tell a person's social rank",
+   "were banned when the Venetian Republic was founded",
+   "were first introduced in the twentieth century"
+  ],
+  "answer": 1,
+  "explanation": "If masked people of every rank could mix freely and ignore class distinctions, then the masks must have hidden who belonged to which class.",
+  "ex": {
+   "hint": "Masks let people mingle, \"setting aside the strict class distinctions\" → rank was hidden",
+   "evidence": "these disguises allowed people to mingle freely, temporarily setting aside the strict class distinctions of daily life",
+   "keys": [
+    "allowed people to mingle freely",
+    "setting aside the strict class distinctions"
+   ],
+   "check": "Look at what the passage says the disguises allowed people to do.",
+   "why": "If masked people of every rank could mix freely and ignore class distinctions, then the masks must have hidden who belonged to which class.",
+   "ws": [
+    [
+     "of every social rank",
+     "rich and poor alike wore masks"
+    ],
+    [
+     "setting aside",
+     "class differences were put aside for a while"
+    ]
+   ],
+   "others": {
+    "0": "The passage says Venetians \"of every social rank\" wore masks, not only the upper classes.",
+    "2": "The passage says the celebration faded after the Republic came to an end, not that masks were banned at its founding.",
+    "3": "Masks were worn \"for centuries\"; the festival was only revived in the twentieth century."
+   },
+   "rule": "For inference questions, choose the idea that must be true from what is stated, without adding new facts.",
+   "trap": {
+    "bad": "first introduced in the twentieth century",
+    "badNote": "The words \"twentieth century\" appear in the paragraph.",
+    "good": "The masks hid social rank",
+    "goodNote": "The twentieth century is when the festival was revived, not invented."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"mingle\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "argue",
+   "compete",
+   "hide",
+   "mix"
+  ],
+  "answer": 3,
+  "explanation": "With class distinctions set aside, people of different ranks could move among one another and socialize, so \"mingle\" means mix.",
+  "ex": {
+   "hint": "People of every rank \"mingle freely\", class distinctions set aside → mingle = mix",
+   "evidence": "these disguises allowed people to mingle freely, temporarily setting aside the strict class distinctions of daily life",
+   "keys": [
+    "mingle freely",
+    "setting aside the strict class distinctions"
+   ],
+   "check": "Ask what people of different classes could do once class distinctions were set aside.",
+   "why": "With class distinctions set aside, people of different ranks could move among one another and socialize, so \"mingle\" means mix.",
+   "ws": [
+    [
+     "of every social rank",
+     "many different groups of people"
+    ],
+    [
+     "setting aside the strict class distinctions",
+     "the groups come together instead of staying apart"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests conflict; the passage describes people socializing freely.",
+    "1": "Competing belongs to the Rio samba schools in paragraph 3, not to the Venetian crowds.",
+    "2": "The masks hid identities, but \"mingle\" describes what people did with each other, not hiding."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the whole sentence's logic.",
+   "trap": {
+    "bad": "hide",
+    "badNote": "The paragraph is about masks and disguises, so \"hide\" seems to fit.",
+    "good": "mix",
+    "goodNote": "The disguises allowed people to mix; hiding was the means, not the meaning of \"mingle.\""
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": "mingle"
+ },
+ {
+  "id": "R24-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"preparing for it\" in paragraph 3 refers to",
+  "options": [
+   "the parade",
+   "the year",
+   "music",
+   "the Sambadrome"
+  ],
+  "answer": 0,
+  "explanation": "The samba schools spend the year getting ready for their parade, and the next sentences describe how they prepare the costumes, floats, and song for it.",
+  "ex": {
+   "hint": "\"the parade of the samba schools ... spend much of the year preparing for it\" → it = the parade",
+   "evidence": "Its most famous event is the parade of the samba schools, large community organizations that spend much of the year preparing for it.",
+   "keys": [
+    "the parade of the samba schools",
+    "preparing for it"
+   ],
+   "check": "Look back in the same sentence for a singular noun that the schools could prepare for.",
+   "why": "The samba schools spend the year getting ready for their parade, and the next sentences describe how they prepare the costumes, floats, and song for it.",
+   "ws": [
+    [
+     "Its most famous event",
+     "introduces the parade as the topic of the sentence"
+    ],
+    [
+     "Each school designs costumes",
+     "the preparations that follow are for the parade"
+    ]
+   ],
+   "others": {
+    "1": "The schools spend the year preparing; they do not prepare for the year itself.",
+    "2": "Music is mentioned in the previous sentence, but the schools prepare for an event, the parade.",
+    "3": "The Sambadrome is named only later in the paragraph and is the place of the parade, not what they prepare for."
+   },
+   "rule": "For reference questions, look for the nearest earlier noun that matches the pronoun in number and makes sense when substituted.",
+   "trap": {
+    "bad": "the year",
+    "badNote": "\"the year\" is the noun closest to \"it\" in the sentence.",
+    "good": "the parade",
+    "goodNote": "Substitute: \"preparing for the year\" makes no sense; \"preparing for the parade\" does."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": "preparing for it"
+ },
+ {
+  "id": "R24-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something the samba schools do to prepare for the parade?",
+  "options": [
+   "Designing costumes",
+   "Building floats",
+   "Training the judges",
+   "Composing a song"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists designing costumes, building floats, and composing a song; judges are mentioned only as the people who score the schools, not as people the schools train.",
+  "ex": {
+   "hint": "Preparations listed: costumes, floats, song; judges only score them → training judges is not mentioned",
+   "evidence": "Each school designs costumes, builds enormous floats, and composes a song around a chosen theme.",
+   "keys": [
+    "designs costumes",
+    "builds enormous floats",
+    "composes a song"
+   ],
+   "check": "Find the sentence that lists what each school does, and tick off the options one by one.",
+   "why": "The passage lists designing costumes, building floats, and composing a song; judges are mentioned only as the people who score the schools, not as people the schools train.",
+   "ws": [
+    [
+     "Each school",
+     "introduces the list of the schools' tasks"
+    ],
+    [
+     "panels of judges",
+     "the judges score the schools; they are not trained by them"
+    ]
+   ],
+   "others": {
+    "0": "The passage says each school \"designs costumes.\"",
+    "1": "The passage says each school \"builds enormous floats.\"",
+    "3": "The passage says each school \"composes a song around a chosen theme.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the remaining one is the answer.",
+   "trap": {
+    "bad": "Composing a song",
+    "badNote": "Readers who skim may remember only costumes and floats.",
+    "good": "Training the judges",
+    "goodNote": "Judges appear in the paragraph, but only as scorers, not as part of the preparation."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the Mardi Gras parades in New Orleans",
+  "options": [
+   "are organized mainly by the city government",
+   "involve direct interaction between riders and spectators",
+   "were brought to the region by Brazilian performers",
+   "are scored by panels of judges like those in Rio"
+  ],
+  "answer": 1,
+  "explanation": "Riders throw beads and trinkets to the people watching, so the parade involves a direct exchange between the riders and the crowd.",
+  "ex": {
+   "hint": "Riders \"toss strings of beads ... to the crowds\" → riders and spectators interact",
+   "evidence": "These groups sponsor parades in which riders on decorated floats toss strings of beads and small trinkets to the crowds lining the streets.",
+   "keys": [
+    "toss strings of beads",
+    "to the crowds lining the streets"
+   ],
+   "check": "Look at what happens between the people on the floats and the people watching.",
+   "why": "Riders throw beads and trinkets to the people watching, so the parade involves a direct exchange between the riders and the crowd.",
+   "ws": [
+    [
+     "toss",
+     "an action aimed at someone else"
+    ],
+    [
+     "the crowds lining the streets",
+     "the spectators who receive the beads"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the celebration is organized largely by private social clubs called krewes, not the government.",
+    "2": "The passage says French settlers brought Mardi Gras customs to the region.",
+    "3": "Judges scoring performers are described only for Rio in paragraph 3; nothing says New Orleans parades are judged."
+   },
+   "rule": "For inference questions, pick the option that follows logically from the stated facts and reject options that borrow details from another part of the passage.",
+   "trap": {
+    "bad": "are scored by panels of judges",
+    "badNote": "Judges appear in the paragraph just before, about a similar parade.",
+    "good": "riders and spectators interact",
+    "goodNote": "Check which city each detail belongs to."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"king cakes\" in paragraph 4?",
+  "options": [
+   "To show how widely the festival's colors are used",
+   "To explain the origin of the name Mardi Gras",
+   "To contrast the food of New Orleans with that of Venice",
+   "To give an example of an item thrown from the floats"
+  ],
+  "answer": 0,
+  "explanation": "The sentence's main point is that the festival's colors appear everywhere; the colored sugar on king cakes is an example of how far they reach, even into food.",
+  "ex": {
+   "hint": "\"colors ... appear everywhere, from costumes to the sugar on king cakes\" → king cakes = example of how far the colors reach",
+   "evidence": "Purple, green, and gold, the festival's traditional colors, appear everywhere, from costumes to the sugar on king cakes",
+   "keys": [
+    "appear everywhere",
+    "from costumes to the sugar on king cakes"
+   ],
+   "check": "Read the whole sentence in which king cakes are mentioned and find its main point.",
+   "why": "The sentence's main point is that the festival's colors appear everywhere; the colored sugar on king cakes is an example of how far they reach, even into food.",
+   "ws": [
+    [
+     "appear everywhere",
+     "the main claim of the sentence"
+    ],
+    [
+     "from costumes to",
+     "a range of examples follows"
+    ]
+   ],
+   "others": {
+    "1": "The origin of the name Mardi Gras (\"Fat Tuesday\") is explained in paragraph 1, not with king cakes.",
+    "2": "No Venetian food is mentioned, so there is no comparison of foods.",
+    "3": "The items thrown from floats are beads and small trinkets, not cakes."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in its sentence: example, contrast, cause, or definition.",
+   "trap": {
+    "bad": "an item thrown from the floats",
+    "badNote": "King cakes appear right after the sentence about throwing beads and trinkets.",
+    "good": "an example of the colors appearing everywhere",
+    "goodNote": "The cakes are mentioned for their colored sugar, in the sentence about colors."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": "king cakes"
+ },
+ {
+  "id": "R24-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "The decline of a festival is described, and ways to revive it are proposed.",
+   "Three festivals are ranked in order from the oldest to the most recent.",
+   "A problem faced by each city is presented and then solved.",
+   "A common origin is explained, and then three local versions are described."
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains why Carnival takes place before Lent, and paragraphs 2 to 4 each describe how one city, Venice, Rio de Janeiro, or New Orleans, celebrates it.",
+  "ex": {
+   "hint": "P1 origin (Lent, the names) → P2 Venice → P3 Rio → P4 New Orleans = origin, then three examples",
+   "evidence": "Although Carnival shares this common origin, each city that celebrates it has given the festival a distinctive character.",
+   "keys": [
+    "shares this common origin",
+    "a distinctive character"
+   ],
+   "check": "Note what paragraph 1 does and what each of the later paragraphs adds.",
+   "why": "Paragraph 1 explains why Carnival takes place before Lent, and paragraphs 2 to 4 each describe how one city, Venice, Rio de Janeiro, or New Orleans, celebrates it.",
+   "ws": [
+    [
+     "this common origin",
+     "refers back to the origin in paragraph 1"
+    ],
+    [
+     "In Venice",
+     "first local version"
+    ],
+    [
+     "yet another variation",
+     "the last local version"
+    ]
+   ],
+   "others": {
+    "0": "Venice's decline and revival are mentioned in only one sentence, and no ways to revive a festival are proposed.",
+    "1": "The passage never compares the ages of the three celebrations or ranks them.",
+    "2": "No problems or solutions are discussed; the passage describes customs."
+   },
+   "rule": "For organization questions, state the job of each paragraph and choose the option that matches that plan.",
+   "trap": {
+    "bad": "The decline of a festival ... revive it",
+    "badNote": "Paragraph 2 mentions that the Venice festival faded and was revived.",
+    "good": "Origin, then three local versions",
+    "goodNote": "A detail in one paragraph cannot describe the plan of the whole passage."
+   }
+  },
+  "passage": "R24-P3",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Harvest festivals in various cultures and the reasons farming societies hold them",
+   "The farming methods used by agricultural societies around the world",
+   "The economic effects of harvest festivals on rural villages",
+   "The decline of traditional harvest festivals in modern cities"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 describes harvest festivals in Korea, India, Nigeria and England, and paragraphs 3 and 4 explain why farming communities celebrate the harvest, so the passage covers both the festivals and the reasons for them.",
+  "ex": {
+   "hint": "P1 = harvest is celebrated everywhere; P2 = examples; P3-P4 = why → festivals + reasons",
+   "evidence": "harvest festivals rank among the oldest and most widespread of human observances",
+   "keys": [
+    "oldest and most widespread"
+   ],
+   "check": "Read the first sentence of each paragraph and see what ties them together.",
+   "why": "Paragraph 2 describes harvest festivals in Korea, India, Nigeria and England, and paragraphs 3 and 4 explain why farming communities celebrate the harvest, so the passage covers both the festivals and the reasons for them.",
+   "ws": [
+    [
+     "they share several recurring features",
+     "paragraph 2 gives examples"
+    ],
+    [
+     "Why should the harvest",
+     "paragraphs 3-4 give reasons"
+    ]
+   ],
+   "others": {
+    "1": "Plowing and planting are mentioned only in passing; the passage is about celebrations, not farming methods.",
+    "2": "The economic view is one idea in paragraph 3, and the author says it is not enough by itself; it is too narrow.",
+    "3": "Paragraph 4 says the opposite: the festivals have outlived rural life and city dwellers still celebrate them."
+   },
+   "rule": "The main idea must fit every paragraph; reject choices that match only one detail or contradict the passage.",
+   "trap": {
+    "bad": "The economic effects of harvest festivals",
+    "badNote": "The economic interpretation gets several lines in paragraph 3, so it looks important.",
+    "good": "Festivals around the world + why they are held",
+    "goodNote": "The economic idea is only one explanation, and the author calls it incomplete."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"culmination\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "origin",
+   "climax",
+   "interruption",
+   "repetition"
+  ],
+  "answer": 1,
+  "explanation": "The harvest is where months of work finally end and reach their peak, so \"culmination\" means the climax or final high point.",
+  "ex": {
+   "hint": "culmination of the year = the point where months of work end → climax",
+   "evidence": "the harvest represents the culmination of the agricultural year, when months of plowing, planting, and anxiously watching the sky end in weeks of intense labor",
+   "keys": [
+    "culmination",
+    "end in weeks of intense labor"
+   ],
+   "check": "Look at the clause after \"when\": it says what the harvest is the culmination of.",
+   "why": "The harvest is where months of work finally end and reach their peak, so \"culmination\" means the climax or final high point.",
+   "ws": [
+    [
+     "end in weeks of intense labor",
+     "the harvest is the final, highest stage"
+    ]
+   ],
+   "others": {
+    "0": "An origin is a beginning; the harvest comes at the end of the year's work, not the start.",
+    "2": "An interruption breaks something off in the middle; the harvest completes the year.",
+    "3": "Nothing is repeated; the harvest is the last and most important stage."
+   },
+   "rule": "For vocabulary items, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "origin",
+    "badNote": "\"Agricultural year\" makes people think of the start of the farming cycle.",
+    "good": "climax",
+    "goodNote": "Months of work \"end\" in the harvest, so it is the final high point."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": "culmination"
+ },
+ {
+  "id": "R24-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"deliberately\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "repeatedly",
+   "intentionally",
+   "briefly",
+   "accidentally"
+  ],
+  "answer": 1,
+  "explanation": "The boiling over is called a gesture that symbolizes abundance, so people let it happen on purpose; \"deliberately\" means intentionally.",
+  "ex": {
+   "hint": "boiling over on purpose = a gesture symbolizing abundance → intentionally",
+   "evidence": "a dish of rice and milk that is deliberately allowed to boil over, a gesture symbolizing abundance",
+   "keys": [
+    "deliberately",
+    "a gesture symbolizing abundance"
+   ],
+   "check": "Ask whether the boiling over is a mistake or part of the ritual.",
+   "why": "The boiling over is called a gesture that symbolizes abundance, so people let it happen on purpose; \"deliberately\" means intentionally.",
+   "ws": [
+    [
+     "a gesture symbolizing",
+     "the act is planned and meaningful"
+    ]
+   ],
+   "others": {
+    "0": "The passage does not say the pot boils over again and again.",
+    "2": "Nothing is said about how long it boils over.",
+    "3": "This is the opposite meaning; a symbolic gesture is not an accident."
+   },
+   "rule": "Use the words around the target; here the word \"gesture\" shows that the action is done on purpose.",
+   "trap": {
+    "bad": "accidentally",
+    "badNote": "In a normal kitchen a pot that boils over is a mistake.",
+    "good": "intentionally",
+    "goodNote": "It is \"a gesture symbolizing abundance\", so it is done on purpose."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": "deliberately"
+ },
+ {
+  "id": "R24-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they offer\" in paragraph 2 refers to",
+  "options": [
+   "hometowns",
+   "forebears",
+   "families",
+   "rice and fruit"
+  ],
+  "answer": 2,
+  "explanation": "The families travel to their hometowns and there they present rice and fruit to their forebears, so \"they\" refers to families.",
+  "ex": {
+   "hint": "who travels home and offers rice to their forebears? → families",
+   "evidence": "In Korea, families travel to their ancestral hometowns for Chuseok, where they offer newly harvested rice and fruit to their forebears.",
+   "keys": [
+    "families travel",
+    "they offer"
+   ],
+   "check": "Find the subject of the sentence and test each option in place of \"they\".",
+   "why": "The families travel to their hometowns and there they present rice and fruit to their forebears, so \"they\" refers to families.",
+   "ws": [
+    [
+     "where they offer",
+     "same subject as the main clause: families"
+    ]
+   ],
+   "others": {
+    "0": "Hometowns are places; \"where\" refers to them, but places cannot offer rice.",
+    "1": "The forebears receive the offering (\"to their forebears\"); they do not give it.",
+    "3": "Rice and fruit are what is offered, the object of \"offer\", not the ones who make the offering."
+   },
+   "rule": "For reference items, put each option in place of the pronoun; the right one keeps the sentence logical and matches in number.",
+   "trap": {
+    "bad": "hometowns",
+    "badNote": "It is the plural noun just before \"where they\".",
+    "good": "families",
+    "goodNote": "Only people can offer rice and fruit to ancestors."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": "they offer"
+ },
+ {
+  "id": "R24-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a recurring feature of harvest festivals?",
+  "options": [
+   "Offering the first produce to gods or ancestors",
+   "Eating large meals together as a community",
+   "Making symbolic objects from the crop",
+   "Holding contests to choose the best crop"
+  ],
+  "answer": 3,
+  "explanation": "The list names offerings, communal feasting and symbolic objects made from the crop; contests to pick the best crop are never mentioned.",
+  "ex": {
+   "hint": "list after the colon: offering + communal feasting + symbolic objects → contests missing",
+   "evidence": "they share several recurring features: the offering of the first produce to gods or ancestors, communal feasting, and symbolic objects fashioned from the crop itself",
+   "keys": [
+    "the offering of the first produce",
+    "communal feasting",
+    "symbolic objects"
+   ],
+   "check": "Find the list of recurring features and tick off each option.",
+   "why": "The list names offerings, communal feasting and symbolic objects made from the crop; contests to pick the best crop are never mentioned.",
+   "ws": [
+    [
+     "recurring features:",
+     "a colon introduces the list to check"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"the offering of the first produce to gods or ancestors\".",
+    "1": "Stated as \"communal feasting\".",
+    "2": "Stated: \"symbolic objects fashioned from the crop itself\", such as the corn dolly."
+   },
+   "rule": "In NOT/EXCEPT items, find the three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Eating large meals together as a community",
+    "badNote": "It is paraphrased, so it may not look like the passage's words.",
+    "good": "Holding contests to choose the best crop",
+    "goodNote": "No contest of any kind appears anywhere in the passage."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that among the Igbo, eating new yams before the thanksgiving ceremony would be considered",
+  "options": [
+   "a sign of good fortune",
+   "a way of honoring elders",
+   "a breach of custom",
+   "a necessary step in the ceremony"
+  ],
+  "answer": 2,
+  "explanation": "If custom forbids eating the yams before the ceremony, doing so would go against tradition, so it would be seen as a breach of custom.",
+  "ex": {
+   "hint": "custom forbids eating the new yams until... → eating them early breaks custom",
+   "evidence": "Among the Igbo of Nigeria, custom forbids eating the new yams until the first of them have been ceremonially presented in thanksgiving.",
+   "keys": [
+    "custom forbids",
+    "until the first of them have been ceremonially presented"
+   ],
+   "check": "Look for the verb that tells what custom says about eating the new yams.",
+   "why": "If custom forbids eating the yams before the ceremony, doing so would go against tradition, so it would be seen as a breach of custom.",
+   "ws": [
+    [
+     "forbids",
+     "not allowed"
+    ],
+    [
+     "until",
+     "only after the ceremony"
+    ]
+   ],
+   "others": {
+    "0": "Something forbidden is not treated as good luck; the passage links abundance to the ritual, not to breaking it.",
+    "1": "Elders are not mentioned, and breaking a rule would not honor anyone.",
+    "3": "The ceremony comes first; eating the yams early is not part of it but is forbidden."
+   },
+   "rule": "An inference goes one small, safe step beyond the text; it must follow directly from what is stated.",
+   "trap": {
+    "bad": "a necessary step in the ceremony",
+    "badNote": "Eating yams and the ceremony appear in the same sentence.",
+    "good": "a breach of custom",
+    "goodNote": "\"Forbids ... until\" means eating them first breaks the rule."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, one practical reason the harvest suits a celebration is that",
+  "options": [
+   "food is abundant and the hardest work is finished",
+   "crops must be eaten before they spoil",
+   "fields must be prepared for the next planting",
+   "religious leaders demand offerings at that time"
+  ],
+  "answer": 0,
+  "explanation": "The passage says that after the crops are gathered food is plentiful and the heaviest work is over, which gives people the means and time to feast.",
+  "ex": {
+   "hint": "Part of the answer is practical → food plentiful + heaviest work over",
+   "evidence": "Once the crops are gathered, food is plentiful and the heaviest work is over, so a community has both the means and the leisure to feast.",
+   "keys": [
+    "food is plentiful",
+    "the heaviest work is over"
+   ],
+   "check": "Find the sentence right after \"Part of the answer is practical.\"",
+   "why": "The passage says that after the crops are gathered food is plentiful and the heaviest work is over, which gives people the means and time to feast.",
+   "ws": [
+    [
+     "Part of the answer is practical",
+     "the practical reason comes next"
+    ]
+   ],
+   "others": {
+    "1": "The passage never says crops will spoil if they are not eaten quickly.",
+    "2": "Preparing fields is not mentioned; the passage says the heavy work is over.",
+    "3": "Religious rites are discussed, but no leaders demanding offerings are mentioned, and that is not a practical reason."
+   },
+   "rule": "For stated-detail items, find the exact place in the passage and pick the option that restates it.",
+   "trap": {
+    "bad": "religious leaders demand offerings",
+    "badNote": "Offerings and religion appear often in the passage.",
+    "good": "plenty of food + work finished",
+    "goodNote": "The question asks for the practical reason, given in paragraph 3."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"drought, floods, and pests\" in paragraph 4?",
+  "options": [
+   "To show why farmers felt that a harvest's success was not in their own hands",
+   "To explain why harvest festivals take place at different times of year",
+   "To describe the problems that caused some festivals to disappear",
+   "To argue that modern farming has made harvest rites unnecessary"
+  ],
+  "answer": 0,
+  "explanation": "The examples support the claim that the outcome lay beyond human control, which explains why farmers thanked the powers believed to govern fertility.",
+  "ex": {
+   "hint": "beyond human control; drought, floods, and pests → gratitude to higher powers",
+   "evidence": "the outcome of a season lay largely beyond human control; drought, floods, and pests could destroy a year's work in days",
+   "keys": [
+    "beyond human control",
+    "could destroy a year's work in days"
+   ],
+   "check": "Read the clause just before the examples and the sentence that follows them.",
+   "why": "The examples support the claim that the outcome lay beyond human control, which explains why farmers thanked the powers believed to govern fertility.",
+   "ws": [
+    [
+     "beyond human control",
+     "the examples prove this point"
+    ],
+    [
+     "therefore",
+     "the result: religious rites"
+    ]
+   ],
+   "others": {
+    "1": "The timing of festivals is never discussed.",
+    "2": "The passage says the festivals have survived, not that any disappeared.",
+    "3": "Modern farming is not discussed, and city dwellers still celebrate the festivals."
+   },
+   "rule": "For purpose items, ask what point the example supports; the answer is the idea it illustrates, not the example itself.",
+   "trap": {
+    "bad": "problems that caused some festivals to disappear",
+    "badNote": "Drought and pests sound like causes of loss or decline.",
+    "good": "the harvest was beyond human control",
+    "goodNote": "They explain why farmers turned to gratitude and offerings."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": "drought, floods, and pests"
+ },
+ {
+  "id": "R24-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the view that harvest festivals are essentially economic in origin can best be described as",
+  "options": [
+   "enthusiastic agreement",
+   "complete rejection",
+   "partial acceptance",
+   "indifference"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the economic view plausible but says it cannot by itself explain the religious side of the rites, so the author accepts it only in part.",
+  "ex": {
+   "hint": "though plausible (yes) + cannot by itself account for (not enough) → partial acceptance",
+   "evidence": "This interpretation, though plausible, cannot by itself account for the intensely religious character of so many harvest rites.",
+   "keys": [
+    "though plausible",
+    "cannot by itself account for"
+   ],
+   "check": "Look at the author's own comment right after the scholars' view is described.",
+   "why": "The author calls the economic view plausible but says it cannot by itself explain the religious side of the rites, so the author accepts it only in part.",
+   "ws": [
+    [
+     "though plausible",
+     "some agreement"
+    ],
+    [
+     "cannot by itself",
+     "but it is not enough"
+    ]
+   ],
+   "others": {
+    "0": "The author points out a clear weakness, so the agreement is not enthusiastic.",
+    "1": "The author calls the view plausible, so it is not rejected completely.",
+    "3": "The author evaluates the view and then explains what it leaves out, which shows interest, not indifference."
+   },
+   "rule": "For tone items, find the author's own evaluative words (though, cannot, plausible) and weigh both sides.",
+   "trap": {
+    "bad": "complete rejection",
+    "badNote": "\"Cannot ... account for\" sounds like a strong criticism.",
+    "good": "partial acceptance",
+    "goodNote": "\"Though plausible\" and \"by itself\" show the view is accepted as part of the answer."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the methods farmers use to protect their crops from pests",
+   "the early history of the Korean festival Chuseok",
+   "the value of surplus grain in ancient village economies",
+   "how harvest festivals have changed in meaning in modern urban societies"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying that the shift in the festivals' meaning in industrial societies deserves closer attention, so the next paragraph will most likely take up that question.",
+  "ex": {
+   "hint": "last sentence: How their meaning has shifted in industrial societies deserves closer attention → next topic",
+   "evidence": "How their meaning has shifted in industrial societies deserves closer attention.",
+   "keys": [
+    "How their meaning has shifted",
+    "deserves closer attention"
+   ],
+   "check": "Read the last sentence of the passage; it often announces the next topic.",
+   "why": "The passage ends by saying that the shift in the festivals' meaning in industrial societies deserves closer attention, so the next paragraph will most likely take up that question.",
+   "ws": [
+    [
+     "deserves closer attention",
+     "this is what comes next"
+    ],
+    [
+     "city dwellers",
+     "the modern, urban setting"
+    ]
+   ],
+   "others": {
+    "0": "Pests are only an example of farmers' lack of control; the passage has moved past farming methods.",
+    "1": "Chuseok is an example already covered; the ending points to modern meanings, not early history.",
+    "2": "The economic view was discussed and judged incomplete in paragraph 3, so the passage would not return to it."
+   },
+   "rule": "For following-topic items, use the final sentence of the passage; the next paragraph continues its idea.",
+   "trap": {
+    "bad": "the early history of Chuseok",
+    "badNote": "Chuseok is named in the last paragraph.",
+    "good": "modern meaning of harvest festivals",
+    "goodNote": "The last sentence directly names this question as needing attention."
+   }
+  },
+  "passage": "R24-P4",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of Queen Victoria in shaping British holiday customs",
+   "Why historians reject the value of recently created traditions",
+   "The spread of German customs throughout Europe and America",
+   "How customs believed to be ancient are often fairly recent creations"
+  ],
+  "answer": 3,
+  "explanation": "The passage introduces the idea of invented tradition, illustrates it with the Christmas tree, Santa Claus and tartans, and ends by discussing what such recent customs mean.",
+  "ex": {
+   "hint": "Topic sentence: customs \"regarded as ancient are of surprisingly recent origin\" → whole passage",
+   "evidence": "yet historians have shown that many customs regarded as ancient are of surprisingly recent origin",
+   "keys": [
+    "regarded as ancient",
+    "surprisingly recent origin"
+   ],
+   "check": "Read the first paragraph's thesis and check that every later paragraph supports it.",
+   "why": "The passage introduces the idea of invented tradition, illustrates it with the Christmas tree, Santa Claus and tartans, and ends by discussing what such recent customs mean.",
+   "ws": [
+    [
+     "yet",
+     "introduces the real claim against the common belief"
+    ],
+    [
+     "illustration",
+     "paragraph 2 is an example of the main idea"
+    ]
+   ],
+   "others": {
+    "0": "Queen Victoria appears only in one example in paragraph 2; this is too narrow.",
+    "1": "Paragraph 4 says scholars do not dismiss invented customs; this reverses the passage.",
+    "2": "German origins matter only for the Christmas tree, and the passage is not about German customs in general."
+   },
+   "rule": "The main idea covers the whole passage, not one example; look for the claim that the examples were chosen to prove.",
+   "trap": {
+    "bad": "The role of Queen Victoria in shaping British holiday customs",
+    "badNote": "The royal engraving is the most vivid detail in the passage.",
+    "good": "Old-seeming customs are often recent",
+    "goodNote": "Victoria, Santa Claus and tartans are all examples of this one idea."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"proliferate\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "multiply",
+   "weaken",
+   "conflict",
+   "disappear"
+  ],
+  "answer": 0,
+  "explanation": "When people seek new symbols of continuity, more invented traditions appear, so \"proliferate\" means to grow rapidly in number, or multiply.",
+  "ex": {
+   "hint": "\"proliferate in periods of rapid social change\" → appear in large numbers",
+   "evidence": "Such invented traditions, they contended, tend to proliferate in periods of rapid social change, when older bonds of community weaken and people seek reassuring symbols of continuity.",
+   "keys": [
+    "tend to proliferate",
+    "people seek reassuring symbols of continuity"
+   ],
+   "check": "Ask what happens to invented traditions when people are looking for new symbols.",
+   "why": "When people seek new symbols of continuity, more invented traditions appear, so \"proliferate\" means to grow rapidly in number, or multiply.",
+   "ws": [
+    [
+     "tend to",
+     "signals a general pattern: more of them at such times"
+    ],
+    [
+     "seek",
+     "people want symbols, so the traditions increase"
+    ]
+   ],
+   "others": {
+    "1": "\"Weaken\" describes the older bonds of community in the same sentence, not the traditions.",
+    "2": "Nothing in the sentence says the traditions clash with each other.",
+    "3": "This is the opposite: people want such symbols, so the traditions increase."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the logic of the whole sentence, not a word that sits next to it.",
+   "trap": {
+    "bad": "weaken",
+    "badNote": "The word \"weaken\" appears a few words later in the same sentence.",
+    "good": "multiply",
+    "goodNote": "People seek symbols, so new traditions grow in number."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": "proliferate"
+ },
+ {
+  "id": "R24-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, invented traditions are especially likely to arise when",
+  "options": [
+   "historians begin to study older customs closely",
+   "governments forbid the celebration of older holidays",
+   "religious leaders call for new forms of worship",
+   "society changes quickly and older community ties loosen"
+  ],
+  "answer": 3,
+  "explanation": "The passage says such traditions spread during rapid social change, when older bonds of community weaken; this option restates that condition.",
+  "ex": {
+   "hint": "\"in periods of rapid social change, when older bonds of community weaken\" → answer",
+   "evidence": "tend to proliferate in periods of rapid social change, when older bonds of community weaken",
+   "keys": [
+    "rapid social change",
+    "older bonds of community weaken"
+   ],
+   "check": "Find the sentence in paragraph 1 that gives the time or condition (\"in periods ... when\").",
+   "why": "The passage says such traditions spread during rapid social change, when older bonds of community weaken; this option restates that condition.",
+   "ws": [
+    [
+     "in periods of",
+     "gives the time or condition asked about"
+    ],
+    [
+     "when",
+     "adds the detail: weaker community ties"
+    ]
+   ],
+   "others": {
+    "0": "Historians study these traditions, but their study is not given as the cause of new traditions.",
+    "1": "The passage never mentions governments forbidding holidays.",
+    "2": "Religious leaders and new worship are not mentioned."
+   },
+   "rule": "For a stated detail, find the exact place in the paragraph and choose the option that paraphrases it.",
+   "trap": {
+    "bad": "historians begin to study older customs closely",
+    "badNote": "Historians are named in the same paragraph.",
+    "good": "rapid change and weaker community ties",
+    "goodNote": "The sentence gives the conditions after \"in periods of ... when.\""
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, before the nineteenth century the custom of decorating evergreens in winter was",
+  "options": [
+   "a long-standing practice in parts of Germany",
+   "popular throughout the British middle classes",
+   "a practice introduced by Prince Albert",
+   "common in both Britain and the United States"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the custom had long existed in parts of Germany and was largely unfamiliar elsewhere before the 1800s.",
+  "ex": {
+   "hint": "\"had long been a custom in parts of Germany\" + \"elsewhere ... largely unfamiliar\"",
+   "evidence": "Decorating evergreens in winter had long been a custom in parts of Germany, but elsewhere it remained largely unfamiliar until the nineteenth century.",
+   "keys": [
+    "had long been a custom in parts of Germany",
+    "elsewhere it remained largely unfamiliar"
+   ],
+   "check": "Look for the time phrase \"until the nineteenth century\" and see where the custom existed before then.",
+   "why": "The passage says the custom had long existed in parts of Germany and was largely unfamiliar elsewhere before the 1800s.",
+   "ws": [
+    [
+     "had long been",
+     "shows the custom was old in Germany"
+    ],
+    [
+     "until the nineteenth century",
+     "marks the time before the spread"
+    ]
+   ],
+   "others": {
+    "1": "The British middle classes took up the fashion only after the 1848 engraving.",
+    "2": "Prince Albert was German-born and appears in the picture, but the passage does not say he introduced the custom.",
+    "3": "The custom was \"largely unfamiliar\" outside Germany before the nineteenth century."
+   },
+   "rule": "Watch the time frame in the question; an option can be true of a later period and still be wrong.",
+   "trap": {
+    "bad": "a practice introduced by Prince Albert",
+    "badNote": "Albert is German-born and stands by the tree in the picture.",
+    "good": "an old custom in parts of Germany",
+    "goodNote": "The passage says the custom \"had long been\" German before Albert's picture."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"discreetly\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "hastily",
+   "openly",
+   "unobtrusively",
+   "carelessly"
+  ],
+  "answer": 2,
+  "explanation": "The magazine changed the picture quietly so that it would suit its readers, without calling attention to the change; \"unobtrusively\" means in a way that is not noticed.",
+  "ex": {
+   "hint": "\"discreetly removing the royal crown ... to suit readers\" → removed quietly, without drawing attention",
+   "evidence": "Shortly afterward, an American magazine printed its own version of the picture, discreetly removing the royal crown and other emblems of monarchy to suit readers in a republic.",
+   "keys": [
+    "discreetly removing",
+    "to suit readers in a republic"
+   ],
+   "check": "Think about how a magazine would change a famous picture so that readers accept it.",
+   "why": "The magazine changed the picture quietly so that it would suit its readers, without calling attention to the change; \"unobtrusively\" means in a way that is not noticed.",
+   "ws": [
+    [
+     "to suit",
+     "the purpose: make the picture acceptable, not draw attention"
+    ],
+    [
+     "its own version",
+     "the change was made quietly to an existing image"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests the change was made in a hurry.",
+    "1": "This is the opposite: the change was made quietly, not announced.",
+    "3": "The removal was deliberate, done for a purpose (\"to suit readers\"), not careless."
+   },
+   "rule": "For a vocabulary item, use the purpose or result in the sentence to decide the word's meaning.",
+   "trap": {
+    "bad": "openly",
+    "badNote": "Removing the crown was a clear, visible change to the picture.",
+    "good": "unobtrusively",
+    "goodNote": "\"Discreetly\" stresses that the change was quiet and drew no attention."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": "discreetly"
+ },
+ {
+  "id": "R24-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as a custom that is newer than many people assume?",
+  "options": [
+   "The decorated Christmas tree",
+   "The appearance of Santa Claus",
+   "The sending of holiday greeting cards",
+   "The clan tartans of Scotland"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 names the decorated tree, the figure of Santa Claus and Scottish clan tartans, but greeting cards are never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "Check each option in paragraph 3: tree ✓, Santa Claus ✓, tartans ✓, greeting cards ✗",
+   "evidence": "Within a generation, many families regarded the decorated tree as an indispensable element of a supposedly age-old celebration, and writers began to attribute to it origins far older than any surviving evidence could support. A comparable process shaped the figure of Santa Claus in the United States; his familiar appearance owes a great deal to nineteenth-century poems and magazine illustrations rather than to any single medieval legend. Similar claims of antiquity have been made for the distinctive clan tartans of the Scottish Highlands",
+   "keys": [
+    "the decorated tree",
+    "Santa Claus",
+    "clan tartans of the Scottish Highlands"
+   ],
+   "check": "Scan paragraph 3 for each option and cross off the three you find.",
+   "why": "Paragraph 3 names the decorated tree, the figure of Santa Claus and Scottish clan tartans, but greeting cards are never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "A comparable process",
+     "adds Santa Claus as a second example"
+    ],
+    [
+     "Similar claims of antiquity",
+     "adds tartans as a third example"
+    ]
+   ],
+   "others": {
+    "0": "The tree is mentioned: families saw it as part of a \"supposedly age-old celebration.\"",
+    "1": "Santa Claus is mentioned: his appearance owes much to \"nineteenth-century poems and magazine illustrations.\"",
+    "3": "Tartans are mentioned: historians trace them \"largely to the romantic enthusiasms of the early 1800s.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; find each one, and the one you cannot find is the answer.",
+   "trap": {
+    "bad": "The clan tartans of Scotland",
+    "badNote": "Tartans are mentioned only briefly at the end of the paragraph.",
+    "good": "The sending of holiday greeting cards",
+    "goodNote": "Greeting cards sound like a holiday custom but never appear in the text."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the writers who described the Christmas tree's origins",
+  "options": [
+   "claimed more about its history than the evidence justified",
+   "were mostly German scholars who studied royal customs",
+   "helped bring the custom back to Germany from Britain",
+   "correctly traced the custom to ancient times"
+  ],
+  "answer": 0,
+  "explanation": "The writers gave the tree origins \"far older than any surviving evidence could support,\" so their claims went beyond what the historical record shows.",
+  "ex": {
+   "hint": "\"origins far older than any surviving evidence could support\" → claims went beyond the evidence",
+   "evidence": "writers began to attribute to it origins far older than any surviving evidence could support",
+   "keys": [
+    "attribute to it origins far older",
+    "than any surviving evidence could support"
+   ],
+   "check": "Ask how the writers' claims compare with the evidence the passage mentions.",
+   "why": "The writers gave the tree origins \"far older than any surviving evidence could support,\" so their claims went beyond what the historical record shows.",
+   "ws": [
+    [
+     "far older than",
+     "the claimed age is greater than the real one"
+    ],
+    [
+     "supposedly",
+     "signals the author doubts the claim of great age"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not say who the writers were or where they came from.",
+    "2": "The custom was already old in Germany; nothing says it returned there from Britain.",
+    "3": "This reverses the point: the evidence could not support such old origins."
+   },
+   "rule": "An inference must follow from the text; look at words like \"supposedly\" and \"far older than ... could support\" to see the author's view.",
+   "trap": {
+    "bad": "correctly traced the custom to ancient times",
+    "badNote": "The custom really was old in parts of Germany, so \"ancient\" seems possible.",
+    "good": "claimed more than the evidence showed",
+    "goodNote": "The writers' origins were \"far older\" than the evidence allowed."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"adopt it\" in paragraph 4 refers to",
+  "options": [
+   "a royal household",
+   "a practice",
+   "genuine emotional significance",
+   "a commercial advertisement"
+  ],
+  "answer": 1,
+  "explanation": "People adopt a practice; the sentence says a practice can gain meaning for the people who adopt it, so \"it\" refers back to the subject, \"a practice.\"",
+  "ex": {
+   "hint": "Which noun do people \"adopt\" and give meaning to? → \"A practice\" (the subject of the sentence)",
+   "evidence": "A practice that originated in a royal household or a commercial advertisement can nonetheless acquire genuine emotional significance for the people who adopt it.",
+   "keys": [
+    "A practice",
+    "the people who adopt it"
+   ],
+   "check": "Find the subject of the sentence and test each option in place of \"it.\"",
+   "why": "People adopt a practice; the sentence says a practice can gain meaning for the people who adopt it, so \"it\" refers back to the subject, \"a practice.\"",
+   "ws": [
+    [
+     "A practice that",
+     "the subject the pronoun points back to"
+    ],
+    [
+     "adopt",
+     "people take up a custom, not a household or an advertisement"
+    ]
+   ],
+   "others": {
+    "0": "A royal household is only where the practice may have started; people do not adopt a household.",
+    "2": "Emotional significance is what the practice acquires, not what people adopt.",
+    "3": "An advertisement is only a possible origin of the practice."
+   },
+   "rule": "Replace the pronoun with each option; the right one makes sense and usually matches the sentence's subject.",
+   "trap": {
+    "bad": "a commercial advertisement",
+    "badNote": "It is the nearest singular noun before \"it.\"",
+    "good": "a practice",
+    "goodNote": "People \"adopt\" a practice, the subject of the sentence."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": "adopt it"
+ },
+ {
+  "id": "R24-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the scholars mentioned would most likely agree that",
+  "options": [
+   "a tradition loses its value once its recent origin is revealed",
+   "only customs of medieval origin deserve to be observed today",
+   "the age of a custom is a poor measure of its importance to a community",
+   "most traditions are handed down from one generation to the next unchanged"
+  ],
+  "answer": 2,
+  "explanation": "The scholars say the key question is not how old a ritual is but what it does for the people who keep it, so age is not a good way to judge a custom's importance.",
+  "ex": {
+   "hint": "\"less whether ... authentically old than what purposes ... serves\" → age matters less than function",
+   "evidence": "From this perspective, the pertinent question is less whether a holiday ritual is authentically old than what purposes its observance serves for those who sustain it.",
+   "keys": [
+    "less whether a holiday ritual is authentically old",
+    "what purposes its observance serves"
+   ],
+   "check": "Follow \"however\" and \"From this perspective\" to find the scholars' position.",
+   "why": "The scholars say the key question is not how old a ritual is but what it does for the people who keep it, so age is not a good way to judge a custom's importance.",
+   "ws": [
+    [
+     "however",
+     "turns from the idea of invention to the scholars' caution"
+    ],
+    [
+     "less whether ... than",
+     "ranks age below purpose"
+    ]
+   ],
+   "others": {
+    "0": "The scholars say calling a custom invented is \"not equivalent to dismissing it,\" the opposite of this.",
+    "1": "The paragraph says recent customs can have \"genuine emotional significance\"; age is not required.",
+    "3": "The paragraph says traditions are \"never simply inherited intact\" but constantly adapted."
+   },
+   "rule": "For an inference about a view, choose the option that follows from the author's or scholars' conclusion, not the belief they argue against.",
+   "trap": {
+    "bad": "a tradition loses its value once its recent origin is revealed",
+    "badNote": "Calling a custom \"invented\" sounds like an accusation.",
+    "good": "age is a poor measure of importance",
+    "goodNote": "The scholars care about the purposes a custom serves, not how old it is."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
+ },
+ {
+  "id": "R24-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A theory is stated, tested against several counterexamples, and finally rejected.",
+   "A concept is introduced, supported with a detailed case and further examples, and then qualified.",
+   "Several holidays are compared in chronological order, and the oldest one is identified.",
+   "A historical event is narrated, and its causes are then listed in order of importance."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces invented tradition, paragraph 2 gives the Christmas tree case, paragraph 3 adds Santa Claus and tartans, and paragraph 4 qualifies the idea by saying invented customs are still meaningful.",
+  "ex": {
+   "hint": "P1 concept → P2 detailed case (tree) → P3 more examples → P4 \"however\" qualification",
+   "evidence": "Scholars caution, however, that labeling a custom \"invented\" is not equivalent to dismissing it as fraudulent.",
+   "keys": [
+    "Scholars caution, however",
+    "not equivalent to dismissing it"
+   ],
+   "check": "Give each paragraph a one-word label, then match the sequence of labels.",
+   "why": "Paragraph 1 introduces invented tradition, paragraph 2 gives the Christmas tree case, paragraph 3 adds Santa Claus and tartans, and paragraph 4 qualifies the idea by saying invented customs are still meaningful.",
+   "ws": [
+    [
+     "offers a well-documented illustration",
+     "paragraph 2 is a detailed case"
+    ],
+    [
+     "Similar claims of antiquity",
+     "paragraph 3 adds more examples"
+    ],
+    [
+     "however",
+     "paragraph 4 qualifies the concept"
+    ]
+   ],
+   "others": {
+    "0": "The examples support the theory; the passage never rejects it.",
+    "2": "The passage does not compare holidays by date or look for the oldest one.",
+    "3": "The 1848 engraving is one example, not the subject, and no ranked list of causes is given."
+   },
+   "rule": "For organization questions, label the job of each paragraph (introduce, illustrate, add, qualify) before reading the options.",
+   "trap": {
+    "bad": "A theory is stated, tested against several counterexamples, and finally rejected.",
+    "badNote": "Paragraph 4's \"however\" looks like a rejection.",
+    "good": "A concept is introduced, illustrated, and then qualified",
+    "goodNote": "\"Not equivalent to dismissing\" limits the idea; it does not reject it."
+   }
+  },
+  "passage": "R24-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -59511,6 +61955,56 @@ const lrPassages = {
    "Such brine is hostile to most aquatic organisms, and no fish can survive in the lake's open waters. Nevertheless, the lake is far from lifeless. Salt-tolerant microorganisms, known collectively as halophiles, flourish there, and some accumulate pigments that tint the northern arm a striking reddish pink. A green alga called Dunaliella counters the dehydrating effect of salt by producing glycerol, which balances the concentration of dissolved substances inside and outside its cells.",
    "These microbes sustain a food web that is simple yet remarkably productive. Brine shrimp, tiny crustaceans that graze on algae, and brine flies, whose larvae develop in the shallows, reach enormous numbers. They, in turn, nourish millions of migratory birds, including grebes and phalaropes, which refuel there on their long flights. Brine shrimp eggs are also harvested commercially and sold as feed for fish and shrimp farms.",
    "Because this ecosystem depends on a narrow range of salinity, it is vulnerable to human activity. When water is diverted from tributaries to supply farms and cities, the lake shrinks and its salinity climbs, eventually exceeding what even brine shrimp can tolerate. Exposed lakebed may also release windblown dust into nearby communities. Recent low water has prompted efforts to secure more inflow for a lake that supports both wildlife and regional economies."
+  ],
+  "n": 5
+ },
+ "R24-P1": {
+  "title": "The Origins of Thanksgiving",
+  "paragraphs": [
+   "Thanksgiving is one of the most widely celebrated holidays in the United States, but it did not become a national holiday until the middle of the nineteenth century. Its roots are usually traced to the autumn of 1621, when the English colonists of Plymouth, in present-day Massachusetts, held a celebration after their first successful harvest. These colonists, often called the Pilgrims, had arrived the year before on the Mayflower, and about half of them had died during their first winter.",
+   "The event lasted about three days and was shared with roughly ninety men of the Wampanoag people and their leader, Massasoit. According to a letter written by one of the colonists, the guests brought deer to add to the meal, and the colonists provided wild birds they had hunted. Interestingly, the people at Plymouth probably did not think of this gathering as a \"thanksgiving.\" To them, a day of thanksgiving was a solemn religious occasion spent in prayer, not a feast with food and games.",
+   "For more than two hundred years afterward, days of thanksgiving were declared irregularly by individual colonies and, later, by states, and they fell on different dates in different places. The idea of a single national holiday owes much to Sarah Josepha Hale, the influential editor of a popular women's magazine. Beginning in the 1840s, Hale published editorials and wrote letters to governors and presidents, urging them to set aside one day each year on which the whole nation would give thanks. She argued that a shared holiday could help unite a country that was growing increasingly divided.",
+   "Hale's persistence was finally rewarded during the Civil War. In 1863, President Abraham Lincoln issued a proclamation calling on Americans to observe the last Thursday of November as a day of thanksgiving. Lincoln hoped the holiday would encourage citizens to reflect on their blessings and to pray for the healing of a nation torn apart by war. After that, presidents proclaimed the holiday every year, and Thanksgiving gradually became the family-centered celebration that Americans know today."
+  ],
+  "n": 1
+ },
+ "R24-P2": {
+  "title": "Lantern festivals in East Asia",
+  "paragraphs": [
+   "Across East Asia, the glow of lanterns is closely tied to some of the region's most cherished celebrations. Long before electric lights, lanterns made of paper, silk, or bamboo were a practical necessity after dark. Over the centuries, however, they also acquired a symbolic role. Because light drives away darkness, it came to represent hope and guidance, and lanterns became a natural centerpiece for festivals that mark important moments in the year.",
+   "In China, the best-known example is the Lantern Festival, held on the fifteenth day of the first lunar month. Falling on the first full moon of the new year, it brings the long New Year holiday to a close. People admire lanterns shaped like animals and flowers, try to guess riddles written on slips of paper attached to them, and eat sweet, round dumplings made of sticky rice. The riddles can be surprisingly ingenious. Because the answer often turns on a pun or on the shape of a written character, guessing correctly requires a playful mind as well as a solid knowledge of the language.",
+   "In Korea, lanterns take center stage during Yeondeunghoe, a lantern-lighting festival held each spring to celebrate the birthday of the Buddha. Participants make lanterns in the shape of lotus flowers and carry these lanterns in a nighttime parade through the streets of Seoul. For Buddhists, the light of each lantern expresses the hope that wisdom will dispel ignorance, just as a flame chases away the night. Although the festival has religious roots, its parade now draws large crowds of residents and foreign visitors.",
+   "In Japan, lanterns play a quieter role during Obon, a summer period when families honor the spirits of their ancestors, who are believed to return home for a few days. At the end of Obon, many communities hold a ceremony called toro nagashi, in which paper lanterns are set afloat on rivers or on the sea. The drifting lights are meant to guide the spirits safely back to the world of the dead. In recent years, though, the growing popularity of lantern events across the region has raised a new concern: what becomes of the thousands of lanterns, and the materials they are made from, once the celebrations are over?"
+  ],
+  "n": 2
+ },
+ "R24-P3": {
+  "title": "Carnival before Lent in Venice, Rio de Janeiro and New Orleans",
+  "paragraphs": [
+   "In many countries with Christian traditions, the weeks before Lent are marked by a season of public celebration known as Carnival. Lent is a period of roughly forty days before Easter during which many believers have traditionally fasted, given up certain foods, or practiced other forms of self-discipline. Carnival developed as a final opportunity for feasting and merriment before this more solemn season began. The name itself is often traced to Latin words meaning \"to remove meat,\" a reference to foods customarily set aside during Lent. Similarly, the French term Mardi Gras, or \"Fat Tuesday,\" refers to the last day of the festival, when households used up rich foods such as butter, eggs, and fat.",
+   "Although Carnival shares this common origin, each city that celebrates it has given the festival a distinctive character. In Venice, the defining feature is the mask. For centuries, Venetians of every social rank wore elaborate masks and costumes in the streets, and these disguises allowed people to mingle freely, temporarily setting aside the strict class distinctions of daily life. The celebration faded after the Venetian Republic came to an end in the late eighteenth century, but it was revived in the late twentieth century and now draws visitors worldwide.",
+   "In Rio de Janeiro, Carnival centers on music and dance rather than disguise. Its most famous event is the parade of the samba schools, large community organizations that spend much of the year preparing for it. Each school designs costumes, builds enormous floats, and composes a song around a chosen theme. During the parade, held in a purpose-built stadium called the Sambadrome, performers from each school dance past panels of judges, who score them in categories such as music, costumes, and overall harmony. The festival's rhythms draw heavily on Afro-Brazilian musical traditions.",
+   "New Orleans offers yet another variation. French settlers brought Mardi Gras customs to the region, and the city's celebration is now organized largely by private social clubs known as krewes. These groups sponsor parades in which riders on decorated floats toss strings of beads and small trinkets to the crowds lining the streets. Purple, green, and gold, the festival's traditional colors, appear everywhere, from costumes to the sugar on king cakes, a sweet pastry eaten throughout the season. In all three cities, then, a single seasonal custom has been reshaped by local history into something unmistakably its own."
+  ],
+  "n": 3
+ },
+ "R24-P4": {
+  "title": "Harvest festivals and why farmers celebrate",
+  "paragraphs": [
+   "For as long as people have cultivated the soil, they have paused to celebrate the gathering of their crops. In farming societies, the harvest represents the culmination of the agricultural year, when months of plowing, planting, and anxiously watching the sky end in weeks of intense labor. Because a community's survival depends on what is brought in, the harvest has traditionally been greeted with ceremony as well as relief, and harvest festivals rank among the oldest and most widespread of human observances.",
+   "Although these festivals take remarkably diverse forms, they share several recurring features: the offering of the first produce to gods or ancestors, communal feasting, and symbolic objects fashioned from the crop itself. In Korea, families travel to their ancestral hometowns for Chuseok, where they offer newly harvested rice and fruit to their forebears. In southern India, the festival of Pongal is named after a dish of rice and milk that is deliberately allowed to boil over, a gesture symbolizing abundance. Among the Igbo of Nigeria, custom forbids eating the new yams until the first of them have been ceremonially presented in thanksgiving. In rural England, the last sheaf of grain to be cut was often woven into a figure called a corn dolly and kept through the winter.",
+   "Why should the harvest, rather than the planting, be the principal occasion for celebration? Part of the answer is practical. Once the crops are gathered, food is plentiful and the heaviest work is over, so a community has both the means and the leisure to feast. Some scholars go further, arguing that harvest festivals are essentially economic in origin: by sharing their surplus, villagers redistributed food to poorer households and strengthened the cooperation that the next season would demand. This interpretation, though plausible, cannot by itself account for the intensely religious character of so many harvest rites.",
+   "For farmers, after all, the outcome of a season lay largely beyond human control; drought, floods, and pests could destroy a year's work in days. Many anthropologists therefore regard harvest rites as expressions of gratitude toward the powers believed to govern fertility and as attempts to secure their continued favor. Offering the first fruits is thus both a thanks for the present crop and an investment in the next. Remarkably, these festivals have outlived the rural life that produced them: millions of city dwellers who have never tended a field still return home for Chuseok or gather for Thanksgiving. How their meaning has shifted in industrial societies deserves closer attention."
+  ],
+  "n": 4
+ },
+ "R24-P5": {
+  "title": "The Invention of Holiday Traditions",
+  "paragraphs": [
+   "Holidays are often celebrated as links to a timeless past, yet historians have shown that many customs regarded as ancient are of surprisingly recent origin. In 1983 the historians Eric Hobsbawm and Terence Ranger edited a collection of essays titled The Invention of Tradition, arguing that practices which appear venerable were frequently devised, or at least deliberately formalized, within the previous two or three centuries. Such invented traditions, they contended, tend to proliferate in periods of rapid social change, when older bonds of community weaken and people seek reassuring symbols of continuity.",
+   "The modern Christmas tree offers a well-documented illustration. Decorating evergreens in winter had long been a custom in parts of Germany, but elsewhere it remained largely unfamiliar until the nineteenth century. In 1848 a London newspaper published an engraving of Queen Victoria and her German-born husband, Prince Albert, standing with their children beside a candlelit tree. The image was widely reproduced, and within a few decades the fashion had spread through the British middle classes. Shortly afterward, an American magazine printed its own version of the picture, discreetly removing the royal crown and other emblems of monarchy to suit readers in a republic.",
+   "What is striking is not merely that the custom traveled but how rapidly its novelty was forgotten. Within a generation, many families regarded the decorated tree as an indispensable element of a supposedly age-old celebration, and writers began to attribute to it origins far older than any surviving evidence could support. A comparable process shaped the figure of Santa Claus in the United States; his familiar appearance owes a great deal to nineteenth-century poems and magazine illustrations rather than to any single medieval legend. Similar claims of antiquity have been made for the distinctive clan tartans of the Scottish Highlands, a system that historians trace largely to the romantic enthusiasms of the early 1800s.",
+   "Scholars caution, however, that labeling a custom \"invented\" is not equivalent to dismissing it as fraudulent. Traditions are never simply inherited intact; they are continually selected, adapted, and reinterpreted by each community that observes them. A practice that originated in a royal household or a commercial advertisement can nonetheless acquire genuine emotional significance for the people who adopt it. From this perspective, the pertinent question is less whether a holiday ritual is authentically old than what purposes its observance serves for those who sustain it."
   ],
   "n": 5
  }
@@ -60908,6 +63402,64 @@ const readingPackages = [
    "R23-P5-08",
    "R23-P5-09",
    "R23-P5-10"
+  ]
+ },
+ {
+  "id": 324,
+  "label": "Reading 24",
+  "name": "Reading 24 — Festivals & Traditions",
+  "section": "reading",
+  "questionIds": [
+   "R24-P1-01",
+   "R24-P1-02",
+   "R24-P1-03",
+   "R24-P1-04",
+   "R24-P1-05",
+   "R24-P1-06",
+   "R24-P1-07",
+   "R24-P1-08",
+   "R24-P1-09",
+   "R24-P1-10",
+   "R24-P2-01",
+   "R24-P2-02",
+   "R24-P2-03",
+   "R24-P2-04",
+   "R24-P2-05",
+   "R24-P2-06",
+   "R24-P2-07",
+   "R24-P2-08",
+   "R24-P2-09",
+   "R24-P2-10",
+   "R24-P3-01",
+   "R24-P3-02",
+   "R24-P3-03",
+   "R24-P3-04",
+   "R24-P3-05",
+   "R24-P3-06",
+   "R24-P3-07",
+   "R24-P3-08",
+   "R24-P3-09",
+   "R24-P3-10",
+   "R24-P4-01",
+   "R24-P4-02",
+   "R24-P4-03",
+   "R24-P4-04",
+   "R24-P4-05",
+   "R24-P4-06",
+   "R24-P4-07",
+   "R24-P4-08",
+   "R24-P4-09",
+   "R24-P4-10",
+   "R24-P5-01",
+   "R24-P5-02",
+   "R24-P5-03",
+   "R24-P5-04",
+   "R24-P5-05",
+   "R24-P5-06",
+   "R24-P5-07",
+   "R24-P5-08",
+   "R24-P5-09",
+   "R24-P5-10"
   ]
  }
 ];
