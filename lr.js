@@ -62966,6 +62966,2417 @@ const lrQuestions = [
   },
   "passage": "R25-P5",
   "highlight": null
+ },
+ {
+  "id": "R26-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why bees prefer warm flowers to cool ones",
+   "How sunflowers are grown as a farm crop",
+   "How and why young sunflowers follow the sun",
+   "The structure of a sunflower's stem"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces sun tracking by young sunflowers, paragraph 2 explains how it works, and paragraphs 3 and 4 explain its benefits and why it stops, so the passage is about how and why young sunflowers follow the sun.",
+  "ex": {
+   "hint": "Topic of every paragraph = young sunflowers tracking the sun → how (growth, clock) and why (energy, insects)",
+   "evidence": "It is young sunflower plants, not mature ones, that track the sun, a behavior that botanists call heliotropism.",
+   "keys": [
+    "young sunflower plants",
+    "track the sun"
+   ],
+   "check": "Read the first paragraph and the first sentence of each later paragraph, then choose the option that covers them all.",
+   "why": "Paragraph 1 introduces sun tracking by young sunflowers, paragraph 2 explains how it works, and paragraphs 3 and 4 explain its benefits and why it stops, so the passage is about how and why young sunflowers follow the sun.",
+   "ws": [
+    [
+     "track the sun",
+     "the central subject"
+    ],
+    [
+     "This movement is produced by",
+     "how it happens"
+    ],
+    [
+     "appears to benefit",
+     "why it happens"
+    ]
+   ],
+   "others": {
+    "0": "Bees and warm flowers are only one detail in paragraph 4; this is too narrow.",
+    "1": "The passage never discusses farming or growing sunflowers as a crop.",
+    "3": "The stem is mentioned only to explain the movement; its structure is not the main topic."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph or one detail.",
+   "trap": {
+    "bad": "Why bees prefer warm flowers to cool ones",
+    "badNote": "It is a memorable detail near the end of the passage.",
+    "good": "How and why young sunflowers follow the sun",
+    "goodNote": "Every paragraph is about this movement."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"popular\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "entertaining",
+   "recent",
+   "scientific",
+   "widely held"
+  ],
+  "answer": 3,
+  "explanation": "The idea is called popular because many people believe it, so here the word means widely held.",
+  "ex": {
+   "hint": "\"popular idea\" after \"Many people believe\" → an idea many people hold",
+   "evidence": "Many people believe that a sunflower turns its head to follow the sun across the sky. This popular idea is only partly correct.",
+   "keys": [
+    "Many people believe",
+    "popular idea"
+   ],
+   "check": "Look at the sentence before the word: it says who holds the idea.",
+   "why": "The idea is called popular because many people believe it, so here the word means widely held.",
+   "ws": [
+    [
+     "Many people believe",
+     "shows the idea is common"
+    ]
+   ],
+   "others": {
+    "0": "Entertaining is another meaning of popular (a popular show), but an idea that many people believe is not described as fun.",
+    "1": "Nothing says the idea is new; it is simply common.",
+    "2": "The passage says the idea is only partly correct, so it is not presented as scientific."
+   },
+   "rule": "For vocabulary in context, choose the meaning that fits this sentence, not the most familiar meaning of the word.",
+   "trap": {
+    "bad": "entertaining",
+    "badNote": "\"Popular\" often describes things people enjoy.",
+    "good": "widely held",
+    "goodNote": "\"Many people believe\" shows the meaning."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": "popular"
+ },
+ {
+  "id": "R26-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"those\" in paragraph 2 refers to",
+  "options": [
+   "muscles",
+   "plants",
+   "sides",
+   "cells"
+  ],
+  "answer": 3,
+  "explanation": "The sentence compares cells on the eastern side with cells on the western side, so \"those\" stands for cells.",
+  "ex": {
+   "hint": "\"cells on the eastern side ... longer than those on the western side\" → those = cells",
+   "evidence": "During the day, cells on the eastern side of the stem grow longer than those on the western side, so the stem leans toward the west.",
+   "keys": [
+    "cells on the eastern side",
+    "those on the western side"
+   ],
+   "check": "Find the plural noun earlier in the same sentence that is being compared.",
+   "why": "The sentence compares cells on the eastern side with cells on the western side, so \"those\" stands for cells.",
+   "ws": [
+    [
+     "grow longer than",
+     "a comparison of two similar things"
+    ]
+   ],
+   "others": {
+    "0": "The passage says plants do not have muscles, so muscles cannot grow on the western side.",
+    "1": "The comparison is inside one stem, not between different plants.",
+    "2": "\"Sides on the western side\" makes no sense; the western side is where the cells are."
+   },
+   "rule": "A reference word usually points back to the nearest noun that agrees with it in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "sides",
+    "badNote": "\"Side\" appears right after \"those.\"",
+    "good": "cells",
+    "goodNote": "Cells on one side are compared with cells on the other."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": "those"
+ },
+ {
+  "id": "R26-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, what happens to a young sunflower's stem at night?",
+  "options": [
+   "Its western side grows faster than its eastern side.",
+   "Its cells stop growing until morning.",
+   "Its eastern side grows faster than its western side.",
+   "It stays pointed toward the west."
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that at night the western side grows faster, which turns the plant back toward the east.",
+  "ex": {
+   "hint": "\"At night the pattern is reversed\" → the western side grows faster",
+   "evidence": "At night the pattern is reversed: the western side grows faster, and the plant turns back to the east.",
+   "keys": [
+    "At night",
+    "the western side grows faster"
+   ],
+   "check": "Scan paragraph 2 for the words \"At night.\"",
+   "why": "The passage states directly that at night the western side grows faster, which turns the plant back toward the east.",
+   "ws": [
+    [
+     "At night",
+     "the time the question asks about"
+    ],
+    [
+     "reversed",
+     "the opposite of the daytime pattern"
+    ]
+   ],
+   "others": {
+    "1": "Growth does not stop at night; it shifts to the western side.",
+    "2": "This is the daytime pattern, which is reversed at night.",
+    "3": "At night the plant turns back to the east, so it does not stay pointed west."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and read that sentence carefully.",
+   "trap": {
+    "bad": "Its eastern side grows faster than its western side.",
+    "badNote": "This is true during the day, and the words are in the same paragraph.",
+    "good": "Its western side grows faster than its eastern side.",
+    "goodNote": "At night the pattern is reversed."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the sunflowers kept indoors",
+  "options": [
+   "turned steadily toward the light above them",
+   "stopped moving as soon as they were brought inside",
+   "kept moving for a while without a moving sun to follow",
+   "grew much faster than the sunflowers left outdoors"
+  ],
+  "answer": 2,
+  "explanation": "The indoor light did not move, yet the plants kept swaying for several days, so their movement went on for a while without a moving sun to follow, which supports the idea of an internal clock.",
+  "ex": {
+   "hint": "Light \"stayed fixed\" + plants \"continued to sway\" → they moved without a moving sun",
+   "evidence": "When young sunflowers were moved indoors under a light that stayed fixed overhead, they continued to sway back and forth for several days, as if they still expected the sun to rise and set.",
+   "keys": [
+    "a light that stayed fixed overhead",
+    "continued to sway back and forth for several days"
+   ],
+   "check": "Notice what did not change (the light) and what the plants still did.",
+   "why": "The indoor light did not move, yet the plants kept swaying for several days, so their movement went on for a while without a moving sun to follow, which supports the idea of an internal clock.",
+   "ws": [
+    [
+     "stayed fixed",
+     "the light did not move"
+    ],
+    [
+     "as if",
+     "the plants behaved like the sun was still moving"
+    ]
+   ],
+   "others": {
+    "0": "The light was directly overhead and did not move, and the plants swayed back and forth rather than turning steadily toward it.",
+    "1": "They continued to sway for several days, so they did not stop at once.",
+    "3": "The passage says nothing about how fast the indoor plants grew compared with outdoor plants."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that add information the passage does not give.",
+   "trap": {
+    "bad": "turned steadily toward the light above them",
+    "badNote": "Plants are often said to grow toward light.",
+    "good": "kept moving for a while without a moving sun to follow",
+    "goodNote": "The light stayed fixed, but the swaying continued."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"restrained\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "held in place",
+   "weakened",
+   "shaded",
+   "young"
+  ],
+  "answer": 0,
+  "explanation": "The restrained plants are the ones tied to stakes so they could not move, so the word means held in place.",
+  "ex": {
+   "hint": "\"tied ... to stakes so that they could not move\" → restrained = held in place",
+   "evidence": "In one experiment, scientists tied some plants to stakes so that they could not move. These restrained plants developed smaller leaves and less mass than plants that were free to follow the light.",
+   "keys": [
+    "tied some plants to stakes",
+    "could not move",
+    "restrained plants"
+   ],
+   "check": "Read the sentence before the word; \"These\" points back to plants that were tied.",
+   "why": "The restrained plants are the ones tied to stakes so they could not move, so the word means held in place.",
+   "ws": [
+    [
+     "could not move",
+     "the meaning of the word"
+    ],
+    [
+     "free to follow the light",
+     "the opposite group"
+    ]
+   ],
+   "others": {
+    "1": "The plants became smaller as a result, but the word describes what was done to them, not their strength.",
+    "2": "Nothing blocked their light; they simply could not move.",
+    "3": "All the plants in the experiment were young, so this does not separate the two groups."
+   },
+   "rule": "Use nearby clues such as examples or opposites; here \"free to follow the light\" is the opposite of the tested word.",
+   "trap": {
+    "bad": "weakened",
+    "badNote": "The plants ended up smaller, so \"weakened\" seems to fit.",
+    "good": "held in place",
+    "goodNote": "They were tied so they could not move."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": "restrained"
+ },
+ {
+  "id": "R26-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how warmth affects insect visits to sunflowers?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 explains that east-facing flowers warm up quickly, that insects prefer warm flowers, and that heated west-facing flowers got more visits.",
+  "ex": {
+   "hint": "Warm flowers, bees, heaters → last paragraph",
+   "evidence": "Flowers that face east warm up quickly in the morning sun, and bees and other insects that carry pollen prefer warm flowers.",
+   "keys": [
+    "warm up quickly",
+    "prefer warm flowers"
+   ],
+   "check": "Scan for the words warm, bees and insects.",
+   "why": "Paragraph 4 explains that east-facing flowers warm up quickly, that insects prefer warm flowers, and that heated west-facing flowers got more visits.",
+   "ws": [
+    [
+     "prefer warm flowers",
+     "warmth linked to insects"
+    ],
+    [
+     "small heaters",
+     "a test of warmth"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the daily movement of young plants; insects are not mentioned.",
+    "1": "Paragraph 2 explains how growth and an internal clock cause the movement.",
+    "2": "Paragraph 3 is about energy for photosynthesis, not insects."
+   },
+   "rule": "For \"Where in the passage\" questions, scan for the key words of the question and match them to one paragraph.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Paragraph 3 talks about the benefits of facing the sun.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 mentions warmth and insects."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a change that happens as a sunflower matures?",
+  "options": [
+   "Its head becomes too heavy to lift.",
+   "Its stem slowly becomes stiff.",
+   "Its stem no longer grows rapidly.",
+   "Its daily movement comes to an end."
+  ],
+  "answer": 0,
+  "explanation": "The passage lists three changes: the stem stops growing rapidly, it stiffens, and the daily movement ends; it never says the head becomes too heavy to lift.",
+  "ex": {
+   "hint": "Stated: stops growing rapidly, stiffens, movement ends → heavy head is NOT stated",
+   "evidence": "As the plant matures, its stem stops growing rapidly and gradually stiffens, and the daily movement ends.",
+   "keys": [
+    "stops growing rapidly",
+    "gradually stiffens",
+    "the daily movement ends"
+   ],
+   "check": "Find the sentence about maturing and tick off each option you can find there.",
+   "why": "The passage lists three changes: the stem stops growing rapidly, it stiffens, and the daily movement ends; it never says the head becomes too heavy to lift.",
+   "ws": [
+    [
+     "As the plant matures",
+     "the list of changes"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the stem \"gradually stiffens.\"",
+    "2": "Stated: the stem \"stops growing rapidly.\"",
+    "3": "Stated: \"the daily movement ends.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Its stem slowly becomes stiff.",
+    "badNote": "\"Stiffens\" is a less common word, so readers may miss that it matches.",
+    "good": "Its head becomes too heavy to lift.",
+    "goodNote": "This is a common guess, but the passage never says it."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the researchers used small heaters to find out whether",
+  "options": [
+   "warm flowers would open earlier in the day",
+   "insects were drawn by heat rather than by direction",
+   "the heat would make the heads turn back to the east",
+   "warm flowers produce more seeds than cool ones"
+  ],
+  "answer": 1,
+  "explanation": "The flowers still faced west, but they were made warm; because insects then visited them much more, the test showed that heat, not the direction itself, draws the insects.",
+  "ex": {
+   "hint": "Warmed west-facing heads got more visits → the test separated warmth from direction",
+   "evidence": "When researchers warmed west-facing flowers with small heaters, however, insects visited them much more often, which suggests that warmth is the main attraction.",
+   "keys": [
+    "warmed west-facing flowers",
+    "warmth is the main attraction"
+   ],
+   "check": "Ask what the heaters changed and what stayed the same.",
+   "why": "The flowers still faced west, but they were made warm; because insects then visited them much more, the test showed that heat, not the direction itself, draws the insects.",
+   "ws": [
+    [
+     "however",
+     "contrasts with fewer visits to west-facing heads"
+    ],
+    [
+     "suggests",
+     "the conclusion of the test"
+    ]
+   ],
+   "others": {
+    "0": "The passage does not mention when the flowers open during the day.",
+    "2": "Mature heads are fixed and no longer move, and the heaters were not meant to turn them.",
+    "3": "Seed production is never mentioned in the passage."
+   },
+   "rule": "To infer the purpose of an experiment, look at what was changed and at the conclusion the passage draws from the result.",
+   "trap": {
+    "bad": "the heat would make the heads turn back to the east",
+    "badNote": "Young plants turn east, and warmth comes from the morning sun in the east.",
+    "good": "insects were drawn by heat rather than by direction",
+    "goodNote": "The heads still faced west, yet warmth brought more visits."
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Two kinds of plant movement are compared, and one is shown to be more useful.",
+   "A common belief is corrected, and then the causes and benefits of a plant behavior are explained.",
+   "The life of a sunflower is traced in time order from seed to harvest.",
+   "Several problems faced by sunflower growers are listed, and a solution is offered."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 corrects the common belief that mature sunflower heads follow the sun, paragraph 2 explains the cause of the movement, and paragraphs 3 and 4 explain its benefits and the benefit of facing east later.",
+  "ex": {
+   "hint": "\"only partly correct\" (correction) → how it happens → why it helps",
+   "evidence": "This popular idea is only partly correct.",
+   "keys": [
+    "only partly correct"
+   ],
+   "check": "Check how the passage opens and what each later paragraph adds.",
+   "why": "Paragraph 1 corrects the common belief that mature sunflower heads follow the sun, paragraph 2 explains the cause of the movement, and paragraphs 3 and 4 explain its benefits and the benefit of facing east later.",
+   "ws": [
+    [
+     "only partly correct",
+     "a belief is being corrected"
+    ],
+    [
+     "appears to benefit",
+     "benefits are explained"
+    ]
+   ],
+   "others": {
+    "0": "Only one movement, heliotropism, is described; no two kinds are compared.",
+    "2": "The passage covers only the young plant and the opening flower; seeds and harvest are not discussed.",
+    "3": "Farmers and their problems are never mentioned."
+   },
+   "rule": "For organization questions, name the job of each paragraph and choose the option that matches them in order.",
+   "trap": {
+    "bad": "The life of a sunflower is traced in time order from seed to harvest.",
+    "badNote": "The passage moves from young plants to mature ones, which looks like time order.",
+    "good": "A common belief is corrected, and then the causes and benefits of a plant behavior are explained.",
+    "goodNote": "It starts with \"only partly correct.\""
+   }
+  },
+  "passage": "R26-P1",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How carnivorous plants catch and use animals to survive in poor soil",
+   "Why Charles Darwin became interested in insect-eating plants",
+   "How the Venus flytrap closes its leaves so quickly",
+   "Why wetlands around the world are being drained"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph is about carnivorous plants: where they live and why they eat animals, how their traps work, and how they digest prey.",
+  "ex": {
+   "hint": "P1 plants that eat animals → P2 why (poor soil) → P3 how they trap → P4 digestion and threats → carnivorous plants' way of life",
+   "evidence": "they capture and digest animals, chiefly insects",
+   "keys": [
+    "capture and digest animals"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that ties all four together.",
+   "why": "Every paragraph is about carnivorous plants: where they live and why they eat animals, how their traps work, and how they digest prey.",
+   "ws": [
+    [
+     "supplements this diet in a surprising way",
+     "introduces the topic of the whole passage"
+    ],
+    [
+     "Carnivorous plants catch their prey",
+     "the passage turns to how the traps work"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: Darwin is mentioned in only one clause of paragraph 1.",
+    "2": "Too narrow: the flytrap's closing is one detail at the end of paragraph 3.",
+    "3": "Too narrow: wetland drainage appears only in the last sentence."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one sentence or one paragraph.",
+   "trap": {
+    "bad": "How the Venus flytrap closes its leaves",
+    "badNote": "The flytrap is the most vivid and famous example, so it sticks in memory.",
+    "good": "How carnivorous plants catch and use animals",
+    "goodNote": "The flytrap is only one of three trap examples."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"supplements\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "adds to",
+   "replaces",
+   "reduces",
+   "protects"
+  ],
+  "answer": 0,
+  "explanation": "The plants still take minerals from the soil, and the animals are \"another source of these minerals\" (paragraph 2), an extra source added to the soil, so \"supplements\" means adds to.",
+  "ex": {
+   "hint": "plants still take minerals from soil + animals give extra → \"supplements\" = adds to",
+   "evidence": "A small group of species, however, supplements this diet in a surprising way",
+   "keys": [
+    "supplements this diet"
+   ],
+   "check": "Look at what \"this diet\" is (minerals from the soil) and whether the plants give it up or add something to it.",
+   "why": "The plants still take minerals from the soil, and the animals are \"another source of these minerals\" (paragraph 2), an extra source added to the soil, so \"supplements\" means adds to.",
+   "ws": [
+    [
+     "however",
+     "contrast: these plants do something more than ordinary plants"
+    ],
+    [
+     "another source of these minerals",
+     "a second, extra source, not a replacement"
+    ]
+   ],
+   "others": {
+    "1": "Trap: the plants do not give up the soil; the animals are an additional source.",
+    "2": "Opposite: catching animals increases their supply of minerals.",
+    "3": "Not related: nothing is being kept safe here."
+   },
+   "rule": "For vocabulary in context, put each option into the sentence and check it against the ideas around it, not just the first meaning that comes to mind.",
+   "trap": {
+    "bad": "replaces",
+    "badNote": "Eating animals sounds like a whole new diet, so \"replaces\" feels natural.",
+    "good": "adds to",
+    "goodNote": "The soil is still a source; the animals are extra."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": "supplements"
+ },
+ {
+  "id": "R26-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they have found\" in paragraph 2 refers to",
+  "options": [
+   "habitats",
+   "most plants",
+   "minerals",
+   "carnivorous species"
+  ],
+  "answer": 3,
+  "explanation": "The clause \"because they have found another source\" explains why carnivorous species thrive, so \"they\" is carnivorous species.",
+  "ex": {
+   "hint": "who \"thrive\" because they found another source? → carnivorous species",
+   "evidence": "most plants grow poorly, but carnivorous species thrive because they have found another source of these minerals",
+   "keys": [
+    "carnivorous species thrive because they have found"
+   ],
+   "check": "Find the plural noun just before \"because\" that is the subject of \"thrive.\"",
+   "why": "The clause \"because they have found another source\" explains why carnivorous species thrive, so \"they\" is carnivorous species.",
+   "ws": [
+    [
+     "but",
+     "contrast: most plants fail, carnivorous species succeed"
+    ],
+    [
+     "because",
+     "gives the reason for the subject just named"
+    ]
+   ],
+   "others": {
+    "0": "Habitats are places; they cannot find a source of minerals.",
+    "1": "Opposite: most plants grow poorly precisely because they have no other source.",
+    "2": "The minerals are what is found, not what does the finding."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense in meaning and grammar. Test each option in place of the pronoun.",
+   "trap": {
+    "bad": "most plants",
+    "badNote": "\"Most plants\" is a plural subject in the same sentence.",
+    "good": "carnivorous species",
+    "goodNote": "Only the species that thrive have found another source."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": "they have found"
+ },
+ {
+  "id": "R26-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, carnivorous plants get their energy from",
+  "options": [
+   "the insects they digest",
+   "nitrogen in the soil",
+   "the nectar they produce",
+   "photosynthesis, as other green plants do"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the plants make their own food through photosynthesis and that the animals are fertilizer, not energy.",
+  "ex": {
+   "hint": "\"still make their own food through photosynthesis\" + animals \"not as a source of energy\" → photosynthesis",
+   "evidence": "These plants still make their own food through photosynthesis, just as other green plants do. The animals they catch serve as a kind of fertilizer, not as a source of energy.",
+   "keys": [
+    "make their own food through photosynthesis",
+    "not as a source of energy"
+   ],
+   "check": "Scan paragraph 2 for the word \"energy\" and read the sentence before it.",
+   "why": "The passage says the plants make their own food through photosynthesis and that the animals are fertilizer, not energy.",
+   "ws": [
+    [
+     "still",
+     "the plants keep doing what all green plants do"
+    ],
+    [
+     "not as a source of energy",
+     "rules out the insects as the energy source"
+    ]
+   ],
+   "others": {
+    "0": "Trap: the passage states that the animals are not a source of energy.",
+    "1": "Nitrogen is a mineral the soil lacks, and it is not described as energy.",
+    "2": "Nectar is used to attract insects; it is not where the plant gets energy."
+   },
+   "rule": "For stated detail questions, find the key word of the question in the passage and read the exact sentence; do not rely on what seems logical.",
+   "trap": {
+    "bad": "the insects they digest",
+    "badNote": "It seems logical that an animal-eating plant feeds on its prey for energy.",
+    "good": "photosynthesis",
+    "goodNote": "The prey is only fertilizer."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"glisten\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "drip",
+   "shine",
+   "harden",
+   "spread"
+  ],
+  "answer": 1,
+  "explanation": "Dew drops sparkle in the light, and the sundew's drops look the same, so \"glisten\" means shine.",
+  "ex": {
+   "hint": "drops that look \"like dew\" in the light → glisten = shine",
+   "evidence": "tiny hairs tipped with drops of sticky fluid that glisten like dew",
+   "keys": [
+    "glisten like dew"
+   ],
+   "check": "Think about how drops of dew look on a leaf in the morning.",
+   "why": "Dew drops sparkle in the light, and the sundew's drops look the same, so \"glisten\" means shine.",
+   "ws": [
+    [
+     "like dew",
+     "comparison that describes how the drops look"
+    ]
+   ],
+   "others": {
+    "0": "Trap: drops can drip, but the drops stay on the hairs and are compared to dew's look.",
+    "2": "The fluid stays sticky, so it does not harden.",
+    "3": "Nothing in the sentence says the drops move across the leaf."
+   },
+   "rule": "When a word is followed by a comparison such as \"like ...\", use the comparison to guess the meaning.",
+   "trap": {
+    "bad": "drip",
+    "badNote": "Drops of fluid are connected with dripping.",
+    "good": "shine",
+    "goodNote": "The comparison is to how dew looks, not how it moves."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": "glisten"
+ },
+ {
+  "id": "R26-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a way that carnivorous plants catch prey?",
+  "options": [
+   "Slippery leaves that hold a pool of liquid",
+   "Underwater bladders that suck in small animals",
+   "Drops of sticky fluid on tiny hairs",
+   "Hinged leaves that snap shut"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 describes pitcher plants, sundews and the Venus flytrap; no underwater bladders are mentioned.",
+  "ex": {
+   "hint": "pitfalls (pitcher) ✓ sticky flypapers (sundew) ✓ snap traps (flytrap) ✓ → bladders ✗",
+   "evidence": "Carnivorous plants catch their prey with specially modified leaves that work as pitfalls, sticky flypapers, or snap traps.",
+   "keys": [
+    "pitfalls, sticky flypapers, or snap traps"
+   ],
+   "check": "List the three trap types in paragraph 3 and cross off each option that matches one.",
+   "why": "Paragraph 3 describes pitcher plants, sundews and the Venus flytrap; no underwater bladders are mentioned.",
+   "ws": [
+    [
+     "pitfalls, sticky flypapers, or snap traps",
+     "the full list of trap types in the passage"
+    ],
+    [
+     "by contrast",
+     "moves from one trap type to the next"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: pitcher plants have a slippery rim and leaves partly filled with liquid.",
+    "2": "Mentioned: sundews have tiny hairs tipped with drops of sticky fluid.",
+    "3": "Mentioned: the Venus flytrap's two hinged lobes close quickly."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage and eliminate them; the one left is the answer.",
+   "trap": {
+    "bad": "Slippery leaves that hold a pool of liquid",
+    "badNote": "Its words differ from the passage, so it can look as if it is not mentioned.",
+    "good": "Underwater bladders",
+    "goodNote": "Pitcher plants match the first option in meaning; bladders appear nowhere."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why carnivorous plants need to catch animals?",
+  "options": [
+   "Paragraph 2",
+   "Paragraph 1",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 says the soil where the plants live is poor in nitrogen and other minerals, and that the animals they catch act as fertilizer.",
+  "ex": {
+   "hint": "why = soil poor in nitrogen → animals give minerals → paragraph 2",
+   "evidence": "where the soil is poor in nitrogen and other essential minerals",
+   "keys": [
+    "poor in nitrogen"
+   ],
+   "check": "Look for cause words (\"because\", \"poor in\") connected with the plants' need for animals.",
+   "why": "Paragraph 2 says the soil where the plants live is poor in nitrogen and other minerals, and that the animals they catch act as fertilizer.",
+   "ws": [
+    [
+     "because they have found another source",
+     "gives the reason the plants succeed"
+    ],
+    [
+     "a kind of fertilizer",
+     "states what the animals are for"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 only introduces the plants and says that they eat animals.",
+    "2": "Paragraph 3 explains how the traps work, not why they are needed.",
+    "3": "Paragraph 4 explains how prey is digested and why the plants grow slowly."
+   },
+   "rule": "For location questions, turn the question into key words and find the paragraph whose main job matches them.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "Paragraph 1 is where the plants are first said to eat animals.",
+    "good": "Paragraph 2",
+    "goodNote": "Saying that they eat animals is not the same as explaining why."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that carnivorous plants are rarely found in",
+  "options": [
+   "parts of the world outside Antarctica",
+   "places with few insects",
+   "rich soils with many other plants",
+   "bogs and swamps"
+  ],
+  "answer": 2,
+  "explanation": "If faster-growing plants easily crowd them out in fertile soil, carnivorous plants will seldom survive there.",
+  "ex": {
+   "hint": "traps cost energy → grow slowly → \"in fertile soil ... crowded out\" → rarely in rich soil",
+   "evidence": "carnivorous species generally grow slowly, and in fertile soil they are easily crowded out by faster-growing plants",
+   "keys": [
+    "in fertile soil they are easily crowded out"
+   ],
+   "check": "Find what happens to carnivorous plants when the soil is good.",
+   "why": "If faster-growing plants easily crowd them out in fertile soil, carnivorous plants will seldom survive there.",
+   "ws": [
+    [
+     "Because building and operating traps costs a lot of energy",
+     "the cause of their slow growth"
+    ],
+    [
+     "crowded out",
+     "they lose the competition in rich soil"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: paragraph 1 says they grow on every continent except Antarctica.",
+    "1": "The passage never says where insects are scarce; this goes beyond the text.",
+    "3": "Opposite: paragraph 2 says these plants usually live in bogs and swamps."
+   },
+   "rule": "An inference must follow from a specific sentence in the passage. Reject options that add new information.",
+   "trap": {
+    "bad": "places with few insects",
+    "badNote": "It seems logical that insect-eaters avoid places without insects.",
+    "good": "rich soils with many other plants",
+    "goodNote": "Only this idea is supported by a sentence in the passage."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the draining of wetlands can best be described as",
+  "options": [
+   "amused",
+   "indifferent",
+   "concerned",
+   "hopeful"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the situation unfortunate and says it threatens many species, which shows concern.",
+  "ex": {
+   "hint": "\"Unfortunately\" + \"threatened\" → concerned",
+   "evidence": "Unfortunately, many species are now threatened, as the wetlands they depend on are drained for farming and development.",
+   "keys": [
+    "Unfortunately",
+    "threatened"
+   ],
+   "check": "Look for attitude words such as adverbs at the start of the sentence.",
+   "why": "The author calls the situation unfortunate and says it threatens many species, which shows concern.",
+   "ws": [
+    [
+     "Unfortunately",
+     "signals a negative feeling about what follows"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the passage treats the loss of wetlands as funny.",
+    "1": "\"Unfortunately\" shows that the author cares, so the author is not indifferent.",
+    "3": "The author mentions no solution or improvement, so there is nothing hopeful."
+   },
+   "rule": "For tone questions, find words that show feeling (unfortunately, remarkably, sadly) and match them to the option.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "The sentence reports facts in a calm, neutral style.",
+    "good": "concerned",
+    "goodNote": "One word, \"Unfortunately,\" shows the author's feeling."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how pitcher plants produce their nectar",
+   "efforts to protect carnivorous plants and their wetlands",
+   "the life cycle of the insects that plants catch",
+   "the contents of Darwin's book on carnivorous plants"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by raising the problem of threatened species and drained wetlands, so the next paragraph most likely turns to ways of protecting them.",
+  "ex": {
+   "hint": "last sentence = species threatened by draining of wetlands → next: protection efforts",
+   "evidence": "Unfortunately, many species are now threatened, as the wetlands they depend on are drained for farming and development.",
+   "keys": [
+    "many species are now threatened"
+   ],
+   "check": "Read the last sentence of the passage; the next paragraph usually continues its idea.",
+   "why": "The passage ends by raising the problem of threatened species and drained wetlands, so the next paragraph most likely turns to ways of protecting them.",
+   "ws": [
+    [
+     "now threatened",
+     "introduces a problem that a following paragraph would address"
+    ]
+   ],
+   "others": {
+    "0": "Pitcher plants were covered in paragraph 3; the passage has moved past traps.",
+    "2": "The passage is about the plants, and insects are only their prey.",
+    "3": "Darwin's book is mentioned once in paragraph 1 and is not returned to."
+   },
+   "rule": "For following-topic questions, base your answer on the final sentence or two, not on earlier paragraphs.",
+   "trap": {
+    "bad": "how pitcher plants produce their nectar",
+    "badNote": "Pitcher plants are an interesting detail already in the passage.",
+    "good": "protecting threatened plants",
+    "goodNote": "The passage ends on the threat, so a solution comes next."
+   }
+  },
+  "passage": "R26-P2",
+  "highlight": null
+ },
+ {
+  "id": "R26-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why seeds need sunlight and water in order to sprout",
+   "How the coconut palm spread to remote tropical islands",
+   "The ways in which seeds are carried away from the parent plant",
+   "The competition between young plants and their parent plants"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces seed dispersal and lists its three agents, and paragraphs 2-4 describe wind, water and animals in turn, so the whole passage is about how seeds are carried away from the parent.",
+  "ex": {
+   "hint": "Topic sentence of paragraph 1 + one agent per paragraph (wind, water, animals) → how seeds travel",
+   "evidence": "Botanists generally group the methods of dispersal according to the agent that does the carrying: wind, water, or animals.",
+   "keys": [
+    "methods of dispersal",
+    "wind, water, or animals"
+   ],
+   "check": "Read the first paragraph and the first sentence of each later paragraph to find the idea that covers all of them.",
+   "why": "Paragraph 1 introduces seed dispersal and lists its three agents, and paragraphs 2-4 describe wind, water and animals in turn, so the whole passage is about how seeds are carried away from the parent.",
+   "ws": [
+    [
+     "seed dispersal",
+     "the key term the whole passage explains"
+    ],
+    [
+     "wind, water, or animals",
+     "preview of the three body paragraphs"
+    ]
+   ],
+   "others": {
+    "0": "Sunlight and water are mentioned only as things seedlings compete for; the passage does not explain how seeds sprout.",
+    "1": "The coconut palm is one example in paragraph 3, too narrow for the whole passage.",
+    "3": "Competition with the parent is given in paragraph 1 only as the reason dispersal matters, not as the main subject."
+   },
+   "rule": "A main-idea answer must cover every paragraph; options that match only one example or one paragraph are too narrow.",
+   "trap": {
+    "bad": "How the coconut palm spread to remote tropical islands",
+    "badNote": "It is a vivid, specific detail that is easy to remember.",
+    "good": "The ways seeds are carried away from the parent",
+    "goodNote": "Wind, water and animals each get a paragraph, so the topic is dispersal as a whole."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": null
+ },
+ {
+  "id": "R26-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"considerable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "significant",
+   "measured",
+   "careful",
+   "surprising"
+  ],
+  "answer": 0,
+  "explanation": "The contrast with 'cannot walk away' shows the distances are large, and 'significant' means large or important in amount.",
+  "ex": {
+   "hint": "considerable distances → large distances → significant",
+   "evidence": "yet most species manage to spread their offspring over considerable distances",
+   "keys": [
+    "considerable distances"
+   ],
+   "check": "Ask what kind of distance a plant that cannot move would need to 'manage' to spread its seeds over.",
+   "why": "The contrast with 'cannot walk away' shows the distances are large, and 'significant' means large or important in amount.",
+   "ws": [
+    [
+     "yet",
+     "contrast: plants cannot move, yet they spread seeds far"
+    ],
+    [
+     "farther away",
+     "paragraph 1 stresses seeds going far from the parent"
+    ]
+   ],
+   "others": {
+    "1": "'Measured' means exactly counted or calm; the sentence says nothing about measuring the distances.",
+    "2": "'Careful' is a trap from 'considerate'; 'considerable' is about size, not about care.",
+    "3": "The passage does not present the distances as unexpected, only as large."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "careful",
+    "badNote": "It looks like 'considerate', which means thoughtful.",
+    "good": "significant",
+    "goodNote": "'Considerable' describes a large amount or size."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": "considerable"
+ },
+ {
+  "id": "R26-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, the feathery tuft of the dandelion seed and the wings of the maple seed both help seeds to",
+  "options": [
+   "attach to animals that pass by",
+   "stay in the air for a longer time",
+   "sink quickly into the soil",
+   "float on the surface of streams"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph says these structures slow the seed's fall so that air currents can carry it farther, which means the seed stays in the air longer.",
+  "ex": {
+   "hint": "structures that slow their fall → seeds stay airborne longer",
+   "evidence": "many have structures that slow their fall so that air currents can carry them farther",
+   "keys": [
+    "slow their fall",
+    "carry them farther"
+   ],
+   "check": "Find the sentence in paragraph 2 that says what these seed structures do.",
+   "why": "The paragraph says these structures slow the seed's fall so that air currents can carry it farther, which means the seed stays in the air longer.",
+   "ws": [
+    [
+     "acts like a tiny parachute",
+     "a parachute slows falling"
+    ],
+    [
+     "spins like a helicopter blade",
+     "spinning slows the descent"
+    ]
+   ],
+   "others": {
+    "0": "Attaching to animals is what burrs do in paragraph 4, not dandelion or maple seeds.",
+    "2": "The structures slow the fall; they do not make seeds sink quickly.",
+    "3": "Floating on water is the coconut's method in paragraph 3."
+   },
+   "rule": "For stated-detail questions, locate the exact sentence and choose the option that restates it; reject details borrowed from other paragraphs.",
+   "trap": {
+    "bad": "float on the surface of streams",
+    "badNote": "'Float' sounds like 'drift', which appears in the same paragraph.",
+    "good": "stay in the air for a longer time",
+    "goodNote": "The paragraph says the structures slow their fall."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": null
+ },
+ {
+  "id": "R26-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"indiscriminate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "powerful",
+   "short-lived",
+   "unselective",
+   "gentle"
+  ],
+  "answer": 2,
+  "explanation": "The wind drops seeds wherever it dies down, good spot or bad, so it does not choose where seeds land; it is unselective.",
+  "ex": {
+   "hint": "indiscriminate carrier → drops seeds wherever → does not choose → unselective",
+   "evidence": "Wind, however, is an indiscriminate carrier. It drops seeds wherever it happens to die down",
+   "keys": [
+    "indiscriminate carrier",
+    "wherever it happens to die down"
+   ],
+   "check": "Read the next sentence, which explains what kind of carrier the wind is.",
+   "why": "The wind drops seeds wherever it dies down, good spot or bad, so it does not choose where seeds land; it is unselective.",
+   "ws": [
+    [
+     "wherever",
+     "no choice of place"
+    ],
+    [
+     "however",
+     "turns from the wind's advantages to its weakness"
+    ]
+   ],
+   "others": {
+    "0": "The sentence is about where the wind drops seeds, not about its strength.",
+    "1": "Nothing in the paragraph says the wind lasts only a short time.",
+    "3": "The paragraph gives no sign that the wind is mild; 'indiscriminate' is about where seeds land, not how softly."
+   },
+   "rule": "When a hard word is followed by an explaining sentence, use that sentence as a definition clue.",
+   "trap": {
+    "bad": "gentle",
+    "badNote": "Light seeds floating on the air suggest a soft wind.",
+    "good": "unselective",
+    "goodNote": "'Wherever it happens to die down' shows the wind does not choose."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": "indiscriminate"
+ },
+ {
+  "id": "R26-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"where they may lodge\" in paragraph 3 refers to",
+  "options": [
+   "streams",
+   "remote tropical islands",
+   "mud banks",
+   "the seeds of many other species"
+  ],
+  "answer": 3,
+  "explanation": "The seeds are the subject of the sentence; they drop into the current, are carried downstream and may then lodge in mud banks.",
+  "ex": {
+   "hint": "they may lodge in mud banks → something carried downstream → the seeds",
+   "evidence": "the seeds of many other species drop into the current and are carried downstream, where they may lodge in mud banks",
+   "keys": [
+    "the seeds of many other species",
+    "where they may lodge"
+   ],
+   "check": "Find the plural noun earlier in the same sentence that is carried downstream and could get stuck in mud.",
+   "why": "The seeds are the subject of the sentence; they drop into the current, are carried downstream and may then lodge in mud banks.",
+   "ws": [
+    [
+     "are carried downstream",
+     "what moves with the current before lodging"
+    ],
+    [
+     "lodge in",
+     "become stuck somewhere"
+    ]
+   ],
+   "others": {
+    "0": "Streams carry the seeds; streams themselves do not lodge in mud banks.",
+    "1": "Remote tropical islands are in the previous sentence about coconuts and cannot lodge anywhere.",
+    "2": "Mud banks are where the seeds lodge, so they cannot be what lodges in mud banks."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and keep the one that makes sense with the verb.",
+   "trap": {
+    "bad": "mud banks",
+    "badNote": "It is the plural noun closest to the pronoun.",
+    "good": "the seeds of many other species",
+    "goodNote": "Only seeds can be carried downstream and then lodge in mud."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": "where they may lodge"
+ },
+ {
+  "id": "R26-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"remote tropical islands\" in paragraph 3?",
+  "options": [
+   "To contrast coastal plants with plants that grow along rivers",
+   "To illustrate how far floating coconuts are able to travel",
+   "To show that people carried coconut palms to new places",
+   "To suggest that few plant species grow on isolated islands"
+  ],
+  "answer": 1,
+  "explanation": "The author uses the islands as evidence of the coconut's ability to float for long periods: palms grow on distant islands even though no one planted them there.",
+  "ex": {
+   "hint": "float for weeks or months → palms on remote islands no one planted → example of long-distance travel by water",
+   "evidence": "This ability helps explain why coconut palms line the beaches of remote tropical islands that no person ever planted.",
+   "keys": [
+    "This ability helps explain",
+    "no person ever planted"
+   ],
+   "check": "Ask what 'this ability' refers to and what the islands prove about it.",
+   "why": "The author uses the islands as evidence of the coconut's ability to float for long periods: palms grow on distant islands even though no one planted them there.",
+   "ws": [
+    [
+     "This ability",
+     "points back to floating for weeks or months"
+    ],
+    [
+     "helps explain",
+     "the islands are evidence for the point"
+    ]
+   ],
+   "others": {
+    "0": "River plants are discussed in the next sentence, but the islands are not used to draw a contrast.",
+    "2": "The author says no person planted the palms, the opposite of this option.",
+    "3": "The passage says nothing about how many species grow on islands."
+   },
+   "rule": "For author's-purpose questions, ask what point the detail supports; it is usually an example of the sentence just before it.",
+   "trap": {
+    "bad": "To show that people carried coconut palms to new places",
+    "badNote": "It mentions spreading palms to new places.",
+    "good": "To illustrate how far floating coconuts can travel",
+    "goodNote": "'No person ever planted' rules out people; the sea did it."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": "remote tropical islands"
+ },
+ {
+  "id": "R26-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned in paragraph 4 as ways in which animals disperse seeds EXCEPT",
+  "options": [
+   "building seeds into their nests",
+   "eating fruit that contains seeds",
+   "carrying seeds caught in their fur",
+   "burying nuts to eat at a later time"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 mentions eating fruit, burrs catching in fur and burying nuts, but it never says that animals build seeds into their nests.",
+  "ex": {
+   "hint": "Check each option in paragraph 4: eat fruit ✓, burrs in fur ✓, bury nuts ✓, nests ✗",
+   "evidence": "When a bird or mammal eats the fruit, the seeds pass through its digestive tract unharmed and are deposited later, often far from the parent. Other seeds travel on the outside of animals: burrs are covered with tiny hooks that catch in fur or feathers. Squirrels and jays, meanwhile, bury nuts and acorns in scattered hiding places to eat during winter.",
+   "keys": [
+    "eats the fruit",
+    "catch in fur or feathers",
+    "bury nuts and acorns"
+   ],
+   "check": "Scan paragraph 4 for each option and cross out the three you can find.",
+   "why": "Paragraph 4 mentions eating fruit, burrs catching in fur and burying nuts, but it never says that animals build seeds into their nests.",
+   "ws": [
+    [
+     "Other seeds",
+     "signals the second method"
+    ],
+    [
+     "meanwhile",
+     "signals the third method"
+    ]
+   ],
+   "others": {
+    "1": "Stated: a bird or mammal eats the fruit and the seeds pass through unharmed.",
+    "2": "Stated: burrs have tiny hooks that catch in fur or feathers.",
+    "3": "Stated: squirrels and jays bury nuts and acorns to eat during winter."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage and choose the one left over; do not pick an option just because it sounds less likely.",
+   "trap": {
+    "bad": "carrying seeds caught in their fur",
+    "badNote": "'Fur' is a small detail inside the burr sentence and is easy to miss.",
+    "good": "building seeds into their nests",
+    "goodNote": "Nests are never mentioned in the paragraph."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": null
+ },
+ {
+  "id": "R26-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the sweet, brightly colored fruit of many plants mainly serves to",
+  "options": [
+   "protect the seeds from being eaten",
+   "feed the young plant after it sprouts",
+   "keep the seeds afloat in rivers",
+   "attract animals that will carry the seeds away"
+  ],
+  "answer": 3,
+  "explanation": "The fruit is sweet and colorful, animals eat it, and the seeds end up far from the parent, so the fruit's role is to lure animals that will transport the seeds.",
+  "ex": {
+   "hint": "sweet + brightly colored → appeals to animals → animals eat fruit → seeds deposited far away",
+   "evidence": "Many plants wrap their seeds in sweet, brightly colored fruit. When a bird or mammal eats the fruit, the seeds pass through its digestive tract unharmed and are deposited later, often far from the parent",
+   "keys": [
+    "sweet, brightly colored fruit",
+    "eats the fruit",
+    "far from the parent"
+   ],
+   "check": "Connect the fruit's qualities with what happens when an animal eats it.",
+   "why": "The fruit is sweet and colorful, animals eat it, and the seeds end up far from the parent, so the fruit's role is to lure animals that will transport the seeds.",
+   "ws": [
+    [
+     "sweet, brightly colored",
+     "qualities that appeal to birds and mammals"
+    ],
+    [
+     "far from the parent",
+     "the result the plant gains"
+    ]
+   ],
+   "others": {
+    "0": "The fruit invites animals to eat it, seeds and all; it does not keep the seeds from being eaten.",
+    "1": "The passage says animals eat the fruit, so it is gone before the seed sprouts; nothing says it feeds the young plant.",
+    "2": "Floating is the coconut's method in paragraph 3, not the purpose of sweet fruit."
+   },
+   "rule": "For inference questions, combine two stated facts to reach a conclusion the passage clearly supports but does not state word for word.",
+   "trap": {
+    "bad": "feed the young plant after it sprouts",
+    "badNote": "Fruit seems like a natural food store for the seed.",
+    "good": "attract animals that will carry the seeds away",
+    "goodNote": "The fruit is eaten by the animal, which then carries the seeds far from the parent."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": null
+ },
+ {
+  "id": "R26-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"retrieve\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "count",
+   "sort",
+   "get back",
+   "hide"
+  ],
+  "answer": 2,
+  "explanation": "The animals bury nuts to eat later; the ones they never get back stay in the ground and sprout, so 'retrieve' means 'get back'.",
+  "ex": {
+   "hint": "bury nuts to eat later → fail to retrieve → fail to get them back → nuts sprout",
+   "evidence": "bury nuts and acorns in scattered hiding places to eat during winter. Any nuts they fail to retrieve may sprout the following spring",
+   "keys": [
+    "to eat during winter",
+    "fail to retrieve",
+    "may sprout"
+   ],
+   "check": "Think about what must happen to a buried nut before the animal can eat it in winter.",
+   "why": "The animals bury nuts to eat later; the ones they never get back stay in the ground and sprout, so 'retrieve' means 'get back'.",
+   "ws": [
+    [
+     "fail to",
+     "the nuts left in the ground"
+    ],
+    [
+     "may sprout the following spring",
+     "result of not getting the nuts back"
+    ]
+   ],
+   "others": {
+    "0": "Counting nuts would not decide whether they stay in the ground and sprout.",
+    "1": "Sorting the nuts would not decide whether they stay in the ground and sprout; the sentence is about finding them again.",
+    "3": "Hiding is what the animals already did when they buried the nuts; this is the earlier step."
+   },
+   "rule": "For vocabulary questions, use the cause-and-result logic of the sentence, not just words nearby.",
+   "trap": {
+    "bad": "hide",
+    "badNote": "'Hiding places' appears just before the word.",
+    "good": "get back",
+    "goodNote": "Nuts they do not get back stay buried and sprout."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": "retrieve"
+ },
+ {
+  "id": "R26-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the methods of seed dispersal described in the passage can best be described as",
+  "options": [
+   "skeptical",
+   "indifferent",
+   "alarmed",
+   "appreciative"
+  ],
+  "answer": 3,
+  "explanation": "The author calls the methods 'ingenious' and animal transport 'remarkably reliable', words that show admiration for how plants spread their seeds.",
+  "ex": {
+   "hint": "ingenious + remarkably reliable → positive, admiring → appreciative",
+   "evidence": "Animals disperse seeds in several ingenious ways.",
+   "keys": [
+    "ingenious"
+   ],
+   "check": "Look for evaluative adjectives and adverbs the author uses about the methods.",
+   "why": "The author calls the methods 'ingenious' and animal transport 'remarkably reliable', words that show admiration for how plants spread their seeds.",
+   "ws": [
+    [
+     "ingenious",
+     "clever and admirable"
+    ],
+    [
+     "remarkably reliable",
+     "positive judgment"
+    ]
+   ],
+   "others": {
+    "0": "The author never doubts that the methods work; the facts are presented as well established.",
+    "1": "Words such as 'ingenious' and 'remarkably' show the author is not neutral or uninterested.",
+    "2": "Even the seeds that wind drops on bare rock are described calmly, with no sense of danger or worry."
+   },
+   "rule": "For tone questions, collect the writer's value words (adjectives, adverbs) and match their overall direction: positive, negative or neutral.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "Textbook passages are often neutral, so this seems safe.",
+    "good": "appreciative",
+    "goodNote": "'Ingenious' and 'remarkably reliable' are clearly positive."
+   }
+  },
+  "passage": "R26-P3",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why bristlecone pines are in danger of disappearing from western mountains",
+   "How one scientist discovered the oldest known tree in the world",
+   "The long lives of bristlecone pines and how tree rings reveal their age",
+   "The effects of drought on the growth of mountain forests"
+  ],
+  "answer": 2,
+  "explanation": "The passage first describes how old bristlecone pines are and why they survive so long, then explains how scientists count and match rings to date them; this option covers both halves.",
+  "ex": {
+   "hint": "P1 age of the trees → P2 why they live long → P3-P4 tree rings date them",
+   "evidence": "Determining the age of such a tree depends on dendrochronology, the study of annual growth rings.",
+   "keys": [
+    "Determining the age of such a tree",
+    "annual growth rings"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage first describes how old bristlecone pines are and why they survive so long, then explains how scientists count and match rings to date them; this option covers both halves.",
+   "ws": [
+    [
+     "such a tree",
+     "links the ancient trees of paragraphs 1-2 to the dating method of paragraphs 3-4"
+    ],
+    [
+     "Ring width, however",
+     "the topic of rings continues into the last paragraph"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says the trees are in danger; it explains why they survive.",
+    "1": "No single scientist or discovery is described; Methuselah is only an example.",
+    "3": "Drought is mentioned only as one cause of narrow rings and damage; it is too narrow a topic."
+   },
+   "rule": "The main idea must cover the whole passage, not just one paragraph or one detail.",
+   "trap": {
+    "bad": "How one scientist discovered the oldest known tree",
+    "badNote": "Methuselah, the oldest tree, is named in paragraph 1, so the option sounds familiar.",
+    "good": "Long lives of bristlecones + tree-ring dating",
+    "goodNote": "Two paragraphs on the trees and two on the rings: the answer must include both."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why is the exact location of Methuselah kept secret?",
+  "options": [
+   "To protect the tree from people who might damage it",
+   "To prevent scientists from taking too many core samples",
+   "To keep tourists from disturbing rare wildlife on the slopes",
+   "To avoid disputes over which tree is actually the oldest"
+  ],
+  "answer": 0,
+  "explanation": "Vandals and souvenir hunters are people who might harm the tree, so the secret location protects it from them.",
+  "ex": {
+   "hint": "\"kept secret to protect it from vandals and souvenir hunters\" → protect it from people",
+   "evidence": "Its precise location has been kept secret to protect it from vandals and souvenir hunters.",
+   "keys": [
+    "kept secret",
+    "to protect it from vandals and souvenir hunters"
+   ],
+   "check": "Find the word \"secret\" in paragraph 1 and read the purpose phrase after \"to\".",
+   "why": "Vandals and souvenir hunters are people who might harm the tree, so the secret location protects it from them.",
+   "ws": [
+    [
+     "to protect it from",
+     "signals the purpose of keeping the location secret"
+    ]
+   ],
+   "others": {
+    "1": "Scientists and core samples appear in paragraph 3, not as the reason for the secret.",
+    "2": "Wildlife is never mentioned; the thing protected is the tree itself.",
+    "3": "The passage mentions no dispute about which tree is oldest."
+   },
+   "rule": "For stated detail questions, find the sentence in the passage that answers the question and choose the option that restates it.",
+   "trap": {
+    "bad": "prevent scientists from taking too many core samples",
+    "badNote": "Taking samples is discussed later, so it seems like a possible threat.",
+    "good": "protect the tree from people who might damage it",
+    "goodNote": "Vandals and souvenir hunters = people who might damage it."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"scant\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "abundant",
+   "seasonal",
+   "unpredictable",
+   "meager"
+  ],
+  "answer": 3,
+  "explanation": "Scant rainfall is a harsh condition that slows growth, like thin soils and a brief season, so it means very little, or meager.",
+  "ex": {
+   "hint": "\"scant rainfall\" + \"force ... to grow extremely slowly\" → very little rain → meager",
+   "evidence": "Thin soils, a brief growing season, and scant rainfall force bristlecones to grow extremely slowly",
+   "keys": [
+    "Thin soils, a brief growing season",
+    "scant rainfall",
+    "grow extremely slowly"
+   ],
+   "check": "Look at the other items in the list: thin and brief both mean \"not much\".",
+   "why": "Scant rainfall is a harsh condition that slows growth, like thin soils and a brief season, so it means very little, or meager.",
+   "ws": [
+    [
+     "harsh surroundings",
+     "the list describes poor, difficult conditions"
+    ],
+    [
+     "grow extremely slowly",
+     "the result of too little of something"
+    ]
+   ],
+   "others": {
+    "0": "Abundant means plentiful, the opposite of a harsh condition that slows growth.",
+    "1": "Seasonal describes timing, not amount; the list is about scarcity.",
+    "2": "Unpredictable describes variation, but the sentence says the rain is simply too little."
+   },
+   "rule": "For vocabulary questions, reread the sentence, replace the word with each option, and keep the one that fits the meaning of the context.",
+   "trap": {
+    "bad": "seasonal",
+    "badNote": "\"growing season\" appears just before the word, so a season-related meaning seems to fit.",
+    "good": "meager",
+    "goodNote": "Thin, brief, scant: all three mean there is not much."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": "scant"
+ },
+ {
+  "id": "R26-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as helping bristlecone pines live so long?",
+  "options": [
+   "Wood that is dense and full of resin",
+   "Shelter from wind provided by taller nearby trees",
+   "A shortage of plants that could fuel fires",
+   "The ability to let parts of the trunk die"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 mentions resin-filled wood, little fuel for wildfires and trunks that die back in sections, but it never mentions shelter from taller trees; in fact, it says few plants survive on the barren slopes.",
+  "ex": {
+   "hint": "Resin wood ✓, little fuel for fires ✓, trunk dies back ✓ → shelter from nearby trees never mentioned",
+   "evidence": "Moreover, few plants survive on such barren slopes, so there is little fuel for wildfires.",
+   "keys": [
+    "few plants survive on such barren slopes",
+    "little fuel for wildfires"
+   ],
+   "check": "Check each option against paragraph 2 and cross out the three that are there.",
+   "why": "Paragraph 2 mentions resin-filled wood, little fuel for wildfires and trunks that die back in sections, but it never mentions shelter from taller trees; in fact, it says few plants survive on the barren slopes.",
+   "ws": [
+    [
+     "Moreover",
+     "adds a second reason: little fuel for wildfires"
+    ],
+    [
+     "can allow sections of its trunk to die back",
+     "a third reason: parts of the trunk die"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the wood is \"unusually dense, saturated with resin.\"",
+    "2": "Stated: \"few plants survive\" there, \"so there is little fuel for wildfires.\"",
+    "3": "Stated: the tree can \"allow sections of its trunk to die back.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that the passage states and choose the one left over.",
+   "trap": {
+    "bad": "A shortage of plants that could fuel fires",
+    "badNote": "A lack of plants sounds like a disadvantage, so readers think it cannot be a reason for long life.",
+    "good": "Shelter from wind provided by taller nearby trees",
+    "goodNote": "Few plants survive on the barren slopes, so there are no taller trees to give shelter."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in the phrase \"its trunk\" in paragraph 2 refers to",
+  "options": [
+   "drought",
+   "the bristlecone",
+   "a narrow strip of living bark",
+   "the remaining branches"
+  ],
+  "answer": 1,
+  "explanation": "The subject of the clause is the bristlecone, and it is the tree that has a trunk, so \"its\" means the bristlecone's.",
+  "ex": {
+   "hint": "\"the bristlecone can allow sections of its trunk to die back\" → the bristlecone's trunk",
+   "evidence": "the bristlecone can allow sections of its trunk to die back while a narrow strip of living bark continues to nourish the remaining branches",
+   "keys": [
+    "the bristlecone can allow",
+    "its trunk"
+   ],
+   "check": "Find the subject of the clause that contains \"its trunk\" and ask whose trunk it is.",
+   "why": "The subject of the clause is the bristlecone, and it is the tree that has a trunk, so \"its\" means the bristlecone's.",
+   "ws": [
+    [
+     "the bristlecone can allow",
+     "the subject, owner of the trunk"
+    ]
+   ],
+   "others": {
+    "0": "Drought damages the tree but has no trunk.",
+    "2": "The strip of bark is part of the trunk, not its owner.",
+    "3": "Branches grow from the trunk; they do not have a trunk."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun; only one fits both grammar and meaning.",
+   "trap": {
+    "bad": "a narrow strip of living bark",
+    "badNote": "It is the nearest noun phrase after the pronoun, so it looks connected.",
+    "good": "the bristlecone",
+    "goodNote": "Only a tree has a trunk: the bristlecone's trunk."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": "its trunk"
+ },
+ {
+  "id": "R26-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a very old bristlecone pine",
+  "options": [
+   "grows faster than younger trees of the same kind",
+   "is usually killed by the first wildfire that reaches it",
+   "has more living bark than most other pines",
+   "may look nearly dead even though it is still alive"
+  ],
+  "answer": 3,
+  "explanation": "If an old tree is mostly lifeless wood but a strip of living bark still feeds its branches, it can appear almost dead while it is in fact alive.",
+  "ex": {
+   "hint": "Only \"a narrow strip of living bark\" + \"largely of weathered, lifeless wood\" → looks dead but lives",
+   "evidence": "Many of the oldest individuals thus consist largely of weathered, lifeless wood.",
+   "keys": [
+    "the oldest individuals",
+    "largely of weathered, lifeless wood"
+   ],
+   "check": "Combine the last two sentences of paragraph 2: a living strip of bark and mostly lifeless wood.",
+   "why": "If an old tree is mostly lifeless wood but a strip of living bark still feeds its branches, it can appear almost dead while it is in fact alive.",
+   "ws": [
+    [
+     "a narrow strip of living bark",
+     "only a small part is alive"
+    ],
+    [
+     "thus",
+     "introduces the result: mostly lifeless wood"
+    ]
+   ],
+   "others": {
+    "0": "The passage says bristlecones grow extremely slowly; nothing says old trees grow faster.",
+    "1": "The passage says there is little fuel for wildfires, which suggests fire rarely reaches them.",
+    "2": "Only a narrow strip of bark is alive, so it has less living bark, not more."
+   },
+   "rule": "For inference questions, choose the option that must be true based on the stated facts, not one that merely uses words from the passage.",
+   "trap": {
+    "bad": "is usually killed by the first wildfire",
+    "badNote": "Wildfires are mentioned in the same paragraph, so the option seems connected.",
+    "good": "may look nearly dead but is still alive",
+    "goodNote": "Mostly lifeless wood + a living strip of bark = alive but looks dead."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"extract\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "measure",
+   "examine",
+   "remove",
+   "insert"
+  ],
+  "answer": 2,
+  "explanation": "Researchers use a hollow drill to take a core out of the trunk, so extract means remove.",
+  "ex": {
+   "hint": "\"extract a slender core from the trunk\" → take it out → remove",
+   "evidence": "researchers extract a slender core from the trunk with a hollow drill called an increment borer",
+   "keys": [
+    "extract a slender core from the trunk",
+    "hollow drill"
+   ],
+   "check": "Notice \"from the trunk\": the core comes out of the tree.",
+   "why": "Researchers use a hollow drill to take a core out of the trunk, so extract means remove.",
+   "ws": [
+    [
+     "from the trunk",
+     "movement out of something"
+    ],
+    [
+     "Counting the rings on this thin sample",
+     "the core is now outside the tree to be counted"
+    ]
+   ],
+   "others": {
+    "0": "The rings are counted after the core is taken; extracting is not measuring.",
+    "1": "Examining happens later, when the rings are counted.",
+    "3": "Insert means put in; the drill goes in, but the core comes out."
+   },
+   "rule": "For vocabulary questions, reread the sentence, replace the word with each option, and keep the one that fits the meaning of the context.",
+   "trap": {
+    "bad": "insert",
+    "badNote": "A drill goes into the trunk, so \"put in\" seems to fit.",
+    "good": "remove",
+    "goodNote": "The object of extract is the core, and the core is taken out."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": "extract"
+ },
+ {
+  "id": "R26-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what makes each annual ring distinguishable?",
+  "options": [
+   "The sharp change from one year's dark wood to the next year's pale wood",
+   "The large amount of resin that collects in the spring wood",
+   "The porous wood that forms late in the growing season",
+   "The unusual width of the rings formed in dry years"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the sharp boundary between dark late-season wood and the following year's light wood is what makes each ring stand out.",
+  "ex": {
+   "hint": "\"sharp boundary between one year's dark wood and the next year's light wood\" → the clear change",
+   "evidence": "The sharp boundary between one year's dark wood and the next year's light wood makes each ring distinguishable.",
+   "keys": [
+    "The sharp boundary",
+    "makes each ring distinguishable"
+   ],
+   "check": "Find \"distinguishable\" in paragraph 3 and read its subject.",
+   "why": "The passage says the sharp boundary between dark late-season wood and the following year's light wood is what makes each ring stand out.",
+   "ws": [
+    [
+     "makes each ring distinguishable",
+     "states the cause directly"
+    ]
+   ],
+   "others": {
+    "1": "Resin is described in paragraph 2 as a feature of dense wood, not as the mark of a ring.",
+    "2": "Reversed: the porous wood forms in spring; late-season wood is darker and denser.",
+    "3": "Dry years produce narrow rings, not unusually wide ones."
+   },
+   "rule": "For stated detail questions, find the sentence in the passage that answers the question and choose the option that restates it.",
+   "trap": {
+    "bad": "The porous wood that forms late in the growing season",
+    "badNote": "Both \"porous\" and \"late in the season\" appear in the passage, but in different parts of the sentence.",
+    "good": "The sharp change from dark wood to pale wood",
+    "goodNote": "Spring = pale and porous; late season = dark and dense; the boundary between them marks the ring."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"painstaking\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "painful",
+   "preliminary",
+   "expensive",
+   "meticulous"
+  ],
+  "answer": 3,
+  "explanation": "Matching ring patterns year by year over thousands of years requires great care and attention to detail, so painstaking means meticulous.",
+  "ex": {
+   "hint": "\"painstaking comparisons\" that build \"a continuous ... chronology\" → very careful → meticulous",
+   "evidence": "Through painstaking comparisons of this kind, researchers have assembled a continuous bristlecone chronology far longer than the life of any single tree.",
+   "keys": [
+    "painstaking comparisons",
+    "a continuous bristlecone chronology"
+   ],
+   "check": "Ask what kind of comparisons could link thousands of years of ring patterns without a gap.",
+   "why": "Matching ring patterns year by year over thousands of years requires great care and attention to detail, so painstaking means meticulous.",
+   "ws": [
+    [
+     "continuous",
+     "no gaps, so the work must be done with great care"
+    ],
+    [
+     "By matching these patterns",
+     "detailed, careful comparison"
+    ]
+   ],
+   "others": {
+    "0": "Painful is a sound-alike trap; the comparisons do not hurt anyone.",
+    "1": "Preliminary means early or introductory, but these comparisons produced the finished chronology.",
+    "2": "Nothing in the passage refers to cost."
+   },
+   "rule": "For vocabulary questions, reread the sentence, replace the word with each option, and keep the one that fits the meaning of the context.",
+   "trap": {
+    "bad": "painful",
+    "badNote": "The word begins with \"pain,\" so it looks related to pain.",
+    "good": "meticulous",
+    "goodNote": "Painstaking = taking great pains, that is, taking great care."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": "painstaking"
+ },
+ {
+  "id": "R26-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the tree called Methuselah was first discovered",
+   "how tree-ring records help scientists who date materials by radiocarbon",
+   "why bristlecone pines grow so slowly on barren slopes",
+   "how an increment borer is designed and operated"
+  ],
+  "answer": 1,
+  "explanation": "The final sentence introduces a new use of the ring records, for scientists who date ancient materials by radiocarbon, without explaining it, so the next paragraph most likely explains that use.",
+  "ex": {
+   "hint": "Last sentence: records \"valuable to scientists in other fields\" ... \"measuring radiocarbon\" → next: radiocarbon",
+   "evidence": "Such long records have also proved valuable to scientists in other fields, most notably those who determine the age of ancient materials by measuring radiocarbon.",
+   "keys": [
+    "valuable to scientists in other fields",
+    "measuring radiocarbon"
+   ],
+   "check": "Read the last sentence of the passage and see which new idea it introduces but does not explain.",
+   "why": "The final sentence introduces a new use of the ring records, for scientists who date ancient materials by radiocarbon, without explaining it, so the next paragraph most likely explains that use.",
+   "ws": [
+    [
+     "have also proved valuable",
+     "introduces a new topic to be developed"
+    ],
+    [
+     "most notably",
+     "points to the specific example that comes next"
+    ]
+   ],
+   "others": {
+    "0": "Methuselah was discussed in paragraph 1; the passage has moved on.",
+    "2": "Slow growth was already explained in paragraph 2.",
+    "3": "The increment borer was covered briefly in paragraph 3; the last sentence points elsewhere."
+   },
+   "rule": "For following-topic questions, the last sentence usually introduces the next topic; choose the idea it mentions but does not yet explain.",
+   "trap": {
+    "bad": "why bristlecone pines grow so slowly",
+    "badNote": "It is an important idea of the passage, so it seems worth continuing.",
+    "good": "tree rings and radiocarbon dating",
+    "goodNote": "The last sentence opens a new topic: radiocarbon dating."
+   }
+  },
+  "passage": "R26-P4",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How insects use chemical cues to locate the plants they feed on",
+   "Why mycorrhizal fungi are essential to the survival of forests",
+   "Experiments proving that trees deliberately feed their seedlings",
+   "Two proposed channels of plant communication and their support"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 names two channels of plant communication; paragraph 2 covers the airborne one, and paragraphs 3 and 4 cover the fungal one and the doubts about it.",
+  "ex": {
+   "hint": "Two channels → air (well documented) + fungi (murkier, debated) → whole passage",
+   "evidence": "Two channels have attracted particular attention: chemicals released into the air and the threadlike fungi that entwine the roots of many species beneath the soil.",
+   "keys": [
+    "Two channels",
+    "chemicals released into the air",
+    "threadlike fungi"
+   ],
+   "check": "Find the sentence in paragraph 1 that previews what the rest of the passage covers.",
+   "why": "Paragraph 1 names two channels of plant communication; paragraph 2 covers the airborne one, and paragraphs 3 and 4 cover the fungal one and the doubts about it.",
+   "ws": [
+    [
+     "Two channels",
+     "the passage will cover two topics"
+    ],
+    [
+     "better documented of the two",
+     "the passage compares how well each is supported"
+    ],
+    [
+     "Nevertheless",
+     "the support for the second channel is questioned"
+    ]
+   ],
+   "others": {
+    "0": "Insects are mentioned only in paragraph 2 as one detail; the passage is about plants, not insects finding food.",
+    "1": "Too narrow and off focus: fungi are one of two channels, and the passage does not argue they are essential to forest survival.",
+    "2": "Paragraph 4 says these dramatic claims are not proven, so the passage does not describe experiments that prove them."
+   },
+   "rule": "For main-idea questions, choose the option that covers every paragraph, not one detail or one part.",
+   "trap": {
+    "bad": "Why mycorrhizal fungi are essential to forests",
+    "badNote": "Fungi fill two of the four paragraphs, so the option looks central.",
+    "good": "Two channels of plant communication and their support",
+    "goodNote": "The airborne channel in paragraph 2 must be included too."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"entwine\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "feed on",
+   "protect",
+   "replace",
+   "wrap around"
+  ],
+  "answer": 3,
+  "explanation": "Threadlike fungi that entwine roots twist and wind around them, so \"wrap around\" is the closest meaning.",
+  "ex": {
+   "hint": "\"threadlike fungi that entwine the roots\" → threads twist around roots",
+   "evidence": "the threadlike fungi that entwine the roots of many species beneath the soil",
+   "keys": [
+    "threadlike",
+    "entwine the roots"
+   ],
+   "check": "Picture what thin threads do when they meet a root.",
+   "why": "Threadlike fungi that entwine roots twist and wind around them, so \"wrap around\" is the closest meaning.",
+   "ws": [
+    [
+     "threadlike",
+     "thin threads that can twist around something"
+    ]
+   ],
+   "others": {
+    "0": "Feed on means eat; the fungi trade with the roots (paragraph 3), and entwine is about shape and position, not eating.",
+    "1": "Protect is a possible effect, but entwine itself describes twisting around something, not guarding it.",
+    "2": "Replace means take the place of; the roots are still there, with the fungi around them."
+   },
+   "rule": "For vocabulary questions, use nearby descriptive words (here \"threadlike\") and test each option in the sentence.",
+   "trap": {
+    "bad": "protect",
+    "badNote": "Partnerships with fungi sound helpful, so a reader picks a helpful verb.",
+    "good": "wrap around",
+    "goodNote": "Threads that entwine something twist around it."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": "entwine"
+ },
+ {
+  "id": "R26-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, some of the compounds given off by a leaf chewed by caterpillars",
+  "options": [
+   "cause the leaf to stop growing for a time",
+   "drive the caterpillars toward nearby plants",
+   "draw in insects that attack the caterpillars",
+   "evaporate too slowly to travel very far"
+  ],
+  "answer": 2,
+  "explanation": "The compounds attract predators and wasps that attack the herbivores, which are the chewing caterpillars, so the plant draws in its attackers' enemies.",
+  "ex": {
+   "hint": "\"attract predatory insects and parasitic wasps that attack the herbivores\" → bodyguards",
+   "evidence": "Some of these compounds attract predatory insects and parasitic wasps that attack the herbivores, in effect summoning bodyguards.",
+   "keys": [
+    "attract predatory insects",
+    "attack the herbivores",
+    "summoning bodyguards"
+   ],
+   "check": "Scan paragraph 2 for what the compounds do, and match \"herbivores\" with \"caterpillars\".",
+   "why": "The compounds attract predators and wasps that attack the herbivores, which are the chewing caterpillars, so the plant draws in its attackers' enemies.",
+   "ws": [
+    [
+     "Some of these compounds",
+     "first effect of the compounds"
+    ],
+    [
+     "herbivores",
+     "the caterpillars that are eating the leaf"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says the leaf stops growing; \"gradual adjustments in growth\" in paragraph 1 is about the old view of plants.",
+    "1": "Nearby plants are mentioned, but they detect the compounds; nothing says the caterpillars are sent toward them.",
+    "3": "The passage says the compounds \"evaporate readily and drift away\", the opposite of too slowly."
+   },
+   "rule": "For stated-detail questions, find the exact sentence and match a paraphrase (herbivores = caterpillars, attract = draw in).",
+   "trap": {
+    "bad": "drive the caterpillars toward nearby plants",
+    "badNote": "\"Neighbors\" and \"competitors\" appear in the same paragraph, so it sounds related.",
+    "good": "draw in insects that attack the caterpillars",
+    "goodNote": "The attracted insects \"attack the herbivores\"."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 2 refers to",
+  "options": [
+   "volatile compounds",
+   "undamaged tissues",
+   "predatory insects",
+   "digestion-inhibiting proteins"
+  ],
+  "answer": 1,
+  "explanation": "The undamaged tissues detect the compounds and then respond by manufacturing toxins; \"which\" follows \"undamaged tissues nearby\" directly.",
+  "ex": {
+   "hint": "\"undamaged tissues nearby, which may respond by manufacturing toxins\" → the tissues respond",
+   "evidence": "Others appear to be detected by undamaged tissues nearby, which may respond by manufacturing toxins or digestion-inhibiting proteins before any insect arrives.",
+   "keys": [
+    "undamaged tissues nearby",
+    "which may respond"
+   ],
+   "check": "Look at the noun just before \"which\" and ask what can respond by making toxins.",
+   "why": "The undamaged tissues detect the compounds and then respond by manufacturing toxins; \"which\" follows \"undamaged tissues nearby\" directly.",
+   "ws": [
+    [
+     "Others appear to be detected by",
+     "the compounds are detected by something, which then reacts"
+    ],
+    [
+     "before any insect arrives",
+     "the reaction is a plant defense made in advance"
+    ]
+   ],
+   "others": {
+    "0": "The compounds are what is detected; they do not manufacture toxins.",
+    "2": "The insects are attracted by other compounds in the previous sentence; they do not make toxins.",
+    "3": "The proteins are what is produced, not what does the producing."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and keep the one that makes sense with the verb (here \"respond by manufacturing\").",
+   "trap": {
+    "bad": "volatile compounds",
+    "badNote": "\"Others\" (the compounds) is the subject of the sentence, so it seems like the referent.",
+    "good": "undamaged tissues",
+    "goodNote": "Only living plant tissue can respond by making toxins."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": "which may respond"
+ },
+ {
+  "id": "R26-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a plant used in experiments on airborne signals?",
+  "options": [
+   "wheat",
+   "tomatoes",
+   "lima beans",
+   "sagebrush"
+  ],
+  "answer": 0,
+  "explanation": "The experiments on airborne signals used lima beans, tomatoes and wild sagebrush; wheat does not appear anywhere in the passage.",
+  "ex": {
+   "hint": "List in paragraph 2: lima beans, tomatoes, wild sagebrush → wheat is missing",
+   "evidence": "Experiments with lima beans, tomatoes, and wild sagebrush have shown that such \"eavesdropping\" neighbors often sustain less damage",
+   "keys": [
+    "lima beans, tomatoes, and wild sagebrush"
+   ],
+   "check": "Find the list of plants in paragraph 2 and tick off each option.",
+   "why": "The experiments on airborne signals used lima beans, tomatoes and wild sagebrush; wheat does not appear anywhere in the passage.",
+   "ws": [
+    [
+     "Experiments with",
+     "a list of the plants studied follows"
+    ]
+   ],
+   "others": {
+    "1": "Tomatoes are listed in paragraph 2 (and appear again in paragraph 3).",
+    "2": "Lima beans are the first plant in the list in paragraph 2.",
+    "3": "Wild sagebrush is the last plant in the list in paragraph 2."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and cross out each option that appears; the one left is the answer.",
+   "trap": {
+    "bad": "tomatoes",
+    "badNote": "Tomato seedlings in paragraph 3 are about underground signals, so a reader may think tomatoes belong only there.",
+    "good": "wheat",
+    "goodNote": "Tomatoes are also in the airborne list; wheat is in no list."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that scientists",
+  "options": [
+   "have found that plants give off volatiles only near competitors",
+   "are unsure whether a damaged plant benefits from alerting neighbors",
+   "expect the eavesdropping plants to be attacked before the others",
+   "have shown that warning its neighbors harms the emitting plant"
+  ],
+  "answer": 1,
+  "explanation": "An open question is one that has not been answered, so scientists do not yet know whether or how the damaged plant benefits from warning nearby plants.",
+  "ex": {
+   "hint": "\"remains an open question\" → not yet known / unsure",
+   "evidence": "although whether the emitting plant gains anything by alerting its competitors remains an open question",
+   "keys": [
+    "whether the emitting plant gains anything",
+    "remains an open question"
+   ],
+   "check": "Look at the last clause of paragraph 2: what is still unknown?",
+   "why": "An open question is one that has not been answered, so scientists do not yet know whether or how the damaged plant benefits from warning nearby plants.",
+   "ws": [
+    [
+     "although",
+     "a limit or doubt follows"
+    ],
+    [
+     "open question",
+     "not yet answered"
+    ]
+   ],
+   "others": {
+    "0": "The passage says a chewed leaf emits the compounds; it never says this happens only near competitors.",
+    "2": "The neighbors \"often sustain less damage\"; nothing suggests they are attacked first.",
+    "3": "Too strong: the benefit is an open question, so nothing has been shown to harm the emitting plant."
+   },
+   "rule": "For inference questions, choose the option that must be true from the words given; reject options that go further than the passage (\"only\", \"have shown\").",
+   "trap": {
+    "bad": "warning its neighbors harms the emitting plant",
+    "badNote": "Helping competitors sounds costly, so readers assume it was proven harmful.",
+    "good": "unsure whether it benefits",
+    "goodNote": "\"Open question\" means unknown, not proven either way."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"mother trees\" in paragraph 3?",
+  "options": [
+   "To illustrate a proposed role of fungal networks in moving resources",
+   "To show that older trees compete with seedlings for sunlight",
+   "To explain how mycorrhizal fungi obtain sugars from roots",
+   "To introduce a kind of tree that lacks fungal partners"
+  ],
+  "answer": 0,
+  "explanation": "The mother trees are an example of what the networks are proposed to do: move carbon from big trees to seedlings through the fungi.",
+  "ex": {
+   "hint": "\"it has been proposed ... allowing large mother trees to channel carbon to shaded seedlings\" → example of the proposed idea",
+   "evidence": "it has been proposed that these common mycorrhizal networks link entire forests, allowing large \"mother trees\" to channel carbon to shaded seedlings and to relay warnings of attack",
+   "keys": [
+    "it has been proposed",
+    "channel carbon to shaded seedlings"
+   ],
+   "check": "Read the whole sentence around \"mother trees\" and notice that it begins with \"it has been proposed\".",
+   "why": "The mother trees are an example of what the networks are proposed to do: move carbon from big trees to seedlings through the fungi.",
+   "ws": [
+    [
+     "it has been proposed",
+     "an idea, not a proven fact"
+    ],
+    [
+     "channel carbon",
+     "move resources from one plant to another"
+    ]
+   ],
+   "others": {
+    "1": "The sentence is about giving carbon to seedlings, not competing with them for light.",
+    "2": "How fungi get sugars is explained in the sentence before, without any mention of mother trees.",
+    "3": "Mother trees are described as connected to the network, not as trees without fungal partners."
+   },
+   "rule": "For purpose questions, ask what job the example does in its sentence; here it illustrates a proposed idea.",
+   "trap": {
+    "bad": "To show that older trees compete with seedlings",
+    "badNote": "\"Shaded seedlings\" suggests big trees take the light.",
+    "good": "To illustrate a proposed role of fungal networks",
+    "goodNote": "The trees \"channel carbon to\" seedlings, helping, not competing."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": "mother trees"
+ },
+ {
+  "id": "R26-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"outpaces\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "slows down",
+   "confirms",
+   "summarizes",
+   "goes beyond"
+  ],
+  "answer": 3,
+  "explanation": "The reviews warn that the popular image claims more than the data support, so the image goes beyond the data.",
+  "ex": {
+   "hint": "popular image \"outpaces the available data\" + \"cautioned\" → the image goes further than the data",
+   "evidence": "several recent reviews of the field literature have cautioned that the popular image of a cooperative \"wood wide web\" outpaces the available data",
+   "keys": [
+    "cautioned",
+    "outpaces the available data"
+   ],
+   "check": "Notice \"Nevertheless\" and \"cautioned\": the reviews are warning about the popular image.",
+   "why": "The reviews warn that the popular image claims more than the data support, so the image goes beyond the data.",
+   "ws": [
+    [
+     "Nevertheless",
+     "contrast with the claims in paragraph 3"
+    ],
+    [
+     "cautioned",
+     "a warning: something is exaggerated"
+    ]
+   ],
+   "others": {
+    "0": "Slows down is the opposite idea of getting ahead of something.",
+    "1": "Confirms contradicts \"cautioned\": the reviews say the data do not fully support the image.",
+    "2": "Summarizes would mean the image simply restates the data, which gives no reason for a warning."
+   },
+   "rule": "For vocabulary questions, use the signal words around the word (here \"Nevertheless\", \"cautioned\") to decide between positive and negative meanings.",
+   "trap": {
+    "bad": "confirms",
+    "badNote": "Paragraph 3 reported supporting studies, so readers expect agreement.",
+    "good": "goes beyond",
+    "goodNote": "\"Cautioned\" shows the image is ahead of the evidence."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": "outpaces"
+ },
+ {
+  "id": "R26-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the critics would most likely agree that",
+  "options": [
+   "a signal found in a connected plant may not have traveled through a fungus",
+   "underground fungal networks have no effect on the health of plants",
+   "fungi move carbon mainly in order to help young seedlings survive",
+   "field experiments on fungal networks give the same results everywhere"
+  ],
+  "answer": 0,
+  "explanation": "If the experiments cannot rule out soil water as a pathway, then a signal that reaches a connected plant may have moved through the soil instead of through the fungus.",
+  "ex": {
+   "hint": "\"could not rule out alternative pathways ... soil water rather than fungal threads\" → the route is uncertain",
+   "evidence": "Many field experiments could not rule out alternative pathways, such as compounds diffusing through soil water rather than through fungal threads",
+   "keys": [
+    "could not rule out alternative pathways",
+    "soil water rather than through fungal threads"
+   ],
+   "check": "Find what the critics say the field experiments failed to exclude.",
+   "why": "If the experiments cannot rule out soil water as a pathway, then a signal that reaches a connected plant may have moved through the soil instead of through the fungus.",
+   "ws": [
+    [
+     "could not rule out",
+     "another explanation is still possible"
+    ],
+    [
+     "rather than",
+     "contrast between two routes"
+    ]
+   ],
+   "others": {
+    "1": "Too strong: the critiques \"do not refute the notion that underground networks matter\".",
+    "2": "The passage says fungi may serve \"their own proliferation rather than the welfare of any particular plant\", not mainly the seedlings.",
+    "3": "The passage says results \"have been inconsistent across sites and species\", the opposite."
+   },
+   "rule": "For inference questions, take a limitation the passage states and ask what it logically allows; reject options that overstate or reverse it.",
+   "trap": {
+    "bad": "networks have no effect on plants",
+    "badNote": "The paragraph is critical, so readers think the critics reject the whole idea.",
+    "good": "the signal may have used another route",
+    "goodNote": "The critics doubt the evidence, not that networks matter at all."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": null
+ },
+ {
+  "id": "R26-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author state that the fungi \"are not altruists\" in paragraph 4?",
+  "options": [
+   "To suggest that the fungi damage the trees that they colonize",
+   "To explain how the fungi first colonize plant roots",
+   "To note that moving resources need not mean plants cooperate",
+   "To argue that the idea of fungal networks is entirely false"
+  ],
+  "answer": 2,
+  "explanation": "By saying the fungi act for their own growth, the author shows that carbon moving between trees could reflect the fungus's interests, not trees cooperating, which weakens the cooperative picture.",
+  "ex": {
+   "hint": "not altruists → they serve \"their own proliferation\" → transfers may not be plant cooperation",
+   "evidence": "Moreover, the fungi are not altruists; they may redistribute resources in ways that serve their own proliferation rather than the welfare of any particular plant.",
+   "keys": [
+    "are not altruists",
+    "serve their own proliferation",
+    "rather than the welfare of any particular plant"
+   ],
+   "check": "Link this sentence to the \"cooperative wood wide web\" image that paragraph 4 questions.",
+   "why": "By saying the fungi act for their own growth, the author shows that carbon moving between trees could reflect the fungus's interests, not trees cooperating, which weakens the cooperative picture.",
+   "ws": [
+    [
+     "Moreover",
+     "another reason to doubt the popular image"
+    ],
+    [
+     "cooperative",
+     "the image that this point challenges"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the fungi serve their own growth, not that they harm their partners.",
+    "1": "The sentence is about why fungi move resources, not how they first reach the roots; colonizing is only mentioned in paragraph 3.",
+    "3": "Too strong: the author says the critiques \"do not refute the notion that underground networks matter\"."
+   },
+   "rule": "For purpose questions, connect the detail to the paragraph's main point (here, doubting the cooperative image) and avoid options that go further than the author.",
+   "trap": {
+    "bad": "To argue that the idea is entirely false",
+    "badNote": "The paragraph is full of criticism, so an extreme option feels right.",
+    "good": "Moving resources need not mean cooperation",
+    "goodNote": "The last sentence keeps the idea alive as a hypothesis."
+   }
+  },
+  "passage": "R26-P5",
+  "highlight": "are not altruists"
  }
 ];
 const lrGroups = {
@@ -64445,6 +66856,56 @@ const lrPassages = {
    "An atomic clock exploits the fact that an atom can absorb or emit radiation only at certain precise frequencies, which correspond to differences between the energy states of its electrons. Because all atoms of a given isotope are identical, the frequencies at which they respond are universal, the same in a laboratory in Colorado as in one in Tokyo. In a cesium clock, a microwave signal is tuned until it matches the frequency at which cesium atoms most readily change state; electronic circuits then lock onto that frequency and count its cycles. Since 1967, the international definition of the second has rested on this standard rather than on astronomical observation.",
    "Nowhere is the value of such precision more apparent than in satellite navigation. Each Global Positioning System satellite carries atomic clocks and broadcasts signals stamped with the exact time of transmission. A receiver compares the arrival times of signals from at least four satellites and, since radio waves travel at the speed of light, converts the delays into distances, from which it calculates its position. Because light covers roughly thirty centimeters in a billionth of a second, an error of a few billionths of a second would translate into a positional error of about a meter. The system must also account for relativity: clocks orbiting far above Earth, where gravity is weaker, tick at a slightly different rate from clocks on the surface, so engineers adjust the satellite clocks to compensate.",
    "Beyond navigation, atomic time underpins a host of less conspicuous systems. Telecommunications networks rely on it to keep data in sequence, power grids use it to coordinate distant generators, and financial markets stamp transactions to tiny fractions of a second. Meanwhile, researchers have built optical clocks, which probe atoms with visible light rather than microwaves and are far more precise than their cesium predecessors. Raising an optical clock by less than a meter measurably alters its rate, an effect that may make such clocks useful for mapping variations in Earth's gravity. Their success has prompted discussion of redefining the second."
+  ],
+  "n": 5
+ },
+ "R26-P1": {
+  "title": "How young sunflowers track the sun",
+  "paragraphs": [
+   "Many people believe that a sunflower turns its head to follow the sun across the sky. This popular idea is only partly correct. It is young sunflower plants, not mature ones, that track the sun, a behavior that botanists call heliotropism. Before its flower bud opens, a growing sunflower faces east at dawn, bends toward the west as the day goes on, and then swings back toward the east during the night, ready to meet the morning sun again.",
+   "This movement is produced by growth, not by muscles, which plants do not have. During the day, cells on the eastern side of the stem grow longer than those on the western side, so the stem leans toward the west. At night the pattern is reversed: the western side grows faster, and the plant turns back to the east. Researchers have shown that this cycle is guided by an internal clock. When young sunflowers were moved indoors under a light that stayed fixed overhead, they continued to sway back and forth for several days, as if they still expected the sun to rise and set.",
+   "Following the sun appears to benefit the young plant. In one experiment, scientists tied some plants to stakes so that they could not move. These restrained plants developed smaller leaves and less mass than plants that were free to follow the light. By facing the sun for more of the day, a moving plant can probably capture more energy for photosynthesis.",
+   "As the plant matures, its stem stops growing rapidly and gradually stiffens, and the daily movement ends. By the time the flower opens, the head usually faces east permanently. This fixed direction is not accidental. Flowers that face east warm up quickly in the morning sun, and bees and other insects that carry pollen prefer warm flowers. In tests, east-facing heads received far more insect visits than heads turned toward the west. When researchers warmed west-facing flowers with small heaters, however, insects visited them much more often, which suggests that warmth is the main attraction."
+  ],
+  "n": 1
+ },
+ "R26-P2": {
+  "title": "Carnivorous Plants",
+  "paragraphs": [
+   "Most plants obtain the minerals they need from the soil through their roots. A small group of species, however, supplements this diet in a surprising way: they capture and digest animals, chiefly insects. Botanists have identified several hundred kinds of carnivorous plants, and they grow on every continent except Antarctica. Although they look very different, these plants share a way of life that has fascinated scientists since Charles Darwin wrote a book about them in 1875.",
+   "Carnivorous plants usually live in bogs, swamps, and other wet places where the soil is poor in nitrogen and other essential minerals. In such habitats, most plants grow poorly, but carnivorous species thrive because they have found another source of these minerals. These plants still make their own food through photosynthesis, just as other green plants do. The animals they catch serve as a kind of fertilizer, not as a source of energy.",
+   "Carnivorous plants catch their prey with specially modified leaves that work as pitfalls, sticky flypapers, or snap traps. Pitcher plants form deep, tube-shaped leaves partly filled with liquid. Insects attracted by nectar and bright colors land on the slippery rim, lose their footing, and tumble into the fluid, where they drown. Sundews, by contrast, cover their leaves with tiny hairs tipped with drops of sticky fluid that glisten like dew. The famous Venus flytrap uses a snap trap: each leaf ends in two hinged lobes edged with stiff bristles. When an insect brushes against the trigger hairs inside twice within a short time, the lobes close in a fraction of a second.",
+   "Once an animal is caught, the plant releases digestive enzymes that break down the soft parts of the body, much as a stomach does. The nutrients are then absorbed through the surface of the leaf. A flytrap may need a week or more to digest a single insect, after which the trap opens again, leaving behind only the hard outer shell. Because building and operating traps costs a lot of energy, carnivorous species generally grow slowly, and in fertile soil they are easily crowded out by faster-growing plants. Unfortunately, many species are now threatened, as the wetlands they depend on are drained for farming and development."
+  ],
+  "n": 2
+ },
+ "R26-P3": {
+  "title": "How seeds travel",
+  "paragraphs": [
+   "Unlike animals, plants cannot walk away from crowded surroundings, yet most species manage to spread their offspring over considerable distances. They do so through seed dispersal, the movement of seeds away from the parent plant. A seed that simply drops beneath its parent must compete with that larger plant for sunlight, water, and nutrients, a contest it will usually lose. Seeds carried farther away have a better chance of finding open ground. Botanists generally group the methods of dispersal according to the agent that does the carrying: wind, water, or animals.",
+   "Wind-dispersed seeds tend to be small and light, and many have structures that slow their fall so that air currents can carry them farther. The dandelion's seed hangs beneath a feathery tuft that acts like a tiny parachute, while the winged seed of the maple spins like a helicopter blade as it descends. Orchid seeds are so minute that they resemble specks of dust. Wind, however, is an indiscriminate carrier. It drops seeds wherever it happens to die down, often on bare rock or crowded ground, so wind-dispersed species must produce seeds in enormous numbers.",
+   "Water is the chief dispersal agent for many plants of rivers and coastlines. A coconut's fibrous husk holds pockets of air, and its tough outer skin keeps seawater out, so the fruit can float for weeks or even months and still sprout when it washes ashore. This ability helps explain why coconut palms line the beaches of remote tropical islands that no person ever planted. Along streams, the seeds of many other species drop into the current and are carried downstream, where they may lodge in mud banks well suited to germination.",
+   "Animals disperse seeds in several ingenious ways. Many plants wrap their seeds in sweet, brightly colored fruit. When a bird or mammal eats the fruit, the seeds pass through its digestive tract unharmed and are deposited later, often far from the parent. Other seeds travel on the outside of animals: burrs are covered with tiny hooks that catch in fur or feathers. Squirrels and jays, meanwhile, bury nuts and acorns in scattered hiding places to eat during winter. Any nuts they fail to retrieve may sprout the following spring. In most of these cases both partners benefit: the animal obtains food, while the plant gains a remarkably reliable means of transport."
+  ],
+  "n": 3
+ },
+ "R26-P4": {
+  "title": "Bristlecone Pines and Tree Rings",
+  "paragraphs": [
+   "The Great Basin bristlecone pine, which clings to rocky slopes near the upper limit of tree growth in the arid mountains of California, Nevada, and Utah, includes individuals that have survived for more than four thousand years. One California specimen, nicknamed Methuselah, was already growing when the Great Pyramid of Giza was built. Its precise location has been kept secret to protect it from vandals and souvenir hunters.",
+   "Paradoxically, harsh surroundings appear to be the secret of the trees' endurance. Thin soils, a brief growing season, and scant rainfall force bristlecones to grow extremely slowly. This sluggish growth produces wood that is unusually dense, saturated with resin, and highly resistant to the fungi, insects, and rot that destroy most other trees. Moreover, few plants survive on such barren slopes, so there is little fuel for wildfires. When drought or erosion damages part of a tree, the bristlecone can allow sections of its trunk to die back while a narrow strip of living bark continues to nourish the remaining branches. Many of the oldest individuals thus consist largely of weathered, lifeless wood.",
+   "Determining the age of such a tree depends on dendrochronology, the study of annual growth rings. Where seasons are distinct, a tree adds one layer of wood each year: pale, relatively porous wood in spring and early summer, followed by darker, denser wood as growth slows late in the season. The sharp boundary between one year's dark wood and the next year's light wood makes each ring distinguishable. Rather than cutting down a tree, researchers extract a slender core from the trunk with a hollow drill called an increment borer, leaving the tree essentially unharmed. Counting the rings on this thin sample reveals the tree's age.",
+   "Ring width, however, carries information beyond mere age. Because a poor year, such as one of severe drought, produces a narrow ring and a favorable year a wider one, the trees in a region record a similar sequence of thick and thin rings. By matching these patterns, a technique known as cross-dating, scientists can link the rings of living trees with those in dead wood scattered on the same slopes, where cold, dry air has preserved it for thousands of years. Through painstaking comparisons of this kind, researchers have assembled a continuous bristlecone chronology far longer than the life of any single tree. Such long records have also proved valuable to scientists in other fields, most notably those who determine the age of ancient materials by measuring radiocarbon."
+  ],
+  "n": 4
+ },
+ "R26-P5": {
+  "title": "Plant signaling through air and fungal networks",
+  "paragraphs": [
+   "For most of the history of botany, plants were regarded as essentially passive organisms, rooted in place and responding to their surroundings only through gradual adjustments in growth. Over the past several decades, however, researchers have accumulated evidence that plants continually exchange information, both with one another and with other organisms. Two channels have attracted particular attention: chemicals released into the air and the threadlike fungi that entwine the roots of many species beneath the soil.",
+   "The airborne route is the better documented of the two. When a leaf is chewed by caterpillars, it typically emits a distinctive blend of volatile organic compounds, substances that evaporate readily and drift away from the plant. Some of these compounds attract predatory insects and parasitic wasps that attack the herbivores, in effect summoning bodyguards. Others appear to be detected by undamaged tissues nearby, which may respond by manufacturing toxins or digestion-inhibiting proteins before any insect arrives. Experiments with lima beans, tomatoes, and wild sagebrush have shown that such \"eavesdropping\" neighbors often sustain less damage, although whether the emitting plant gains anything by alerting its competitors remains an open question.",
+   "Below ground, the picture is considerably murkier. Most land plants form partnerships with mycorrhizal fungi, whose microscopic filaments supply water and mineral nutrients in exchange for sugars produced by photosynthesis. Because a single fungus can colonize the roots of several plants simultaneously, it has been proposed that these common mycorrhizal networks link entire forests, allowing large \"mother trees\" to channel carbon to shaded seedlings and to relay warnings of attack. Studies using isotope tracers, many of them conducted in greenhouses, have indeed detected carbon moving between connected plants, and experiments with bean and tomato seedlings suggest that defensive signals may travel along the same routes.",
+   "Nevertheless, several recent reviews of the field literature have cautioned that the popular image of a cooperative \"wood wide web\" outpaces the available data. Many field experiments could not rule out alternative pathways, such as compounds diffusing through soil water rather than through fungal threads, and results have been inconsistent across sites and species. Moreover, the fungi are not altruists; they may redistribute resources in ways that serve their own proliferation rather than the welfare of any particular plant. Such critiques do not refute the notion that underground networks matter, but they imply that its most dramatic versions should be treated as hypotheses awaiting rigorous testing rather than as established facts."
   ],
   "n": 5
  }
@@ -65958,6 +68419,64 @@ const readingPackages = [
    "R25-P5-08",
    "R25-P5-09",
    "R25-P5-10"
+  ]
+ },
+ {
+  "id": 326,
+  "label": "Reading 26",
+  "name": "Reading 26 — Plants & Botany",
+  "section": "reading",
+  "questionIds": [
+   "R26-P1-01",
+   "R26-P1-02",
+   "R26-P1-03",
+   "R26-P1-04",
+   "R26-P1-05",
+   "R26-P1-06",
+   "R26-P1-07",
+   "R26-P1-08",
+   "R26-P1-09",
+   "R26-P1-10",
+   "R26-P2-01",
+   "R26-P2-02",
+   "R26-P2-03",
+   "R26-P2-04",
+   "R26-P2-05",
+   "R26-P2-06",
+   "R26-P2-07",
+   "R26-P2-08",
+   "R26-P2-09",
+   "R26-P2-10",
+   "R26-P3-01",
+   "R26-P3-02",
+   "R26-P3-03",
+   "R26-P3-04",
+   "R26-P3-05",
+   "R26-P3-06",
+   "R26-P3-07",
+   "R26-P3-08",
+   "R26-P3-09",
+   "R26-P3-10",
+   "R26-P4-01",
+   "R26-P4-02",
+   "R26-P4-03",
+   "R26-P4-04",
+   "R26-P4-05",
+   "R26-P4-06",
+   "R26-P4-07",
+   "R26-P4-08",
+   "R26-P4-09",
+   "R26-P4-10",
+   "R26-P5-01",
+   "R26-P5-02",
+   "R26-P5-03",
+   "R26-P5-04",
+   "R26-P5-05",
+   "R26-P5-06",
+   "R26-P5-07",
+   "R26-P5-08",
+   "R26-P5-09",
+   "R26-P5-10"
   ]
  }
 ];
