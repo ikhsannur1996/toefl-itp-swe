@@ -22006,6 +22006,2436 @@ const lrQuestions = [
   },
   "passage": "R08-P5",
   "highlight": null
+ },
+ {
+  "id": "R09-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How new technology led to the first skyscrapers in Chicago",
+   "The damage caused by the Chicago fire of 1871",
+   "The career of the architect Louis Sullivan",
+   "The way the passenger elevator was invented"
+  ],
+  "answer": 0,
+  "explanation": "The first sentence names the topic, and the rest of the passage explains what made the first Chicago skyscrapers possible: elevators, the metal frame, and the architects who followed.",
+  "ex": {
+   "hint": "P1 Chicago = birthplace of the skyscraper → P2 elevator + new construction → P3 metal frame → P4 later architects",
+   "evidence": "In the late nineteenth century, Chicago became the birthplace of a new kind of building: the skyscraper.",
+   "keys": [
+    "birthplace of a new kind of building",
+    "the skyscraper"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "The first sentence names the topic, and the rest of the passage explains what made the first Chicago skyscrapers possible: elevators, the metal frame, and the architects who followed.",
+   "ws": [
+    [
+     "birthplace of a new kind of building",
+     "announces the topic of the whole passage"
+    ],
+    [
+     "Two developments made tall buildings possible",
+     "the passage will explain the causes"
+    ]
+   ],
+   "others": {
+    "1": "The fire is mentioned in only one sentence of paragraph 1 as background; too narrow.",
+    "2": "Sullivan appears only in paragraph 4; too narrow.",
+    "3": "The passage says elevators made tall buildings possible, but it never explains how the elevator was invented."
+   },
+   "rule": "The main idea answer must cover the whole passage, not one detail from a single paragraph.",
+   "trap": {
+    "bad": "The damage caused by the Chicago fire of 1871",
+    "badNote": "The fire is a dramatic, memorable fact near the start, so it looks like the topic.",
+    "good": "How new technology led to the first skyscrapers",
+    "goodNote": "The fire is only the setting; every paragraph is about how tall buildings became possible."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"practical\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "attractive",
+   "sensible",
+   "traditional",
+   "costly"
+  ],
+  "answer": 1,
+  "explanation": "Land was scarce and expensive, so building upward was the reasonable, useful choice; \"sensible\" keeps the meaning of the sentence.",
+  "ex": {
+   "hint": "\"practical\" way = the way that makes sense in real life → sensible",
+   "evidence": "Because land in the center of the city was limited and expensive, the most practical way to add office space was to build upward.",
+   "keys": [
+    "limited and expensive",
+    "the most practical way"
+   ],
+   "check": "Read the reason given with \"Because\" and ask which kind of way fits that reason.",
+   "why": "Land was scarce and expensive, so building upward was the reasonable, useful choice; \"sensible\" keeps the meaning of the sentence.",
+   "ws": [
+    [
+     "Because",
+     "gives the reason that makes one way the sensible choice"
+    ],
+    [
+     "limited and expensive",
+     "the problem the practical way solves"
+    ]
+   ],
+   "others": {
+    "0": "\"Attractive\" is about looks; the sentence is about solving a land problem, not beauty.",
+    "2": "Building upward was new, not traditional; the passage calls the skyscraper \"a new kind of building.\"",
+    "3": "\"Costly\" is a trap from \"expensive\" in the same sentence; the expensive thing is the land, not the way of building."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "costly",
+    "badNote": "\"expensive\" appears right before the word, so a money word seems to fit.",
+    "good": "sensible",
+    "goodNote": "Because land was expensive, building upward was the wise choice."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": "practical"
+ },
+ {
+  "id": "R09-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"rarely\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "seldom",
+   "often",
+   "easily",
+   "never"
+  ],
+  "answer": 0,
+  "explanation": "Because few people would climb many stairs, tall buildings were uncommon; \"seldom\" means the same as \"rarely.\"",
+  "ex": {
+   "hint": "\"rarely\" = not often → seldom (not \"never\")",
+   "evidence": "Before elevators were common, few people were willing to climb more than five or six flights of stairs, so buildings rarely rose higher than that.",
+   "keys": [
+    "few people were willing",
+    "rarely rose higher"
+   ],
+   "check": "Look at the cause before \"so\" and decide how often tall buildings were built.",
+   "why": "Because few people would climb many stairs, tall buildings were uncommon; \"seldom\" means the same as \"rarely.\"",
+   "ws": [
+    [
+     "so",
+     "introduces the result of people's unwillingness to climb"
+    ],
+    [
+     "few people",
+     "shows the result happened only a little, not never"
+    ]
+   ],
+   "others": {
+    "1": "\"Often\" is the opposite meaning.",
+    "2": "\"Easily\" describes how, not how often; it does not fit the sentence.",
+    "3": "\"Never\" is too strong; \"rarely\" allows a few exceptions."
+   },
+   "rule": "Watch the strength of frequency words: rarely/seldom are not the same as never.",
+   "trap": {
+    "bad": "never",
+    "badNote": "It is also a negative frequency word, so it feels close.",
+    "good": "seldom",
+    "goodNote": "\"Rarely\" means it happened only a little, not zero times."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": "rarely"
+ },
+ {
+  "id": "R09-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in paragraph 3 refers to",
+  "options": [
+   "a metal frame",
+   "the outer wall",
+   "the Home Insurance Building",
+   "a masonry building"
+  ],
+  "answer": 2,
+  "explanation": "Only a building can be ten stories tall, and the Home Insurance Building is the subject of the sentence just before the pronoun.",
+  "ex": {
+   "hint": "\"It was only about ten stories tall\" → the building named just before = the Home Insurance Building",
+   "evidence": "The Home Insurance Building, completed in 1885 and designed by William Le Baron Jenney, is often called the first skyscraper because it used such a frame. It was only about ten stories tall",
+   "keys": [
+    "The Home Insurance Building",
+    "It was only about ten stories tall"
+   ],
+   "check": "Go back to the sentence before the pronoun and find a singular noun that can be \"ten stories tall.\"",
+   "why": "Only a building can be ten stories tall, and the Home Insurance Building is the subject of the sentence just before the pronoun.",
+   "ws": [
+    [
+     "ten stories tall",
+     "describes a whole building, not a part of one"
+    ],
+    [
+     "It was only",
+     "points back to the building just named"
+    ]
+   ],
+   "others": {
+    "0": "The frame is part of the building; a frame is not described as being ten stories tall or lighter than a masonry building.",
+    "1": "The outer wall is mentioned earlier, and the same sentence later says \"its walls,\" so \"It\" is not a wall.",
+    "3": "The masonry building comes after the pronoun and is what \"It\" is compared with, so it cannot be \"It.\""
+   },
+   "rule": "For reference questions, replace the pronoun with each option and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "a masonry building",
+    "badNote": "It is a building and appears in the same sentence.",
+    "good": "the Home Insurance Building",
+    "goodNote": "\"It\" is compared with a masonry building, so it must be a different building."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": "It was only"
+ },
+ {
+  "id": "R09-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned about the Home Insurance Building?",
+  "options": [
+   "It was designed by William Le Baron Jenney.",
+   "It was supported by a metal frame.",
+   "It was the tallest building in Chicago.",
+   "It was completed in 1885."
+  ],
+  "answer": 2,
+  "explanation": "The passage gives the building's date, designer and frame, and says it was only about ten stories tall; it never says it was the tallest building in the city.",
+  "ex": {
+   "hint": "Check each option in paragraph 3: Jenney ✓, frame ✓, 1885 ✓, tallest in Chicago ✗",
+   "evidence": "The Home Insurance Building, completed in 1885 and designed by William Le Baron Jenney, is often called the first skyscraper because it used such a frame.",
+   "keys": [
+    "completed in 1885",
+    "designed by William Le Baron Jenney",
+    "used such a frame"
+   ],
+   "check": "Find the sentence about the building in paragraph 3 and tick off each option you can find there.",
+   "why": "The passage gives the building's date, designer and frame, and says it was only about ten stories tall; it never says it was the tallest building in the city.",
+   "ws": [
+    [
+     "It was only about ten stories tall",
+     "stresses its modest height, not a record"
+    ],
+    [
+     "first skyscraper",
+     "first in method, not necessarily tallest"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"designed by William Le Baron Jenney.\"",
+    "1": "Stated: \"it used such a frame,\" meaning the iron and steel frame.",
+    "3": "Stated: \"completed in 1885.\""
+   },
+   "rule": "In NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "It was supported by a metal frame.",
+    "badNote": "The word \"metal\" is not in the sentence about the building, so it seems unmentioned.",
+    "good": "It was the tallest building in Chicago.",
+    "goodNote": "\"such a frame\" points back to the metal frame; \"first\" does not mean \"tallest.\""
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraphs 2 and 3 that, compared with a tall masonry building, a metal-frame building",
+  "options": [
+   "was heavier on its lower floors",
+   "could have thinner walls at the bottom",
+   "needed no elevators for its upper floors",
+   "could not rise higher than ten stories"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 says walls grew thick at the bottom because they carried the building's weight; once the frame carried that weight, the walls did not need to be so thick.",
+  "ex": {
+   "hint": "Masonry: walls carry the weight → thick at bottom. Frame: walls no longer hold up the building → they can be thinner",
+   "evidence": "In this system, a skeleton of iron and steel columns and beams supported the floors and walls, so the outer walls no longer had to hold up the building.",
+   "keys": [
+    "supported the floors and walls",
+    "no longer had to hold up the building"
+   ],
+   "check": "Connect why masonry walls had to be thick (paragraph 2) with what the frame changed (paragraph 3).",
+   "why": "Paragraph 2 says walls grew thick at the bottom because they carried the building's weight; once the frame carried that weight, the walls did not need to be so thick.",
+   "ws": [
+    [
+     "this problem",
+     "links the frame to the thick-wall problem of paragraph 2"
+    ],
+    [
+     "no longer",
+     "the old reason for thick walls has disappeared"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the frame building was \"much lighter\" than a masonry building, the opposite.",
+    "2": "Elevators were still needed; paragraph 2 says they let people reach the upper floors of tall buildings.",
+    "3": "Ten stories describes one early building, not a limit on frame buildings, which later grew much taller."
+   },
+   "rule": "An inference is not written directly, but it must follow from facts in the passage; combine facts from two places if needed.",
+   "trap": {
+    "bad": "could not rise higher than ten stories",
+    "badNote": "The number ten appears with the first frame building.",
+    "good": "could have thinner walls at the bottom",
+    "goodNote": "The frame removed the reason walls had to be thick."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what supported the floors and walls in the new system of construction?",
+  "options": [
+   "Thick outer walls of brick",
+   "The shafts for the elevators",
+   "Heavy blocks of carved stone",
+   "A skeleton of columns and beams"
+  ],
+  "answer": 3,
+  "explanation": "The passage directly says the skeleton of iron and steel columns and beams did the supporting.",
+  "ex": {
+   "hint": "\"supported the floors and walls\" → a skeleton of iron and steel columns and beams",
+   "evidence": "In this system, a skeleton of iron and steel columns and beams supported the floors and walls",
+   "keys": [
+    "a skeleton of iron and steel columns and beams",
+    "supported the floors and walls"
+   ],
+   "check": "Scan paragraph 3 for the words \"supported the floors and walls\" and read what comes before them.",
+   "why": "The passage directly says the skeleton of iron and steel columns and beams did the supporting.",
+   "ws": [
+    [
+     "In this system",
+     "introduces how the new method worked"
+    ],
+    [
+     "no longer",
+     "shows the walls stopped doing the old job"
+    ]
+   ],
+   "others": {
+    "0": "Brick walls carried the weight in traditional buildings (paragraph 2), not in the new system.",
+    "1": "Elevators are mentioned only in paragraph 2 and are not said to support anything.",
+    "2": "Stone is part of the old method described in paragraph 2."
+   },
+   "rule": "For stated detail questions, find the question's key words in the passage and read the exact sentence.",
+   "trap": {
+    "bad": "Thick outer walls of brick",
+    "badNote": "Walls and brick are in the passage and did support older buildings.",
+    "good": "A skeleton of columns and beams",
+    "goodNote": "The question asks about the new system, where the walls no longer held up the building."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, Louis Sullivan believed that the appearance of a building should",
+  "options": [
+   "copy the buildings of ancient times",
+   "reflect what the building is used for",
+   "include a great deal of decoration",
+   "match the buildings around it"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the appearance should \"reflect its purpose,\" and a building's purpose is what it is used for.",
+  "ex": {
+   "hint": "\"reflect its purpose\" = show what it is used for (\"form follows function\")",
+   "evidence": "Louis Sullivan, one of the most influential of them, argued that the outward appearance of a building should reflect its purpose",
+   "keys": [
+    "outward appearance",
+    "reflect its purpose"
+   ],
+   "check": "Find Sullivan's name in paragraph 4 and read what he argued.",
+   "why": "The passage says the appearance should \"reflect its purpose,\" and a building's purpose is what it is used for.",
+   "ws": [
+    [
+     "argued that",
+     "introduces Sullivan's belief"
+    ],
+    [
+     "form follows function",
+     "the look (form) comes from the use (function)"
+    ]
+   ],
+   "others": {
+    "0": "Ancient buildings are never mentioned.",
+    "2": "The opposite: Chicago School buildings had \"simple decoration.\"",
+    "3": "Matching nearby buildings is not mentioned; the pattern was followed later by other cities, not the other way round."
+   },
+   "rule": "Correct detail answers often restate the passage with synonyms: purpose = what it is used for.",
+   "trap": {
+    "bad": "include a great deal of decoration",
+    "badNote": "\"decoration\" appears in the same paragraph.",
+    "good": "reflect what the building is used for",
+    "goodNote": "The paragraph says the decoration was simple."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the early Chicago builders can best be described as",
+  "options": [
+   "critical",
+   "uninterested",
+   "appreciative",
+   "doubtful"
+  ],
+  "answer": 2,
+  "explanation": "The author calls their idea \"clever\" and says their work became a model for the world, which shows a positive, admiring view.",
+  "ex": {
+   "hint": "\"a clever solution\" + \"set a pattern that cities around the world would follow\" → positive → appreciative",
+   "evidence": "Chicago engineers found a clever solution to this problem: a metal frame.",
+   "keys": [
+    "a clever solution"
+   ],
+   "check": "Look for words that judge the builders, such as adjectives of praise or blame.",
+   "why": "The author calls their idea \"clever\" and says their work became a model for the world, which shows a positive, admiring view.",
+   "ws": [
+    [
+     "clever",
+     "a word of praise"
+    ],
+    [
+     "set a pattern that cities around the world would follow",
+     "shows lasting importance"
+    ]
+   ],
+   "others": {
+    "0": "The author never finds fault with the builders.",
+    "1": "The praise words show the author cares about the subject.",
+    "3": "The author presents their achievements as facts without questioning them."
+   },
+   "rule": "For tone questions, collect the author's judging words (adjectives, adverbs) rather than the facts.",
+   "trap": {
+    "bad": "uninterested",
+    "badNote": "The passage is mostly factual textbook writing, so it can seem neutral.",
+    "good": "appreciative",
+    "goodNote": "Words like \"clever\" show a clear positive view."
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": null
+ },
+ {
+  "id": "R09-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"five or six flights of stairs\" in paragraph 2?",
+  "options": [
+   "To describe the inside of the Home Insurance Building",
+   "To suggest that office workers disliked exercise",
+   "To compare Chicago with other American cities",
+   "To explain why buildings were limited in height before elevators"
+  ],
+  "answer": 3,
+  "explanation": "The stairs detail gives the reason tall buildings were rare before elevators, which shows why the elevator was such an important development.",
+  "ex": {
+   "hint": "stairs → people would not climb more → \"so buildings rarely rose higher\" → reason for the old height limit",
+   "evidence": "Before elevators were common, few people were willing to climb more than five or six flights of stairs, so buildings rarely rose higher than that.",
+   "keys": [
+    "five or six flights of stairs",
+    "so buildings rarely rose higher than that"
+   ],
+   "check": "Read the whole sentence and ask what point the stairs detail supports.",
+   "why": "The stairs detail gives the reason tall buildings were rare before elevators, which shows why the elevator was such an important development.",
+   "ws": [
+    [
+     "Before elevators were common",
+     "sets the time the detail describes"
+    ],
+    [
+     "so",
+     "links the stairs to the height limit"
+    ]
+   ],
+   "others": {
+    "0": "The Home Insurance Building appears in paragraph 3, and the stairs are about buildings before elevators in general.",
+    "1": "The passage is about height limits, not about workers' feelings toward exercise; this reads too much into the detail.",
+    "2": "No other city is mentioned in paragraph 2."
+   },
+   "rule": "For \"Why does the author mention\" questions, find the larger point the detail supports, often signaled by so, because or for example.",
+   "trap": {
+    "bad": "To suggest that office workers disliked exercise",
+    "badNote": "Not wanting to climb stairs sounds like disliking exercise.",
+    "good": "To explain why buildings were limited in height",
+    "goodNote": "The sentence goes on: \"so buildings rarely rose higher than that.\""
+   }
+  },
+  "passage": "R09-P1",
+  "highlight": "five or six flights of stairs"
+ },
+ {
+  "id": "R09-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How Central Park was planned and built as a new kind of city park",
+   "Why the population of New York grew so quickly in the 1800s",
+   "The career of Calvert Vaux as an architect in the United States",
+   "How engineers build roads underneath large public parks"
+  ],
+  "answer": 0,
+  "explanation": "Each paragraph covers one stage in the story of Central Park: why the city wanted it, how the land was set aside and a design chosen, how Olmsted and Vaux \"manufactured\" the landscape, and why it became a model for other planned parks.",
+  "ex": {
+   "hint": "P1 need for a park → P2 design contest and site → P3 how the landscape was built → P4 its purpose and influence → the making of Central Park",
+   "evidence": "In the 1850s, the city set aside a long rectangle of land in the middle of the island and held a competition to choose a design.",
+   "keys": [
+    "set aside a long rectangle of land",
+    "held a competition to choose a design"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that all four paragraphs share.",
+   "why": "Each paragraph covers one stage in the story of Central Park: why the city wanted it, how the land was set aside and a design chosen, how Olmsted and Vaux \"manufactured\" the landscape, and why it became a model for other planned parks.",
+   "ws": [
+    [
+     "Greensward Plan",
+     "the design of the park is introduced"
+    ],
+    [
+     "manufactured it",
+     "paragraph 3 is about building the landscape"
+    ],
+    [
+     "model for the planned urban park",
+     "the park's wider importance"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: the city's growth is only background in paragraph 1.",
+    "2": "Too narrow: Vaux is mentioned only once, and the passage says nothing about his later career.",
+    "3": "Too narrow: the sunken roads are one detail in paragraph 3."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one detail.",
+   "trap": {
+    "bad": "How engineers build roads underneath parks",
+    "badNote": "The sunken roads are a memorable detail, so they seem important.",
+    "good": "How Central Park was planned and built",
+    "goodNote": "Every paragraph, not just paragraph 3, is about creating the park."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"congested\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "empty",
+   "wealthy",
+   "modern",
+   "crowded"
+  ],
+  "answer": 3,
+  "explanation": "The city was filling up with people and buildings, leaving no open space, so \"congested\" means crowded.",
+  "ex": {
+   "hint": "\"congested city\" + no place to escape noise, dirt, and disease → full of people → crowded",
+   "evidence": "Many civic leaders worried that the congested city offered its residents no place to escape noise, dirt, and disease.",
+   "keys": [
+    "congested city",
+    "no place to escape"
+   ],
+   "check": "Look at the sentence before: people poured into the neighborhoods and open land was disappearing.",
+   "why": "The city was filling up with people and buildings, leaving no open space, so \"congested\" means crowded.",
+   "ws": [
+    [
+     "poured into its neighborhoods",
+     "many people arriving"
+    ],
+    [
+     "open land was disappearing",
+     "no free space left"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: the city was filling up, not empty.",
+    "1": "The passage is about lack of space, not money.",
+    "2": "Nothing in the sentence is about how new or up-to-date the city was."
+   },
+   "rule": "For vocabulary questions, use the clues in the same and nearby sentences, then test each option in place of the word.",
+   "trap": {
+    "bad": "modern",
+    "badNote": "A growing nineteenth-century city sounds advanced, so \"modern\" feels possible.",
+    "good": "crowded",
+    "goodNote": "The clues are about too many people and too little open land."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": "congested"
+ },
+ {
+  "id": "R09-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was the land chosen for the park like before construction?",
+  "options": [
+   "It was already covered with lawns and gardens.",
+   "It was rough ground that was rocky or wet in many places.",
+   "It was the most valuable building land in the city.",
+   "It was completely empty of people and buildings."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 says much of the site was rocky or swampy, which is the same as rough ground that was wet in many places.",
+  "ex": {
+   "hint": "\"hardly promising\" → \"rocky or swampy\" → rough, wet ground",
+   "evidence": "The site was hardly promising. Much of it was rocky or swampy",
+   "keys": [
+    "hardly promising",
+    "rocky or swampy"
+   ],
+   "check": "Find the sentences in paragraph 2 that describe the site itself.",
+   "why": "Paragraph 2 says much of the site was rocky or swampy, which is the same as rough ground that was wet in many places.",
+   "ws": [
+    [
+     "hardly promising",
+     "the site was a poor one"
+    ],
+    [
+     "swampy",
+     "wet, marshy ground"
+    ]
+   ],
+   "others": {
+    "0": "The lawns and meadows came later; paragraph 3 says the designers created them.",
+    "2": "The passage never says the land was the city's most valuable.",
+    "3": "Contradicted: the site held farms and settlements, including Seneca Village."
+   },
+   "rule": "For stated-detail questions, find the exact sentence and choose the option that restates it in other words.",
+   "trap": {
+    "bad": "It was completely empty of people and buildings.",
+    "badNote": "\"Set aside\" land sounds like unused, empty land.",
+    "good": "Rough ground, rocky or wet in many places",
+    "goodNote": "The same paragraph mentions farms and Seneca Village, so it was not empty."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as work done to create the park's landscape?",
+  "options": [
+   "Moving large amounts of soil",
+   "Draining areas of wet ground",
+   "Planting many trees and shrubs",
+   "Clearing large forests from the site"
+  ],
+  "answer": 3,
+  "explanation": "The workers added trees; the passage never says they cut down forests, so clearing forests is the one task not mentioned.",
+  "ex": {
+   "hint": "Check each option against the list: blasted rock, moved soil, drained wetlands, planted trees → forests cleared is missing",
+   "evidence": "Workers blasted rock, moved enormous amounts of soil, drained wetlands, and planted great numbers of trees and shrubs.",
+   "keys": [
+    "moved enormous amounts of soil",
+    "drained wetlands",
+    "planted great numbers of trees and shrubs"
+   ],
+   "check": "Find the sentence in paragraph 3 that lists the workers' tasks and tick off each option.",
+   "why": "The workers added trees; the passage never says they cut down forests, so clearing forests is the one task not mentioned.",
+   "ws": [
+    [
+     "Workers blasted rock, moved",
+     "a list of tasks begins"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: \"moved enormous amounts of soil.\"",
+    "1": "Mentioned: \"drained wetlands.\"",
+    "2": "Mentioned: \"planted great numbers of trees and shrubs.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage. Find them, and the one left over is the answer.",
+   "trap": {
+    "bad": "Draining areas of wet ground",
+    "badNote": "The wording differs from \"drained wetlands,\" so it may look unmentioned.",
+    "good": "Clearing large forests from the site",
+    "goodNote": "The passage speaks of planting trees, the reverse of clearing forests."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"ingenious\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "costly",
+   "early",
+   "clever",
+   "famous"
+  ],
+  "answer": 2,
+  "explanation": "An idea that neatly solves a difficult problem is a clever one, so \"ingenious\" means clever.",
+  "ex": {
+   "hint": "\"ingenious idea\" that \"solved a practical problem\" → smart solution → clever",
+   "evidence": "One of the designers' most ingenious ideas solved a practical problem.",
+   "keys": [
+    "most ingenious ideas",
+    "solved a practical problem"
+   ],
+   "check": "See what the idea did: it solved a problem by hiding the roads below the park.",
+   "why": "An idea that neatly solves a difficult problem is a clever one, so \"ingenious\" means clever.",
+   "ws": [
+    [
+     "solved a practical problem",
+     "the idea was smart and useful"
+    ],
+    [
+     "Instead of letting these roads cut through",
+     "an inventive solution follows"
+    ]
+   ],
+   "others": {
+    "0": "The passage does not discuss what the idea cost.",
+    "1": "Nothing says when the idea came compared with others.",
+    "3": "The passage does not say the idea was well known; it describes how well it worked."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the logic of the sentence and the sentences after it.",
+   "trap": {
+    "bad": "famous",
+    "badNote": "Central Park is famous, so the word may seem to describe fame.",
+    "good": "clever",
+    "goodNote": "The sentence praises how the idea solved a problem, not how well known it is."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": "ingenious"
+ },
+ {
+  "id": "R09-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 3 refers to",
+  "options": [
+   "roads",
+   "designers",
+   "visitors",
+   "sides of Manhattan"
+  ],
+  "answer": 0,
+  "explanation": "Olmsted and Vaux lowered the crosstown roads so they would not cut through the landscape; \"them\" stands for those roads.",
+  "ex": {
+   "hint": "\"sank them below the surface\" → what was sunk? → \"these roads\"",
+   "evidence": "Instead of letting these roads cut through the landscape, Olmsted and Vaux sank them below the surface",
+   "keys": [
+    "these roads",
+    "sank them below the surface"
+   ],
+   "check": "Look back in the same sentence for a plural noun that could be sunk below the ground.",
+   "why": "Olmsted and Vaux lowered the crosstown roads so they would not cut through the landscape; \"them\" stands for those roads.",
+   "ws": [
+    [
+     "these roads",
+     "the nearest plural noun before the pronoun"
+    ]
+   ],
+   "others": {
+    "1": "The designers did the sinking; they are the subject, not the object \"them.\"",
+    "2": "Visitors are mentioned after the pronoun and were not put below the surface.",
+    "3": "The sides of Manhattan are where traffic goes, not what was sunk."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "visitors",
+    "badNote": "\"Visitors\" is the next plural noun, close to the pronoun.",
+    "good": "roads",
+    "goodNote": "Only roads can be sunk below the surface so that they do not cut through the landscape."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": "them"
+ },
+ {
+  "id": "R09-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that many visitors to Central Park",
+  "options": [
+   "prefer the park's lakes to its woodland paths",
+   "may not realize that its scenery was made by people",
+   "often complain about traffic inside the park",
+   "are not allowed to use the paths for riders"
+  ],
+  "answer": 1,
+  "explanation": "Because the designers made the lakes and meadows look as if they had always existed, visitors could easily believe the scenery is natural.",
+  "ex": {
+   "hint": "Scenery \"manufactured\" but shaped to look \"as though they had always been there\" → visitors may think it is natural",
+   "evidence": "Lakes, meadows, and woodland paths were shaped to look as though they had always been there.",
+   "keys": [
+    "shaped to look",
+    "as though they had always been there"
+   ],
+   "check": "Ask what people would think when human-made scenery is designed to look natural.",
+   "why": "Because the designers made the lakes and meadows look as if they had always existed, visitors could easily believe the scenery is natural.",
+   "ws": [
+    [
+     "manufactured it",
+     "the scenery is human-made"
+    ],
+    [
+     "as though",
+     "something only appears to be true"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares how much visitors like the lakes and the paths.",
+    "2": "The opposite is suggested: visitors rarely notice the traffic.",
+    "3": "Separate paths for riders exist; nothing says visitors are banned from them."
+   },
+   "rule": "An inference must follow from what the passage says. Reject options that add new facts or contradict the text.",
+   "trap": {
+    "bad": "often complain about traffic inside the park",
+    "badNote": "Traffic and roads are discussed in the same paragraph.",
+    "good": "may not realize the scenery was made by people",
+    "goodNote": "The sunken roads mean visitors rarely notice traffic, and the scenery was built to look natural."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention New Yorkers \"skating on its lake and strolling across its lawns\" in paragraph 4?",
+  "options": [
+   "To describe the sports that Olmsted enjoyed most",
+   "To explain why the park took so long to complete",
+   "To show that the park was popular even before it was finished",
+   "To argue that parts of the park were opened too early"
+  ],
+  "answer": 2,
+  "explanation": "The example of crowds using the park while it was still being built shows its early popularity, which leads into the next sentence about its success.",
+  "ex": {
+   "hint": "\"long before it was finished, crowds ... were skating\" → people already loved it → early popularity",
+   "evidence": "Central Park opened in stages, and long before it was finished, crowds of New Yorkers were skating on its lake and strolling across its lawns.",
+   "keys": [
+    "long before it was finished",
+    "crowds of New Yorkers"
+   ],
+   "check": "Look at what the example proves and what the next sentence says about the park's success.",
+   "why": "The example of crowds using the park while it was still being built shows its early popularity, which leads into the next sentence about its success.",
+   "ws": [
+    [
+     "long before it was finished",
+     "people used it while work continued"
+    ],
+    [
+     "Its success",
+     "the example supports the idea of success"
+    ]
+   ],
+   "others": {
+    "0": "The activities belong to New Yorkers, not to Olmsted's own hobbies.",
+    "1": "The example shows use of the park, not reasons for delays.",
+    "3": "The author presents the early use positively, not as a mistake."
+   },
+   "rule": "When asked why an author mentions something, decide which larger point the example supports.",
+   "trap": {
+    "bad": "To explain why the park took so long",
+    "badNote": "\"Opened in stages\" and \"before it was finished\" suggest slow work.",
+    "good": "To show the park was popular before it was finished",
+    "goodNote": "The focus is on the crowds and the success that follows."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": "skating on its lake and strolling across its lawns"
+ },
+ {
+  "id": "R09-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Olmsted and Vaux's design can best be described as",
+  "options": [
+   "disapproving",
+   "admiring",
+   "uncertain",
+   "amused"
+  ],
+  "answer": 1,
+  "explanation": "The author praises the design as ingenious and stresses its success as a model for other parks, which shows admiration.",
+  "ex": {
+   "hint": "\"most ingenious ideas,\" \"Its success made it a model\" → praise → admiring",
+   "evidence": "One of the designers' most ingenious ideas solved a practical problem.",
+   "keys": [
+    "most ingenious ideas",
+    "solved a practical problem"
+   ],
+   "check": "Collect the words the author uses to judge the design itself.",
+   "why": "The author praises the design as ingenious and stresses its success as a model for other parks, which shows admiration.",
+   "ws": [
+    [
+     "ingenious",
+     "a word of praise"
+    ],
+    [
+     "Its success",
+     "a positive judgment"
+    ]
+   ],
+   "others": {
+    "0": "No criticism of the design appears anywhere in the passage.",
+    "2": "The author states the design's success with confidence, not doubt.",
+    "3": "The passage is serious and informative, not humorous."
+   },
+   "rule": "Tone comes from the author's own judging words (adjectives, adverbs), not from the topic.",
+   "trap": {
+    "bad": "disapproving",
+    "badNote": "The forced removal of Seneca Village's residents is a negative fact.",
+    "good": "admiring",
+    "goodNote": "That fact concerns the site; the question asks about the design, which the author praises."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the early history of Seneca Village",
+   "the problem of traffic in present-day Manhattan",
+   "other planned parks built in American cities after Central Park",
+   "Olmsted's earlier work as a writer and farmer"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying other American cities wanted parks like Central Park, so the next paragraph would most likely describe those later parks.",
+  "ex": {
+   "hint": "Last sentence: \"cities across the United States soon wanted parks of their own\" → next: those later parks",
+   "evidence": "Its success made it a model for the planned urban park, and cities across the United States soon wanted parks of their own.",
+   "keys": [
+    "a model for the planned urban park",
+    "cities across the United States soon wanted parks of their own"
+   ],
+   "check": "Read the last sentence of the passage and ask what topic it opens up.",
+   "why": "The passage ends by saying other American cities wanted parks like Central Park, so the next paragraph would most likely describe those later parks.",
+   "ws": [
+    [
+     "soon wanted parks of their own",
+     "a new topic is being introduced"
+    ]
+   ],
+   "others": {
+    "0": "Seneca Village was covered in paragraph 2; the passage has moved past it.",
+    "1": "The roads were discussed in paragraph 3, and present-day traffic is never raised.",
+    "3": "Olmsted's background was mentioned briefly in paragraph 2 and is not where the passage is heading."
+   },
+   "rule": "For a following-topic question, the last sentence usually points to the next subject. Reject topics already covered earlier.",
+   "trap": {
+    "bad": "the early history of Seneca Village",
+    "badNote": "It is an interesting detail the reader may want to hear more about.",
+    "good": "other planned parks in American cities",
+    "goodNote": "The final sentence, not an earlier paragraph, shows where the passage goes next."
+   }
+  },
+  "passage": "R09-P2",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The dangerous work done by Chinese laborers in the Sierra Nevada",
+   "The political debate in Congress over a route to California",
+   "The harm that railroads caused to Native American communities",
+   "How the first railroad across the United States was built and what it changed"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains why the railroad was approved, paragraphs 2 and 3 describe how two companies built it, and paragraph 4 describes its completion and effects, so the whole passage is about building the railroad and what it changed.",
+  "ex": {
+   "hint": "Every paragraph follows one project → its start, its building, its results",
+   "evidence": "On May 10, 1869, the two lines finally met at Promontory Summit in Utah Territory",
+   "keys": [
+    "the two lines finally met"
+   ],
+   "check": "Read the first sentence of each paragraph and look for the idea that connects all four.",
+   "why": "Paragraph 1 explains why the railroad was approved, paragraphs 2 and 3 describe how two companies built it, and paragraph 4 describes its completion and effects, so the whole passage is about building the railroad and what it changed.",
+   "ws": [
+    [
+     "Pacific Railway Act",
+     "the start of the project (paragraph 1)"
+    ],
+    [
+     "The effects were immediate and profound",
+     "the results (paragraph 4)"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the Chinese workers are one detail in paragraph 3.",
+    "1": "Too narrow: the debate over the route is only part of paragraph 1.",
+    "2": "Too narrow: harm to Native Americans is mentioned only at the end of paragraphs 3 and 4."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph or one example.",
+   "trap": {
+    "bad": "The political debate in Congress over a route",
+    "badNote": "It comes first, so it looks like the topic.",
+    "good": "The building of the railroad and its effects",
+    "goodNote": "Only this idea runs through all four paragraphs."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"settled\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "populated",
+   "delayed",
+   "reopened",
+   "resolved"
+  ],
+  "answer": 3,
+  "explanation": "A dispute that is finally settled is one that has been decided or ended, and the next sentence shows Congress finally passing the law, so \"settled\" means \"resolved.\"",
+  "ex": {
+   "hint": "\"The dispute was finally settled\" → the disagreement ended",
+   "evidence": "The dispute was finally settled during the Civil War.",
+   "keys": [
+    "dispute",
+    "finally settled"
+   ],
+   "check": "Look at the subject: it is a \"dispute\", so the verb tells what happened to a disagreement.",
+   "why": "A dispute that is finally settled is one that has been decided or ended, and the next sentence shows Congress finally passing the law, so \"settled\" means \"resolved.\"",
+   "ws": [
+    [
+     "dispute",
+     "a disagreement, so settled = ended or decided"
+    ],
+    [
+     "finally",
+     "the long disagreement came to an end"
+    ]
+   ],
+   "others": {
+    "0": "\"Populated\" is the meaning in \"settlement of the West\" (paragraph 4), not for a dispute.",
+    "1": "The dispute ended; the next sentence says the act was passed, so it was not delayed.",
+    "2": "\"Reopened\" is the opposite: the disagreement was closed, not started again."
+   },
+   "rule": "For vocabulary in context, put each option in place of the word and keep the one that fits the clue words around it.",
+   "trap": {
+    "bad": "populated",
+    "badNote": "\"Settlers\" and \"settlement\" appear later, so this sense of \"settle\" feels familiar.",
+    "good": "resolved",
+    "goodNote": "A dispute is resolved, not populated."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": "settled"
+ },
+ {
+  "id": "R09-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that before the Civil War, Southern members of Congress",
+  "options": [
+   "refused to discuss any railroad to the Pacific coast",
+   "did not support the route that was eventually chosen",
+   "wanted the railroad to begin in Sacramento",
+   "voted in favor of the Pacific Railway Act"
+  ],
+  "answer": 1,
+  "explanation": "Because the route was the point of disagreement and the act passed only once Southern lawmakers were gone, the passage suggests that they had not supported the route that was finally chosen.",
+  "ex": {
+   "hint": "No agreement on the route → law passed only when the South was absent",
+   "evidence": "Northern and Southern members of Congress could not agree on where it should run. The dispute was finally settled during the Civil War. With the Southern states no longer represented in Congress, lawmakers passed the Pacific Railway Act of 1862",
+   "keys": [
+    "could not agree on where it should run",
+    "no longer represented"
+   ],
+   "check": "Connect two facts: the disagreement was about the route, and the law passed only after the Southern states left Congress.",
+   "why": "Because the route was the point of disagreement and the act passed only once Southern lawmakers were gone, the passage suggests that they had not supported the route that was finally chosen.",
+   "ws": [
+    [
+     "could not agree",
+     "the two sides wanted different things"
+    ],
+    [
+     "no longer represented",
+     "the opposing side was absent when the law passed"
+    ]
+   ],
+   "others": {
+    "0": "The passage says politicians \"had discussed building a railroad\"; the problem was the route, not any discussion at all.",
+    "2": "Sacramento is named in paragraph 2 as a company's starting point, not as a Southern wish.",
+    "3": "Southern states were \"no longer represented\" when the act passed, so their members did not vote for it."
+   },
+   "rule": "An inference answer is not stated directly, but it must follow from facts in the passage; combine two nearby facts and reject options that need outside information.",
+   "trap": {
+    "bad": "refused to discuss any railroad",
+    "badNote": "\"could not agree\" sounds like a total refusal.",
+    "good": "opposed the chosen route",
+    "goodNote": "They disagreed about where it should run, not about discussing it."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"incentive\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "obligation",
+   "warning",
+   "motivation",
+   "permission"
+  ],
+  "answer": 2,
+  "explanation": "The land and loans were rewards for every mile, so each company had a strong reason or desire to build fast; an incentive is a motivation.",
+  "ex": {
+   "hint": "Rewards depended on distance → a reason to go fast",
+   "evidence": "Because these rewards depended on distance, each company had a strong incentive to lay track as fast as it could",
+   "keys": [
+    "these rewards",
+    "strong incentive"
+   ],
+   "check": "Read the cause before \"incentive\": the rewards grew with every mile, which gave each company a reason to hurry.",
+   "why": "The land and loans were rewards for every mile, so each company had a strong reason or desire to build fast; an incentive is a motivation.",
+   "ws": [
+    [
+     "To encourage rapid progress",
+     "the goal was to push the companies forward"
+    ],
+    [
+     "rewards",
+     "something gained, which creates a motivation"
+    ]
+   ],
+   "others": {
+    "0": "An obligation is a duty; the passage describes rewards that encouraged speed, not a requirement.",
+    "1": "A warning is about danger or punishment, but the companies were offered rewards.",
+    "3": "Permission means being allowed to do something; the act had already allowed them to build."
+   },
+   "rule": "For vocabulary in context, put each option in place of the word and keep the one that fits the clue words around it.",
+   "trap": {
+    "bad": "obligation",
+    "badNote": "The law set the companies' tasks, so a duty seems possible.",
+    "good": "motivation",
+    "goodNote": "\"Rewards\" and \"To encourage\" point to a reason that makes people want to act."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": "incentive"
+ },
+ {
+  "id": "R09-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the Central Pacific hire thousands of Chinese immigrants?",
+  "options": [
+   "Few other workers were available in California.",
+   "The Chinese immigrants had experience blasting tunnels.",
+   "The Pacific Railway Act required the company to hire them.",
+   "They had already worked for the Union Pacific."
+  ],
+  "answer": 0,
+  "explanation": "The passage gives the reason directly: laborers were scarce, meaning few workers were available in California.",
+  "ex": {
+   "hint": "\"Because laborers were scarce in California\" → not enough workers",
+   "evidence": "Because laborers were scarce in California, the company hired thousands of Chinese immigrants",
+   "keys": [
+    "Because laborers were scarce"
+   ],
+   "check": "Find the sentence about Chinese immigrants and read the \"Because\" clause in front of it.",
+   "why": "The passage gives the reason directly: laborers were scarce, meaning few workers were available in California.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ],
+    [
+     "scarce",
+     "hard to find, in short supply"
+    ]
+   ],
+   "others": {
+    "1": "Blasting tunnels is mentioned as the work, but the passage never says the workers had earlier experience with it.",
+    "2": "The act is described in paragraphs 1 and 2; nothing says it told the company whom to hire.",
+    "3": "The Union Pacific relied on Irish immigrants and veterans; no link to the Chinese workers is given."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "They had experience blasting tunnels",
+    "badNote": "Tunnels are mentioned in the sentence just before, so it seems connected.",
+    "good": "Workers were scarce in California",
+    "goodNote": "The \"Because\" clause gives the only stated reason."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"Its\" in paragraph 3 refers to",
+  "options": [
+   "the Union Pacific",
+   "the Central Pacific",
+   "the Sierra Nevada",
+   "the federal government"
+  ],
+  "answer": 0,
+  "explanation": "The previous sentence is about the Union Pacific crossing the plains, and \"Its crews\" goes on to describe that same company's workers, so \"Its\" refers to the Union Pacific.",
+  "ex": {
+   "hint": "\"Its crews\" → look back to the subject of the sentence before",
+   "evidence": "The Union Pacific, by contrast, advanced quickly across the level plains, relying heavily on Irish immigrants and Civil War veterans. Its crews, however,",
+   "keys": [
+    "The Union Pacific",
+    "Its crews"
+   ],
+   "check": "Go back to the sentence just before \"Its crews\" and find the singular noun that could have crews.",
+   "why": "The previous sentence is about the Union Pacific crossing the plains, and \"Its crews\" goes on to describe that same company's workers, so \"Its\" refers to the Union Pacific.",
+   "ws": [
+    [
+     "by contrast",
+     "the paragraph has switched from the Central Pacific to the Union Pacific"
+    ],
+    [
+     "open prairie",
+     "the crews worked on the plains, the Union Pacific's route"
+    ]
+   ],
+   "others": {
+    "1": "The Central Pacific was described earlier; \"by contrast\" shows the topic has changed to the other company.",
+    "2": "The Sierra Nevada is a mountain range, and the crews worked on the open prairie, not in those mountains.",
+    "3": "The federal government appears in paragraph 2 and did not have construction crews in this paragraph."
+   },
+   "rule": "For a reference question, look back to the nearest noun that agrees with the pronoun and makes sense when you put it in the pronoun's place.",
+   "trap": {
+    "bad": "the Central Pacific",
+    "badNote": "It is the first company named in the paragraph.",
+    "good": "the Union Pacific",
+    "goodNote": "It is the subject of the sentence right before \"Its crews.\""
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": "Its crews"
+ },
+ {
+  "id": "R09-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a difficulty faced by the Union Pacific?",
+  "options": [
+   "Transporting supplies over long distances",
+   "Enduring harsh winters",
+   "Resistance from Native American nations",
+   "Blasting tunnels through solid rock"
+  ],
+  "answer": 3,
+  "explanation": "Blasting tunnels through solid rock was a task of the Central Pacific in the Sierra Nevada, not a difficulty the passage gives for the Union Pacific, which crossed level plains.",
+  "ex": {
+   "hint": "Three problems listed after \"Its crews\"; tunnels belong to the other company",
+   "evidence": "Its crews, however, had to haul nearly all of their supplies over long distances, endure harsh winters on the open prairie, and cope with resistance from Native American nations whose hunting grounds the railroad crossed.",
+   "keys": [
+    "haul nearly all of their supplies",
+    "endure harsh winters",
+    "cope with resistance"
+   ],
+   "check": "Find the list of Union Pacific problems and tick off each option; the one left over is the answer.",
+   "why": "Blasting tunnels through solid rock was a task of the Central Pacific in the Sierra Nevada, not a difficulty the passage gives for the Union Pacific, which crossed level plains.",
+   "ws": [
+    [
+     "by contrast",
+     "separates the two companies' obstacles"
+    ],
+    [
+     "level plains",
+     "flat land, so no mountain tunnels"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the crews had to \"haul nearly all of their supplies over long distances.\"",
+    "1": "Stated: they had to \"endure harsh winters on the open prairie.\"",
+    "2": "Stated: they had to \"cope with resistance from Native American nations.\""
+   },
+   "rule": "For NOT/EXCEPT, find where the passage lists the items, cross out each option that is stated, and choose the one that is missing or belongs to something else.",
+   "trap": {
+    "bad": "Enduring harsh winters",
+    "badNote": "It sounds less serious, so it may seem unlikely to be listed.",
+    "good": "Blasting tunnels through solid rock",
+    "goodNote": "That was the Central Pacific's problem in the mountains."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the golden spike",
+  "options": [
+   "served mainly as a symbol of the completed line",
+   "was needed to hold the last rails firmly in place",
+   "was the first spike driven on the Union Pacific line",
+   "was paid for with the federal government's loans"
+  ],
+  "answer": 0,
+  "explanation": "A ceremonial object is used for a ceremony, and the spike was driven \"to mark\" the connection, so it served as a symbol of the finished railroad rather than as a needed piece of track.",
+  "ex": {
+   "hint": "\"ceremonial\" + \"to mark the connection\" → a symbol, not a working part",
+   "evidence": "where officials drove a ceremonial golden spike to mark the connection",
+   "keys": [
+    "ceremonial",
+    "to mark the connection"
+   ],
+   "check": "Notice the adjective before \"golden spike\" and the purpose that follows it.",
+   "why": "A ceremonial object is used for a ceremony, and the spike was driven \"to mark\" the connection, so it served as a symbol of the finished railroad rather than as a needed piece of track.",
+   "ws": [
+    [
+     "ceremonial",
+     "done for ceremony, symbolic"
+    ],
+    [
+     "to mark",
+     "to celebrate or show, not to build"
+    ]
+   ],
+   "others": {
+    "1": "The passage calls the spike \"ceremonial\"; nothing suggests it held the rails together.",
+    "2": "It was driven in 1869 when the two lines met, at the end of construction, not at the start.",
+    "3": "Loans are mentioned in paragraph 2 as rewards per mile; nothing connects them to the spike."
+   },
+   "rule": "An inference answer is not stated directly, but it must follow from facts in the passage; combine two nearby facts and reject options that need outside information.",
+   "trap": {
+    "bad": "needed to hold the last rails in place",
+    "badNote": "Spikes normally hold rails, so it sounds logical.",
+    "good": "mainly a symbol",
+    "goodNote": "\"Ceremonial\" tells you this spike had a symbolic purpose."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": "ceremonial golden spike"
+ },
+ {
+  "id": "R09-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why construction turned into a competition between the companies?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 explains that land and loans were given for every mile of track, so each company wanted to build faster than the other, and the project became \"a fierce race.\"",
+  "ex": {
+   "hint": "Rewards per mile → \"a fierce race\" (paragraph 2)",
+   "evidence": "Because these rewards depended on distance, each company had a strong incentive to lay track as fast as it could, and the project soon turned into a fierce race.",
+   "keys": [
+    "rewards depended on distance",
+    "fierce race"
+   ],
+   "check": "Look for a word that means competition, such as \"race,\" and a cause next to it.",
+   "why": "Paragraph 2 explains that land and loans were given for every mile of track, so each company wanted to build faster than the other, and the project became \"a fierce race.\"",
+   "ws": [
+    [
+     "fierce race",
+     "competition between the two companies"
+    ],
+    [
+     "Because",
+     "gives the reason for the race"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 explains why the railroad was approved, not how the companies competed.",
+    "2": "Paragraph 3 compares the two companies' obstacles, but it does not explain why they raced.",
+    "3": "Paragraph 4 describes the meeting of the lines and the effects of the railroad."
+   },
+   "rule": "For a \"where in the passage\" question, first decide what kind of information you need, then scan the topic sentence of each paragraph to find it.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It compares the two companies, so it seems to be about competition.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 gives the reason, rewards by the mile, and uses the word \"race.\""
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A problem is described, and several rejected solutions are compared.",
+   "The work of two companies is ranked from least to most important.",
+   "A project is traced from its origins through its construction to its effects.",
+   "A general theory of transportation is stated and then supported with examples."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 gives the origins of the railroad, paragraphs 2 and 3 describe its construction, and paragraph 4 gives its completion and effects, so the passage follows the project from start to results.",
+  "ex": {
+   "hint": "Before → building → completion and results = time order",
+   "evidence": "On May 10, 1869, the two lines finally met at Promontory Summit in Utah Territory, where officials drove a ceremonial golden spike to mark the connection. The effects were immediate and profound.",
+   "keys": [
+    "finally met",
+    "The effects were immediate and profound"
+   ],
+   "check": "Summarize each paragraph in a few words and see how the four summaries are connected.",
+   "why": "Paragraph 1 gives the origins of the railroad, paragraphs 2 and 3 describe its construction, and paragraph 4 gives its completion and effects, so the passage follows the project from start to results.",
+   "ws": [
+    [
+     "Before the 1860s",
+     "starts with the background"
+    ],
+    [
+     "The effects",
+     "ends with the results"
+    ]
+   ],
+   "others": {
+    "0": "Only one plan, the railroad, is described; no rejected solutions are compared.",
+    "1": "The two companies are contrasted, not ranked by importance, and they fill only paragraphs 2 and 3.",
+    "3": "The passage tells the history of one railroad; it does not state a general theory of transportation."
+   },
+   "rule": "For an organization question, write a two- or three-word label for each paragraph and choose the option that matches the order of the labels.",
+   "trap": {
+    "bad": "The work of two companies is ranked",
+    "badNote": "Two companies are compared in the middle of the passage.",
+    "good": "origins → construction → effects",
+    "goodNote": "This pattern covers all four paragraphs."
+   }
+  },
+  "passage": "R09-P3",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The events that led to the collapse of the Tacoma Narrows Bridge",
+   "The reasons beam bridges are preferred for crossing short distances",
+   "How a suspension bridge carries its weight and resists the forces on it",
+   "The methods factories use to produce high-strength steel wire"
+  ],
+  "answer": 2,
+  "explanation": "The passage explains how the deck, cables, towers and anchorages share the load (paragraphs 1-3) and how decks are built to resist wind (paragraph 4), so it is about how the bridge carries weight and resists forces.",
+  "ex": {
+   "hint": "Every paragraph explains how the bridge holds its load or copes with forces → overall topic",
+   "evidence": "The key to the design lies in how the structure handles forces.",
+   "keys": [
+    "how the structure handles forces"
+   ],
+   "check": "Look at what all four paragraphs have in common, not at one striking example.",
+   "why": "The passage explains how the deck, cables, towers and anchorages share the load (paragraphs 1-3) and how decks are built to resist wind (paragraph 4), so it is about how the bridge carries weight and resists forces.",
+   "ws": [
+    [
+     "The key to the design",
+     "announces the central idea of the passage"
+    ],
+    [
+     "Early suspension bridges revealed",
+     "extends the same topic to forces such as wind"
+    ]
+   ],
+   "others": {
+    "0": "The Tacoma Narrows collapse is only one example in paragraph 4; it is too narrow to be the main topic.",
+    "1": "Beam bridges are mentioned once, in paragraph 1, only as a contrast; the passage never argues they are preferred.",
+    "3": "Steel wire is mentioned as cable material, but the passage does not describe how factories make it."
+   },
+   "rule": "A main-idea answer must cover the whole passage; an option about a single example or a passing contrast is too narrow.",
+   "trap": {
+    "bad": "The collapse of the Tacoma Narrows Bridge",
+    "badNote": "It is the most dramatic, memorable detail.",
+    "good": "How the bridge carries weight and resists forces",
+    "goodNote": "Paragraphs 1-4 all explain load and forces."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"firmly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "securely",
+   "loosely",
+   "briefly",
+   "partly"
+  ],
+  "answer": 0,
+  "explanation": "To anchor something firmly is to fix it so it cannot move; \"securely\" has that meaning.",
+  "ex": {
+   "hint": "\"anchored firmly at each end\" → held tight, cannot move → securely",
+   "evidence": "the deck hangs from enormous main cables that are draped over tall towers and anchored firmly at each end",
+   "keys": [
+    "anchored firmly at each end"
+   ],
+   "check": "Ask how something that is anchored is held in place.",
+   "why": "To anchor something firmly is to fix it so it cannot move; \"securely\" has that meaning.",
+   "ws": [
+    [
+     "anchored",
+     "fixed in place, so the adverb describes a strong hold"
+    ]
+   ],
+   "others": {
+    "1": "\"Loosely\" is the opposite; a loose anchor could not hold the huge cables.",
+    "2": "\"Briefly\" refers to time, but the sentence describes how strongly the cables are held.",
+    "3": "\"Partly\" means incompletely, which does not fit an anchor that must hold the whole cable."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the meaning of the surrounding words.",
+   "trap": {
+    "bad": "loosely",
+    "badNote": "\"Draped\" in the same sentence suggests something hanging loosely.",
+    "good": "securely",
+    "goodNote": "\"Draped\" describes the cables over the towers; \"firmly\" describes the anchoring at the ends."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": "firmly"
+ },
+ {
+  "id": "R09-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"channel\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "widen",
+   "measure",
+   "block",
+   "direct"
+  ],
+  "answer": 3,
+  "explanation": "Here \"channel\" is a verb: the towers send, or direct, the load down into the foundations.",
+  "ex": {
+   "hint": "towers \"channel much of the load into foundations\" → send the load to a place → direct",
+   "evidence": "so the towers are pressed downward in compression and channel much of the load into foundations sunk deep into the riverbed or bedrock",
+   "keys": [
+    "channel much of the load into foundations"
+   ],
+   "check": "See what the towers do with the load and where it goes.",
+   "why": "Here \"channel\" is a verb: the towers send, or direct, the load down into the foundations.",
+   "ws": [
+    [
+     "into foundations",
+     "shows movement toward a destination"
+    ],
+    [
+     "pressed downward",
+     "the load travels down through the towers"
+    ]
+   ],
+   "others": {
+    "0": "\"Widen\" describes making something broader, not sending a load somewhere.",
+    "1": "\"Measure\" means find the size of something; towers do not measure the load.",
+    "2": "\"Block\" means stop; the towers pass the load on rather than stopping it."
+   },
+   "rule": "A word that looks like a noun may be used as a verb; decide its meaning from what it does to its object in the sentence.",
+   "trap": {
+    "bad": "widen",
+    "badNote": "A channel is often thought of as a wide passage of water.",
+    "good": "direct",
+    "goodNote": "The towers send the load \"into foundations\"."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": "channel"
+ },
+ {
+  "id": "R09-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "anchorages",
+   "cables",
+   "towers",
+   "foundations"
+  ],
+  "answer": 0,
+  "explanation": "The sentence says anchorages hold the cables in place; without the anchorages, nothing would stop the cables from pulling the towers inward.",
+  "ex": {
+   "hint": "\"anchorages ... hold the cables in place; without them\" → them = anchorages",
+   "evidence": "At the ends of the bridge, massive anchorages of concrete or rock hold the cables in place; without them, the cables would simply pull the towers inward.",
+   "keys": [
+    "massive anchorages",
+    "without them"
+   ],
+   "check": "Ask what the cables would lack that is now holding them in place.",
+   "why": "The sentence says anchorages hold the cables in place; without the anchorages, nothing would stop the cables from pulling the towers inward.",
+   "ws": [
+    [
+     "hold the cables in place",
+     "names the job that would be missing"
+    ],
+    [
+     "without them",
+     "points back to the thing that does that job"
+    ]
+   ],
+   "others": {
+    "1": "The cables are the subject of the clause after \"them\"; they cannot be what the cables are without.",
+    "2": "The towers are what the cables would pull; they are not the thing that is missing.",
+    "3": "Foundations are in the previous sentence and support the towers, not the cable ends."
+   },
+   "rule": "Test each option in place of the pronoun; the right one makes the sentence logical and usually matches the subject of the preceding clause.",
+   "trap": {
+    "bad": "cables",
+    "badNote": "\"Cables\" is the plural noun right before and right after \"them\".",
+    "good": "anchorages",
+    "goodNote": "The cables would be \"without\" the anchorages that hold them."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": "without them"
+ },
+ {
+  "id": "R09-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a step in making a main cable?",
+  "options": [
+   "Laying the wires side by side",
+   "Bundling the wires into strands",
+   "Heating the wires until they fuse together",
+   "Squeezing the strands into a tight cylinder"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 lists three steps (laying the wires side by side, bundling them, squeezing them into a cylinder); heating the wires to fuse them is never mentioned, and fused wires would not be separate wires that \"share the load\".",
+  "ex": {
+   "hint": "Steps listed: laid side by side, bundled into strands, squeezed into a cylinder → heating is not one",
+   "evidence": "Each is spun on site from thousands of thin, high-strength steel wires that are laid side by side, bundled into strands, and then squeezed into a tight cylinder.",
+   "keys": [
+    "laid side by side",
+    "bundled into strands",
+    "squeezed into a tight cylinder"
+   ],
+   "check": "Find the sentence that lists the steps and tick off each option.",
+   "why": "Paragraph 3 lists three steps (laying the wires side by side, bundling them, squeezing them into a cylinder); heating the wires to fuse them is never mentioned, and fused wires would not be separate wires that \"share the load\".",
+   "ws": [
+    [
+     "and then",
+     "marks the last step of a listed sequence"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the wires \"are laid side by side\".",
+    "1": "Stated: the wires are \"bundled into strands\".",
+    "3": "Stated: they are \"then squeezed into a tight cylinder\"."
+   },
+   "rule": "In a NOT/EXCEPT question, find the three options the passage states; the answer is the one left over.",
+   "trap": {
+    "bad": "Squeezing the strands into a tight cylinder",
+    "badNote": "It sounds like an extra machine process rather than something named in the text.",
+    "good": "Heating the wires until they fuse together",
+    "goodNote": "No heating appears in the list of steps."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a cable with a very shallow sag would",
+  "options": [
+   "require taller towers",
+   "be under greater tension",
+   "need fewer steel wires",
+   "be less affected by wind"
+  ],
+  "answer": 1,
+  "explanation": "If a deeper sag lowers the tension, the opposite, a shallow sag, must raise it, so the cable is under greater tension.",
+  "ex": {
+   "hint": "deeper sag → less tension, so shallower sag → more tension",
+   "evidence": "A deeper sag lowers the tension in the cable but requires taller towers, so designers must balance these competing demands.",
+   "keys": [
+    "A deeper sag lowers the tension",
+    "requires taller towers"
+   ],
+   "check": "Reverse the statement about a deep sag to see what a shallow sag does.",
+   "why": "If a deeper sag lowers the tension, the opposite, a shallow sag, must raise it, so the cable is under greater tension.",
+   "ws": [
+    [
+     "lowers the tension",
+     "links sag depth to tension"
+    ],
+    [
+     "but requires",
+     "shows the cost of each choice"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: taller towers go with a deeper sag, not a shallow one.",
+    "2": "Greater tension would call for more strength, not fewer wires; the passage suggests nothing like this.",
+    "3": "Paragraph 3 does not connect sag to wind; wind is discussed only in paragraph 4."
+   },
+   "rule": "For an inference, take a stated relationship and apply it to the new case; do not add ideas the passage never links.",
+   "trap": {
+    "bad": "require taller towers",
+    "badNote": "The phrase \"taller towers\" appears in the evidence sentence.",
+    "good": "be under greater tension",
+    "goodNote": "Taller towers belong to a deeper sag; a shallow sag is the opposite case."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, what happened to the Tacoma Narrows Bridge?",
+  "options": [
+   "It twisted violently and fell a few months after opening.",
+   "It was closed to traffic before it was finished.",
+   "It was destroyed by an earthquake in Washington State.",
+   "It collapsed under the weight of heavy traffic."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the bridge twisted violently and collapsed only months after it opened, which the option restates.",
+  "ex": {
+   "hint": "\"twisted violently and collapsed only months after it opened\" → restated in A",
+   "evidence": "in 1940 the Tacoma Narrows Bridge in Washington State twisted violently and collapsed only months after it opened",
+   "keys": [
+    "twisted violently and collapsed",
+    "only months after it opened"
+   ],
+   "check": "Scan paragraph 4 for the bridge's name and read what follows it.",
+   "why": "The passage says the bridge twisted violently and collapsed only months after it opened, which the option restates.",
+   "ws": [
+    [
+     "only months after",
+     "shows how soon the collapse came"
+    ]
+   ],
+   "others": {
+    "1": "The bridge had already opened; \"after it opened\" contradicts this.",
+    "2": "The passage blames wind; earthquakes are never mentioned.",
+    "3": "Traffic weight is not the cause; the paragraph says slender decks can be set in motion by wind."
+   },
+   "rule": "A stated-detail answer restates the passage in different words; check each part of the option against the text.",
+   "trap": {
+    "bad": "It collapsed under the weight of heavy traffic.",
+    "badNote": "\"Traffic\" and \"weight\" appear earlier in the passage.",
+    "good": "It twisted violently and fell after opening.",
+    "goodNote": "Paragraph 4 names twisting and wind, not traffic."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how are modern decks built to cope with wind?",
+  "options": [
+   "They are made lighter so that they can sway freely.",
+   "They are placed lower so that less wind reaches them.",
+   "They are held up by extra towers along their length.",
+   "They are stiffened or shaped so that air passes them smoothly."
+  ],
+  "answer": 3,
+  "explanation": "The passage says modern decks are stiffened with trusses or given a wing-like shape so that air flows smoothly past them.",
+  "ex": {
+   "hint": "\"stiffened with deep trusses or shaped like an airplane wing ... air flows smoothly\" → D",
+   "evidence": "Modern decks are typically stiffened with deep trusses or shaped like an airplane wing in cross section, so that air flows smoothly past the roadway instead of exciting dangerous oscillations.",
+   "keys": [
+    "stiffened with deep trusses",
+    "shaped like an airplane wing",
+    "air flows smoothly"
+   ],
+   "check": "Find \"Modern decks\" in paragraph 4 and read the whole sentence.",
+   "why": "The passage says modern decks are stiffened with trusses or given a wing-like shape so that air flows smoothly past them.",
+   "ws": [
+    [
+     "Modern decks",
+     "marks the present-day solution"
+    ],
+    [
+     "so that",
+     "introduces the purpose of the design"
+    ]
+   ],
+   "others": {
+    "0": "The passage warns that slender decks set in motion by wind are dangerous; letting them sway freely is the opposite of the solution.",
+    "1": "Deck height is never mentioned.",
+    "2": "Extra towers are not mentioned as a solution to wind."
+   },
+   "rule": "Locate the key phrase from the question in the passage and match the option to the full sentence, not to a single word.",
+   "trap": {
+    "bad": "They are made lighter so that they can sway freely.",
+    "badNote": "\"Slender\" in the same paragraph suggests lightness.",
+    "good": "They are stiffened or shaped so that air passes them smoothly.",
+    "goodNote": "Stiffening prevents the motion that slender decks suffered."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exciting\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "thrilling",
+   "calming",
+   "measuring",
+   "triggering"
+  ],
+  "answer": 3,
+  "explanation": "In a scientific sense, to excite a motion is to set it off; if air did not flow smoothly past the deck, it would trigger dangerous oscillations, so \"exciting\" means \"triggering.\"",
+  "ex": {
+   "hint": "air flows smoothly \"instead of exciting dangerous oscillations\" → instead of starting them → triggering",
+   "evidence": "so that air flows smoothly past the roadway instead of exciting dangerous oscillations",
+   "keys": [
+    "instead of exciting dangerous oscillations"
+   ],
+   "check": "Look at the object of the word: what does air do to \"dangerous oscillations\"?",
+   "why": "In a scientific sense, to excite a motion is to set it off; if air did not flow smoothly past the deck, it would trigger dangerous oscillations, so \"exciting\" means \"triggering.\"",
+   "ws": [
+    [
+     "instead of",
+     "contrasts smooth airflow with the harmful result"
+    ],
+    [
+     "set in motion",
+     "earlier phrase that describes the same effect"
+    ]
+   ],
+   "others": {
+    "0": "\"Thrilling\" is the everyday meaning of \"exciting\", about feelings, which does not fit air and oscillations.",
+    "1": "\"Calming\" is the opposite; smooth airflow, not rough airflow, keeps the deck calm.",
+    "2": "\"Measuring\" means finding the size of something; air does not measure oscillations."
+   },
+   "rule": "A common word can have a technical meaning in academic writing; choose the meaning that fits its object in the sentence.",
+   "trap": {
+    "bad": "thrilling",
+    "badNote": "It is the usual meaning of \"exciting\" in daily English.",
+    "good": "triggering",
+    "goodNote": "Air can set off (excite) oscillations, not thrill them."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": "exciting"
+ },
+ {
+  "id": "R09-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the Tacoma Narrows Bridge was rebuilt after 1940",
+   "natural forces other than wind that bridge designers must plan for",
+   "the way steel wire is tested before it is spun into cables",
+   "why beam bridges cost less than suspension bridges to build"
+  ],
+  "answer": 1,
+  "explanation": "The final sentence says wind is not the only natural force designers must anticipate, so the next paragraph will most likely describe other such forces.",
+  "ex": {
+   "hint": "last sentence: wind \"is not the only natural force\" → next: other natural forces",
+   "evidence": "Wind, however, is not the only natural force that today's designers must anticipate.",
+   "keys": [
+    "not the only natural force",
+    "must anticipate"
+   ],
+   "check": "Read the last sentence of the passage; it usually points to the next topic.",
+   "why": "The final sentence says wind is not the only natural force designers must anticipate, so the next paragraph will most likely describe other such forces.",
+   "ws": [
+    [
+     "not the only",
+     "signals that more examples will follow"
+    ],
+    [
+     "however",
+     "turns from wind to something new"
+    ]
+   ],
+   "others": {
+    "0": "The Tacoma Narrows story is already finished, and the last sentence moves away from it to other forces.",
+    "2": "Cable making was covered in paragraph 3; the passage has moved on from it.",
+    "3": "Beam bridges were mentioned only as a contrast in paragraph 1 and are not the point of the last sentence."
+   },
+   "rule": "For a following-topic question, the last sentence of the passage is the best clue; the next paragraph develops what it introduces.",
+   "trap": {
+    "bad": "how the Tacoma Narrows Bridge was rebuilt after 1940",
+    "badNote": "The bridge is the most recent named example.",
+    "good": "natural forces other than wind",
+    "goodNote": "\"Not the only natural force\" promises more forces."
+   }
+  },
+  "passage": "R09-P4",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How a new form of transit reshaped the layout and social makeup of American cities",
+   "The engineering problems that had to be solved to electrify street railways",
+   "The reasons private automobiles replaced streetcars in American cities",
+   "The careers of the entrepreneurs who built the first electric rail lines"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 describes the compact walking city, paragraph 2 the electric streetcar (\"The decisive change came with electrification\"), paragraph 3 the distinctive physical form of the new streetcar suburbs, and paragraph 4 their effects (\"The social consequences were considerable\") and legacy; together they show how streetcars changed both the layout and the social makeup of cities.",
+  "ex": {
+   "hint": "Walking city → electric streetcars → new suburbs → social sorting → legacy = the whole story of change",
+   "evidence": "The decisive change came with electrification.",
+   "keys": [
+    "The decisive change"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what single development ties them together.",
+   "why": "Paragraph 1 describes the compact walking city, paragraph 2 the electric streetcar (\"The decisive change came with electrification\"), paragraph 3 the distinctive physical form of the new streetcar suburbs, and paragraph 4 their effects (\"The social consequences were considerable\") and legacy; together they show how streetcars changed both the layout and the social makeup of cities.",
+   "ws": [
+    [
+     "decisive change",
+     "signals the central development the passage is built around"
+    ],
+    [
+     "The social consequences",
+     "shows the passage covers effects on people, not only on layout"
+    ]
+   ],
+   "others": {
+    "1": "Electrification is mentioned in paragraph 2, but no technical problems are discussed.",
+    "2": "The decline of streetcars takes up only one sentence of paragraph 4.",
+    "3": "Entrepreneurs appear only in paragraph 3; their careers are never described."
+   },
+   "rule": "A main-idea answer must cover every paragraph; options that match only one paragraph are too narrow.",
+   "trap": {
+    "bad": "Why automobiles replaced streetcars",
+    "badNote": "Automobiles appear near the end, which is easy to remember.",
+    "good": "How streetcars changed the shape and society of cities",
+    "goodNote": "Only this idea fits all four paragraphs."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"proximity\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "nearness",
+   "agreement",
+   "competition",
+   "similarity"
+  ],
+  "answer": 0,
+  "explanation": "Because everyone walked to work and neighborhoods stayed within a few miles of the center, people of all jobs lived close together; \"proximity\" means nearness.",
+  "ex": {
+   "hint": "\"lived in close proximity to one another\" in a city crossed on foot → lived near each other",
+   "evidence": "merchants, laborers, and professionals lived in close proximity to one another, and residential neighborhoods seldom extended more than a few miles from the commercial core",
+   "keys": [
+    "close proximity",
+    "seldom extended more than a few miles"
+   ],
+   "check": "Look at how far apart people lived in a city that could be crossed on foot.",
+   "why": "Because everyone walked to work and neighborhoods stayed within a few miles of the center, people of all jobs lived close together; \"proximity\" means nearness.",
+   "ws": [
+    [
+     "crossed on foot",
+     "shows the city was small, so people lived close together"
+    ],
+    [
+     "seldom extended more than a few miles",
+     "confirms short distances"
+    ]
+   ],
+   "others": {
+    "1": "Nothing says the groups agreed with each other; the sentence is about where they lived.",
+    "2": "Competition is a relation between people, not a physical distance.",
+    "3": "The groups were different (merchants, laborers, professionals); the point is distance, not likeness."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "similarity",
+    "badNote": "\"One another\" can suggest people being alike.",
+    "good": "nearness",
+    "goodNote": "The sentence is about distance within a walking city."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": "proximity"
+ },
+ {
+  "id": "R09-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what limited the reach of horse-drawn streetcar lines?",
+  "options": [
+   "They could not run on rails laid in city streets.",
+   "They were not allowed to enter the commercial core.",
+   "Their animals were slow and expensive to keep.",
+   "Their fares rose with the distance a rider traveled."
+  ],
+  "answer": 2,
+  "explanation": "The passage gives the animals' slowness and the cost of feeding and stabling them as the reasons the lines stayed short; \"expensive to keep\" restates \"costly to feed and stable\".",
+  "ex": {
+   "hint": "\"but the animals were slow, costly to feed and stable\" → \"so the reach ... remained limited\"",
+   "evidence": "but the animals were slow, costly to feed and stable, and capable of pulling only modest loads, so the reach of these lines remained limited",
+   "keys": [
+    "the animals were slow",
+    "costly to feed and stable",
+    "remained limited"
+   ],
+   "check": "Find the word \"so\" that introduces the limited reach and read the reasons just before it.",
+   "why": "The passage gives the animals' slowness and the cost of feeding and stabling them as the reasons the lines stayed short; \"expensive to keep\" restates \"costly to feed and stable\".",
+   "ws": [
+    [
+     "but",
+     "introduces the problems with horse-drawn cars"
+    ],
+    [
+     "so the reach",
+     "signals the result of those problems"
+    ]
+   ],
+   "others": {
+    "0": "The passage says these streetcars \"ran on iron rails laid in the streets.\"",
+    "1": "Nothing is said about banning them from the commercial core.",
+    "3": "The flat fare regardless of distance is described for electric cars, and no distance-based fare is mentioned for horsecars."
+   },
+   "rule": "For a detail question, find the sentence that matches the question's key words, then choose the option that paraphrases it.",
+   "trap": {
+    "bad": "They could not run on rails in the streets",
+    "badNote": "\"Iron rails laid in the streets\" appears in the same sentence.",
+    "good": "Their animals were slow and costly",
+    "goodNote": "The reasons come right before \"so the reach ... remained limited.\""
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"hastening\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "declining",
+   "pretending",
+   "hurrying",
+   "struggling"
+  ],
+  "answer": 2,
+  "explanation": "The success in Richmond led cities to adopt similar systems quickly, so \"hastening\" means hurrying.",
+  "ex": {
+   "hint": "\"within a few years cities ... were hastening to adopt\" → moving fast",
+   "evidence": "within a few years cities nationwide were hastening to adopt comparable systems",
+   "keys": [
+    "within a few years",
+    "hastening to adopt"
+   ],
+   "check": "Notice the time phrase \"within a few years\" that comes before the word.",
+   "why": "The success in Richmond led cities to adopt similar systems quickly, so \"hastening\" means hurrying.",
+   "ws": [
+    [
+     "within a few years",
+     "points to speed"
+    ],
+    [
+     "The decisive change",
+     "shows the new system was welcomed, not resisted"
+    ]
+   ],
+   "others": {
+    "0": "Declining would mean refusing, but the cities did adopt the systems.",
+    "1": "Nothing suggests the cities only pretended to adopt them.",
+    "3": "Struggling suggests difficulty, which the passage never mentions."
+   },
+   "rule": "Use time words and the logic of cause and effect around an unknown word to guess its meaning.",
+   "trap": {
+    "bad": "struggling",
+    "badNote": "Adopting a new technology sounds hard, so \"struggling\" seems reasonable.",
+    "good": "hurrying",
+    "goodNote": "\"Within a few years\" signals speed, not difficulty."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": "hastening"
+ },
+ {
+  "id": "R09-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in paragraph 3 refers to",
+  "options": [
+   "entrepreneurs",
+   "fares",
+   "houses",
+   "the lines"
+  ],
+  "answer": 3,
+  "explanation": "A streetcar line has outer ends where the tracks stop, and the nearest plural noun that fits is \"the lines\"; the farmland was bought at the ends of the lines.",
+  "ex": {
+   "hint": "\"built the lines also purchased ... farmland at their outer ends\" → ends of the lines",
+   "evidence": "the same entrepreneurs who built the lines also purchased inexpensive farmland at their outer ends",
+   "keys": [
+    "built the lines",
+    "their outer ends"
+   ],
+   "check": "Ask what kind of thing has \"outer ends\" in this sentence.",
+   "why": "A streetcar line has outer ends where the tracks stop, and the nearest plural noun that fits is \"the lines\"; the farmland was bought at the ends of the lines.",
+   "ws": [
+    [
+     "outer ends",
+     "describes the ends of the rail lines"
+    ],
+    [
+     "grow outward",
+     "confirms that building happened at the outer edges of the rails"
+    ]
+   ],
+   "others": {
+    "0": "Entrepreneurs are people and do not have outer ends where land can be bought.",
+    "1": "Fares are money paid by riders; they have no outer ends where land could be bought.",
+    "2": "The houses were built later, on the land, so they cannot be where the land was bought."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and choose the one that makes sense; the nearest noun is not always right.",
+   "trap": {
+    "bad": "entrepreneurs",
+    "badNote": "It is the subject of the sentence and the first plural noun.",
+    "good": "the lines",
+    "goodNote": "Only rail lines have outer ends where farmland could lie."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": "their outer ends"
+ },
+ {
+  "id": "R09-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a typical feature of streetcar suburbs?",
+  "options": [
+   "Houses placed on narrow lots near a stop",
+   "Rows of shops along the street with the tracks",
+   "Growth in long strips that followed the rails",
+   "Large public parks at the center of each neighborhood"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 3 mentions narrow lots near stops, rows of shops along the main street, and growth in fingers along the rails, but it never mentions parks.",
+  "ex": {
+   "hint": "Narrow lots ✓, shops in rows ✓, elongated fingers ✓, parks ✗",
+   "evidence": "houses were typically built on narrow lots within a short distance of a stop, and shops, pharmacies, and small offices clustered in continuous rows along the main thoroughfare where the cars ran. The suburbs thus tended to grow outward in elongated fingers that followed the rails",
+   "keys": [
+    "narrow lots within a short distance of a stop",
+    "continuous rows along the main thoroughfare",
+    "elongated fingers that followed the rails"
+   ],
+   "check": "Go to the part of paragraph 3 that describes the \"distinctive physical form\" and tick off each option.",
+   "why": "Paragraph 3 mentions narrow lots near stops, rows of shops along the main street, and growth in fingers along the rails, but it never mentions parks.",
+   "ws": [
+    [
+     "distinctive physical form",
+     "introduces the list of features"
+    ],
+    [
+     "thus",
+     "adds the last feature, the finger-like growth"
+    ]
+   ],
+   "others": {
+    "0": "Stated: houses were built \"on narrow lots within a short distance of a stop.\"",
+    "1": "Stated: shops \"clustered in continuous rows along the main thoroughfare where the cars ran.\"",
+    "2": "Stated: suburbs grew \"in elongated fingers that followed the rails.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the answer is the one you cannot find.",
+   "trap": {
+    "bad": "Growth in long strips along the rails",
+    "badNote": "\"Elongated fingers\" does not look like \"long strips\" at first.",
+    "good": "Large parks at the center",
+    "goodNote": "Parks appear nowhere in the passage."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did many poorer workers stay in older neighborhoods near the factories?",
+  "options": [
+   "They preferred the busy life of industrial districts.",
+   "They could not afford even a small daily fare.",
+   "The new suburbs did not accept factory employees.",
+   "Streetcar lines did not run to the factory districts."
+  ],
+  "answer": 1,
+  "explanation": "The passage says poorer workers could not spare even a modest fare, so they stayed near their jobs; \"could not afford a small fare\" restates this.",
+  "ex": {
+   "hint": "\"poorer workers, who could not spare even a modest daily fare, generally remained\"",
+   "evidence": "poorer workers, who could not spare even a modest daily fare, generally remained in older neighborhoods near the factories",
+   "keys": [
+    "could not spare even a modest daily fare",
+    "remained in older neighborhoods"
+   ],
+   "check": "Read the clause set off by commas right after \"poorer workers.\"",
+   "why": "The passage says poorer workers could not spare even a modest fare, so they stayed near their jobs; \"could not afford a small fare\" restates this.",
+   "ws": [
+    [
+     "while",
+     "contrasts middle-class families with poorer workers"
+    ],
+    [
+     "who could not spare",
+     "gives the reason for staying"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the noise and congestion were what middle-class families wanted to escape; no one is said to prefer them.",
+    "2": "Nothing says the suburbs refused factory workers; the barrier was money.",
+    "3": "The passage never says lines failed to reach the factories."
+   },
+   "rule": "In a detail question, a relative clause (who ..., which ...) right after a noun often gives the reason or description being asked about.",
+   "trap": {
+    "bad": "They preferred industrial districts",
+    "badNote": "Industrial districts appear in the same sentence.",
+    "good": "They could not afford the fare",
+    "goodNote": "The clause \"who could not spare even a modest daily fare\" is the reason."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why houses in streetcar suburbs were built close to the tracks?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 gives the reason directly: residents had to walk to the tracks, so houses were built near the stops.",
+  "ex": {
+   "hint": "\"Because residents had to walk to and from the tracks, houses were ... within a short distance of a stop\" → paragraph 3",
+   "evidence": "Because residents had to walk to and from the tracks, houses were typically built on narrow lots within a short distance of a stop",
+   "keys": [
+    "Because residents had to walk to and from the tracks",
+    "within a short distance of a stop"
+   ],
+   "check": "Look for a \"because\" clause that connects walking, tracks and houses.",
+   "why": "Paragraph 3 gives the reason directly: residents had to walk to the tracks, so houses were built near the stops.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason the question asks about"
+    ],
+    [
+     "distinctive physical form",
+     "shows paragraph 3 is about the layout of the suburbs"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes walking cities before the streetcar suburbs existed.",
+    "1": "Paragraph 2 explains electrification and fares, not where houses stood.",
+    "3": "Paragraph 4 deals with social effects and the decline of streetcars."
+   },
+   "rule": "For location questions, decide what each paragraph is about, then look for the signal word (because, so, as a result) that matches the question.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "Paragraph 1 also talks about walking to work.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 links walking to the tracks with where houses were built."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from the passage about the flat fare charged by many electric streetcar companies?",
+  "options": [
+   "It was higher than the fare on horse-drawn lines.",
+   "It was set by city governments rather than by the companies.",
+   "It discouraged riders from traveling to the ends of the lines.",
+   "It made living far from downtown cheaper than it would otherwise have been."
+  ],
+  "answer": 3,
+  "explanation": "If the fare was the same regardless of distance, a rider from several miles out paid no more than one from nearby, so living far from downtown cost less than it would have with distance-based fares; the next sentence confirms this with \"a tolerable expense.\"",
+  "ex": {
+   "hint": "Same price \"regardless of distance\" → a long ride cost no more → distant homes became affordable",
+   "evidence": "many companies charged a flat fare, often a nickel, regardless of distance. For the first time, a clerk or skilled mechanic could live several miles from downtown and still commute in a reasonable amount of time at a tolerable expense",
+   "keys": [
+    "regardless of distance",
+    "live several miles from downtown",
+    "at a tolerable expense"
+   ],
+   "check": "Ask what a fare that does not change with distance means for someone who lives far away.",
+   "why": "If the fare was the same regardless of distance, a rider from several miles out paid no more than one from nearby, so living far from downtown cost less than it would have with distance-based fares; the next sentence confirms this with \"a tolerable expense.\"",
+   "ws": [
+    [
+     "regardless of distance",
+     "the fare did not rise for longer trips"
+    ],
+    [
+     "For the first time",
+     "signals the new possibility the fare helped create"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares the electric fare with horsecar fares.",
+    "1": "The passage says \"companies charged\" the fare; city governments are not mentioned.",
+    "2": "A fare that did not rise with distance would encourage, not discourage, longer trips."
+   },
+   "rule": "An inference answer goes one small, logical step beyond what is stated; reject options that add facts the passage never gives or that reverse its logic.",
+   "trap": {
+    "bad": "It discouraged travel to the ends of the lines",
+    "badNote": "\"Distance\" and \"outer ends\" appear in the passage.",
+    "good": "It made distant homes cheaper to reach",
+    "goodNote": "\"Regardless of distance\" means long trips cost no extra."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
+ },
+ {
+  "id": "R09-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention urban planners in paragraph 4?",
+  "options": [
+   "To explain why most streetcar lines were abandoned",
+   "To show that streetcar suburbs are still valued today",
+   "To criticize modern cities for depending on automobiles",
+   "To give an example of people who opposed suburban growth"
+  ],
+  "answer": 1,
+  "explanation": "After describing the end of the streetcars, the author uses \"Nevertheless\" to add that the suburbs survive and planners see them as a model, which shows their continuing value.",
+  "ex": {
+   "hint": "\"Nevertheless, many ... survive, and urban planners today ... cite their ... layout as a model\" → lasting value",
+   "evidence": "Nevertheless, many of the neighborhoods they fostered survive, and urban planners today frequently cite their compact, walkable layout as a model for contemporary development",
+   "keys": [
+    "Nevertheless",
+    "as a model for contemporary development"
+   ],
+   "check": "Notice the contrast word that begins the sentence about planners.",
+   "why": "After describing the end of the streetcars, the author uses \"Nevertheless\" to add that the suburbs survive and planners see them as a model, which shows their continuing value.",
+   "ws": [
+    [
+     "Nevertheless",
+     "turns from the decline of streetcars to what remains valuable"
+    ],
+    [
+     "as a model",
+     "shows approval of the layout"
+    ]
+   ],
+   "others": {
+    "0": "The reason for the decline is automobiles and buses, given in the sentence before; planners are not part of that explanation.",
+    "2": "The author praises the old layout but does not criticize modern cities or automobiles.",
+    "3": "The planners praise streetcar suburbs; they are not described as opposing them."
+   },
+   "rule": "For purpose questions, ask what job the detail does in its paragraph; contrast words like \"nevertheless\" often show the author's point.",
+   "trap": {
+    "bad": "To explain why streetcar lines were abandoned",
+    "badNote": "The abandonment is described just before the planners.",
+    "good": "To show the suburbs are still valued",
+    "goodNote": "\"Nevertheless\" turns from decline to lasting value."
+   }
+  },
+  "passage": "R09-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -22634,6 +25064,56 @@ const lrPassages = {
    "Many physicists had come to believe that superconductivity could not persist far above the temperature of liquid helium, a costly and scarce coolant. That assumption collapsed in 1986, when Georg Bednorz and Alex Müller reported superconductivity in a ceramic copper oxide at a markedly higher temperature, and within a year related compounds were found to superconduct above the boiling point of liquid nitrogen, which is far cheaper to produce. The mechanism behind these so-called high-temperature superconductors remains contested. Meanwhile, the older metallic superconductors have become indispensable: coils of niobium-titanium wire generate the intense magnetic fields in hospital MRI scanners, steer particles around large accelerators and, in experimental trains, lift carriages above their guideways. Claims of materials that superconduct at room temperature surface periodically, but none has yet withstood independent scrutiny."
   ],
   "n": 5
+ },
+ "R09-P1": {
+  "title": "The first skyscrapers in Chicago",
+  "paragraphs": [
+   "In the late nineteenth century, Chicago became the birthplace of a new kind of building: the skyscraper. The city was growing quickly as a center of trade and railroads, and businesses wanted their offices close to one another in the busy downtown area. After a great fire destroyed much of the city in 1871, builders had a chance to rebuild on a large scale. Because land in the center of the city was limited and expensive, the most practical way to add office space was to build upward.",
+   "Two developments made tall buildings possible. The first was the passenger elevator. Before elevators were common, few people were willing to climb more than five or six flights of stairs, so buildings rarely rose higher than that. Safe elevators allowed people to reach the upper floors quickly and easily. The second development was a new method of construction. In traditional buildings, the outer walls of brick or stone carried the entire weight of the structure. The taller the building, the thicker these walls had to be at the bottom, which left less usable space on the lower floors.",
+   "Chicago engineers found a clever solution to this problem: a metal frame. In this system, a skeleton of iron and steel columns and beams supported the floors and walls, so the outer walls no longer had to hold up the building. The Home Insurance Building, completed in 1885 and designed by William Le Baron Jenney, is often called the first skyscraper because it used such a frame. It was only about ten stories tall, but it was much lighter than a masonry building of similar height, and its walls could hold larger windows.",
+   "Other architects soon built on Jenney's ideas. Louis Sullivan, one of the most influential of them, argued that the outward appearance of a building should reflect its purpose, a principle often summarized as \"form follows function.\" The architects of this period came to be known as the Chicago School. Their buildings, with steel frames, wide windows, and simple decoration, set a pattern that cities around the world would follow in the decades that came after."
+  ],
+  "n": 1
+ },
+ "R09-P2": {
+  "title": "Central Park and the Planned Urban Park",
+  "paragraphs": [
+   "By the middle of the nineteenth century, New York City was growing at a remarkable pace. Immigrants and workers poured into its neighborhoods, and open land was disappearing as streets and buildings spread northward across Manhattan. Many civic leaders worried that the congested city offered its residents no place to escape noise, dirt, and disease. Inspired partly by the great public grounds of Europe, they argued that New York needed a large park open to everyone.",
+   "In the 1850s, the city set aside a long rectangle of land in the middle of the island and held a competition to choose a design. The winning entry, known as the Greensward Plan, came from Frederick Law Olmsted, a writer and farmer, and Calvert Vaux, an English-born architect. The site was hardly promising. Much of it was rocky or swampy, and it held scattered farms and small settlements, including Seneca Village, a community founded by African American landowners whose residents were forced to leave.",
+   "Olmsted and Vaux did not simply preserve the existing scenery; they manufactured it. Workers blasted rock, moved enormous amounts of soil, drained wetlands, and planted great numbers of trees and shrubs. Lakes, meadows, and woodland paths were shaped to look as though they had always been there. One of the designers' most ingenious ideas solved a practical problem. The city required roads across the park so that traffic could travel between the east and west sides of Manhattan. Instead of letting these roads cut through the landscape, Olmsted and Vaux sank them below the surface, where visitors rarely notice the traffic. Inside the park, separate paths for walkers, riders, and carriages pass over or under one another on bridges and arches.",
+   "Olmsted believed that a park should do more than decorate a city. In his view, natural scenery could calm the mind and restore people worn out by urban life, and a public park was a place where all social classes could meet on equal terms. Central Park opened in stages, and long before it was finished, crowds of New Yorkers were skating on its lake and strolling across its lawns. Its success made it a model for the planned urban park, and cities across the United States soon wanted parks of their own."
+  ],
+  "n": 2
+ },
+ "R09-P3": {
+  "title": "The First Transcontinental Railroad",
+  "paragraphs": [
+   "Before the 1860s, a journey from the eastern United States to California was long, costly, and often dangerous. Travelers could spend months crossing the continent by wagon or sail around the southern tip of South America. For years, politicians had discussed building a railroad to link the two coasts, but Northern and Southern members of Congress could not agree on where it should run. The dispute was finally settled during the Civil War. With the Southern states no longer represented in Congress, lawmakers passed the Pacific Railway Act of 1862, and President Abraham Lincoln signed it into law.",
+   "The act divided the enormous task between two companies. The Central Pacific would build eastward from Sacramento, California, while the Union Pacific would build westward from Omaha, Nebraska. To encourage rapid progress, the federal government granted the companies large tracts of public land and loans for every mile of track they completed. Because these rewards depended on distance, each company had a strong incentive to lay track as fast as it could, and the project soon turned into a fierce race.",
+   "The two companies faced very different obstacles. The Central Pacific had to cross the granite peaks of the Sierra Nevada early on, a slow and hazardous undertaking that required blasting numerous tunnels through solid rock. Because laborers were scarce in California, the company hired thousands of Chinese immigrants, who performed much of the most dangerous work and were often paid less than white workers. The Union Pacific, by contrast, advanced quickly across the level plains, relying heavily on Irish immigrants and Civil War veterans. Its crews, however, had to haul nearly all of their supplies over long distances, endure harsh winters on the open prairie, and cope with resistance from Native American nations whose hunting grounds the railroad crossed.",
+   "On May 10, 1869, the two lines finally met at Promontory Summit in Utah Territory, where officials drove a ceremonial golden spike to mark the connection. The effects were immediate and profound. A trip across the country that had once taken months now took about a week, and goods moved between the coasts far more cheaply than before. The railroad also hastened the settlement of the West. Yet its benefits were not shared equally. For many Native Americans, the flood of new settlers and the destruction of the great bison herds brought lasting hardship."
+  ],
+  "n": 3
+ },
+ "R09-P4": {
+  "title": "How suspension bridges work",
+  "paragraphs": [
+   "A suspension bridge is among the most graceful structures that engineers build, and it is also one of the most efficient at spanning great distances. Its roadway, or deck, does not rest on a series of closely spaced supports the way a beam bridge does. Instead, the deck hangs from enormous main cables that are draped over tall towers and anchored firmly at each end. Because of this arrangement, a suspension bridge can cross a wide river mouth or a deep strait where building many piers in the water would be impractical or prohibitively expensive.",
+   "The key to the design lies in how the structure handles forces. The weight of the deck and of the traffic on it is carried upward by hundreds of vertical suspender cables, which transfer the load to the main cables. The main cables, in turn, are pulled into tension, a stretching force that steel wire resists exceptionally well. These cables pass over saddles at the tops of the towers, so the towers are pressed downward in compression and channel much of the load into foundations sunk deep into the riverbed or bedrock. At the ends of the bridge, massive anchorages of concrete or rock hold the cables in place; without them, the cables would simply pull the towers inward.",
+   "The main cables are not single solid ropes. Each is spun on site from thousands of thin, high-strength steel wires that are laid side by side, bundled into strands, and then squeezed into a tight cylinder. This method offers an important advantage: if a few individual wires are flawed, the rest share the load, so the cable as a whole remains dependable. The curve that a cable forms between two towers, known as its sag, is also carefully calculated. A deeper sag lowers the tension in the cable but requires taller towers, so designers must balance these competing demands.",
+   "Early suspension bridges revealed that strength alone is not enough. Long, slender decks can be set in motion by wind, and in 1940 the Tacoma Narrows Bridge in Washington State twisted violently and collapsed only months after it opened. The disaster prompted engineers to study aerodynamics far more rigorously. Modern decks are typically stiffened with deep trusses or shaped like an airplane wing in cross section, so that air flows smoothly past the roadway instead of exciting dangerous oscillations. Wind, however, is not the only natural force that today's designers must anticipate."
+  ],
+  "n": 4
+ },
+ "R09-P5": {
+  "title": "Streetcar Suburbs",
+  "paragraphs": [
+   "Before the last decades of the nineteenth century, most American cities were compact places that could be crossed on foot in under an hour. Because the majority of residents walked to work, merchants, laborers, and professionals lived in close proximity to one another, and residential neighborhoods seldom extended more than a few miles from the commercial core. Horse-drawn streetcars, which ran on iron rails laid in the streets, had begun to loosen this pattern by midcentury, but the animals were slow, costly to feed and stable, and capable of pulling only modest loads, so the reach of these lines remained limited.",
+   "The decisive change came with electrification. In 1888 the engineer Frank Sprague put into operation an electric street railway in Richmond, Virginia, with cars that drew current from overhead wires, and within a few years cities nationwide were hastening to adopt comparable systems. Electric cars traveled considerably faster than their horse-drawn predecessors, and many companies charged a flat fare, often a nickel, regardless of distance. For the first time, a clerk or skilled mechanic could live several miles from downtown and still commute in a reasonable amount of time at a tolerable expense.",
+   "Real estate speculators were quick to recognize the opportunity. In many metropolitan areas, the same entrepreneurs who built the lines also purchased inexpensive farmland at their outer ends, subdivided it into lots, and profited far more from selling houses than from collecting fares. The resulting neighborhoods, which historians now call streetcar suburbs, possessed a distinctive physical form. Because residents had to walk to and from the tracks, houses were typically built on narrow lots within a short distance of a stop, and shops, pharmacies, and small offices clustered in continuous rows along the main thoroughfare where the cars ran. The suburbs thus tended to grow outward in elongated fingers that followed the rails rather than spreading evenly across the countryside.",
+   "The social consequences were considerable. Streetcar suburbs allowed middle-class families to separate their homes from the noise and congestion of industrial districts, while poorer workers, who could not spare even a modest daily fare, generally remained in older neighborhoods near the factories; the city was thereby sorted increasingly by income. After about 1920, however, the proliferation of private automobiles and motor buses eroded the ridership of the streetcar companies, and by the middle of the century most lines had been abandoned. Nevertheless, many of the neighborhoods they fostered survive, and urban planners today frequently cite their compact, walkable layout as a model for contemporary development."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -23159,6 +25639,64 @@ const readingPackages = [
    "R08-P5-08",
    "R08-P5-09",
    "R08-P5-10"
+  ]
+ },
+ {
+  "id": 309,
+  "label": "Reading 09",
+  "name": "Reading 09 — Architecture, Cities & Transportation",
+  "section": "reading",
+  "questionIds": [
+   "R09-P1-01",
+   "R09-P1-02",
+   "R09-P1-03",
+   "R09-P1-04",
+   "R09-P1-05",
+   "R09-P1-06",
+   "R09-P1-07",
+   "R09-P1-08",
+   "R09-P1-09",
+   "R09-P1-10",
+   "R09-P2-01",
+   "R09-P2-02",
+   "R09-P2-03",
+   "R09-P2-04",
+   "R09-P2-05",
+   "R09-P2-06",
+   "R09-P2-07",
+   "R09-P2-08",
+   "R09-P2-09",
+   "R09-P2-10",
+   "R09-P3-01",
+   "R09-P3-02",
+   "R09-P3-03",
+   "R09-P3-04",
+   "R09-P3-05",
+   "R09-P3-06",
+   "R09-P3-07",
+   "R09-P3-08",
+   "R09-P3-09",
+   "R09-P3-10",
+   "R09-P4-01",
+   "R09-P4-02",
+   "R09-P4-03",
+   "R09-P4-04",
+   "R09-P4-05",
+   "R09-P4-06",
+   "R09-P4-07",
+   "R09-P4-08",
+   "R09-P4-09",
+   "R09-P4-10",
+   "R09-P5-01",
+   "R09-P5-02",
+   "R09-P5-03",
+   "R09-P5-04",
+   "R09-P5-05",
+   "R09-P5-06",
+   "R09-P5-07",
+   "R09-P5-08",
+   "R09-P5-09",
+   "R09-P5-10"
   ]
  }
 ];
