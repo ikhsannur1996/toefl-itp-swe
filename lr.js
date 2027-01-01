@@ -12357,6 +12357,2390 @@ const lrQuestions = [
   },
   "passage": "R04-P5",
   "highlight": null
+ },
+ {
+  "id": "R05-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of the banjo in jazz and bluegrass bands",
+   "The way gourds were dried to make instruments",
+   "The reasons minstrel shows became popular in America",
+   "How an instrument with African roots became the modern banjo"
+  ],
+  "answer": 3,
+  "explanation": "Every paragraph follows one stage in the banjo's history, from its West African ancestors to the factory-made American instrument and its later uses.",
+  "ex": {
+   "hint": "Main idea → the passage moves from West Africa to factories to today",
+   "evidence": "The banjo is often thought of as a symbol of rural American music, but its roots lie in West Africa.",
+   "keys": [
+    "its roots lie in West Africa"
+   ],
+   "check": "Read the first sentence of each paragraph and see what they have in common.",
+   "why": "Every paragraph follows one stage in the banjo's history, from its West African ancestors to the factory-made American instrument and its later uses.",
+   "ws": [
+    [
+     "but its roots lie in West Africa",
+     "sets up the topic: where the banjo came from and how it changed"
+    ],
+    [
+     "In the nineteenth century",
+     "marks the next stage of the history"
+    ]
+   ],
+   "others": {
+    "0": "Jazz and bluegrass are mentioned only briefly in paragraph 4; too narrow.",
+    "1": "Gourds are described only in paragraph 1 as one part of the story; too narrow.",
+    "2": "Minstrel shows are mentioned in one sentence, and the passage does not explain why they were popular."
+   },
+   "rule": "The main idea covers the whole passage, not one paragraph. Check that your choice fits every paragraph.",
+   "trap": {
+    "bad": "The banjo in jazz and bluegrass",
+    "badNote": "These familiar styles stand out near the end of the passage.",
+    "good": "How the banjo developed from African roots",
+    "goodNote": "All four paragraphs describe stages of that development."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"served as\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "was offered as",
+   "functioned as",
+   "was shaped like",
+   "was measured as"
+  ],
+  "answer": 1,
+  "explanation": "The stick worked as the neck of the instrument, so \"functioned as\" is the meaning.",
+  "ex": {
+   "hint": "\"a wooden stick served as the neck\" → the stick did the job of a neck",
+   "evidence": "A piece of animal skin was stretched tightly over the open side of the gourd, and a wooden stick served as the neck.",
+   "keys": [
+    "a wooden stick served as the neck"
+   ],
+   "check": "Put each option in place of \"served as\" and see which keeps the meaning of the sentence.",
+   "why": "The stick worked as the neck of the instrument, so \"functioned as\" is the meaning.",
+   "ws": [
+    [
+     "a wooden stick",
+     "the thing that does the job"
+    ],
+    [
+     "the neck",
+     "the job it does"
+    ]
+   ],
+   "others": {
+    "0": "\"Serve\" can mean to offer food, but nothing is being offered here.",
+    "2": "The sentence tells what the stick was used for, not what it looked like.",
+    "3": "Nothing is measured in the sentence."
+   },
+   "rule": "For vocabulary in context, choose the meaning that fits this sentence, not the most common meaning of the word.",
+   "trap": {
+    "bad": "was offered as",
+    "badNote": "\"Serve\" often means to give food or drinks to someone.",
+    "good": "functioned as",
+    "goodNote": "Here \"serve as\" means to do the work of something."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": "served as"
+ },
+ {
+  "id": "R05-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a part of the early West African instruments?",
+  "options": [
+   "Frets made of thin metal strips",
+   "A body made from a dried gourd",
+   "A covering of stretched animal skin",
+   "A short string played with the thumb"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 mentions the gourd body, the animal skin and the thumb string, but frets are never listed as part of the West African instruments; paragraph 2 even says early banjos had no frets.",
+  "ex": {
+   "hint": "NOT question → find three parts in paragraph 1; the one left over is the answer",
+   "evidence": "A piece of animal skin was stretched tightly over the open side of the gourd, and a wooden stick served as the neck. Many of these instruments also had a short string that was played with the thumb and sounded a single repeated note.",
+   "keys": [
+    "animal skin",
+    "the gourd",
+    "a short string that was played with the thumb"
+   ],
+   "check": "Check each option against paragraph 1 and cross out the ones you find.",
+   "why": "Paragraph 1 mentions the gourd body, the animal skin and the thumb string, but frets are never listed as part of the West African instruments; paragraph 2 even says early banjos had no frets.",
+   "ws": [
+    [
+     "also had",
+     "adds another part to the list"
+    ],
+    [
+     "no frets",
+     "frets were missing from the early instruments"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 says the instruments were made from a gourd that was dried and hollowed out.",
+    "2": "Paragraph 1 says animal skin was stretched over the gourd.",
+    "3": "Paragraph 1 mentions a short string played with the thumb."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that the passage does state; the remaining one is the answer.",
+   "trap": {
+    "bad": "A short string played with the thumb",
+    "badNote": "It sounds unusual, so it may seem invented.",
+    "good": "Frets made of thin metal strips",
+    "goodNote": "Frets appear only in paragraph 2, and there the passage says the early banjos had none."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they carried\" in paragraph 2 refers to",
+  "options": [
+   "these instruments",
+   "musicians in West Africa",
+   "the Caribbean and North America",
+   "enslaved Africans"
+  ],
+  "answer": 3,
+  "explanation": "The people who were brought to the Americas are the ones who carried the memory of the instruments, so \"they\" means enslaved Africans.",
+  "ex": {
+   "hint": "\"they carried the memory\" → who was brought and carried the memory?",
+   "evidence": "When enslaved Africans were brought to the Caribbean and North America, they carried the memory of these instruments with them.",
+   "keys": [
+    "enslaved Africans",
+    "they carried the memory"
+   ],
+   "check": "Look back to the nearest plural noun that can carry a memory.",
+   "why": "The people who were brought to the Americas are the ones who carried the memory of the instruments, so \"they\" means enslaved Africans.",
+   "ws": [
+    [
+     "When enslaved Africans were brought",
+     "introduces the subject that \"they\" repeats"
+    ],
+    [
+     "the memory",
+     "only people can carry a memory"
+    ]
+   ],
+   "others": {
+    "0": "The instruments are what was remembered; they did not carry the memory.",
+    "1": "Musicians in West Africa are the subject of paragraph 1, not of this sentence; the people who were brought to the Americas are enslaved Africans.",
+    "2": "These are places, and places cannot carry a memory."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check that the sentence still makes sense.",
+   "trap": {
+    "bad": "musicians in West Africa",
+    "badNote": "They are people, and they played the instruments in paragraph 1.",
+    "good": "enslaved Africans",
+    "goodNote": "They are the people who were brought to the Americas in the same sentence."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": "they carried"
+ },
+ {
+  "id": "R05-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accounts\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "descriptions",
+   "bills",
+   "savings",
+   "agreements"
+  ],
+  "answer": 0,
+  "explanation": "The accounts are written records that tell what people saw, so \"descriptions\" fits.",
+  "ex": {
+   "hint": "\"Written accounts ... describe\" → accounts are written descriptions",
+   "evidence": "Written accounts from the 1700s describe such instruments being played at gatherings and celebrations",
+   "keys": [
+    "Written accounts",
+    "describe"
+   ],
+   "check": "Notice what the accounts do in the sentence: they describe something.",
+   "why": "The accounts are written records that tell what people saw, so \"descriptions\" fits.",
+   "ws": [
+    [
+     "Written",
+     "the accounts are texts"
+    ],
+    [
+     "describe",
+     "tells what the accounts do"
+    ]
+   ],
+   "others": {
+    "1": "Bills are money owed; the sentence is about reports of music.",
+    "2": "Savings belong to a bank account, which is a different meaning.",
+    "3": "Nothing in the sentence suggests any agreement."
+   },
+   "rule": "Many words have a money meaning and a general meaning; use the verbs around the word to pick the meaning used here.",
+   "trap": {
+    "bad": "savings",
+    "badNote": "\"Account\" is often used for a bank account.",
+    "good": "descriptions",
+    "goodNote": "Accounts that \"describe\" something are written reports."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": "accounts"
+ },
+ {
+  "id": "R05-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a guitar neck\" in paragraph 2?",
+  "options": [
+   "To show that the banjo developed from the guitar",
+   "To compare the sounds of the two instruments",
+   "To help explain what frets are",
+   "To suggest that banjo players also played guitar"
+  ],
+  "answer": 2,
+  "explanation": "The phrase set off by commas defines \"frets\" by pointing to a familiar instrument, the guitar.",
+  "ex": {
+   "hint": "\"frets, the thin metal strips that mark the notes on a guitar neck\" → a definition",
+   "evidence": "These early banjos had no frets, the thin metal strips that mark the notes on a guitar neck, so players could slide smoothly from one pitch to another.",
+   "keys": [
+    "no frets, the thin metal strips",
+    "on a guitar neck"
+   ],
+   "check": "Look at the phrase right after \"frets\" and the commas around it.",
+   "why": "The phrase set off by commas defines \"frets\" by pointing to a familiar instrument, the guitar.",
+   "ws": [
+    [
+     "no frets, the thin metal strips",
+     "a phrase after a comma that defines the word before it"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the banjo came from West African gourd instruments, not from the guitar.",
+    "1": "No sounds of the guitar are compared.",
+    "3": "The passage says nothing about what other instruments the players used."
+   },
+   "rule": "For author's purpose, ask what job the words do in the paragraph: define, give an example, contrast or support a point.",
+   "trap": {
+    "bad": "The banjo came from the guitar",
+    "badNote": "Both instruments are named in the same sentence.",
+    "good": "To explain what frets are",
+    "goodNote": "The guitar is only a familiar example in a definition."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": "guitar neck"
+ },
+ {
+  "id": "R05-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what did manufacturers use in place of the gourd?",
+  "options": [
+   "A square box made of thin metal",
+   "A round wooden frame like a drum's",
+   "A hollow piece of animal horn",
+   "A larger gourd with a metal rim"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the gourd was replaced with a round wooden frame similar to a drum body.",
+  "ex": {
+   "hint": "Detail → scan paragraph 3 for \"replaced the gourd\"",
+   "evidence": "Manufacturers replaced the gourd with a round wooden frame, similar to the body of a drum",
+   "keys": [
+    "replaced the gourd with a round wooden frame",
+    "similar to the body of a drum"
+   ],
+   "check": "Find the verb \"replaced\" and read what comes after \"with\".",
+   "why": "The passage says the gourd was replaced with a round wooden frame similar to a drum body.",
+   "ws": [
+    [
+     "replaced the gourd with",
+     "what follows \"with\" is the new part"
+    ]
+   ],
+   "others": {
+    "0": "The frame was round and wooden; metal was used only for the hooks.",
+    "2": "Animal horn is never mentioned.",
+    "3": "The gourd was removed, not replaced by a larger gourd."
+   },
+   "rule": "For stated detail, find the question's key words in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "A larger gourd with a metal rim",
+    "badNote": "It combines words from the paragraph: gourd and metal.",
+    "good": "A round wooden frame",
+    "goodNote": "The gourd itself was replaced."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the banjos made in factories in the nineteenth century",
+  "options": [
+   "were still built with gourd bodies",
+   "were played mainly in West Africa",
+   "could not be adjusted in damp weather",
+   "were quite different from the first banjos in the Americas"
+  ],
+  "answer": 3,
+  "explanation": "Factory banjos had a wooden frame, metal hooks and frets, while the first banjos in the Americas had gourd bodies and no frets, so they must have been very different.",
+  "ex": {
+   "hint": "Compare paragraph 2 (gourd, no frets) with paragraph 3 (wooden frame, hooks, frets)",
+   "evidence": "Manufacturers replaced the gourd with a round wooden frame, similar to the body of a drum, and added metal hooks that allowed the skin to be adjusted. Frets were gradually added as well",
+   "keys": [
+    "replaced the gourd",
+    "added metal hooks",
+    "Frets were gradually added"
+   ],
+   "check": "List what changed in paragraph 3 and compare it with the early banjos in paragraph 2.",
+   "why": "Factory banjos had a wooden frame, metal hooks and frets, while the first banjos in the Americas had gourd bodies and no frets, so they must have been very different.",
+   "ws": [
+    [
+     "replaced",
+     "something old was taken away"
+    ],
+    [
+     "added",
+     "something new was put in"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 3 says the gourd was replaced.",
+    "1": "The factories and audiences described are in America, not West Africa.",
+    "2": "The metal hooks let the skin be adjusted, and paragraph 4 says a loose skin could now be tightened."
+   },
+   "rule": "An inference is not stated directly but must follow from facts in the passage; reject options that the passage contradicts.",
+   "trap": {
+    "bad": "They could not be adjusted in damp weather",
+    "badNote": "Damp weather is mentioned, so the option sounds familiar.",
+    "good": "They differed from the first banjos",
+    "goodNote": "The hooks solved the problem of damp weather."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, in the early twentieth century banjos were heard in",
+  "options": [
+   "dance orchestras and early jazz bands",
+   "minstrel shows and traveling circuses",
+   "country and bluegrass groups",
+   "celebrations in West African villages"
+  ],
+  "answer": 0,
+  "explanation": "The sentence that begins with \"In the early twentieth century\" names dance orchestras and early jazz bands.",
+  "ex": {
+   "hint": "Detail with a time → scan for \"early twentieth century\"",
+   "evidence": "In the early twentieth century, banjos were heard in dance orchestras and early jazz bands, and later the instrument became essential to country and bluegrass music.",
+   "keys": [
+    "In the early twentieth century",
+    "dance orchestras and early jazz bands"
+   ],
+   "check": "Find the exact time phrase from the question and read the words right after it.",
+   "why": "The sentence that begins with \"In the early twentieth century\" names dance orchestras and early jazz bands.",
+   "ws": [
+    [
+     "In the early twentieth century",
+     "the time asked about"
+    ],
+    [
+     "and later",
+     "what follows is a different, later time"
+    ]
+   ],
+   "others": {
+    "1": "Minstrel shows belong to the nineteenth century, and circuses are not mentioned.",
+    "2": "Country and bluegrass came \"later\", after the early twentieth century.",
+    "3": "West African gatherings are about the instrument's roots, not the twentieth century."
+   },
+   "rule": "When a detail question gives a time, match the time exactly; words like \"later\" move to a different period.",
+   "trap": {
+    "bad": "country and bluegrass groups",
+    "badNote": "They appear in the same sentence.",
+    "good": "dance orchestras and early jazz bands",
+    "goodNote": "\"Later\" separates country and bluegrass from the early twentieth century."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention musicians and historians who build gourd banjos?",
+  "options": [
+   "To argue that modern banjos should be made from gourds",
+   "To describe how bluegrass musicians learn to play",
+   "To show that interest in the banjo's African origins continues today",
+   "To explain why factories stopped making banjos"
+  ],
+  "answer": 2,
+  "explanation": "The example shows that people today are still interested in where the banjo came from, which supports the final point about continuity and change.",
+  "ex": {
+   "hint": "\"Today ... returning to the instrument's African beginnings\" → the African past still matters now",
+   "evidence": "Today, some musicians and historians are returning to the instrument's African beginnings, building gourd banjos and studying older playing styles.",
+   "keys": [
+    "Today",
+    "returning to the instrument's African beginnings"
+   ],
+   "check": "Read the sentence about these people and the sentence after it, which gives their meaning.",
+   "why": "The example shows that people today are still interested in where the banjo came from, which supports the final point about continuity and change.",
+   "ws": [
+    [
+     "Today",
+     "moves the history to the present"
+    ],
+    [
+     "a reminder",
+     "the author states the point of the example"
+    ]
+   ],
+   "others": {
+    "0": "The author reports what some people do but does not say all banjos should be made this way.",
+    "1": "Bluegrass is mentioned in the previous sentence, not in connection with these builders.",
+    "3": "The passage never says factories stopped making banjos."
+   },
+   "rule": "For author's purpose, look at the sentence after an example; it often states why the example was given.",
+   "trap": {
+    "bad": "To argue that banjos should be made from gourds",
+    "badNote": "The builders do make gourd banjos.",
+    "good": "To show continuing interest in African origins",
+    "goodNote": "The author describes, but does not recommend."
+   }
+  },
+  "passage": "R05-P1",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The steps required to sew a quilt by hand",
+   "The history and importance of quilt making as an American folk art",
+   "Daily life on farms and the frontier in the nineteenth century",
+   "A museum exhibition that changed how people viewed quilts"
+  ],
+  "answer": 1,
+  "explanation": "The passage defines a quilt, explains why and how early Americans made quilts, describes the social customs around them, and shows how quilts came to be seen as art, so the whole passage is about quilt making as American folk art.",
+  "ex": {
+   "hint": "Each paragraph covers a stage of quilting's story in America → history and importance of the folk art",
+   "evidence": "in the United States quilt making grew into one of the nation's most widely practiced forms of folk art",
+   "keys": [
+    "quilt making",
+    "widely practiced forms of folk art"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties all four together.",
+   "why": "The passage defines a quilt, explains why and how early Americans made quilts, describes the social customs around them, and shows how quilts came to be seen as art, so the whole passage is about quilt making as American folk art.",
+   "ws": [
+    [
+     "folk art",
+     "the passage's overall subject"
+    ],
+    [
+     "Quilting was also a social activity",
+     "adds another side of the same topic"
+    ]
+   ],
+   "others": {
+    "0": "Only paragraph 1 briefly describes a quilt's layers and stitching; the passage does not give sewing steps.",
+    "2": "Farms and the frontier are mentioned only as background in paragraphs 2 and 3; daily life is not the topic.",
+    "3": "The 1971 exhibition appears only in paragraph 4, so this answer is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; options that match only one paragraph are too narrow, and options about background details are off-topic.",
+   "trap": {
+    "bad": "A museum exhibition that changed how people viewed quilts",
+    "badNote": "It is a vivid detail near the end, so it stays in memory.",
+    "good": "The history and importance of quilt making",
+    "goodNote": "Only this covers the definition, the customs and the later recognition."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"costly\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "rare",
+   "heavy",
+   "expensive",
+   "fragile"
+  ],
+  "answer": 2,
+  "explanation": "\"Costly\" means that something costs a lot of money; families reused scraps because new fabric was expensive.",
+  "ex": {
+   "hint": "Fabric was \"costly\", so women saved scraps → expensive",
+   "evidence": "fabric was costly for many American families, especially those living on farms or along the frontier. Thrifty women therefore saved scraps from worn-out clothing",
+   "keys": [
+    "fabric was costly",
+    "therefore saved scraps"
+   ],
+   "check": "Look at what the women did as a result: they saved and reused old cloth.",
+   "why": "\"Costly\" means that something costs a lot of money; families reused scraps because new fabric was expensive.",
+   "ws": [
+    [
+     "therefore",
+     "the saving of scraps is a result of the cost"
+    ],
+    [
+     "saved scraps",
+     "the result of the high cost"
+    ]
+   ],
+   "others": {
+    "0": "Rare means hard to find; the passage speaks about the price of fabric, not whether it could be found.",
+    "1": "Weight has nothing to do with why families saved scraps.",
+    "3": "Fragile means easily broken; the clothing was worn out, but \"costly\" describes the fabric's price."
+   },
+   "rule": "Use the cause-and-effect link around the word: what people did because of it shows what it means.",
+   "trap": {
+    "bad": "rare",
+    "badNote": "Things that are hard to get are often also expensive, so the ideas feel close.",
+    "good": "expensive",
+    "goodNote": "\"Costly\" contains \"cost\": it is about price."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": "costly"
+ },
+ {
+  "id": "R05-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"Thrifty\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "careful with money",
+   "highly skilled",
+   "hardworking",
+   "fashionable"
+  ],
+  "answer": 0,
+  "explanation": "A thrifty person avoids waste and spends money carefully, which is exactly what saving old cloth shows.",
+  "ex": {
+   "hint": "\"Thrifty\" women saved scraps instead of buying cloth → careful with money",
+   "evidence": "Thrifty women therefore saved scraps from worn-out clothing and leftover pieces from sewing projects",
+   "keys": [
+    "Thrifty women",
+    "saved scraps",
+    "leftover pieces"
+   ],
+   "check": "Ask what kind of person saves scraps and leftover pieces instead of throwing them away.",
+   "why": "A thrifty person avoids waste and spends money carefully, which is exactly what saving old cloth shows.",
+   "ws": [
+    [
+     "saved scraps",
+     "avoiding waste"
+    ],
+    [
+     "costly",
+     "the reason for saving money"
+    ]
+   ],
+   "others": {
+    "1": "Skill is needed to make a quilt, but the sentence is about saving cloth, not about ability.",
+    "2": "Hard work is not what saving scraps shows; the idea is avoiding waste.",
+    "3": "Worn-out clothing and leftover pieces are the opposite of fashionable."
+   },
+   "rule": "Replace the word with each option and keep the one that explains the action described right after it.",
+   "trap": {
+    "bad": "hardworking",
+    "badNote": "Pioneer women are often described as hardworking, so it sounds natural.",
+    "good": "careful with money",
+    "goodNote": "The action is saving, which points to money, not effort."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": "Thrifty"
+ },
+ {
+  "id": "R05-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"set it aside\" in paragraph 2 refers to",
+  "options": [
+   "a spare moment",
+   "the fire",
+   "a full top",
+   "a single block"
+  ],
+  "answer": 3,
+  "explanation": "The woman finishes a block and then puts that block away until she has enough blocks, so \"it\" means a single block.",
+  "ex": {
+   "hint": "finish a single block ... set it aside → it = a single block",
+   "evidence": "a woman could finish a single block in a spare moment by the fire and set it aside until enough blocks had accumulated to join into a full top",
+   "keys": [
+    "finish a single block",
+    "set it aside"
+   ],
+   "check": "Find the singular noun before \"it\" that a woman could finish and then put away.",
+   "why": "The woman finishes a block and then puts that block away until she has enough blocks, so \"it\" means a single block.",
+   "ws": [
+    [
+     "until enough blocks had accumulated",
+     "the thing set aside is one of many blocks"
+    ]
+   ],
+   "others": {
+    "0": "A moment is a period of time; it cannot be put aside to be joined later.",
+    "1": "The fire is only where she sat; it is not stored until later.",
+    "2": "The full top is made only after the blocks are joined, so it does not exist yet."
+   },
+   "rule": "Put each option in place of the pronoun; the right one makes sense with the verb (set aside) and the rest of the sentence.",
+   "trap": {
+    "bad": "a full top",
+    "badNote": "It is the last noun in the sentence and a quilt word.",
+    "good": "a single block",
+    "goodNote": "Only a finished block can be saved until enough blocks are ready."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": "set it aside"
+ },
+ {
+  "id": "R05-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, the women at a quilting bee did all of the following EXCEPT",
+  "options": [
+   "stitch the layers of a quilt together",
+   "talk about local news",
+   "share a meal",
+   "choose a design for a new top"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the women stitched the layers, exchanged news and shared a meal, but the bee took place after the top was finished, so choosing its design is never mentioned.",
+  "ex": {
+   "hint": "frame, stitching, news, meal are all stated; the top was already finished → choosing a design is not mentioned",
+   "evidence": "When a top was finished, neighbors often gathered for a quilting bee, at which several women sat around a large wooden frame, stitched the three layers together, and exchanged news while they worked. A meal was usually shared at the end of the day.",
+   "keys": [
+    "stitched the three layers together",
+    "exchanged news",
+    "A meal was usually shared"
+   ],
+   "check": "Tick off each option in the two sentences about the quilting bee.",
+   "why": "The passage says the women stitched the layers, exchanged news and shared a meal, but the bee took place after the top was finished, so choosing its design is never mentioned.",
+   "ws": [
+    [
+     "When a top was finished",
+     "the design was already done before the bee"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the women \"stitched the three layers together.\"",
+    "1": "Stated: they \"exchanged news while they worked.\"",
+    "2": "Stated: \"A meal was usually shared at the end of the day.\""
+   },
+   "rule": "In NOT/EXCEPT questions, find three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "share a meal",
+    "badNote": "The meal is in a separate sentence, so a quick reader may miss it.",
+    "good": "choose a design for a new top",
+    "goodNote": "The top was already finished when the bee began."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a family who received a friendship quilt probably valued it because it",
+  "options": [
+   "helped them remember the people they had left behind",
+   "was warmer than quilts sold in stores",
+   "could be sold for a high price in the West",
+   "was made from the finest new fabrics"
+  ],
+  "answer": 0,
+  "explanation": "The quilt carried the names of friends and relatives the family might never see again, so it would remind them of the community they had left.",
+  "ex": {
+   "hint": "signed by friends + family moving west, might never see them again → a keepsake of loved ones",
+   "evidence": "each block was made and signed by a different friend or relative. Such quilts were often presented to a family preparing to move west, who might never see those friends again",
+   "keys": [
+    "signed by a different friend or relative",
+    "might never see those friends again"
+   ],
+   "check": "Connect the signatures on the blocks with the fact that the family was leaving for good.",
+   "why": "The quilt carried the names of friends and relatives the family might never see again, so it would remind them of the community they had left.",
+   "ws": [
+    [
+     "signed",
+     "each block shows who made it"
+    ],
+    [
+     "might never see those friends again",
+     "a reason for the quilt's personal value"
+    ]
+   ],
+   "others": {
+    "1": "Nothing compares friendship quilts with store-bought quilts for warmth.",
+    "2": "The passage never suggests the quilts were sold; they were gifts.",
+    "3": "The passage says nothing about fine new fabrics; paragraph 2 describes tops pieced from saved scraps."
+   },
+   "rule": "An inference must follow from stated facts; reject options that add ideas (price, warmth) the passage never gives.",
+   "trap": {
+    "bad": "was made from the finest new fabrics",
+    "badNote": "A special gift sounds as if it should use special cloth.",
+    "good": "helped them remember the people they had left behind",
+    "goodNote": "The signatures and the farewell point to memory, not material."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was notable about the 1971 exhibition at the Whitney Museum of American Art?",
+  "options": [
+   "It was the first show of folk art ever held in New York.",
+   "It included only quilts made in Alabama.",
+   "It displayed quilts on walls in the way paintings are shown.",
+   "It taught visitors how to make their own quilts."
+  ],
+  "answer": 2,
+  "explanation": "The passage states that the exhibition hung quilts on the walls like abstract paintings, treating them as art rather than household goods.",
+  "ex": {
+   "hint": "\"hung quilts on the walls in the manner of abstract paintings\" → shown like paintings",
+   "evidence": "In 1971, an influential exhibition at the Whitney Museum of American Art in New York hung quilts on the walls in the manner of abstract paintings",
+   "keys": [
+    "hung quilts on the walls",
+    "in the manner of abstract paintings"
+   ],
+   "check": "Find the sentence with 1971 and read what the exhibition did with the quilts.",
+   "why": "The passage states that the exhibition hung quilts on the walls like abstract paintings, treating them as art rather than household goods.",
+   "ws": [
+    [
+     "in the manner of",
+     "in the same way as"
+    ],
+    [
+     "rather than as works of art",
+     "the change the exhibition helped bring about"
+    ]
+   ],
+   "others": {
+    "0": "The passage does not say it was the first folk art show in New York.",
+    "1": "Alabama is mentioned only for the later quilts of Gee's Bend, not the 1971 exhibition.",
+    "3": "Nothing says visitors were taught to make quilts; they looked at them."
+   },
+   "rule": "For stated-detail questions, scan for the key term (here 1971) and match the option to the exact words in that sentence.",
+   "trap": {
+    "bad": "It included only quilts made in Alabama.",
+    "badNote": "Alabama appears in the very next sentence, so the details blend together.",
+    "good": "It displayed quilts on walls in the way paintings are shown.",
+    "goodNote": "Keep each detail with its own sentence: Alabama goes with Gee's Bend, which came later."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe a quilt in which each block was the work of a different person?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 explains that in a friendship quilt each block was made and signed by a different person, so many people made one quilt.",
+  "ex": {
+   "hint": "friendship quilt: each block by a different friend or relative → Paragraph 3",
+   "evidence": "Another custom produced the friendship quilt, in which each block was made and signed by a different friend or relative.",
+   "keys": [
+    "the friendship quilt",
+    "a different friend or relative"
+   ],
+   "check": "Look for a single quilt whose blocks came from several different makers.",
+   "why": "Paragraph 3 explains that in a friendship quilt each block was made and signed by a different person, so many people made one quilt.",
+   "ws": [
+    [
+     "Another custom",
+     "introduces the friendship quilt as a second social practice"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 defines a quilt and folk art but says nothing about who made each part.",
+    "1": "Paragraph 2 describes one woman making blocks alone in spare moments.",
+    "3": "Paragraph 4 is about museums and Gee's Bend, not quilts made by many people."
+   },
+   "rule": "For location questions, recall the main point of each paragraph first, then check the one that fits.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It talks about joining many blocks, which sounds like many makers.",
+    "good": "Paragraph 3",
+    "goodNote": "Many blocks in paragraph 2 came from one woman; different makers appear only in paragraph 3."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"improvised\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "created freely without a fixed plan",
+   "copied carefully from older patterns",
+   "sewn slowly with great care",
+   "made especially for sale"
+  ],
+  "answer": 0,
+  "explanation": "Designs that ignore traditional patterns are invented freely as the quilter works, which is what \"improvised\" means.",
+  "ex": {
+   "hint": "\"improvised designs, which often ignore traditional patterns\" → made up freely",
+   "evidence": "won wide praise for their improvised designs, which often ignore traditional patterns",
+   "keys": [
+    "improvised designs",
+    "ignore traditional patterns"
+   ],
+   "check": "Read the clause right after the word: it explains what the designs do.",
+   "why": "Designs that ignore traditional patterns are invented freely as the quilter works, which is what \"improvised\" means.",
+   "ws": [
+    [
+     "which often ignore traditional patterns",
+     "defines the word by contrast with fixed patterns"
+    ]
+   ],
+   "others": {
+    "1": "This is the opposite: the designs ignore traditional patterns instead of copying them.",
+    "2": "The word describes how the design was planned, not the speed or care of the sewing.",
+    "3": "The passage says nothing about selling these quilts."
+   },
+   "rule": "A relative clause right after a difficult word often explains it; an option that says the opposite of that clause is a trap.",
+   "trap": {
+    "bad": "copied carefully from older patterns",
+    "badNote": "\"Traditional patterns\" appears in the sentence, so the option looks connected.",
+    "good": "created freely without a fixed plan",
+    "goodNote": "The designs ignore those patterns, so they were not copied."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": "improvised"
+ },
+ {
+  "id": "R05-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the history of the Whitney Museum of American Art",
+   "the tools and materials used by quilters today",
+   "the way frontier families traveled west",
+   "how batting is made for the middle layer of a quilt"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying that modern quilters' tools and fabrics differ in important ways from older ones, so the next paragraph would most likely explain those tools and materials.",
+  "ex": {
+   "hint": "Last sentence: modern quilters' tools and fabrics differ → next: today's tools and materials",
+   "evidence": "Today the craft continues to thrive, although the tools and fabrics that modern quilters use differ in important ways from those of earlier generations.",
+   "keys": [
+    "the tools and fabrics that modern quilters use",
+    "differ in important ways"
+   ],
+   "check": "Read the last sentence and ask what new topic it opens but does not explain.",
+   "why": "The passage ends by saying that modern quilters' tools and fabrics differ in important ways from older ones, so the next paragraph would most likely explain those tools and materials.",
+   "ws": [
+    [
+     "Today",
+     "moves the passage to the present"
+    ],
+    [
+     "differ in important ways",
+     "promises details still to come"
+    ]
+   ],
+   "others": {
+    "0": "The museum was mentioned earlier only for one exhibition; the passage has moved on.",
+    "2": "Moving west appeared in paragraph 3 and is not where the passage ends.",
+    "3": "Batting is defined in paragraph 1; the ending does not lead back to it."
+   },
+   "rule": "The next paragraph usually develops the idea introduced in the passage's final sentence.",
+   "trap": {
+    "bad": "the history of the Whitney Museum of American Art",
+    "badNote": "It is the most recent proper name in the passage.",
+    "good": "the tools and materials used by quilters today",
+    "goodNote": "The final sentence, not an earlier detail, points to what comes next."
+   }
+  },
+  "passage": "R05-P2",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and major works of Langston Hughes",
+   "The causes and effects of the Great Migration",
+   "The influence of jazz on American radio in the 1920s",
+   "An African American cultural movement and its achievements"
+  ],
+  "answer": 3,
+  "explanation": "The passage describes the Harlem Renaissance from its roots to its writers, musicians and painters, its inner debate, its decline and its lasting influence, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "All four paragraphs → origins (1), writers (2), music, art and debate (3), decline and legacy (4)",
+   "evidence": "The Harlem Renaissance was a flowering of African American literature, music, and visual art",
+   "keys": [
+    "flowering of African American literature, music, and visual art"
+   ],
+   "check": "Read the first sentence of each paragraph and look for the idea that covers all of them.",
+   "why": "The passage describes the Harlem Renaissance from its roots to its writers, musicians and painters, its inner debate, its decline and its lasting influence, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "flowering",
+     "the passage is about a period of rich creative growth"
+    ],
+    [
+     "Nevertheless, the achievements",
+     "the last paragraph sums up what the movement achieved"
+    ]
+   ],
+   "others": {
+    "0": "Hughes appears in paragraphs 2 and 3 only as one of many figures; too narrow.",
+    "1": "The Great Migration is the background in paragraph 1 only; too narrow.",
+    "2": "Radio is mentioned once in paragraph 3; the passage is not about radio."
+   },
+   "rule": "A main idea answer must fit every paragraph; an option that fits only one paragraph or one person is too narrow.",
+   "trap": {
+    "bad": "The causes and effects of the Great Migration",
+    "badNote": "It is the first big idea in paragraph 1, so it looks like the topic.",
+    "good": "An African American cultural movement",
+    "goodNote": "Paragraphs 2-4 are about the movement itself, not the migration."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why did many Black Southerners move to northern cities?",
+  "options": [
+   "To attend universities that had recently opened to them",
+   "To join artistic communities that welcomed newcomers",
+   "To find factory work and escape segregation",
+   "To follow Caribbean immigrants who had settled there"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the migrants went north looking for factory jobs and relief from segregation, which this option restates.",
+  "ex": {
+   "hint": "\"in search of factory jobs and relief from segregation\" → the reason for moving",
+   "evidence": "the movement of more than a million Black Southerners to northern cities in search of factory jobs and relief from segregation",
+   "keys": [
+    "in search of factory jobs and relief from segregation"
+   ],
+   "check": "Find the sentence about the Great Migration and look for a purpose phrase such as \"in search of\".",
+   "why": "The passage says the migrants went north looking for factory jobs and relief from segregation, which this option restates.",
+   "ws": [
+    [
+     "in search of",
+     "introduces the purpose of the move"
+    ]
+   ],
+   "others": {
+    "0": "Universities are never mentioned in the passage.",
+    "1": "The art movement grew later out of the migration; it was not the reason people moved.",
+    "3": "Caribbean immigrants are mentioned as another group in Harlem, not as people the migrants followed."
+   },
+   "rule": "For a stated detail, find the exact sentence and choose the option that restates it; reject options that mix in other groups or later results.",
+   "trap": {
+    "bad": "To join artistic communities",
+    "badNote": "The passage is about art, so an artistic reason feels right.",
+    "good": "To find factory work and escape segregation",
+    "goodNote": "The sentence itself gives jobs and segregation as the reasons."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"demeaning\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "outdated",
+   "familiar",
+   "degrading",
+   "humorous"
+  ],
+  "answer": 2,
+  "explanation": "Demeaning stereotypes are images that lower the dignity of the people they show, so \"degrading\" fits the meaning.",
+  "ex": {
+   "hint": "\"rejected the demeaning stereotypes\" → insulting images that lowered people's dignity",
+   "evidence": "a generation of authors who rejected the demeaning stereotypes of earlier popular culture",
+   "keys": [
+    "rejected the demeaning stereotypes"
+   ],
+   "check": "Notice that the authors \"rejected\" these stereotypes; the word must describe something harmful or insulting.",
+   "why": "Demeaning stereotypes are images that lower the dignity of the people they show, so \"degrading\" fits the meaning.",
+   "ws": [
+    [
+     "rejected",
+     "the stereotypes were unwelcome and harmful"
+    ]
+   ],
+   "others": {
+    "0": "The stereotypes came from \"earlier\" culture, but the word itself means insulting, not old.",
+    "1": "Being familiar is not why authors would reject them.",
+    "3": "Stereotypes can appear in comedy, but \"demeaning\" describes their effect, not whether they are funny."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "outdated",
+    "badNote": "\"earlier popular culture\" suggests something old.",
+    "good": "degrading",
+    "goodNote": "Ask why the authors rejected them: because they insulted Black people."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": "demeaning"
+ },
+ {
+  "id": "R05-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, all of the following helped writers of the Harlem Renaissance EXCEPT",
+  "options": [
+   "grants from the federal government",
+   "literary contests sponsored by magazines",
+   "financial support from wealthy patrons",
+   "publication of their work in magazines"
+  ],
+  "answer": 0,
+  "explanation": "The passage names magazine publication, literary contests and money from patrons, but it never mentions any help from the government.",
+  "ex": {
+   "hint": "EXCEPT → find the three helps that are stated; the one left over is the answer",
+   "evidence": "Magazines such as The Crisis and Opportunity printed their work and sponsored literary contests, and wealthy patrons, many of them white, offered financial support",
+   "keys": [
+    "printed their work",
+    "sponsored literary contests",
+    "offered financial support"
+   ],
+   "check": "Locate the sentence that lists the kinds of help and tick off each option you find there.",
+   "why": "The passage names magazine publication, literary contests and money from patrons, but it never mentions any help from the government.",
+   "ws": [
+    [
+     "such as",
+     "introduces examples of the magazines that helped writers"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the magazines \"sponsored literary contests\".",
+    "2": "Stated: \"wealthy patrons ... offered financial support\".",
+    "3": "Stated: the magazines \"printed their work\"."
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; check each one and choose the option you cannot find.",
+   "trap": {
+    "bad": "financial support from wealthy patrons",
+    "badNote": "\"Financial support\" sounds like grants, so it seems to be the odd one.",
+    "good": "grants from the federal government",
+    "goodNote": "Patrons are private people; the government is never named."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, Aaron Douglas's artwork was notable for",
+  "options": [
+   "blending African motifs with modern geometric design",
+   "illustrating the folktales collected by Zora Neale Hurston",
+   "portraying the nightclubs where jazz musicians performed",
+   "presenting a dignified image of Black life to white audiences"
+  ],
+  "answer": 0,
+  "explanation": "The passage says Douglas combined African motifs with modern geometric design, and \"blending\" restates \"combined\".",
+  "ex": {
+   "hint": "\"combined African motifs with modern geometric design\" → blending the two",
+   "evidence": "The painter Aaron Douglas combined African motifs with modern geometric design in murals and book illustrations.",
+   "keys": [
+    "combined African motifs with modern geometric design"
+   ],
+   "check": "Scan for the name Aaron Douglas and read only that sentence.",
+   "why": "The passage says Douglas combined African motifs with modern geometric design, and \"blending\" restates \"combined\".",
+   "ws": [
+    [
+     "combined",
+     "two styles were joined in one work"
+    ]
+   ],
+   "others": {
+    "1": "Douglas made book illustrations, but the passage never links them to Hurston's folktales.",
+    "2": "Nightclubs are where Ellington played; the passage does not say Douglas painted them.",
+    "3": "This is Du Bois's view of what art should do, not a description of Douglas's work."
+   },
+   "rule": "For a stated detail, match the option to the sentence about that person; an option built from nearby sentences about other people is a trap.",
+   "trap": {
+    "bad": "illustrating Hurston's folktales",
+    "badNote": "\"book illustrations\" and Hurston's folktales both appear in the passage.",
+    "good": "blending African motifs with modern design",
+    "goodNote": "Only the Douglas sentence counts, and it says \"combined\"."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they should be free\" in paragraph 3 refers to",
+  "options": [
+   "older leaders",
+   "younger artists",
+   "ordinary people",
+   "Black and white audiences"
+  ],
+  "answer": 1,
+  "explanation": "The younger artists argued that they themselves should be free to portray ordinary people, so \"they\" means the younger artists.",
+  "ex": {
+   "hint": "Who \"countered\"? → younger artists; they want freedom for themselves",
+   "evidence": "Younger artists, including Hughes, countered that they should be free to portray ordinary people",
+   "keys": [
+    "Younger artists",
+    "they should be free"
+   ],
+   "check": "Find the subject of \"countered\" and test each option in place of \"they\".",
+   "why": "The younger artists argued that they themselves should be free to portray ordinary people, so \"they\" means the younger artists.",
+   "ws": [
+    [
+     "countered",
+     "the younger artists are answering the older leaders"
+    ]
+   ],
+   "others": {
+    "0": "The older leaders held the opposite view; \"they\" is in the younger artists' reply.",
+    "2": "Ordinary people are what the artists wanted to portray, not the ones who should be free to portray.",
+    "3": "The audiences are the ones whose approval the artists did not want to seek."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun; the right one makes the sentence keep its meaning.",
+   "trap": {
+    "bad": "ordinary people",
+    "badNote": "It is a plural noun in the same clause, so it seems to fit.",
+    "good": "younger artists",
+    "goodNote": "Artists are the ones who \"portray\"; people are what they portray."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": "they should be free"
+ },
+ {
+  "id": "R05-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's presentation of the disagreement described in paragraph 3 can best be described as",
+  "options": [
+   "openly critical of the older leaders",
+   "strongly in favor of Du Bois's view",
+   "balanced between the two positions",
+   "doubtful that the disagreement was real"
+  ],
+  "answer": 2,
+  "explanation": "The author reports each view without praising or attacking it and ends by saying both sides had a shared aim, which is a balanced presentation.",
+  "ex": {
+   "hint": "\"Both sides, in their own way\" → the author treats each side fairly",
+   "evidence": "Both sides, in their own way, sought to define what it meant to be Black in modern America.",
+   "keys": [
+    "Both sides, in their own way"
+   ],
+   "check": "Look for judging words about either side, and read the sentence that closes the debate.",
+   "why": "The author reports each view without praising or attacking it and ends by saying both sides had a shared aim, which is a balanced presentation.",
+   "ws": [
+    [
+     "Both sides",
+     "the author gives credit to each position"
+    ],
+    [
+     "Yet the movement was never free of disagreement",
+     "the author states the debate as a fact"
+    ]
+   ],
+   "others": {
+    "0": "The author reports the older leaders' view without any negative words.",
+    "1": "The author gives the younger artists' reply equal space and does not take Du Bois's side.",
+    "3": "The author says the movement was \"never free of disagreement\", so the debate was real."
+   },
+   "rule": "For tone and attitude, look for the author's own judging words; if both views are reported and credited, the tone is neutral or balanced.",
+   "trap": {
+    "bad": "strongly in favor of Du Bois's view",
+    "badNote": "Du Bois's view sounds noble (\"dignified\", \"civil rights\").",
+    "good": "balanced between the two positions",
+    "goodNote": "The closing sentence gives credit to both sides."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that many artists of the Harlem Renaissance",
+  "options": [
+   "lost interest in African American themes after 1929",
+   "moved to the South to join the civil rights movement",
+   "earned most of their income from radio broadcasts",
+   "relied on outside financial support to continue their work"
+  ],
+  "answer": 3,
+  "explanation": "When patrons stopped giving money, many artists had to leave to find work, which shows that they had depended on that outside support.",
+  "ex": {
+   "hint": "Support withdrawn → artists left to find work → they had depended on that support",
+   "evidence": "Patrons withdrew their support, publishers grew cautious, and many artists left Harlem in search of work.",
+   "keys": [
+    "Patrons withdrew their support",
+    "left Harlem in search of work"
+   ],
+   "check": "Ask what must have been true before the Depression if losing patrons forced artists to leave.",
+   "why": "When patrons stopped giving money, many artists had to leave to find work, which shows that they had depended on that outside support.",
+   "ws": [
+    [
+     "withdrew their support",
+     "money that artists had received was taken away"
+    ],
+    [
+     "in search of work",
+     "artists now needed another way to earn a living"
+    ]
+   ],
+   "others": {
+    "0": "The passage blames money problems, not a loss of interest, and says the achievements lasted.",
+    "1": "The passage says artists left Harlem, not where they went; the civil rights era came later.",
+    "2": "Radio is mentioned only as a way jazz reached listeners, not as artists' main income."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that add places, reasons or numbers the passage never gives.",
+   "trap": {
+    "bad": "moved to the South to join the civil rights movement",
+    "badNote": "\"left Harlem\" and \"civil rights era\" are both in the paragraph.",
+    "good": "relied on outside financial support",
+    "goodNote": "Losing patrons made them leave, so the money had been necessary."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"durable\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "lasting",
+   "popular",
+   "expensive",
+   "controversial"
+  ],
+  "answer": 0,
+  "explanation": "Although the movement faded, its achievements continued to inspire people up to today, so \"durable\" means lasting.",
+  "ex": {
+   "hint": "Movement weakened, \"Nevertheless\" its achievements stayed → lasting",
+   "evidence": "Nevertheless, the achievements of the era proved remarkably durable.",
+   "keys": [
+    "remarkably durable"
+   ],
+   "check": "Notice the contrast with \"weakened\" and the later words \"inspired later generations\" and \"Today\".",
+   "why": "Although the movement faded, its achievements continued to inspire people up to today, so \"durable\" means lasting.",
+   "ws": [
+    [
+     "Nevertheless",
+     "contrast: the movement weakened, but its results did not"
+    ],
+    [
+     "Today",
+     "the works still matter now"
+    ]
+   ],
+   "others": {
+    "1": "The works are read around the world, but \"durable\" is about surviving over time, not being liked.",
+    "2": "Nothing in the sentence is about cost.",
+    "3": "The debate was in paragraph 3; the word here describes lasting achievements."
+   },
+   "rule": "For vocabulary in context, use contrast words such as \"nevertheless\" to find the meaning the sentence needs.",
+   "trap": {
+    "bad": "popular",
+    "badNote": "The last sentence says the works are studied around the world.",
+    "good": "lasting",
+    "goodNote": "\"Nevertheless\" contrasts the weakened movement with achievements that lasted."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": "durable"
+ },
+ {
+  "id": "R05-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward the legacy of the Harlem Renaissance?",
+  "options": [
+   "Indifferent",
+   "Appreciative",
+   "Skeptical",
+   "Disappointed"
+  ],
+  "answer": 1,
+  "explanation": "The author praises the movement's achievements as lasting, rich and inspiring, which shows an appreciative attitude.",
+  "ex": {
+   "hint": "\"remarkably durable\", \"rich source of serious art\", \"inspired\" → positive judgment",
+   "evidence": "Its writers and musicians demonstrated that African American experience was a rich source of serious art, and their example inspired later generations",
+   "keys": [
+    "rich source of serious art",
+    "inspired later generations"
+   ],
+   "check": "Collect the author's evaluating words in the last paragraph and decide if they are positive or negative.",
+   "why": "The author praises the movement's achievements as lasting, rich and inspiring, which shows an appreciative attitude.",
+   "ws": [
+    [
+     "remarkably",
+     "the author is impressed"
+    ],
+    [
+     "inspired later generations",
+     "the legacy is presented as valuable"
+    ]
+   ],
+   "others": {
+    "0": "The author uses strong positive words such as \"remarkably\" and \"rich\", so the author is not indifferent.",
+    "2": "The author does not question the value of the legacy.",
+    "3": "The decline during the Depression is reported, but the author's judgment of the legacy is positive."
+   },
+   "rule": "For attitude questions, list the author's judging words (adjectives, adverbs) and choose the option with the same feeling.",
+   "trap": {
+    "bad": "Disappointed",
+    "badNote": "The paragraph begins with the movement being weakened by the Depression.",
+    "good": "Appreciative",
+    "goodNote": "After \"Nevertheless\", every judging word is positive."
+   }
+  },
+  "passage": "R05-P3",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and career of the painter Pierre-Auguste Renoir",
+   "The chemistry of lapis lazuli and artificial ultramarine",
+   "How new paint technology contributed to Impressionist painting",
+   "Why academic painters refused to work outdoors"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 2 and 3 describe the paint tube and the new synthetic pigments, and paragraph 4 weighs how much these materials explain; the whole passage is about new paint technology and Impressionism.",
+  "ex": {
+   "hint": "Debate in paragraph 1 (vision vs. materials) → tubes (P2), new pigments (P3), limits of that view (P4)",
+   "evidence": "Art historians have long debated how far the Impressionist movement of late nineteenth-century France depended on the vision of its painters and how far it depended on changes in their materials",
+   "keys": [
+    "changes in their materials"
+   ],
+   "check": "Read the first sentence for the question the passage asks, then check that every paragraph answers it.",
+   "why": "Paragraphs 2 and 3 describe the paint tube and the new synthetic pigments, and paragraph 4 weighs how much these materials explain; the whole passage is about new paint technology and Impressionism.",
+   "ws": [
+    [
+     "changes in their materials",
+     "announces the topic: materials behind Impressionism"
+    ],
+    [
+     "Equally significant",
+     "adds a second technology (pigments) to the first (tubes)"
+    ]
+   ],
+   "others": {
+    "0": "Renoir appears only once, in a single quoted remark at the end of paragraph 2.",
+    "1": "Lapis lazuli and ultramarine are one example in paragraph 3; this is far too narrow.",
+    "3": "Academic painters are mentioned briefly in paragraph 4, and the passage never says they refused to work outdoors."
+   },
+   "rule": "The main idea must cover the whole passage. Reject options that match only one name, one example or one sentence.",
+   "trap": {
+    "bad": "The life and career of Renoir",
+    "badNote": "A famous name stands out and is easy to remember.",
+    "good": "Paint tubes and new pigments behind Impressionism",
+    "goodNote": "Only this idea runs through all four paragraphs."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"cumbersome\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "costly",
+   "fragile",
+   "unpleasant",
+   "unwieldy"
+  ],
+  "answer": 3,
+  "explanation": "Because the supplies were cumbersome, painting stayed in the studio, so the word must mean awkward and hard to carry, which is \"unwieldy\".",
+  "ex": {
+   "hint": "\"cumbersome to transport\" + \"confined to the studio\" → hard to carry = unwieldy",
+   "evidence": "Such supplies were cumbersome to transport, and most painting was therefore confined to the studio",
+   "keys": [
+    "cumbersome to transport",
+    "therefore confined to the studio"
+   ],
+   "check": "Look at the result clause after \"and ... therefore\": what happens because the supplies were cumbersome?",
+   "why": "Because the supplies were cumbersome, painting stayed in the studio, so the word must mean awkward and hard to carry, which is \"unwieldy\".",
+   "ws": [
+    [
+     "therefore",
+     "the next clause is the result of being cumbersome"
+    ],
+    [
+     "to transport",
+     "the word describes how hard the supplies were to move"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about price; cost is not the reason the painters stayed indoors.",
+    "1": "The bladders did split, but that is said in the previous sentence; \"cumbersome\" describes moving the supplies, not breaking them.",
+    "2": "\"Unpleasant\" is too vague; the sentence is about carrying the supplies, not about how they felt or smelled."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the sentence (here the cause-result link).",
+   "trap": {
+    "bad": "fragile",
+    "badNote": "The bladders \"split or leaked\" just before, so fragility seems to fit.",
+    "good": "unwieldy (hard to carry)",
+    "goodNote": "\"to transport\" ... \"therefore confined to the studio\" points to difficulty in moving them."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": "cumbersome"
+ },
+ {
+  "id": "R05-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it was usually stored\" in paragraph 1 refers to",
+  "options": [
+   "the stone slab",
+   "the mixture",
+   "the air",
+   "the oil"
+  ],
+  "answer": 1,
+  "explanation": "The subject of the \"because\" clause is \"the mixture\" of pigment and oil, and that same mixture is what was stored in the bladder pouches.",
+  "ex": {
+   "hint": "\"Because the mixture hardened quickly ..., it was usually stored\" → it = the mixture",
+   "evidence": "Because the mixture hardened quickly once exposed to air, it was usually stored in small pouches made from pig bladders",
+   "keys": [
+    "the mixture",
+    "it was usually stored"
+   ],
+   "check": "Find the subject of the \"because\" clause and test it in place of \"it\": what could be stored in pouches?",
+   "why": "The subject of the \"because\" clause is \"the mixture\" of pigment and oil, and that same mixture is what was stored in the bladder pouches.",
+   "ws": [
+    [
+     "Because",
+     "the same subject continues from the cause clause into the main clause"
+    ],
+    [
+     "stored in small pouches",
+     "what is stored must be the paint mixture"
+    ]
+   ],
+   "others": {
+    "0": "A stone slab is a grinding surface; it could not be kept in small pouches.",
+    "2": "\"Air\" is the thing the paint had to be protected from, not the thing stored.",
+    "3": "The oil is only one ingredient; the stored substance is the finished mixture of pigment and oil."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense with the verb. Test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the air",
+    "badNote": "\"air\" is the noun closest to \"it\".",
+    "good": "the mixture",
+    "goodNote": "Only paint can be \"stored in small pouches\"; air is what hardened it."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": "it was usually stored"
+ },
+ {
+  "id": "R05-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, one advantage of the collapsible metal tube was that it",
+  "options": [
+   "allowed painters to mix colors inside it",
+   "was cheaper to make than a pig bladder",
+   "kept paint from hardening for long periods",
+   "made the new synthetic pigments safer to use"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 says the tube \"kept paint moist for long periods\", which means it stopped the paint from hardening the way it did in bladders.",
+  "ex": {
+   "hint": "\"kept paint moist for long periods\" → it kept paint from hardening",
+   "evidence": "The tube kept paint moist for long periods, could be carried in a pocket or a box, and allowed the artist to squeeze out precisely the amount required",
+   "keys": [
+    "kept paint moist for long periods"
+   ],
+   "check": "Scan paragraph 2 for the list of things the tube did.",
+   "why": "Paragraph 2 says the tube \"kept paint moist for long periods\", which means it stopped the paint from hardening the way it did in bladders.",
+   "ws": [
+    [
+     "kept paint moist",
+     "the stated advantage, restated as \"kept paint from hardening\""
+    ]
+   ],
+   "others": {
+    "0": "The tube let artists squeeze out paint; nothing says colors were mixed inside it.",
+    "1": "The passage never compares the cost of tubes and bladders.",
+    "3": "Safety is never mentioned, and the tube is not linked to synthetic pigments at all."
+   },
+   "rule": "Stated-detail answers usually paraphrase the passage. Match the meaning (moist = not hardened), not the exact words.",
+   "trap": {
+    "bad": "cheaper to make than a pig bladder",
+    "badNote": "Tubes replaced bladders, so a cost advantage sounds likely.",
+    "good": "kept paint from hardening",
+    "goodNote": "\"moist for long periods\" is the same idea in other words."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"precisely\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "exactly",
+   "quickly",
+   "roughly",
+   "generously"
+  ],
+  "answer": 0,
+  "explanation": "Squeezing out \"precisely the amount required\" means taking exactly what is needed, with no waste.",
+  "ex": {
+   "hint": "\"squeeze out precisely the amount required\" → exactly the amount needed",
+   "evidence": "allowed the artist to squeeze out precisely the amount required",
+   "keys": [
+    "precisely the amount required"
+   ],
+   "check": "Ask what kind of amount an artist would want to squeeze out: the needed amount, no more and no less.",
+   "why": "Squeezing out \"precisely the amount required\" means taking exactly what is needed, with no waste.",
+   "ws": [
+    [
+     "the amount required",
+     "the word describes how closely the amount matches the need"
+    ]
+   ],
+   "others": {
+    "1": "Speed is not the point; the phrase modifies \"the amount\", not the action.",
+    "2": "\"Roughly\" means approximately, the opposite of precisely.",
+    "3": "\"Generously\" suggests more than needed, which is the opposite of the tube's advantage."
+   },
+   "rule": "When a word modifies a noun phrase like \"the amount required\", test which option keeps the amount logical.",
+   "trap": {
+    "bad": "roughly",
+    "badNote": "It also describes an amount and fits grammatically.",
+    "good": "exactly",
+    "goodNote": "\"required\" means the needed amount, so it must be exact."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": "precisely"
+ },
+ {
+  "id": "R05-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that before ready-made paints were sold in tubes,",
+  "options": [
+   "Renoir had designed an earlier kind of paint container",
+   "color merchants refused to sell pigments to painters",
+   "most painters worked only with synthetic pigments",
+   "working directly from nature outdoors was difficult"
+  ],
+  "answer": 3,
+  "explanation": "If painters \"could now\" work outdoors from nature because of tubes, then before tubes this was difficult; paragraph 1 agrees that painting was \"confined to the studio\".",
+  "ex": {
+   "hint": "\"a painter could now set up an easel ... and work directly from nature\" → before, this was hard",
+   "evidence": "a painter could now set up an easel beside a river or in a wheat field and work directly from nature",
+   "keys": [
+    "could now",
+    "work directly from nature"
+   ],
+   "check": "Notice the word \"now\": it contrasts the new situation with the situation before the tubes.",
+   "why": "If painters \"could now\" work outdoors from nature because of tubes, then before tubes this was difficult; paragraph 1 agrees that painting was \"confined to the studio\".",
+   "ws": [
+    [
+     "could now",
+     "signals a new possibility, so it was not easy before"
+    ],
+    [
+     "confined to the studio",
+     "paragraph 1 confirms the earlier limit"
+    ]
+   ],
+   "others": {
+    "0": "Renoir is quoted only as commenting on tubes; he designed nothing. Rand patented the tube.",
+    "1": "Merchants are mentioned only as selling tube paints later; nothing suggests they refused earlier.",
+    "2": "Synthetic pigments are discussed in paragraph 3 and were new; traditional pigments came first."
+   },
+   "rule": "An inference must follow from the passage with no extra assumptions. Look for time words like \"now\" or \"soon\" that imply a contrast with the past.",
+   "trap": {
+    "bad": "Renoir had designed an earlier kind of paint container",
+    "badNote": "Renoir is the famous name in paragraph 2.",
+    "good": "outdoor painting from nature was difficult before",
+    "goodNote": "\"could now\" implies it was not possible, or hardly possible, before."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a quality of the synthetic pigments?",
+  "options": [
+   "They were brighter than traditional colors.",
+   "They were longer lasting than traditional colors.",
+   "They were more uniform than traditional colors.",
+   "They were often cheaper than traditional colors."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 lists three qualities: brighter, more uniform and often cheaper. Lasting longer is never claimed; in fact paragraph 4 says some new pigments were chemically unstable and have darkened.",
+  "ex": {
+   "hint": "List in paragraph 3: brighter, more uniform, cheaper → \"longer lasting\" is missing (and paragraph 4 says some were unstable)",
+   "evidence": "These manufactured colors were brighter, more uniform, and often far cheaper than their traditional counterparts",
+   "keys": [
+    "brighter",
+    "more uniform",
+    "often far cheaper"
+   ],
+   "check": "Find the sentence that lists the qualities and tick off each option.",
+   "why": "Paragraph 3 lists three qualities: brighter, more uniform and often cheaper. Lasting longer is never claimed; in fact paragraph 4 says some new pigments were chemically unstable and have darkened.",
+   "ws": [
+    [
+     "brighter, more uniform, and often far cheaper",
+     "the list of stated qualities"
+    ],
+    [
+     "chemically unstable",
+     "paragraph 4 contradicts \"longer lasting\""
+    ]
+   ],
+   "others": {
+    "0": "\"brighter\" is stated in paragraph 3.",
+    "2": "\"more uniform\" is stated in paragraph 3.",
+    "3": "\"often far cheaper\" is stated in paragraph 3."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and eliminate every option that is stated; the one left is the answer.",
+   "trap": {
+    "bad": "They were often cheaper",
+    "badNote": "\"cheaper\" seems too good to be true, so readers doubt it.",
+    "good": "They were longer lasting",
+    "goodNote": "This quality is absent, and paragraph 4 even says some faded or darkened."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fleeting\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "brief",
+   "brilliant",
+   "distant",
+   "gentle"
+  ],
+  "answer": 0,
+  "explanation": "Sunlight effects change from minute to minute, so painters had to capture them before they passed; \"fleeting\" means brief or short-lived.",
+  "ex": {
+   "hint": "\"fleeting effects of sunlight\" ≈ \"transient perceptions\" (paragraph 4) → short-lived",
+   "evidence": "The Impressionists exploited them to capture the fleeting effects of sunlight",
+   "keys": [
+    "capture the fleeting effects of sunlight"
+   ],
+   "check": "Think about why an artist must \"capture\" an effect of sunlight: because it changes and passes quickly.",
+   "why": "Sunlight effects change from minute to minute, so painters had to capture them before they passed; \"fleeting\" means brief or short-lived.",
+   "ws": [
+    [
+     "capture",
+     "you capture something that will not stay"
+    ],
+    [
+     "transient",
+     "paragraph 4 repeats the idea with a synonym"
+    ]
+   ],
+   "others": {
+    "1": "Sunlight can be brilliant, but the sentence is about effects that must be captured before they change; \"fleeting\" is about how long they last, not how bright they are.",
+    "2": "Nothing in the sentence is about distance.",
+    "3": "\"Gentle\" describes softness, not how long an effect lasts."
+   },
+   "rule": "Use nearby synonyms in the passage as a check: here paragraph 4's \"transient perceptions\" restates the same idea.",
+   "trap": {
+    "bad": "brilliant",
+    "badNote": "Sunlight is bright, so a word about brightness seems natural.",
+    "good": "brief",
+    "goodNote": "\"capture\" and \"transient\" point to something that quickly passes."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": "fleeting"
+ },
+ {
+  "id": "R05-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the view that tube paints and synthetic pigments created Impressionism can best be described as",
+  "options": [
+   "wholehearted enthusiasm",
+   "strong disapproval",
+   "amused indifference",
+   "cautious, qualified agreement"
+  ],
+  "answer": 3,
+  "explanation": "The author treats the tube and the pigments as truly important in paragraphs 2 and 3, but then says it is \"simplistic\" to credit them \"alone\"; this is agreement with a limit.",
+  "ex": {
+   "hint": "\"Equally significant\" (accepts the materials' role) + \"It would be simplistic, however, ... alone\" (limits it) → qualified agreement",
+   "evidence": "It would be simplistic, however, to credit chemistry and packaging alone with a revolution in seeing",
+   "keys": [
+    "simplistic, however",
+    "alone"
+   ],
+   "check": "Look for where the author stops describing and starts judging: the word \"however\" in paragraph 4.",
+   "why": "The author treats the tube and the pigments as truly important in paragraphs 2 and 3, but then says it is \"simplistic\" to credit them \"alone\"; this is agreement with a limit.",
+   "ws": [
+    [
+     "simplistic",
+     "the author judges the one-cause view as too simple"
+    ],
+    [
+     "alone",
+     "the author rejects only the claim that materials were the only cause"
+    ],
+    [
+     "Equally significant",
+     "the author does accept that the materials mattered"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the one-cause view \"simplistic\", so the support is not wholehearted.",
+    "1": "The author spends two paragraphs showing the materials were important, so this is not strong disapproval.",
+    "2": "The author argues the point seriously; nothing is amused or indifferent."
+   },
+   "rule": "For tone questions, weigh the whole passage. A \"however\" that limits but does not reject an idea signals a qualified or balanced attitude.",
+   "trap": {
+    "bad": "strong disapproval",
+    "badNote": "\"It would be simplistic\" sounds like a rejection.",
+    "good": "cautious, qualified agreement",
+    "goodNote": "The key word is \"alone\": the author accepts the materials' role but not as the only cause."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the invention of other kinds of paint containers",
+   "the training of painters in the academic manner",
+   "methods conservators use to learn a painting's original colors",
+   "the life of John Goffe Rand after he moved to London"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by naming a new problem, finding out how darkened canvases originally looked, and calling it a central challenge for conservators; the next paragraph would most likely explain how they meet it.",
+  "ex": {
+   "hint": "Last sentence: \"Determining what those works originally looked like has become a central challenge\" → next: how conservators do it",
+   "evidence": "Determining what those works originally looked like has become a central challenge for modern museum conservators",
+   "keys": [
+    "originally looked like",
+    "central challenge for modern museum conservators"
+   ],
+   "check": "Read the last sentence of the passage: it introduces the problem the next paragraph will take up.",
+   "why": "The passage ends by naming a new problem, finding out how darkened canvases originally looked, and calling it a central challenge for conservators; the next paragraph would most likely explain how they meet it.",
+   "ws": [
+    [
+     "central challenge",
+     "a new problem is introduced at the very end"
+    ],
+    [
+     "conservators",
+     "the people the next paragraph will be about"
+    ]
+   ],
+   "others": {
+    "0": "Paint containers were discussed in paragraph 2; the passage has already moved on.",
+    "1": "The academic manner is mentioned once in paragraph 4 only as a contrast.",
+    "3": "Rand is mentioned once, in paragraph 2, and the passage never returns to him."
+   },
+   "rule": "The following paragraph usually develops the last idea of the passage, often a new problem or question raised in the final sentence.",
+   "trap": {
+    "bad": "the training of painters in the academic manner",
+    "badNote": "\"academic manner\" appears in the last paragraph.",
+    "good": "how conservators find the original colors",
+    "goodNote": "The very last sentence names this challenge."
+   }
+  },
+  "passage": "R05-P4",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the American novel grew from a doubtful form into a national literature",
+   "Why British novels remained more popular than American novels",
+   "How copyright law shaped the career of Mark Twain",
+   "The differences between the novels of Hawthorne and Melville"
+  ],
+  "answer": 0,
+  "explanation": "The passage follows the novel from a precarious, mostly British form at the start of the century to an established American literature by its end.",
+  "ex": {
+   "hint": "Whole passage: doubtful start (P1) → growth (P2-P3) → national literature (P4)",
+   "evidence": "yet by then they had already established a distinctly national literature",
+   "keys": [
+    "established a distinctly national literature"
+   ],
+   "check": "Read the first sentence of each paragraph and the last sentence of the passage to see the overall line of development.",
+   "why": "The passage follows the novel from a precarious, mostly British form at the start of the century to an established American literature by its end.",
+   "ws": [
+    [
+     "precarious position",
+     "starting point of the story"
+    ],
+    [
+     "By the middle of the century",
+     "time order shows development"
+    ],
+    [
+     "already established",
+     "end point of the development"
+    ]
+   ],
+   "others": {
+    "1": "British dominance is described only at the start of the century; the passage shows American novels overcoming it.",
+    "2": "Twain and copyright are details of paragraph 4, too narrow for the whole passage.",
+    "3": "Hawthorne and Melville are mentioned together in one paragraph; their differences are never discussed."
+   },
+   "rule": "A main idea answer must cover all the paragraphs, not just one detail or one paragraph.",
+   "trap": {
+    "bad": "How copyright law shaped Twain's career",
+    "badNote": "Copyright and Twain are both in the last paragraph, so they feel important.",
+    "good": "The growth of the American novel",
+    "goodNote": "Every paragraph is a stage in that growth."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"frivolous\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "trivial",
+   "lengthy",
+   "imported",
+   "complicated"
+  ],
+  "answer": 0,
+  "explanation": "Critics looked down on fiction as lacking seriousness or value, which is the meaning of trivial.",
+  "ex": {
+   "hint": "frivolous → not serious, of little value = trivial",
+   "evidence": "Many clergymen and educators regarded prose fiction as frivolous, even morally hazardous, particularly for young readers",
+   "keys": [
+    "frivolous",
+    "even morally hazardous"
+   ],
+   "check": "Look at how clergymen and educators judged fiction: they thought poorly of it.",
+   "why": "Critics looked down on fiction as lacking seriousness or value, which is the meaning of trivial.",
+   "ws": [
+    [
+     "even",
+     "adds a stronger criticism after a milder one"
+    ]
+   ],
+   "others": {
+    "1": "Length is not the criticism being made.",
+    "2": "Imported is suggested by the next clause about British volumes, but it does not describe how fiction was judged.",
+    "3": "Nothing says the critics found fiction hard to understand."
+   },
+   "rule": "Use the surrounding clause: here \"even\" shows the next word is a stronger form of the same negative judgment.",
+   "trap": {
+    "bad": "imported",
+    "badNote": "The same sentence says most volumes were British.",
+    "good": "trivial",
+    "goodNote": "Frivolous is a judgment of value, not of origin."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": "frivolous"
+ },
+ {
+  "id": "R05-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why were American writers comparatively expensive to publish?",
+  "options": [
+   "They wrote much longer books than British authors did.",
+   "Their readers lived far from the coastal printing cities.",
+   "Educators demanded that their books be carefully edited.",
+   "They expected payment, while British works could be reprinted free."
+  ],
+  "answer": 3,
+  "explanation": "British books could be reprinted without paying the authors, but American writers wanted to be paid, so publishing them cost more.",
+  "ex": {
+   "hint": "without paying them anything vs. who expected compensation",
+   "evidence": "American printers could reissue the works of Walter Scott and, later, Charles Dickens without paying them anything, a practice that made native writers, who expected compensation, comparatively expensive to publish",
+   "keys": [
+    "without paying them anything",
+    "who expected compensation"
+   ],
+   "check": "Find the phrase comparatively expensive and read the reason given just before it.",
+   "why": "British books could be reprinted without paying the authors, but American writers wanted to be paid, so publishing them cost more.",
+   "ws": [
+    [
+     "Because",
+     "introduces the cause"
+    ],
+    [
+     "a practice that made",
+     "links the cause to the result"
+    ]
+   ],
+   "others": {
+    "0": "The length of books is never compared.",
+    "1": "Distance from coastal cities appears in paragraph 2, about distribution, not in paragraph 1.",
+    "2": "Educators criticized fiction; they did not demand editing."
+   },
+   "rule": "For a why question, find the key words of the question in the passage and read the cause-and-effect words around them.",
+   "trap": {
+    "bad": "Readers lived far from coastal cities",
+    "badNote": "Coastal cities are mentioned in the passage, but in another paragraph and for another reason.",
+    "good": "They expected payment",
+    "goodNote": "The reason is in the same sentence as expensive to publish."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"facilitated\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "delayed",
+   "predicted",
+   "made easier",
+   "overshadowed"
+  ],
+  "answer": 2,
+  "explanation": "The changes that follow (cheaper books, more readers, better distribution) all helped Cooper succeed, so facilitated means made easier.",
+  "ex": {
+   "hint": "facilitated by broader changes → helped along, made easier",
+   "evidence": "Cooper's success was facilitated by broader changes in the nation itself. Steam-powered presses and cheaper paper lowered the cost of books",
+   "keys": [
+    "facilitated",
+    "lowered the cost of books"
+   ],
+   "check": "Read the examples that follow: each change helped books reach more readers.",
+   "why": "The changes that follow (cheaper books, more readers, better distribution) all helped Cooper succeed, so facilitated means made easier.",
+   "ws": [
+    [
+     "broader changes",
+     "the next sentence lists helpful examples"
+    ]
+   ],
+   "others": {
+    "0": "The changes helped his success; they did not slow it.",
+    "1": "No one forecast his success; the changes caused it.",
+    "3": "Overshadowed means made less noticeable, the opposite of the helpful effect described."
+   },
+   "rule": "When a sentence is followed by examples, use the examples to test the meaning of the unknown word.",
+   "trap": {
+    "bad": "overshadowed",
+    "badNote": "Broader changes in the nation sound bigger than one writer.",
+    "good": "made easier",
+    "goodNote": "Every example lowers a barrier for the novelist."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": "facilitated"
+ },
+ {
+  "id": "R05-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a change that helped American novels reach readers?",
+  "options": [
+   "Books became cheaper to produce",
+   "More people were able to read",
+   "The government paid native authors",
+   "Transportation routes expanded"
+  ],
+  "answer": 2,
+  "explanation": "The passage never mentions government payments to writers; the other three options restate the three changes in the list.",
+  "ex": {
+   "hint": "Three listed changes: cheaper books, more literacy, canals/railroads → government pay not there",
+   "evidence": "Steam-powered presses and cheaper paper lowered the cost of books, expanding literacy enlarged the reading public, and a growing network of canals and railroads allowed publishers to distribute their goods far beyond the coastal cities",
+   "keys": [
+    "lowered the cost of books",
+    "expanding literacy",
+    "canals and railroads"
+   ],
+   "check": "Find the list of changes in paragraph 2 and tick off each option you find in it.",
+   "why": "The passage never mentions government payments to writers; the other three options restate the three changes in the list.",
+   "ws": [
+    [
+     "Steam-powered presses and cheaper paper",
+     "first item: cheaper books"
+    ],
+    [
+     "and a growing network",
+     "last item of the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: steam-powered presses and cheaper paper lowered the cost of books.",
+    "1": "Stated: expanding literacy enlarged the reading public.",
+    "3": "Stated: a growing network of canals and railroads."
+   },
+   "rule": "For NOT/EXCEPT, find the list in the passage and eliminate the three options that match; the answer is the one left over.",
+   "trap": {
+    "bad": "Transportation routes expanded",
+    "badNote": "Canals and railroads are not the word transportation, so it is easy to miss the match.",
+    "good": "The government paid native authors",
+    "goodNote": "Payment to authors is discussed only in paragraph 1, and never by the government."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"Their\" in the phrase \"Their achievements\" in paragraph 3 refers to",
+  "options": [
+   "Stowe and her readers",
+   "the nation's publishers",
+   "the reviewers of Moby-Dick",
+   "Hawthorne and Melville"
+  ],
+  "answer": 3,
+  "explanation": "The sentence before says Hawthorne and Melville produced remarkable works, and those works are the achievements that contemporaries did not fully appreciate.",
+  "ex": {
+   "hint": "Their achievements → the people who just produced works of depth",
+   "evidence": "In the same years, Nathaniel Hawthorne and Herman Melville produced works of remarkable psychological and philosophical depth. Their achievements, however, were not uniformly appreciated by contemporaries",
+   "keys": [
+    "Nathaniel Hawthorne and Herman Melville",
+    "Their achievements"
+   ],
+   "check": "Look at the sentence just before the pronoun for a plural subject that produced something.",
+   "why": "The sentence before says Hawthorne and Melville produced remarkable works, and those works are the achievements that contemporaries did not fully appreciate.",
+   "ws": [
+    [
+     "however",
+     "contrast: great works, yet not appreciated"
+    ]
+   ],
+   "others": {
+    "0": "Stowe is discussed in an earlier sentence, and her book was a great success, not unappreciated.",
+    "1": "Publishers are not mentioned in paragraph 3.",
+    "2": "The reviewers are the ones who failed to appreciate the achievements, not the ones who made them."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "the reviewers of Moby-Dick",
+    "badNote": "Reviewers are plural and in the same sentence.",
+    "good": "Hawthorne and Melville",
+    "goodNote": "Only the writers can have achievements that others judge."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": "Their achievements"
+ },
+ {
+  "id": "R05-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the reputation of Moby-Dick",
+  "options": [
+   "was established at once by enthusiastic critics",
+   "grew long after the novel first appeared",
+   "suffered because of the success of Stowe's novel",
+   "depended mainly on its sales to young readers"
+  ],
+  "answer": 1,
+  "explanation": "The novel appeared in the nineteenth century and puzzled reviewers; it was praised as a masterpiece mainly in the twentieth century, so its reputation grew much later.",
+  "ex": {
+   "hint": "puzzled reviewers then + masterpiece in the twentieth century → reputation rose later",
+   "evidence": "Melville's Moby-Dick puzzled most reviewers, and its reputation as a masterpiece was largely a twentieth-century development",
+   "keys": [
+    "puzzled most reviewers",
+    "a twentieth-century development"
+   ],
+   "check": "Compare how the book was received at first with when it was called a masterpiece.",
+   "why": "The novel appeared in the nineteenth century and puzzled reviewers; it was praised as a masterpiece mainly in the twentieth century, so its reputation grew much later.",
+   "ws": [
+    [
+     "not uniformly appreciated by contemporaries",
+     "first reaction was mixed"
+    ],
+    [
+     "twentieth-century",
+     "later time"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the passage: most reviewers were puzzled by it.",
+    "2": "No link is made between Stowe's success and Melville's reputation.",
+    "3": "Young readers are mentioned only in paragraph 1, about criticism of fiction."
+   },
+   "rule": "An inference must follow from the stated facts; choose the option the passage makes true, not one it only mentions nearby.",
+   "trap": {
+    "bad": "It suffered because of Stowe's success",
+    "badNote": "Stowe's bestseller is in the same paragraph, so a connection seems likely.",
+    "good": "It grew long after the novel appeared",
+    "goodNote": "Then puzzled, later a masterpiece."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "In which paragraph does the author explain how books came to reach readers outside the major cities?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 says canals and railroads let publishers send books far beyond the coastal cities.",
+  "ex": {
+   "hint": "canals and railroads + far beyond the coastal cities → paragraph 2",
+   "evidence": "a growing network of canals and railroads allowed publishers to distribute their goods far beyond the coastal cities",
+   "keys": [
+    "canals and railroads",
+    "far beyond the coastal cities"
+   ],
+   "check": "Scan for words about transport and distribution, such as railroads or distribute.",
+   "why": "Paragraph 2 says canals and railroads let publishers send books far beyond the coastal cities.",
+   "ws": [
+    [
+     "distribute",
+     "how goods reach buyers"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 is about attitudes toward fiction and copyright, not distribution.",
+    "2": "Paragraph 3 is about sales and the reception of mid-century novels.",
+    "3": "Paragraph 4 is about realism and the later copyright change."
+   },
+   "rule": "For a location question, turn the question into key words and scan each paragraph for them or their synonyms.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Stowe's book sold in huge numbers, which sounds like reaching many readers.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 explains how books were moved to distant places."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that, before Adventures of Huckleberry Finn,",
+  "options": [
+   "Twain had written only romances about the frontier",
+   "Howells had criticized the use of informal speech",
+   "vernacular speech was common in most serious novels",
+   "informal speech was not widely thought suitable for serious fiction"
+  ],
+  "answer": 3,
+  "explanation": "To say Twain demonstrated that a boy's vernacular could carry a serious novel implies this had not been generally accepted before.",
+  "ex": {
+   "hint": "demonstrated that ... could carry a serious novel → people had doubted it before",
+   "evidence": "Mark Twain, in Adventures of Huckleberry Finn, demonstrated that the vernacular speech of an uneducated boy could carry a serious novel",
+   "keys": [
+    "demonstrated that",
+    "could carry a serious novel"
+   ],
+   "check": "Ask why the author says Twain demonstrated something: what was being proved?",
+   "why": "To say Twain demonstrated that a boy's vernacular could carry a serious novel implies this had not been generally accepted before.",
+   "ws": [
+    [
+     "demonstrated",
+     "proves something that was in doubt"
+    ],
+    [
+     "vernacular",
+     "everyday, informal speech"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about Twain's earlier books.",
+    "1": "Howells is described as a champion of realism; no criticism of informal speech is mentioned.",
+    "2": "This contradicts the implication that Twain proved something new."
+   },
+   "rule": "Words like demonstrated, proved or showed that often imply that the opposite was believed before.",
+   "trap": {
+    "bad": "vernacular speech was common in serious novels",
+    "badNote": "It repeats the passage's key words vernacular and serious novel.",
+    "good": "informal speech was not thought suitable",
+    "goodNote": "Something common does not need to be demonstrated."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
+ },
+ {
+  "id": "R05-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the extension of copyright protection to foreign authors in paragraph 4?",
+  "options": [
+   "To stress that American novels had flourished before free reprints stopped competing with them",
+   "To explain why Twain's novel sold more copies than James's novels did",
+   "To suggest that realism began as a protest against British law",
+   "To show that the new law ruined most American publishers"
+  ],
+  "answer": 0,
+  "explanation": "The author mentions the law to show that the problem from paragraph 1 ended only late, after American novelists had already built a national literature despite it.",
+  "ex": {
+   "hint": "no longer competing against free reprints—yet ... already established → success came before the law",
+   "evidence": "American novelists were no longer competing against free reprints—yet by then they had already established a distinctly national literature",
+   "keys": [
+    "no longer competing against free reprints",
+    "already established"
+   ],
+   "check": "Connect this sentence to paragraph 1, where free reprints made American writers expensive to publish.",
+   "why": "The author mentions the law to show that the problem from paragraph 1 ended only late, after American novelists had already built a national literature despite it.",
+   "ws": [
+    [
+     "yet",
+     "contrast: the help came late"
+    ],
+    [
+     "by then ... already",
+     "the success came before the change"
+    ]
+   ],
+   "others": {
+    "1": "Sales of Twain's and James's books are never compared.",
+    "2": "Realism is described as a move away from romance, not a protest against any law.",
+    "3": "Nothing is said about the law harming publishers."
+   },
+   "rule": "For an author's purpose question, ask how the detail connects to the main point, often to an idea earlier in the passage.",
+   "trap": {
+    "bad": "Realism began as a protest against British law",
+    "badNote": "Realism and copyright are in the same paragraph.",
+    "good": "Success came before free reprints stopped",
+    "goodNote": "Yet and already show the order of events."
+   }
+  },
+  "passage": "R05-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -12785,6 +15169,56 @@ const lrPassages = {
    "ENSO episodes recur irregularly, typically every two to seven years, and vary greatly in strength. This irregularity long frustrated forecasters, but a network of moored buoys installed across the tropical Pacific by the 1990s enabled researchers to monitor ocean conditions continuously. Combined with satellite data and computer models, these measurements now allow meteorologists to anticipate an emerging El Niño months in advance, giving farmers and water managers time to prepare. Nevertheless, how a warming climate will modify the frequency and intensity of ENSO remains a matter of active debate."
   ],
   "n": 5
+ },
+ "R05-P1": {
+  "title": "The banjo and its American form",
+  "paragraphs": [
+   "The banjo is often thought of as a symbol of rural American music, but its roots lie in West Africa. For centuries, musicians in that region have played plucked string instruments made from a gourd, a hard-shelled fruit that can be dried and hollowed out. A piece of animal skin was stretched tightly over the open side of the gourd, and a wooden stick served as the neck. Many of these instruments also had a short string that was played with the thumb and sounded a single repeated note.",
+   "When enslaved Africans were brought to the Caribbean and North America, they carried the memory of these instruments with them. Using the materials at hand, they built similar instruments. Written accounts from the 1700s describe such instruments being played at gatherings and celebrations under names such as \"banjar\" and \"banza.\" These early banjos had no frets, the thin metal strips that mark the notes on a guitar neck, so players could slide smoothly from one pitch to another.",
+   "In the nineteenth century, the banjo reached a much wider audience. It became a central instrument in minstrel shows, a popular form of stage entertainment that often presented cruel stereotypes of Black Americans. As demand grew, factories began producing banjos in large numbers. Manufacturers replaced the gourd with a round wooden frame, similar to the body of a drum, and added metal hooks that allowed the skin to be adjusted. Frets were gradually added as well, and the five-string banjo became the standard model.",
+   "These changes gave the banjo a louder, brighter sound and made it more dependable in damp weather, since a loose skin could now be tightened. In the early twentieth century, banjos were heard in dance orchestras and early jazz bands, and later the instrument became essential to country and bluegrass music. Today, some musicians and historians are returning to the instrument's African beginnings, building gourd banjos and studying older playing styles. Their work is a reminder that the banjo's history is a story of both continuity and change."
+  ],
+  "n": 1
+ },
+ "R05-P2": {
+  "title": "Quilt Making as American Folk Art",
+  "paragraphs": [
+   "A quilt is a bedcover made of three layers: a decorative top, a soft middle layer called batting, and a plain backing. The layers are held together by rows of small stitches, and this stitching is itself called quilting. People in Europe and Asia made quilted cloth for centuries, but in the United States quilt making grew into one of the nation's most widely practiced forms of folk art, that is, art created by ordinary people without formal training, usually for everyday use.",
+   "In the eighteenth and nineteenth centuries, fabric was costly for many American families, especially those living on farms or along the frontier. Thrifty women therefore saved scraps from worn-out clothing and leftover pieces from sewing projects. They sewed these bits together into a patchwork top. Many quilters organized their designs into repeated blocks with names such as Log Cabin, Nine Patch, and Flying Geese. Because each block was small, a woman could finish a single block in a spare moment by the fire and set it aside until enough blocks had accumulated to join into a full top.",
+   "Quilting was also a social activity. When a top was finished, neighbors often gathered for a quilting bee, at which several women sat around a large wooden frame, stitched the three layers together, and exchanged news while they worked. A meal was usually shared at the end of the day. Another custom produced the friendship quilt, in which each block was made and signed by a different friend or relative. Such quilts were often presented to a family preparing to move west, who might never see those friends again.",
+   "For many years, quilts were regarded as household goods rather than as works of art. Attitudes began to change in the twentieth century. In 1971, an influential exhibition at the Whitney Museum of American Art in New York hung quilts on the walls in the manner of abstract paintings. Later, the quilts of Gee's Bend, a small African American community in Alabama, won wide praise for their improvised designs, which often ignore traditional patterns. Today the craft continues to thrive, although the tools and fabrics that modern quilters use differ in important ways from those of earlier generations."
+  ],
+  "n": 2
+ },
+ "R05-P3": {
+  "title": "The Harlem Renaissance",
+  "paragraphs": [
+   "The Harlem Renaissance was a flowering of African American literature, music, and visual art that centered on the Harlem neighborhood of New York City during the 1920s and early 1930s. Its roots lay in the Great Migration, the movement of more than a million Black Southerners to northern cities in search of factory jobs and relief from segregation. By the early 1920s, Harlem had become one of the most vibrant Black communities in the nation, drawing migrants from the South, immigrants from the Caribbean, and ambitious young people from across the country.",
+   "Writers were at the heart of the movement. In 1925 the philosopher Alain Locke published The New Negro, an anthology that introduced readers to a generation of authors who rejected the demeaning stereotypes of earlier popular culture. Langston Hughes drew on the rhythms of blues and jazz in his poetry, while Zora Neale Hurston, trained in anthropology, collected the folktales and speech of the rural South. Magazines such as The Crisis and Opportunity printed their work and sponsored literary contests, and wealthy patrons, many of them white, offered financial support that let some artists work full-time.",
+   "Music and painting flourished alongside literature. Jazz musicians such as Duke Ellington performed in Harlem's nightclubs, and their music, spread by radio and records, reached listeners far beyond New York. The painter Aaron Douglas combined African motifs with modern geometric design in murals and book illustrations. Yet the movement was never free of disagreement. Older leaders such as W. E. B. Du Bois maintained that art should present a dignified image of Black life and thereby advance the struggle for civil rights. Younger artists, including Hughes, countered that they should be free to portray ordinary people without seeking the approval of either Black or white audiences. Both sides, in their own way, sought to define what it meant to be Black in modern America.",
+   "The Great Depression, which began in 1929, gradually weakened the movement. Patrons withdrew their support, publishers grew cautious, and many artists left Harlem in search of work. Nevertheless, the achievements of the era proved remarkably durable. Its writers and musicians demonstrated that African American experience was a rich source of serious art, and their example inspired later generations, including the poets and activists of the civil rights era. Today their works are read, performed, and studied around the world."
+  ],
+  "n": 3
+ },
+ "R05-P4": {
+  "title": "Impressionism and the new technology of paint",
+  "paragraphs": [
+   "Art historians have long debated how far the Impressionist movement of late nineteenth-century France depended on the vision of its painters and how far it depended on changes in their materials. For centuries, European artists had prepared their own paints by grinding mineral and plant pigments into oil on a stone slab. Because the mixture hardened quickly once exposed to air, it was usually stored in small pouches made from pig bladders, which were pierced with a tack whenever paint was needed and which frequently split or leaked. Such supplies were cumbersome to transport, and most painting was therefore confined to the studio.",
+   "This situation changed in 1841, when the American portraitist John Goffe Rand, then working in London, patented a collapsible metal tube sealed with a screw cap. The tube kept paint moist for long periods, could be carried in a pocket or a box, and allowed the artist to squeeze out precisely the amount required. Color merchants soon began selling ready-made paints in tubes, and a painter could now set up an easel beside a river or in a wheat field and work directly from nature, a practice known as painting en plein air. Pierre-Auguste Renoir is reported to have remarked that without paints in tubes there would have been no Impressionism.",
+   "Equally significant was the expansion of the palette itself. Early nineteenth-century chemists had produced several synthetic pigments, among them cobalt blue, chrome yellow, and an artificial ultramarine that replaced the costly blue once extracted from the semiprecious stone lapis lazuli. These manufactured colors were brighter, more uniform, and often far cheaper than their traditional counterparts. The Impressionists exploited them to capture the fleeting effects of sunlight, laying down strokes of pure, unmixed color side by side and rendering shadows not in brown or black but in blues and violets.",
+   "It would be simplistic, however, to credit chemistry and packaging alone with a revolution in seeing. Many painters who bought the same tubes continued to produce dark, meticulously finished canvases in the academic manner; what distinguished Monet, Pissarro, and their associates was a deliberate decision to record transient perceptions rather than idealized forms. Moreover, not every innovation proved durable. Some of the new pigments were chemically unstable, and certain chrome yellows have darkened noticeably over the decades, so that some canvases no longer look as their creators intended. Determining what those works originally looked like has become a central challenge for modern museum conservators."
+  ],
+  "n": 4
+ },
+ "R05-P5": {
+  "title": "The Rise of the American Novel",
+  "paragraphs": [
+   "At the opening of the nineteenth century, the novel occupied a precarious position in the United States. Many clergymen and educators regarded prose fiction as frivolous, even morally hazardous, particularly for young readers, and the volumes that did circulate were overwhelmingly British. Because no international copyright agreement protected foreign authors, American printers could reissue the works of Walter Scott and, later, Charles Dickens without paying them anything, a practice that made native writers, who expected compensation, comparatively expensive to publish. Under such conditions, it is hardly surprising that few Americans attempted to earn a living by writing novels.",
+   "The first writer to overcome these obstacles on a large scale was James Fenimore Cooper, whose frontier romances, above all The Last of the Mohicans, demonstrated that American landscapes and American history could sustain fiction as absorbing as anything imported from Europe. Cooper's success was facilitated by broader changes in the nation itself. Steam-powered presses and cheaper paper lowered the cost of books, expanding literacy enlarged the reading public, and a growing network of canals and railroads allowed publishers to distribute their goods far beyond the coastal cities. Magazines, moreover, frequently serialized novels in installments, accustoming readers to following a story over many months.",
+   "By the middle of the century, the novel had attained both commercial power and artistic ambition. Harriet Beecher Stowe's Uncle Tom's Cabin sold in unprecedented numbers and intensified the national debate over slavery, proving that fiction could shape public opinion. In the same years, Nathaniel Hawthorne and Herman Melville produced works of remarkable psychological and philosophical depth. Their achievements, however, were not uniformly appreciated by contemporaries; Melville's Moby-Dick puzzled most reviewers, and its reputation as a masterpiece was largely a twentieth-century development.",
+   "In the decades after the Civil War, a new generation turned away from romance toward realism, the faithful representation of ordinary life. William Dean Howells championed this approach as an editor and critic, Henry James refined it in subtle studies of consciousness, and Mark Twain, in Adventures of Huckleberry Finn, demonstrated that the vernacular speech of an uneducated boy could carry a serious novel. When the United States finally extended copyright protection to foreign authors near the end of the century, American novelists were no longer competing against free reprints—yet by then they had already established a distinctly national literature."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -13078,6 +15512,64 @@ const readingPackages = [
    "R04-P5-08",
    "R04-P5-09",
    "R04-P5-10"
+  ]
+ },
+ {
+  "id": 305,
+  "label": "Reading 05",
+  "name": "Reading 05 — Art, Music & Literature",
+  "section": "reading",
+  "questionIds": [
+   "R05-P1-01",
+   "R05-P1-02",
+   "R05-P1-03",
+   "R05-P1-04",
+   "R05-P1-05",
+   "R05-P1-06",
+   "R05-P1-07",
+   "R05-P1-08",
+   "R05-P1-09",
+   "R05-P1-10",
+   "R05-P2-01",
+   "R05-P2-02",
+   "R05-P2-03",
+   "R05-P2-04",
+   "R05-P2-05",
+   "R05-P2-06",
+   "R05-P2-07",
+   "R05-P2-08",
+   "R05-P2-09",
+   "R05-P2-10",
+   "R05-P3-01",
+   "R05-P3-02",
+   "R05-P3-03",
+   "R05-P3-04",
+   "R05-P3-05",
+   "R05-P3-06",
+   "R05-P3-07",
+   "R05-P3-08",
+   "R05-P3-09",
+   "R05-P3-10",
+   "R05-P4-01",
+   "R05-P4-02",
+   "R05-P4-03",
+   "R05-P4-04",
+   "R05-P4-05",
+   "R05-P4-06",
+   "R05-P4-07",
+   "R05-P4-08",
+   "R05-P4-09",
+   "R05-P4-10",
+   "R05-P5-01",
+   "R05-P5-02",
+   "R05-P5-03",
+   "R05-P5-04",
+   "R05-P5-05",
+   "R05-P5-06",
+   "R05-P5-07",
+   "R05-P5-08",
+   "R05-P5-09",
+   "R05-P5-10"
   ]
  }
 ];
