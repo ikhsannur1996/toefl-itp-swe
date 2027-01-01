@@ -24436,6 +24436,2420 @@ const lrQuestions = [
   },
   "passage": "R09-P5",
   "highlight": null
+ },
+ {
+  "id": "R10-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why witnesses often disagree about accidents",
+   "How memories are formed, stored, and recalled",
+   "The effects of brain damage on childhood memories",
+   "Methods students can use to study more effectively"
+  ],
+  "answer": 1,
+  "explanation": "The first sentence names the three stages of memory, and the rest of the passage explains how information is stored, where in the brain this happens, and how it is recalled.",
+  "ex": {
+   "hint": "P1 three stages → P2 kinds of storage → P3 where in the brain → P4 recalling → the whole memory process",
+   "evidence": "Psychologists often describe memory as a process with three stages: encoding, storage, and retrieval.",
+   "keys": [
+    "a process with three stages",
+    "encoding, storage, and retrieval"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that all four share.",
+   "why": "The first sentence names the three stages of memory, and the rest of the passage explains how information is stored, where in the brain this happens, and how it is recalled.",
+   "ws": [
+    [
+     "three stages",
+     "announces the plan of the whole passage"
+    ],
+    [
+     "Recalling a memory",
+     "the last paragraph covers the final stage, retrieval"
+    ]
+   ],
+   "others": {
+    "0": "The witnesses are only one example in paragraph 4; too narrow.",
+    "2": "Brain damage is mentioned in one sentence of paragraph 3; too narrow.",
+    "3": "The quiet-room student is a single example; the passage does not give study methods."
+   },
+   "rule": "The main idea answer must cover the whole passage, not one example or detail from a single paragraph.",
+   "trap": {
+    "bad": "Why witnesses often disagree about accidents",
+    "badNote": "The accident example is vivid and easy to remember, so it looks important.",
+    "good": "How memories are formed, stored, and recalled",
+    "goodNote": "Every paragraph deals with one part of the memory process; the witnesses only illustrate one point."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": null
+ },
+ {
+  "id": "R10-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens during encoding?",
+  "options": [
+   "Sensory information is turned into a form the brain can hold.",
+   "Stored information is brought back into awareness.",
+   "Information is kept in the brain for a long time.",
+   "Memories are strengthened in the outer layer of the brain."
+  ],
+  "answer": 0,
+  "explanation": "The passage defines encoding as changing information from the senses into a form the brain can keep, which is what this option says in other words.",
+  "ex": {
+   "hint": "Find the word \"Encoding\" in paragraph 1 → read the definition after \"in which\"",
+   "evidence": "Encoding is the first step, in which information from the senses is changed into a form that the brain can keep.",
+   "keys": [
+    "Encoding is the first step",
+    "information from the senses is changed into a form"
+   ],
+   "check": "Scan paragraph 1 for the word \"Encoding\" and read the clause that defines it.",
+   "why": "The passage defines encoding as changing information from the senses into a form the brain can keep, which is what this option says in other words.",
+   "ws": [
+    [
+     "in which",
+     "introduces the definition of the term"
+    ],
+    [
+     "first step",
+     "encoding comes before storage and retrieval"
+    ]
+   ],
+   "others": {
+    "1": "This is the definition of retrieval, the third stage, not encoding.",
+    "2": "Holding information over time is storage, the second stage.",
+    "3": "Strengthening memories in the outer layer is consolidation, described in paragraph 3."
+   },
+   "rule": "For a stated detail, find the key word in the passage and match the answer to the words right next to it, not to a nearby definition of a different term.",
+   "trap": {
+    "bad": "Stored information is brought back into awareness.",
+    "badNote": "All three stages are defined in the same paragraph, so it is easy to match the wrong definition.",
+    "good": "Sensory information is turned into a usable form.",
+    "goodNote": "Only the sentence that begins with \"Encoding\" defines encoding."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": null
+ },
+ {
+  "id": "R10-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fades\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "returns",
+   "expands",
+   "moves",
+   "weakens"
+  ],
+  "answer": 3,
+  "explanation": "Short-term memory keeps information only for seconds, and without repetition it is lost, so \"fades\" means becomes weaker and disappears.",
+  "ex": {
+   "hint": "information \"fades quickly unless it is repeated\" → it is lost little by little → weakens",
+   "evidence": "Short-term memory can keep a small amount of information, such as a phone number, for several seconds, but this information fades quickly unless it is repeated.",
+   "keys": [
+    "for several seconds",
+    "fades quickly unless it is repeated"
+   ],
+   "check": "Read the whole sentence and ask what happens to information that is kept only for seconds and not repeated.",
+   "why": "Short-term memory keeps information only for seconds, and without repetition it is lost, so \"fades\" means becomes weaker and disappears.",
+   "ws": [
+    [
+     "but",
+     "contrast: the information is kept, but only briefly"
+    ],
+    [
+     "unless it is repeated",
+     "repetition is needed to stop the loss"
+    ]
+   ],
+   "others": {
+    "0": "Returning is the opposite of being lost; retrieval, not fading, brings information back.",
+    "1": "Nothing in the sentence says the information grows larger.",
+    "2": "\"move\" appears later in the paragraph about long-term memory, but fading does not mean changing place."
+   },
+   "rule": "For vocabulary questions, use the clues around the word (here \"but\" and \"unless\") and test each option in the sentence.",
+   "trap": {
+    "bad": "moves",
+    "badNote": "The paragraph later talks about moving information into long-term memory, so \"moves\" sounds familiar.",
+    "good": "weakens",
+    "goodNote": "Put it in the sentence: \"this information weakens quickly unless it is repeated\" keeps the meaning."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": "fades"
+ },
+ {
+  "id": "R10-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a phone number\" in paragraph 2?",
+  "options": [
+   "To show that numbers are harder to remember than words",
+   "To explain how sensory memory works",
+   "To argue that people should repeat information aloud",
+   "To give an example of information held in short-term memory"
+  ],
+  "answer": 3,
+  "explanation": "The phrase \"such as\" shows that a phone number is an example of the small amount of information that short-term memory can keep.",
+  "ex": {
+   "hint": "\"such as a phone number\" → \"such as\" introduces an example → example of short-term memory",
+   "evidence": "Short-term memory can keep a small amount of information, such as a phone number, for several seconds",
+   "keys": [
+    "Short-term memory",
+    "such as a phone number"
+   ],
+   "check": "Look at the words just before \"a phone number\" and at the subject of the sentence.",
+   "why": "The phrase \"such as\" shows that a phone number is an example of the small amount of information that short-term memory can keep.",
+   "ws": [
+    [
+     "such as",
+     "signals an example"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares numbers with words.",
+    "1": "Sensory memory is described in the sentence before; the phone number belongs to short-term memory.",
+    "2": "Repetition is mentioned, but the author does not tell readers to repeat anything aloud."
+   },
+   "rule": "When the author mentions a specific thing, ask what larger idea it supports; \"such as\" and \"for example\" mark an illustration.",
+   "trap": {
+    "bad": "To explain how sensory memory works",
+    "badNote": "Sensory memory is in the sentence right before, so the two get mixed up.",
+    "good": "An example of short-term memory",
+    "goodNote": "The phone number is in the same sentence as \"Short-term memory\"."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": "a phone number"
+ },
+ {
+  "id": "R10-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they already know\" in paragraph 2 refers to",
+  "options": [
+   "memories",
+   "people",
+   "the eyes and ears",
+   "years"
+  ],
+  "answer": 1,
+  "explanation": "The sentence says people need to pay attention and connect information to things they themselves already know, so \"they\" means people.",
+  "ex": {
+   "hint": "who can \"already know\" things? → the ones who pay attention → people",
+   "evidence": "To move information into long-term memory, people usually need to pay attention to it and connect it to things they already know.",
+   "keys": [
+    "people usually need to pay attention",
+    "they already know"
+   ],
+   "check": "Find the nearest plural noun before \"they\" that can do the action of knowing.",
+   "why": "The sentence says people need to pay attention and connect information to things they themselves already know, so \"they\" means people.",
+   "ws": [
+    [
+     "people usually need",
+     "the plural subject of the sentence"
+    ],
+    [
+     "already know",
+     "only a person can know things"
+    ]
+   ],
+   "others": {
+    "0": "Memories do not know things; they are what is known.",
+    "2": "The eyes and ears are in an earlier sentence about sensory memory and cannot know anything.",
+    "3": "\"years\" is the plural noun just before the sentence, but years cannot know things."
+   },
+   "rule": "For a reference question, replace the pronoun with each option and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "years",
+    "badNote": "It is the closest plural noun before the pronoun, so it is tempting.",
+    "good": "people",
+    "goodNote": "Test it: \"things people already know\" makes sense; \"things years already know\" does not."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": "they already know"
+ },
+ {
+  "id": "R10-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"central\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "middle",
+   "simple",
+   "main",
+   "early"
+  ],
+  "answer": 2,
+  "explanation": "The next sentence shows that damage to the hippocampus stops new memories from forming, so its role is the main or most important one.",
+  "ex": {
+   "hint": "plays a \"central role\" in forming memories → the most important role → main",
+   "evidence": "A small, curved structure called the hippocampus plays a central role in forming new long-term memories of facts and events.",
+   "keys": [
+    "plays a central role",
+    "forming new long-term memories"
+   ],
+   "check": "Look at the noun after the word: \"role\". What kind of role is a central role?",
+   "why": "The next sentence shows that damage to the hippocampus stops new memories from forming, so its role is the main or most important one.",
+   "ws": [
+    [
+     "central role",
+     "\"role\" shows the word is about importance, not position"
+    ]
+   ],
+   "others": {
+    "0": "\"middle\" is about physical position; a role cannot be in the middle.",
+    "1": "Nothing suggests the role is easy or simple.",
+    "3": "The sentence says nothing about time or about the role coming first."
+   },
+   "rule": "A word can have a physical and an abstract meaning; decide from the noun it describes which meaning fits.",
+   "trap": {
+    "bad": "middle",
+    "badNote": "\"Central\" looks like \"center\", and the passage is about a part of the brain.",
+    "good": "main",
+    "goodNote": "\"plays a main role\" fits; \"plays a middle role\" does not."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": "central"
+ },
+ {
+  "id": "R10-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, all of the following are true of the hippocampus EXCEPT:",
+  "options": [
+   "It is where all memories are finally kept.",
+   "It is small and curved.",
+   "It helps form new memories of facts and events.",
+   "Damage to it can affect memory of recent events."
+  ],
+  "answer": 0,
+  "explanation": "The paragraph says memories are not kept in a single place and that they are strengthened in the outer layer of the brain, so the hippocampus is not where all memories are finally kept.",
+  "ex": {
+   "hint": "Tick each option in paragraph 3 → small, curved ✔ forming memories ✔ damage ✔ → \"all memories kept there\" contradicts \"not kept in a single place\"",
+   "evidence": "A small, curved structure called the hippocampus plays a central role in forming new long-term memories of facts and events. Patients with damage to this area may remember their childhood clearly but be unable to recall a conversation from an hour earlier.",
+   "keys": [
+    "A small, curved structure",
+    "forming new long-term memories",
+    "unable to recall a conversation from an hour earlier"
+   ],
+   "check": "Find each option in paragraph 3 and cross out the three that are stated.",
+   "why": "The paragraph says memories are not kept in a single place and that they are strengthened in the outer layer of the brain, so the hippocampus is not where all memories are finally kept.",
+   "ws": [
+    [
+     "not kept in a single place",
+     "contradicts the idea of one final storage place"
+    ],
+    [
+     "outer layer of the brain",
+     "memories are strengthened somewhere else"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"A small, curved structure called the hippocampus\".",
+    "2": "Stated: it \"plays a central role in forming new long-term memories of facts and events\".",
+    "3": "Stated: patients with damage \"may ... be unable to recall a conversation from an hour earlier\"."
+   },
+   "rule": "In NOT/EXCEPT questions, find the three options that the passage states; the answer is the one left over, often one the passage contradicts.",
+   "trap": {
+    "bad": "Damage to it can affect memory of recent events.",
+    "badNote": "The patients still remember their childhood, so readers may think damage does not affect memory.",
+    "good": "It is where all memories are finally kept.",
+    "goodNote": "The first sentence of the paragraph says memories are not kept in a single place."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": null
+ },
+ {
+  "id": "R10-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, when is it easier to recall information?",
+  "options": [
+   "When another person describes the same event",
+   "When the memory is played back like a recording",
+   "When the setting is like the one where it was learned",
+   "When a person has recently had a good night's sleep"
+  ],
+  "answer": 2,
+  "explanation": "The passage states directly that retrieval is easier in a setting similar to the one where the information was first learned, and the quiet-room student illustrates this.",
+  "ex": {
+   "hint": "\"Retrieval is also easier when\" → a setting similar to where it was first learned",
+   "evidence": "Retrieval is also easier when a person is in a setting similar to the one in which the information was first learned.",
+   "keys": [
+    "Retrieval is also easier when",
+    "a setting similar to the one"
+   ],
+   "check": "Scan paragraph 4 for the word \"easier\" and read the condition after \"when\".",
+   "why": "The passage states directly that retrieval is easier in a setting similar to the one where the information was first learned, and the quiet-room student illustrates this.",
+   "ws": [
+    [
+     "easier when",
+     "introduces the condition that helps recall"
+    ],
+    [
+     "for example",
+     "the student in a quiet room illustrates the same point"
+    ]
+   ],
+   "others": {
+    "0": "The passage says two witnesses give different reports; it never says another person's report helps recall.",
+    "1": "The paragraph says recalling is not like playing back a recording.",
+    "3": "Sleep is linked to consolidation in paragraph 3, not to easier recall."
+   },
+   "rule": "For a stated detail, match the option to the exact sentence that answers the question; ideas from other paragraphs are traps.",
+   "trap": {
+    "bad": "When a person has recently had a good night's sleep",
+    "badNote": "Sleep is said to help memory in paragraph 3, so it feels right.",
+    "good": "In a setting like the one where it was learned",
+    "goodNote": "The question is about recall in paragraph 4, where only the setting is named."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": null
+ },
+ {
+  "id": "R10-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that a person's memory of an event",
+  "options": [
+   "is an exact copy of what happened",
+   "cannot change once it has been stored",
+   "becomes more accurate each time it is recalled",
+   "may include details that did not really happen"
+  ],
+  "answer": 3,
+  "explanation": "If memories are rebuilt each time and errors can enter, then a memory can contain details that are not accurate, which is why honest witnesses can disagree.",
+  "ex": {
+   "hint": "memories are rebuilt + \"small errors can enter\" → a memory may contain details that are not true",
+   "evidence": "Each time people remember an event, they rebuild it from stored pieces, and small errors can enter along the way.",
+   "keys": [
+    "they rebuild it from stored pieces",
+    "small errors can enter"
+   ],
+   "check": "Read what the paragraph says happens each time an event is remembered, then decide what must follow.",
+   "why": "If memories are rebuilt each time and errors can enter, then a memory can contain details that are not accurate, which is why honest witnesses can disagree.",
+   "ws": [
+    [
+     "not like playing back a recording",
+     "a memory is not an exact copy"
+    ],
+    [
+     "small errors can enter",
+     "the rebuilt memory can contain mistakes"
+    ]
+   ],
+   "others": {
+    "0": "This is the opposite of the passage: recalling is \"not like playing back a recording\".",
+    "1": "The memory is rebuilt \"each time\", so it can change.",
+    "2": "Each time an event is recalled, small errors can enter, so recalling it more does not make it more accurate."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that contradict it or go beyond it.",
+   "trap": {
+    "bad": "becomes more accurate each time it is recalled",
+    "badNote": "Practice usually improves things, so it seems that recalling a memory often should make it sharper; but the passage says small errors can enter each time it is rebuilt.",
+    "good": "may include details that did not really happen",
+    "goodNote": "It follows directly from \"small errors can enter\"."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": null
+ },
+ {
+  "id": "R10-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"two witnesses to the same accident\" in paragraph 4?",
+  "options": [
+   "To suggest that most witnesses are not honest",
+   "To explain why accidents are hard to prevent",
+   "To illustrate how errors can enter memories during recall",
+   "To show that short-term memory fades quickly"
+  ],
+  "answer": 2,
+  "explanation": "\"For this reason\" points back to the idea that memories are rebuilt and small errors can enter, and the two honest but different reports show that idea in a real situation.",
+  "ex": {
+   "hint": "\"For this reason\" → the witnesses are a result of the previous sentence (memories rebuilt, errors enter) → illustration",
+   "evidence": "For this reason, two witnesses to the same accident may give different reports, and both may honestly believe their own version.",
+   "keys": [
+    "For this reason",
+    "both may honestly believe their own version"
+   ],
+   "check": "Read the sentence before the witnesses, because \"For this reason\" links the example to it.",
+   "why": "\"For this reason\" points back to the idea that memories are rebuilt and small errors can enter, and the two honest but different reports show that idea in a real situation.",
+   "ws": [
+    [
+     "For this reason",
+     "the example is a result of the idea just before it"
+    ],
+    [
+     "honestly",
+     "the witnesses are not lying"
+    ]
+   ],
+   "others": {
+    "0": "The passage says both witnesses \"may honestly believe\" their versions, so it does not question their honesty.",
+    "1": "The passage is about memory, not about preventing accidents.",
+    "3": "Fading short-term memory is discussed in paragraph 2, not in this example."
+   },
+   "rule": "For author's purpose, connect the example to the general idea it supports; linking words such as \"For this reason\" show the connection.",
+   "trap": {
+    "bad": "To suggest that most witnesses are not honest",
+    "badNote": "Different reports of one accident sound like someone is lying.",
+    "good": "To illustrate how errors enter memories",
+    "goodNote": "The word \"honestly\" shows the differences come from rebuilt memories, not lies."
+   }
+  },
+  "passage": "R10-P1",
+  "highlight": "two witnesses to the same accident"
+ },
+ {
+  "id": "R10-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why the Prussian government banned schools for young children",
+   "How the kindergarten began and how it spread beyond Germany",
+   "The teaching methods of the Swiss reformer Johann Heinrich Pestalozzi",
+   "How gardening can be used to teach very young children"
+  ],
+  "answer": 1,
+  "explanation": "The passage explains the old view of young children, how Froebel created the first kindergarten and its materials, and how the idea survived a ban and spread to the United States.",
+  "ex": {
+   "hint": "P1 old view of young children → P2 Froebel founds kindergarten → P3 his materials → P4 ban and spread abroad → origins and spread of kindergarten",
+   "evidence": "by then Froebel's followers had already carried his ideas abroad. In the United States, German immigrants opened the first kindergartens",
+   "keys": [
+    "carried his ideas abroad",
+    "opened the first kindergartens"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that all four paragraphs share.",
+   "why": "The passage explains the old view of young children, how Froebel created the first kindergarten and its materials, and how the idea survived a ban and spread to the United States.",
+   "ws": [
+    [
+     "The first kindergarten was the work of",
+     "paragraph 2 gives the origin of the idea"
+    ],
+    [
+     "carried his ideas abroad",
+     "paragraph 4 shows the idea spreading to other countries"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the ban is only one detail in paragraph 4.",
+    "2": "Too narrow: Pestalozzi is mentioned only once, as someone Froebel had studied.",
+    "3": "Too narrow: gardening is one activity in a list in paragraph 3; the garden is mainly a comparison in the name."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one detail.",
+   "trap": {
+    "bad": "How gardening can be used to teach children",
+    "badNote": "The words \"garden\" and \"gardening\" appear, so the option looks connected.",
+    "good": "How the kindergarten began and spread beyond Germany",
+    "goodNote": "Every paragraph is about the history of the kindergarten itself."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"convinced\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "afraid",
+   "warned",
+   "reminded",
+   "certain"
+  ],
+  "answer": 3,
+  "explanation": "Froebel built his whole school on the value of play, so he was sure, or certain, that play is how children learn.",
+  "ex": {
+   "hint": "\"convinced that play is ... the natural way\" + he then opened a school built on play → he firmly believed it → certain",
+   "evidence": "Froebel was convinced that play is not a waste of time but the natural way in which young children come to understand the world around them.",
+   "keys": [
+    "was convinced that",
+    "the natural way"
+   ],
+   "check": "Ask how Froebel felt about his own idea, then see what he did next in the paragraph.",
+   "why": "Froebel built his whole school on the value of play, so he was sure, or certain, that play is how children learn.",
+   "ws": [
+    [
+     "convinced that",
+     "a firm belief follows"
+    ],
+    [
+     "his belief",
+     "the paragraph restates it as a belief"
+    ]
+   ],
+   "others": {
+    "0": "Afraid shows fear; Froebel welcomed the idea of play rather than fearing it.",
+    "1": "Warned means someone else told him of a danger; the idea was his own belief.",
+    "2": "Reminded means someone helped him remember; nothing suggests he had forgotten the idea."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the meaning of the whole sentence and paragraph.",
+   "trap": {
+    "bad": "warned",
+    "badNote": "\"was warned that\" fits the grammar of the sentence.",
+    "good": "certain",
+    "goodNote": "The paragraph later calls this idea \"his belief,\" so it is a confident opinion, not a warning."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": "convinced"
+ },
+ {
+  "id": "R10-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"tended\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "ignored",
+   "divided",
+   "cared for",
+   "watched from afar"
+  ],
+  "answer": 2,
+  "explanation": "Plants grow well when a gardener looks after them, and Froebel believed children grow the same way, so \"tended\" means cared for.",
+  "ex": {
+   "hint": "children \"like plants\" + \"carefully tended rather than forced\" → a gardener looks after plants → cared for",
+   "evidence": "The name reflected his belief that children, like plants, grow best when they are carefully tended rather than forced.",
+   "keys": [
+    "like plants",
+    "carefully tended"
+   ],
+   "check": "Notice the comparison with plants and think about what a gardener does to help plants grow.",
+   "why": "Plants grow well when a gardener looks after them, and Froebel believed children grow the same way, so \"tended\" means cared for.",
+   "ws": [
+    [
+     "like plants",
+     "comparison with gardening"
+    ],
+    [
+     "rather than forced",
+     "contrast: gentle care, not pressure"
+    ]
+   ],
+   "others": {
+    "0": "Ignored is the opposite of \"carefully\" looking after something.",
+    "1": "Divided means split into parts; it does not describe helping something grow.",
+    "3": "Watched from afar suggests no action at all, but \"carefully tended\" means active, close care."
+   },
+   "rule": "Use nearby clues such as comparisons and contrasts (\"like,\" \"rather than\") to work out the meaning of a word.",
+   "trap": {
+    "bad": "watched from afar",
+    "badNote": "It sounds gentle and the opposite of \"forced.\"",
+    "good": "cared for",
+    "goodNote": "\"Carefully\" shows close, active attention, like a gardener's."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": "tended"
+ },
+ {
+  "id": "R10-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"these\" in paragraph 3 refers to",
+  "options": [
+   "teachers",
+   "children",
+   "classrooms",
+   "materials"
+  ],
+  "answer": 3,
+  "explanation": "The gifts are described as simple objects like balls and cubes, so they are the most famous of Froebel's special materials.",
+  "ex": {
+   "hint": "\"special materials for his classrooms ... the most famous of these\" → the gifts were objects → materials",
+   "evidence": "Froebel designed special materials for his classrooms, and he called the most famous of these \"gifts.\" The gifts were simple objects such as soft balls, wooden cubes, and cylinders",
+   "keys": [
+    "special materials",
+    "the most famous of these",
+    "simple objects"
+   ],
+   "check": "Look back to the nouns before \"these\" and test which one the \"gifts\" could be examples of.",
+   "why": "The gifts are described as simple objects like balls and cubes, so they are the most famous of Froebel's special materials.",
+   "ws": [
+    [
+     "most famous of these",
+     "a group named just before"
+    ],
+    [
+     "simple objects",
+     "the gifts are things, i.e. materials"
+    ]
+   ],
+   "others": {
+    "0": "Teachers are not mentioned until the last sentence of the paragraph, and the gifts are objects, not people.",
+    "1": "Children handled the gifts; the gifts were not children.",
+    "2": "\"Classrooms\" is the closest noun, but balls and cubes are not classrooms."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and check that the sentence still makes sense with what follows.",
+   "trap": {
+    "bad": "classrooms",
+    "badNote": "It is the noun right before \"these,\" so it seems to be the antecedent.",
+    "good": "materials",
+    "goodNote": "The gifts are objects, so they are examples of materials, not of classrooms."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": "these"
+ },
+ {
+  "id": "R10-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an activity in Froebel's classrooms?",
+  "options": [
+   "Paper folding",
+   "Reading books",
+   "Weaving",
+   "Gardening"
+  ],
+  "answer": 1,
+  "explanation": "Paper folding, weaving and gardening all appear in the list of activities, but reading books is never mentioned in the passage.",
+  "ex": {
+   "hint": "Check each option against the list of occupations → paper folding ✓ weaving ✓ gardening ✓ reading books ✗",
+   "evidence": "He also planned \"occupations,\" including paper folding, weaving, and drawing, as well as songs, circle games, and gardening.",
+   "keys": [
+    "paper folding, weaving",
+    "gardening"
+   ],
+   "check": "Find the sentence that lists the classroom activities and tick off each option you find there.",
+   "why": "Paper folding, weaving and gardening all appear in the list of activities, but reading books is never mentioned in the passage.",
+   "ws": [
+    [
+     "including",
+     "a list of examples follows"
+    ],
+    [
+     "as well as",
+     "the list continues"
+    ]
+   ],
+   "others": {
+    "0": "Paper folding is named in the list of occupations.",
+    "2": "Weaving is named in the list of occupations.",
+    "3": "Gardening is named at the end of the same list."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Gardening",
+    "badNote": "It seems to belong only to the name \"children's garden,\" so readers may think it is not a real activity.",
+    "good": "Reading books",
+    "goodNote": "Gardening is listed; reading books appears nowhere."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred about the role of teachers in Froebel's classrooms?",
+  "options": [
+   "They mainly spoke while the children listened quietly.",
+   "They supported the children's activities rather than controlling them.",
+   "They made all of the gifts for the children by hand.",
+   "They had all been trained personally by Froebel himself."
+  ],
+  "answer": 1,
+  "explanation": "A teacher who gently guides activities and does not lecture is helping children learn through their own play, not directing every step.",
+  "ex": {
+   "hint": "\"guide activities gently instead of lecturing\" → helper, not speaker in charge → support rather than control",
+   "evidence": "Teachers were expected to guide activities gently instead of lecturing.",
+   "keys": [
+    "guide activities gently",
+    "instead of lecturing"
+   ],
+   "check": "Find the sentence about teachers and decide what kind of role \"guide gently\" suggests.",
+   "why": "A teacher who gently guides activities and does not lecture is helping children learn through their own play, not directing every step.",
+   "ws": [
+    [
+     "instead of",
+     "contrast with the old way of teaching"
+    ],
+    [
+     "gently",
+     "a soft, supporting role"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the passage: teachers were expected not to lecture.",
+    "2": "The passage says Froebel designed the gifts; it never says teachers made them by hand.",
+    "3": "Nothing in the passage describes how or by whom teachers were trained."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that reverse it or add facts it does not give.",
+   "trap": {
+    "bad": "They mainly spoke while the children listened quietly.",
+    "badNote": "Paragraph 1 describes children sitting still in school, so this sounds like a school scene.",
+    "good": "They supported the children's activities.",
+    "goodNote": "Paragraph 1 describes the old schools; Froebel's teachers guided \"instead of lecturing.\""
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the Prussian government ban kindergartens?",
+  "options": [
+   "It seems to have believed that they spread radical ideas.",
+   "It thought that play was a waste of children's time.",
+   "It wanted young children to stay at home with their families.",
+   "It objected to schools that taught children to garden."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the government apparently suspected that kindergartens spread radical political and religious ideas; \"seems to have believed\" matches \"apparently suspecting.\"",
+  "ex": {
+   "hint": "\"banned kindergartens, apparently suspecting that they spread radical ... ideas\" → fear of radical ideas",
+   "evidence": "In 1851 the Prussian government banned kindergartens, apparently suspecting that they spread radical political and religious ideas.",
+   "keys": [
+    "banned kindergartens",
+    "suspecting that they spread radical"
+   ],
+   "check": "Find the word \"banned\" in paragraph 4 and read the words that give the reason right after it.",
+   "why": "The passage says the government apparently suspected that kindergartens spread radical political and religious ideas; \"seems to have believed\" matches \"apparently suspecting.\"",
+   "ws": [
+    [
+     "apparently suspecting",
+     "the reason for the ban, stated with some doubt"
+    ]
+   ],
+   "others": {
+    "1": "The idea of play as \"a waste of time\" appears in paragraph 2 as a view Froebel rejected, not as the government's reason.",
+    "2": "Paragraph 1 says children once stayed at home, but this is not given as a reason for the ban.",
+    "3": "Gardening is one classroom activity; the passage never links it to the ban."
+   },
+   "rule": "For stated detail questions, scan for the key word of the question and choose the option that restates the passage's words.",
+   "trap": {
+    "bad": "It thought that play was a waste of children's time.",
+    "badNote": "\"A waste of time\" is a phrase from the passage, so it looks familiar.",
+    "good": "It suspected they spread radical ideas.",
+    "goodNote": "The reason for the ban is in the same sentence as \"banned\" in paragraph 4."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the earliest kindergartens in the United States",
+  "options": [
+   "were not taught in English",
+   "were founded by Elizabeth Peabody",
+   "were part of the public schools",
+   "were closed by the Prussian government"
+  ],
+  "answer": 0,
+  "explanation": "If Peabody's school was the first English-language kindergarten and German immigrants had already opened kindergartens, those earlier schools cannot have used English.",
+  "ex": {
+   "hint": "German immigrants opened the first ones + Peabody's 1860 school was the first English-language one → earlier ones were not in English",
+   "evidence": "In the United States, German immigrants opened the first kindergartens, and in 1860 Elizabeth Peabody founded the first English-language kindergarten in Boston.",
+   "keys": [
+    "German immigrants opened the first kindergartens",
+    "the first English-language kindergarten"
+   ],
+   "check": "Compare who opened the first American kindergartens with what made Peabody's school a \"first.\"",
+   "why": "If Peabody's school was the first English-language kindergarten and German immigrants had already opened kindergartens, those earlier schools cannot have used English.",
+   "ws": [
+    [
+     "German immigrants",
+     "who opened the first ones"
+    ],
+    [
+     "first English-language",
+     "the language was new, not the kindergarten"
+    ]
+   ],
+   "others": {
+    "1": "Peabody founded the first English-language kindergarten; the first kindergartens were opened by German immigrants.",
+    "2": "Public school kindergartens came more than a decade later, in St. Louis.",
+    "3": "The Prussian ban applied in Prussia; nothing suggests it affected American schools."
+   },
+   "rule": "For inference questions, combine two stated facts and pick the option that must be true because of them.",
+   "trap": {
+    "bad": "were founded by Elizabeth Peabody",
+    "badNote": "Her name appears with the word \"first,\" so readers link her to the very first kindergartens.",
+    "good": "were not taught in English",
+    "goodNote": "Her school was the first English-language one, so the ones before it used another language."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, St. Louis was important in the history of the kindergarten because it",
+  "options": [
+   "opened the first English-language kindergarten",
+   "was where German immigrants first settled",
+   "made kindergarten part of its public schools",
+   "ended the ban on Froebel's schools"
+  ],
+  "answer": 2,
+  "explanation": "The passage states that St. Louis made kindergarten a regular part of its public schools, and that other cities then followed its example.",
+  "ex": {
+   "hint": "\"St. Louis made kindergarten a regular part of its public schools\" + other cities followed its example → public schools",
+   "evidence": "A little over a decade later, St. Louis made kindergarten a regular part of its public schools, and other American cities gradually followed its example.",
+   "keys": [
+    "St. Louis made kindergarten a regular part of its public schools",
+    "followed its example"
+   ],
+   "check": "Scan paragraph 4 for \"St. Louis\" and read what the city did.",
+   "why": "The passage states that St. Louis made kindergarten a regular part of its public schools, and that other cities then followed its example.",
+   "ws": [
+    [
+     "followed its example",
+     "St. Louis led the way"
+    ]
+   ],
+   "others": {
+    "0": "The first English-language kindergarten was in Boston, not St. Louis.",
+    "1": "The passage does not say where German immigrants settled.",
+    "3": "The ban was lifted by the Prussian government, not by an American city."
+   },
+   "rule": "Match names in the question to the exact sentence in the passage; do not mix up details about different people or places.",
+   "trap": {
+    "bad": "opened the first English-language kindergarten",
+    "badNote": "This \"first\" is in the sentence just before St. Louis.",
+    "good": "made kindergarten part of its public schools",
+    "goodNote": "The English-language school belongs to Boston and Peabody."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "Froebel's early life and education in Germany",
+   "the materials used to make Froebel's gifts",
+   "the reasons why Prussia finally ended its ban",
+   "the spread of public kindergartens in other American cities"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying other American cities followed St. Louis, so the next paragraph would naturally describe how public kindergartens spread to those cities.",
+  "ex": {
+   "hint": "Last sentence: \"other American cities gradually followed its example\" → next: more cities add public kindergartens",
+   "evidence": "other American cities gradually followed its example",
+   "keys": [
+    "other American cities",
+    "followed its example"
+   ],
+   "check": "Read the last sentence of the passage and ask what topic it opens up.",
+   "why": "The passage ends by saying other American cities followed St. Louis, so the next paragraph would naturally describe how public kindergartens spread to those cities.",
+   "ws": [
+    [
+     "gradually followed",
+     "a process that the next paragraph can describe"
+    ]
+   ],
+   "others": {
+    "0": "Froebel's background belongs near the beginning, in paragraph 2, not after the American story.",
+    "1": "The gifts were covered in paragraph 3; the passage has already moved on.",
+    "2": "The ban is mentioned only briefly, and the passage has already moved on to the United States."
+   },
+   "rule": "The following paragraph usually continues the idea in the passage's last sentence.",
+   "trap": {
+    "bad": "the reasons why Prussia finally ended its ban",
+    "badNote": "The ban is also in the last paragraph, so it seems like a topic to continue.",
+    "good": "the spread of public kindergartens in other cities",
+    "goodNote": "The very last words point to other American cities following St. Louis."
+   }
+  },
+  "passage": "R10-P2",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The scientific discoveries of Louis Pasteur",
+   "The role of canned food in the American Civil War",
+   "The reasons glass bottles were replaced by metal cans",
+   "How canning was invented and later became widely used"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains the need, paragraph 2 describes Appert's invention, paragraph 3 the first tin cans, and paragraph 4 how canned food reached ordinary kitchens, so the passage traces canning from its invention to wide use.",
+  "ex": {
+   "hint": "Each paragraph moves the story forward → the need, the invention, the cans, everyday use",
+   "evidence": "During the nineteenth century, canned food gradually moved from ships and battlefields into ordinary kitchens.",
+   "keys": [
+    "gradually moved from ships and battlefields into ordinary kitchens"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "Paragraph 1 explains the need, paragraph 2 describes Appert's invention, paragraph 3 the first tin cans, and paragraph 4 how canned food reached ordinary kitchens, so the passage traces canning from its invention to wide use.",
+   "ws": [
+    [
+     "offered a cash prize",
+     "the starting point of the story (paragraph 1)"
+    ],
+    [
+     "into ordinary kitchens",
+     "the end point: wide everyday use (paragraph 4)"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Pasteur appears in only one sentence of paragraph 2.",
+    "1": "Too narrow: the Civil War is one example in paragraph 4.",
+    "2": "Too narrow: the change from glass to tin is only the start of paragraph 3."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one paragraph or one example.",
+   "trap": {
+    "bad": "The reasons glass bottles were replaced by metal cans",
+    "badNote": "Cans are the topic of the passage, so this sounds central.",
+    "good": "The invention of canning and its spread",
+    "goodNote": "Only this idea runs from paragraph 1 to paragraph 4."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 1 as an older method of preserving food?",
+  "options": [
+   "Smoking",
+   "Freezing",
+   "Salting",
+   "Drying"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists only drying, salting, and smoking; freezing is never mentioned, so it is the answer.",
+  "ex": {
+   "hint": "NOT question → find the list and cross out the three that are in it",
+   "evidence": "Drying, salting, and smoking could keep some foods edible for months",
+   "keys": [
+    "Drying, salting, and smoking"
+   ],
+   "check": "Find the sentence in paragraph 1 that lists the older methods.",
+   "why": "The passage lists only drying, salting, and smoking; freezing is never mentioned, so it is the answer.",
+   "ws": [
+    [
+     "Drying, salting, and smoking",
+     "the complete list of older methods"
+    ]
+   ],
+   "others": {
+    "0": "Smoking is in the list in paragraph 1.",
+    "2": "Salting is in the list in paragraph 1.",
+    "3": "Drying is the first method in the list in paragraph 1."
+   },
+   "rule": "For NOT/EXCEPT questions, check each option against the passage; the three you can find are wrong answers, and the one you cannot find is correct.",
+   "trap": {
+    "bad": "Drying",
+    "badNote": "It may seem modern or unusual, so people guess it was not listed.",
+    "good": "Freezing",
+    "goodNote": "Only freezing is missing from the list of three."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"devise\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "abandon",
+   "purchase",
+   "test",
+   "invent"
+  ],
+  "answer": 3,
+  "explanation": "The government wanted someone to come up with a new and better method, so \"devise\" means \"invent.\"",
+  "ex": {
+   "hint": "\"devise a better way\" → create a new method",
+   "evidence": "offered a cash prize to anyone who could devise a better way of preserving food for its troops",
+   "keys": [
+    "devise a better way"
+   ],
+   "check": "Look at the object: \"a better way of preserving food\" is something new that someone makes up.",
+   "why": "The government wanted someone to come up with a new and better method, so \"devise\" means \"invent.\"",
+   "ws": [
+    [
+     "a better way",
+     "something new has to be created"
+    ],
+    [
+     "offered a cash prize",
+     "a reward for a new idea"
+    ]
+   ],
+   "others": {
+    "0": "\"Abandon\" means give up; the government wanted a new method, not to give one up.",
+    "1": "\"Purchase\" means buy; the prize was for creating a method, not buying one.",
+    "2": "\"Test\" fits a method that already exists; the prize asked for a new one."
+   },
+   "rule": "For vocabulary in context, put each option in place of the word and keep the one that fits the clue words around it.",
+   "trap": {
+    "bad": "test",
+    "badNote": "Inventors test methods, so it sounds related.",
+    "good": "invent",
+    "goodNote": "\"A better way\" did not exist yet, so it had to be created."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": "devise"
+ },
+ {
+  "id": "R10-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"claimed\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "offered",
+   "won",
+   "announced",
+   "refused"
+  ],
+  "answer": 1,
+  "explanation": "Later in the paragraph the passage says Appert \"received the award,\" so the prize that was claimed by him is the prize he won.",
+  "ex": {
+   "hint": "\"The prize was eventually claimed by Nicolas Appert\" → Appert got the prize",
+   "evidence": "Appert published a description of his process in 1810, the same year he received the award",
+   "keys": [
+    "he received the award"
+   ],
+   "check": "Ask who gave the prize (the government, paragraph 1) and who ended up with it (Appert).",
+   "why": "Later in the paragraph the passage says Appert \"received the award,\" so the prize that was claimed by him is the prize he won.",
+   "ws": [
+    [
+     "received the award",
+     "Appert got the prize"
+    ],
+    [
+     "eventually",
+     "at the end of the contest"
+    ]
+   ],
+   "others": {
+    "0": "The prize was offered by the French government (paragraph 1), not by Appert.",
+    "2": "Appert did not announce the prize; the government did that.",
+    "3": "He received the award, so he did not refuse it."
+   },
+   "rule": "For vocabulary in context, use the clues in the same paragraph to check which meaning fits, not the most common meaning of the word.",
+   "trap": {
+    "bad": "offered",
+    "badNote": "\"Offered a cash prize\" appears just before, so the word feels connected.",
+    "good": "won",
+    "goodNote": "The government offered the prize; Appert won it."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": "claimed"
+ },
+ {
+  "id": "R10-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"closed them tightly\" in paragraph 2 refers to",
+  "options": [
+   "years",
+   "long periods",
+   "thick glass bottles",
+   "cork and wax"
+  ],
+  "answer": 2,
+  "explanation": "Appert put food in the bottles and then closed the bottles with cork and wax, so \"them\" means the thick glass bottles.",
+  "ex": {
+   "hint": "\"placed food in thick glass bottles, closed them tightly\" → the bottles were closed",
+   "evidence": "Appert placed food in thick glass bottles, closed them tightly with cork and wax, and then heated the bottles in boiling water",
+   "keys": [
+    "thick glass bottles",
+    "closed them tightly"
+   ],
+   "check": "Look at the plural noun just before \"them\" and ask what can be closed with cork and wax.",
+   "why": "Appert put food in the bottles and then closed the bottles with cork and wax, so \"them\" means the thick glass bottles.",
+   "ws": [
+    [
+     "with cork and wax",
+     "what was used to close the bottles"
+    ],
+    [
+     "heated the bottles",
+     "the same bottles are named again"
+    ]
+   ],
+   "others": {
+    "0": "\"Years\" comes from the sentence before; years cannot be closed with cork.",
+    "1": "\"Long periods\" describes how long the bottles were heated; it cannot be closed.",
+    "3": "Cork and wax were the material used to close them, not the thing being closed."
+   },
+   "rule": "A pronoun usually refers to a noun before it that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "cork and wax",
+    "badNote": "It is the nearest noun phrase to \"them.\"",
+    "good": "thick glass bottles",
+    "goodNote": "The bottles are what Appert closed with the cork and wax."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": "closed them tightly"
+ },
+ {
+  "id": "R10-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Appert's idea about the cause of spoilage was",
+  "options": [
+   "incorrect, although his method still worked",
+   "confirmed by Pasteur's later research",
+   "rejected by most people of his time",
+   "based on his study of microorganisms"
+  ],
+  "answer": 0,
+  "explanation": "Appert thought air caused spoilage, but Pasteur showed the cause was microorganisms, so Appert's idea was wrong even though his bottles kept food fresh for months.",
+  "ex": {
+   "hint": "Appert blamed air → Pasteur later showed microorganisms → Appert was wrong",
+   "evidence": "Like most people of his time, he believed that air itself caused food to spoil. It was not until the 1860s that Louis Pasteur showed that spoilage is caused by microorganisms",
+   "keys": [
+    "air itself caused food to spoil",
+    "spoilage is caused by microorganisms"
+   ],
+   "check": "Compare what Appert believed with what Pasteur later proved.",
+   "why": "Appert thought air caused spoilage, but Pasteur showed the cause was microorganisms, so Appert's idea was wrong even though his bottles kept food fresh for months.",
+   "ws": [
+    [
+     "It was not until the 1860s",
+     "the true cause was found much later"
+    ],
+    [
+     "stayed fresh for months",
+     "the method worked anyway"
+    ]
+   ],
+   "others": {
+    "1": "Pasteur showed a different cause, so he did not confirm Appert's belief.",
+    "2": "The passage says most people shared his belief (\"Like most people of his time\").",
+    "3": "Appert did not know about microorganisms; he did not know the science behind his method."
+   },
+   "rule": "An inference must follow from what the passage states; combine two stated facts to reach a conclusion the author does not spell out.",
+   "trap": {
+    "bad": "confirmed by Pasteur's later research",
+    "badNote": "Pasteur explained why the method worked, so he seems to support Appert.",
+    "good": "incorrect, although his method still worked",
+    "goodNote": "Pasteur supported the method, not Appert's idea about air."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what was a disadvantage of the glass bottles Appert used?",
+  "options": [
+   "They broke easily and weighed a lot.",
+   "They allowed air to reach the food.",
+   "They could be opened only with a hammer.",
+   "They could be made only by hand."
+  ],
+  "answer": 0,
+  "explanation": "The passage states that glass bottles were fragile (easy to break) and heavy, which is the same as the correct option.",
+  "ex": {
+   "hint": "\"fragile and heavy\" → breaks easily, weighs a lot",
+   "evidence": "Glass bottles, however, were fragile and heavy.",
+   "keys": [
+    "fragile and heavy"
+   ],
+   "check": "Find the sentence in paragraph 3 that talks about glass bottles, not cans.",
+   "why": "The passage states that glass bottles were fragile (easy to break) and heavy, which is the same as the correct option.",
+   "ws": [
+    [
+     "however",
+     "a problem with the bottles is coming"
+    ],
+    [
+     "fragile and heavy",
+     "the two disadvantages"
+    ]
+   ],
+   "others": {
+    "1": "The passage says a tight seal kept things out; it does not say the bottles let air in.",
+    "2": "The hammer and chisel were for opening tin cans, not glass bottles.",
+    "3": "Being made by hand is said about the early cans, not the bottles."
+   },
+   "rule": "For stated detail questions, find the exact sentence about the thing asked and make sure the option describes that thing, not something nearby.",
+   "trap": {
+    "bad": "They could be opened only with a hammer.",
+    "badNote": "The hammer is a vivid detail in the same paragraph.",
+    "good": "They broke easily and weighed a lot.",
+    "goodNote": "The hammer detail is about tin cans; the bottles were fragile and heavy."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"clumsy\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "fragile",
+   "expensive",
+   "awkward",
+   "decorative"
+  ],
+  "answer": 2,
+  "explanation": "Cans that are thick, hard to open, and hard to make are difficult to handle and use, so \"clumsy\" means \"awkward.\"",
+  "ex": {
+   "hint": "\"thick and clumsy\" + opened with a hammer → hard to handle",
+   "evidence": "These early cans were thick and clumsy.",
+   "keys": [
+    "thick and clumsy"
+   ],
+   "check": "Read the sentences around the word: the cans were thick, made by hand, and hard to open.",
+   "why": "Cans that are thick, hard to open, and hard to make are difficult to handle and use, so \"clumsy\" means \"awkward.\"",
+   "ws": [
+    [
+     "Opening them was also difficult",
+     "another problem with handling the cans"
+    ],
+    [
+     "thick",
+     "paired with clumsy: heavy, hard to use"
+    ]
+   ],
+   "others": {
+    "0": "\"Fragile\" describes the glass bottles; thick iron cans were the opposite.",
+    "1": "The passage does not discuss the price of the early cans in this sentence.",
+    "3": "Nothing suggests the cans were made to look attractive."
+   },
+   "rule": "For vocabulary in context, check the words joined to it by \"and\" and the sentences after it for clues to its meaning.",
+   "trap": {
+    "bad": "fragile",
+    "badNote": "\"Fragile\" appears in the same paragraph, so it looks connected.",
+    "good": "awkward",
+    "goodNote": "The cans were the strong replacement for fragile glass; their problem was being hard to handle."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": "clumsy"
+ },
+ {
+  "id": "R10-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain what actually causes food to spoil?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 reports Pasteur's finding that microorganisms cause spoilage, which is the true cause of food going bad.",
+  "ex": {
+   "hint": "cause of spoilage → Pasteur → paragraph 2",
+   "evidence": "Louis Pasteur showed that spoilage is caused by microorganisms, which heat destroys and which a tight seal keeps out",
+   "keys": [
+    "spoilage is caused by microorganisms"
+   ],
+   "check": "Scan for the words \"spoil\" or \"spoilage\" and a real cause, not just methods of preserving.",
+   "why": "Paragraph 2 reports Pasteur's finding that microorganisms cause spoilage, which is the true cause of food going bad.",
+   "ws": [
+    [
+     "caused by microorganisms",
+     "the real cause of spoilage"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 names old preserving methods but never says what makes food spoil.",
+    "2": "Paragraph 3 is about tin cans and how hard they were to make and open.",
+    "3": "Paragraph 4 is about canned food spreading into everyday diets."
+   },
+   "rule": "For location questions, scan each paragraph for the key idea in the question, and make sure the paragraph really explains it, not just mentions a related word.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "It is about preserving food, so it seems to be about spoilage.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 gives the actual cause: microorganisms."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Appert's achievement can best be described as",
+  "options": [
+   "critical",
+   "indifferent",
+   "doubtful",
+   "appreciative"
+  ],
+  "answer": 3,
+  "explanation": "Calling his success \"a tribute to\" his \"patient experimentation\" and his method \"such an effective method\" shows that the author admires what Appert did.",
+  "ex": {
+   "hint": "\"It is a tribute to Appert's patient experimentation\" → the author praises him",
+   "evidence": "It is a tribute to Appert's patient experimentation that he arrived at such an effective method without knowing the science behind it.",
+   "keys": [
+    "a tribute to",
+    "such an effective method"
+   ],
+   "check": "Look for words in which the author gives an opinion about Appert, not just facts.",
+   "why": "Calling his success \"a tribute to\" his \"patient experimentation\" and his method \"such an effective method\" shows that the author admires what Appert did.",
+   "ws": [
+    [
+     "a tribute to",
+     "praise"
+    ],
+    [
+     "patient experimentation",
+     "a positive description of his work"
+    ]
+   ],
+   "others": {
+    "0": "The author does not blame Appert; even his wrong belief is presented as normal for his time.",
+    "1": "The author gives an opinion of praise, so the attitude is not neutral or uninterested.",
+    "2": "The author calls the method effective and does not question whether it worked."
+   },
+   "rule": "For tone questions, find the few words that show the author's opinion (praise, doubt, blame) and choose the option that matches them.",
+   "trap": {
+    "bad": "critical",
+    "badNote": "The passage says Appert \"could not explain why it worked,\" which sounds like a criticism.",
+    "good": "appreciative",
+    "goodNote": "The author says he succeeded even without the science, which is praise."
+   }
+  },
+  "passage": "R10-P3",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The discovery of the hippocampus and the functions it performs",
+   "The biological reasons teenagers prefer to stay up late",
+   "How sleep supports learning and what this means for students",
+   "Techniques that help people remember their dreams more clearly"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1-3 explain how sleep helps the brain keep and take in information, and paragraph 4 draws lessons for students and schools, so the passage is about sleep, learning and their meaning for education.",
+  "ex": {
+   "hint": "Every paragraph links sleep to learning, and the last applies it to students → overall topic",
+   "evidence": "some of its most important work on behalf of learning takes place after the lights go out",
+   "keys": [
+    "on behalf of learning",
+    "after the lights go out"
+   ],
+   "check": "Look for the idea that paragraphs 1-4 all share, not one detail inside a single paragraph.",
+   "why": "Paragraphs 1-3 explain how sleep helps the brain keep and take in information, and paragraph 4 draws lessons for students and schools, so the passage is about sleep, learning and their meaning for education.",
+   "ws": [
+    [
+     "anything but idle",
+     "announces that sleep is active, the central claim"
+    ],
+    [
+     "These findings carry uncomfortable implications for education",
+     "moves from the science to its meaning for students"
+    ]
+   ],
+   "others": {
+    "0": "The hippocampus is one part of the explanation in paragraphs 2-3; its discovery is never described, so this is too narrow.",
+    "1": "Teenagers' internal clocks appear only in paragraph 4 as one implication; it is too narrow for the whole passage.",
+    "3": "Dreaming is mentioned once to identify REM sleep; the passage gives no techniques for remembering dreams."
+   },
+   "rule": "A main-idea answer must cover the whole passage; an option built on one paragraph or one example is too narrow.",
+   "trap": {
+    "bad": "The biological reasons teenagers stay up late",
+    "badNote": "It is the practical, memorable topic of the last paragraph.",
+    "good": "How sleep supports learning and what it means for students",
+    "goodNote": "Paragraphs 1-3 give the science and paragraph 4 the application."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"compelling\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "surprising",
+   "convincing",
+   "complicated",
+   "early"
+  ],
+  "answer": 1,
+  "explanation": "The evidence has overturned the old view of sleep as a dormant interval, so it must be strong and persuasive, that is, convincing.",
+  "ex": {
+   "hint": "\"compelling evidence\" → evidence strong enough to persuade = convincing",
+   "evidence": "researchers have assembled compelling evidence that the sleeping brain is anything but idle",
+   "keys": [
+    "compelling evidence"
+   ],
+   "check": "Replace the word with each option and see which keeps the sentence's meaning.",
+   "why": "The evidence has overturned the old view of sleep as a dormant interval, so it must be strong and persuasive, that is, convincing.",
+   "ws": [
+    [
+     "however",
+     "contrast with the old view: the new evidence is strong enough to replace it"
+    ],
+    [
+     "has since been confirmed many times",
+     "shows the evidence is solid and persuasive"
+    ]
+   ],
+   "others": {
+    "0": "The results may be new, but the word describes how strong the evidence is, not whether it is unexpected.",
+    "2": "Nothing in the sentence says the evidence is hard to understand.",
+    "3": "Time is given later (the 1920s), but the word itself does not mean early."
+   },
+   "rule": "For vocabulary in context, use the surrounding sentence: test each option in place of the word and keep the one that fits the logic.",
+   "trap": {
+    "bad": "surprising",
+    "badNote": "New findings about sleep can seem surprising, so it sounds right.",
+    "good": "convincing",
+    "goodNote": "Evidence that overturns an old belief must persuade."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": "compelling"
+ },
+ {
+  "id": "R10-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"tenuous\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "weak",
+   "complex",
+   "accurate",
+   "hidden"
+  ],
+  "answer": 0,
+  "explanation": "A memory that is easily disrupted is fragile, so tenuous here means weak.",
+  "ex": {
+   "hint": "\"tenuous, easily disrupted\" → the following words define it = weak",
+   "evidence": "A newly formed memory is initially tenuous, easily disrupted by new information or by the passage of time.",
+   "keys": [
+    "tenuous",
+    "easily disrupted"
+   ],
+   "check": "Look right after the word: the phrase after the comma explains it.",
+   "why": "A memory that is easily disrupted is fragile, so tenuous here means weak.",
+   "ws": [
+    [
+     "easily disrupted",
+     "restates the meaning of the tested word"
+    ],
+    [
+     "strengthen the connections",
+     "the later step makes the weak memory stronger"
+    ]
+   ],
+   "others": {
+    "1": "The sentence is about how easily the memory can be lost, not how complicated it is.",
+    "2": "Accuracy is not discussed; being easily disrupted is the opposite of reliable.",
+    "3": "The memory is not described as concealed, only as fragile."
+   },
+   "rule": "When a word is followed by a comma and a descriptive phrase, that phrase often defines it.",
+   "trap": {
+    "bad": "complex",
+    "badNote": "Memory sounds like a complex topic, so the option feels academic and right.",
+    "good": "weak",
+    "goodNote": "\"easily disrupted\" shows it is fragile."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": "tenuous"
+ },
+ {
+  "id": "R10-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "neurons",
+   "rats",
+   "studies",
+   "stages"
+  ],
+  "answer": 1,
+  "explanation": "Only animals can sleep; the rats explored the maze and later slept, while their neurons fired again.",
+  "ex": {
+   "hint": "\"they later slept\" → who sleeps? the animals that explored the maze = rats",
+   "evidence": "neurons that fired in a particular sequence while rats explored a maze fired again in the same order when they later slept",
+   "keys": [
+    "rats explored a maze",
+    "they later slept"
+   ],
+   "check": "Put each option in place of the pronoun and see which one can sleep.",
+   "why": "Only animals can sleep; the rats explored the maze and later slept, while their neurons fired again.",
+   "ws": [
+    [
+     "while rats explored a maze",
+     "names the animals who act in the sentence"
+    ],
+    [
+     "later",
+     "links the second action (sleeping) to the same animals"
+    ]
+   ],
+   "others": {
+    "0": "Neurons fire during sleep, but neurons do not sleep themselves.",
+    "2": "Studies are where the observation was made; they cannot sleep.",
+    "3": "Stages of sleep appear in an earlier sentence and cannot be the subject of slept."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun; the correct one fits both grammar and meaning.",
+   "trap": {
+    "bad": "neurons",
+    "badNote": "It is the plural subject of the sentence, so it looks like the grammatical match.",
+    "good": "rats",
+    "goodNote": "Only the animals can do the action slept."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": "they later slept"
+ },
+ {
+  "id": "R10-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, all of the following are associated with sleep EXCEPT",
+  "options": [
+   "processing memories that carry strong emotions",
+   "detecting patterns that are not obvious",
+   "finding a concealed shortcut in a practiced problem",
+   "deciding which memories should be forgotten"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 3 mentions emotional memories, hidden patterns and the concealed shortcut, but it never says that sleep chooses memories to forget.",
+  "ex": {
+   "hint": "Find three in paragraph 3 → the one left over (forgetting) is never mentioned",
+   "evidence": "has been linked to the processing of emotionally charged memories and to the detection of hidden patterns. In one well-known experiment, participants who had slept were more likely than those who had stayed awake to discover a concealed shortcut",
+   "keys": [
+    "emotionally charged memories",
+    "detection of hidden patterns",
+    "discover a concealed shortcut"
+   ],
+   "check": "Tick off each option you can find in paragraph 3; the one you cannot find is the answer.",
+   "why": "Paragraph 3 mentions emotional memories, hidden patterns and the concealed shortcut, but it never says that sleep chooses memories to forget.",
+   "ws": [
+    [
+     "has been linked to",
+     "introduces the roles of REM sleep"
+    ],
+    [
+     "In one well-known experiment",
+     "adds the shortcut example"
+    ]
+   ],
+   "others": {
+    "0": "Stated: REM sleep is linked to \"the processing of emotionally charged memories.\"",
+    "1": "Stated: REM sleep is linked to \"the detection of hidden patterns.\"",
+    "2": "Stated: participants who slept were more likely \"to discover a concealed shortcut.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the answer is the one that is not stated or is contradicted.",
+   "trap": {
+    "bad": "finding a concealed shortcut",
+    "badNote": "It comes from an experiment, not the list of REM roles, so readers think it is missing.",
+    "good": "deciding which memories should be forgotten",
+    "goodNote": "Forgetting is never mentioned in paragraph 3."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the hippocampus",
+  "options": [
+   "is not the final storage place for many long-term memories",
+   "is active mainly during the REM stage of sleep",
+   "stores memories of skills but not of facts and events",
+   "was first identified in laboratory studies of rats"
+  ],
+  "answer": 0,
+  "explanation": "If the replay moves a memory from the hippocampus to the cortex for long-term storage, the hippocampus must be only a first or temporary stop, not the final store.",
+  "ex": {
+   "hint": "Memories are transferred from the hippocampus to the cortex for the long term → the hippocampus is not the final store",
+   "evidence": "to transfer it gradually to the cortex, where it can be stored for the long term",
+   "keys": [
+    "transfer it gradually to the cortex",
+    "stored for the long term"
+   ],
+   "check": "Follow where the memory goes after the replay.",
+   "why": "If the replay moves a memory from the hippocampus to the cortex for long-term storage, the hippocampus must be only a first or temporary stop, not the final store.",
+   "ws": [
+    [
+     "transfer",
+     "signals movement from one place to another"
+    ],
+    [
+     "for the long term",
+     "marks the cortex as the lasting store"
+    ]
+   ],
+   "others": {
+    "1": "The replay is described in \"the deep, slow-wave stages of sleep,\" not in REM sleep.",
+    "2": "Reversed: the hippocampus is \"crucial for forming memories of facts and events.\"",
+    "3": "Rats are used to study neurons; nothing says the hippocampus was first discovered in them."
+   },
+   "rule": "An inference must follow logically from what is stated; reject options that reverse a stated fact or add new information.",
+   "trap": {
+    "bad": "stores memories of skills but not of facts",
+    "badNote": "It uses the words memories and facts from the passage.",
+    "good": "not the final storage place",
+    "goodNote": "Memories move on to the cortex for the long term."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, participants who had slept after practicing a problem were more likely to",
+  "options": [
+   "forget the rules they had practiced",
+   "notice a hidden shortcut in the problem",
+   "solve the problem slowly but accurately",
+   "dream vividly about the problem"
+  ],
+  "answer": 1,
+  "explanation": "The passage states that sleepers were more likely to discover a concealed shortcut; notice a hidden shortcut is a paraphrase of that.",
+  "ex": {
+   "hint": "\"more likely ... to discover a concealed shortcut\" → notice a hidden shortcut",
+   "evidence": "participants who had slept were more likely than those who had stayed awake to discover a concealed shortcut in a problem they had practiced earlier",
+   "keys": [
+    "more likely",
+    "discover a concealed shortcut"
+   ],
+   "check": "Scan paragraph 3 for the words \"more likely\" and read what follows.",
+   "why": "The passage states that sleepers were more likely to discover a concealed shortcut; notice a hidden shortcut is a paraphrase of that.",
+   "ws": [
+    [
+     "more likely than",
+     "introduces the result of the comparison"
+    ],
+    [
+     "concealed",
+     "synonym of hidden in the correct option"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about sleepers forgetting the rules; the result is positive.",
+    "2": "Speed and accuracy of solving are not mentioned.",
+    "3": "Vivid dreaming is linked to REM sleep in general, not reported as a result of this experiment."
+   },
+   "rule": "For stated-detail questions, find the exact place in the passage and pick the option that paraphrases it.",
+   "trap": {
+    "bad": "dream vividly about the problem",
+    "badNote": "\"vivid dreaming\" appears just before in the same paragraph.",
+    "good": "notice a hidden shortcut",
+    "goodNote": "\"concealed shortcut\" = hidden shortcut."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that, for many adolescents, an early school start time",
+  "options": [
+   "requires them to wake before their bodies are naturally ready",
+   "gives them extra time to study before an examination",
+   "improves their ability to consolidate new memories",
+   "is the main cause of their delayed internal clocks"
+  ],
+  "answer": 0,
+  "explanation": "If adolescents naturally wake later and districts moved start times later to help them, an early start must force many of them to get up before their bodies are ready.",
+  "ex": {
+   "hint": "Teen clocks make them wake later naturally + schools start early → they must wake too soon",
+   "evidence": "they naturally feel drowsy later in the evening and wake later in the morning",
+   "keys": [
+    "naturally",
+    "wake later in the morning"
+   ],
+   "check": "Combine the fact about adolescents' clocks with the reason districts tried later start times.",
+   "why": "If adolescents naturally wake later and districts moved start times later to help them, an early start must force many of them to get up before their bodies are ready.",
+   "ws": [
+    [
+     "naturally",
+     "shows the later waking is built in, not chosen"
+    ],
+    [
+     "Consequently",
+     "links the biology to the change in start times"
+    ]
+   ],
+   "others": {
+    "1": "The passage criticizes losing sleep to cram; it never says early starts give extra study time.",
+    "2": "The passage suggests lost sleep undermines consolidation, so an early start would not improve it.",
+    "3": "Reversed cause: the delay \"reflects genuine biological change,\" not school schedules."
+   },
+   "rule": "An inference question asks what the author implies; combine two stated facts and reject options that contradict or go beyond them.",
+   "trap": {
+    "bad": "is the main cause of their delayed internal clocks",
+    "badNote": "It links start times and clocks, which both appear in the paragraph.",
+    "good": "requires them to wake before their bodies are ready",
+    "goodNote": "The clock is biological; early starts clash with it."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"late-night screen use or lax discipline\" in paragraph 4?",
+  "options": [
+   "To list the main reasons students earn poor grades",
+   "To recommend that schools limit students' phone use",
+   "To show that the delay can never be changed at all",
+   "To reject explanations that treat the delay as a choice"
+  ],
+  "answer": 3,
+  "explanation": "Screens and poor discipline are habits people choose; the author names them only to say the delay is really biological, so they are set aside as explanations.",
+  "ex": {
+   "hint": "\"not merely ... ; it reflects genuine biological change\" → the author dismisses these as the real cause",
+   "evidence": "This delay is not merely a product of late-night screen use or lax discipline; it reflects genuine biological change.",
+   "keys": [
+    "not merely",
+    "genuine biological change"
+   ],
+   "check": "Read the whole sentence: notice \"not merely\" before the phrase and what comes after the semicolon.",
+   "why": "Screens and poor discipline are habits people choose; the author names them only to say the delay is really biological, so they are set aside as explanations.",
+   "ws": [
+    [
+     "not merely",
+     "introduces a view the author is correcting"
+    ],
+    [
+     "genuine biological change",
+     "the author's real explanation"
+    ]
+   ],
+   "others": {
+    "0": "Grades are never discussed; the phrase concerns the cause of the sleep delay.",
+    "1": "The author gives no advice about phones; screens are mentioned only to be dismissed as the cause.",
+    "2": "Too strong: the author says the delay is biological, not that nothing can be done; later start times are offered as a response."
+   },
+   "rule": "For author's-purpose questions, ask what job the detail does in the argument (example, contrast, rejected view), not what it is about.",
+   "trap": {
+    "bad": "To recommend that schools limit phone use",
+    "badNote": "Screen use sounds like a problem the author wants solved.",
+    "good": "To reject explanations that treat the delay as a choice",
+    "goodNote": "\"not merely\" marks these causes as the wrong view."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": "late-night screen use or lax discipline"
+ },
+ {
+  "id": "R10-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the structure of the hippocampus and the cortex",
+   "the history of early research on dreaming",
+   "the difficulties schools face in changing their schedules",
+   "ways students can study without losing sleep"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying that changing a school's timetable is hard and that its obstacles deserve closer examination, so the next paragraph will most likely discuss those difficulties.",
+  "ex": {
+   "hint": "Last sentence: \"the practical obstacles involved deserve closer examination\" → next paragraph examines them",
+   "evidence": "Nevertheless, altering a school's timetable is seldom straightforward, and the practical obstacles involved deserve closer examination.",
+   "keys": [
+    "seldom straightforward",
+    "practical obstacles",
+    "deserve closer examination"
+   ],
+   "check": "Read the final sentence of the passage; it usually points to the next topic.",
+   "why": "The passage ends by saying that changing a school's timetable is hard and that its obstacles deserve closer examination, so the next paragraph will most likely discuss those difficulties.",
+   "ws": [
+    [
+     "Nevertheless",
+     "turns from the benefits of later start times to problems"
+    ],
+    [
+     "deserve closer examination",
+     "promises a discussion of the obstacles"
+    ]
+   ],
+   "others": {
+    "0": "The brain structures were covered in paragraph 2; the passage has moved on to schools.",
+    "1": "Early research and dreaming were mentioned in paragraphs 1 and 3, not at the end.",
+    "3": "Students' study habits appear earlier in paragraph 4, but the final sentence points to school timetables."
+   },
+   "rule": "For following-topic questions, rely on the last sentence; the next paragraph usually develops the idea it introduces.",
+   "trap": {
+    "bad": "ways students can study without losing sleep",
+    "badNote": "Cramming is discussed in the same paragraph, so it seems like a natural next step.",
+    "good": "difficulties of changing school schedules",
+    "goodNote": "The last sentence says these obstacles deserve closer examination."
+   }
+  },
+  "passage": "R10-P4",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The different kinds of information that combine to produce the perception of flavor",
+   "The structure of taste buds and their distribution across the tongue",
+   "The reasons why a head cold makes a favorite meal seem bland",
+   "Experiments showing that wine tasters are easily deceived by color"
+  ],
+  "answer": 0,
+  "explanation": "Each paragraph adds one more contributor to flavor: taste, smell, chemical irritation and, finally, the brain's use of the other senses. The passage as a whole explains how flavor is built from several sources.",
+  "ex": {
+   "hint": "Taste (P1) + smell (P2) + chemesthesis (P3) + the brain and other senses (P4) → all the sources of flavor",
+   "evidence": "Flavor, by contrast, is a composite perception to which smell contributes far more than most diners realize.",
+   "keys": [
+    "Flavor, by contrast, is a composite perception"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that ties all four together.",
+   "why": "Each paragraph adds one more contributor to flavor: taste, smell, chemical irritation and, finally, the brain's use of the other senses. The passage as a whole explains how flavor is built from several sources.",
+   "ws": [
+    [
+     "composite perception",
+     "flavor is made of several parts"
+    ],
+    [
+     "A third contributor",
+     "the passage lists contributors one by one"
+    ],
+    [
+     "Finally",
+     "the last contributor in the list"
+    ]
+   ],
+   "others": {
+    "1": "Taste buds are covered only in paragraph 1; this is too narrow.",
+    "2": "The head cold is one example in paragraph 2, not the main topic.",
+    "3": "The wine experiment is a single example in paragraph 4."
+   },
+   "rule": "A main idea answer must cover every paragraph. Options that match one paragraph or one example are too narrow.",
+   "trap": {
+    "bad": "The structure of taste buds",
+    "badNote": "Paragraph 1 opens with taste buds, so it looks like the topic.",
+    "good": "The sources that combine to create flavor",
+    "goodNote": "Paragraphs 2-4 keep adding other sources, so the topic is wider than taste buds."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conventionally\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "customarily",
+   "accurately",
+   "rarely",
+   "officially"
+  ],
+  "answer": 0,
+  "explanation": "\"Conventionally\" means according to common custom or usual practice, so \"customarily\" is the closest meaning. The five basic tastes are the usual, accepted way of describing taste.",
+  "ex": {
+   "hint": "\"conventionally said to\" = the way people usually describe it → customarily",
+   "evidence": "These receptors are conventionally said to register five basic qualities",
+   "keys": [
+    "conventionally said to"
+   ],
+   "check": "Replace the word with each option and see which keeps the meaning \"usually described as\".",
+   "why": "\"Conventionally\" means according to common custom or usual practice, so \"customarily\" is the closest meaning. The five basic tastes are the usual, accepted way of describing taste.",
+   "ws": [
+    [
+     "said to register",
+     "describes how something is usually spoken of"
+    ]
+   ],
+   "others": {
+    "1": "\"Accurately\" means correctly; the word is about common practice, not precision.",
+    "2": "\"Rarely\" is the opposite; the five tastes are the usual description.",
+    "3": "\"Officially\" suggests a formal authority, which the sentence does not mention."
+   },
+   "rule": "For vocabulary questions, use the sentence context and test each option in the word's place; choose the one that keeps the original meaning.",
+   "trap": {
+    "bad": "officially",
+    "badNote": "A convention can sound like a formal rule, so \"officially\" seems close.",
+    "good": "customarily",
+    "goodNote": "A convention is a custom or usual practice, not an official decision."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": "conventionally"
+ },
+ {
+  "id": "R10-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, what is wrong with the \"tongue map\"?",
+  "options": [
+   "It lists fewer basic tastes than the tongue can detect.",
+   "It wrongly gives each basic taste its own separate area of the tongue.",
+   "It places taste buds on the tongue when most lie elsewhere.",
+   "It leaves out the savory taste known as umami."
+  ],
+  "answer": 1,
+  "explanation": "The passage calls the map a misconception because it puts each taste in its own region, while in fact receptors for every taste are spread across all taste-bud areas.",
+  "ex": {
+   "hint": "\"assigns each quality to a separate region\" + \"misconception\" → the map is wrong to separate the tastes",
+   "evidence": "The familiar \"tongue map,\" which assigns each quality to a separate region, is a misconception; receptors for every basic taste are distributed across all areas of the tongue that contain taste buds.",
+   "keys": [
+    "assigns each quality to a separate region",
+    "is a misconception",
+    "distributed across all areas"
+   ],
+   "check": "Find the words \"tongue map\" and read what comes after the semicolon.",
+   "why": "The passage calls the map a misconception because it puts each taste in its own region, while in fact receptors for every taste are spread across all taste-bud areas.",
+   "ws": [
+    [
+     "misconception",
+     "signals a mistaken belief"
+    ],
+    [
+     "; receptors for every basic taste",
+     "the semicolon introduces the correction"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about the map listing too few tastes.",
+    "2": "The passage says most taste buds do lie on the tongue's papillae.",
+    "3": "Umami is mentioned as a basic taste, but not as something the map leaves out."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "It leaves out umami.",
+    "badNote": "Umami is named in the sentence just before the tongue map.",
+    "good": "It wrongly gives each taste a separate area.",
+    "goodNote": "The reason is in the same sentence as \"tongue map\": \"assigns each quality to a separate region\"."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the nostrils",
+   "the olfactory receptors",
+   "the odor molecules",
+   "two routes"
+  ],
+  "answer": 2,
+  "explanation": "The two halves of the sentence describe the two routes of the same odor molecules: they enter through the nostrils when sniffed and are pushed up from the back of the mouth when swallowed.",
+  "ex": {
+   "hint": "\"the molecules travel in ...; ... they are pushed upward\" → they = the molecules",
+   "evidence": "the molecules travel in through the nostrils; when the person swallows a mouthful, they are pushed upward from the back of the mouth",
+   "keys": [
+    "the molecules travel",
+    "they are pushed upward"
+   ],
+   "check": "Look back to the nearest plural noun that can be pushed upward from the mouth.",
+   "why": "The two halves of the sentence describe the two routes of the same odor molecules: they enter through the nostrils when sniffed and are pushed up from the back of the mouth when swallowed.",
+   "ws": [
+    [
+     "two routes",
+     "the sentence contrasts two paths taken by the same thing"
+    ]
+   ],
+   "others": {
+    "0": "The nostrils are the first route; they are not pushed up from the mouth.",
+    "1": "The receptors stay high in the nasal cavity; the molecules travel to them.",
+    "3": "The routes are paths, not things that are pushed upward."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; only the true antecedent makes sense.",
+   "trap": {
+    "bad": "the nostrils",
+    "badNote": "\"nostrils\" is the plural noun closest to \"they\".",
+    "good": "the odor molecules",
+    "goodNote": "Nostrils cannot be pushed up from the back of the mouth; molecules can."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": "they are pushed"
+ },
+ {
+  "id": "R10-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a severe head cold makes food taste bland mainly because",
+  "options": [
+   "it temporarily damages the taste buds on the tongue",
+   "it stops the mouth from dissolving food chemicals",
+   "it causes the brain to confuse sweet and sour signals",
+   "less of the food's aroma reaches the olfactory receptors"
+  ],
+  "answer": 3,
+  "explanation": "The head cold is paired with pinching the nose, and both show how much flavor depends on smell. So a cold dulls flavor because aroma no longer reaches the smell receptors well.",
+  "ex": {
+   "hint": "Pinched nose → only sweetness left; head cold has the same effect → smell is blocked",
+   "evidence": "The illusion becomes apparent when the nose is pinched shut: a jelly bean that normally tastes distinctly of cherry is reduced to an undifferentiated sweetness, and a severe head cold can render a favorite meal curiously bland.",
+   "keys": [
+    "the nose is pinched shut",
+    "a severe head cold can render a favorite meal curiously bland"
+   ],
+   "check": "Notice that the head cold is given as a second example of the same effect as a pinched nose.",
+   "why": "The head cold is paired with pinching the nose, and both show how much flavor depends on smell. So a cold dulls flavor because aroma no longer reaches the smell receptors well.",
+   "ws": [
+    [
+     "The illusion becomes apparent when",
+     "introduces examples of what happens without smell"
+    ],
+    [
+     "and a severe head cold",
+     "adds a second example of the same effect"
+    ]
+   ],
+   "others": {
+    "0": "The paragraph is about smell; nothing suggests the taste buds are damaged.",
+    "1": "Dissolving chemicals is part of taste in paragraph 1, not the point here.",
+    "2": "The pinched-nose example keeps the sweetness, so basic tastes are not confused."
+   },
+   "rule": "For inference questions, choose the option that follows logically from what is stated, even though it is not said in the same words.",
+   "trap": {
+    "bad": "it damages the taste buds",
+    "badNote": "\"Bland\" sounds like a taste problem, so the tongue seems to blame.",
+    "good": "less aroma reaches the smell receptors",
+    "goodNote": "The cold is set beside the pinched nose, so the cause is smell, not taste."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as something that nerve endings in the mouth respond to?",
+  "options": [
+   "The compound that makes chili peppers burn",
+   "The cooling effect of menthol",
+   "The prickle of carbonated drinks",
+   "The sourness of citrus juice"
+  ],
+  "answer": 3,
+  "explanation": "The sentence lists only capsaicin, menthol and carbonation. Sourness is one of the basic tastes from paragraph 1 and is not named among the chemical irritants.",
+  "ex": {
+   "hint": "Listed: capsaicin (chili), menthol, carbonation → sourness is not in the list",
+   "evidence": "Nerve endings in the mouth respond to capsaicin, the compound that gives chili peppers their burn, to the cooling effect of menthol, and to the prickle of carbonated drinks.",
+   "keys": [
+    "capsaicin",
+    "the cooling effect of menthol",
+    "the prickle of carbonated drinks"
+   ],
+   "check": "Find the list after \"respond to\" and tick off each option.",
+   "why": "The sentence lists only capsaicin, menthol and carbonation. Sourness is one of the basic tastes from paragraph 1 and is not named among the chemical irritants.",
+   "ws": [
+    [
+     "respond to",
+     "introduces the list of three items"
+    ],
+    [
+     "These sensations are not tastes",
+     "shows sour, a basic taste, belongs to a different category"
+    ]
+   ],
+   "others": {
+    "0": "Capsaicin, the compound that makes chili peppers burn, is named.",
+    "1": "\"the cooling effect of menthol\" is named.",
+    "2": "\"the prickle of carbonated drinks\" is named."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the one left over is the answer.",
+   "trap": {
+    "bad": "The compound that makes chili peppers burn",
+    "badNote": "The option does not use the word \"capsaicin\", so it can look as if it is not mentioned.",
+    "good": "The sourness of citrus juice",
+    "goodNote": "Sour is a basic taste (paragraph 1), and citrus never appears in paragraph 3."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"susceptible\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "opposed",
+   "vulnerable",
+   "related",
+   "essential"
+  ],
+  "answer": 1,
+  "explanation": "In the experiment, expectation changed how the wine was described, so the perception is easily affected by expectation. \"Vulnerable\" means easily affected or influenced.",
+  "ex": {
+   "hint": "\"susceptible to expectation\" + the wine example → easily influenced by → vulnerable",
+   "evidence": "the resulting perception is remarkably susceptible to expectation",
+   "keys": [
+    "remarkably susceptible to expectation"
+   ],
+   "check": "Use the wine experiment that follows to see what expectation does to perception.",
+   "why": "In the experiment, expectation changed how the wine was described, so the perception is easily affected by expectation. \"Vulnerable\" means easily affected or influenced.",
+   "ws": [
+    [
+     "occasionally misleading",
+     "confirms that cues can push perception the wrong way"
+    ]
+   ],
+   "others": {
+    "0": "\"Opposed\" means against; perception does not resist expectation.",
+    "2": "\"Related\" is too weak; the point is that expectation changes perception.",
+    "3": "\"Essential\" means necessary, which does not fit \"to expectation\"."
+   },
+   "rule": "For vocabulary questions, use examples that come right after the word; they often show its meaning.",
+   "trap": {
+    "bad": "related",
+    "badNote": "\"Related to\" fits the grammar \"___ to expectation\".",
+    "good": "vulnerable",
+    "goodNote": "The example shows perception being changed by expectation, not just connected to it."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": "susceptible"
+ },
+ {
+  "id": "R10-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in the passage organized?",
+  "options": [
+   "A narrow meaning of a term is defined, and then further contributors to a broader experience are presented in turn.",
+   "A popular belief is described and then defended with evidence from several experiments.",
+   "Two competing theories of flavor are compared, and one of them is finally rejected.",
+   "The history of research on taste is traced from early studies to recent discoveries."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 defines taste narrowly, and paragraphs 2-4 add smell, chemesthesis and the other senses one by one as contributors to flavor.",
+  "ex": {
+   "hint": "P1 taste \"in the strict sense\" → P2 smell → P3 \"A third contributor\" → P4 \"Finally\" the brain",
+   "evidence": "Taste, in the strict sense, refers only to the sensations produced when dissolved chemicals stimulate receptor cells in the taste buds",
+   "keys": [
+    "in the strict sense",
+    "refers only to"
+   ],
+   "check": "Look at the signal words at the start of each paragraph: \"by contrast\", \"A third contributor\", \"Finally\".",
+   "why": "Paragraph 1 defines taste narrowly, and paragraphs 2-4 add smell, chemesthesis and the other senses one by one as contributors to flavor.",
+   "ws": [
+    [
+     "by contrast",
+     "moves from the narrow term to the broader one"
+    ],
+    [
+     "A third contributor",
+     "shows a list of contributors"
+    ],
+    [
+     "Finally",
+     "marks the last item in the list"
+    ]
+   ],
+   "others": {
+    "1": "The popular belief (the tongue map) is called a misconception, not defended.",
+    "2": "No two theories are compared; contributors are added, not rejected.",
+    "3": "The passage is not arranged by time and gives no research history."
+   },
+   "rule": "For organization questions, follow the transition words that begin each paragraph to see how the parts connect.",
+   "trap": {
+    "bad": "A popular belief is described and then defended",
+    "badNote": "The tongue map is a popular belief mentioned early on.",
+    "good": "A narrow definition, then contributors in turn",
+    "goodNote": "The tongue map is rejected, and the rest of the passage keeps adding contributors."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "Which of the following can be inferred from paragraph 4?",
+  "options": [
+   "Dyes that add no flavor have no effect on how a drink is judged.",
+   "Experienced wine tasters are not influenced by the color of a drink they are judging.",
+   "The chemical makeup of a food plays no part in its flavor.",
+   "A food's appearance can affect how it is perceived to taste."
+  ],
+  "answer": 3,
+  "explanation": "The wine itself was unchanged except for a flavorless color, yet tasters described it differently. It follows that a food's appearance can affect how it is perceived to taste, even when the ingredients stay the same.",
+  "ex": {
+   "hint": "Red dye changed how white wine was described + \"ways of making healthier foods more appealing\" → appearance can change perceived flavor",
+   "evidence": "tasters served white wine tinted red with a flavorless dye described it in terms ordinarily reserved for red wines",
+   "keys": [
+    "tinted red with a flavorless dye",
+    "ordinarily reserved for red wines"
+   ],
+   "check": "Ask what the wine experiment shows about color, and how researchers might use that.",
+   "why": "The wine itself was unchanged except for a flavorless color, yet tasters described it differently. It follows that a food's appearance can affect how it is perceived to taste, even when the ingredients stay the same.",
+   "ws": [
+    [
+     "flavorless dye",
+     "the only change was color, not chemistry"
+    ],
+    [
+     "less a direct readout",
+     "the chemistry still matters, but it is not everything"
+    ]
+   ],
+   "others": {
+    "0": "This contradicts the experiment, where a flavorless dye changed the descriptions.",
+    "1": "The tasters in the experiment were influenced by color; nothing says experience protects them.",
+    "2": "Too extreme: flavor is \"less a direct readout\" of chemistry, not unrelated to it."
+   },
+   "rule": "For inference questions, reject options with absolute words (no, cannot, no part) unless the passage is equally absolute.",
+   "trap": {
+    "bad": "The chemical makeup plays no part in flavor.",
+    "badNote": "The passage says flavor is \"less a direct readout\" of chemistry, which means chemistry matters less than expected, not that it plays no part.",
+    "good": "A food's appearance can affect how it is perceived to taste.",
+    "goodNote": "A flavorless red dye changed how the same white wine was described, so appearance alone changed the perceived taste."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
+ },
+ {
+  "id": "R10-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the flexibility of flavor perception described in paragraph 4 can best be described as",
+  "options": [
+   "dismissive, because the experiments are too few to be trusted",
+   "alarmed, because consumers are so easily deceived",
+   "balanced, recognizing both its difficulties and its possible benefits",
+   "uncertain, because the findings contradict one another"
+  ],
+  "answer": 2,
+  "explanation": "The author names one drawback (it complicates measurement) and one advantage (it may help make healthier foods appealing), which is a balanced view.",
+  "ex": {
+   "hint": "\"both an obstacle and an opportunity\" → two sides → balanced",
+   "evidence": "For researchers, this malleability is both an obstacle and an opportunity, since it complicates the measurement of flavor while pointing toward ways of making healthier foods more appealing.",
+   "keys": [
+    "both an obstacle and an opportunity",
+    "complicates the measurement",
+    "making healthier foods more appealing"
+   ],
+   "check": "Look at the last sentence, where the author judges the flexibility of flavor.",
+   "why": "The author names one drawback (it complicates measurement) and one advantage (it may help make healthier foods appealing), which is a balanced view.",
+   "ws": [
+    [
+     "both ... and",
+     "presents two sides of the same thing"
+    ],
+    [
+     "while",
+     "contrasts a problem with a benefit"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the experiments \"well-known\" and draws conclusions from them, so the author does not dismiss them.",
+    "1": "The author sees an opportunity in this flexibility, not a danger to be alarmed about.",
+    "3": "The findings point in the same direction; nothing says they contradict each other."
+   },
+   "rule": "For tone questions, look for evaluative words and sentences; an author who names both costs and benefits is balanced or objective.",
+   "trap": {
+    "bad": "alarmed, because consumers are easily deceived",
+    "badNote": "\"occasionally misleading\" cues can sound worrying.",
+    "good": "balanced",
+    "goodNote": "The author immediately adds that the flexibility is also an opportunity."
+   }
+  },
+  "passage": "R10-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -25114,6 +27528,56 @@ const lrPassages = {
    "The social consequences were considerable. Streetcar suburbs allowed middle-class families to separate their homes from the noise and congestion of industrial districts, while poorer workers, who could not spare even a modest daily fare, generally remained in older neighborhoods near the factories; the city was thereby sorted increasingly by income. After about 1920, however, the proliferation of private automobiles and motor buses eroded the ridership of the streetcar companies, and by the middle of the century most lines had been abandoned. Nevertheless, many of the neighborhoods they fostered survive, and urban planners today frequently cite their compact, walkable layout as a model for contemporary development."
   ],
   "n": 5
+ },
+ "R10-P1": {
+  "title": "How memories are stored and recalled",
+  "paragraphs": [
+   "Psychologists often describe memory as a process with three stages: encoding, storage, and retrieval. Encoding is the first step, in which information from the senses is changed into a form that the brain can keep. Storage refers to holding that information over time, and retrieval is the act of bringing it back into awareness when it is needed. A failure at any point in this process can explain why a person forgets something.",
+   "Not all memories are stored in the same way or for the same length of time. Sensory memory holds impressions from the eyes and ears for only a second or two. Short-term memory can keep a small amount of information, such as a phone number, for several seconds, but this information fades quickly unless it is repeated. Long-term memory, by contrast, seems to have an almost unlimited capacity and can keep information for many years. To move information into long-term memory, people usually need to pay attention to it and connect it to things they already know.",
+   "Scientists have learned that memories are not kept in a single place in the brain. A small, curved structure called the hippocampus plays a central role in forming new long-term memories of facts and events. Patients with damage to this area may remember their childhood clearly but be unable to recall a conversation from an hour earlier. Over time, memories seem to become more stable as they are strengthened in the outer layer of the brain, a process known as consolidation. Sleep appears to support this process.",
+   "Recalling a memory is not like playing back a recording. Each time people remember an event, they rebuild it from stored pieces, and small errors can enter along the way. For this reason, two witnesses to the same accident may give different reports, and both may honestly believe their own version. Retrieval is also easier when a person is in a setting similar to the one in which the information was first learned. A student who studies in a quiet room, for example, may recall the material best in a similarly quiet place."
+  ],
+  "n": 1
+ },
+ "R10-P2": {
+  "title": "The Origins of Kindergarten",
+  "paragraphs": [
+   "Today kindergarten is such a familiar part of schooling that it is easy to forget that it was once a bold new idea. Before the nineteenth century, most people believed that very young children were not ready to learn in any organized way. Small children usually stayed at home, and when they did attend a school, they were often expected to sit still and memorize lessons just like older students.",
+   "The first kindergarten was the work of Friedrich Froebel, a German teacher who had studied the methods of the Swiss reformer Johann Heinrich Pestalozzi. Froebel was convinced that play is not a waste of time but the natural way in which young children come to understand the world around them. In 1837 he opened a school for young children in the small town of Bad Blankenburg, and a few years later he gave his school a new name: kindergarten, or \"children's garden.\" The name reflected his belief that children, like plants, grow best when they are carefully tended rather than forced.",
+   "Froebel designed special materials for his classrooms, and he called the most famous of these \"gifts.\" The gifts were simple objects such as soft balls, wooden cubes, and cylinders, which children handled and arranged in order to discover shape, number, and pattern. He also planned \"occupations,\" including paper folding, weaving, and drawing, as well as songs, circle games, and gardening. Teachers were expected to guide activities gently instead of lecturing.",
+   "Not everyone welcomed the new schools. In 1851 the Prussian government banned kindergartens, apparently suspecting that they spread radical political and religious ideas. The ban was lifted about ten years later, but by then Froebel's followers had already carried his ideas abroad. In the United States, German immigrants opened the first kindergartens, and in 1860 Elizabeth Peabody founded the first English-language kindergarten in Boston. A little over a decade later, St. Louis made kindergarten a regular part of its public schools, and other American cities gradually followed its example."
+  ],
+  "n": 2
+ },
+ "R10-P3": {
+  "title": "The History of Canned Food",
+  "paragraphs": [
+   "Preserving food has always been a challenge, particularly for armies and navies far from home. Drying, salting, and smoking could keep some foods edible for months, but these methods changed their flavor and texture. At the end of the eighteenth century, the French government, which was then fighting wars across Europe, offered a cash prize to anyone who could devise a better way of preserving food for its troops.",
+   "The prize was eventually claimed by Nicolas Appert, a Parisian confectioner who had spent years experimenting with food in sealed containers. Appert placed food in thick glass bottles, closed them tightly with cork and wax, and then heated the bottles in boiling water for long periods. Food treated this way stayed fresh for months. Appert published a description of his process in 1810, the same year he received the award, but he could not explain why it worked. Like most people of his time, he believed that air itself caused food to spoil. It was not until the 1860s that Louis Pasteur showed that spoilage is caused by microorganisms, which heat destroys and which a tight seal keeps out. It is a tribute to Appert's patient experimentation that he arrived at such an effective method without knowing the science behind it.",
+   "Glass bottles, however, were fragile and heavy. Also in 1810, a British merchant named Peter Durand patented the idea of using containers made of iron coated with tin, and within a few years a London factory was supplying canned meat and vegetables to the Royal Navy. These early cans were thick and clumsy. They were made by hand, and a skilled worker could produce only a small number in a day. Opening them was also difficult; instructions sometimes advised using a hammer and chisel, since the can opener was not invented until several decades later.",
+   "During the nineteenth century, canned food gradually moved from ships and battlefields into ordinary kitchens. Wars such as the American Civil War introduced thousands of soldiers to canned goods, and many of them continued to buy such products after returning home. Meanwhile, machines replaced hand labor, and cookers that used steam under pressure let factories process cans faster. As prices fell, canned foods became part of the everyday diet of millions of families, who could now eat foods that were out of season or grown far away."
+  ],
+  "n": 3
+ },
+ "R10-P4": {
+  "title": "Sleep and learning",
+  "paragraphs": [
+   "For much of history, sleep was regarded as a dormant interval in which the mind simply switched off. Over the past century, however, researchers have assembled compelling evidence that the sleeping brain is anything but idle and that some of its most important work on behalf of learning takes place after the lights go out. As early as the 1920s, psychologists observed that people who slept after memorizing material recalled more of it than those who spent the same hours awake, a finding that has since been confirmed many times.",
+   "The leading explanation for this effect is a process known as memory consolidation. A newly formed memory is initially tenuous, easily disrupted by new information or by the passage of time. During the deep, slow-wave stages of sleep, the hippocampus, a structure crucial for forming memories of facts and events, appears to replay the day's experiences. In laboratory studies, neurons that fired in a particular sequence while rats explored a maze fired again in the same order when they later slept. This replay is thought to strengthen the connections that encode a memory and to transfer it gradually to the cortex, where it can be stored for the long term.",
+   "Different stages of sleep may contribute in different ways. Rapid eye movement (REM) sleep, the stage most closely associated with vivid dreaming, has been linked to the processing of emotionally charged memories and to the detection of hidden patterns. In one well-known experiment, participants who had slept were more likely than those who had stayed awake to discover a concealed shortcut in a problem they had practiced earlier. Sleep also matters before learning begins. When people are deprived of rest, the hippocampus responds less vigorously to new material, so information encountered the following day is encoded less effectively.",
+   "These findings carry uncomfortable implications for education. Students often sacrifice sleep to cram before an examination, yet the research suggests that this habit undermines the very consolidation it is meant to support. The problem is compounded among adolescents, whose internal clocks shift during puberty so that they naturally feel drowsy later in the evening and wake later in the morning. This delay is not merely a product of late-night screen use or lax discipline; it reflects genuine biological change. Consequently, some school districts have experimented with later start times, and several have reported that students arrive more alert. Nevertheless, altering a school's timetable is seldom straightforward, and the practical obstacles involved deserve closer examination."
+  ],
+  "n": 4
+ },
+ "R10-P5": {
+  "title": "Taste, Smell and Flavor",
+  "paragraphs": [
+   "People use the word \"taste\" for nearly everything they experience when they eat, yet physiologists draw a sharp distinction between taste and flavor. Taste, in the strict sense, refers only to the sensations produced when dissolved chemicals stimulate receptor cells in the taste buds, most of which lie on the small projections, or papillae, that cover the tongue. These receptors are conventionally said to register five basic qualities: sweet, sour, salty, bitter, and umami, the savory sensation of broths and aged cheeses. The familiar \"tongue map,\" which assigns each quality to a separate region, is a misconception; receptors for every basic taste are distributed across all areas of the tongue that contain taste buds.",
+   "Flavor, by contrast, is a composite perception to which smell contributes far more than most diners realize. Odor molecules reach the olfactory receptors high in the nasal cavity by two routes. When a person sniffs a cup of coffee, the molecules travel in through the nostrils; when the person swallows a mouthful, they are pushed upward from the back of the mouth, a pathway known as retronasal olfaction. Because the brain tends to attribute these signals to the mouth, the aroma seems to originate on the tongue. The illusion becomes apparent when the nose is pinched shut: a jelly bean that normally tastes distinctly of cherry is reduced to an undifferentiated sweetness, and a severe head cold can render a favorite meal curiously bland.",
+   "A third contributor, frequently overlooked, is chemesthesis, the sensitivity of the skin and mucous membranes to chemical irritants. Nerve endings in the mouth respond to capsaicin, the compound that gives chili peppers their burn, to the cooling effect of menthol, and to the prickle of carbonated drinks. These sensations are not tastes, since they are conveyed by nerves that detect touch, temperature, and pain rather than by taste receptor cells, yet they are inseparable from the experience of many foods.",
+   "Finally, the brain integrates these chemical signals with information from the other senses, and the resulting perception is remarkably susceptible to expectation. In several well-known experiments, tasters served white wine tinted red with a flavorless dye described it in terms ordinarily reserved for red wines. Such findings suggest that flavor is less a direct readout of the chemistry of food than an inference the brain constructs from converging, and occasionally misleading, cues. For researchers, this malleability is both an obstacle and an opportunity, since it complicates the measurement of flavor while pointing toward ways of making healthier foods more appealing."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -25697,6 +28161,64 @@ const readingPackages = [
    "R09-P5-08",
    "R09-P5-09",
    "R09-P5-10"
+  ]
+ },
+ {
+  "id": 310,
+  "label": "Reading 10",
+  "name": "Reading 10 — Psychology, Education & Food",
+  "section": "reading",
+  "questionIds": [
+   "R10-P1-01",
+   "R10-P1-02",
+   "R10-P1-03",
+   "R10-P1-04",
+   "R10-P1-05",
+   "R10-P1-06",
+   "R10-P1-07",
+   "R10-P1-08",
+   "R10-P1-09",
+   "R10-P1-10",
+   "R10-P2-01",
+   "R10-P2-02",
+   "R10-P2-03",
+   "R10-P2-04",
+   "R10-P2-05",
+   "R10-P2-06",
+   "R10-P2-07",
+   "R10-P2-08",
+   "R10-P2-09",
+   "R10-P2-10",
+   "R10-P3-01",
+   "R10-P3-02",
+   "R10-P3-03",
+   "R10-P3-04",
+   "R10-P3-05",
+   "R10-P3-06",
+   "R10-P3-07",
+   "R10-P3-08",
+   "R10-P3-09",
+   "R10-P3-10",
+   "R10-P4-01",
+   "R10-P4-02",
+   "R10-P4-03",
+   "R10-P4-04",
+   "R10-P4-05",
+   "R10-P4-06",
+   "R10-P4-07",
+   "R10-P4-08",
+   "R10-P4-09",
+   "R10-P4-10",
+   "R10-P5-01",
+   "R10-P5-02",
+   "R10-P5-03",
+   "R10-P5-04",
+   "R10-P5-05",
+   "R10-P5-06",
+   "R10-P5-07",
+   "R10-P5-08",
+   "R10-P5-09",
+   "R10-P5-10"
   ]
  }
 ];
