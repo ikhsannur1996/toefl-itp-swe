@@ -29250,6 +29250,2409 @@ const lrQuestions = [
   },
   "passage": "R11-P5",
   "highlight": null
+ },
+ {
+  "id": "R12-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How cheap newspapers changed American journalism in the 1830s",
+   "The life and business career of Benjamin Day",
+   "The invention of the steam-powered printing press",
+   "The rivalry between the New York Sun and the New York Herald"
+  ],
+  "answer": 0,
+  "explanation": "The passage contrasts the older papers with the penny papers and then explains how the penny press changed price, content and the way newspapers made money, so it is about how cheap papers changed journalism.",
+  "ex": {
+   "hint": "P1 old expensive papers → P2 the one-cent Sun → P3 new kind of news → P4 new business model → how the penny press changed newspapers",
+   "evidence": "That situation changed in 1833, when a young printer named Benjamin Day began publishing the New York Sun and selling it for just one penny.",
+   "keys": [
+    "That situation changed in 1833",
+    "selling it for just one penny"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage contrasts the older papers with the penny papers and then explains how the penny press changed price, content and the way newspapers made money, so it is about how cheap papers changed journalism.",
+   "ws": [
+    [
+     "That situation changed",
+     "marks the turning point the whole passage is about"
+    ],
+    [
+     "the most important change",
+     "the last paragraph adds another change made by the penny press"
+    ]
+   ],
+   "others": {
+    "1": "Day is named only in paragraph 2; the passage is about the penny press as a whole, not his career.",
+    "2": "Steam presses are mentioned in one sentence of paragraph 2 as a helping factor; too narrow.",
+    "3": "The Herald is mentioned in one sentence of paragraph 3; no rivalry between the two papers is described."
+   },
+   "rule": "The main idea must cover every paragraph, not one person, one invention or one detail.",
+   "trap": {
+    "bad": "The life and business career of Benjamin Day",
+    "badNote": "Day is the first named person and seems to be the hero of the story.",
+    "good": "How cheap newspapers changed journalism",
+    "goodNote": "Paragraphs 1, 3 and 4 are about newspapers in general, not about Day."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"typical\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "rare",
+   "expensive",
+   "usual",
+   "early"
+  ],
+  "answer": 2,
+  "explanation": "The sentence describes what an ordinary daily paper of the time was like, so \"typical\" means usual or normal.",
+  "ex": {
+   "hint": "\"A typical daily paper\" = an ordinary, normal paper of that time → usual",
+   "evidence": "A typical daily paper cost six cents, a price that many workers could not afford",
+   "keys": [
+    "A typical daily paper",
+    "cost six cents"
+   ],
+   "check": "Ask what kind of paper the sentence describes: one special paper, or the normal case.",
+   "why": "The sentence describes what an ordinary daily paper of the time was like, so \"typical\" means usual or normal.",
+   "ws": [
+    [
+     "A typical daily paper",
+     "describes the normal case before the 1830s"
+    ],
+    [
+     "usually sold",
+     "the same sentence keeps describing what was normal"
+    ]
+   ],
+   "others": {
+    "0": "Rare is almost the opposite; the sentence describes the common situation.",
+    "1": "The paper was expensive, but \"expensive\" is the meaning of the price, not of the word \"typical\".",
+    "3": "The time is given by \"Before the 1830s\", not by \"typical\"."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that leaves the meaning of the sentence unchanged.",
+   "trap": {
+    "bad": "expensive",
+    "badNote": "The sentence is about a high price, so a price word seems to fit.",
+    "good": "usual",
+    "goodNote": "\"A usual daily paper cost six cents\" keeps the meaning; \"an expensive daily paper cost six cents\" changes the point."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": "typical"
+ },
+ {
+  "id": "R12-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"he\" in paragraph 2 refers to",
+  "options": [
+   "a subscriber",
+   "Benjamin Day",
+   "a newsboy",
+   "a merchant"
+  ],
+  "answer": 1,
+  "explanation": "The sentence before names Benjamin Day and his idea; \"him\" and \"he\" continue to refer to Day, who hired boys to sell copies of the Sun.",
+  "ex": {
+   "hint": "\"he hired boys\" → the person who owned the Sun and wanted buyers → Benjamin Day",
+   "evidence": "Instead of waiting for subscribers to come to him, he hired boys to sell copies on busy street corners.",
+   "keys": [
+    "come to him",
+    "he hired boys"
+   ],
+   "check": "Look back for the last singular male noun that could hire people to sell his paper.",
+   "why": "The sentence before names Benjamin Day and his idea; \"him\" and \"he\" continue to refer to Day, who hired boys to sell copies of the Sun.",
+   "ws": [
+    [
+     "Benjamin Day",
+     "the only person named in paragraph 2"
+    ],
+    [
+     "Day's idea",
+     "the sentence just before keeps Day as the subject"
+    ]
+   ],
+   "others": {
+    "0": "Subscribers are the people Day stopped waiting for; they did not hire anyone.",
+    "2": "The boys were the ones hired, not the one who hired.",
+    "3": "Merchants are mentioned only in paragraph 1."
+   },
+   "rule": "For a reference question, find the noun before the pronoun that agrees in number and makes sense when put in its place.",
+   "trap": {
+    "bad": "a newsboy",
+    "badNote": "\"boys\" comes right after \"he\", so it is the closest noun.",
+    "good": "Benjamin Day",
+    "goodNote": "A pronoun usually points back; put \"Day hired boys\" in its place and it makes sense."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": "he hired"
+ },
+ {
+  "id": "R12-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"huge\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "loyal",
+   "educated",
+   "local",
+   "very large"
+  ],
+  "answer": 3,
+  "explanation": "Day believed that a low price would bring a great many buyers, so \"huge\" means very large.",
+  "ex": {
+   "hint": "\"huge numbers of people would buy it\" → a very great many people → very large",
+   "evidence": "if a paper was cheap enough, huge numbers of people would buy it",
+   "keys": [
+    "cheap enough",
+    "huge numbers of people"
+   ],
+   "check": "See what Day expected a low price to do to the number of buyers.",
+   "why": "Day believed that a low price would bring a great many buyers, so \"huge\" means very large.",
+   "ws": [
+    [
+     "cheap enough",
+     "cause: a low price"
+    ],
+    [
+     "thousands of copies",
+     "later in the paragraph, confirms the very large numbers"
+    ]
+   ],
+   "others": {
+    "0": "Loyal describes faithful readers, not the size of a group.",
+    "1": "Education is discussed in paragraph 3, not in this sentence.",
+    "2": "The paper was sold in the city, but \"huge\" describes how many, not where."
+   },
+   "rule": "For vocabulary in context, use the logic of the sentence (here cause and result) to decide what the word must mean.",
+   "trap": {
+    "bad": "local",
+    "badNote": "The Sun was a city paper, so \"local numbers of people\" seems related to the topic.",
+    "good": "very large",
+    "goodNote": "\"Cheap enough\" leads to more buyers, so the word is about quantity."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": "huge"
+ },
+ {
+  "id": "R12-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, the Sun printed stories about all of the following EXCEPT",
+  "options": [
+   "fires",
+   "accidents",
+   "police court cases",
+   "foreign wars"
+  ],
+  "answer": 3,
+  "explanation": "The list names crimes, fires, accidents and police court cases; foreign wars are never mentioned, and the Sun focused on local events.",
+  "ex": {
+   "hint": "List in the passage: crimes, fires, accidents, police court cases → wars are not on it",
+   "evidence": "the Sun printed stories about crimes, fires, accidents, and cases heard in the local police court",
+   "keys": [
+    "crimes, fires, accidents",
+    "cases heard in the local police court"
+   ],
+   "check": "Find the sentence that lists the Sun's stories and tick off each option.",
+   "why": "The list names crimes, fires, accidents and police court cases; foreign wars are never mentioned, and the Sun focused on local events.",
+   "ws": [
+    [
+     "Rather than focusing on politics",
+     "the Sun turned away from public affairs toward city events"
+    ],
+    [
+     "local police court",
+     "the stories were about local life"
+    ]
+   ],
+   "others": {
+    "0": "Fires are in the list of the Sun's stories.",
+    "1": "Accidents are in the list of the Sun's stories.",
+    "2": "Cases heard in the local police court are in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "police court cases",
+    "badNote": "The option is worded differently from the passage, so it may look missing.",
+    "good": "foreign wars",
+    "goodNote": "\"cases heard in the local police court\" = police court cases; wars appear nowhere."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, how were the reports in the penny papers written?",
+  "options": [
+   "In a formal style meant for merchants",
+   "In simple language that was easy to follow",
+   "In long articles about political speeches",
+   "In several languages for new immigrants"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the reports were written in plain language that even readers with little schooling could follow, which means simple, easy language.",
+  "ex": {
+   "hint": "\"plain language that readers with little schooling could easily follow\" → simple and easy",
+   "evidence": "Such reports were short, lively, and written in plain language that readers with little schooling could easily follow.",
+   "keys": [
+    "plain language",
+    "could easily follow"
+   ],
+   "check": "Scan paragraph 3 for words about style or language.",
+   "why": "The passage says the reports were written in plain language that even readers with little schooling could follow, which means simple, easy language.",
+   "ws": [
+    [
+     "written in plain language",
+     "states the style directly"
+    ],
+    [
+     "little schooling",
+     "shows who the easy style was for"
+    ]
+   ],
+   "others": {
+    "0": "A style for merchants describes the older papers of paragraph 1, not the penny papers.",
+    "2": "Long political speeches filled the older papers; penny-paper reports were short.",
+    "3": "No other languages or immigrants are mentioned."
+   },
+   "rule": "For a stated detail, find the words in the passage that answer the question and choose their paraphrase.",
+   "trap": {
+    "bad": "In long articles about political speeches",
+    "badNote": "\"political speeches\" is a phrase from the passage.",
+    "good": "In simple language that was easy to follow",
+    "goodNote": "\"Political speeches\" belongs to the old papers in paragraph 1; paragraph 3 says the penny-paper reports were short and written in plain language."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, at that time, many newspapers",
+  "options": [
+   "hired boys to deliver papers to homes",
+   "refused to print stories about crimes",
+   "sent reporters to the police court each day",
+   "reprinted news that had appeared elsewhere"
+  ],
+  "answer": 3,
+  "explanation": "A paper becomes known for something only if others do not do it, so the sentence implies that many papers simply reprinted items from other papers.",
+  "ex": {
+   "hint": "The Herald was \"known for\" gathering news directly \"instead of reprinting items from other papers\" → reprinting was common",
+   "evidence": "which became known for employing reporters to gather news directly instead of reprinting items from other papers",
+   "keys": [
+    "became known for",
+    "instead of reprinting items from other papers"
+   ],
+   "check": "Ask why gathering news directly would make a paper stand out.",
+   "why": "A paper becomes known for something only if others do not do it, so the sentence implies that many papers simply reprinted items from other papers.",
+   "ws": [
+    [
+     "became known for",
+     "marks something unusual at the time"
+    ],
+    [
+     "instead of",
+     "contrasts the Herald with the common practice"
+    ]
+   ],
+   "others": {
+    "0": "Boys sold copies on street corners (paragraph 2); home delivery is never mentioned.",
+    "1": "Crime stories were popular in the penny papers; nothing says many papers refused them.",
+    "2": "The Sun reported police court cases, but nothing says many papers sent reporters there daily; the Herald's reporters were what was unusual."
+   },
+   "rule": "An inference is not stated but must follow from the words; look for signals such as \"known for\" or \"instead of\" that imply what others did.",
+   "trap": {
+    "bad": "sent reporters to the police court each day",
+    "badNote": "It mixes two things from paragraph 3: police court stories and reporters.",
+    "good": "reprinted news that had appeared elsewhere",
+    "goodNote": "The Herald stood out for using reporters, so most papers did not; they reprinted."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that \"a penny barely covered the cost of paper and ink\" in paragraph 4?",
+  "options": [
+   "To explain why the papers relied on advertising",
+   "To show that Benjamin Day was a poor businessman",
+   "To compare printing costs in different cities",
+   "To suggest that the papers soon raised their prices"
+  ],
+  "answer": 0,
+  "explanation": "The fact is introduced by \"Because\" and leads straight to the result: the papers had to earn their profits mainly from advertising.",
+  "ex": {
+   "hint": "\"Because a penny barely covered the cost ...\" → the papers depended on advertising → the fact gives the reason",
+   "evidence": "Because a penny barely covered the cost of paper and ink, the new papers depended mainly on advertising for their profits.",
+   "keys": [
+    "Because",
+    "depended mainly on advertising"
+   ],
+   "check": "Look at what the rest of the sentence says after the mentioned fact.",
+   "why": "The fact is introduced by \"Because\" and leads straight to the result: the papers had to earn their profits mainly from advertising.",
+   "ws": [
+    [
+     "Because",
+     "introduces a cause"
+    ],
+    [
+     "depended mainly on advertising",
+     "the result the cause explains"
+    ]
+   ],
+   "others": {
+    "1": "The passage calls Day's idea bold and successful; it never says he was a poor businessman.",
+    "2": "Only one city, New York, is discussed, and no costs are compared.",
+    "3": "Nothing says the price rose; the passage says profits came from advertising instead."
+   },
+   "rule": "For author's purpose, ask what job the detail does in its paragraph: here it gives a cause for the next idea.",
+   "trap": {
+    "bad": "To show that Benjamin Day was a poor businessman",
+    "badNote": "Selling a paper for almost no profit sounds like a bad business decision.",
+    "good": "To explain why the papers relied on advertising",
+    "goodNote": "The word \"Because\" shows the detail is the reason for relying on advertisers."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": "a penny barely covered the cost of paper and ink"
+ },
+ {
+  "id": "R12-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe the content of newspapers before the penny press?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 is set before the 1830s and lists what filled the older papers: shipping schedules, business notices and political speeches.",
+  "ex": {
+   "hint": "\"shipping schedules, business notices, and long political speeches\" (before the 1830s) → paragraph 1",
+   "evidence": "Their pages were filled with shipping schedules, business notices, and long political speeches",
+   "keys": [
+    "shipping schedules",
+    "long political speeches"
+   ],
+   "check": "Scan for a time before 1833 together with words about what the pages contained.",
+   "why": "Paragraph 1 is set before the 1830s and lists what filled the older papers: shipping schedules, business notices and political speeches.",
+   "ws": [
+    [
+     "Before the 1830s",
+     "sets the time before the penny press"
+    ],
+    [
+     "Their pages were filled with",
+     "introduces the content"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 2 describes the price and sale of the Sun, not the content of older papers.",
+    "2": "Paragraph 3 describes the content of the penny papers; it mentions politics and trade only as what they moved away from.",
+    "3": "Paragraph 4 is about advertising and independence, not content."
+   },
+   "rule": "For location questions, turn the question into key words (here: before + content) and scan each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It says \"Rather than focusing on politics and trade\", which seems to describe old content.",
+    "good": "Paragraph 1",
+    "goodNote": "Only paragraph 1 actually describes what the earlier pages contained."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the penny press can best be described as",
+  "options": [
+   "disapproving",
+   "indifferent",
+   "appreciative",
+   "amused"
+  ],
+  "answer": 2,
+  "explanation": "The author calls Day's idea bold, calls the change remarkable and credits the penny press with creating the modern newspaper, which shows appreciation.",
+  "ex": {
+   "hint": "\"simple but bold\", \"remarkable way\", \"helped create the modern idea of a newspaper\" → positive, recognizes its value",
+   "evidence": "In this remarkable way, the penny press helped create the modern idea of a newspaper as a business that serves a broad public.",
+   "keys": [
+    "remarkable way",
+    "helped create the modern idea"
+   ],
+   "check": "Collect the judging words the author uses about Day and the penny papers.",
+   "why": "The author calls Day's idea bold, calls the change remarkable and credits the penny press with creating the modern newspaper, which shows appreciation.",
+   "ws": [
+    [
+     "simple but bold",
+     "praises Day's idea"
+    ],
+    [
+     "remarkable",
+     "a positive judging word"
+    ]
+   ],
+   "others": {
+    "0": "The author never criticizes the penny papers, even their crime stories.",
+    "1": "Words such as \"bold\" and \"remarkable\" show that the author cares about and values the change.",
+    "3": "Nothing in the passage is presented as funny or silly."
+   },
+   "rule": "For tone questions, base your answer on the author's own judging words, not on the topic.",
+   "trap": {
+    "bad": "disapproving",
+    "badNote": "Crime and accident stories can sound like cheap sensationalism.",
+    "good": "appreciative",
+    "goodNote": "The author reports those stories neutrally and praises the penny press with \"bold\" and \"remarkable\"."
+   }
+  },
+  "passage": "R12-P1",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The invention of the first radio receiver",
+   "How radio became a major source of news",
+   "The career of the reporter Edward R. Murrow",
+   "Why newspapers disappeared in the 1930s"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph traces a step in radio's growth as a news medium, ending with radio becoming many Americans' main source of news.",
+  "ex": {
+   "hint": "Look at the whole story: from newspapers → to radio as \"main source of news\"",
+   "evidence": "many Americans named radio, rather than newspapers, as their main source of news",
+   "keys": [
+    "named radio",
+    "main source of news"
+   ],
+   "check": "Read the first and last sentences of the passage and ask what links every paragraph.",
+   "why": "Every paragraph traces a step in radio's growth as a news medium, ending with radio becoming many Americans' main source of news.",
+   "ws": [
+    [
+     "began to change",
+     "signals the passage is about a change from newspapers to radio"
+    ],
+    [
+     "main source of news",
+     "the end point of the change the passage describes"
+    ]
+   ],
+   "others": {
+    "0": "The passage mentions people who owned receivers but never discusses how the receiver was invented.",
+    "2": "Murrow appears only as one example in paragraph 3; he is too narrow to be the main idea.",
+    "3": "Newspapers did not disappear; the passage says only that radio competed with them."
+   },
+   "rule": "The main idea must cover all the paragraphs, not just one example or detail.",
+   "trap": {
+    "bad": "The career of Edward R. Murrow",
+    "badNote": "A famous name stands out, so it seems important.",
+    "good": "How radio became a major news source",
+    "goodNote": "Murrow is one example inside paragraph 3 only."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"consisted of\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "competed with",
+   "depended on",
+   "were made up of",
+   "were paid for by"
+  ],
+  "answer": 2,
+  "explanation": "A list of parts follows the phrase, so the programs were made up of music, comedy, and drama.",
+  "ex": {
+   "hint": "\"programs consisted of music, comedy, and drama\" → the parts of the programs → made up of",
+   "evidence": "Most programs consisted of music, comedy, and drama",
+   "keys": [
+    "consisted of",
+    "music, comedy, and drama"
+   ],
+   "check": "Look at what follows the phrase: a list of the kinds of content in the programs.",
+   "why": "A list of parts follows the phrase, so the programs were made up of music, comedy, and drama.",
+   "ws": [
+    [
+     "music, comedy, and drama",
+     "a list of parts → the phrase means 'were made up of'"
+    ]
+   ],
+   "others": {
+    "0": "Programs did not compete with music and drama; music and drama were the programs.",
+    "1": "\"Depended on\" means relied on, which does not fit a simple list of contents.",
+    "3": "Nothing in the sentence is about money or who paid for the programs."
+   },
+   "rule": "Replace the word with each option; the right one keeps the meaning of the whole sentence.",
+   "trap": {
+    "bad": "depended on",
+    "badNote": "It also links programs to music, so it sounds possible.",
+    "good": "were made up of",
+    "goodNote": "A list after the verb names the parts of something."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": "consisted of"
+ },
+ {
+  "id": "R12-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"uneasy\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "angry",
+   "worried",
+   "curious",
+   "confused"
+  ],
+  "answer": 1,
+  "explanation": "The next sentence says the publishers feared losing readers and advertisers, so \"uneasy\" means worried.",
+  "ex": {
+   "hint": "\"grew uneasy. They feared ...\" → fear → worried",
+   "evidence": "Newspaper publishers soon grew uneasy. They feared that listeners who heard the headlines for free would stop buying papers",
+   "keys": [
+    "grew uneasy",
+    "They feared"
+   ],
+   "check": "Read the sentence right after the word; it explains the feeling.",
+   "why": "The next sentence says the publishers feared losing readers and advertisers, so \"uneasy\" means worried.",
+   "ws": [
+    [
+     "They feared",
+     "explains the feeling → worry, not anger"
+    ]
+   ],
+   "others": {
+    "0": "Angry is a strong feeling of being upset with someone; the passage describes fear, not anger.",
+    "2": "Curious means wanting to know more; the publishers were afraid, not interested.",
+    "3": "Confused means not understanding; the publishers understood the danger clearly."
+   },
+   "rule": "Use the sentence before or after the word as a clue; writers often explain a feeling right away.",
+   "trap": {
+    "bad": "angry",
+    "badNote": "The publishers later fought radio, so anger seems to fit.",
+    "good": "worried",
+    "goodNote": "The clue word is \"feared\", which is about worry."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": "uneasy"
+ },
+ {
+  "id": "R12-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"They\" in paragraph 2 refers to",
+  "options": [
+   "listeners",
+   "advertisers",
+   "announcers",
+   "newspaper publishers"
+  ],
+  "answer": 3,
+  "explanation": "The publishers grew uneasy, and they were the ones who feared losing readers and advertisers.",
+  "ex": {
+   "hint": "\"Newspaper publishers soon grew uneasy. They feared ...\" → the subject just before → publishers",
+   "evidence": "Newspaper publishers soon grew uneasy. They feared that listeners who heard the headlines for free would stop buying papers and that advertisers would follow the audience.",
+   "keys": [
+    "Newspaper publishers",
+    "They feared"
+   ],
+   "check": "Find the plural subject of the sentence just before \"They\".",
+   "why": "The publishers grew uneasy, and they were the ones who feared losing readers and advertisers.",
+   "ws": [
+    [
+     "Newspaper publishers",
+     "the plural subject right before the pronoun"
+    ],
+    [
+     "stop buying papers",
+     "a fear only a newspaper owner would have"
+    ]
+   ],
+   "others": {
+    "0": "Listeners are the people the publishers feared would stop buying papers, not the ones who feared.",
+    "1": "Advertisers are mentioned as a group that might follow the audience; they are the object of the fear.",
+    "2": "Announcers appear in the sentence before, reading stories aloud; they did not fear losing readers."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "listeners",
+    "badNote": "It is a plural noun right after the pronoun.",
+    "good": "newspaper publishers",
+    "goodNote": "A noun after the pronoun cannot be its antecedent here; look back."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": "They feared"
+ },
+ {
+  "id": "R12-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a kind of program on early radio?",
+  "options": [
+   "Music",
+   "Comedy",
+   "Sports",
+   "Drama"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists music, comedy, and drama; sports programs are never mentioned.",
+  "ex": {
+   "hint": "List in paragraph 2: music, comedy, drama → sports is missing",
+   "evidence": "Most programs consisted of music, comedy, and drama",
+   "keys": [
+    "music, comedy, and drama"
+   ],
+   "check": "Find the list of program types and tick off each option.",
+   "why": "The passage lists music, comedy, and drama; sports programs are never mentioned.",
+   "ws": [
+    [
+     "Most programs",
+     "introduces the list of program types"
+    ]
+   ],
+   "others": {
+    "0": "Music is the first item in the list in paragraph 2.",
+    "1": "Comedy is the second item in the list in paragraph 2.",
+    "3": "Drama is the last item in the list in paragraph 2."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the one left over is the answer.",
+   "trap": {
+    "bad": "Drama",
+    "badNote": "Drama sounds unlike news, so it may seem an unlikely radio program.",
+    "good": "Sports",
+    "goodNote": "Check the list word by word; sports is not in it."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the \"Press-Radio War\"",
+  "options": [
+   "forced most radio stations to stop broadcasting news",
+   "ended with newspapers controlling radio news permanently",
+   "was started by radio networks to weaken newspapers",
+   "made radio networks less dependent on newspapers for news"
+  ],
+  "answer": 3,
+  "explanation": "Before the conflict, announcers read stories from newspapers; afterward the networks had their own reporters, so they relied less on newspapers.",
+  "ex": {
+   "hint": "Limits did not last + networks \"hired their own reporters\" → radio now gathered its own news",
+   "evidence": "The restrictions did not last long. Instead of giving up, the networks hired their own reporters and editors and began to gather news independently.",
+   "keys": [
+    "did not last long",
+    "hired their own reporters",
+    "independently"
+   ],
+   "check": "Read what the networks did after the wire services limited their news.",
+   "why": "Before the conflict, announcers read stories from newspapers; afterward the networks had their own reporters, so they relied less on newspapers.",
+   "ws": [
+    [
+     "Instead of giving up",
+     "radio reacted by becoming stronger, not weaker"
+    ],
+    [
+     "independently",
+     "on their own, without newspapers"
+    ]
+   ],
+   "others": {
+    "0": "The networks did not give up; they began gathering news themselves.",
+    "1": "The restrictions \"did not last long\", so newspapers did not control radio news permanently.",
+    "2": "The wire services, not the radio networks, started the conflict by limiting the news they supplied."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that contradict the passage or reverse who did what.",
+   "trap": {
+    "bad": "was started by radio networks",
+    "badNote": "Both sides are in the sentence, so it is easy to mix them up.",
+    "good": "radio became less dependent on newspapers",
+    "goodNote": "The wire services set the limits; radio answered by hiring its own staff."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, in the late 1930s the networks arranged broadcasts in which",
+  "options": [
+   "reporters in different foreign cities spoke one after another",
+   "European leaders spoke directly to American listeners",
+   "listeners telephoned the station with questions",
+   "announcers read headlines from European newspapers"
+  ],
+  "answer": 0,
+  "explanation": "Correspondents are reporters and capitals are cities, so reporters in different foreign cities spoke in turn.",
+  "ex": {
+   "hint": "\"correspondents in several foreign capitals spoke ... one after another\" → reporters in foreign cities took turns",
+   "evidence": "networks arranged broadcasts in which correspondents in several foreign capitals spoke to American listeners one after another",
+   "keys": [
+    "correspondents in several foreign capitals",
+    "one after another"
+   ],
+   "check": "Scan paragraph 3 for the words \"arranged broadcasts\" and read who spoke.",
+   "why": "Correspondents are reporters and capitals are cities, so reporters in different foreign cities spoke in turn.",
+   "ws": [
+    [
+     "correspondents",
+     "reporters sent to another place"
+    ],
+    [
+     "one after another",
+     "in turn, one at a time"
+    ]
+   ],
+   "others": {
+    "1": "The speakers were correspondents (reporters), not European leaders.",
+    "2": "The passage says nothing about listeners calling the station.",
+    "3": "Reading newspaper stories aloud describes early radio in paragraph 2, not these broadcasts."
+   },
+   "rule": "Stated detail answers restate the passage with synonyms; match the meaning, not the exact words.",
+   "trap": {
+    "bad": "announcers read headlines",
+    "badNote": "Paragraph 2 says announcers read newspaper stories, so it feels familiar.",
+    "good": "foreign reporters spoke in turn",
+    "goodNote": "The question asks about the late 1930s, which is paragraph 3."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the development of radio news is best described as",
+  "options": [
+   "disapproving",
+   "appreciative",
+   "uninterested",
+   "doubtful"
+  ],
+  "answer": 1,
+  "explanation": "The author speaks of the \"value\" of radio news and of reports \"far more vivid\" than print, which shows a positive, appreciative view.",
+  "ex": {
+   "hint": "\"value ... became obvious\", \"far more vivid\" → positive → appreciative",
+   "evidence": "The value of radio news became obvious during the crises of the late 1930s.",
+   "keys": [
+    "The value of radio news",
+    "became obvious"
+   ],
+   "check": "Look for words that show how the author judges radio news.",
+   "why": "The author speaks of the \"value\" of radio news and of reports \"far more vivid\" than print, which shows a positive, appreciative view.",
+   "ws": [
+    [
+     "value",
+     "a positive judgment"
+    ],
+    [
+     "far more vivid",
+     "praise for radio reports"
+    ]
+   ],
+   "others": {
+    "0": "The author never criticizes radio news; the words used are positive.",
+    "2": "The author describes radio news in detail and with clear judgments, so the tone is not uninterested.",
+    "3": "The author states radio's value as \"obvious\", which shows no doubt."
+   },
+   "rule": "Judge tone from the author's own word choices, not from the opinions of people in the passage.",
+   "trap": {
+    "bad": "disapproving",
+    "badNote": "The publishers disapproved of radio, and their feelings are described.",
+    "good": "appreciative",
+    "goodNote": "Tone questions ask about the author, not about the publishers."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, radio helped create a national audience because",
+  "options": [
+   "broadcasts reached people who had little time or ability to read",
+   "the government gave radio receivers to families",
+   "newspapers stopped printing during the war",
+   "Roosevelt required every station to carry his talks"
+  ],
+  "answer": 0,
+  "explanation": "The passage gives the reason directly: radio reached people who could not easily read newspapers.",
+  "ex": {
+   "hint": "\"Because a broadcast could reach people who had little time or ability to read\" → the reason is stated",
+   "evidence": "Because a broadcast could reach people who had little time or ability to read, it helped create a national audience",
+   "keys": [
+    "Because",
+    "little time or ability to read"
+   ],
+   "check": "Find \"national audience\" in paragraph 4 and read the \"Because\" clause in front of it.",
+   "why": "The passage gives the reason directly: radio reached people who could not easily read newspapers.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ],
+    [
+     "national audience",
+     "the result the question asks about"
+    ]
+   ],
+   "others": {
+    "1": "The passage never says the government gave out receivers.",
+    "2": "Newspapers kept printing; the passage only says radio became the main source for many people.",
+    "3": "Roosevelt used fireside chats, but the passage does not say stations were required to carry them."
+   },
+   "rule": "For cause questions, look for signal words like \"because\" next to the key words from the question.",
+   "trap": {
+    "bad": "Roosevelt required every station",
+    "badNote": "Roosevelt's talks are in the same paragraph, so the option seems connected.",
+    "good": "radio reached people who could not easily read",
+    "goodNote": "Only the \"Because\" clause gives the reason for the national audience."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the first news broadcast from Pittsburgh",
+   "the end of the Press-Radio War",
+   "Roosevelt's economic policies",
+   "how television took over radio's role in news"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying television began to replace radio, so the next paragraph would most likely explain that change.",
+  "ex": {
+   "hint": "Last words: \"until television began to replace it\" → next: television news",
+   "evidence": "a position it held until television began to replace it",
+   "keys": [
+    "until television began to replace it"
+   ],
+   "check": "Read the very last sentence; a new idea at the end points to the next paragraph.",
+   "why": "The passage ends by saying television began to replace radio, so the next paragraph would most likely explain that change.",
+   "ws": [
+    [
+     "until television",
+     "introduces a new topic at the end → the next paragraph"
+    ]
+   ],
+   "others": {
+    "0": "The Pittsburgh broadcast was already covered in paragraph 1.",
+    "1": "The Press-Radio War was already covered in paragraph 2.",
+    "2": "Roosevelt's talks are mentioned only briefly, and his policies are not the direction the passage ends on."
+   },
+   "rule": "The following topic is usually the new idea introduced in the last sentence of the passage.",
+   "trap": {
+    "bad": "Roosevelt's economic policies",
+    "badNote": "Roosevelt and his policies appear in the last paragraph.",
+    "good": "television taking over radio's role",
+    "goodNote": "The last sentence, not the whole last paragraph, sets up what comes next."
+   }
+  },
+  "passage": "R12-P2",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and career of the photographer Mathew Brady",
+   "The invention of the wet-plate photographic process",
+   "How the Civil War was photographed and reported to the public",
+   "Why the telegraph replaced newspapers during the Civil War"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1-3 describe how the war was photographed and how the public reacted, and paragraph 4 explains how images and written news reached readers, so the passage is about photographing and reporting the war.",
+  "ex": {
+   "hint": "P1 photographers go to war → P2 limits of the camera → P3 effect on the public → P4 newspapers and telegraph",
+   "evidence": "the first major conflict in the United States to be recorded extensively by the camera",
+   "keys": [
+    "recorded extensively by the camera"
+   ],
+   "check": "Look at the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "Paragraphs 1-3 describe how the war was photographed and how the public reacted, and paragraph 4 explains how images and written news reached readers, so the passage is about photographing and reporting the war.",
+   "ws": [
+    [
+     "recorded extensively by the camera",
+     "topic part 1: photography of the war"
+    ],
+    [
+     "Newspapers of the period",
+     "topic part 2: news reporting"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Brady appears in paragraphs 1 and 3, but the passage never tells the story of his life.",
+    "1": "Too narrow and not stated: the wet-plate process is described in paragraph 2 only, and its invention is never discussed.",
+    "3": "Not stated: the telegraph carried reports to newspapers; it did not replace them."
+   },
+   "rule": "The main idea must cover every paragraph. An answer about one person or one detail is too narrow.",
+   "trap": {
+    "bad": "The life and career of Mathew Brady",
+    "badNote": "His name is the first person named and appears twice, so it feels central.",
+    "good": "Photographing and reporting the war",
+    "goodNote": "Brady is one example; the passage also covers equipment, public reaction and newspapers."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"enterprising\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "cautious",
+   "wealthy",
+   "experienced",
+   "ambitious"
+  ],
+  "answer": 3,
+  "explanation": "People who see a chance for business in a new situation and act on it boldly are ambitious and willing to take risks, which is what \"enterprising\" means.",
+  "ex": {
+   "hint": "enterprising + saw an \"opportunity\" → ready to take on new ventures = ambitious",
+   "evidence": "a number of enterprising studio owners saw the war as both a public duty and a commercial opportunity",
+   "keys": [
+    "enterprising",
+    "commercial opportunity"
+   ],
+   "check": "Read what the studio owners did: they saw the war as an opportunity and sent teams into the field.",
+   "why": "People who see a chance for business in a new situation and act on it boldly are ambitious and willing to take risks, which is what \"enterprising\" means.",
+   "ws": [
+    [
+     "opportunity",
+     "they looked for new chances"
+    ],
+    [
+     "to follow the armies into the field",
+     "they took on a bold new project"
+    ]
+   ],
+   "others": {
+    "0": "Opposite idea: following armies into the field with a new technology is bold, not cautious.",
+    "1": "\"Commercial\" suggests money, but the word describes their attitude, not how rich they were.",
+    "2": "The sentence says nothing about how long they had worked; photography was \"still a young technology.\""
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "wealthy",
+    "badNote": "\"commercial opportunity\" makes people think of money.",
+    "good": "ambitious",
+    "goodNote": "They were eager to start a new venture; their wealth is not described."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": "enterprising"
+ },
+ {
+  "id": "R12-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"severe\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "sudden",
+   "temporary",
+   "serious",
+   "unusual"
+  ],
+  "answer": 2,
+  "explanation": "The rest of the paragraph lists heavy restrictions, such as needing a darkroom wagon and being unable to photograph battles, so the limitations were serious.",
+  "ex": {
+   "hint": "severe limitations → glass plates, darkroom wagon, no battles = serious limits",
+   "evidence": "The equipment these photographers carried imposed severe limitations.",
+   "keys": [
+    "severe limitations"
+   ],
+   "check": "Read the examples after the sentence to see how big the limitations were.",
+   "why": "The rest of the paragraph lists heavy restrictions, such as needing a darkroom wagon and being unable to photograph battles, so the limitations were serious.",
+   "ws": [
+    [
+     "no photographer could capture",
+     "the limits were serious"
+    ],
+    [
+     "As a result",
+     "the problem had big effects"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests the limits appeared suddenly; they came with the equipment.",
+    "1": "The paragraph does not say the limits would soon disappear.",
+    "3": "The limits applied to \"most\" photographers, so they were common, not unusual."
+   },
+   "rule": "Use the examples that follow a word: they often show its strength or degree.",
+   "trap": {
+    "bad": "unusual",
+    "badNote": "Problems that seem strange today can feel \"unusual.\"",
+    "good": "serious",
+    "goodNote": "The paragraph stresses how much the limits restricted the work."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": "severe"
+ },
+ {
+  "id": "R12-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "photographers",
+   "exposures",
+   "figures",
+   "battles"
+  ],
+  "answer": 0,
+  "explanation": "The sentence contrasts what photographers could not capture (a battle) with what they recorded instead, so \"they\" means the photographers.",
+  "ex": {
+   "hint": "they recorded camps → who recorded? → the photographers",
+   "evidence": "For this reason, no photographer could capture the chaos of an actual battle. Instead, they recorded camps, fortifications, officers posing for portraits",
+   "keys": [
+    "no photographer could capture",
+    "they recorded"
+   ],
+   "check": "Ask who or what \"recorded\" camps and portraits; only people with cameras can do that.",
+   "why": "The sentence contrasts what photographers could not capture (a battle) with what they recorded instead, so \"they\" means the photographers.",
+   "ws": [
+    [
+     "Instead",
+     "contrast with what photographers could not do"
+    ],
+    [
+     "these photographers",
+     "the people the paragraph is about"
+    ]
+   ],
+   "others": {
+    "1": "Exposures are part of the process; they do not choose and record subjects.",
+    "2": "\"Figure\" is the nearest noun-like word, but moving figures were the subjects that blurred, not the ones recording.",
+    "3": "Battles are what could not be photographed; they cannot record anything."
+   },
+   "rule": "Replace the pronoun with each option and check that the verb makes sense with it.",
+   "trap": {
+    "bad": "figures",
+    "badNote": "It is close to the pronoun in the paragraph.",
+    "good": "photographers",
+    "goodNote": "Only photographers can \"record\" camps and portraits."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": "they recorded"
+ },
+ {
+  "id": "R12-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a subject that Civil War photographers recorded?",
+  "options": [
+   "Military camps",
+   "Soldiers charging in battle",
+   "Fortifications",
+   "Officers posing for portraits"
+  ],
+  "answer": 1,
+  "explanation": "Camps, fortifications and posed portraits are all in the list, but the passage says actual battles could not be captured because moving figures blurred.",
+  "ex": {
+   "hint": "List in paragraph 2: camps, fortifications, portraits, aftermath → battle scenes were impossible",
+   "evidence": "no photographer could capture the chaos of an actual battle. Instead, they recorded camps, fortifications, officers posing for portraits, and, most memorably, the aftermath of combat.",
+   "keys": [
+    "no photographer could capture the chaos of an actual battle",
+    "camps, fortifications, officers posing for portraits"
+   ],
+   "check": "Find the list of subjects in paragraph 2 and tick off each option.",
+   "why": "Camps, fortifications and posed portraits are all in the list, but the passage says actual battles could not be captured because moving figures blurred.",
+   "ws": [
+    [
+     "Instead",
+     "the list of what was recorded follows"
+    ],
+    [
+     "appeared only as a blur",
+     "moving action could not be photographed"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: \"they recorded camps.\"",
+    "2": "Mentioned: \"fortifications\" is in the same list.",
+    "3": "Mentioned: \"officers posing for portraits.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options stated in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "Fortifications",
+    "badNote": "It is a less familiar word, so test-takers may think it was not there.",
+    "good": "Soldiers charging in battle",
+    "goodNote": "The passage says battles could not be captured."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that officers who posed for portraits",
+  "options": [
+   "were photographed more often than ordinary soldiers",
+   "had to stay still for several seconds",
+   "preferred photographs to paintings",
+   "developed the glass plates themselves"
+  ],
+  "answer": 1,
+  "explanation": "Because anything that moved during an exposure of several seconds became a blur, an officer could only appear clearly in a portrait by staying still for that long.",
+  "ex": {
+   "hint": "exposure = several seconds + movement = blur → a sitter had to hold still",
+   "evidence": "Exposures also lasted several seconds, so any figure that moved appeared only as a blur.",
+   "keys": [
+    "lasted several seconds",
+    "any figure that moved appeared only as a blur"
+   ],
+   "check": "Connect the fact about exposure time with the people who were photographed.",
+   "why": "Because anything that moved during an exposure of several seconds became a blur, an officer could only appear clearly in a portrait by staying still for that long.",
+   "ws": [
+    [
+     "so",
+     "result: moving subjects blurred"
+    ],
+    [
+     "posing",
+     "standing still on purpose for the camera"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares how often officers and ordinary soldiers were photographed.",
+    "2": "Paintings are mentioned only in paragraph 3, about what civilians had seen; officers' preferences are not given.",
+    "3": "The photographers' teams developed the plates in their wagons; nothing says officers did."
+   },
+   "rule": "An inference combines two stated facts; it must follow from the text, not from general knowledge or guesses.",
+   "trap": {
+    "bad": "were photographed more often than ordinary soldiers",
+    "badNote": "Officers are the only people named in the list, so it sounds plausible.",
+    "good": "had to stay still",
+    "goodNote": "Long exposure + blur makes holding still necessary."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, where were Gardner's images of fallen soldiers displayed in 1862?",
+  "options": [
+   "In Brady's gallery in New York",
+   "In the pages of Harper's Weekly",
+   "In The New York Times",
+   "In an army camp near Antietam"
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that Brady displayed the images in his New York gallery.",
+  "ex": {
+   "hint": "Scan paragraph 3 for \"1862\" and \"displayed\"",
+   "evidence": "In 1862, a few weeks after the Battle of Antietam, Brady displayed Gardner's images of fallen soldiers in his New York gallery.",
+   "keys": [
+    "displayed",
+    "in his New York gallery"
+   ],
+   "check": "Scan for the date 1862 and read the whole sentence.",
+   "why": "The passage states directly that Brady displayed the images in his New York gallery.",
+   "ws": [
+    [
+     "In 1862",
+     "the date in the question"
+    ],
+    [
+     "displayed",
+     "same idea as \"shown\""
+    ]
+   ],
+   "others": {
+    "1": "Harper's Weekly is mentioned in paragraph 4 for wood engravings, not for this exhibition.",
+    "2": "The New York Times published a review of the exhibition, not the images themselves.",
+    "3": "Antietam is the battle the photographs came from, not the place they were shown."
+   },
+   "rule": "For stated detail questions, scan for a key word from the question and match the answer to that exact sentence.",
+   "trap": {
+    "bad": "In The New York Times",
+    "badNote": "The newspaper and \"New York\" both appear in the same paragraph.",
+    "good": "Brady's gallery in New York",
+    "goodNote": "The Times only reviewed the show."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before the exhibition, many civilians",
+  "options": [
+   "had a less realistic idea of what the fighting was like",
+   "had already seen many photographs of dead soldiers",
+   "were unwilling to pay to see pictures of the war",
+   "believed that paintings of the war were inaccurate"
+  ],
+  "answer": 0,
+  "explanation": "Speeches and heroic paintings presented a glorified picture, and the photographs shocked people with \"the terrible reality\" of war, so their earlier idea was less realistic.",
+  "ex": {
+   "hint": "known the war only through patriotic speeches and heroic paintings → now confronted bodies → earlier view was idealized",
+   "evidence": "Visitors who had known the war only through patriotic speeches and heroic paintings now confronted bodies lying in open fields.",
+   "keys": [
+    "only through patriotic speeches and heroic paintings",
+    "now confronted"
+   ],
+   "check": "Compare what visitors knew before (\"only through\") with what they saw \"now.\"",
+   "why": "Speeches and heroic paintings presented a glorified picture, and the photographs shocked people with \"the terrible reality\" of war, so their earlier idea was less realistic.",
+   "ws": [
+    [
+     "only through",
+     "their knowledge was limited"
+    ],
+    [
+     "shocked the public",
+     "the images were new and disturbing"
+    ]
+   ],
+   "others": {
+    "1": "Opposite: the images shocked the public because people had not seen such scenes before.",
+    "2": "Nothing is said about paying; visitors did come to the gallery.",
+    "3": "People had known the war through these paintings; the passage does not say they doubted them."
+   },
+   "rule": "Look for a contrast between \"before\" and \"now\"; the inference is what changed in people's understanding.",
+   "trap": {
+    "bad": "believed that paintings of the war were inaccurate",
+    "badNote": "The passage contrasts paintings with photographs, so it seems to criticize paintings.",
+    "good": "had a less realistic idea",
+    "goodNote": "The shock shows their earlier picture was idealized, not that they distrusted it."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention a reviewer for The New York Times in paragraph 3?",
+  "options": [
+   "To show that newspapers printed Gardner's photographs",
+   "To illustrate the strong effect the images had on viewers",
+   "To criticize Brady for seeking profit from the war",
+   "To explain how the exhibition in New York was organized"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph opens with the claim that the images shocked the public, and the reviewer's words about \"the terrible reality\" of war are an example of that powerful reaction.",
+  "ex": {
+   "hint": "That aftermath shocked the public → example: a reviewer's strong reaction",
+   "evidence": "A reviewer for The New York Times remarked that Brady had brought home to civilians \"the terrible reality and earnestness of war.\"",
+   "keys": [
+    "the terrible reality and earnestness of war"
+   ],
+   "check": "Read the topic sentence of paragraph 3 and ask what the reviewer's words support.",
+   "why": "The paragraph opens with the claim that the images shocked the public, and the reviewer's words about \"the terrible reality\" of war are an example of that powerful reaction.",
+   "ws": [
+    [
+     "That aftermath shocked the public",
+     "the claim the example supports"
+    ],
+    [
+     "remarked",
+     "a quoted reaction"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 4 says newspapers could not yet reproduce photographs; the reviewer wrote about them.",
+    "2": "The quotation praises the images' honesty; it does not criticize Brady.",
+    "3": "The reviewer comments on the meaning of the pictures, not on how the show was arranged."
+   },
+   "rule": "When asked why the author mentions something, find the general point in the paragraph that the detail supports.",
+   "trap": {
+    "bad": "To show that newspapers printed Gardner's photographs",
+    "badNote": "A newspaper is named, so readers assume it printed the pictures.",
+    "good": "To illustrate the images' effect",
+    "goodNote": "The review is evidence that the public was shocked."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that fast reports \"could reveal troop movements to the enemy\" in paragraph 4?",
+  "options": [
+   "To suggest that many correspondents were secretly spies",
+   "To explain why newspapers stopped reporting on battles",
+   "To show that the telegraph was slower than photography",
+   "To explain why military authorities restricted reporters"
+  ],
+  "answer": 3,
+  "explanation": "The danger of revealing troop movements is given as the reason the authorities censored dispatches and sometimes kept reporters away from the front.",
+  "ex": {
+   "hint": "aware that speed could reveal troop movements → so they censored messages or barred reporters",
+   "evidence": "Military authorities, aware that such speed could reveal troop movements to the enemy, sometimes censored these messages or barred reporters from the front altogether.",
+   "keys": [
+    "aware that such speed could reveal troop movements to the enemy",
+    "censored these messages or barred reporters"
+   ],
+   "check": "Read the main verb of the same sentence to see what the authorities did because of this danger.",
+   "why": "The danger of revealing troop movements is given as the reason the authorities censored dispatches and sometimes kept reporters away from the front.",
+   "ws": [
+    [
+     "aware that",
+     "introduces the authorities' reason"
+    ],
+    [
+     "censored",
+     "the restriction that resulted"
+    ]
+   ],
+   "others": {
+    "0": "The passage worries that reports could help the enemy by accident; it never says reporters were spies.",
+    "1": "Reports were censored \"sometimes,\" and readers still learned of battles within a day or two; newspapers did not stop.",
+    "2": "The paragraph says reports traveled \"faster than ever before\"; it does not compare the telegraph's speed with photography."
+   },
+   "rule": "A reason clause (aware that, because, since) usually tells you why the author mentions a fact: it explains the action in the main clause.",
+   "trap": {
+    "bad": "To explain why newspapers stopped reporting on battles",
+    "badNote": "Censorship sounds like a total ban on news.",
+    "good": "To explain why reporters were restricted",
+    "goodNote": "\"Sometimes censored\" limits reports; it does not end them."
+   }
+  },
+  "passage": "R12-P3",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The role of the telegraph in the American Civil War",
+   "The rivalry between the Associated Press and Reuters",
+   "The reasons newspapers gave up political loyalties",
+   "The rise of wire services and the news form linked to them"
+  ],
+  "answer": 3,
+  "explanation": "Paragraphs 1 and 2 explain how wire services began and shaped news writing, and paragraphs 3 and 4 describe the inverted pyramid that is linked to them, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "P1 wire services → P2 their neutral style → P3-P4 inverted pyramid → answer covers both",
+   "evidence": "The wire services are also closely associated with the inverted pyramid",
+   "keys": [
+    "wire services",
+    "inverted pyramid"
+   ],
+   "check": "Read the first sentence of each paragraph and find the option that covers all of them.",
+   "why": "Paragraphs 1 and 2 explain how wire services began and shaped news writing, and paragraphs 3 and 4 describe the inverted pyramid that is linked to them, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "also closely associated with",
+     "links the second topic (the inverted pyramid) to the first (wire services)"
+    ]
+   ],
+   "others": {
+    "0": "The Civil War appears only in one sentence of paragraph 3, so this is too narrow.",
+    "1": "Both agencies are named in paragraph 1, but the passage never describes any rivalry between them.",
+    "2": "The passage says wire services avoided partisan language, not that newspapers gave up their loyalties; this is a detail, and a distorted one."
+   },
+   "rule": "For main-idea questions, choose the option that covers every paragraph, not one detail or an idea the passage does not state.",
+   "trap": {
+    "bad": "The role of the telegraph in the Civil War",
+    "badNote": "The telegraph and the Civil War are memorable details, so they seem important.",
+    "good": "Wire services and the inverted pyramid",
+    "goodNote": "Every paragraph is about one of these two linked topics."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"pooled\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "combined",
+   "borrowed",
+   "divided",
+   "protected"
+  ],
+  "answer": 0,
+  "explanation": "A group of papers put their resources together to form a single agency, so pooled means combined.",
+  "ex": {
+   "hint": "\"pooled their resources to form\" one organization → put together → combined",
+   "evidence": "a group of New York newspapers pooled their resources to form what became the Associated Press",
+   "keys": [
+    "pooled their resources",
+    "to form"
+   ],
+   "check": "Notice that several newspapers created one shared organization; ask what they did with their money and effort.",
+   "why": "A group of papers put their resources together to form a single agency, so pooled means combined.",
+   "ws": [
+    [
+     "a group of",
+     "several members acting together"
+    ],
+    [
+     "to form",
+     "the result is one new organization"
+    ]
+   ],
+   "others": {
+    "1": "Borrowing means taking from someone else; the papers used their own resources.",
+    "2": "Divided is the opposite idea; the papers joined their resources rather than splitting them.",
+    "3": "Protected means kept safe; the papers used their resources together instead of guarding them."
+   },
+   "rule": "For vocabulary questions, use the words around the target and test each option in the sentence; keep the one that keeps the meaning.",
+   "trap": {
+    "bad": "borrowed",
+    "badNote": "Starting a new organization often needs outside money, so borrowed seems possible.",
+    "good": "combined",
+    "goodNote": "A group put their resources together into one organization."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": "pooled"
+ },
+ {
+  "id": "R12-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"incentive\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "obstacle",
+   "motive",
+   "permission",
+   "tradition"
+  ],
+  "answer": 1,
+  "explanation": "The agencies had a business reason to avoid partisan words because losing the newspapers that bought their reports would cost them money, so an incentive is a motive.",
+  "ex": {
+   "hint": "incentive to avoid partisan language, since they could not afford to lose the newspapers → a reason to act → motive",
+   "evidence": "the agencies had a strong commercial incentive to avoid partisan language, since they could not afford to lose the newspapers that bought their reports",
+   "keys": [
+    "commercial incentive",
+    "since they could not afford"
+   ],
+   "check": "Look at the reason given after \"since\"; it tells you what pushed the agencies to act.",
+   "why": "The agencies had a business reason to avoid partisan words because losing the newspapers that bought their reports would cost them money, so an incentive is a motive.",
+   "ws": [
+    [
+     "since",
+     "introduces the reason behind the incentive"
+    ],
+    [
+     "commercial",
+     "the reason is about business and money"
+    ]
+   ],
+   "others": {
+    "0": "An obstacle stops an action; the incentive encouraged the agencies to avoid partisan language.",
+    "2": "Permission is allowing someone to act; no one gave the agencies permission here.",
+    "3": "A tradition is an old custom; the passage describes a business reason, not a custom."
+   },
+   "rule": "For vocabulary questions, use a nearby reason or example clue (since, because) to find the meaning.",
+   "trap": {
+    "bad": "permission",
+    "badNote": "\"Had ... to avoid\" can sound like being allowed or told to do something.",
+    "good": "motive",
+    "goodNote": "The since-clause gives the reason that pushed the agencies to act."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": "incentive"
+ },
+ {
+  "id": "R12-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the dispatches",
+   "the agencies",
+   "the papers",
+   "the political loyalties"
+  ],
+  "answer": 1,
+  "explanation": "The agencies sold reports to newspapers, so they could not afford to lose those customers; they refers to the agencies.",
+  "ex": {
+   "hint": "\"the agencies had a strong commercial incentive ... since they could not afford to lose the newspapers\" → they = the agencies",
+   "evidence": "the agencies had a strong commercial incentive to avoid partisan language, since they could not afford to lose the newspapers that bought their reports",
+   "keys": [
+    "the agencies",
+    "since they could not afford"
+   ],
+   "check": "Find the subject of the main clause; the since-clause explains why that subject acted.",
+   "why": "The agencies sold reports to newspapers, so they could not afford to lose those customers; they refers to the agencies.",
+   "ws": [
+    [
+     "the agencies had",
+     "the subject of the main clause"
+    ],
+    [
+     "since",
+     "the clause gives the subject's own reason"
+    ]
+   ],
+   "others": {
+    "0": "Dispatches are news reports; a report cannot afford or fail to afford anything.",
+    "2": "The papers are the customers who bought the reports; they could not be losing themselves.",
+    "3": "Political loyalties are ideas, not something that buys or loses customers."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; only one fits both the grammar and the meaning.",
+   "trap": {
+    "bad": "the papers",
+    "badNote": "Papers is a plural noun earlier in the same sentence, so it looks like a match.",
+    "good": "the agencies",
+    "goodNote": "The agencies are the subject with the commercial incentive; they needed the newspapers that bought their reports."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": "since they could not afford"
+ },
+ {
+  "id": "R12-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to the passage, a lead typically tells readers all of the following EXCEPT",
+  "options": [
+   "who was involved in the event",
+   "what took place",
+   "why the event happened",
+   "where the event occurred"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists who, what, when and where as the usual content of a lead; the reason for the event is never mentioned, so this is the exception.",
+  "ex": {
+   "hint": "lead = \"who did what, when, and where\" → who, what, where are listed; why is missing",
+   "evidence": "The opening sentence, known as the lead, typically tells readers who did what, when, and where.",
+   "keys": [
+    "known as the lead",
+    "who did what, when, and where"
+   ],
+   "check": "Find the sentence that defines the lead and tick off each option that it lists.",
+   "why": "The passage lists who, what, when and where as the usual content of a lead; the reason for the event is never mentioned, so this is the exception.",
+   "ws": [
+    [
+     "known as the lead",
+     "defines the term the question asks about"
+    ],
+    [
+     "who did what, when, and where",
+     "the list to check each option against"
+    ]
+   ],
+   "others": {
+    "0": "Who is the first item the passage lists for a lead.",
+    "1": "What is listed: the lead tells who did what.",
+    "3": "Where is the last item in the passage's list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and cross out each option it mentions; the one left is the answer.",
+   "trap": {
+    "bad": "why the event happened",
+    "badNote": "Many people learn that a lead answers the five W's, so why seems to belong.",
+    "good": "not in this passage's list",
+    "goodNote": "The passage lists only who, what, when and where."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that wire services were especially useful because they",
+  "options": [
+   "charged newspapers less than the telegraph companies did",
+   "owned the telegraph lines that connected distant cities",
+   "let papers print news from places where they had no reporters",
+   "trained local correspondents for small newspapers"
+  ],
+  "answer": 2,
+  "explanation": "The problem was that papers could not have correspondents everywhere, and the wire service sent its reports to many papers, so a paper could print news from a place where it had no reporter of its own.",
+  "ex": {
+   "hint": "few papers could keep correspondents everywhere → wire service shared reports → papers got news without their own reporters",
+   "evidence": "few individual newspapers could afford to keep correspondents in every place where news might break. The solution was the wire service, an organization that gathered reports and distributed them to many publications at once.",
+   "keys": [
+    "could afford to keep correspondents in every place",
+    "The solution was the wire service",
+    "distributed them to many publications"
+   ],
+   "check": "Identify the problem the wire service solved, then decide what that means for a paper with no reporter in a place.",
+   "why": "The problem was that papers could not have correspondents everywhere, and the wire service sent its reports to many papers, so a paper could print news from a place where it had no reporter of its own.",
+   "ws": [
+    [
+     "The solution was",
+     "links the wire service to the problem just described"
+    ],
+    [
+     "at once",
+     "one report serves many papers"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares the agencies' prices with telegraph charges.",
+    "1": "Telegraph companies are mentioned separately; nothing says the wire services owned the lines.",
+    "3": "The passage says wire services gathered and distributed reports, not that they trained anyone."
+   },
+   "rule": "For inference questions, combine two stated facts to reach a conclusion the passage clearly supports but does not state word for word.",
+   "trap": {
+    "bad": "charged less than the telegraph companies",
+    "badNote": "Cost is discussed in the paragraph, so a price comparison feels supported.",
+    "good": "news from places without their own reporters",
+    "goodNote": "The problem was having correspondents everywhere; the wire service solved that."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, what did wire reporters do with opinions?",
+  "options": [
+   "They attributed them to named sources.",
+   "They removed them from every story.",
+   "They placed them at the end of each report.",
+   "They sent them to editors in separate messages."
+  ],
+  "answer": 0,
+  "explanation": "The passage states that wire reporters attributed opinions to named sources, which means they said which person held each opinion.",
+  "ex": {
+   "hint": "\"attribute opinions to named sources\" → say who holds the opinion",
+   "evidence": "Wire reporters therefore learned to emphasize verifiable facts and to attribute opinions to named sources.",
+   "keys": [
+    "attribute opinions to named sources"
+   ],
+   "check": "Scan paragraph 2 for the word \"opinions\" and read what the reporters did with them.",
+   "why": "The passage states that wire reporters attributed opinions to named sources, which means they said which person held each opinion.",
+   "ws": [
+    [
+     "therefore",
+     "shows this practice was the result of avoiding partisan language"
+    ]
+   ],
+   "others": {
+    "1": "Opinions were kept but credited to sources; the passage does not say they were removed.",
+    "2": "The end of a story is discussed later in connection with editors trimming, not with opinions.",
+    "3": "Nothing in the passage mentions separate messages for opinions."
+   },
+   "rule": "For stated-detail questions, find the key word from the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "They removed them from every story.",
+    "badNote": "Avoiding partisan language sounds like deleting all opinions.",
+    "good": "credited to named sources",
+    "goodNote": "Reporters kept opinions but said who held them."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred about the popular explanation of the inverted pyramid's origin?",
+  "options": [
+   "Most historians accept it without question.",
+   "It was first offered by wire service editors.",
+   "It may oversimplify how the form actually developed.",
+   "It proves that telegraph lines often failed."
+  ],
+  "answer": 2,
+  "explanation": "Historians call the account too tidy and say the form spread slowly over decades, which suggests the popular explanation makes a long, messy process look simple.",
+  "ex": {
+   "hint": "\"probably too tidy\" + \"only over the following decades\" → the story is simpler than what really happened",
+   "evidence": "Historians caution that this account is probably too tidy, since many news stories of that period still unfolded chronologically; the pattern seems to have become standard only over the following decades.",
+   "keys": [
+    "probably too tidy",
+    "only over the following decades"
+   ],
+   "check": "Look at how historians respond to the Civil War explanation and what they say really happened.",
+   "why": "Historians call the account too tidy and say the form spread slowly over decades, which suggests the popular explanation makes a long, messy process look simple.",
+   "ws": [
+    [
+     "caution",
+     "signals doubt about the idea just mentioned"
+    ],
+    [
+     "supposedly",
+     "the author does not fully accept the claim"
+    ]
+   ],
+   "others": {
+    "0": "Historians caution against the account, so they do not accept it without question.",
+    "1": "The passage does not say who first offered the explanation.",
+    "3": "Lines failing is only the supposed reason in the story; the passage does not say this was proven or frequent."
+   },
+   "rule": "For inference questions, notice the author's signal words (supposedly, caution, too tidy) and draw the conclusion they point to.",
+   "trap": {
+    "bad": "It proves that telegraph lines often failed.",
+    "badNote": "The telegraph connection failing is mentioned right in the explanation.",
+    "good": "It may oversimplify the history",
+    "goodNote": "Too tidy plus only over decades means the real history was more complicated."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the inverted pyramid helped editors because it",
+  "options": [
+   "allowed a story to be shortened from the end without losing key facts",
+   "made it possible to write the lead after the deadline had passed",
+   "reduced the number of reporters a newspaper needed to hire",
+   "required readers to finish a story before understanding it"
+  ],
+  "answer": 0,
+  "explanation": "Because the most important facts come first, editors could cut the last lines to fit the space and still keep the vital information.",
+  "ex": {
+   "hint": "\"trim a story from the bottom ... without cutting anything vital\" → cut from the end, key facts stay",
+   "evidence": "Editors working against a deadline could trim a story from the bottom to fit the available space without cutting anything vital",
+   "keys": [
+    "trim a story from the bottom",
+    "without cutting anything vital"
+   ],
+   "check": "Find \"Editors\" in paragraph 4 and read what the structure let them do.",
+   "why": "Because the most important facts come first, editors could cut the last lines to fit the space and still keep the vital information.",
+   "ws": [
+    [
+     "from the bottom",
+     "the cuts are made at the end of the story"
+    ],
+    [
+     "without cutting anything vital",
+     "the essential facts survive"
+    ]
+   ],
+   "others": {
+    "1": "The deadline is the time editors worked against; nothing says the lead could be written after it.",
+    "2": "Reducing reporters relates to wire services in paragraph 1, not to the inverted pyramid and editors.",
+    "3": "This reverses the passage: readers could grasp the essentials from the first paragraph alone."
+   },
+   "rule": "For stated-detail questions, match the option to the exact sentence; watch for options that mix details from another paragraph or reverse the idea.",
+   "trap": {
+    "bad": "reduced the number of reporters a newspaper needed",
+    "badNote": "Saving reporters was a real benefit of wire services, so it feels familiar.",
+    "good": "shortened from the end, key facts kept",
+    "goodNote": "Paragraph 4 says editors trimmed from the bottom without cutting anything vital."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the telephone later replaced the telegraph",
+   "the early history of the Reuters agency",
+   "why objectivity became a journalistic ideal",
+   "other story structures that journalists have tried"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying some journalists have tried other structures but does not describe them, so the next paragraph most likely explains those structures.",
+  "ex": {
+   "hint": "last sentence: \"experimented with alternative structures\" → next: those other structures",
+   "evidence": "Not surprisingly, some journalists have experimented with alternative structures designed to answer these objections.",
+   "keys": [
+    "experimented with alternative structures"
+   ],
+   "check": "Read the last sentence of the passage; the next paragraph usually develops the new idea it introduces.",
+   "why": "The passage ends by saying some journalists have tried other structures but does not describe them, so the next paragraph most likely explains those structures.",
+   "ws": [
+    [
+     "alternative structures",
+     "a new idea introduced but not yet explained"
+    ]
+   ],
+   "others": {
+    "0": "The telephone is never mentioned, and the ending does not lead toward technology.",
+    "1": "Reuters is named only briefly in paragraph 1; the ending has moved far from it.",
+    "2": "Objectivity was already explained in paragraph 2, so it would not come next."
+   },
+   "rule": "For following-topic questions, take the idea introduced in the last sentence but not yet developed.",
+   "trap": {
+    "bad": "why objectivity became a journalistic ideal",
+    "badNote": "Objectivity is an important topic in the passage, so it seems a likely continuation.",
+    "good": "other story structures",
+    "goodNote": "The final sentence introduces alternative structures without describing them."
+   }
+  },
+  "passage": "R12-P4",
+  "highlight": null
+ },
+ {
+  "id": "R12-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The rivalry between radio and television networks during World War II",
+   "How the television evening newscast grew into a leading source of news",
+   "The career of Edward R. Murrow as a broadcast journalist",
+   "The methods used to produce newsreels for movie theaters"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph traces a stage in the evening newscast's development, from modest bulletins to the nation's main source of news.",
+  "ex": {
+   "hint": "Limited early newscasts (P1-2) → changes (P3) → half-hour news becomes main source (P4)",
+   "evidence": "The half-hour evening broadcast, with its anchor, its correspondents, and its filmed reports, thus established a pattern that would shape broadcast journalism for decades.",
+   "keys": [
+    "The half-hour evening broadcast",
+    "established a pattern"
+   ],
+   "check": "Read the first sentence of each paragraph and the conclusion to see what ties them together.",
+   "why": "Every paragraph traces a stage in the evening newscast's development, from modest bulletins to the nation's main source of news.",
+   "ws": [
+    [
+     "thus established a pattern",
+     "the conclusion sums up the whole passage"
+    ],
+    [
+     "Gradually, however",
+     "a turn from early problems to later success"
+    ]
+   ],
+   "others": {
+    "0": "Radio's wartime role is only background in paragraph 1; no rivalry during the war is described.",
+    "2": "Murrow is one example in paragraph 3, too narrow for the whole passage.",
+    "3": "Newsreels are mentioned only as a model that producers borrowed in paragraph 2."
+   },
+   "rule": "The main idea covers all paragraphs; reject options that fit only one sentence or paragraph.",
+   "trap": {
+    "bad": "The career of Edward R. Murrow",
+    "badNote": "A famous name stands out, so it looks central.",
+    "good": "development of the evening newscast",
+    "goodNote": "Murrow appears in one sentence; the newscast appears in every paragraph."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": null
+ },
+ {
+  "id": "R12-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"modest\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "shy",
+   "polite",
+   "honest",
+   "simple"
+  ],
+  "answer": 3,
+  "explanation": "The colon introduces a description of a very basic program, so \"modest\" means simple or small in scale.",
+  "ex": {
+   "hint": "\"modest affairs\" = an announcer at a desk + maps and photos → simple, limited",
+   "evidence": "The earliest network newscasts, which appeared in the late 1940s, were modest affairs: an announcer seated at a desk read wire-service copy for fifteen minutes, occasionally supplemented by maps, still photographs, or brief clips of film.",
+   "keys": [
+    "modest affairs",
+    "an announcer seated at a desk read wire-service copy"
+   ],
+   "check": "Read what comes after the colon; it describes what \"modest\" means here.",
+   "why": "The colon introduces a description of a very basic program, so \"modest\" means simple or small in scale.",
+   "ws": [
+    [
+     "modest affairs:",
+     "the colon explains the word that comes before it"
+    ]
+   ],
+   "others": {
+    "0": "\"Shy\" describes a person's manner, not a news program.",
+    "1": "\"Polite\" is about behavior toward others, which does not fit a program format.",
+    "2": "Nothing suggests the newscasts were more or less truthful; the point is their simplicity."
+   },
+   "rule": "For vocabulary questions, choose the meaning that fits the context, not just any dictionary meaning of the word.",
+   "trap": {
+    "bad": "shy",
+    "badNote": "\"Modest\" often describes a shy, humble person.",
+    "good": "simple",
+    "goodNote": "Here it describes a program: a desk, a reader and a few photos."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": "modest"
+ },
+ {
+  "id": "R12-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the earliest network newscasts consisted mainly of",
+  "options": [
+   "live pictures of events across the country",
+   "interviews with wartime radio correspondents",
+   "an announcer reading news copy at a desk",
+   "documentaries on controversial subjects"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the earliest newscasts were an announcer reading copy at a desk, with pictures only occasionally added.",
+  "ex": {
+   "hint": "Earliest newscasts → \"an announcer seated at a desk read wire-service copy\"",
+   "evidence": "The earliest network newscasts, which appeared in the late 1940s, were modest affairs: an announcer seated at a desk read wire-service copy for fifteen minutes, occasionally supplemented by maps, still photographs, or brief clips of film.",
+   "keys": [
+    "an announcer seated at a desk read wire-service copy",
+    "occasionally supplemented"
+   ],
+   "check": "Find the words \"earliest network newscasts\" and read the rest of the sentence.",
+   "why": "The passage says the earliest newscasts were an announcer reading copy at a desk, with pictures only occasionally added.",
+   "ws": [
+    [
+     "occasionally supplemented",
+     "pictures were extras, not the main part"
+    ]
+   ],
+   "others": {
+    "0": "Live coast-to-coast programs became possible only in the early 1950s (paragraph 3).",
+    "1": "Radio correspondents are praised in paragraph 1, but no interviews with them are described.",
+    "3": "Documentaries such as See It Now came later, in paragraph 3."
+   },
+   "rule": "Stated detail answers are paraphrases of one sentence; match the exact part of the passage the question names.",
+   "trap": {
+    "bad": "live pictures of events across the country",
+    "badNote": "Television is about pictures, and live broadcasts appear later in the passage.",
+    "good": "an announcer reading copy",
+    "goodNote": "The question says \"earliest\"; live coverage came in the 1950s."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": null
+ },
+ {
+  "id": "R12-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"radio bulletins with a face attached\" in paragraph 1?",
+  "options": [
+   "To explain why radio lost its audience after the war",
+   "To show how critics judged the early television newscasts",
+   "To point out that early newscasters had worked in radio",
+   "To argue that radio news was less reliable than television news"
+  ],
+  "answer": 1,
+  "explanation": "The phrase is the critics' view: early TV news added only a face to what radio already did, so it shows their low opinion of the programs.",
+  "ex": {
+   "hint": "\"Critics dismissed such programs as\" → the phrase shows a low opinion of early TV news",
+   "evidence": "Critics dismissed such programs as little more than radio bulletins with a face attached.",
+   "keys": [
+    "Critics dismissed",
+    "little more than"
+   ],
+   "check": "Look at who says the phrase and what verb introduces it.",
+   "why": "The phrase is the critics' view: early TV news added only a face to what radio already did, so it shows their low opinion of the programs.",
+   "ws": [
+    [
+     "dismissed",
+     "rejected as unimportant"
+    ],
+    [
+     "little more than",
+     "only; not much better than"
+    ]
+   ],
+   "others": {
+    "0": "The passage says radio dominated during the war; it does not say radio lost its audience.",
+    "2": "The phrase is about the format of the programs, not about the announcers' past jobs.",
+    "3": "The passage praises radio's authority, the opposite of calling it less reliable."
+   },
+   "rule": "For \"why does the author mention\" questions, ask what job the words do in the paragraph (example, contrast, opinion), not what they literally say.",
+   "trap": {
+    "bad": "early newscasters had worked in radio",
+    "badNote": "The phrase contains \"radio\", and later radio journalists did move to TV.",
+    "good": "critics' low opinion",
+    "goodNote": "\"Critics dismissed\" tells you it is a judgment, not a fact about staff."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": "radio bulletins with a face attached"
+ },
+ {
+  "id": "R12-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"formidable\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "very difficult",
+   "impressive",
+   "frightening",
+   "costly"
+  ],
+  "answer": 0,
+  "explanation": "The sentence names a \"difficulty\", and the next sentence lists slow steps, so \"formidable\" means very hard to do.",
+  "ex": {
+   "hint": "\"promised pictures, yet obtaining pictures quickly proved formidable\" + long list of steps → hard to do",
+   "evidence": "The central difficulty was that television promised pictures, yet obtaining pictures quickly proved formidable.",
+   "keys": [
+    "The central difficulty",
+    "yet",
+    "proved formidable"
+   ],
+   "check": "Notice the words \"central difficulty\" and the contrast word \"yet\" in the same sentence.",
+   "why": "The sentence names a \"difficulty\", and the next sentence lists slow steps, so \"formidable\" means very hard to do.",
+   "ws": [
+    [
+     "The central difficulty",
+     "the sentence is about a problem"
+    ],
+    [
+     "yet",
+     "contrast: a promise that was hard to keep"
+    ]
+   ],
+   "others": {
+    "1": "\"Impressive\" is another meaning of formidable, but the sentence is about a problem, not something admired.",
+    "2": "Nothing in the paragraph is described as causing fear.",
+    "3": "Airplanes and laboratories may cost money, but the paragraph stresses delay and effort, not cost."
+   },
+   "rule": "When a word has several meanings, let the nearby signal words (here \"difficulty\" and \"yet\") choose the one that fits.",
+   "trap": {
+    "bad": "impressive",
+    "badNote": "\"Formidable\" often means impressive in everyday use.",
+    "good": "very difficult",
+    "goodNote": "\"The central difficulty\" in the same sentence fixes the meaning."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": "formidable"
+ },
+ {
+  "id": "R12-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it occurred\" in paragraph 2 refers to",
+  "options": [
+   "footage",
+   "a laboratory",
+   "network headquarters",
+   "a distant event"
+  ],
+  "answer": 3,
+  "explanation": "Only an event can occur; the footage reached viewers a day or more after the event happened.",
+  "ex": {
+   "hint": "What \"occurred\"? An event occurs; footage airs → \"it\" = a distant event",
+   "evidence": "Consequently, footage of a distant event might not reach viewers until a day or more after it occurred, by which time newspapers had already reported the story in detail.",
+   "keys": [
+    "a distant event",
+    "after it occurred"
+   ],
+   "check": "Put each option in place of \"it\" and see which one can \"occur\".",
+   "why": "Only an event can occur; the footage reached viewers a day or more after the event happened.",
+   "ws": [
+    [
+     "occurred",
+     "happened; used for events, not objects"
+    ]
+   ],
+   "others": {
+    "0": "The footage is what reached viewers late; it is not what \"occurred\".",
+    "1": "A laboratory is a place in the previous sentence and cannot \"occur\".",
+    "2": "Network headquarters is where film was sent, not something that happened."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun; the right noun must agree in number and make sense with the verb.",
+   "trap": {
+    "bad": "footage",
+    "badNote": "\"Footage\" is the subject of the sentence and is closest in focus.",
+    "good": "a distant event",
+    "goodNote": "\"Occurred\" needs something that happens, which is the event."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": "it occurred"
+ },
+ {
+  "id": "R12-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a step in preparing news film for broadcast?",
+  "options": [
+   "Developing it in a laboratory",
+   "Editing it by hand",
+   "Adding narration in a studio",
+   "Shipping it to network headquarters"
+  ],
+  "answer": 2,
+  "explanation": "The list includes developing, editing and shipping, but it never mentions recording narration in a studio.",
+  "ex": {
+   "hint": "Listed steps: shot → developed in a laboratory → edited by hand → shipped to headquarters; no narration",
+   "evidence": "News film had to be shot with cumbersome cameras, transported to a laboratory for developing, edited by hand, and then shipped to network headquarters, often by airplane.",
+   "keys": [
+    "transported to a laboratory for developing",
+    "edited by hand",
+    "shipped to network headquarters"
+   ],
+   "check": "Find the sentence that lists the steps and tick off each option.",
+   "why": "The list includes developing, editing and shipping, but it never mentions recording narration in a studio.",
+   "ws": [
+    [
+     "and then",
+     "the last step in a list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: film was \"transported to a laboratory for developing.\"",
+    "1": "Stated: film was \"edited by hand.\"",
+    "3": "Stated: film was \"shipped to network headquarters, often by airplane.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are in the passage; the remaining one is the answer.",
+   "trap": {
+    "bad": "Editing it by hand",
+    "badNote": "Hand editing sounds old-fashioned and unlikely, so it seems invented.",
+    "good": "Adding narration in a studio",
+    "goodNote": "It sounds natural for TV news, but the list never mentions it."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": null
+ },
+ {
+  "id": "R12-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Edward R. Murrow in paragraph 3?",
+  "options": [
+   "To give an example of a radio journalist who showed that television news could be serious",
+   "To identify the first anchor of a network evening newscast",
+   "To explain how the coast-to-coast network of cables was completed",
+   "To show that radio journalists were unwilling to work in television"
+  ],
+  "answer": 0,
+  "explanation": "Murrow is the leading example of the radio journalists the networks hired, and his series proved television could treat hard subjects carefully.",
+  "ex": {
+   "hint": "\"seasoned radio journalists, most notably Edward R. Murrow\" + \"could scrutinize controversial subjects with rigor\" → example of serious TV journalism",
+   "evidence": "Networks also recruited seasoned radio journalists, most notably Edward R. Murrow, whose documentary series See It Now demonstrated that television could scrutinize controversial subjects with rigor.",
+   "keys": [
+    "most notably Edward R. Murrow",
+    "demonstrated that television could scrutinize controversial subjects with rigor"
+   ],
+   "check": "Look at the words just before the name; they tell you what group he is an example of.",
+   "why": "Murrow is the leading example of the radio journalists the networks hired, and his series proved television could treat hard subjects carefully.",
+   "ws": [
+    [
+     "most notably",
+     "introduces the best example of a group"
+    ],
+    [
+     "with rigor",
+     "carefully and seriously"
+    ]
+   ],
+   "others": {
+    "1": "The anchor is described in the next sentence; Murrow is linked to a documentary series, not named as the first anchor.",
+    "2": "The cable network is a separate change mentioned in the sentence before.",
+    "3": "Murrow was recruited by the networks, the opposite of being unwilling."
+   },
+   "rule": "When an author names a person, check the signal words around the name (\"for example\", \"most notably\") to see what point the example supports.",
+   "trap": {
+    "bad": "the first anchor of a network evening newscast",
+    "badNote": "Murrow is famous and the anchor is discussed right after him.",
+    "good": "an example of serious TV journalism",
+    "goodNote": "\"Most notably\" makes him an example of recruited radio journalists."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": "Edward R. Murrow"
+ },
+ {
+  "id": "R12-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the fifteen-minute newscasts",
+  "options": [
+   "reached a larger audience than newspapers did",
+   "contained more filmed reports than the later ones",
+   "left little time for in-depth analysis",
+   "ended because of the coverage of Kennedy's assassination"
+  ],
+  "answer": 2,
+  "explanation": "If the longer format made room for analysis that the earlier bulletins could not hold, the fifteen-minute programs had too little time for it.",
+  "ex": {
+   "hint": "Half hour \"left room for ... analysis that the earlier bulletins could not accommodate\" → short newscasts had no time for it",
+   "evidence": "The expanded format left room for more filmed reports and for the kind of analysis that the earlier bulletins could not accommodate.",
+   "keys": [
+    "left room for",
+    "the earlier bulletins could not accommodate"
+   ],
+   "check": "Compare what the author says about the half-hour format with the \"earlier bulletins\".",
+   "why": "If the longer format made room for analysis that the earlier bulletins could not hold, the fifteen-minute programs had too little time for it.",
+   "ws": [
+    [
+     "could not accommodate",
+     "did not have space for"
+    ],
+    [
+     "for the first time",
+     "a new situation, not true before"
+    ]
+   ],
+   "others": {
+    "0": "Television passed newspapers as the main news source only \"for the first time\" in the 1960s, so earlier it did not lead.",
+    "1": "The longer format added room for more filmed reports, so the short programs had fewer, not more.",
+    "3": "The newscasts were lengthened months before the assassination, not because of it."
+   },
+   "rule": "An inference is a small logical step from a stated fact; reject options that reverse the facts or mix up the order of events.",
+   "trap": {
+    "bad": "ended because of the coverage of Kennedy's assassination",
+    "badNote": "Both events are in 1963 and in the same paragraph.",
+    "good": "little time for analysis",
+    "goodNote": "\"Only months later\" shows the change came before the assassination."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": null
+ },
+ {
+  "id": "R12-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "How is the information in the passage organized?",
+  "options": [
+   "The limits of an early form of news are described, and then the changes that made it successful are traced.",
+   "Two rival television networks are compared, and one is shown to be superior to the other.",
+   "Several famous broadcasts are listed in order of their importance to viewers.",
+   "An argument that television harmed journalism is presented and then rejected."
+  ],
+  "answer": 0,
+  "explanation": "Paragraphs 1 and 2 describe the weaknesses of early newscasts, and paragraphs 3 and 4 follow the changes that made the evening news a main source of news.",
+  "ex": {
+   "hint": "P1-2 problems (simple format, slow film) → \"Gradually, however\" → P3-4 changes and success",
+   "evidence": "Gradually, however, technical and institutional changes transformed the evening broadcast.",
+   "keys": [
+    "Gradually, however",
+    "transformed the evening broadcast"
+   ],
+   "check": "Find the sentence where the passage turns from problems to progress.",
+   "why": "Paragraphs 1 and 2 describe the weaknesses of early newscasts, and paragraphs 3 and 4 follow the changes that made the evening news a main source of news.",
+   "ws": [
+    [
+     "Gradually, however",
+     "turning point from problems to progress"
+    ],
+    [
+     "The decisive shift",
+     "the final stage of the development"
+    ]
+   ],
+   "others": {
+    "1": "CBS and NBC are mentioned together as both lengthening their newscasts; they are not compared.",
+    "2": "Only one broadcast series, See It Now, is named, and nothing is ranked.",
+    "3": "Critics doubted early newscasts, but no one argues that television harmed journalism."
+   },
+   "rule": "For organization questions, track the signal words that begin paragraphs (\"however\", \"The decisive shift\") to see the overall pattern.",
+   "trap": {
+    "bad": "An argument that television harmed journalism is presented and then rejected.",
+    "badNote": "Paragraph 1 mentions critics, which looks like an argument to refute.",
+    "good": "problems, then changes that led to success",
+    "goodNote": "The critics only judged the format; the passage then traces improvements."
+   }
+  },
+  "passage": "R12-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -30028,6 +32431,56 @@ const lrPassages = {
    "To historians, these games are valuable for their mobility. Twenty-square boards have turned up at sites scattered from the eastern Mediterranean to the Indian subcontinent, and in Egypt some game boxes bear a senet grid on one face and a twenty-square track on the other, suggesting that the foreign game was absorbed into Egyptian leisure without supplanting the older one. Because a game's rules, unlike a decorative motif, must be taught by one player to another, the diffusion of a game presupposes sustained interaction among merchants, soldiers, and envoys. Ancient boards thus offer tangible evidence of cultural exchange that written records rarely acknowledge."
   ],
   "n": 5
+ },
+ "R12-P1": {
+  "title": "The penny press",
+  "paragraphs": [
+   "Before the 1830s, newspapers in the United States reached a small part of the population. A typical daily paper cost six cents, a price that many workers could not afford, and it was usually sold by yearly subscription rather than by the single copy. Most of these papers served merchants or political parties. Their pages were filled with shipping schedules, business notices, and long political speeches, and they paid little attention to the lives of ordinary city residents.",
+   "That situation changed in 1833, when a young printer named Benjamin Day began publishing the New York Sun and selling it for just one penny. Day's idea was simple but bold: if a paper was cheap enough, huge numbers of people would buy it. Instead of waiting for subscribers to come to him, he hired boys to sell copies on busy street corners. New steam-powered presses, which could print far more sheets per hour than older hand presses, made it possible to produce thousands of copies quickly and at a low cost.",
+   "The penny papers also changed what counted as news. Rather than focusing on politics and trade, the Sun printed stories about crimes, fires, accidents, and cases heard in the local police court. Such reports were short, lively, and written in plain language that readers with little schooling could easily follow. In 1835, James Gordon Bennett founded the New York Herald, which became known for employing reporters to gather news directly instead of reprinting items from other papers.",
+   "Perhaps the most important change was economic. Because a penny barely covered the cost of paper and ink, the new papers depended mainly on advertising for their profits. The more copies a paper sold, the more it could charge advertisers, so editors worked constantly to attract readers. This system also gave papers greater independence, since they no longer relied on the support of a political party to survive. In this remarkable way, the penny press helped create the modern idea of a newspaper as a business that serves a broad public."
+  ],
+  "n": 1
+ },
+ "R12-P2": {
+  "title": "The Rise of Radio News",
+  "paragraphs": [
+   "In the early decades of the twentieth century, most Americans learned about the world by reading newspapers. That began to change in the 1920s, when radio stations appeared in cities across the country. One of the first widely noticed news broadcasts came in 1920, when a station in Pittsburgh reported the results of the presidential election to people who owned receivers. For the first time, listeners could hear important news almost at the moment it happened, without waiting for the morning paper.",
+   "At first, radio stations offered very little news of their own. Most programs consisted of music, comedy, and drama, and announcers often simply read aloud stories taken from local newspapers. Newspaper publishers soon grew uneasy. They feared that listeners who heard the headlines for free would stop buying papers and that advertisers would follow the audience. In the early 1930s, several major wire services agreed to limit the news they supplied to broadcasters, a conflict that became known as the \"Press-Radio War.\" The restrictions did not last long. Instead of giving up, the networks hired their own reporters and editors and began to gather news independently.",
+   "The value of radio news became obvious during the crises of the late 1930s. As tensions grew in Europe, networks arranged broadcasts in which correspondents in several foreign capitals spoke to American listeners one after another. During the bombing of London in 1940, reporters such as Edward R. Murrow described air raids from rooftops, and the sounds of sirens and guns could sometimes be heard behind their voices. Audiences found these reports far more vivid than printed accounts, which often arrived hours or even days later.",
+   "Radio also changed the relationship between leaders and citizens. President Franklin Roosevelt used informal evening talks, known as fireside chats, to explain his policies directly to the public. Because a broadcast could reach people who had little time or ability to read, it helped create a national audience that shared the same information at the same time. By the end of World War II, many Americans named radio, rather than newspapers, as their main source of news, a position it held until television began to replace it."
+  ],
+  "n": 2
+ },
+ "R12-P3": {
+  "title": "Photography and News in the American Civil War",
+  "paragraphs": [
+   "The American Civil War (1861-1865) was the first major conflict in the United States to be recorded extensively by the camera. Photography was still a young technology, yet a number of enterprising studio owners saw the war as both a public duty and a commercial opportunity. The best known of these was Mathew Brady, a New York portrait photographer who organized teams of assistants, among them Alexander Gardner and Timothy O'Sullivan, to follow the armies into the field.",
+   "The equipment these photographers carried imposed severe limitations. Most used the wet-plate process, in which a glass plate had to be coated with chemicals, exposed in the camera, and developed within minutes, before the coating dried. As a result, each team traveled with a horse-drawn wagon that served as a portable darkroom. Exposures also lasted several seconds, so any figure that moved appeared only as a blur. For this reason, no photographer could capture the chaos of an actual battle. Instead, they recorded camps, fortifications, officers posing for portraits, and, most memorably, the aftermath of combat.",
+   "That aftermath shocked the public. In 1862, a few weeks after the Battle of Antietam, Brady displayed Gardner's images of fallen soldiers in his New York gallery. Visitors who had known the war only through patriotic speeches and heroic paintings now confronted bodies lying in open fields. A reviewer for The New York Times remarked that Brady had brought home to civilians \"the terrible reality and earnestness of war.\" Historians have since shown, however, that some famous scenes were arranged: photographers occasionally moved a body or placed a rifle beside it to strengthen the composition of a picture.",
+   "Newspapers of the period could not yet reproduce photographs on their presses. Illustrated weeklies such as Harper's Weekly therefore hired artists to copy them as wood engravings, which could be printed alongside the text. Written reports, meanwhile, traveled faster than ever before. Correspondents attached to the armies sent dispatches by telegraph, allowing readers in distant cities to learn of a battle within a day or two. Military authorities, aware that such speed could reveal troop movements to the enemy, sometimes censored these messages or barred reporters from the front altogether."
+  ],
+  "n": 3
+ },
+ "R12-P4": {
+  "title": "The wire services and the inverted-pyramid news story",
+  "paragraphs": [
+   "In the middle of the nineteenth century, the spread of the electric telegraph transformed the way news traveled. For the first time, a report filed in one city could reach editors hundreds of miles away within minutes rather than days. Transmitting text by wire was expensive, however, because telegraph companies charged by the word, and few individual newspapers could afford to keep correspondents in every place where news might break. The solution was the wire service, an organization that gathered reports and distributed them to many publications at once. In the United States, a group of New York newspapers pooled their resources to form what became the Associated Press, while in Europe agencies such as Reuters gradually grew into international networks.",
+   "Because a single dispatch from a wire service might be printed by dozens of papers with very different political loyalties, the agencies had a strong commercial incentive to avoid partisan language, since they could not afford to lose the newspapers that bought their reports. Wire reporters therefore learned to emphasize verifiable facts and to attribute opinions to named sources. Over time, this habit helped shape the ideal of objective reporting that many American journalists still regard as central to their profession.",
+   "The wire services are also closely associated with the inverted pyramid, the structure in which the most essential information appears at the very beginning of a story and less important details follow in descending order. The opening sentence, known as the lead, typically tells readers who did what, when, and where. A popular explanation traces the form to Civil War correspondents, who supposedly crammed the crucial facts into their first lines in case the telegraph connection failed before the message was complete. Historians caution that this account is probably too tidy, since many news stories of that period still unfolded chronologically; the pattern seems to have become standard only over the following decades.",
+   "Whatever its exact origins, the inverted pyramid offered practical advantages that ensured its survival. Editors working against a deadline could trim a story from the bottom to fit the available space without cutting anything vital, and hurried readers could grasp the essentials from the first paragraph alone. Critics, however, have long complained that the format discourages storytelling and leaves little room for the background that readers need to understand complex events. Not surprisingly, some journalists have experimented with alternative structures designed to answer these objections."
+  ],
+  "n": 4
+ },
+ "R12-P5": {
+  "title": "Early Television and the Evening News",
+  "paragraphs": [
+   "When television began to reach American homes in significant numbers in the years after World War II, few observers anticipated that the nascent medium would become the nation's principal source of news. Radio had dominated broadcast journalism throughout the war, and its correspondents had acquired a reputation for authority that television could not readily match. The earliest network newscasts, which appeared in the late 1940s, were modest affairs: an announcer seated at a desk read wire-service copy for fifteen minutes, occasionally supplemented by maps, still photographs, or brief clips of film. Critics dismissed such programs as little more than radio bulletins with a face attached.",
+   "The central difficulty was that television promised pictures, yet obtaining pictures quickly proved formidable. News film had to be shot with cumbersome cameras, transported to a laboratory for developing, edited by hand, and then shipped to network headquarters, often by airplane. Consequently, footage of a distant event might not reach viewers until a day or more after it occurred, by which time newspapers had already reported the story in detail. Producers therefore borrowed heavily from the movie-theater newsreel, a format that favored parades, ceremonies, and disasters over intricate political questions, since such subjects yielded vivid images.",
+   "Gradually, however, technical and institutional changes transformed the evening broadcast. The completion of a coast-to-coast system of coaxial cable and microwave relays in the early 1950s allowed a single program to be seen live across the country. Networks also recruited seasoned radio journalists, most notably Edward R. Murrow, whose documentary series See It Now demonstrated that television could scrutinize controversial subjects with rigor. Meanwhile, the anchor, a presenter who linked reports from correspondents in many locations, grew increasingly prominent, and audiences came to regard certain anchors as trusted guides to public affairs.",
+   "The decisive shift came in 1963, when CBS and NBC lengthened their evening newscasts from fifteen minutes to half an hour. The expanded format left room for more filmed reports and for the kind of analysis that the earlier bulletins could not accommodate. Only months later, the assassination of President John F. Kennedy kept millions of Americans in front of their sets for days, following continuous coverage of the events in Dallas and Washington. Surveys conducted in the same decade indicated that, for the first time, more Americans named television rather than newspapers as their main source of news. The half-hour evening broadcast, with its anchor, its correspondents, and its filmed reports, thus established a pattern that would shape broadcast journalism for decades."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -30727,6 +33180,64 @@ const readingPackages = [
    "R11-P5-08",
    "R11-P5-09",
    "R11-P5-10"
+  ]
+ },
+ {
+  "id": 312,
+  "label": "Reading 12",
+  "name": "Reading 12 — Journalism & Broadcasting",
+  "section": "reading",
+  "questionIds": [
+   "R12-P1-01",
+   "R12-P1-02",
+   "R12-P1-03",
+   "R12-P1-04",
+   "R12-P1-05",
+   "R12-P1-06",
+   "R12-P1-07",
+   "R12-P1-08",
+   "R12-P1-09",
+   "R12-P1-10",
+   "R12-P2-01",
+   "R12-P2-02",
+   "R12-P2-03",
+   "R12-P2-04",
+   "R12-P2-05",
+   "R12-P2-06",
+   "R12-P2-07",
+   "R12-P2-08",
+   "R12-P2-09",
+   "R12-P2-10",
+   "R12-P3-01",
+   "R12-P3-02",
+   "R12-P3-03",
+   "R12-P3-04",
+   "R12-P3-05",
+   "R12-P3-06",
+   "R12-P3-07",
+   "R12-P3-08",
+   "R12-P3-09",
+   "R12-P3-10",
+   "R12-P4-01",
+   "R12-P4-02",
+   "R12-P4-03",
+   "R12-P4-04",
+   "R12-P4-05",
+   "R12-P4-06",
+   "R12-P4-07",
+   "R12-P4-08",
+   "R12-P4-09",
+   "R12-P4-10",
+   "R12-P5-01",
+   "R12-P5-02",
+   "R12-P5-03",
+   "R12-P5-04",
+   "R12-P5-05",
+   "R12-P5-06",
+   "R12-P5-07",
+   "R12-P5-08",
+   "R12-P5-09",
+   "R12-P5-10"
   ]
  }
 ];
