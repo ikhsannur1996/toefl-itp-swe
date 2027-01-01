@@ -7511,6 +7511,2429 @@ const lrQuestions = [
   },
   "passage": "R02-P5",
   "highlight": null
+ },
+ {
+  "id": "R03-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The career of the scientist Karl von Frisch",
+   "The ways honeybees collect nectar and pollen",
+   "How honeybees use a dance to show where food is",
+   "Why honeybee colonies are able to live in darkness"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 introduces the waggle dance as a message about food, and paragraphs 2-4 explain how it shows direction, distance and quality and how other bees read it.",
+  "ex": {
+   "hint": "Main idea → the topic that every paragraph develops: the waggle dance as a food map",
+   "evidence": "the dance carries surprisingly precise information about where food can be found",
+   "keys": [
+    "the dance",
+    "where food can be found"
+   ],
+   "check": "Read the last sentences of paragraph 1 and the first sentence of each later paragraph.",
+   "why": "Paragraph 1 introduces the waggle dance as a message about food, and paragraphs 2-4 explain how it shows direction, distance and quality and how other bees read it.",
+   "ws": [
+    [
+     "waggle dance",
+     "the subject named in paragraph 1 and followed all the way through"
+    ],
+    [
+     "Distance is communicated",
+     "a new part of the same topic: how the dance gives distance"
+    ]
+   ],
+   "others": {
+    "0": "Von Frisch is mentioned in only one sentence; the passage is about the bees, not his career.",
+    "1": "Nectar and pollen are mentioned only in the first sentence; the passage does not explain how bees collect them.",
+    "3": "The darkness of the hive is a detail that explains how bees follow the dance, not the main topic."
+   },
+   "rule": "For a main-idea question, choose the option that covers the whole passage, not one paragraph or one detail.",
+   "trap": {
+    "bad": "The career of Karl von Frisch",
+    "badNote": "A famous name stands out, so it looks important.",
+    "good": "How the dance shows where food is",
+    "goodNote": "Every paragraph after the first is about the dance itself."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"rich patch\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "abundant area",
+   "wealthy district",
+   "bright garden",
+   "distant field"
+  ],
+  "answer": 0,
+  "explanation": "A rich patch of flowers is an area with plenty of flowers and food, so abundant area is the closest meaning.",
+  "ex": {
+   "hint": "\"rich\" + flowers → full of food (not money)",
+   "evidence": "When a forager discovers a rich patch of flowers, it does not keep the discovery to itself.",
+   "keys": [
+    "rich patch of flowers"
+   ],
+   "check": "Look at what the patch contains: flowers that give food to the colony.",
+   "why": "A rich patch of flowers is an area with plenty of flowers and food, so abundant area is the closest meaning.",
+   "ws": [
+    [
+     "find nectar and pollen",
+     "the forager is looking for food, so rich means full of food"
+    ]
+   ],
+   "others": {
+    "1": "Rich here means full of food, not full of money; the sentence is about how much the flowers offer the bees, not about people who live there.",
+    "2": "Bright describes color; the passage says nothing about how colorful the flowers are.",
+    "3": "Nothing in the sentence says the flowers are far away."
+   },
+   "rule": "For vocabulary in context, choose the meaning that fits this sentence, not the most common meaning of the word.",
+   "trap": {
+    "bad": "wealthy district",
+    "badNote": "Rich usually means having a lot of money, and a district is also a place, so it looks close.",
+    "good": "abundant area",
+    "goodNote": "Here rich describes flowers that offer a lot of food."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": "rich patch"
+ },
+ {
+  "id": "R03-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, when a bee waggles straight up the comb, the food is",
+  "options": [
+   "in the same direction as the sun",
+   "directly below the hive entrance",
+   "very close to the hive",
+   "at a right angle to the sun"
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that a straight-up waggle run means the food lies in the same direction as the sun.",
+  "ex": {
+   "hint": "straight up the comb = toward the sun",
+   "evidence": "If the bee waggles straight up the comb, the food lies in the same direction as the sun.",
+   "keys": [
+    "straight up the comb",
+    "same direction as the sun"
+   ],
+   "check": "Scan paragraph 2 for the words \"straight up\".",
+   "why": "The passage states directly that a straight-up waggle run means the food lies in the same direction as the sun.",
+   "ws": [
+    [
+     "If the bee waggles",
+     "a condition and its result: the rule for reading direction"
+    ]
+   ],
+   "others": {
+    "1": "The passage never links the upward run to a place below the hive.",
+    "2": "Food close to the hive is shown by the round dance (paragraph 3), not by an upward waggle run.",
+    "3": "An angle away from vertical means an angle away from the sun; a straight-up run means no angle at all."
+   },
+   "rule": "For a stated-detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "very close to the hive",
+    "badNote": "Closeness is discussed in the passage, so it sounds familiar.",
+    "good": "in the same direction as the sun",
+    "goodNote": "The upward run gives direction, not distance."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"resembles\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "crosses",
+   "looks like",
+   "follows",
+   "replaces"
+  ],
+  "answer": 1,
+  "explanation": "The bee's path has the shape of an 8, so resembles means looks like.",
+  "ex": {
+   "hint": "path \"resembles\" a figure eight → its shape is like an 8",
+   "evidence": "so that its path resembles a figure eight",
+   "keys": [
+    "resembles a figure eight"
+   ],
+   "check": "Picture the path: a straight run with a loop to the right and a loop to the left.",
+   "why": "The bee's path has the shape of an 8, so resembles means looks like.",
+   "ws": [
+    [
+     "turning alternately to the right and to the left",
+     "describes a shape with two loops, like the number 8"
+    ]
+   ],
+   "others": {
+    "0": "The path does not cross a figure eight; it has that shape.",
+    "2": "There is no figure eight for the bee to follow; the word compares shapes.",
+    "3": "Nothing is being replaced; the sentence describes what the path is like."
+   },
+   "rule": "Replace the word with each option and keep the one that gives the sentence the same meaning.",
+   "trap": {
+    "bad": "follows",
+    "badNote": "A path often follows something, so it sounds natural.",
+    "good": "looks like",
+    "goodNote": "The sentence compares the path's shape to an 8."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": "resembles"
+ },
+ {
+  "id": "R03-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 3 refers to",
+  "options": [
+   "the hive",
+   "the food source",
+   "each waggle run",
+   "a simpler round dance"
+  ],
+  "answer": 3,
+  "explanation": "The round dance is the noun right before \"which\", and it is the dance that tells nestmates to search nearby.",
+  "ex": {
+   "hint": "\"which tells nestmates\" → the thing that gives a message = the round dance",
+   "evidence": "foragers often perform a simpler round dance instead, which tells nestmates to search nearby without indicating an exact direction",
+   "keys": [
+    "a simpler round dance",
+    "which tells"
+   ],
+   "check": "Look at the noun just before the comma and ask what can tell nestmates something.",
+   "why": "The round dance is the noun right before \"which\", and it is the dance that tells nestmates to search nearby.",
+   "ws": [
+    [
+     ", which",
+     "a relative pronoun that points back to the noun just before it"
+    ]
+   ],
+   "others": {
+    "0": "The hive is a place; it does not tell nestmates where to search.",
+    "1": "The food source is what the bees look for, not what gives the instruction.",
+    "2": "Waggle runs show an exact direction, but the thing referred to gives no exact direction."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and choose the one that makes sense; usually it is the nearest fitting noun before it.",
+   "trap": {
+    "bad": "each waggle run",
+    "badNote": "It is also a dance movement mentioned in the same paragraph.",
+    "good": "a simpler round dance",
+    "goodNote": "The round dance gives no exact direction; a waggle run does."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": "which tells"
+ },
+ {
+  "id": "R03-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that a forager that dances weakly and repeats the pattern only a few times has probably found",
+  "options": [
+   "flowers that are very far away",
+   "a food source of fairly low quality",
+   "a patch of flowers near the hive",
+   "food in the same direction as the sun"
+  ],
+  "answer": 1,
+  "explanation": "If a very sweet source makes a bee dance more vigorously and more times, a weak, short dance suggests a source that is not very good.",
+  "ex": {
+   "hint": "strong dance = very sweet food → weak dance = less sweet food",
+   "evidence": "A bee that has found an especially sweet source dances more vigorously and repeats the pattern more times, attracting more recruits.",
+   "keys": [
+    "especially sweet source",
+    "more vigorously",
+    "more times"
+   ],
+   "check": "Find what the energy of the dance depends on, then reverse it.",
+   "why": "If a very sweet source makes a bee dance more vigorously and more times, a weak, short dance suggests a source that is not very good.",
+   "ws": [
+    [
+     "The energy of the performance also matters",
+     "energy is linked to the quality of the food"
+    ],
+    [
+     "more vigorously",
+     "the opposite, weakly, suggests the opposite quality"
+    ]
+   ],
+   "others": {
+    "0": "Distance is shown by how long each waggle run lasts, not by how weakly the bee dances.",
+    "2": "Nearby flowers are shown by a round dance; the question is about the strength of the dance.",
+    "3": "Direction comes from the angle of the run, not from its energy."
+   },
+   "rule": "An inference is not stated word for word but must follow clearly from the passage; here you reverse a stated relationship.",
+   "trap": {
+    "bad": "flowers that are very far away",
+    "badNote": "Distance and energy are in the same paragraph, so they are easy to mix up.",
+    "good": "a food source of fairly low quality",
+    "goodNote": "Energy goes with sweetness; run length goes with distance."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as ways that workers receive the dancer's message EXCEPT",
+  "options": [
+   "feeling its vibrations",
+   "watching it in the light",
+   "sensing air currents it makes",
+   "smelling the flowers on its body"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the other workers cannot simply watch the dancer because the hive is dark, so watching is the only option not given as a way they get the message.",
+  "ex": {
+   "hint": "Three senses are listed; the hive is dark, so watching is out",
+   "evidence": "They follow behind it, sensing the vibrations and air currents it produces, and they pick up the scent of the flowers clinging to its body.",
+   "keys": [
+    "vibrations",
+    "air currents",
+    "scent of the flowers"
+   ],
+   "check": "Find the sentence in paragraph 4 that lists how the workers follow the dancer and tick off each option.",
+   "why": "The passage says the other workers cannot simply watch the dancer because the hive is dark, so watching is the only option not given as a way they get the message.",
+   "ws": [
+    [
+     "cannot simply watch",
+     "tells you directly that sight is not how they get the message"
+    ]
+   ],
+   "others": {
+    "0": "Vibrations are named in paragraph 4.",
+    "2": "Air currents are named in the same sentence.",
+    "3": "The scent of the flowers clinging to the dancer's body is also named."
+   },
+   "rule": "For NOT/EXCEPT, find the three options that are in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "sensing air currents it makes",
+    "badNote": "Air currents sound unusual, so test-takers doubt it is in the passage.",
+    "good": "watching it in the light",
+    "goodNote": "The passage says the hive is dark and workers cannot simply watch."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the bees' ability to adjust their dance as the sun moves can best be described as",
+  "options": [
+   "doubtful",
+   "indifferent",
+   "amused",
+   "impressed"
+  ],
+  "answer": 3,
+  "explanation": "The author introduces the fact with \"Remarkably\" and stresses it with \"even\", which shows admiration.",
+  "ex": {
+   "hint": "\"Remarkably\" → the author is impressed",
+   "evidence": "Remarkably, the system even accounts for time, since foragers adjust the angle of their dance as the sun moves across the sky.",
+   "keys": [
+    "Remarkably",
+    "even accounts for time"
+   ],
+   "check": "Look for an opinion word placed before the fact about the sun.",
+   "why": "The author introduces the fact with \"Remarkably\" and stresses it with \"even\", which shows admiration.",
+   "ws": [
+    [
+     "Remarkably",
+     "a sentence adverb that shows admiration or surprise"
+    ],
+    [
+     "even",
+     "stresses that this ability goes beyond what you might expect"
+    ]
+   ],
+   "others": {
+    "0": "The author states the fact as true and shows no doubt about it.",
+    "1": "Words like \"Remarkably\" and \"even\" show that the author cares about the point.",
+    "2": "The author admires the ability but does not treat it as funny."
+   },
+   "rule": "For an attitude question, look for opinion words such as adverbs and adjectives that show how the author feels about the fact.",
+   "trap": {
+    "bad": "amused",
+    "badNote": "Surprise can feel like amusement.",
+    "good": "impressed",
+    "goodNote": "Remarkably signals admiration, not humor."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"compact\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "crowded",
+   "fragile",
+   "condensed",
+   "secret"
+  ],
+  "answer": 2,
+  "explanation": "The dance packs a lot of information into a few short movements, so compact here means condensed.",
+  "ex": {
+   "hint": "\"compact\" code → a lot of information in a small space",
+   "evidence": "Such a compact and flexible code is one of the most elegant examples of animal communication known to biologists.",
+   "keys": [
+    "compact and flexible code"
+   ],
+   "check": "Think of how much the short dance tells: direction, distance and quality in a few movements.",
+   "why": "The dance packs a lot of information into a few short movements, so compact here means condensed.",
+   "ws": [
+    [
+     "Such",
+     "points back to everything the dance communicates in the earlier paragraphs"
+    ]
+   ],
+   "others": {
+    "0": "Crowded means full of people or things; a code cannot be crowded.",
+    "1": "Nothing suggests that the code breaks easily; the passage praises it.",
+    "3": "The code is shared openly with nestmates, so it is not secret."
+   },
+   "rule": "Use the surrounding ideas, here the summary word \"Such\", to test which meaning of the word fits.",
+   "trap": {
+    "bad": "crowded",
+    "badNote": "Compact can describe a small, tightly packed space.",
+    "good": "condensed",
+    "goodNote": "Here compact describes information packed into a short form."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": "compact"
+ },
+ {
+  "id": "R03-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The tone of the passage as a whole can best be described as",
+  "options": [
+   "critical and skeptical",
+   "amused and informal",
+   "anxious and urgent",
+   "informative and admiring"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains the dance step by step, like a textbook, and the author calls it one of the most elegant examples of animal communication.",
+  "ex": {
+   "hint": "Facts explained clearly + \"elegant\" → informative and admiring",
+   "evidence": "Such a compact and flexible code is one of the most elegant examples of animal communication known to biologists.",
+   "keys": [
+    "most elegant examples"
+   ],
+   "check": "Notice how the author presents the facts and which opinion words appear at the end.",
+   "why": "The passage explains the dance step by step, like a textbook, and the author calls it one of the most elegant examples of animal communication.",
+   "ws": [
+    [
+     "elegant",
+     "positive judgment, shows admiration"
+    ],
+    [
+     "surprisingly precise",
+     "the author is impressed by how exact the dance is"
+    ]
+   ],
+   "others": {
+    "0": "The author never questions the research or the bees' abilities.",
+    "1": "The language is formal and academic, with no jokes.",
+    "2": "Nothing in the passage warns of a problem or calls for quick action."
+   },
+   "rule": "For overall tone, combine the style (formal or informal) with any opinion words the author uses.",
+   "trap": {
+    "bad": "amused and informal",
+    "badNote": "Bees dancing may sound playful.",
+    "good": "informative and admiring",
+    "goodNote": "The style is academic, and the judgment words are positive."
+   }
+  },
+  "passage": "R03-P1",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How tardigrades survive harsh conditions by becoming dormant",
+   "The many places on Earth where tardigrades are found",
+   "The reasons scientists sent tardigrades into orbit",
+   "The way biologists classify microscopic animals"
+  ],
+  "answer": 0,
+  "explanation": "Paragraphs 2 to 4 all explain how tardigrades get through drying, cold, radiation and space by entering and leaving the tun state, so survival through dormancy is the main idea.",
+  "ex": {
+   "hint": "Topic of every paragraph → survival through a dormant state, not one detail",
+   "evidence": "To cope with these changes, many tardigrades can enter a state called cryptobiosis, in which the signs of life almost disappear.",
+   "keys": [
+    "To cope with these changes",
+    "cryptobiosis"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they share.",
+   "why": "Paragraphs 2 to 4 all explain how tardigrades get through drying, cold, radiation and space by entering and leaving the tun state, so survival through dormancy is the main idea.",
+   "ws": [
+    [
+     "To cope with",
+     "introduces the survival strategy the rest of the passage develops"
+    ],
+    [
+     "While in the tun state",
+     "links the hardiness in paragraph 3 to the dormant form"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: their habitats appear only in paragraph 1 as background.",
+    "2": "Too narrow: the space study is one example in paragraph 3, and the passage gives no reason for it.",
+    "3": "Not discussed: the passage never explains how animals are classified."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one paragraph or one example.",
+   "trap": {
+    "bad": "The many places on Earth where tardigrades are found",
+    "badNote": "It is the first big fact in paragraph 1, so it feels like the topic.",
+    "good": "Surviving harsh conditions through dormancy",
+    "goodNote": "Paragraphs 2, 3 and 4 all return to the tun and survival."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"cling\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "flow",
+   "evaporate",
+   "stick",
+   "belong"
+  ],
+  "answer": 2,
+  "explanation": "Thin films of water that cling to moss stay attached to its surface, so \"stick\" is the closest meaning.",
+  "ex": {
+   "hint": "\"cling to mosses\" → the water holds on to the moss → stick",
+   "evidence": "Many familiar species live in the thin films of water that cling to mosses and lichens.",
+   "keys": [
+    "cling to mosses and lichens"
+   ],
+   "check": "Replace the word with each option and see which keeps the meaning of the sentence.",
+   "why": "Thin films of water that cling to moss stay attached to its surface, so \"stick\" is the closest meaning.",
+   "ws": [
+    [
+     "thin films of water",
+     "water resting on a surface, holding on to it"
+    ]
+   ],
+   "others": {
+    "0": "\"Flow\" means move along; a thin film that stays on moss is not moving.",
+    "1": "\"Evaporate\" is what the water later does when the moss dries, not what \"cling\" means.",
+    "3": "\"Belong\" means be owned by or be part of; it does not fit \"water that belong to mosses\" here."
+   },
+   "rule": "For vocabulary questions, use the words around the target and test each option in the sentence.",
+   "trap": {
+    "bad": "evaporate",
+    "badNote": "The next sentence talks about moss becoming dry, so water leaving seems related.",
+    "good": "stick",
+    "goodNote": "Water that clings stays on the surface."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": "cling"
+ },
+ {
+  "id": "R03-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, mosses and lichens are difficult habitats because",
+  "options": [
+   "they provide very little food",
+   "they grow only on mountaintops",
+   "they contain many predators",
+   "their moisture can change quickly"
+  ],
+  "answer": 3,
+  "explanation": "The passage says these habitats are unstable because moss can be wet one day and dry the next, so the problem is how quickly their moisture changes.",
+  "ex": {
+   "hint": "\"far from stable\" + \"soaked ... one day and completely dry the next\" → moisture changes fast",
+   "evidence": "Such habitats are far from stable, since a clump of moss may be soaked by rain one day and completely dry the next.",
+   "keys": [
+    "far from stable",
+    "soaked by rain one day and completely dry the next"
+   ],
+   "check": "Find the sentence right after mosses and lichens are named and look for the reason word \"since\".",
+   "why": "The passage says these habitats are unstable because moss can be wet one day and dry the next, so the problem is how quickly their moisture changes.",
+   "ws": [
+    [
+     "since",
+     "gives the reason the habitats are unstable"
+    ],
+    [
+     "far from stable",
+     "signals a difficulty"
+    ]
+   ],
+   "others": {
+    "0": "Food is never mentioned in the passage.",
+    "1": "Mountaintops are named as one place tardigrades live, not as the only place moss grows.",
+    "2": "Predators are never mentioned in the passage."
+   },
+   "rule": "A stated detail answer restates what the passage says directly; reject options that add facts the passage does not give.",
+   "trap": {
+    "bad": "they grow only on mountaintops",
+    "badNote": "\"mountaintops\" appears in the same paragraph, so the word looks familiar.",
+    "good": "their moisture can change quickly",
+    "goodNote": "The \"since\" clause gives wet one day, dry the next."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dormant\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "damaged",
+   "inactive",
+   "frozen",
+   "hidden"
+  ],
+  "answer": 1,
+  "explanation": "The tardigrade's metabolism almost stops and it later \"begins moving again,\" so during this time it is inactive.",
+  "ex": {
+   "hint": "metabolism \"difficult to measure\" + later \"begin moving again\" → dormant = inactive",
+   "evidence": "In this condition, a tardigrade may remain dormant for years. When water returns, it can rehydrate and begin moving again within a few hours.",
+   "keys": [
+    "remain dormant for years",
+    "begin moving again"
+   ],
+   "check": "Look at what happens before and after the word: is the animal doing anything?",
+   "why": "The tardigrade's metabolism almost stops and it later \"begins moving again,\" so during this time it is inactive.",
+   "ws": [
+    [
+     "begin moving again",
+     "shows that before this it was not active"
+    ],
+    [
+     "In this condition",
+     "refers back to the near-stopped metabolism"
+    ]
+   ],
+   "others": {
+    "0": "The animal is not harmed; it recovers within hours when water returns.",
+    "2": "The condition described is dryness, not freezing; cold is discussed only in paragraph 3.",
+    "3": "Nothing says the tun is hidden; the word describes its activity, not its location."
+   },
+   "rule": "Use contrast clues: if the next sentence says something starts again, the target word often means it had stopped.",
+   "trap": {
+    "bad": "frozen",
+    "badNote": "Tardigrades survive cold, so \"frozen\" seems to fit dormancy.",
+    "good": "inactive",
+    "goodNote": "The paragraph is about drying out and slowing down, not ice."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": "dormant"
+ },
+ {
+  "id": "R03-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it can rehydrate\" in paragraph 2 refers to",
+  "options": [
+   "water",
+   "this condition",
+   "its metabolism",
+   "a tardigrade"
+  ],
+  "answer": 3,
+  "explanation": "Only a living animal can take water back in and start moving again, and the nearest such noun is \"a tardigrade\" in the sentence before.",
+  "ex": {
+   "hint": "Who can \"rehydrate and begin moving again\"? → a tardigrade",
+   "evidence": "In this condition, a tardigrade may remain dormant for years. When water returns, it can rehydrate and begin moving again within a few hours.",
+   "keys": [
+    "a tardigrade",
+    "it can rehydrate and begin moving again"
+   ],
+   "check": "Put each option in place of \"it\" and check which one can both rehydrate and move.",
+   "why": "Only a living animal can take water back in and start moving again, and the nearest such noun is \"a tardigrade\" in the sentence before.",
+   "ws": [
+    [
+     "When water returns",
+     "water is the thing that comes back, not the thing that rehydrates"
+    ]
+   ],
+   "others": {
+    "0": "Water is what returns; water cannot rehydrate itself or begin moving.",
+    "1": "A condition cannot move; \"this condition\" is the state the animal leaves.",
+    "2": "Metabolism is mentioned earlier, but a metabolism does not rehydrate or walk."
+   },
+   "rule": "For reference questions, the antecedent must agree in number and make sense with the verb that follows the pronoun.",
+   "trap": {
+    "bad": "water",
+    "badNote": "\"water\" is the closest noun, right before \"it\".",
+    "good": "a tardigrade",
+    "goodNote": "Only the animal can rehydrate and begin moving."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": "it can rehydrate"
+ },
+ {
+  "id": "R03-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a condition that dried tardigrades can survive?",
+  "options": [
+   "Extreme cold",
+   "Strong radiation",
+   "Very salty water",
+   "The vacuum of space"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 lists cold close to absolute zero, radiation and the vacuum of space; salty water is never mentioned.",
+  "ex": {
+   "hint": "Check each option in paragraph 3: cold ✓, radiation ✓, space ✓, salt ✗",
+   "evidence": "Experiments show that they can endure temperatures close to absolute zero as well as doses of radiation far stronger than those that would kill a human. In one well-known study, dried tardigrades were carried into orbit and exposed to the vacuum of space.",
+   "keys": [
+    "temperatures close to absolute zero",
+    "doses of radiation",
+    "vacuum of space"
+   ],
+   "check": "Scan paragraph 3 and tick off each condition the passage lists.",
+   "why": "Paragraph 3 lists cold close to absolute zero, radiation and the vacuum of space; salty water is never mentioned.",
+   "ws": [
+    [
+     "as well as",
+     "adds a second condition to the list"
+    ],
+    [
+     "In one well-known study",
+     "adds a third condition, space"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: \"temperatures close to absolute zero\" is extreme cold.",
+    "1": "Mentioned: \"doses of radiation far stronger than those that would kill a human.\"",
+    "3": "Mentioned: dried tardigrades were \"exposed to the vacuum of space.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "The vacuum of space",
+    "badNote": "Space sounds the most extreme, so it feels like something no animal could survive.",
+    "good": "Very salty water",
+    "goodNote": "Salt is the only option never named in the passage."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that in the space study",
+  "options": [
+   "all of the tardigrades were active during the flight",
+   "not all of the tardigrades survived the exposure",
+   "the return to Earth harmed the tardigrades more than space",
+   "most of the tardigrades produced offspring in orbit"
+  ],
+  "answer": 1,
+  "explanation": "If only some of the tardigrades revived, the others did not, so not every animal survived the trip.",
+  "ex": {
+   "hint": "\"some of them revived\" → others did not",
+   "evidence": "After returning to Earth, some of them revived, and a few even produced healthy offspring.",
+   "keys": [
+    "some of them revived",
+    "a few"
+   ],
+   "check": "Notice limiting words such as \"some\" and \"a few\".",
+   "why": "If only some of the tardigrades revived, the others did not, so not every animal survived the trip.",
+   "ws": [
+    [
+     "some",
+     "only part of the group"
+    ],
+    [
+     "a few even",
+     "an even smaller part, a surprising extra"
+    ]
+   ],
+   "others": {
+    "0": "The passage says \"dried tardigrades\" were sent, so they were in the tun state, not active.",
+    "2": "The passage does not compare harm from the return with harm from space.",
+    "3": "Only \"a few\" had offspring, and this happened \"after returning to Earth,\" not in orbit."
+   },
+   "rule": "An inference must follow from the exact words; quantity words like \"some\" and \"a few\" often carry the inference.",
+   "trap": {
+    "bad": "most of the tardigrades produced offspring in orbit",
+    "badNote": "The offspring detail is memorable and appears in the same sentence.",
+    "good": "not all of them survived",
+    "goodNote": "\"Some\" revived means the rest did not."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe an experiment carried out beyond Earth's atmosphere?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "The only experiment outside Earth's atmosphere is the orbit study, which is described in paragraph 3.",
+  "ex": {
+   "hint": "\"carried into orbit\" → space experiment → paragraph 3",
+   "evidence": "In one well-known study, dried tardigrades were carried into orbit and exposed to the vacuum of space.",
+   "keys": [
+    "carried into orbit",
+    "vacuum of space"
+   ],
+   "check": "Look for words about orbit or space and note which paragraph holds them.",
+   "why": "The only experiment outside Earth's atmosphere is the orbit study, which is described in paragraph 3.",
+   "ws": [
+    [
+     "In one well-known study",
+     "introduces a specific experiment"
+    ],
+    [
+     "carried into orbit",
+     "the experiment took place beyond the atmosphere"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes where tardigrades live on Earth, from mountaintops to ocean floors.",
+    "1": "Paragraph 2 explains the tun and cryptobiosis; it describes no experiment.",
+    "3": "Paragraph 4 discusses protective molecules and research interest, not a space experiment."
+   },
+   "rule": "For location questions, match the key idea of the question to one clear signal phrase in a paragraph.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "Paragraph 4 talks about radiation and research, which sound like space science.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 mentions orbit."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that a tardigrade is most likely to be killed by harsh conditions when it",
+  "options": [
+   "meets them while it is still active",
+   "has built up a supply of trehalose",
+   "has already curled into a tun",
+   "is exposed to them in orbit"
+  ],
+  "answer": 0,
+  "explanation": "The passage says active tardigrades are fragile and die when they cannot form a tun in time, so harsh conditions are most dangerous while the animal is still active.",
+  "ex": {
+   "hint": "\"Active tardigrades are fairly fragile\" → danger comes before the tun forms",
+   "evidence": "Active tardigrades are fairly fragile, and many die if their surroundings dry too quickly for a tun to form.",
+   "keys": [
+    "Active tardigrades are fairly fragile",
+    "dry too quickly for a tun to form"
+   ],
+   "check": "Find the sentence that contrasts active tardigrades with tardigrades in the tun state.",
+   "why": "The passage says active tardigrades are fragile and die when they cannot form a tun in time, so harsh conditions are most dangerous while the animal is still active.",
+   "ws": [
+    [
+     "however",
+     "marks the contrast: they survive but do not thrive"
+    ],
+    [
+     "Active tardigrades",
+     "the state that is weak"
+    ],
+    [
+     "too quickly",
+     "the animal has no time to protect itself"
+    ]
+   ],
+   "others": {
+    "1": "Trehalose is described as a protective sugar, so building it up would make survival more likely, not less.",
+    "2": "The tun is the hardy state described in paragraph 3, so it protects the animal.",
+    "3": "The orbit study used dried tardigrades, and some of them survived."
+   },
+   "rule": "For inference questions, combine two stated facts and choose the option that must be true, not one that merely sounds related.",
+   "trap": {
+    "bad": "is exposed to them in orbit",
+    "badNote": "Space sounds like the harshest place, so it seems the most deadly.",
+    "good": "still active",
+    "goodNote": "Paragraph 4 says active tardigrades are fragile."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "possible uses of tardigrade molecules to preserve medicines",
+   "the origin of the nickname \"water bears\"",
+   "other small animals that live in moss",
+   "the way tardigrades find food and mates"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying that scientists who store vaccines are interested in how tardigrades keep living material intact, so the next paragraph most likely explains such uses.",
+  "ex": {
+   "hint": "Last sentence → interest from scientists who store vaccines → next: practical uses",
+   "evidence": "an idea that has attracted attention from scientists who develop ways to store vaccines and other delicate medical products",
+   "keys": [
+    "store vaccines",
+    "delicate medical products"
+   ],
+   "check": "Read the last sentence of the passage and ask what topic it opens.",
+   "why": "The passage ends by saying that scientists who store vaccines are interested in how tardigrades keep living material intact, so the next paragraph most likely explains such uses.",
+   "ws": [
+    [
+     "For this reason",
+     "leads to the final new idea"
+    ],
+    [
+     "has attracted attention from",
+     "points to a new group and a new topic to be developed"
+    ]
+   ],
+   "others": {
+    "1": "The nickname was already explained in paragraph 1, so it would not come next.",
+    "2": "Other moss animals are never mentioned, and the passage has moved far from habitats.",
+    "3": "Food and mates are not mentioned anywhere, and the last sentence does not lead there."
+   },
+   "rule": "The following topic is usually the new idea introduced in the passage's final sentence.",
+   "trap": {
+    "bad": "the origin of the nickname \"water bears\"",
+    "badNote": "It is a memorable fact from the beginning of the passage.",
+    "good": "uses of tardigrade molecules to preserve medicines",
+    "goodNote": "The final sentence introduces vaccine storage."
+   }
+  },
+  "passage": "R03-P2",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why some butterflies feed on poisonous plants",
+   "The career of Henry Walter Bates in the Amazon",
+   "Two ways butterflies benefit from resembling other species",
+   "How birds find butterflies in tropical forests"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 announces two explanations of mimicry, paragraphs 2 and 3 describe Batesian and Müllerian mimicry, and paragraph 4 compares them, so the whole passage is about butterflies gaining protection by looking like other species.",
+  "ex": {
+   "hint": "Main idea → the idea that runs through every paragraph: two kinds of mimicry",
+   "evidence": "their observations led to two classic explanations of mimicry",
+   "keys": [
+    "two classic explanations of mimicry"
+   ],
+   "check": "Read the last sentence of paragraph 1 and the first sentence of each later paragraph.",
+   "why": "Paragraph 1 announces two explanations of mimicry, paragraphs 2 and 3 describe Batesian and Müllerian mimicry, and paragraph 4 compares them, so the whole passage is about butterflies gaining protection by looking like other species.",
+   "ws": [
+    [
+     "two classic explanations",
+     "the passage will present two ideas"
+    ],
+    [
+     "The first",
+     "paragraph 2 gives the first idea"
+    ],
+    [
+     "a different explanation",
+     "paragraph 3 gives the second idea"
+    ]
+   ],
+   "others": {
+    "0": "Toxic plants are mentioned only briefly as the source of the chemicals; they are a detail, not the topic.",
+    "1": "Bates is discussed in one paragraph only, and his career is not described; too narrow.",
+    "3": "The passage explains how birds learn to avoid patterns, not how they find butterflies."
+   },
+   "rule": "For a main idea question, choose the answer that covers all the paragraphs, not just one detail or one paragraph.",
+   "trap": {
+    "bad": "The career of Henry Walter Bates",
+    "badNote": "His name and the Amazon stand out in paragraph 2, so the option looks familiar.",
+    "good": "Two ways of benefiting from resemblance",
+    "goodNote": "Bates is only one half of the passage; Müller and the comparison fill the rest."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in the phrase \"their caterpillars\" in paragraph 1 refers to",
+  "options": [
+   "birds and other predators",
+   "the plants",
+   "species that contain bitter or toxic chemicals",
+   "bold patterns"
+  ],
+  "answer": 2,
+  "explanation": "Only butterfly species have caterpillars; the caterpillars of these toxic species eat the plants and take in the chemicals.",
+  "ex": {
+   "hint": "\"their caterpillars\" → whose young? → the butterfly species",
+   "evidence": "Species that contain bitter or toxic chemicals, often absorbed from the plants their caterpillars eat",
+   "keys": [
+    "Species that contain bitter or toxic chemicals",
+    "their caterpillars"
+   ],
+   "check": "Find the plural noun before \"their\" that can have caterpillars.",
+   "why": "Only butterfly species have caterpillars; the caterpillars of these toxic species eat the plants and take in the chemicals.",
+   "ws": [
+    [
+     "their caterpillars",
+     "the owner must be something that produces caterpillars"
+    ],
+    [
+     "absorbed from the plants",
+     "the plants are what is eaten, not the owner"
+    ]
+   ],
+   "others": {
+    "0": "Birds and predators do not have caterpillars; they eat the butterflies.",
+    "1": "The plants are eaten by the caterpillars; \"their\" is not the plants' caterpillars.",
+    "3": "Patterns are colors on the wings and cannot have caterpillars."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "the plants",
+    "badNote": "\"the plants\" is the noun right before \"their\", so it looks like the closest antecedent.",
+    "good": "the toxic species",
+    "goodNote": "Plants do not have caterpillars; only the toxic butterfly species do."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": "their caterpillars"
+ },
+ {
+  "id": "R03-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exploited\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "discovered",
+   "used to advantage",
+   "ignored",
+   "tested"
+  ],
+  "answer": 1,
+  "explanation": "Mimics profit from the fact that birds have learned to avoid a pattern, so the lesson is used to their advantage.",
+  "ex": {
+   "hint": "\"this lesson could be exploited\" → other species can use the birds' lesson for their own benefit",
+   "evidence": "naturalists exploring tropical forests realized that this lesson could be exploited",
+   "keys": [
+    "this lesson could be exploited"
+   ],
+   "check": "Ask what other butterflies can do with a lesson that birds have learned.",
+   "why": "Mimics profit from the fact that birds have learned to avoid a pattern, so the lesson is used to their advantage.",
+   "ws": [
+    [
+     "this lesson",
+     "the birds' learned avoidance"
+    ],
+    [
+     "mimicry",
+     "copying a pattern to get protection"
+    ]
+   ],
+   "others": {
+    "0": "It was the naturalists who discovered something; the lesson itself is not discovered but used.",
+    "2": "Ignoring the lesson would give no protection; the opposite of the idea.",
+    "3": "Nothing in the sentence is about testing the lesson."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and choose the one that keeps the meaning of the sentence and paragraph.",
+   "trap": {
+    "bad": "discovered",
+    "badNote": "\"realized\" is in the same sentence, so an idea of finding something seems to fit.",
+    "good": "used to advantage",
+    "goodNote": "Paragraph 2 shows mimics gaining protection from the lesson."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": "exploited"
+ },
+ {
+  "id": "R03-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, Batesian mimicry works best when",
+  "options": [
+   "the mimics are rare compared with their models",
+   "the mimic and the model are closely related",
+   "predators have never tasted the model",
+   "the mimic tastes worse than the model"
+  ],
+  "answer": 0,
+  "explanation": "The passage says mimics should be scarce compared with the models they copy; if they become too common, birds ignore the signal.",
+  "ex": {
+   "hint": "\"works best when\" → scan paragraph 2 for the same words",
+   "evidence": "The arrangement works best when mimics are scarce relative to the species they copy.",
+   "keys": [
+    "works best when",
+    "scarce relative to the species they copy"
+   ],
+   "check": "Look for the phrase \"works best\" in paragraph 2.",
+   "why": "The passage says mimics should be scarce compared with the models they copy; if they become too common, birds ignore the signal.",
+   "ws": [
+    [
+     "works best when",
+     "the condition for success follows"
+    ],
+    [
+     "too common",
+     "the opposite condition makes it fail"
+    ]
+   ],
+   "others": {
+    "1": "The passage says the model species are unrelated to the mimics.",
+    "2": "Predators must taste the model to learn the warning; the system depends on that.",
+    "3": "In Batesian mimicry the mimic is harmless and palatable, not worse-tasting."
+   },
+   "rule": "For a stated detail question, find the words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "closely related",
+    "badNote": "Resemblance suggests family ties, so it feels logical.",
+    "good": "mimics are rare",
+    "goodNote": "\"scarce relative to the species they copy\" = rare compared with their models."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"retain\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "abandon",
+   "keep",
+   "exaggerate",
+   "share"
+  ],
+  "answer": 1,
+  "explanation": "The males are not mimics, so they still have the coloring their ancestors had; they keep it.",
+  "ex": {
+   "hint": "females change, while males retain the old coloring → males keep it",
+   "evidence": "only the females are mimics, while the males retain the coloring of their ancestors",
+   "keys": [
+    "while the males retain the coloring of their ancestors"
+   ],
+   "check": "Notice the contrast word \"while\": females change, males do not.",
+   "why": "The males are not mimics, so they still have the coloring their ancestors had; they keep it.",
+   "ws": [
+    [
+     "while",
+     "contrast between females and males"
+    ],
+    [
+     "their ancestors",
+     "the older, original coloring"
+    ]
+   ],
+   "others": {
+    "0": "Abandoning the old coloring is what the mimic females did, not the males.",
+    "2": "Nothing says the males make the coloring stronger.",
+    "3": "The sentence is not about sharing coloring with another group."
+   },
+   "rule": "For vocabulary in context, use contrast words such as \"while\" or \"but\" to see whether the word means change or no change.",
+   "trap": {
+    "bad": "abandon",
+    "badNote": "The sentence is about change, so a change word seems to fit.",
+    "good": "keep",
+    "goodNote": "The contrast with the mimic females shows the males did not change."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": "retain"
+ },
+ {
+  "id": "R03-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a distasteful model in Batesian mimicry",
+  "options": [
+   "actively seeks out its mimics",
+   "is always more common than its predators",
+   "benefits as much as its mimic does",
+   "would be better protected if it had fewer mimics"
+  ],
+  "answer": 3,
+  "explanation": "Each tasty mimic a bird eats weakens the warning that protects the model, so with fewer mimics the model's warning would be learned faster and protect it better.",
+  "ex": {
+   "hint": "model \"gains nothing and may even suffer\" → mimics hurt it → fewer mimics = better for it",
+   "evidence": "while the model gains nothing and may even suffer, since predators that eat a tasty mimic are slower to learn the warning",
+   "keys": [
+    "may even suffer",
+    "slower to learn the warning"
+   ],
+   "check": "Find what the passage says happens to the model, not the mimic.",
+   "why": "Each tasty mimic a bird eats weakens the warning that protects the model, so with fewer mimics the model's warning would be learned faster and protect it better.",
+   "ws": [
+    [
+     "gains nothing",
+     "no benefit for the model"
+    ],
+    [
+     "may even suffer",
+     "the mimic can harm the model"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests the model looks for its mimics.",
+    "1": "The passage compares mimics with models, not models with predators.",
+    "2": "The model \"gains nothing\", so it does not benefit as much as the mimic."
+   },
+   "rule": "For an inference question, choose the idea that must follow from the stated facts, without going beyond them.",
+   "trap": {
+    "bad": "benefits as much as its mimic",
+    "badNote": "In Müllerian mimicry all species benefit, and the two types are easy to mix up.",
+    "good": "better off with fewer mimics",
+    "goodNote": "\"gains nothing and may even suffer\" shows the mimics cost the model."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to Müller's explanation, distasteful species benefit from sharing a pattern because",
+  "options": [
+   "predators cannot see a shared pattern clearly",
+   "a shared pattern makes each species taste worse",
+   "the species can then feed on the same plants",
+   "the losses caused by predators' learning are spread out"
+  ],
+  "answer": 3,
+  "explanation": "Birds must kill some butterflies while they learn; when several species share one pattern, those deaths are divided among them, so each species loses fewer.",
+  "ex": {
+   "hint": "\"this cost is divided among them\" → fewer deaths for each species",
+   "evidence": "When two or more distasteful species share the same pattern, this cost is divided among them, so each species loses fewer members.",
+   "keys": [
+    "this cost is divided among them",
+    "each species loses fewer members"
+   ],
+   "check": "Find what \"this cost\" means in the sentence before it.",
+   "why": "Birds must kill some butterflies while they learn; when several species share one pattern, those deaths are divided among them, so each species loses fewer.",
+   "ws": [
+    [
+     "this cost",
+     "the butterflies killed while predators learn"
+    ],
+    [
+     "divided among them",
+     "the loss is shared"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about predators failing to see the pattern; they learn it.",
+    "1": "Sharing a pattern does not change taste; the species are already distasteful.",
+    "2": "Food plants are not part of Müller's explanation."
+   },
+   "rule": "For a stated detail question, follow \"this\" or \"that\" back to the earlier sentence to understand the detail fully.",
+   "trap": {
+    "bad": "makes each species taste worse",
+    "badNote": "The paragraph is about distasteful species, so taste words seem relevant.",
+    "good": "losses are spread out",
+    "goodNote": "\"divided among them\" = spread across species."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned about Heliconius butterflies?",
+  "options": [
+   "Their caterpillars feed on milkweed.",
+   "They live in Central and South America.",
+   "Species that are not closely related match one another.",
+   "Their patterns differ from one region to another."
+  ],
+  "answer": 0,
+  "explanation": "The Heliconius sentence mentions their range, matching between unrelated species and regional changes in pattern; milkweed is mentioned only for the monarch.",
+  "ex": {
+   "hint": "Check each option against the Heliconius sentence; milkweed belongs to the monarch in paragraph 4",
+   "evidence": "The Heliconius butterflies of Central and South America provide a striking example: species that are not closely related match one another precisely, and where the pattern of one species changes from region to region, the pattern of its partner changes as well.",
+   "keys": [
+    "Central and South America",
+    "not closely related match one another",
+    "changes from region to region"
+   ],
+   "check": "Find the one sentence about Heliconius and tick off the three options it mentions.",
+   "why": "The Heliconius sentence mentions their range, matching between unrelated species and regional changes in pattern; milkweed is mentioned only for the monarch.",
+   "ws": [
+    [
+     "Heliconius",
+     "the only place these butterflies are described"
+    ],
+    [
+     "milkweed",
+     "belongs to the monarch, a different butterfly"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"The Heliconius butterflies of Central and South America\".",
+    "2": "Stated: \"species that are not closely related match one another precisely\".",
+    "3": "Stated: \"the pattern of one species changes from region to region\"."
+   },
+   "rule": "For a NOT/EXCEPT question, find the three options the passage does state; the remaining option is the answer.",
+   "trap": {
+    "bad": "Their patterns differ from one region to another.",
+    "badNote": "The passage says the pattern \"changes from region to region\", not \"differs\", so some readers think this is not mentioned.",
+    "good": "Their caterpillars feed on milkweed.",
+    "goodNote": "Milkweed is in the passage, but it is food for the monarch, not for Heliconius."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the viceroy in paragraph 4?",
+  "options": [
+   "To describe a butterfly that Bates collected in the Amazon",
+   "To explain how milkweed makes butterflies toxic",
+   "To show that a case once thought Batesian may be partly Müllerian",
+   "To argue that Batesian mimicry does not really exist"
+  ],
+  "answer": 2,
+  "explanation": "The viceroy was long cited as a Batesian mimic, but experiments showed it is distasteful too, so it illustrates how a case can fall between the two categories.",
+  "ex": {
+   "hint": "paragraph 4 topic: real cases do not fit one category → viceroy = an example of that",
+   "evidence": "Later feeding experiments, however, showed that viceroys can themselves be unpleasant to birds, suggesting that the relationship is at least partly Müllerian.",
+   "keys": [
+    "however",
+    "at least partly Müllerian"
+   ],
+   "check": "Read the first sentence of paragraph 4 to see what the viceroy is an example of.",
+   "why": "The viceroy was long cited as a Batesian mimic, but experiments showed it is distasteful too, so it illustrates how a case can fall between the two categories.",
+   "ws": [
+    [
+     "do not always fall neatly",
+     "an example of a mixed case will follow"
+    ],
+    [
+     "however",
+     "the old view was changed"
+    ]
+   ],
+   "others": {
+    "0": "The viceroy is North American; the passage does not link it to Bates's Amazon work.",
+    "1": "Milkweed is mentioned only to describe the monarch, not explained.",
+    "3": "Too strong: the author says the relationship is \"partly\" Müllerian and still treats Batesian mimicry as real."
+   },
+   "rule": "For an author's purpose question, ask what general point the example supports, usually stated just before it.",
+   "trap": {
+    "bad": "Batesian mimicry does not exist",
+    "badNote": "The example weakens one famous Batesian case, so it seems to attack the idea itself.",
+    "good": "a Batesian case may be partly Müllerian",
+    "goodNote": "\"at least partly\" shows a mixed case, not a rejection."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the ideas of Bates and Müller can best be described as",
+  "options": [
+   "respectful, while noting that real cases can blur them",
+   "dismissive, since both ideas have been disproved",
+   "doubtful about whether mimicry occurs at all",
+   "enthusiastic about Batesian mimicry only"
+  ],
+  "answer": 0,
+  "explanation": "The author calls the patterns Bates and Müller described some of the clearest examples of natural selection, yet also says real cases lie on a continuum; that is respect with a qualification.",
+  "ex": {
+   "hint": "\"remain among the clearest demonstrations\" = praise; \"continuum\" = the categories overlap",
+   "evidence": "Because palatability varies among species and even among individuals, many biologists now view the two forms of mimicry as ends of a continuum rather than as separate boxes. Either way, the patterns first described by Bates and Müller remain among the clearest demonstrations of natural selection acting on appearance.",
+   "keys": [
+    "ends of a continuum",
+    "remain among the clearest demonstrations"
+   ],
+   "check": "Look at the author's final sentence, where opinions usually appear.",
+   "why": "The author calls the patterns Bates and Müller described some of the clearest examples of natural selection, yet also says real cases lie on a continuum; that is respect with a qualification.",
+   "ws": [
+    [
+     "Either way",
+     "the author's overall judgment follows"
+    ],
+    [
+     "the clearest demonstrations",
+     "a positive evaluation"
+    ]
+   ],
+   "others": {
+    "1": "The author says the ideas remain among the clearest demonstrations; nothing was disproved.",
+    "2": "The author treats mimicry as a well-observed fact, not something doubtful.",
+    "3": "Both Bates and Müller are praised together in the final sentence."
+   },
+   "rule": "For a tone question, look for evaluative words (clearest, striking, neatly) and choose the option that matches both the praise and any limits the author adds.",
+   "trap": {
+    "bad": "dismissive, since both ideas have been disproved",
+    "badNote": "Paragraph 4 says real cases do not fit neatly, which can sound like criticism.",
+    "good": "respectful, with a qualification",
+    "goodNote": "\"Either way\" introduces continued praise after the qualification."
+   }
+  },
+  "passage": "R03-P3",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "A widespread partnership between plant roots and soil fungi",
+   "The ways in which fungi cause disease in forest trees",
+   "How the earliest plants first moved from water onto land",
+   "Methods of increasing crop yields with phosphate fertilizer"
+  ],
+  "answer": 0,
+  "explanation": "All four paragraphs describe the mycorrhizal association: what it is, what is traded, its two forms, and its debated and practical importance.",
+  "ex": {
+   "hint": "Topic in paragraph 1 → every later paragraph develops the root-fungus partnership",
+   "evidence": "The roots of the great majority of land plants are joined to the threadlike bodies of certain soil fungi, forming a combined structure called a mycorrhiza",
+   "keys": [
+    "great majority of land plants",
+    "soil fungi",
+    "mycorrhiza"
+   ],
+   "check": "Read the first paragraph, then check that each later paragraph (exchange, two types, debate and farming) is about the same subject.",
+   "why": "All four paragraphs describe the mycorrhizal association: what it is, what is traded, its two forms, and its debated and practical importance.",
+   "ws": [
+    [
+     "partnership",
+     "the central subject of the passage"
+    ],
+    [
+     "Far from being a curiosity",
+     "the author stresses how common it is"
+    ]
+   ],
+   "others": {
+    "1": "The fungi help plants, even increasing resistance to root pathogens; disease is not the topic.",
+    "2": "Early land plants are mentioned in only one sentence of paragraph 1 as supporting evidence.",
+    "3": "Fertilizer appears only in paragraph 4, and there it harms the partnership; this is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage. Reject options that match only one sentence or one paragraph.",
+   "trap": {
+    "bad": "How the earliest plants moved onto land",
+    "badNote": "It comes from the striking fossil sentence at the end of paragraph 1.",
+    "good": "A widespread root-fungus partnership",
+    "goodNote": "It is the one idea that runs through all four paragraphs."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"strikingly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "slightly",
+   "recently",
+   "remarkably",
+   "occasionally"
+  ],
+  "answer": 2,
+  "explanation": "The similarity is strong enough to serve as evidence, so \"strikingly\" means to a notable degree, that is, remarkably.",
+  "ex": {
+   "hint": "\"strikingly similar\" → so similar that it catches attention → remarkably",
+   "evidence": "contain fungal structures strikingly similar to modern mycorrhizae, which suggests that the alliance may have helped plants",
+   "keys": [
+    "strikingly similar",
+    "which suggests"
+   ],
+   "check": "Ask how similar the fossils must be if they are used as proof that the alliance is ancient.",
+   "why": "The similarity is strong enough to serve as evidence, so \"strikingly\" means to a notable degree, that is, remarkably.",
+   "ws": [
+    [
+     "which suggests",
+     "the similarity is strong enough to be evidence"
+    ]
+   ],
+   "others": {
+    "0": "\"Slightly\" is the opposite: a slight similarity would not support the conclusion.",
+    "1": "The word describes degree, not time; the fossils are about 400 million years old.",
+    "3": "\"Occasionally\" describes frequency, which does not fit with \"similar.\""
+   },
+   "rule": "For vocabulary items, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "slightly",
+    "badNote": "Some readers guess a cautious meaning for an adverb before an adjective.",
+    "good": "remarkably",
+    "goodNote": "The similarity is used as proof, so it must be strong."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": "strikingly"
+ },
+ {
+  "id": "R03-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why is phosphorus hard for roots to obtain without help?",
+  "options": [
+   "It dissolves too quickly in water for roots to hold it.",
+   "It is found only deep below the zone that roots reach.",
+   "It moves so slowly that the supply near a root runs out.",
+   "It is absorbed first by root pathogens in the soil."
+  ],
+  "answer": 2,
+  "explanation": "The passage says phosphorus moves slowly through soil, so roots soon use up what lies around them; the option restates this with \"runs out.\"",
+  "ex": {
+   "hint": "Find \"phosphorus\" in paragraph 2 → \"moves so slowly ... exhaust the supply\"",
+   "evidence": "particularly phosphorus, which moves so slowly through soil that roots alone quickly exhaust the supply around them",
+   "keys": [
+    "moves so slowly",
+    "exhaust the supply around them"
+   ],
+   "check": "Scan paragraph 2 for the word \"phosphorus\" and read the clause that follows it.",
+   "why": "The passage says phosphorus moves slowly through soil, so roots soon use up what lies around them; the option restates this with \"runs out.\"",
+   "ws": [
+    [
+     "which moves so slowly",
+     "the reason clause"
+    ],
+    [
+     "roots alone",
+     "without the fungus"
+    ]
+   ],
+   "others": {
+    "0": "The passage says phosphorus moves slowly, not that it dissolves or moves quickly.",
+    "1": "The problem is the area around the root, not depth; depth is never mentioned.",
+    "3": "Pathogens appear later in the paragraph, but they are not linked to phosphorus."
+   },
+   "rule": "For stated-detail questions, locate the key word and choose the option that paraphrases the exact sentence, not one built from nearby words.",
+   "trap": {
+    "bad": "It is absorbed first by root pathogens",
+    "badNote": "\"Root pathogens\" appears in the same paragraph.",
+    "good": "The supply near a root runs out",
+    "goodNote": "\"Exhaust the supply around them\" means the same thing."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in paragraph 2 refers to",
+  "options": [
+   "the supply",
+   "the fungus",
+   "phosphorus",
+   "the root"
+  ],
+  "answer": 1,
+  "explanation": "The fungus is the subject that absorbs the nutrients, and it then passes some of them to its host plant; a fungus, not a mineral or a root, has a host.",
+  "ex": {
+   "hint": "\"It then delivers ... to its host\" → only the fungus has a host",
+   "evidence": "Through this web, the fungus absorbs water and minerals, particularly phosphorus, which moves so slowly through soil that roots alone quickly exhaust the supply around them. It then delivers a portion of these nutrients to its host.",
+   "keys": [
+    "the fungus absorbs",
+    "It then delivers",
+    "to its host"
+   ],
+   "check": "Find the subject of the previous main clause and test each option in place of \"It.\"",
+   "why": "The fungus is the subject that absorbs the nutrients, and it then passes some of them to its host plant; a fungus, not a mineral or a root, has a host.",
+   "ws": [
+    [
+     "then",
+     "continues the action of the same subject"
+    ],
+    [
+     "its host",
+     "the partner of the fungus"
+    ]
+   ],
+   "others": {
+    "0": "\"The supply\" is what roots exhaust; a supply cannot deliver nutrients to a host.",
+    "2": "Phosphorus is one of the nutrients delivered, so it cannot be the one delivering them.",
+    "3": "The root belongs to the host plant; it receives nutrients rather than delivering them to a host."
+   },
+   "rule": "A pronoun usually refers to the subject of the preceding clause; confirm by substituting each option and checking that the sentence still makes sense.",
+   "trap": {
+    "bad": "phosphorus",
+    "badNote": "It is the nearest singular noun before the pronoun.",
+    "good": "the fungus",
+    "goodNote": "Only the fungus can deliver nutrients \"to its host.\""
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": "It then delivers"
+ },
+ {
+  "id": "R03-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, host plants may benefit from the fungi in all of the following ways EXCEPT",
+  "options": [
+   "readier access to phosphorus",
+   "protection from leaf-eating insects",
+   "improved tolerance of drought",
+   "resistance to some root pathogens"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists phosphorus, drought tolerance and resistance to root pathogens, but it never mentions insects or any protection of the leaves.",
+  "ex": {
+   "hint": "Tick off the three listed benefits → the one left over is the answer",
+   "evidence": "Host plants therefore gain readier access to phosphorus, and they frequently show improved tolerance of drought and greater resistance to certain root pathogens as well.",
+   "keys": [
+    "readier access to phosphorus",
+    "improved tolerance of drought",
+    "resistance to certain root pathogens"
+   ],
+   "check": "Find the sentence in paragraph 2 that lists the benefits and match each option against it.",
+   "why": "The passage lists phosphorus, drought tolerance and resistance to root pathogens, but it never mentions insects or any protection of the leaves.",
+   "ws": [
+    [
+     "therefore",
+     "introduces the benefits"
+    ],
+    [
+     "as well",
+     "adds more items to the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"readier access to phosphorus.\"",
+    "2": "Stated: \"improved tolerance of drought.\"",
+    "3": "Stated: \"greater resistance to certain root pathogens.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; find them, and the one you cannot find is the answer.",
+   "trap": {
+    "bad": "resistance to some root pathogens",
+    "badNote": "It sounds like a risk rather than a benefit, so some readers pick it.",
+    "good": "protection from leaf-eating insects",
+    "goodNote": "Insects and leaves are never mentioned."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dubbed\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "doubted",
+   "measured",
+   "named",
+   "copied"
+  ],
+  "answer": 2,
+  "explanation": "A label in quotation marks follows \"dubbed,\" so the idea has been given that popular name.",
+  "ex": {
+   "hint": "\"a notion popularly dubbed the 'wood wide web'\" → given the nickname → named",
+   "evidence": "a notion popularly dubbed the \"wood wide web.\"",
+   "keys": [
+    "popularly dubbed",
+    "\"wood wide web.\""
+   ],
+   "check": "Notice that the word is followed by a label in quotation marks.",
+   "why": "A label in quotation marks follows \"dubbed,\" so the idea has been given that popular name.",
+   "ws": [
+    [
+     "popularly",
+     "the public uses this label"
+    ],
+    [
+     "wood wide web",
+     "the name itself, in quotation marks"
+    ]
+   ],
+   "others": {
+    "0": "\"Doubted\" looks and sounds similar, but the sentence gives a name, not a judgment.",
+    "1": "Nothing is measured; a name in quotation marks follows the word.",
+    "3": "\"Copied\" does not fit before a new label for an idea."
+   },
+   "rule": "When a word is followed by a term in quotation marks, it often means \"called\" or \"named\"; watch for sound-alike options.",
+   "trap": {
+    "bad": "doubted",
+    "badNote": "\"Dubbed\" looks like \"doubted,\" and paragraph 4 does express doubt.",
+    "good": "named",
+    "goodNote": "A popular label in quotation marks comes right after it."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": "dubbed"
+ },
+ {
+  "id": "R03-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the mushrooms seen on temperate forest floors in autumn",
+  "options": [
+   "are produced by fungi that partner with tree roots",
+   "grow inside the cells of the roots of oaks and pines",
+   "are the main source of sugar for many forest trees",
+   "appear only where arbuscular fungi are common"
+  ],
+  "answer": 0,
+  "explanation": "The mushrooms come from the same ectomycorrhizal fungi that are joined to tree roots, so they are made by the trees' fungal partners.",
+  "ex": {
+   "hint": "Fungi that link tree roots \"whose mushrooms appear\" → the mushrooms belong to the root partners",
+   "evidence": "where it links the roots of pines, oaks, and birches with fungi whose mushrooms appear on the forest floor each autumn",
+   "keys": [
+    "links the roots of pines, oaks, and birches",
+    "whose mushrooms appear"
+   ],
+   "check": "Ask whose mushrooms they are: the relative clause \"whose mushrooms\" refers back to the fungi.",
+   "why": "The mushrooms come from the same ectomycorrhizal fungi that are joined to tree roots, so they are made by the trees' fungal partners.",
+   "ws": [
+    [
+     "whose mushrooms",
+     "the mushrooms belong to these fungi"
+    ],
+    [
+     "This type dominates",
+     "ectomycorrhizal fungi"
+    ]
+   ],
+   "others": {
+    "1": "Ectomycorrhizal fungi \"never enter the root cells\"; it is the arbuscular type that goes inside cells.",
+    "2": "It is the reverse: the plant supplies sugars to the fungus, not the fungus to the tree.",
+    "3": "These forests are dominated by the ectomycorrhizal type, not arbuscular fungi."
+   },
+   "rule": "An inference must follow from the passage's words without adding new facts; reject options that reverse a stated relationship.",
+   "trap": {
+    "bad": "grow inside the cells of the roots",
+    "badNote": "Going inside cells is described in the same paragraph, but for the other type.",
+    "good": "are produced by the trees' fungal partners",
+    "goodNote": "\"whose mushrooms\" links the mushrooms to the root fungi."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe farming practices that can weaken the partnership between crops and fungi?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 names two farming practices, plowing and heavy fertilizer use, and says they reduce colonization.",
+  "ex": {
+   "hint": "Farming harm → \"plowing tears apart\" + \"phosphate fertilizer\" → paragraph 4",
+   "evidence": "Repeated plowing tears apart fungal networks, and heavy use of phosphate fertilizer can lead crops to reduce the carbon they allocate to their fungal partners, so that colonization declines.",
+   "keys": [
+    "Repeated plowing tears apart",
+    "phosphate fertilizer",
+    "colonization declines"
+   ],
+   "check": "Look for words about farming and damage, such as plowing, fertilizer and decline.",
+   "why": "Paragraph 4 names two farming practices, plowing and heavy fertilizer use, and says they reduce colonization.",
+   "ws": [
+    [
+     "agriculture",
+     "the paragraph turns to farming"
+    ],
+    [
+     "declines",
+     "the partnership becomes weaker"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 mentions farm fields only as places where the partnership exists.",
+    "1": "Paragraph 2 explains the exchange of nutrients and sugars, not farming practices.",
+    "2": "Paragraph 3 says crops form arbuscular partnerships, but it describes no practice that harms them."
+   },
+   "rule": "For location questions, find the paragraph where the specific idea is actually developed, not one that only mentions a related word.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It mentions \"crops,\" a farming word.",
+    "good": "Paragraph 4",
+    "goodNote": "Only it explains how plowing and fertilizer weaken the partnership."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the idea of the \"wood wide web\" can best be described as",
+  "options": [
+   "cautious, because the evidence for it is still limited",
+   "enthusiastic, because experiments have fully proven it",
+   "dismissive, because no carbon can move between trees",
+   "indifferent, because it has no practical importance"
+  ],
+  "answer": 0,
+  "explanation": "The author accepts that some carbon moves but warns that the larger claims go beyond the evidence, which is a cautious, measured view.",
+  "ex": {
+   "hint": "\"Enthusiasm ... has outpaced the evidence\" but \"some carbon can pass\" → cautious, not dismissive",
+   "evidence": "Enthusiasm for this idea has outpaced the evidence, however. Experiments show that some carbon can pass between connected plants, yet how much moves, and whether it meaningfully helps the recipient, remain in lively dispute",
+   "keys": [
+    "outpaced the evidence",
+    "some carbon can pass",
+    "lively dispute"
+   ],
+   "check": "Read the opening of paragraph 4 and note both what the author accepts and what the author doubts.",
+   "why": "The author accepts that some carbon moves but warns that the larger claims go beyond the evidence, which is a cautious, measured view.",
+   "ws": [
+    [
+     "however",
+     "signals a reservation about the idea"
+    ],
+    [
+     "go well beyond what has been demonstrated",
+     "some claims lack support"
+    ]
+   ],
+   "others": {
+    "1": "The author says enthusiasm has outpaced the evidence, so the idea is not fully proven.",
+    "2": "Too extreme: the author states that \"some carbon can pass between connected plants.\"",
+    "3": "The author discusses the idea at length and clearly cares about the evidence."
+   },
+   "rule": "For attitude questions, avoid extreme options; a writer who accepts part of an idea and questions the rest is cautious or skeptical, not dismissive.",
+   "trap": {
+    "bad": "dismissive, because no carbon can move",
+    "badNote": "The words \"however\" and \"dispute\" sound completely negative.",
+    "good": "cautious, evidence still limited",
+    "goodNote": "The author admits that some carbon does pass between plants."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the chemical makeup of the sheaths around root tips",
+   "further experiments on carbon moving between trees",
+   "the fossil record of the earliest land plants",
+   "farming methods designed to protect mycorrhizal fungi"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by asking how farming could be changed to keep the fungi, so the next paragraph would most likely describe such methods.",
+  "ex": {
+   "hint": "Last sentence: agronomists ask whether farming methods could preserve these allies → next paragraph describes such methods",
+   "evidence": "Such findings have prompted agronomists to ask whether farming methods could be adjusted to preserve these ancient allies rather than replace them.",
+   "keys": [
+    "farming methods could be adjusted",
+    "preserve these ancient allies"
+   ],
+   "check": "Read the final sentence closely; it raises the question that the next paragraph should answer.",
+   "why": "The passage ends by asking how farming could be changed to keep the fungi, so the next paragraph would most likely describe such methods.",
+   "ws": [
+    [
+     "Such findings have prompted",
+     "a new line of thought begins"
+    ],
+    [
+     "ask whether",
+     "a question the next paragraph takes up"
+    ]
+   ],
+   "others": {
+    "0": "Root sheaths were described in paragraph 3, and the discussion has already moved past them.",
+    "1": "The carbon-transfer debate ended earlier in paragraph 4, when the author turned to agriculture.",
+    "2": "Fossils appeared in paragraph 1; a return to them would not follow from the last sentence."
+   },
+   "rule": "The following topic usually continues the last idea of the final paragraph, often a question or problem raised in the last sentence.",
+   "trap": {
+    "bad": "further experiments on carbon moving between trees",
+    "badNote": "It is the debate discussed at the start of the same paragraph.",
+    "good": "farming methods that protect the fungi",
+    "goodNote": "The last sentence points straight to it."
+   }
+  },
+  "passage": "R03-P4",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of plant research in eighteenth-century France",
+   "The nature, regulation, and effects of the internal daily clock",
+   "The role of melatonin in causing sleep disorders",
+   "The methods physicians use to treat jet lag in travelers"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph develops circadian rhythms: their discovery, their molecular basis, their resetting by light, and the results of disruption. Only this option covers all of that.",
+  "ex": {
+   "hint": "Whole passage → rhythm exists (P1), how it works (P2), how it is reset (P3), what happens when it fails (P4)",
+   "evidence": "Biologists call these cycles circadian rhythms, from the Latin circa diem, \"about a day.\"",
+   "keys": [
+    "circadian rhythms"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Every paragraph develops circadian rhythms: their discovery, their molecular basis, their resetting by light, and the results of disruption. Only this option covers all of that.",
+   "ws": [
+    [
+     "Modern research has revealed",
+     "P2 turns to the mechanism"
+    ],
+    [
+     "When internal and external time fall out of step",
+     "P4 turns to effects"
+    ]
+   ],
+   "others": {
+    "0": "The mimosa observation is only one example in paragraph 1; too narrow.",
+    "2": "Melatonin is mentioned once in paragraph 3, and the passage does not say it causes sleep disorders.",
+    "3": "Jet lag is one example of misalignment in paragraph 4; the passage describes no treatments for it."
+   },
+   "rule": "The main idea must cover every paragraph. Options built on one detail are too narrow.",
+   "trap": {
+    "bad": "The history of plant research",
+    "badNote": "Paragraph 1 opens with a vivid historical example, so it feels central.",
+    "good": "The internal clock: what it is, how it works, what it does",
+    "goodNote": "Each later paragraph moves past the mimosa to a new aspect of the clock."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"persisted\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "continued",
+   "weakened",
+   "reversed",
+   "accelerated"
+  ],
+  "answer": 0,
+  "explanation": "The leaves \"kept opening\" and \"folding\" in a dark cupboard, so the movements continued even with no sunlight.",
+  "ex": {
+   "hint": "persisted without any signal → went on / continued",
+   "evidence": "Because the movements persisted without any signal of sunrise or sunset, the observation hinted that the timing originated within the organism itself.",
+   "keys": [
+    "persisted without any signal"
+   ],
+   "check": "Look at the sentence before: the leaves kept opening and folding in the dark.",
+   "why": "The leaves \"kept opening\" and \"folding\" in a dark cupboard, so the movements continued even with no sunlight.",
+   "ws": [
+    [
+     "kept opening",
+     "the movement did not stop"
+    ],
+    [
+     "without any signal",
+     "it went on anyway"
+    ]
+   ],
+   "others": {
+    "1": "Nothing says the movements became weaker; the point is that they did not stop.",
+    "2": "The leaves did not change direction; they still opened in the morning and folded at dusk.",
+    "3": "Nothing says the movements became faster."
+   },
+   "rule": "Replace the word with each option and check it against the nearby context, not just general knowledge.",
+   "trap": {
+    "bad": "weakened",
+    "badNote": "Without sunlight, a test-taker may expect the plant to weaken.",
+    "good": "continued",
+    "goodNote": "\"kept opening\" in the previous sentence shows the movements went on."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": "persisted"
+ },
+ {
+  "id": "R03-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention a mimosa plant in paragraph 1?",
+  "options": [
+   "To show that daily rhythms can continue without cues from the sun",
+   "To explain how plants use sunlight to produce energy",
+   "To contrast the rhythms of plants with those of animals",
+   "To show that plants react to light faster than animals do"
+  ],
+  "answer": 0,
+  "explanation": "The old belief was that rhythms were passive responses to daylight; the mimosa kept its rhythm in the dark, showing the timing comes from inside.",
+  "ex": {
+   "hint": "Example after \"however\" → it disproves the old idea that rhythms are only responses to daylight",
+   "evidence": "In the eighteenth century, however, a French scientist noticed that the leaves of a mimosa plant kept opening in the morning and folding at dusk even when the plant was confined to a dark cupboard.",
+   "keys": [
+    "however",
+    "confined to a dark cupboard"
+   ],
+   "check": "Find the belief stated just before the example and see what the example does to it.",
+   "why": "The old belief was that rhythms were passive responses to daylight; the mimosa kept its rhythm in the dark, showing the timing comes from inside.",
+   "ws": [
+    [
+     "however",
+     "the example challenges the earlier assumption"
+    ],
+    [
+     "dark cupboard",
+     "no sunlight reached the plant"
+    ]
+   ],
+   "others": {
+    "1": "Photosynthesis is never discussed; the plant was in darkness.",
+    "2": "Animals are not compared with plants in paragraph 1.",
+    "3": "Speed of reaction to light is never discussed."
+   },
+   "rule": "For \"Why does the author mention X?\", ask what point X supports in its paragraph, usually the claim right before or after it.",
+   "trap": {
+    "bad": "How plants use sunlight",
+    "badNote": "Plants and light together suggest photosynthesis.",
+    "good": "Rhythm continues without the sun",
+    "goodNote": "The plant was kept in a dark cupboard and still moved on schedule."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what allows the clock genes to become active again?",
+  "options": [
+   "The arrival of morning light at the cell nucleus",
+   "The transcription of a second set of clock genes",
+   "The gradual breakdown of the inhibitory proteins",
+   "The movement of proteins out of the nucleus"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the suppression is lifted as the inhibitory proteins are slowly degraded, that is, broken down.",
+  "ex": {
+   "hint": "suppression is lifted ← proteins slowly degraded",
+   "evidence": "As the inhibitory proteins are slowly degraded, the suppression is lifted and the cycle begins anew.",
+   "keys": [
+    "slowly degraded",
+    "the suppression is lifted"
+   ],
+   "check": "Find the sentence that says when the suppression of the genes ends.",
+   "why": "The passage says the suppression is lifted as the inhibitory proteins are slowly degraded, that is, broken down.",
+   "ws": [
+    [
+     "As",
+     "gives the cause"
+    ],
+    [
+     "begins anew",
+     "the genes start again"
+    ]
+   ],
+   "others": {
+    "0": "Light is discussed in paragraph 3 as a reset signal, not as what ends the suppression inside the cell.",
+    "1": "No second set of genes is mentioned.",
+    "3": "The proteins move into the nucleus, not out of it; this reverses the passage."
+   },
+   "rule": "Stated-detail answers restate one sentence in new words (degraded → breakdown). Check the direction of every action.",
+   "trap": {
+    "bad": "movement of proteins out of the nucleus",
+    "badNote": "The paragraph talks about proteins moving and the nucleus, so the words look familiar.",
+    "good": "breakdown of the inhibitory proteins",
+    "goodNote": "\"degraded\" means broken down; the proteins moved INTO the nucleus."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "clock genes",
+   "these proteins",
+   "cells",
+   "the nucleus"
+  ],
+  "answer": 1,
+  "explanation": "The genes encode and produce proteins, so \"them\" refers to these proteins, the subject of the same sentence.",
+  "ex": {
+   "hint": "genes that produced them → the genes made the proteins",
+   "evidence": "Once sufficiently concentrated, these proteins migrate back into the nucleus and suppress the very genes that produced them.",
+   "keys": [
+    "these proteins",
+    "produced them"
+   ],
+   "check": "Ask: what did the genes produce? Look back for a plural noun that fits.",
+   "why": "The genes encode and produce proteins, so \"them\" refers to these proteins, the subject of the same sentence.",
+   "ws": [
+    [
+     "the proteins they encode",
+     "genes make proteins"
+    ],
+    [
+     "them",
+     "plural, something the genes produced"
+    ]
+   ],
+   "others": {
+    "0": "The genes are the producers; genes cannot have produced themselves here.",
+    "2": "Cells are where the process happens; the genes do not produce cells.",
+    "3": "\"the nucleus\" is singular, but \"them\" is plural."
+   },
+   "rule": "Substitute each option for the pronoun and check number (singular/plural) and logic.",
+   "trap": {
+    "bad": "clock genes",
+    "badNote": "\"genes\" is the closest plural noun to \"them\".",
+    "good": "these proteins",
+    "goodNote": "Genes produce proteins, so only proteins make sense."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": "them"
+ },
+ {
+  "id": "R03-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, why do the sleep-wake cycles of isolated people drift?",
+  "options": [
+   "Their bodies stop producing melatonin at night.",
+   "Their clock genes are no longer transcribed.",
+   "Their social activities become irregular.",
+   "Their internal cycle lasts a little more than a day."
+  ],
+  "answer": 3,
+  "explanation": "The passage gives the reason directly: the human clock's intrinsic period is slightly longer than twenty-four hours.",
+  "ex": {
+   "hint": "drift, because ... slightly longer than twenty-four hours",
+   "evidence": "In people isolated from environmental cues, sleep-wake cycles drift, because the intrinsic period of the human clock is, on average, slightly longer than twenty-four hours.",
+   "keys": [
+    "because",
+    "slightly longer than twenty-four hours"
+   ],
+   "check": "Find \"drift\" and read the clause after \"because\".",
+   "why": "The passage gives the reason directly: the human clock's intrinsic period is slightly longer than twenty-four hours.",
+   "ws": [
+    [
+     "because",
+     "introduces the reason"
+    ],
+    [
+     "intrinsic period",
+     "the clock's own cycle length"
+    ]
+   ],
+   "others": {
+    "0": "Melatonin release is described later; the passage never says it stops in isolation.",
+    "1": "Nothing says the genes stop working; the clock keeps running, just not on exactly 24 hours.",
+    "2": "Social activity is listed as a possible reset signal, not as the reason for drifting."
+   },
+   "rule": "For \"why\" detail questions, look for because, since, so, therefore near the key word.",
+   "trap": {
+    "bad": "Their social activities become irregular.",
+    "badNote": "Social activity appears in the same paragraph as a time cue.",
+    "good": "The internal cycle is a bit longer than 24 hours",
+    "goodNote": "The \"because\" clause gives the answer."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a zeitgeber that can reset the clock?",
+  "options": [
+   "Temperature",
+   "Air pressure",
+   "Mealtimes",
+   "Social activity"
+  ],
+  "answer": 1,
+  "explanation": "Temperature, mealtimes, and social activity are all listed; air pressure appears nowhere in the passage.",
+  "ex": {
+   "hint": "Check each option against the list → air pressure is missing",
+   "evidence": "Temperature, mealtimes, and social activity can all serve this function, but light is the most potent.",
+   "keys": [
+    "Temperature, mealtimes, and social activity"
+   ],
+   "check": "Find the list of cues in paragraph 3 and tick off each option.",
+   "why": "Temperature, mealtimes, and social activity are all listed; air pressure appears nowhere in the passage.",
+   "ws": [
+    [
+     "can all serve this function",
+     "the list of zeitgebers"
+    ],
+    [
+     "but light",
+     "a fourth cue, the strongest"
+    ]
+   ],
+   "others": {
+    "0": "Temperature is the first item in the list.",
+    "2": "Mealtimes are the second item in the list.",
+    "3": "Social activity is the third item in the list."
+   },
+   "rule": "For NOT/EXCEPT, find where the passage lists items and eliminate the three that appear.",
+   "trap": {
+    "bad": "Social activity",
+    "badNote": "It sounds less biological, so it seems unlikely to affect a clock.",
+    "good": "Air pressure",
+    "goodNote": "It is the only option missing from the list."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exacerbate\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "reveal",
+   "prevent",
+   "measure",
+   "worsen"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph is about problems caused by clocks falling out of step; bright screens add to the mismatch, so \"exacerbate\" means make worse.",
+  "ex": {
+   "hint": "screens may exacerbate the mismatch → make a bad situation worse",
+   "evidence": "Late-evening exposure to bright screens may exacerbate the mismatch.",
+   "keys": [
+    "exacerbate the mismatch"
+   ],
+   "check": "Note that the paragraph lists harms of misalignment; this sentence adds one more harmful factor.",
+   "why": "The paragraph is about problems caused by clocks falling out of step; bright screens add to the mismatch, so \"exacerbate\" means make worse.",
+   "ws": [
+    [
+     "consequences can be considerable",
+     "the paragraph is about harm"
+    ],
+    [
+     "mismatch",
+     "a problem that can grow"
+    ]
+   ],
+   "others": {
+    "0": "Screens do not show the mismatch; they affect it.",
+    "1": "This is the opposite meaning; the paragraph lists things that harm, not protect.",
+    "2": "Screens are not a tool for measuring anything."
+   },
+   "rule": "With a hard word, use the tone of the paragraph: here every sentence describes harm, so the word adds harm.",
+   "trap": {
+    "bad": "prevent",
+    "badNote": "A reader who guesses may pick a word that sounds like a solution.",
+    "good": "worsen",
+    "goodNote": "The paragraph lists problems, and screens add to them."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": "exacerbate"
+ },
+ {
+  "id": "R03-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 4 about the link between circadian disruption and illness?",
+  "options": [
+   "Researchers have not yet confirmed that the disruption directly causes illness.",
+   "Illness usually causes the disruption rather than the reverse.",
+   "The link has been found only among night-shift workers.",
+   "Recent studies have shown that no such link exists."
+  ],
+  "answer": 0,
+  "explanation": "Studies found a link, but proving direct causation has been difficult, so the causal role is not yet confirmed.",
+  "ex": {
+   "hint": "linked ... although establishing direct causation has proved difficult → link found, cause not proven",
+   "evidence": "Epidemiological studies have linked such prolonged disruption to sleep disorders and metabolic problems, although establishing direct causation has proved difficult.",
+   "keys": [
+    "linked",
+    "establishing direct causation has proved difficult"
+   ],
+   "check": "Look for a word that limits the claim, such as although.",
+   "why": "Studies found a link, but proving direct causation has been difficult, so the causal role is not yet confirmed.",
+   "ws": [
+    [
+     "although",
+     "limits the claim"
+    ],
+    [
+     "proved difficult",
+     "not yet achieved"
+    ]
+   ],
+   "others": {
+    "1": "The passage never says illness causes the disruption.",
+    "2": "The studies concern prolonged disruption in general, not only night-shift workers.",
+    "3": "The passage says a link has been found, the opposite of no link."
+   },
+   "rule": "An inference must follow from the text with no added facts; words like although and difficult show the limits of a claim.",
+   "trap": {
+    "bad": "Recent studies have shown that no such link exists.",
+    "badNote": "\"proved difficult\" can be misread as \"disproved\".",
+    "good": "Link found, cause not yet confirmed",
+    "goodNote": "\"linked\" shows a connection; \"difficult\" shows the cause is unproven."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
+ },
+ {
+  "id": "R03-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward chronotherapy can best be described as",
+  "options": [
+   "dismissive",
+   "alarmed",
+   "cautiously hopeful",
+   "unreservedly enthusiastic"
+  ],
+  "answer": 2,
+  "explanation": "The author introduces chronotherapy with \"Intriguingly\" and says it may reshape medicine, but also notes it remains in its infancy; that mix is cautious hope.",
+  "ex": {
+   "hint": "Although ... in its infancy (caution) + may yet reshape modern medicine (hope)",
+   "evidence": "Although this approach remains in its infancy, it illustrates how an ancient biological mechanism may yet reshape modern medicine.",
+   "keys": [
+    "remains in its infancy",
+    "may yet reshape modern medicine"
+   ],
+   "check": "Look for both positive and limiting words in the last sentences.",
+   "why": "The author introduces chronotherapy with \"Intriguingly\" and says it may reshape medicine, but also notes it remains in its infancy; that mix is cautious hope.",
+   "ws": [
+    [
+     "Intriguingly",
+     "positive interest"
+    ],
+    [
+     "in its infancy",
+     "a limit: still early"
+    ],
+    [
+     "may yet",
+     "hope, not certainty"
+    ]
+   ],
+   "others": {
+    "0": "The author sees promise in the approach, so the attitude is not dismissive.",
+    "1": "Nothing expresses fear or worry about chronotherapy.",
+    "3": "\"remains in its infancy\" and \"may\" show reservations, so the enthusiasm is not unreserved."
+   },
+   "rule": "For tone, weigh every attitude word; when praise and hedges appear together, choose a mixed, moderate option.",
+   "trap": {
+    "bad": "unreservedly enthusiastic",
+    "badNote": "\"Intriguingly\" and \"reshape modern medicine\" sound very positive.",
+    "good": "cautiously hopeful",
+    "goodNote": "\"in its infancy\" and \"may yet\" add caution."
+   }
+  },
+  "passage": "R03-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -7839,6 +10262,56 @@ const lrPassages = {
    "Assessments of the reform remain divided. Supporters contend that it made the Senate more accountable to the citizens it represents and ended the deadlocks that had disrupted state legislatures. Skeptics, by contrast, maintain that it diminished the influence of state governments, an outcome they believe the framers had deliberately sought to prevent. Whichever view one finds more persuasive, the amendment fundamentally altered the relationship between the Senate and the electorate."
   ],
   "n": 5
+ },
+ "R03-P1": {
+  "title": "The honeybee waggle dance",
+  "paragraphs": [
+   "A honeybee colony depends on a small group of foragers to find nectar and pollen for thousands of nestmates. When a forager discovers a rich patch of flowers, it does not keep the discovery to itself. Instead, it returns to the hive and performs a series of movements known as the waggle dance. Research by the Austrian scientist Karl von Frisch showed that the dance carries surprisingly precise information about where food can be found.",
+   "The dance takes place on the vertical surface of the honeycomb, in the darkness of the hive. The dancer runs forward in a straight line while shaking its abdomen from side to side. It then circles back to its starting point and repeats the run, turning alternately to the right and to the left, so that its path resembles a figure eight. The direction of this run carries the message. If the bee waggles straight up the comb, the food lies in the same direction as the sun. If it waggles at an angle to the right of vertical, the flowers lie at that same angle to the right of the sun.",
+   "Distance is communicated in a different way. The longer each waggle run lasts, the farther away the food source is. For flowers close to the hive, foragers often perform a simpler round dance instead, which tells nestmates to search nearby without indicating an exact direction. The energy of the performance also matters. A bee that has found an especially sweet source dances more vigorously and repeats the pattern more times, attracting more recruits.",
+   "Because the hive is dark, the other workers cannot simply watch the dancer. They follow behind it, sensing the vibrations and air currents it produces, and they pick up the scent of the flowers clinging to its body. Remarkably, the system even accounts for time, since foragers adjust the angle of their dance as the sun moves across the sky. Such a compact and flexible code is one of the most elegant examples of animal communication known to biologists."
+  ],
+  "n": 1
+ },
+ "R03-P2": {
+  "title": "Tardigrades and survival in extreme conditions",
+  "paragraphs": [
+   "Tardigrades are tiny invertebrate animals that rarely grow longer than a millimeter. Because of their plump bodies, slow walk, and eight stubby legs, early naturalists nicknamed them \"water bears.\" Tardigrades have been found almost everywhere on Earth, from mountaintops to deep ocean floors. Many familiar species live in the thin films of water that cling to mosses and lichens. Such habitats are far from stable, since a clump of moss may be soaked by rain one day and completely dry the next.",
+   "To cope with these changes, many tardigrades can enter a state called cryptobiosis, in which the signs of life almost disappear. As its surroundings dry out, the animal pulls in its head and legs and curls into a compact, barrel-shaped form known as a tun. It then loses nearly all of the water in its body, and its metabolism slows to a level so low that it is difficult to measure. In this condition, a tardigrade may remain dormant for years. When water returns, it can rehydrate and begin moving again within a few hours.",
+   "While in the tun state, tardigrades are remarkably hardy. Experiments show that they can endure temperatures close to absolute zero as well as doses of radiation far stronger than those that would kill a human. In one well-known study, dried tardigrades were carried into orbit and exposed to the vacuum of space. After returning to Earth, some of them revived, and a few even produced healthy offspring.",
+   "Scientists are still investigating how these animals protect their cells. Some species build up a sugar called trehalose, which is thought to help hold cell structures in place as water leaves. Others produce unusual proteins that turn into a glassy, gel-like material inside their cells, and one protein appears to shield DNA from radiation damage. However, tardigrades do not actually thrive in harsh conditions; they simply wait them out. Active tardigrades are fairly fragile, and many die if their surroundings dry too quickly for a tun to form. For this reason, some researchers see tardigrades less as invincible creatures than as models of how living material can be kept intact without water, an idea that has attracted attention from scientists who develop ways to store vaccines and other delicate medical products."
+  ],
+  "n": 2
+ },
+ "R03-P3": {
+  "title": "Mimicry in Butterflies: Batesian and Müllerian",
+  "paragraphs": [
+   "Many butterflies protect themselves from birds and other predators not by hiding but by advertising. Species that contain bitter or toxic chemicals, often absorbed from the plants their caterpillars eat, tend to display bold patterns of orange, yellow, or black. A bird that tastes one soon avoids others that look alike. In the nineteenth century, naturalists exploring tropical forests realized that this lesson could be exploited, and their observations led to two classic explanations of mimicry.",
+   "The first came from the English naturalist Henry Walter Bates, who worked for years in the Amazon. Bates noticed that certain harmless butterflies closely resembled unrelated species that birds found distasteful. In Batesian mimicry, the edible mimic gains protection by copying a dangerous model, while the model gains nothing and may even suffer, since predators that eat a tasty mimic are slower to learn the warning. The arrangement works best when mimics are scarce relative to the species they copy. If mimics become too common, birds learn to ignore the signal. In several swallowtail species, only the females are mimics, while the males retain the coloring of their ancestors.",
+   "Later, the German naturalist Fritz Müller, working in Brazil, offered a different explanation for resemblances among species that are all distasteful. Predators kill a number of butterflies while learning to avoid a pattern. When two or more distasteful species share the same pattern, this cost is divided among them, so each species loses fewer members. Every participant is thus both model and mimic. The Heliconius butterflies of Central and South America provide a striking example: species that are not closely related match one another precisely, and where the pattern of one species changes from region to region, the pattern of its partner changes as well.",
+   "The two types are often treated as opposites, but real cases do not always fall neatly into one type. The North American viceroy was long cited as a Batesian mimic of the monarch, whose caterpillars feed on toxic milkweed. Later feeding experiments, however, showed that viceroys can themselves be unpleasant to birds, suggesting that the relationship is at least partly Müllerian. Because palatability varies among species and even among individuals, many biologists now view the two forms of mimicry as ends of a continuum rather than as separate boxes. Either way, the patterns first described by Bates and Müller remain among the clearest demonstrations of natural selection acting on appearance."
+  ],
+  "n": 3
+ },
+ "R03-P4": {
+  "title": "Mycorrhizal fungi and plant roots",
+  "paragraphs": [
+   "Beneath almost any forest or farm field lies a partnership that few people ever see. The roots of the great majority of land plants are joined to the threadlike bodies of certain soil fungi, forming a combined structure called a mycorrhiza. Far from being a curiosity, this association is the rule rather than the exception. Fossils of early land plants roughly 400 million years old contain fungal structures strikingly similar to modern mycorrhizae, which suggests that the alliance may have helped plants first colonize bare, nutrient-poor ground.",
+   "The relationship is an exchange. Fungal hyphae, filaments far thinner than root hairs, penetrate tiny soil pores and spread well beyond the zone a root can reach. Through this web, the fungus absorbs water and minerals, particularly phosphorus, which moves so slowly through soil that roots alone quickly exhaust the supply around them. It then delivers a portion of these nutrients to its host. In return, the plant supplies the fungus with sugars made by photosynthesis. Host plants therefore gain readier access to phosphorus, and they frequently show improved tolerance of drought and greater resistance to certain root pathogens as well.",
+   "Mycologists distinguish two principal forms. In arbuscular mycorrhizae, the more common type, hyphae penetrate cells in the root's outer tissue and branch into minute, treelike structures called arbuscules, where nutrients and sugars are traded. Most grasses, crops, and tropical trees form this partnership. Ectomycorrhizal fungi, by contrast, never enter the root cells; they wrap each root tip in a dense sheath. This type dominates many temperate and northern forests, where it links the roots of pines, oaks, and birches with fungi whose mushrooms appear on the forest floor each autumn. Because one fungus may link several trees at once, some researchers propose that carbon and chemical signals travel among neighbors through these shared threads, a notion popularly dubbed the \"wood wide web.\"",
+   "Enthusiasm for this idea has outpaced the evidence, however. Experiments show that some carbon can pass between connected plants, yet how much moves, and whether it meaningfully helps the recipient, remain in lively dispute; claims that trees deliberately nurture their offspring go well beyond what has been demonstrated. Less controversial is the importance of mycorrhizae to agriculture. Repeated plowing tears apart fungal networks, and heavy use of phosphate fertilizer can lead crops to reduce the carbon they allocate to their fungal partners, so that colonization declines. Such findings have prompted agronomists to ask whether farming methods could be adjusted to preserve these ancient allies rather than replace them."
+  ],
+  "n": 4
+ },
+ "R03-P5": {
+  "title": "Circadian rhythms and the biological clock",
+  "paragraphs": [
+   "Nearly every living thing, from cyanobacteria to humans, exhibits physiological and behavioral fluctuations that recur approximately once every twenty-four hours. Biologists call these cycles circadian rhythms, from the Latin circa diem, \"about a day.\" Such patterns were long assumed to be passive responses to daylight and darkness. In the eighteenth century, however, a French scientist noticed that the leaves of a mimosa plant kept opening in the morning and folding at dusk even when the plant was confined to a dark cupboard. Because the movements persisted without any signal of sunrise or sunset, the observation hinted that the timing originated within the organism itself.",
+   "Modern research has revealed that this internal timekeeper operates at the molecular level. Within cells, certain clock genes are transcribed, and the proteins they encode gradually accumulate. Once sufficiently concentrated, these proteins migrate back into the nucleus and suppress the very genes that produced them. As the inhibitory proteins are slowly degraded, the suppression is lifted and the cycle begins anew. Because each turn of this self-regulating feedback loop takes roughly a day, it furnishes the cell with a dependable means of tracking time, a discovery in fruit flies honored with the 2017 Nobel Prize in Physiology or Medicine.",
+   "Left to itself, however, the clock does not keep perfect time. In people isolated from environmental cues, sleep-wake cycles drift, because the intrinsic period of the human clock is, on average, slightly longer than twenty-four hours. The rhythm must therefore be reset, or entrained, daily by external signals termed zeitgebers, German for \"time givers.\" Temperature, mealtimes, and social activity can all serve this function, but light is the most potent. In mammals, specialized retinal cells relay information about ambient brightness to the suprachiasmatic nucleus, a tiny cluster of hypothalamic neurons that acts as a master pacemaker. This structure coordinates clocks in other tissues and governs the release of melatonin, a hormone that rises in darkness.",
+   "When internal and external time fall out of step, the consequences can be considerable. Travelers crossing several time zones experience jet lag until their clocks adjust, and night-shift workers may remain chronically misaligned. Epidemiological studies have linked such prolonged disruption to sleep disorders and metabolic problems, although establishing direct causation has proved difficult. Late-evening exposure to bright screens may exacerbate the mismatch. Intriguingly, because some drugs work better at certain hours, physicians have begun exploring chronotherapy, timing treatments to match the body's rhythms. Although this approach remains in its infancy, it illustrates how an ancient biological mechanism may yet reshape modern medicine."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -8016,6 +10489,64 @@ const readingPackages = [
    "R02-P5-08",
    "R02-P5-09",
    "R02-P5-10"
+  ]
+ },
+ {
+  "id": 303,
+  "label": "Reading 03",
+  "name": "Reading 03 — Biology",
+  "section": "reading",
+  "questionIds": [
+   "R03-P1-01",
+   "R03-P1-02",
+   "R03-P1-03",
+   "R03-P1-04",
+   "R03-P1-05",
+   "R03-P1-06",
+   "R03-P1-07",
+   "R03-P1-08",
+   "R03-P1-09",
+   "R03-P1-10",
+   "R03-P2-01",
+   "R03-P2-02",
+   "R03-P2-03",
+   "R03-P2-04",
+   "R03-P2-05",
+   "R03-P2-06",
+   "R03-P2-07",
+   "R03-P2-08",
+   "R03-P2-09",
+   "R03-P2-10",
+   "R03-P3-01",
+   "R03-P3-02",
+   "R03-P3-03",
+   "R03-P3-04",
+   "R03-P3-05",
+   "R03-P3-06",
+   "R03-P3-07",
+   "R03-P3-08",
+   "R03-P3-09",
+   "R03-P3-10",
+   "R03-P4-01",
+   "R03-P4-02",
+   "R03-P4-03",
+   "R03-P4-04",
+   "R03-P4-05",
+   "R03-P4-06",
+   "R03-P4-07",
+   "R03-P4-08",
+   "R03-P4-09",
+   "R03-P4-10",
+   "R03-P5-01",
+   "R03-P5-02",
+   "R03-P5-03",
+   "R03-P5-04",
+   "R03-P5-05",
+   "R03-P5-06",
+   "R03-P5-07",
+   "R03-P5-08",
+   "R03-P5-09",
+   "R03-P5-10"
   ]
  }
 ];
