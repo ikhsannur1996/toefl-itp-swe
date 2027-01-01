@@ -41288,6 +41288,2420 @@ const lrQuestions = [
   },
   "passage": "R16-P5",
   "highlight": null
+ },
+ {
+  "id": "R17-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How a country carries out a count of its whole population",
+   "The history of the earliest national censuses",
+   "The main differences between surveys and censuses",
+   "The reasons young children are often missed in a count"
+  ],
+  "answer": 0,
+  "explanation": "The passage defines a census and then follows it step by step, from preparation to the count itself to checking its accuracy, so it is about how a national count is carried out.",
+  "ex": {
+   "hint": "Each paragraph = one stage (what it is → preparation → counting → accuracy) → the whole process of a census",
+   "evidence": "A census is an official count of every person living in a country at a particular time.",
+   "keys": [
+    "official count of every person"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all of them.",
+   "why": "The passage defines a census and then follows it step by step, from preparation to the count itself to checking its accuracy, so it is about how a national count is carried out.",
+   "ws": [
+    [
+     "Preparation begins",
+     "marks the first stage of the process"
+    ],
+    [
+     "On or near a chosen census day",
+     "marks the counting stage"
+    ]
+   ],
+   "others": {
+    "1": "The passage never describes the first censuses or any dates in history.",
+    "2": "Surveys are mentioned only once in paragraph 1 as a contrast; this is too narrow.",
+    "3": "Missed children are one example in paragraph 4 only; this is too narrow."
+   },
+   "rule": "The main idea must cover every paragraph, not just one detail or one paragraph.",
+   "trap": {
+    "bad": "differences between surveys and censuses",
+    "badNote": "The contrast appears in the first paragraph, where people expect the main idea.",
+    "good": "how a census is carried out",
+    "goodNote": "Paragraphs 2-4 are all about the steps and accuracy of the count, not about surveys."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"remote\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "crowded",
+   "modern",
+   "distant",
+   "wealthy"
+  ],
+  "answer": 2,
+  "explanation": "A census tries to reach even households that are far away, so \"remote\" means distant.",
+  "ex": {
+   "hint": "\"no matter how small or how remote\" → hard-to-reach households → distant",
+   "evidence": "a census attempts to reach every household, no matter how small or how remote",
+   "keys": [
+    "reach every household",
+    "how remote"
+   ],
+   "check": "Look at the verb \"reach\": the word describes a household that is hard to reach.",
+   "why": "A census tries to reach even households that are far away, so \"remote\" means distant.",
+   "ws": [
+    [
+     "no matter how",
+     "introduces cases that make the task harder"
+    ]
+   ],
+   "others": {
+    "0": "Crowded places are easy to find; the sentence stresses households that are hard to reach.",
+    "1": "Nothing in the sentence is about how new or old a household is.",
+    "3": "Money is not discussed; the idea is location and difficulty of reaching people."
+   },
+   "rule": "Put each option into the sentence and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "crowded",
+    "badNote": "It pairs with \"small\" as another size or population word.",
+    "good": "distant",
+    "goodNote": "\"Reach\" shows the idea is distance, as in \"isolated rural areas\" later."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": "remote"
+ },
+ {
+  "id": "R17-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "workers",
+   "neighborhoods",
+   "addresses",
+   "years"
+  ],
+  "answer": 0,
+  "explanation": "The workers walk through neighborhoods and record each dwelling that the workers find.",
+  "ex": {
+   "hint": "\"record every dwelling they find\" → who walks and records? → the workers",
+   "evidence": "often by sending workers to walk through neighborhoods and record every dwelling they find",
+   "keys": [
+    "sending workers",
+    "they find"
+   ],
+   "check": "Find who does the actions \"walk\", \"record\" and \"find\" in the same sentence.",
+   "why": "The workers walk through neighborhoods and record each dwelling that the workers find.",
+   "ws": [
+    [
+     "to walk through neighborhoods and record",
+     "the same people who walk also record and find"
+    ]
+   ],
+   "others": {
+    "1": "Neighborhoods are places; they cannot find dwellings.",
+    "2": "Addresses are what is listed, not the ones doing the finding.",
+    "3": "\"Years\" is from the first sentence and cannot find anything."
+   },
+   "rule": "Replace the pronoun with each option; the right one agrees in number and can do the action of the verb.",
+   "trap": {
+    "bad": "neighborhoods",
+    "badNote": "It is the plural noun closest to \"they\".",
+    "good": "workers",
+    "goodNote": "Only people can walk, record and find dwellings."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": "they find"
+ },
+ {
+  "id": "R17-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, why do officials test the questionnaire carefully?",
+  "options": [
+   "To make the form longer and more detailed",
+   "To decide how many workers they should hire",
+   "To find addresses missing from their list",
+   "Because questions experts find clear may confuse people"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the form is tested because questions that look clear to experts can confuse ordinary residents.",
+  "ex": {
+   "hint": "\"because\" after \"test the questionnaire\" → the reason is stated directly",
+   "evidence": "They also test the questionnaire carefully, because questions that seem clear to experts can easily confuse ordinary residents.",
+   "keys": [
+    "because",
+    "can easily confuse ordinary residents"
+   ],
+   "check": "Find \"test the questionnaire\" in paragraph 2 and read the clause after \"because\".",
+   "why": "The passage says the form is tested because questions that look clear to experts can confuse ordinary residents.",
+   "ws": [
+    [
+     "because",
+     "introduces the stated reason"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the form is usually short; testing is not meant to lengthen it.",
+    "1": "Hiring workers is not mentioned as a purpose of the test.",
+    "2": "Finding addresses is a separate step done by walking through neighborhoods."
+   },
+   "rule": "For a detail question, scan for the key words of the question and read the exact sentence; the answer restates it.",
+   "trap": {
+    "bad": "To find addresses missing from their list",
+    "badNote": "Addresses are discussed in the sentence just before.",
+    "good": "clear questions may still confuse people",
+    "goodNote": "The reason word \"because\" belongs to the questionnaire sentence only."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as information the census form asks for?",
+  "options": [
+   "A person's age",
+   "A person's occupation",
+   "How household members are related",
+   "Whether the home is owned or rented"
+  ],
+  "answer": 1,
+  "explanation": "The form asks for name, age, sex, relationships and home ownership, but a person's job is never mentioned.",
+  "ex": {
+   "hint": "List in paragraph 2: name, age, sex, relationships, owned/rented → occupation is missing",
+   "evidence": "It typically asks for each person's name, age, and sex, as well as how the members of the household are related to one another and whether the home is owned or rented.",
+   "keys": [
+    "name, age, and sex",
+    "related to one another",
+    "owned or rented"
+   ],
+   "check": "Find the list of questions on the form and tick off each option.",
+   "why": "The form asks for name, age, sex, relationships and home ownership, but a person's job is never mentioned.",
+   "ws": [
+    [
+     "as well as",
+     "adds more items to the same list"
+    ]
+   ],
+   "others": {
+    "0": "Age is stated: \"name, age, and sex\".",
+    "2": "Stated: \"how the members of the household are related to one another\".",
+    "3": "Stated: \"whether the home is owned or rented\"."
+   },
+   "rule": "For NOT/EXCEPT, find the list in the passage and cross out the three options you can see there; the one left is the answer.",
+   "trap": {
+    "bad": "Whether the home is owned or rented",
+    "badNote": "It sounds unlike a question about people, so it seems out of place.",
+    "good": "occupation",
+    "goodNote": "Home ownership is listed; jobs are not."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"obtain\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "refuse",
+   "repeat",
+   "explain",
+   "get"
+  ],
+  "answer": 3,
+  "explanation": "The interviewers keep returning until they receive an answer, so \"obtain\" means get.",
+  "ex": {
+   "hint": "Enumerators return several times \"before they obtain an answer\" → until they get one",
+   "evidence": "who may return several times before they obtain an answer",
+   "keys": [
+    "return several times",
+    "obtain an answer"
+   ],
+   "check": "Ask what the enumerators want when they come back again and again.",
+   "why": "The interviewers keep returning until they receive an answer, so \"obtain\" means get.",
+   "ws": [
+    [
+     "return several times before",
+     "shows effort until a goal is reached"
+    ]
+   ],
+   "others": {
+    "0": "The enumerators want an answer; they do not refuse one.",
+    "1": "\"Repeat\" fits the visits, not the answer they are trying to receive.",
+    "2": "Enumerators collect answers; they do not explain them."
+   },
+   "rule": "Use the surrounding action to guess the meaning, then test each option in the sentence.",
+   "trap": {
+    "bad": "repeat",
+    "badNote": "The sentence is about returning \"several times\", so repetition is in the air.",
+    "good": "get",
+    "goodNote": "What is repeated is the visit; the answer is what they finally get."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": "obtain"
+ },
+ {
+  "id": "R17-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, what happens to households that do not complete the form on their own?",
+  "options": [
+   "They are mailed a second copy of the form.",
+   "They are counted by teams in hospitals.",
+   "Interviewers visit them, sometimes more than once.",
+   "They are asked to answer online instead."
+  ],
+  "answer": 2,
+  "explanation": "Households that do not respond are visited by enumerators, who may come back several times.",
+  "ex": {
+   "hint": "\"Those who do not are visited by trained interviewers ... may return several times\"",
+   "evidence": "Those who do not are visited by trained interviewers, called enumerators, who may return several times before they obtain an answer.",
+   "keys": [
+    "Those who do not are visited",
+    "return several times"
+   ],
+   "check": "Find the sentence right after \"Most people complete the form on their own.\"",
+   "why": "Households that do not respond are visited by enumerators, who may come back several times.",
+   "ws": [
+    [
+     "Those who do not",
+     "refers to people who did not complete the form"
+    ]
+   ],
+   "others": {
+    "0": "A second mailed form is never mentioned.",
+    "1": "Hospital teams count people living in hospitals, not households that failed to reply.",
+    "3": "Online response is one of the first ways to receive the form, not a follow-up step."
+   },
+   "rule": "Match the question's wording to a sentence in the passage; the correct option paraphrases that sentence.",
+   "trap": {
+    "bad": "They are asked to answer online instead.",
+    "badNote": "Online responding is mentioned in the same paragraph.",
+    "good": "Interviewers visit them",
+    "goodNote": "The follow-up for non-responders is a visit, not an online invitation."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that an area with a large undercount might",
+  "options": [
+   "be counted twice in the following census",
+   "receive less public money than it needs",
+   "have its residents' answers made public",
+   "lose all of its political representation"
+  ],
+  "answer": 1,
+  "explanation": "Because public funds are shared out according to census figures, an area where many people were missed would likely get less money than its real population needs.",
+  "ex": {
+   "hint": "Census figures are used \"to distribute public funds\" → fewer people counted → less money",
+   "evidence": "Accuracy matters because census figures are used to divide political representation, to distribute public funds, and to decide where new schools, roads, and hospitals should be built.",
+   "keys": [
+    "Accuracy matters",
+    "to distribute public funds"
+   ],
+   "check": "Connect the idea of people being missed with what census figures are used for.",
+   "why": "Because public funds are shared out according to census figures, an area where many people were missed would likely get less money than its real population needs.",
+   "ws": [
+    [
+     "Accuracy matters because",
+     "links errors in the count to real effects"
+    ],
+    [
+     "missed more often",
+     "describes the undercount"
+    ]
+   ],
+   "others": {
+    "0": "The passage mentions a repeat count in a small sample to measure errors, not a double count in the next census.",
+    "2": "The passage says answers are kept strictly confidential.",
+    "3": "Representation is divided by the figures; losing all of it goes far beyond what the passage supports."
+   },
+   "rule": "An inference is not stated directly but must follow logically from the passage; reject options that are too extreme or that contradict it.",
+   "trap": {
+    "bad": "lose all of its political representation",
+    "badNote": "Representation is mentioned in the same sentence.",
+    "good": "receive less public money",
+    "goodNote": "A smaller count means a smaller share, not losing everything; \"all\" is too extreme."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention a survey in paragraph 1?",
+  "options": [
+   "To argue that surveys are more accurate than censuses",
+   "To explain how census questions are written and tested",
+   "To suggest that most nations now use surveys instead",
+   "To show how a census differs from a method that uses a sample"
+  ],
+  "answer": 3,
+  "explanation": "The author brings up surveys only to contrast them: a survey asks a sample, while a census tries to reach everyone.",
+  "ex": {
+   "hint": "\"Unlike a survey, which questions only a sample\" → a contrast that defines the census",
+   "evidence": "Unlike a survey, which questions only a sample of the population, a census attempts to reach every household",
+   "keys": [
+    "Unlike a survey",
+    "only a sample",
+    "reach every household"
+   ],
+   "check": "Notice the word \"Unlike\": the survey is there to be compared with the census.",
+   "why": "The author brings up surveys only to contrast them: a survey asks a sample, while a census tries to reach everyone.",
+   "ws": [
+    [
+     "Unlike",
+     "signals a contrast"
+    ],
+    [
+     "only a sample",
+     "the key difference from a census"
+    ]
+   ],
+   "others": {
+    "0": "The author makes no claim that surveys are more accurate.",
+    "1": "Testing of questions is discussed in paragraph 2 and has nothing to do with surveys.",
+    "2": "The passage says many nations conduct a census every ten years; it never says they switched to surveys."
+   },
+   "rule": "For purpose questions, ask what job the mentioned item does in its paragraph (example, contrast, definition, support).",
+   "trap": {
+    "bad": "To argue that surveys are more accurate than censuses",
+    "badNote": "Later the passage admits no census is perfect, which seems to favor surveys.",
+    "good": "To show how a census differs",
+    "goodNote": "\"Unlike\" shows a contrast, not a judgment about which is better."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the census can best be described as",
+  "options": [
+   "doubtful that its results are of real use",
+   "amused by the small errors it contains",
+   "appreciative of its value despite its flaws",
+   "indifferent to whether it is accurate"
+  ],
+  "answer": 2,
+  "explanation": "The author calls census results among the most valuable information a government has, while also admitting that no census is perfect, which shows appreciation together with honesty about its limits.",
+  "ex": {
+   "hint": "\"among the most valuable information\" + \"no census is perfect\" → values it but admits flaws",
+   "evidence": "the results are among the most valuable information a government possesses",
+   "keys": [
+    "most valuable information"
+   ],
+   "check": "Look for evaluative words about the census at the start and at the end of the passage.",
+   "why": "The author calls census results among the most valuable information a government has, while also admitting that no census is perfect, which shows appreciation together with honesty about its limits.",
+   "ws": [
+    [
+     "most valuable",
+     "positive judgment"
+    ],
+    [
+     "no census is perfect",
+     "admits weaknesses"
+    ]
+   ],
+   "others": {
+    "0": "The author calls the results very valuable and lists many uses, so there is no doubt about their use.",
+    "1": "Errors are treated seriously, with methods to measure them; nothing is presented as funny.",
+    "3": "The author stresses that \"Accuracy matters\", so the author is not indifferent."
+   },
+   "rule": "Tone answers are usually moderate; find the author's judgment words and reject extreme or opposite attitudes.",
+   "trap": {
+    "bad": "doubtful that its results are of real use",
+    "badNote": "\"No census is perfect\" sounds critical.",
+    "good": "appreciative despite its flaws",
+    "goodNote": "The author admits flaws but explains why the count is worth doing accurately."
+   }
+  },
+  "passage": "R17-P1",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How steam engines replaced water wheels in British mills",
+   "Why Edwin Chadwick's report changed British law",
+   "The daily working lives of laborers in early factories",
+   "How industry made British cities grow and the problems that followed"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains why factories drew people into British towns, what problems the crowded cities faced, and how conditions were later improved, so it is about the growth of industrial cities as a whole.",
+  "ex": {
+   "hint": "P1 factories appear → P2 people move to towns → P3 problems → P4 reform → growth of industrial cities",
+   "evidence": "This rapid growth brought serious problems.",
+   "keys": [
+    "This rapid growth",
+    "serious problems"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one idea that links all four.",
+   "why": "The passage explains why factories drew people into British towns, what problems the crowded cities faced, and how conditions were later improved, so it is about the growth of industrial cities as a whole.",
+   "ws": [
+    [
+     "people followed the work",
+     "paragraph 2 explains how cities grew"
+    ],
+    [
+     "Conditions improved",
+     "paragraph 4 answers the problems of paragraph 3"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: steam power is one detail in the last sentence of paragraph 1.",
+    "1": "Too narrow: Chadwick's report appears only in paragraph 4.",
+    "2": "Not discussed: the passage says little about what workers did inside the factories."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one example.",
+   "trap": {
+    "bad": "Why Chadwick's report changed British law",
+    "badNote": "It is the most detailed story near the end, so it feels important.",
+    "good": "How industry made cities grow, with problems",
+    "goodNote": "Paragraphs 1-3 are not about Chadwick at all."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dispersed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "concentrated",
+   "concealed",
+   "taxed",
+   "spread out"
+  ],
+  "answer": 3,
+  "explanation": "The work happened in many separate households rather than in one building, so it was spread out.",
+  "ex": {
+   "hint": "\"dispersed among rural households\" → done in many separate homes → spread out",
+   "evidence": "Manufacturing existed, but it was largely dispersed among rural households, where families spun thread and wove cloth by hand.",
+   "keys": [
+    "dispersed among rural households",
+    "wove cloth by hand"
+   ],
+   "check": "Look at where the manufacturing took place: one place or many places?",
+   "why": "The work happened in many separate households rather than in one building, so it was spread out.",
+   "ws": [
+    [
+     "among rural households",
+     "many different places"
+    ],
+    [
+     "gathered together in factories",
+     "the later contrast: all in one place"
+    ]
+   ],
+   "others": {
+    "0": "Concentrated is the opposite; the work was gathered together only later, in factories.",
+    "1": "Nothing says the work was hidden; families simply did it at home.",
+    "2": "The passage says nothing about taxes on home manufacturing."
+   },
+   "rule": "For vocabulary questions, use the clues around the word, especially a contrast later in the paragraph, and test each option in the sentence.",
+   "trap": {
+    "bad": "concentrated",
+    "badNote": "The paragraph is about factories that concentrated work, so readers mix up before and after.",
+    "good": "spread out",
+    "goodNote": "\"Among rural households\" means many separate homes."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": "dispersed"
+ },
+ {
+  "id": "R17-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"swelled\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "declined",
+   "divided",
+   "expanded",
+   "recovered"
+  ],
+  "answer": 2,
+  "explanation": "A modest town turned into one of the busiest centers in the world, and other cities \"grew almost as quickly\", so swelled means expanded.",
+  "ex": {
+   "hint": "\"once a modest market town, swelled into one of the busiest ... centers\" → small became big → expanded",
+   "evidence": "Manchester, once a modest market town, swelled into one of the busiest manufacturing centers in the world, and cities such as Leeds and Glasgow grew almost as quickly.",
+   "keys": [
+    "once a modest market town",
+    "swelled into",
+    "grew almost as quickly"
+   ],
+   "check": "Compare what Manchester was before with what it became.",
+   "why": "A modest town turned into one of the busiest centers in the world, and other cities \"grew almost as quickly\", so swelled means expanded.",
+   "ws": [
+    [
+     "once a modest",
+     "describes the smaller earlier size"
+    ],
+    [
+     "grew almost as quickly",
+     "repeats the idea of growth"
+    ]
+   ],
+   "others": {
+    "0": "Declined means became smaller; the town became much bigger.",
+    "1": "Nothing says Manchester was split into parts.",
+    "3": "Recovered means returned to an earlier state; Manchester had never been so large before."
+   },
+   "rule": "For vocabulary questions, look for a before-and-after contrast or a parallel phrase that repeats the meaning.",
+   "trap": {
+    "bad": "recovered",
+    "badNote": "It suggests improvement, which sounds positive like growth.",
+    "good": "expanded",
+    "goodNote": "The town went from modest to one of the busiest: new growth, not a return."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": "swelled"
+ },
+ {
+  "id": "R17-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "changes in agriculture",
+   "laborers",
+   "open fields",
+   "farming methods"
+  ],
+  "answer": 1,
+  "explanation": "Only people can move to towns for wages, and the nearest plural noun naming people is \"laborers\", who were no longer needed on farms.",
+  "ex": {
+   "hint": "\"fewer laborers were needed on the land. Many of them moved to towns\" → them = laborers",
+   "evidence": "meant that fewer laborers were needed on the land. Many of them moved to towns, where factory jobs offered regular wages.",
+   "keys": [
+    "fewer laborers",
+    "Many of them moved to towns"
+   ],
+   "check": "Ask who could move to towns and take factory jobs; the pronoun must name people.",
+   "why": "Only people can move to towns for wages, and the nearest plural noun naming people is \"laborers\", who were no longer needed on farms.",
+   "ws": [
+    [
+     "moved to towns",
+     "the pronoun names people who travel"
+    ],
+    [
+     "regular wages",
+     "only workers earn wages"
+    ]
+   ],
+   "others": {
+    "0": "Changes in agriculture caused the move, but changes cannot move to towns or earn wages.",
+    "2": "Fields stay in the countryside; they cannot move.",
+    "3": "Methods are ways of farming, not people who take factory jobs."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check that the sentence still makes sense.",
+   "trap": {
+    "bad": "changes in agriculture",
+    "badNote": "It is the subject of the earlier sentence, so it looks like the antecedent.",
+    "good": "laborers",
+    "goodNote": "\"Many of them moved to towns\" only makes sense with people."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": "Many of them"
+ },
+ {
+  "id": "R17-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a problem in the growing industrial towns?",
+  "options": [
+   "A shortage of factory jobs",
+   "Overcrowded homes",
+   "Unclean water",
+   "Smoky air"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 3 lists crowded housing, polluted water and smoky air, but it never says jobs were scarce; paragraph 2 says factory jobs drew people to towns.",
+  "ex": {
+   "hint": "Listed: crowded housing, polluted water, smoky air → jobs were not scarce; they attracted people",
+   "evidence": "Residents faced crowded housing, polluted water, and air darkened by factory smoke.",
+   "keys": [
+    "crowded housing",
+    "polluted water",
+    "air darkened by factory smoke"
+   ],
+   "check": "Find the sentence that lists the problems and tick off each option.",
+   "why": "Paragraph 3 lists crowded housing, polluted water and smoky air, but it never says jobs were scarce; paragraph 2 says factory jobs drew people to towns.",
+   "ws": [
+    [
+     "Residents faced",
+     "introduces a list of problems"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"crowded housing\" and houses crowded into narrow streets.",
+    "2": "Stated: \"polluted water\" and waste flowing into drinking-water rivers.",
+    "3": "Stated: \"air darkened by factory smoke\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the answer is the one you cannot find or that the passage contradicts.",
+   "trap": {
+    "bad": "Overcrowded homes",
+    "badNote": "The word \"overcrowded\" is not used, so it seems missing.",
+    "good": "A shortage of factory jobs",
+    "goodNote": "\"Crowded housing\" means overcrowded homes; jobs actually attracted people."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that Edwin Chadwick believed many deaths in industrial towns",
+  "options": [
+   "were caused mainly by accidents in factories",
+   "could not be prevented by any government action",
+   "could be avoided by improving sanitation",
+   "had been exaggerated by earlier reports"
+  ],
+  "answer": 2,
+  "explanation": "If disease came from filth and bad drainage and could be prevented with clean water and sewage removal, then Chadwick believed that better sanitation would save lives.",
+  "ex": {
+   "hint": "\"disease came from filth and poor drainage ... towns could prevent it\" → cleaner towns = fewer deaths",
+   "evidence": "He argued that much disease came from filth and poor drainage and that towns could prevent it by supplying clean water and carrying sewage away.",
+   "keys": [
+    "filth and poor drainage",
+    "towns could prevent it",
+    "clean water and carrying sewage away"
+   ],
+   "check": "Find what Chadwick said caused disease and what he thought towns could do about it.",
+   "why": "If disease came from filth and bad drainage and could be prevented with clean water and sewage removal, then Chadwick believed that better sanitation would save lives.",
+   "ws": [
+    [
+     "could prevent it",
+     "the deaths were seen as avoidable"
+    ],
+    [
+     "argued",
+     "gives Chadwick's own belief"
+    ]
+   ],
+   "others": {
+    "0": "Chadwick blamed filth and poor drainage, not factory accidents.",
+    "1": "He said towns could prevent disease, and Parliament then acted, so government action was seen as useful.",
+    "3": "Nothing suggests he doubted earlier reports; he drew attention to the problem."
+   },
+   "rule": "An inference must follow directly from the stated facts. Choose the option the passage supports without adding new ideas.",
+   "trap": {
+    "bad": "could not be prevented by any government action",
+    "badNote": "Readers remember that conditions were bad for a long time.",
+    "good": "could be avoided by improving sanitation",
+    "goodNote": "\"Towns could prevent it\" shows the deaths were avoidable."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Public Health Act of 1848 allowed towns to",
+  "options": [
+   "set up local boards of health",
+   "close factories that polluted rivers",
+   "build new houses for factory workers",
+   "stop people from moving in from rural areas"
+  ],
+  "answer": 0,
+  "explanation": "The passage says directly that the act allowed towns to set up local boards of health.",
+  "ex": {
+   "hint": "\"Public Health Act of 1848, which allowed towns to set up local boards of health\" → direct match",
+   "evidence": "Partly in response, Parliament passed the Public Health Act of 1848, which allowed towns to set up local boards of health.",
+   "keys": [
+    "Public Health Act of 1848",
+    "allowed towns to set up local boards of health"
+   ],
+   "check": "Scan paragraph 4 for \"1848\" and read the clause that follows.",
+   "why": "The passage says directly that the act allowed towns to set up local boards of health.",
+   "ws": [
+    [
+     "which allowed towns to",
+     "introduces exactly what the act permitted"
+    ]
+   ],
+   "others": {
+    "1": "Factory pollution is mentioned only as smoke in paragraph 3; the act is not said to close factories.",
+    "2": "The passage does not say the act provided new housing.",
+    "3": "Nothing says towns could stop people from moving in."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and match the option to what the sentence actually says.",
+   "trap": {
+    "bad": "close factories that polluted rivers",
+    "badNote": "It links two problems from paragraph 3, pollution and rivers.",
+    "good": "set up local boards of health",
+    "goodNote": "Only this option matches the words after \"allowed towns to\"."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"public parks, libraries, and schools\" in paragraph 4?",
+  "options": [
+   "To explain why workers left the countryside",
+   "To show that cities came to offer benefits as well as difficulties",
+   "To list the services that the 1848 act required every town to build",
+   "To explain how towns paid for their new sewers"
+  ],
+  "answer": 1,
+  "explanation": "The author lists these places and then says urban life \"offered new opportunities as well as hardships\", so they show that cities came to have good sides too.",
+  "ex": {
+   "hint": "\"so that urban life offered new opportunities as well as hardships\" → they are examples of benefits",
+   "evidence": "Over the following decades, cities built sewers, paved streets, and opened public parks, libraries, and schools, so that urban life offered new opportunities as well as hardships.",
+   "keys": [
+    "public parks, libraries, and schools",
+    "new opportunities as well as hardships"
+   ],
+   "check": "Read the end of the same sentence to see what the examples are used to show.",
+   "why": "The author lists these places and then says urban life \"offered new opportunities as well as hardships\", so they show that cities came to have good sides too.",
+   "ws": [
+    [
+     "so that",
+     "introduces the result the examples show"
+    ],
+    [
+     "as well as hardships",
+     "balances the problems of paragraph 3"
+    ]
+   ],
+   "others": {
+    "0": "Reasons for leaving the countryside are in paragraph 2, not here.",
+    "2": "The act only \"allowed\" local boards of health; the passage does not say it required parks or libraries.",
+    "3": "The passage never discusses how anything was paid for."
+   },
+   "rule": "For author's purpose questions, ask what the detail does in the argument, not just what it says; look at the words that connect it to the main point.",
+   "trap": {
+    "bad": "To list the services that the 1848 act required",
+    "badNote": "The act is mentioned just before, so readers link the two.",
+    "good": "To show that cities also offered benefits",
+    "goodNote": "\"Over the following decades\" and \"so that\" tie the list to new opportunities, not to the act."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": "public parks, libraries, and schools"
+ },
+ {
+  "id": "R17-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention a law that gave towns new powers over public health?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 is the only paragraph that mentions Parliament and an act, and it says the act allowed towns to set up boards of health.",
+  "ex": {
+   "hint": "law = \"Parliament passed the Public Health Act\" → paragraph 4",
+   "evidence": "Partly in response, Parliament passed the Public Health Act of 1848, which allowed towns to set up local boards of health.",
+   "keys": [
+    "Parliament passed the Public Health Act"
+   ],
+   "check": "Look for words that signal a law (Parliament, act) and for the idea of giving towns a power (allowed).",
+   "why": "Paragraph 4 is the only paragraph that mentions Parliament and an act, and it says the act allowed towns to set up boards of health.",
+   "ws": [
+    [
+     "Parliament passed",
+     "signals a law"
+    ],
+    [
+     "allowed towns to",
+     "the new power given to towns"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes cottage work and the move to factories.",
+    "1": "Paragraph 2 mentions a national census, which is a count of people, not a law.",
+    "2": "Paragraph 3 describes health problems such as cholera, but no law."
+   },
+   "rule": "For location questions, look for a synonym of the question's key words and check that the paragraph really says it.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It is full of health problems, so it seems the place for public health.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 names Parliament and the Public Health Act."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "why cottage weaving disappeared in Britain",
+   "how industrial growth changed cities in other countries",
+   "how doctors reacted to Chadwick's report",
+   "why Manchester grew faster than Leeds"
+  ],
+  "answer": 1,
+  "explanation": "The final sentence opens a new subject, urban growth in other nations, without giving any details, so the next paragraph would most likely develop it.",
+  "ex": {
+   "hint": "Last sentence: \"a similar pattern ... soon appeared in other nations\" → next = cities in other industrializing countries",
+   "evidence": "A similar pattern of rapid urban growth soon appeared in other nations as they began to industrialize.",
+   "keys": [
+    "A similar pattern of rapid urban growth",
+    "in other nations"
+   ],
+   "check": "Read the last sentence of the passage and see what new idea it introduces but does not explain.",
+   "why": "The final sentence opens a new subject, urban growth in other nations, without giving any details, so the next paragraph would most likely develop it.",
+   "ws": [
+    [
+     "soon appeared in other nations",
+     "points forward to a new place"
+    ]
+   ],
+   "others": {
+    "0": "Cottage work belongs to paragraph 1; the passage has moved far past it.",
+    "2": "Doctors are never mentioned, and Chadwick's report has already been covered.",
+    "3": "Manchester and Leeds were covered in paragraph 2, and the passage never compares their speed."
+   },
+   "rule": "The following paragraph usually develops the new idea introduced in the passage's last sentence.",
+   "trap": {
+    "bad": "how doctors reacted to Chadwick's report",
+    "badNote": "Chadwick is the last person named, so readers expect more about him.",
+    "good": "city growth in other countries",
+    "goodNote": "The last sentence turns from Britain to \"other nations\"."
+   }
+  },
+  "passage": "R17-P2",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why death rates declined in industrial societies",
+   "A model of how birth and death rates change as societies develop",
+   "The rising cost of raising children in modern cities",
+   "Policies that governments use to slow population growth"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 introduces the demographic transition, paragraphs 2 to 4 describe its stages of birth and death rates, and the end of paragraph 4 evaluates the model, so the whole passage is about this model.",
+  "ex": {
+   "hint": "P1 names the model → P2-P4 walk through its stages → P4 judges the model",
+   "evidence": "demographers noticed a recurring pattern in the way populations change as societies industrialize, and they named it the demographic transition",
+   "keys": [
+    "the demographic transition",
+    "the way populations change as societies industrialize"
+   ],
+   "check": "Find the idea that paragraph 1 introduces and that every later paragraph develops.",
+   "why": "Paragraph 1 introduces the demographic transition, paragraphs 2 to 4 describe its stages of birth and death rates, and the end of paragraph 4 evaluates the model, so the whole passage is about this model.",
+   "ws": [
+    [
+     "demographic transition",
+     "the name of the topic"
+    ],
+    [
+     "In the first stage",
+     "the passage is organized by the model's stages"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: falling death rates are only part of the second stage in paragraph 2.",
+    "2": "Too narrow: the cost of children in cities is one explanation in paragraph 3.",
+    "3": "Not mentioned: the passage does not discuss government policies at all."
+   },
+   "rule": "The main idea must cover all the paragraphs; an answer about one stage or one detail is too narrow.",
+   "trap": {
+    "bad": "Why death rates declined in industrial societies",
+    "badNote": "Falling death rates are an important, memorable detail in paragraph 2.",
+    "good": "A model of changing birth and death rates",
+    "goodNote": "Every paragraph describes a stage or judges the model."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sharply\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "slightly",
+   "painfully",
+   "briefly",
+   "steeply"
+  ],
+  "answer": 3,
+  "explanation": "Better food, sanitation and medicine make death rates fall a great deal, which produces rapid growth, so \"sharply\" means \"steeply.\"",
+  "ex": {
+   "hint": "\"decline sharply\" → fall by a large amount, fast → steeply",
+   "evidence": "cause death rates to decline sharply",
+   "keys": [
+    "decline sharply"
+   ],
+   "check": "Look at what is declining and how big the change is, then test each option in the sentence.",
+   "why": "Better food, sanitation and medicine make death rates fall a great deal, which produces rapid growth, so \"sharply\" means \"steeply.\"",
+   "ws": [
+    [
+     "rapid population growth",
+     "the fall in deaths was large"
+    ],
+    [
+     "widening gap",
+     "a big difference, not a small one"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: a slight decline could not create a widening gap and rapid growth.",
+    "1": "\"Sharp\" can describe pain, but rates cannot fall painfully; that meaning does not fit here.",
+    "2": "The passage does not say the decline was short; the low death rates continue into later stages."
+   },
+   "rule": "For vocabulary in context, choose the meaning that fits this sentence, not the most common meaning of the word.",
+   "trap": {
+    "bad": "painfully",
+    "badNote": "People link \"sharp\" with a sharp pain.",
+    "good": "steeply",
+    "goodNote": "Rates that fall sharply drop by a lot, like a steep slope."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": "sharply"
+ },
+ {
+  "id": "R17-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why do birth rates remain high during the second stage?",
+  "options": [
+   "Because the food supply has not yet improved",
+   "Because death rates begin to rise once again",
+   "Because attitudes about family size change slowly",
+   "Because cities need more young workers"
+  ],
+  "answer": 2,
+  "explanation": "The passage says birth rates stay high because customs and expectations about family size change more gradually than living conditions, which means attitudes change slowly.",
+  "ex": {
+   "hint": "\"stay high ... because\" → customs change more gradually",
+   "evidence": "Birth rates, however, stay high for a time, because customs and expectations about family size change more gradually than living conditions do.",
+   "keys": [
+    "stay high for a time",
+    "change more gradually"
+   ],
+   "check": "Scan paragraph 2 for \"birth rates\" and the word \"because.\"",
+   "why": "The passage says birth rates stay high because customs and expectations about family size change more gradually than living conditions, which means attitudes change slowly.",
+   "ws": [
+    [
+     "because",
+     "introduces the reason"
+    ],
+    [
+     "however",
+     "birth rates do not follow death rates"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: improvements in the food supply are what start the second stage.",
+    "1": "Death rates fall in this stage; the passage never says they rise again.",
+    "3": "The passage does not say cities need young workers; in paragraph 3 children in cities are called an expense."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and read the clause after signal words like \"because.\"",
+   "trap": {
+    "bad": "Because the food supply has not yet improved",
+    "badNote": "\"Food supply\" appears in the same paragraph.",
+    "good": "Attitudes about family size change slowly",
+    "goodNote": "\"Customs and expectations ... change more gradually\" says the same thing."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "children",
+   "parents",
+   "cities",
+   "farms"
+  ],
+  "answer": 0,
+  "explanation": "The sentence contrasts what children do on a farm (contribute labor) with what they are in a city (an expense), so \"they\" refers to children.",
+  "ex": {
+   "hint": "\"children can contribute labor, but in a city they are ... an expense\" → they = children",
+   "evidence": "on a farm, children can contribute labor, but in a city they are more often an expense",
+   "keys": [
+    "children can contribute labor",
+    "they are more often an expense"
+   ],
+   "check": "Look at the noun just before \"they\" that can be both a source of labor and an expense.",
+   "why": "The sentence contrasts what children do on a farm (contribute labor) with what they are in a city (an expense), so \"they\" refers to children.",
+   "ws": [
+    [
+     "on a farm",
+     "first half of the contrast"
+    ],
+    [
+     "but in a city",
+     "second half: same subject, new setting"
+    ]
+   ],
+   "others": {
+    "1": "Parents appear earlier in the paragraph, but the sentence is about what children cost, not parents.",
+    "2": "\"City\" is singular and is the place, not the thing that is an expense.",
+    "3": "\"Farm\" is singular and is the setting of the first half, not the subject of \"are.\""
+   },
+   "rule": "A pronoun usually refers to a noun of the same number in the same or previous clause; test the answer by putting it in place of the pronoun.",
+   "trap": {
+    "bad": "parents",
+    "badNote": "Parents are the people who pay, so they seem linked to \"expense.\"",
+    "good": "children",
+    "goodNote": "\"In a city children are more often an expense\" makes sense."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": "they are more often"
+ },
+ {
+  "id": "R17-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a reason that birth rates fall in the third stage?",
+  "options": [
+   "Fewer children dying at a young age",
+   "The movement of families to cities",
+   "Government rewards for smaller families",
+   "More schooling for girls"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 mentions lower child deaths, urbanization and schooling for girls, but it never mentions any government rewards, so that option is not a stated reason.",
+  "ex": {
+   "hint": "Tick off each reason in paragraph 3 → the one with no tick is the answer",
+   "evidence": "As fewer children die young, parents no longer need to have many children to ensure that some survive to adulthood. Urbanization also alters the economics of family life: on a farm, children can contribute labor, but in a city they are more often an expense, since it takes many years to house, feed, and educate them. In addition, expanded schooling for girls",
+   "keys": [
+    "fewer children die young",
+    "Urbanization",
+    "expanded schooling for girls"
+   ],
+   "check": "List the explanations in paragraph 3 and match each option to one of them.",
+   "why": "Paragraph 3 mentions lower child deaths, urbanization and schooling for girls, but it never mentions any government rewards, so that option is not a stated reason.",
+   "ws": [
+    [
+     "several explanations",
+     "a list of reasons follows"
+    ],
+    [
+     "also",
+     "adds the next reason"
+    ],
+    [
+     "In addition",
+     "adds another reason"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: \"As fewer children die young, parents no longer need to have many children.\"",
+    "1": "Mentioned: \"Urbanization\" means people moving to cities, which changes the economics of family life.",
+    "3": "Mentioned: \"expanded schooling for girls\" tends to delay marriage and childbearing."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the option you cannot find is the answer.",
+   "trap": {
+    "bad": "The movement of families to cities",
+    "badNote": "The passage says \"urbanization,\" not \"moving to cities,\" so it can look unstated.",
+    "good": "Government rewards for smaller families",
+    "goodNote": "No government or reward appears anywhere in the passage."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"alters\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "reveals",
+   "reduces",
+   "measures",
+   "changes"
+  ],
+  "answer": 3,
+  "explanation": "After the colon the passage shows that children go from contributing labor to being an expense, so urbanization changes the economics of family life.",
+  "ex": {
+   "hint": "\"alters the economics\" → farm: labor, city: expense → changes",
+   "evidence": "Urbanization also alters the economics of family life",
+   "keys": [
+    "alters the economics"
+   ],
+   "check": "Read what follows the colon: it shows how family economics are different in a city.",
+   "why": "After the colon the passage shows that children go from contributing labor to being an expense, so urbanization changes the economics of family life.",
+   "ws": [
+    [
+     "on a farm ... in a city",
+     "before and after: a change"
+    ]
+   ],
+   "others": {
+    "0": "Urbanization does not show or uncover the economics; it makes them different.",
+    "1": "Costs actually go up in a city, so \"reduces\" does not fit the idea.",
+    "2": "Nobody is measuring anything in this sentence."
+   },
+   "rule": "Replace the word with each option and keep the one that matches the example or explanation given nearby.",
+   "trap": {
+    "bad": "reduces",
+    "badNote": "The paragraph is about falling birth rates, so a word meaning \"lower\" seems to fit.",
+    "good": "changes",
+    "goodNote": "Farm versus city shows a change, not a decrease."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": "alters"
+ },
+ {
+  "id": "R17-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that, before the transition, parents had many children partly because",
+  "options": [
+   "cities offered few jobs for women",
+   "modern contraception was widely available",
+   "many children did not survive to adulthood",
+   "children were expensive to raise on farms"
+  ],
+  "answer": 2,
+  "explanation": "If parents \"no longer need\" many children once fewer die young, then earlier they had many children to make sure some would survive, because many did not.",
+  "ex": {
+   "hint": "Now: fewer die → no need for many → before: many died → many children needed",
+   "evidence": "As fewer children die young, parents no longer need to have many children to ensure that some survive to adulthood.",
+   "keys": [
+    "no longer need",
+    "to ensure that some survive to adulthood"
+   ],
+   "check": "Find \"no longer\": it tells you what was true in the past.",
+   "why": "If parents \"no longer need\" many children once fewer die young, then earlier they had many children to make sure some would survive, because many did not.",
+   "ws": [
+    [
+     "no longer",
+     "this used to be true"
+    ],
+    [
+     "high death rates, especially among infants",
+     "paragraph 1 supports this"
+    ]
+   ],
+   "others": {
+    "0": "Jobs for women are linked to fewer children in stage 3; the passage says nothing about city jobs before the transition.",
+    "1": "Contraception helps lower birth rates later; wide availability would not explain large families.",
+    "3": "Reversed: on a farm children contribute labor; it is in a city that they are an expense."
+   },
+   "rule": "An inference is not written directly but must follow from a sentence; words like \"no longer\" let you infer what was true before.",
+   "trap": {
+    "bad": "children were expensive to raise on farms",
+    "badNote": "It uses words from paragraph 3 (farm, expense).",
+    "good": "many children did not survive to adulthood",
+    "goodNote": "\"No longer need ... to ensure that some survive\" points to past child deaths."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens in the proposed fifth stage?",
+  "options": [
+   "Birth rates rise above death rates once again.",
+   "Fewer children are born than are needed to replace each generation.",
+   "Death rates return to the high levels of the first stage.",
+   "Population growth speeds up after a long pause."
+  ],
+  "answer": 1,
+  "explanation": "The passage says that in the fifth stage birth rates drop below the level needed to replace each generation, which is a paraphrase of the correct option.",
+  "ex": {
+   "hint": "\"fifth stage\" → \"birth rates drop below the level needed to replace each generation\"",
+   "evidence": "Some researchers have suggested a fifth stage, in which birth rates drop below the level needed to replace each generation, leading to an aging and eventually shrinking population.",
+   "keys": [
+    "fifth stage",
+    "drop below the level needed to replace each generation"
+   ],
+   "check": "Scan paragraph 4 for \"fifth stage\" and read the clause that follows \"in which.\"",
+   "why": "The passage says that in the fifth stage birth rates drop below the level needed to replace each generation, which is a paraphrase of the correct option.",
+   "ws": [
+    [
+     "in which",
+     "introduces what the stage is like"
+    ],
+    [
+     "shrinking population",
+     "the result: fewer people, not more"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: birth rates fall below replacement; they do not rise.",
+    "2": "The passage says nothing about death rates returning to high levels; an aging population is not the same as high death rates.",
+    "3": "Opposite: the population shrinks; growth does not speed up."
+   },
+   "rule": "For stated detail, the correct option paraphrases the passage; options that reverse the direction of a change are common traps.",
+   "trap": {
+    "bad": "Death rates return to the high levels of the first stage.",
+    "badNote": "An \"aging\" population suggests more deaths, so it feels logical.",
+    "good": "Births fall below the replacement level",
+    "goodNote": "The passage speaks only about birth rates in the fifth stage."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the tone of the passage?",
+  "options": [
+   "Objective and explanatory",
+   "Alarmed and urgent",
+   "Skeptical and dismissive",
+   "Nostalgic and sentimental"
+  ],
+  "answer": 0,
+  "explanation": "The author explains each stage and reports what scholars and critics say without emotional language, so the tone is objective and explanatory.",
+  "ex": {
+   "hint": "Stages described + both views of the model → neutral, informative",
+   "evidence": "Critics point out that it was based largely on the experience of Western Europe and that the timing and pace of the transition have varied considerably from one region to another. Nevertheless, it remains a useful framework for comparing how societies change over time.",
+   "keys": [
+    "Critics point out",
+    "Nevertheless",
+    "a useful framework"
+   ],
+   "check": "Look for emotional words; if the author mainly describes and reports others' views, the tone is neutral.",
+   "why": "The author explains each stage and reports what scholars and critics say without emotional language, so the tone is objective and explanatory.",
+   "ws": [
+    [
+     "Critics point out",
+     "presents criticism calmly"
+    ],
+    [
+     "Nevertheless",
+     "balances the criticism with the model's value"
+    ]
+   ],
+   "others": {
+    "1": "Even a shrinking population is mentioned without any warning or sense of crisis.",
+    "2": "The author reports criticism but still calls the model \"a useful framework,\" so the author does not dismiss it.",
+    "3": "The author does not look back on the past with longing; the past is described factually."
+   },
+   "rule": "Textbook-style passages usually have a neutral tone; choose a strong emotional tone only if the passage uses strongly emotional words.",
+   "trap": {
+    "bad": "Skeptical and dismissive",
+    "badNote": "Paragraph 4 mentions critics and says the model is not a precise forecast.",
+    "good": "Objective and explanatory",
+    "goodNote": "The author gives both the limits and the value of the model."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "What is the author's attitude toward the demographic transition model?",
+  "options": [
+   "It has limitations but is still helpful for comparison.",
+   "It accurately predicts the future of every country.",
+   "It should be abandoned because it is based on Europe.",
+   "It is too complicated to be of any practical use."
+  ],
+  "answer": 0,
+  "explanation": "The author admits the model is not a precise forecast and accepts the critics' points, but \"Nevertheless\" shows the author still sees it as useful for comparing societies.",
+  "ex": {
+   "hint": "\"not a precise forecast, however\" + \"Nevertheless ... useful framework\" → limited but useful",
+   "evidence": "Nevertheless, it remains a useful framework for comparing how societies change over time.",
+   "keys": [
+    "Nevertheless",
+    "useful framework for comparing"
+   ],
+   "check": "Read the last sentences of paragraph 4 and notice how \"Nevertheless\" turns the criticism around.",
+   "why": "The author admits the model is not a precise forecast and accepts the critics' points, but \"Nevertheless\" shows the author still sees it as useful for comparing societies.",
+   "ws": [
+    [
+     "not a precise forecast",
+     "the author admits a limit"
+    ],
+    [
+     "Nevertheless",
+     "but the author still values it"
+    ]
+   ],
+   "others": {
+    "1": "Contradicted: the author says the model \"is not a precise forecast\" and that regions have varied.",
+    "2": "Too strong: the Europe point is the critics' view, and the author still calls the model useful.",
+    "3": "Nothing in the passage says the model is too complicated; the author says it is useful."
+   },
+   "rule": "For the author's attitude, look at the final evaluation and at contrast words like \"however\" and \"nevertheless,\" which show the author's own position.",
+   "trap": {
+    "bad": "It should be abandoned because it is based on Europe.",
+    "badNote": "The Europe criticism is the last detail before the final sentence.",
+    "good": "Limited but still useful",
+    "goodNote": "\"Nevertheless\" shows the author keeps the model despite the criticism."
+   }
+  },
+  "passage": "R17-P3",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The conditions immigrants endured on ships crossing the Atlantic",
+   "The reasons millions of people left their homelands for America",
+   "The history and operation of a major U.S. immigration station",
+   "The congressional debates that led to the quota laws of the 1920s"
+  ],
+  "answer": 2,
+  "explanation": "Every paragraph follows Ellis Island through time: why it was created, which passengers went there, how inspections worked, and why it declined and closed, so the passage is about the history and operation of the station.",
+  "ex": {
+   "hint": "Opening sentence + one topic per paragraph (origins, who came, inspection, decline) → the station itself",
+   "evidence": "Between 1892 and 1954, Ellis Island, a federal station in New York Harbor, served as the principal gateway through which newcomers entered the United States.",
+   "keys": [
+    "Between 1892 and 1954",
+    "principal gateway"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject they all share.",
+   "why": "Every paragraph follows Ellis Island through time: why it was created, which passengers went there, how inspections worked, and why it declined and closed, so the passage is about the history and operation of the station.",
+   "ws": [
+    [
+     "Between 1892 and 1954",
+     "the whole life span of the station is covered"
+    ],
+    [
+     "Inspection proceeded in two stages",
+     "a paragraph on how the station worked"
+    ],
+    [
+     "waned",
+     "a paragraph on its decline"
+    ]
+   ],
+   "others": {
+    "0": "Steerage is mentioned only to explain who was sent to the island; the voyage itself is never described.",
+    "1": "The passage never explains why people emigrated; it starts when they arrive in the harbor.",
+    "3": "The quota laws appear in only one sentence, and no congressional debate is described; this is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option built on one sentence or on a topic the passage never develops is too narrow or off topic.",
+   "trap": {
+    "bad": "The congressional debates that led to the quota laws",
+    "badNote": "Congress and the 1920s laws are both named, so the option sounds familiar.",
+    "good": "The history and operation of the station",
+    "goodNote": "Only this option covers the opening, the inspections and the closing."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"notorious\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "widely known",
+   "rarely visited",
+   "carefully managed",
+   "recently enlarged"
+  ],
+  "answer": 0,
+  "explanation": "Castle Garden had a bad reputation for crowding and cheats, so notorious means widely known, usually for something bad.",
+  "ex": {
+   "hint": "notorious for overcrowding and swindlers → widely known (for something bad)",
+   "evidence": "New York's processing center at Castle Garden in lower Manhattan had become notorious for overcrowding and for the swindlers who preyed on bewildered arrivals",
+   "keys": [
+    "notorious for overcrowding"
+   ],
+   "check": "Look at what Castle Garden was notorious for: two problems that made Congress act.",
+   "why": "Castle Garden had a bad reputation for crowding and cheats, so notorious means widely known, usually for something bad.",
+   "ws": [
+    [
+     "Congress responded",
+     "the problems were known widely enough to cause action"
+    ],
+    [
+     "swindlers who preyed on",
+     "the reputation was negative"
+    ]
+   ],
+   "others": {
+    "1": "An overcrowded center was visited by too many people, not by few.",
+    "2": "Crowding and swindlers show poor management, the opposite of careful.",
+    "3": "Nothing says the center had been enlarged; the word describes its reputation."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "carefully managed",
+    "badNote": "A processing center is something that is managed, so the option sounds related.",
+    "good": "widely known",
+    "goodNote": "Notorious describes a reputation, here a bad one, not how well a place was run."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": "notorious"
+ },
+ {
+  "id": "R17-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, before Ellis Island opened, immigration was",
+  "options": [
+   "handled entirely by officials in Washington",
+   "supervised largely by state authorities",
+   "conducted only aboard arriving ships",
+   "stopped because of overcrowding"
+  ],
+  "answer": 1,
+  "explanation": "The passage says that before Ellis Island, immigration was supervised largely by individual states; federal control came only afterward.",
+  "ex": {
+   "hint": "Before its opening → supervised largely by individual states",
+   "evidence": "Before its opening, immigration had been supervised largely by individual states",
+   "keys": [
+    "supervised largely by individual states"
+   ],
+   "check": "Find the words \"Before its opening\" and read what follows.",
+   "why": "The passage says that before Ellis Island, immigration was supervised largely by individual states; federal control came only afterward.",
+   "ws": [
+    [
+     "Before its opening",
+     "the time the question asks about"
+    ],
+    [
+     "Congress responded by placing immigration under federal authority",
+     "federal control came later"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the order: federal authority was the change Congress made, not the earlier system.",
+    "2": "Examination aboard ship is described later, and only for first- and second-class travelers.",
+    "3": "Overcrowding was a problem at Castle Garden, but immigration was not stopped."
+   },
+   "rule": "For stated detail questions, find the exact place in the passage by a key phrase from the question, then choose the option that restates it.",
+   "trap": {
+    "bad": "handled entirely by officials in Washington",
+    "badNote": "The paragraph mentions Congress and federal authority, so federal control seems to fit.",
+    "good": "supervised largely by state authorities",
+    "goodNote": "Federal authority was the reform; the earlier system was run by the states."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 1 refers to",
+  "options": [
+   "the swindlers",
+   "the original wooden structures",
+   "bewildered arrivals",
+   "federal authorities"
+  ],
+  "answer": 1,
+  "explanation": "A building replaces other buildings; the wooden structures burned, and the fireproof brick building took their place.",
+  "ex": {
+   "hint": "a fireproof brick building replaced them → what was replaced? the wooden structures destroyed by fire",
+   "evidence": "Although the original wooden structures were destroyed by fire in 1897, a fireproof brick building replaced them within a few years",
+   "keys": [
+    "original wooden structures",
+    "replaced them"
+   ],
+   "check": "Ask what a new building could replace, and look for the plural noun just before \"them\".",
+   "why": "A building replaces other buildings; the wooden structures burned, and the fireproof brick building took their place.",
+   "ws": [
+    [
+     "destroyed by fire",
+     "the old buildings were gone and needed replacing"
+    ],
+    [
+     "fireproof",
+     "the new building was built to avoid the same fate"
+    ]
+   ],
+   "others": {
+    "0": "Swindlers were people at Castle Garden; a building cannot replace them.",
+    "2": "Arrivals were people passing through, not something a building replaced.",
+    "3": "Federal authority replaced state control, but the pronoun is about the buildings on the island."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the right noun is usually nearby, agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "bewildered arrivals",
+    "badNote": "It is a plural noun in the same paragraph.",
+    "good": "the original wooden structures",
+    "goodNote": "Only buildings can be replaced by a building."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": "them"
+ },
+ {
+  "id": "R17-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, passengers who traveled in first or second class were usually",
+  "options": [
+   "ferried to Ellis Island with their belongings",
+   "required to climb a steep staircase",
+   "held until a doctor could examine them",
+   "examined on their ships and allowed to land in Manhattan"
+  ],
+  "answer": 3,
+  "explanation": "The passage states that first- and second-class travelers were examined aboard and could disembark, or land, directly in Manhattan.",
+  "ex": {
+   "hint": "first and second class → examined aboard their ships → disembark directly in Manhattan",
+   "evidence": "Travelers in first and second class were generally examined aboard their ships and allowed to disembark directly in Manhattan",
+   "keys": [
+    "examined aboard their ships",
+    "disembark directly in Manhattan"
+   ],
+   "check": "Separate the two groups in paragraph 2: first/second class versus steerage.",
+   "why": "The passage states that first- and second-class travelers were examined aboard and could disembark, or land, directly in Manhattan.",
+   "ws": [
+    [
+     "first and second class",
+     "the group the question asks about"
+    ],
+    [
+     "instead",
+     "a contrast with the other group, steerage"
+    ]
+   ],
+   "others": {
+    "0": "The ferry to Ellis Island was for steerage passengers, not the upper classes.",
+    "1": "The staircase was climbed by steerage passengers on the island.",
+    "2": "Nothing says these travelers were held; they were examined and allowed to land."
+   },
+   "rule": "When a paragraph contrasts two groups, check that the detail in your answer belongs to the group named in the question.",
+   "trap": {
+    "bad": "ferried to Ellis Island with their belongings",
+    "badNote": "It is stated in the same paragraph, right after the upper classes.",
+    "good": "examined on their ships and allowed to land in Manhattan",
+    "goodNote": "\"Instead\" marks the ferry as what happened to steerage passengers."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that officials believed steerage passengers",
+  "options": [
+   "had already been examined by doctors in Europe",
+   "were healthier than travelers in the upper classes",
+   "were more likely than wealthier travelers to need public support",
+   "preferred to carry their own belongings"
+  ],
+  "answer": 2,
+  "explanation": "Officials skipped the island for people who paid costly fares because they seemed unlikely to become a public burden, which implies they thought poorer steerage passengers were more likely to need public support.",
+  "ex": {
+   "hint": "rich ticket holders = unlikely to be a public burden → poorer steerage passengers were seen as more likely",
+   "evidence": "on the assumption that those who could afford costly tickets were unlikely to become a public burden",
+   "keys": [
+    "could afford costly tickets",
+    "unlikely to become a public burden"
+   ],
+   "check": "Ask why only the cheaper-ticket passengers were sent to the island.",
+   "why": "Officials skipped the island for people who paid costly fares because they seemed unlikely to become a public burden, which implies they thought poorer steerage passengers were more likely to need public support.",
+   "ws": [
+    [
+     "on the assumption that",
+     "the officials' belief behind the rule"
+    ],
+    [
+     "instead",
+     "steerage passengers were treated differently"
+    ]
+   ],
+   "others": {
+    "0": "No examination in Europe is mentioned; their first check began on the island stairs.",
+    "1": "The opposite is implied: doctors watched steerage passengers closely for illness.",
+    "3": "They carried their belongings, but nothing suggests it was their preference."
+   },
+   "rule": "For inference questions, choose the option that must be true from the stated reason, not one that is merely possible or adds new facts.",
+   "trap": {
+    "bad": "preferred to carry their own belongings",
+    "badNote": "Carrying belongings up the stairs is stated, so it feels supported.",
+    "good": "more likely to need public support",
+    "goodNote": "The stated assumption about costly tickets implies the reverse for cheap tickets."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"ailments\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "treatments",
+   "illnesses",
+   "regulations",
+   "inspections"
+  ],
+  "answer": 1,
+  "explanation": "Trachoma is named as one of the ailments and is described as an infection, so ailments are illnesses.",
+  "ex": {
+   "hint": "ailments ... was trachoma, a contagious eye infection → illnesses",
+   "evidence": "Among the ailments that officials feared most was trachoma, a contagious eye infection that could lead to blindness and was grounds for exclusion.",
+   "keys": [
+    "ailments",
+    "a contagious eye infection"
+   ],
+   "check": "Look at the example the sentence gives: trachoma.",
+   "why": "Trachoma is named as one of the ailments and is described as an infection, so ailments are illnesses.",
+   "ws": [
+    [
+     "Among the",
+     "an example of the category follows"
+    ],
+    [
+     "a contagious eye infection",
+     "the example is a disease"
+    ]
+   ],
+   "others": {
+    "0": "Treatments cure diseases; trachoma is a disease, not a cure.",
+    "2": "Regulations are rules; trachoma is grounds for exclusion under rules but is not itself a rule.",
+    "3": "Inspections were how officials found conditions, not the conditions themselves."
+   },
+   "rule": "When a sentence gives an example right after the word, use the example to decide what kind of thing the word names.",
+   "trap": {
+    "bad": "inspections",
+    "badNote": "The paragraph is about inspection, so the word seems to belong there.",
+    "good": "illnesses",
+    "goodNote": "Trachoma, the example, is an infection."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": "ailments"
+ },
+ {
+  "id": "R17-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, the legal inspector asked about each of the following EXCEPT",
+  "options": [
+   "the immigrant's occupation",
+   "the immigrant's intended destination",
+   "the immigrant's state of health",
+   "the amount of money the immigrant carried"
+  ],
+  "answer": 2,
+  "explanation": "The legal inspector's list names occupation, destination and money; health was checked in the earlier medical stage by physicians, not by the legal inspector.",
+  "ex": {
+   "hint": "legal inspector list = occupation, destination, money → health belongs to the physicians",
+   "evidence": "Those who passed then faced a legal inspector, who asked about each immigrant's occupation, destination, and the amount of money carried",
+   "keys": [
+    "occupation, destination, and the amount of money carried"
+   ],
+   "check": "Find the list tied to the legal inspector and tick off the three options it names.",
+   "why": "The legal inspector's list names occupation, destination and money; health was checked in the earlier medical stage by physicians, not by the legal inspector.",
+   "ws": [
+    [
+     "Those who passed then",
+     "the second, legal stage begins"
+    ],
+    [
+     "Physicians first",
+     "health belongs to the first stage"
+    ]
+   ],
+   "others": {
+    "0": "Occupation is the first item the legal inspector asked about.",
+    "1": "Destination is named in the legal inspector's list.",
+    "3": "The amount of money carried ends the legal inspector's list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the one list in the passage and cross out the three options it names; watch for options that are mentioned elsewhere but not in that list.",
+   "trap": {
+    "bad": "the amount of money the immigrant carried",
+    "badNote": "A money question can seem odd at a border, so test-takers may doubt it.",
+    "good": "the immigrant's state of health",
+    "goodNote": "Health appears in the paragraph, but in the physicians' stage, not the legal one."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"waned\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "diminished",
+   "fluctuated",
+   "was restored",
+   "was recognized"
+  ],
+  "answer": 0,
+  "explanation": "After the war, quotas cut immigration and screening moved abroad until the station closed, so its importance diminished.",
+  "ex": {
+   "hint": "waned → quotas, screening abroad, detention only, closed → importance diminished",
+   "evidence": "The station's importance waned after the First World War.",
+   "keys": [
+    "importance waned"
+   ],
+   "check": "Read what happens next in paragraph 4: fewer arrivals, screening moved abroad, then closure.",
+   "why": "After the war, quotas cut immigration and screening moved abroad until the station closed, so its importance diminished.",
+   "ws": [
+    [
+     "shifted to American consulates abroad",
+     "the island lost its main job"
+    ],
+    [
+     "It closed in 1954",
+     "the decline ended in closure"
+    ]
+   ],
+   "others": {
+    "1": "Fluctuated means went up and down; the paragraph describes a steady decline.",
+    "2": "The building was restored later, as a museum, but the word describes the station's importance falling.",
+    "3": "Nothing says the station gained recognition; it lost its role."
+   },
+   "rule": "For a harder word, use the paragraph's direction (rise or fall) shown by the sentences that follow it.",
+   "trap": {
+    "bad": "was restored",
+    "badNote": "\"Restored\" appears at the end of the same paragraph.",
+    "good": "diminished",
+    "goodNote": "The sentences after the word describe loss of function and closure."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": "waned"
+ },
+ {
+  "id": "R17-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the reasons immigration grew before the First World War",
+   "the medical treatment of trachoma",
+   "the fire that destroyed the first buildings",
+   "the exhibits the museum uses to present immigrant history"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by introducing the museum, so the next paragraph most naturally describes what the museum presents.",
+  "ex": {
+   "hint": "last sentence = museum devoted to the history of immigration → next: what the museum shows",
+   "evidence": "its main building was later restored and reopened in 1990 as a museum devoted to the history of immigration",
+   "keys": [
+    "reopened in 1990 as a museum"
+   ],
+   "check": "Read the last sentence of the passage and ask what topic it opens.",
+   "why": "The passage ends by introducing the museum, so the next paragraph most naturally describes what the museum presents.",
+   "ws": [
+    [
+     "later restored and reopened",
+     "the story moves to the present-day site"
+    ],
+    [
+     "devoted to the history of immigration",
+     "the museum's subject"
+    ]
+   ],
+   "others": {
+    "0": "The passage has already moved past the pre-war years; going back would break the time order.",
+    "1": "Trachoma was covered briefly in paragraph 3; treatment was never the focus.",
+    "2": "The fire was mentioned in paragraph 1 and is long finished in the passage's timeline."
+   },
+   "rule": "For a following-topic question, the answer continues the idea of the final sentence; earlier details are already finished.",
+   "trap": {
+    "bad": "the fire that destroyed the first buildings",
+    "badNote": "Buildings are mentioned in the last sentence, which recalls the fire.",
+    "good": "the museum's exhibits",
+    "goodNote": "The last sentence introduces the museum, so the next paragraph continues it."
+   }
+  },
+  "passage": "R17-P4",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "A study of how closely people are linked and later work that explained and tested it",
+   "The difficulty of choosing a random sample for a psychological experiment",
+   "The reasons that many volunteers failed to complete Milgram's study",
+   "The mathematical history of network theory since the 1960s"
+  ],
+  "answer": 0,
+  "explanation": "The passage describes Milgram's small-world experiment, its weaknesses, the network model that explains short chains, and later studies that confirm it.",
+  "ex": {
+   "hint": "Milgram's question (P1-3) → explanation (P4) → later tests and uses (P5) → whole arc",
+   "evidence": "Milgram set out to determine whether they reflect a deeper property of human society",
+   "keys": [
+    "Milgram set out to determine"
+   ],
+   "check": "Look at what every paragraph has in common, not at one paragraph's detail.",
+   "why": "The passage describes Milgram's small-world experiment, its weaknesses, the network model that explains short chains, and later studies that confirm it.",
+   "ws": [
+    [
+     "set out to determine",
+     "introduces the research question the passage follows"
+    ],
+    [
+     "Decades later",
+     "moves from the experiment to its explanation"
+    ]
+   ],
+   "others": {
+    "1": "Sampling is only one criticism mentioned in paragraph 3.",
+    "2": "Lost folders are a detail of paragraph 3, not the whole topic.",
+    "3": "Mathematics appears only in paragraph 4, and the passage is not a history of the field."
+   },
+   "rule": "The main idea must cover all the paragraphs; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The reasons that many volunteers failed to complete Milgram's study",
+    "badNote": "It repeats a striking detail from paragraph 3.",
+    "good": "The experiment plus its explanation and later tests",
+    "goodNote": "Every paragraph connects back to Milgram's question."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dismissed\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "explained",
+   "regarded as trivial",
+   "carefully recorded",
+   "openly criticized"
+  ],
+  "answer": 1,
+  "explanation": "To dismiss something as an accident is to treat it as unimportant; the contrast with a \"deeper property\" confirms this meaning.",
+  "ex": {
+   "hint": "dismissed as amusing accidents → treated as not important",
+   "evidence": "Such coincidences are usually dismissed as amusing accidents, but in the 1960s the social psychologist Stanley Milgram set out to determine whether they reflect a deeper property of human society",
+   "keys": [
+    "dismissed as amusing accidents",
+    "a deeper property"
+   ],
+   "check": "Read the contrast after \"but\": Milgram took seriously what others did not.",
+   "why": "To dismiss something as an accident is to treat it as unimportant; the contrast with a \"deeper property\" confirms this meaning.",
+   "ws": [
+    [
+     "but",
+     "contrasts the usual attitude with Milgram's serious interest"
+    ],
+    [
+     "amusing accidents",
+     "shows the coincidences are not taken seriously"
+    ]
+   ],
+   "others": {
+    "0": "Calling something an accident does not explain it.",
+    "2": "Nothing suggests the coincidences are written down.",
+    "3": "Nothing says people attack these coincidences; they simply do not take them seriously."
+   },
+   "rule": "Use the contrast signal in the sentence to test each meaning in place of the word.",
+   "trap": {
+    "bad": "explained",
+    "badNote": "The passage goes on to seek an explanation, so \"explained\" may seem to fit.",
+    "good": "regarded as trivial",
+    "goodNote": "\"dismissed as amusing accidents\" means people treat them as unimportant, not that they explain them."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": "dismissed"
+ },
+ {
+  "id": "R17-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention meeting a stranger far from home in paragraph 1?",
+  "options": [
+   "To show that such meetings are rarer than most people believe",
+   "To describe an incident that first made Milgram curious",
+   "To introduce the research question with a familiar experience",
+   "To argue that coincidences have little scientific value"
+  ],
+  "answer": 2,
+  "explanation": "The author starts with a common experience and then turns it into Milgram's scientific question about how closely people are connected.",
+  "ex": {
+   "hint": "familiar experience → Milgram's question whether it reflects something deeper",
+   "evidence": "Most people have had the experience of meeting a stranger far from home and discovering that the two of them share an acquaintance",
+   "keys": [
+    "Most people have had the experience"
+   ],
+   "check": "Ask what job the opening example does for the rest of the paragraph.",
+   "why": "The author starts with a common experience and then turns it into Milgram's scientific question about how closely people are connected.",
+   "ws": [
+    [
+     "Most people",
+     "marks a common, familiar situation"
+    ],
+    [
+     "set out to determine",
+     "turns the example into a research question"
+    ]
+   ],
+   "others": {
+    "0": "The author says most people have had this experience, so it is not presented as rare.",
+    "1": "The passage never says this happened to Milgram.",
+    "3": "The paragraph says these coincidences may reflect a deeper property, which gives them scientific interest."
+   },
+   "rule": "An opening example usually leads the reader into the topic; check what the next sentences do with it.",
+   "trap": {
+    "bad": "To describe an incident that first made Milgram curious",
+    "badNote": "Milgram is named right after the example.",
+    "good": "A familiar example that leads to the question",
+    "goodNote": "\"Most people\" shows it is general, not Milgram's own story."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what were participants told to do if they did not know the target personally?",
+  "options": [
+   "Mail the folder straight to the target's office",
+   "Return the folder to the researchers in Boston",
+   "Send a postcard directly to the target",
+   "Pass the folder to an acquaintance who seemed closer to him"
+  ],
+  "answer": 3,
+  "explanation": "\"Otherwise\" introduces the instruction for people who did not know the target: forward the folder to an acquaintance who seemed more likely to know him.",
+  "ex": {
+   "hint": "Otherwise → forward to a first-name acquaintance more likely to know the target",
+   "evidence": "Otherwise, each participant was to forward the folder to a friend or acquaintance, someone known on a first-name basis, who seemed more likely to be acquainted with the target",
+   "keys": [
+    "forward the folder to a friend or acquaintance",
+    "more likely to be acquainted with the target"
+   ],
+   "check": "Find the word that starts the rule for people who did not know the target.",
+   "why": "\"Otherwise\" introduces the instruction for people who did not know the target: forward the folder to an acquaintance who seemed more likely to know him.",
+   "ws": [
+    [
+     "Otherwise",
+     "introduces the case of not knowing the target"
+    ],
+    [
+     "only if",
+     "limits direct mailing to people who knew him"
+    ]
+   ],
+   "others": {
+    "0": "Direct mailing was allowed only for people who knew the target personally.",
+    "1": "The folder went on to acquaintances; only postcards went to the researchers.",
+    "2": "The postcards went to the researchers, not to the target."
+   },
+   "rule": "For stated-detail items, locate the exact condition in the question and read the sentence that answers it.",
+   "trap": {
+    "bad": "Mail the folder straight to the target's office",
+    "badNote": "The passage mentions mailing it directly.",
+    "good": "Forward to a closer acquaintance",
+    "goodNote": "Direct mailing was only for those who knew him personally."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of Milgram's procedure?",
+  "options": [
+   "Participants were paid for each folder they forwarded.",
+   "The starting volunteers lived in Nebraska and Kansas.",
+   "Each recipient returned a postcard to the researchers.",
+   "Folders were forwarded to people known on a first-name basis."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 mentions the starting places, the first-name rule and the postcards, but says nothing about paying participants.",
+  "ex": {
+   "hint": "Check each option in paragraph 2 → payment is never mentioned",
+   "evidence": "volunteers in Nebraska and Kansas each received a folder describing a target person, a stockbroker who lived near Boston, along with instructions to mail it directly to him only if they knew him personally. Otherwise, each participant was to forward the folder to a friend or acquaintance, someone known on a first-name basis, who seemed more likely to be acquainted with the target. Every recipient repeated the process and returned a postcard to the researchers",
+   "keys": [
+    "volunteers in Nebraska and Kansas",
+    "known on a first-name basis",
+    "returned a postcard to the researchers"
+   ],
+   "check": "Tick off each option in paragraph 2; the one you cannot find is the answer.",
+   "why": "Paragraph 2 mentions the starting places, the first-name rule and the postcards, but says nothing about paying participants.",
+   "ws": [
+    [
+     "Every recipient",
+     "describes a step all participants took"
+    ],
+    [
+     "first-name basis",
+     "the rule for choosing the next person"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 2 says the volunteers were in Nebraska and Kansas.",
+    "2": "Paragraph 2 says every recipient returned a postcard.",
+    "3": "Paragraph 2 says the folder went to someone known on a first-name basis."
+   },
+   "rule": "In NOT/EXCEPT items, three options are in the passage; eliminate them one by one.",
+   "trap": {
+    "bad": "Folders were forwarded to people known on a first-name basis.",
+    "badNote": "It sounds like an extra rule added to the procedure.",
+    "good": "Payment is never mentioned",
+    "goodNote": "The first-name rule is stated as the forwarding rule."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the average chain length Milgram reported",
+  "options": [
+   "may be shorter than the real distance between many people",
+   "was based on every folder that the volunteers received",
+   "was accepted without question by later critics",
+   "was much longer than the researchers had expected"
+  ],
+  "answer": 0,
+  "explanation": "If the longest chains were the ones most often abandoned, the finished chains over-represent short paths, so the reported average may understate the true distance.",
+  "ex": {
+   "hint": "long chains most likely abandoned → only shorter chains counted → average may be too low",
+   "evidence": "critics have argued that the longest chains were precisely the ones most likely to be abandoned",
+   "keys": [
+    "the longest chains",
+    "most likely to be abandoned"
+   ],
+   "check": "Think about which chains were left out of the average and what that does to it.",
+   "why": "If the longest chains were the ones most often abandoned, the finished chains over-represent short paths, so the reported average may understate the true distance.",
+   "ws": [
+    [
+     "however",
+     "signals a weakness in the famous result"
+    ],
+    [
+     "less conclusive",
+     "shows the number should be treated with caution"
+    ]
+   ],
+   "others": {
+    "1": "Most folders never arrived, so the average could only use the completed chains.",
+    "2": "Critics questioned the result; they did not simply accept it.",
+    "3": "The passage says the number of hands was surprisingly small."
+   },
+   "rule": "An inference must follow from what is stated; connect the stated cause (long chains lost) to its effect on the result.",
+   "trap": {
+    "bad": "was much longer than the researchers had expected",
+    "badNote": "\"Surprisingly\" is in the paragraph, so readers match it to any surprise.",
+    "good": "The average may understate the distance",
+    "goodNote": "Losing long chains pulls the average down."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"hazardous\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "expensive",
+   "illegal",
+   "risky",
+   "unnecessary"
+  ],
+  "answer": 2,
+  "explanation": "Because the volunteers were not a random sample, drawing general conclusions from them could easily be wrong, so \"hazardous\" means risky here.",
+  "ex": {
+   "hint": "not a random sample → generalizing could lead to errors → risky",
+   "evidence": "Moreover, the starting volunteers were not a truly random sample of the population, which made generalizing from the data hazardous",
+   "keys": [
+    "not a truly random sample",
+    "hazardous"
+   ],
+   "check": "Ask what a non-random sample does to conclusions about the whole population.",
+   "why": "Because the volunteers were not a random sample, drawing general conclusions from them could easily be wrong, so \"hazardous\" means risky here.",
+   "ws": [
+    [
+     "Moreover",
+     "adds another weakness"
+    ],
+    [
+     "not a truly random sample",
+     "the reason the generalization is uncertain"
+    ]
+   ],
+   "others": {
+    "0": "The sentence is about reliability, not cost.",
+    "1": "Nothing suggests the generalization broke any law.",
+    "3": "Generalizing is the aim of a study; the problem is that it could be wrong, not that it was not needed."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the reason given in the sentence.",
+   "trap": {
+    "bad": "unnecessary",
+    "badNote": "A weak sample might seem to make generalizing pointless.",
+    "good": "risky",
+    "goodNote": "A non-random sample makes conclusions likely to be wrong."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": "hazardous"
+ },
+ {
+  "id": "R17-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"a few of them\" in paragraph 4 refers to",
+  "options": [
+   "mutual friends",
+   "distant members",
+   "individuals",
+   "occasional shortcuts"
+  ],
+  "answer": 3,
+  "explanation": "The sentence says the shortcuts need not be numerous and that a few of them are enough, so \"them\" means the occasional shortcuts.",
+  "ex": {
+   "hint": "These occasional shortcuts need not be numerous; a few of them → shortcuts",
+   "evidence": "These occasional shortcuts need not be numerous; a few of them suffice to collapse the distances across the entire network",
+   "keys": [
+    "These occasional shortcuts",
+    "a few of them suffice"
+   ],
+   "check": "Find the plural noun just before the pronoun in the same sentence.",
+   "why": "The sentence says the shortcuts need not be numerous and that a few of them are enough, so \"them\" means the occasional shortcuts.",
+   "ws": [
+    [
+     "These occasional shortcuts",
+     "the subject the pronoun points back to"
+    ],
+    [
+     "need not be numerous",
+     "sets up \"a few\""
+    ]
+   ],
+   "others": {
+    "0": "Mutual friends make up local clusters; they do not collapse distances.",
+    "1": "Distant members are the people linked by shortcuts, not the links themselves.",
+    "2": "Individuals are nodes in the network, not the long-distance links."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that matches in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "distant members",
+    "badNote": "It is a nearby plural noun in the previous sentence.",
+    "good": "occasional shortcuts",
+    "goodNote": "Only shortcuts can \"collapse the distances\"."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": "a few of them"
+ },
+ {
+  "id": "R17-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Mark Granovetter's contention in paragraph 4?",
+  "options": [
+   "To contrast a sociological view with the mathematical model",
+   "To show that an earlier idea supports the value of long-range links",
+   "To explain why many of Milgram's folders were lost",
+   "To argue that close friends matter more than acquaintances"
+  ],
+  "answer": 1,
+  "explanation": "\"Echoed\" shows agreement: Granovetter's weak ties, which bridge separate circles, play the same role as the long-distance shortcuts in the model.",
+  "ex": {
+   "hint": "Their model echoed ... weak ties bridge circles → same idea as shortcuts",
+   "evidence": "Their model echoed the sociologist Mark Granovetter's earlier contention that casual acquaintances, or \"weak ties,\" are disproportionately valuable because they bridge otherwise isolated circles",
+   "keys": [
+    "echoed",
+    "bridge otherwise isolated circles"
+   ],
+   "check": "Note the verb that links the model to Granovetter: does it agree or disagree?",
+   "why": "\"Echoed\" shows agreement: Granovetter's weak ties, which bridge separate circles, play the same role as the long-distance shortcuts in the model.",
+   "ws": [
+    [
+     "echoed",
+     "signals agreement with an earlier idea"
+    ],
+    [
+     "earlier",
+     "marks Granovetter's idea as older support"
+    ]
+   ],
+   "others": {
+    "0": "\"Echoed\" means the two ideas agree, so there is no contrast.",
+    "2": "Lost folders are discussed in paragraph 3 and have no link to Granovetter.",
+    "3": "Granovetter stresses the special value of casual acquaintances, the reverse of this option."
+   },
+   "rule": "For author's-purpose items, ask how the mentioned idea relates to the main claim of its paragraph.",
+   "trap": {
+    "bad": "To contrast a sociological view with the mathematical model",
+    "badNote": "Sociology and mathematics seem like opposite fields.",
+    "good": "An earlier idea that supports the model",
+    "goodNote": "\"Echoed\" marks agreement."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
+ },
+ {
+  "id": "R17-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author discuss reasons to doubt Milgram's original result?",
+  "options": [
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4",
+   "Paragraph 5"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 reports the result and then gives two weaknesses: most folders never arrived, and the volunteers were not a random sample.",
+  "ex": {
+   "hint": "however ... less conclusive ... never arrived ... not a random sample → paragraph 3",
+   "evidence": "The result, however, was less conclusive than its fame suggests",
+   "keys": [
+    "however",
+    "less conclusive"
+   ],
+   "check": "Look for contrast words and criticism right after the result is reported.",
+   "why": "Paragraph 3 reports the result and then gives two weaknesses: most folders never arrived, and the volunteers were not a random sample.",
+   "ws": [
+    [
+     "however",
+     "turns from the result to its weaknesses"
+    ],
+    [
+     "Moreover",
+     "adds a second reason for doubt"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 only describes how the experiment worked.",
+    "2": "Paragraph 4 explains why short paths can exist; it does not criticize the result.",
+    "3": "Paragraph 5 says later studies largely confirmed Milgram's intuition."
+   },
+   "rule": "For location items, scan each paragraph's signal words to find where its function matches the question.",
+   "trap": {
+    "bad": "Paragraph 5",
+    "badNote": "Later studies sound like the place where a result would be tested.",
+    "good": "Paragraph 3",
+    "goodNote": "\"however\" and \"less conclusive\" open the criticism."
+   }
+  },
+  "passage": "R17-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -42317,6 +44731,57 @@ const lrPassages = {
    "It would be misleading, nevertheless, to regard kabuki as a fossilized relic. Although stage names and techniques are transmitted through acting families across generations, performers have continually adapted the repertoire, reviving neglected plays and mounting new productions based on contemporary novels and even popular comics. Its conventions, in other words, function less as rigid prescriptions than as a shared grammar through which each generation articulates its own interpretations."
   ],
   "n": 5
+ },
+ "R17-P1": {
+  "title": "How a national census is taken",
+  "paragraphs": [
+   "A census is an official count of every person living in a country at a particular time. Many nations conduct one every ten years, and the results are among the most valuable information a government possesses. Unlike a survey, which questions only a sample of the population, a census attempts to reach every household, no matter how small or how remote.",
+   "Preparation begins years before the actual count. Officials first build a complete list of addresses, often by sending workers to walk through neighborhoods and record every dwelling they find. They also test the questionnaire carefully, because questions that seem clear to experts can easily confuse ordinary residents. The form itself is usually short. It typically asks for each person's name, age, and sex, as well as how the members of the household are related to one another and whether the home is owned or rented.",
+   "On or near a chosen census day, households receive the questionnaire by mail, by personal delivery, or, increasingly, through an invitation to respond online. Most people complete the form on their own. Those who do not are visited by trained interviewers, called enumerators, who may return several times before they obtain an answer. Special teams count people in hospitals, prisons, and college dormitories, and other workers try to locate people who have no fixed home.",
+   "Even with such effort, no census is perfect. Some groups, such as young children and residents of isolated rural areas, tend to be missed more often than others. To measure this undercount, statisticians may repeat the count in a small sample of areas and compare the two sets of results. Accuracy matters because census figures are used to divide political representation, to distribute public funds, and to decide where new schools, roads, and hospitals should be built. For this reason, the answers people give are protected by law and kept strictly confidential."
+  ],
+  "n": 1
+ },
+ "R17-P2": {
+  "title": "Industrial Revolution Cities",
+  "paragraphs": [
+   "Before the late eighteenth century, most people in Britain lived in small villages and worked on the land. Manufacturing existed, but it was largely dispersed among rural households, where families spun thread and wove cloth by hand. The Industrial Revolution changed this pattern. New spinning and weaving machines were too large for a cottage, so they were gathered together in factories. The earliest mills used water wheels and had to stand beside fast-flowing streams. Once steam engines became common, however, factories could be built wherever coal could be delivered.",
+   "As factories multiplied, people followed the work. At the same time, changes in agriculture, such as the enclosure of open fields and more efficient farming methods, meant that fewer laborers were needed on the land. Many of them moved to towns, where factory jobs offered regular wages. Manchester, once a modest market town, swelled into one of the busiest manufacturing centers in the world, and cities such as Leeds and Glasgow grew almost as quickly. The national census of 1851 showed that, for the first time, most people in Britain lived in towns.",
+   "This rapid growth brought serious problems. Builders crowded cheap houses into the narrow streets around the mills. Residents faced crowded housing, polluted water, and air darkened by factory smoke. Few neighborhoods had proper sewers, so waste often flowed into rivers that supplied drinking water. As a result, diseases such as cholera spread quickly, and people in industrial towns generally lived shorter lives than those in rural areas.",
+   "Conditions improved only after reformers drew attention to the problem. In 1842 Edwin Chadwick published a report on the health of working people. He argued that much disease came from filth and poor drainage and that towns could prevent it by supplying clean water and carrying sewage away. Partly in response, Parliament passed the Public Health Act of 1848, which allowed towns to set up local boards of health. Over the following decades, cities built sewers, paved streets, and opened public parks, libraries, and schools, so that urban life offered new opportunities as well as hardships. A similar pattern of rapid urban growth soon appeared in other nations as they began to industrialize."
+  ],
+  "n": 2
+ },
+ "R17-P3": {
+  "title": "The demographic transition",
+  "paragraphs": [
+   "For most of human history, populations grew very slowly. Although families typically had many children, high death rates, especially among infants, kept numbers nearly stable. In the twentieth century, demographers noticed a recurring pattern in the way populations change as societies industrialize, and they named it the demographic transition. The model divides the process into a series of stages, each marked by a distinctive relationship between birth rates and death rates.",
+   "In the first stage, both birth and death rates are high, so the population remains roughly constant. The second stage begins when improvements in food supply, sanitation, and medicine cause death rates to decline sharply. Birth rates, however, stay high for a time, because customs and expectations about family size change more gradually than living conditions do. The widening gap between births and deaths produces rapid population growth, which is why countries in this stage often experience a sudden surge in the number of young people.",
+   "In the third stage, birth rates begin to fall as well. Scholars have proposed several explanations for this shift. As fewer children die young, parents no longer need to have many children to ensure that some survive to adulthood. Urbanization also alters the economics of family life: on a farm, children can contribute labor, but in a city they are more often an expense, since it takes many years to house, feed, and educate them. In addition, expanded schooling for girls and greater employment opportunities for women tend to delay marriage and childbearing. Access to modern contraception then allows couples to act on these preferences.",
+   "In the fourth stage, both rates are low, and population growth slows or stops. Some researchers have suggested a fifth stage, in which birth rates drop below the level needed to replace each generation, leading to an aging and eventually shrinking population. The model is not a precise forecast, however. Critics point out that it was based largely on the experience of Western Europe and that the timing and pace of the transition have varied considerably from one region to another. Nevertheless, it remains a useful framework for comparing how societies change over time."
+  ],
+  "n": 3
+ },
+ "R17-P4": {
+  "title": "Immigration through Ellis Island",
+  "paragraphs": [
+   "Between 1892 and 1954, Ellis Island, a federal station in New York Harbor, served as the principal gateway through which newcomers entered the United States. Before its opening, immigration had been supervised largely by individual states, and New York's processing center at Castle Garden in lower Manhattan had become notorious for overcrowding and for the swindlers who preyed on bewildered arrivals. Congress responded by placing immigration under federal authority and choosing the island for a new inspection station. Although the original wooden structures were destroyed by fire in 1897, a fireproof brick building replaced them within a few years, and its vast Registry Room soon became the first stop in America for millions of arrivals.",
+   "Not every passenger, however, passed through the island. Travelers in first and second class were generally examined aboard their ships and allowed to disembark directly in Manhattan, on the assumption that those who could afford costly tickets were unlikely to become a public burden. Passengers in steerage, the crowded lower decks, were instead transferred by ferry to Ellis Island, where they carried their belongings up a steep staircase to the Registry Room. Unknown to most of these newcomers, doctors stationed along the stairs were already watching for signs of illness or weakness as they climbed.",
+   "Inspection proceeded in two stages. Physicians first conducted a rapid medical examination, and when they suspected a problem, they marked a letter in chalk on the immigrant's coat so that the person could be set aside for closer study. Among the ailments that officials feared most was trachoma, a contagious eye infection that could lead to blindness and was grounds for exclusion. Those who passed then faced a legal inspector, who asked about each immigrant's occupation, destination, and the amount of money carried, and compared every answer with the information recorded in the ship's manifest. Despite the island's later nickname, the \"Island of Tears,\" the great majority of arrivals were admitted within a few hours, and only a small fraction were sent back.",
+   "The station's importance waned after the First World War. Laws passed in the 1920s imposed strict numerical quotas on immigration, and the screening of applicants shifted to American consulates abroad, where visas were issued before departure. As a result, the island increasingly functioned as a place of detention for people whose admission was in question and for those awaiting deportation. It closed in 1954, and its main building was later restored and reopened in 1990 as a museum devoted to the history of immigration."
+  ],
+  "n": 4
+ },
+ "R17-P5": {
+  "title": "Social networks and the small-world experiment",
+  "paragraphs": [
+   "Most people have had the experience of meeting a stranger far from home and discovering that the two of them share an acquaintance. Such coincidences are usually dismissed as amusing accidents, but in the 1960s the social psychologist Stanley Milgram set out to determine whether they reflect a deeper property of human society. Because circles of acquaintances tend to overlap, it was far from obvious how short the chains linking two randomly chosen Americans actually were.",
+   "In his study, volunteers in Nebraska and Kansas each received a folder describing a target person, a stockbroker who lived near Boston, along with instructions to mail it directly to him only if they knew him personally. Otherwise, each participant was to forward the folder to a friend or acquaintance, someone known on a first-name basis, who seemed more likely to be acquainted with the target. Every recipient repeated the process and returned a postcard to the researchers, allowing Milgram to trace the path of each folder.",
+   "The chains that reached the target had passed through a surprisingly small number of hands, roughly five or six intermediaries on average, a finding that later entered popular culture as the notion of \"six degrees of separation.\" The result, however, was less conclusive than its fame suggests. A large majority of the folders never arrived at all, and critics have argued that the longest chains were precisely the ones most likely to be abandoned. Moreover, the starting volunteers were not a truly random sample of the population, which made generalizing from the data hazardous.",
+   "Decades later, mathematicians explained why such short paths exist. In 1998 Duncan Watts and Steven Strogatz showed that a network in which most connections are local, with each individual embedded in a tightly knit cluster of mutual friends, can nonetheless have short paths between distant members, provided that a small fraction of links span long distances. These occasional shortcuts need not be numerous; a few of them suffice to collapse the distances across the entire network. Their model echoed the sociologist Mark Granovetter's earlier contention that casual acquaintances, or \"weak ties,\" are disproportionately valuable because they bridge otherwise isolated circles.",
+   "Subsequent investigations using electronic mail and the records of online platforms have largely corroborated Milgram's intuition, and some have reported even shorter average distances. Because a virus, a rumor, or an innovation can travel along the same shortcuts that link far-flung communities, the structure of social networks helps determine how swiftly such phenomena diffuse, a consideration that now informs research in fields as diverse as epidemiology and marketing."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -43306,6 +45771,64 @@ const readingPackages = [
    "R16-P5-08",
    "R16-P5-09",
    "R16-P5-10"
+  ]
+ },
+ {
+  "id": 317,
+  "label": "Reading 17",
+  "name": "Reading 17 — Sociology & Population",
+  "section": "reading",
+  "questionIds": [
+   "R17-P1-01",
+   "R17-P1-02",
+   "R17-P1-03",
+   "R17-P1-04",
+   "R17-P1-05",
+   "R17-P1-06",
+   "R17-P1-07",
+   "R17-P1-08",
+   "R17-P1-09",
+   "R17-P1-10",
+   "R17-P2-01",
+   "R17-P2-02",
+   "R17-P2-03",
+   "R17-P2-04",
+   "R17-P2-05",
+   "R17-P2-06",
+   "R17-P2-07",
+   "R17-P2-08",
+   "R17-P2-09",
+   "R17-P2-10",
+   "R17-P3-01",
+   "R17-P3-02",
+   "R17-P3-03",
+   "R17-P3-04",
+   "R17-P3-05",
+   "R17-P3-06",
+   "R17-P3-07",
+   "R17-P3-08",
+   "R17-P3-09",
+   "R17-P3-10",
+   "R17-P4-01",
+   "R17-P4-02",
+   "R17-P4-03",
+   "R17-P4-04",
+   "R17-P4-05",
+   "R17-P4-06",
+   "R17-P4-07",
+   "R17-P4-08",
+   "R17-P4-09",
+   "R17-P4-10",
+   "R17-P5-01",
+   "R17-P5-02",
+   "R17-P5-03",
+   "R17-P5-04",
+   "R17-P5-05",
+   "R17-P5-06",
+   "R17-P5-07",
+   "R17-P5-08",
+   "R17-P5-09",
+   "R17-P5-10"
   ]
  }
 ];
