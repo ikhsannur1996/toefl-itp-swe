@@ -74991,6 +74991,2428 @@ const lrQuestions = [
   },
   "passage": "R30-P5",
   "highlight": null
+ },
+ {
+  "id": "R31-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why some birds prefer to migrate at night",
+   "How scientists build planetariums for research",
+   "The ways birds find their direction during migration",
+   "The dangers birds face on long journeys"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 says birds use several natural compasses, and paragraphs 2, 3 and 4 each explain one of them (the sun, the stars and the magnetic field), so the passage is about how birds find their direction.",
+  "ex": {
+   "hint": "Sun (P2) + stars (P3) + magnetic field (P4) → how birds find their way",
+   "evidence": "Instead, they rely on several natural compasses, including the sun, the stars, and the magnetic field of Earth.",
+   "keys": [
+    "several natural compasses"
+   ],
+   "check": "Find the sentence in paragraph 1 that the later paragraphs explain one by one.",
+   "why": "Paragraph 1 says birds use several natural compasses, and paragraphs 2, 3 and 4 each explain one of them (the sun, the stars and the magnetic field), so the passage is about how birds find their direction.",
+   "ws": [
+    [
+     "several natural compasses",
+     "the plan of the whole passage"
+    ],
+    [
+     "find their way",
+     "the central question"
+    ]
+   ],
+   "others": {
+    "0": "Night migration is discussed only in paragraph 3, and the passage never says why birds prefer it; too narrow.",
+    "1": "A planetarium is mentioned only as the place of one experiment; building one is not discussed.",
+    "3": "Oceans and deserts are mentioned in passing, but dangers on the journey are not the topic."
+   },
+   "rule": "The main idea must cover every paragraph. Reject options that fit only one paragraph or add ideas the passage does not discuss.",
+   "trap": {
+    "bad": "Why some birds prefer to migrate at night",
+    "badNote": "Night travel gets a whole paragraph, so it feels important.",
+    "good": "How birds find their direction",
+    "goodNote": "Night travel is only one of three parts (sun, stars, magnetic field)."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accurately\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "precisely",
+   "quickly",
+   "safely",
+   "often"
+  ],
+  "answer": 0,
+  "explanation": "Birds come back to the very same nesting place, so they find their way without mistakes; \"accurately\" means \"precisely.\"",
+  "ex": {
+   "hint": "return to the very same nesting area → \"accurately\" = without error",
+   "evidence": "many individuals return to the very same nesting area year after year. Scientists long wondered how such small animals could find their way so accurately.",
+   "keys": [
+    "the very same nesting area",
+    "so accurately"
+   ],
+   "check": "Look at the sentence before it: what is surprising about where the birds arrive?",
+   "why": "Birds come back to the very same nesting place, so they find their way without mistakes; \"accurately\" means \"precisely.\"",
+   "ws": [
+    [
+     "the very same nesting area",
+     "exact arrival point → precision"
+    ],
+    [
+     "such small animals",
+     "surprise at how well they do it"
+    ]
+   ],
+   "others": {
+    "1": "The passage is about finding the right place, not about speed.",
+    "2": "Safety is never discussed; \"safely\" does not fit finding the exact spot.",
+    "3": "\"Year after year\" suggests repetition, but \"often\" does not describe how well they find their way."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the meaning of the sentence and the sentences around it.",
+   "trap": {
+    "bad": "often",
+    "badNote": "\"Year after year\" is right before it and suggests frequency.",
+    "good": "precisely",
+    "goodNote": "The point is the very same nesting area: no error in direction."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": "accurately"
+ },
+ {
+  "id": "R31-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"tricky\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "bright",
+   "difficult",
+   "distant",
+   "reliable"
+  ],
+  "answer": 1,
+  "explanation": "A guide that keeps changing its position is hard to use, and the next sentence adds that a bird needs a clock to use it correctly, so \"tricky\" means \"difficult.\"",
+  "ex": {
+   "hint": "tricky guide because its position changes → hard to use",
+   "evidence": "However, the sun is a tricky guide because its position changes from morning to evening.",
+   "keys": [
+    "a tricky guide",
+    "its position changes"
+   ],
+   "check": "Read the reason that follows \"because\" and ask what kind of guide a moving sun would be.",
+   "why": "A guide that keeps changing its position is hard to use, and the next sentence adds that a bird needs a clock to use it correctly, so \"tricky\" means \"difficult.\"",
+   "ws": [
+    [
+     "However",
+     "contrast: the sun is not a simple guide"
+    ],
+    [
+     "because its position changes",
+     "the reason it is hard to use"
+    ]
+   ],
+   "others": {
+    "0": "The sun is bright, but that is not why it is a problem as a guide.",
+    "2": "The sun is far away, but the sentence explains the problem as a change of position, not distance.",
+    "3": "\"Reliable\" is close to the opposite; \"However\" shows the sun is not easy to trust."
+   },
+   "rule": "Use signal words such as \"however\" and \"because\" around the word; they show whether its meaning is positive or negative and why.",
+   "trap": {
+    "bad": "bright",
+    "badNote": "It is a true fact about the sun, so it sounds right.",
+    "good": "difficult",
+    "goodNote": "The reason given is the changing position, which makes the guide hard to use."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": "tricky"
+ },
+ {
+  "id": "R31-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"which it senses\" in paragraph 2 refers to",
+  "options": [
+   "the sun",
+   "the time of day",
+   "a bird",
+   "an internal clock"
+  ],
+  "answer": 2,
+  "explanation": "\"Which\" stands for the time of day, and the one that senses the time is the bird, the subject of the sentence; so \"it\" means \"a bird.\"",
+  "ex": {
+   "hint": "who senses the time? → a bird, the subject of the sentence",
+   "evidence": "To use it correctly, a bird must also know the time of day, which it senses with an internal clock.",
+   "keys": [
+    "a bird must also know",
+    "which it senses"
+   ],
+   "check": "Put each option in place of \"it\" and ask which one can sense the time with a clock.",
+   "why": "\"Which\" stands for the time of day, and the one that senses the time is the bird, the subject of the sentence; so \"it\" means \"a bird.\"",
+   "ws": [
+    [
+     "a bird must also know",
+     "the bird is the one doing the knowing"
+    ],
+    [
+     "with an internal clock",
+     "the tool the bird uses"
+    ]
+   ],
+   "others": {
+    "0": "The sun is the \"it\" in \"To use it correctly,\" but the sun cannot sense anything.",
+    "1": "The time of day is what \"which\" refers to; it is the thing sensed, not the one sensing.",
+    "3": "The clock is the tool used for sensing (\"with an internal clock\"), not the one that senses."
+   },
+   "rule": "For a reference question, find the noun that fits both the grammar (singular or plural) and the meaning of the verb after the pronoun.",
+   "trap": {
+    "bad": "the sun",
+    "badNote": "The same sentence starts with \"To use it,\" where \"it\" does mean the sun.",
+    "good": "a bird",
+    "goodNote": "Only a living bird can sense the time with an internal clock."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": "which it senses"
+ },
+ {
+  "id": "R31-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something birds use to find their direction?",
+  "options": [
+   "The sun",
+   "The stars",
+   "Familiar landmarks",
+   "The magnetic field of Earth"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists the sun, the stars and the magnetic field, and each gets its own paragraph; landmarks are never mentioned.",
+  "ex": {
+   "hint": "List in paragraph 1: sun, stars, magnetic field → landmarks are missing",
+   "evidence": "Instead, they rely on several natural compasses, including the sun, the stars, and the magnetic field of Earth.",
+   "keys": [
+    "the sun, the stars, and the magnetic field of Earth"
+   ],
+   "check": "Find the list of guides in paragraph 1 and cross off each option you find there.",
+   "why": "The passage lists the sun, the stars and the magnetic field, and each gets its own paragraph; landmarks are never mentioned.",
+   "ws": [
+    [
+     "including",
+     "a list of the guides follows"
+    ],
+    [
+     "natural compasses",
+     "what the list contains"
+    ]
+   ],
+   "others": {
+    "0": "The sun is in the list and is explained in paragraph 2.",
+    "1": "The stars are in the list and are explained in paragraph 3.",
+    "3": "The magnetic field is in the list and is explained in paragraph 4."
+   },
+   "rule": "For NOT/EXCEPT, check each option against the passage; three will be stated, and the answer is the one you cannot find.",
+   "trap": {
+    "bad": "The stars",
+    "badNote": "Some readers think birds follow only the North Star, not the stars in general.",
+    "good": "Familiar landmarks",
+    "goodNote": "Landmarks may be true in real life, but this passage never mentions them."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that a bird that uses the sun",
+  "options": [
+   "would likely fly in the wrong direction without a sense of time",
+   "migrates only around noon, when the sun is highest",
+   "can find its direction only when it is kept in a cage",
+   "relies more on mirrors than on real sunlight"
+  ],
+  "answer": 0,
+  "explanation": "The sun is in a different place in the morning and the evening, and the passage says a bird must know the time to use it correctly, so without that sense it would likely choose the wrong direction.",
+  "ex": {
+   "hint": "must also know the time of day → without it, the sun would mislead the bird",
+   "evidence": "However, the sun is a tricky guide because its position changes from morning to evening. To use it correctly, a bird must also know the time of day",
+   "keys": [
+    "its position changes",
+    "a bird must also know the time of day"
+   ],
+   "check": "Ask what would happen if the bird had the sun but did not know the time.",
+   "why": "The sun is in a different place in the morning and the evening, and the passage says a bird must know the time to use it correctly, so without that sense it would likely choose the wrong direction.",
+   "ws": [
+    [
+     "must also know",
+     "a condition that is required"
+    ],
+    [
+     "To use it correctly",
+     "without the condition, the use would be wrong"
+    ]
+   ],
+   "others": {
+    "1": "The passage says the sun moves from morning to evening and the bird allows for this with its internal clock; nothing limits sun use to noon.",
+    "2": "The cages were only part of an experiment; birds use the sun in the wild too.",
+    "3": "Mirrors were a tool scientists used to test the birds; birds do not rely on mirrors."
+   },
+   "rule": "An inference must follow directly from what the passage states; choose the option that the stated facts make almost certain, not one that adds new ideas.",
+   "trap": {
+    "bad": "can find its direction only when it is kept in a cage",
+    "badNote": "The cages come from the experiment in the same paragraph.",
+    "good": "needs a sense of time to use the sun",
+    "goodNote": "\"Must also know the time of day\" shows what happens without it."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did the starlings do when mirrors changed the apparent position of the sun?",
+  "options": [
+   "They stopped moving inside their cages.",
+   "They flew toward the mirrors.",
+   "They waited until the sun set.",
+   "They faced a different direction."
+  ],
+  "answer": 3,
+  "explanation": "The passage says the starlings \"turned and faced a new direction,\" which is the same as facing a different direction.",
+  "ex": {
+   "hint": "mirrors changed the sun → \"turned and faced a new direction\"",
+   "evidence": "When mirrors were used to change the apparent position of the sun, the starlings turned and faced a new direction.",
+   "keys": [
+    "mirrors",
+    "turned and faced a new direction"
+   ],
+   "check": "Scan paragraph 2 for the word \"mirrors\" and read what the starlings did next.",
+   "why": "The passage says the starlings \"turned and faced a new direction,\" which is the same as facing a different direction.",
+   "ws": [
+    [
+     "When mirrors were used",
+     "the change made in the test"
+    ],
+    [
+     "turned and faced a new direction",
+     "the birds' response"
+    ]
+   ],
+   "others": {
+    "0": "The birds did not stop; they turned.",
+    "1": "The birds were in cages and only changed the direction they faced; nothing says they flew to the mirrors.",
+    "2": "Sunset is never mentioned in the experiment."
+   },
+   "rule": "For a stated detail, find the key word from the question in the passage and choose the option that restates that sentence in other words.",
+   "trap": {
+    "bad": "They flew toward the mirrors.",
+    "badNote": "\"Mirrors\" is repeated from the passage, so it looks familiar.",
+    "good": "They faced a different direction.",
+    "goodNote": "It is a paraphrase of \"faced a new direction.\""
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a young indigo bunting that never saw the night sky while growing up would",
+  "options": [
+   "learn the star patterns faster than other buntings",
+   "migrate during the day by following the sun",
+   "find the North Star without any practice",
+   "probably have trouble finding north at night"
+  ],
+  "answer": 3,
+  "explanation": "The passage says young buntings learn where north lies by watching the sky turn while they grow up, so a bird that never saw the sky would probably not know where north is at night.",
+  "ex": {
+   "hint": "learn where north lies by watching → no watching, no learning",
+   "evidence": "By watching this motion while growing up, the young birds learn where north lies.",
+   "keys": [
+    "By watching this motion while growing up",
+    "learn where north lies"
+   ],
+   "check": "Notice how the young birds get their knowledge of north: is it learned or inborn?",
+   "why": "The passage says young buntings learn where north lies by watching the sky turn while they grow up, so a bird that never saw the sky would probably not know where north is at night.",
+   "ws": [
+    [
+     "learn to read the night sky",
+     "a skill that is learned"
+    ],
+    [
+     "By watching this motion",
+     "how the learning happens"
+    ]
+   ],
+   "others": {
+    "0": "Without seeing the sky, the bird could not learn the pattern at all, much less learn it faster.",
+    "1": "Nothing says buntings would switch to daytime travel; the passage says these songbirds travel at night.",
+    "2": "The passage shows the skill is learned by watching, not something birds have without practice."
+   },
+   "rule": "For an inference, start from a stated fact and take only one small, logical step beyond it.",
+   "trap": {
+    "bad": "find the North Star without any practice",
+    "badNote": "Many people believe birds know the stars by instinct.",
+    "good": "would have trouble finding north",
+    "goodNote": "The passage says the skill comes from watching while growing up."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, what is one leading idea about how birds detect the magnetic field of Earth?",
+  "options": [
+   "They feel it through their feathers.",
+   "Special molecules in their eyes respond to it.",
+   "They see it in the pattern of the stars.",
+   "Their internal clocks measure its strength."
+  ],
+  "answer": 1,
+  "explanation": "The passage states that one leading idea is that special molecules in birds' eyes respond to the magnetic field.",
+  "ex": {
+   "hint": "one leading idea → special molecules in their eyes",
+   "evidence": "Exactly how birds detect this invisible force is still being studied, but one leading idea is that special molecules in their eyes respond to it.",
+   "keys": [
+    "one leading idea",
+    "special molecules in their eyes respond to it"
+   ],
+   "check": "Look for the phrase \"leading idea\" in paragraph 4.",
+   "why": "The passage states that one leading idea is that special molecules in birds' eyes respond to the magnetic field.",
+   "ws": [
+    [
+     "still being studied",
+     "the answer is not certain yet"
+    ],
+    [
+     "one leading idea",
+     "the explanation asked about"
+    ]
+   ],
+   "others": {
+    "0": "Feathers are never mentioned in the passage.",
+    "2": "The stars are a separate guide (paragraph 3); the magnetic sense works even when the stars cannot be seen.",
+    "3": "The internal clock appears in paragraph 2 and is used with the sun, not to measure the magnetic field."
+   },
+   "rule": "For a stated detail, match the question's key phrase to the passage; reject options that borrow words from other paragraphs.",
+   "trap": {
+    "bad": "Their internal clocks measure its strength.",
+    "badNote": "\"Internal clock\" is a real phrase from paragraph 2.",
+    "good": "Molecules in their eyes respond to it.",
+    "goodNote": "Paragraph 4 names the eyes, not the clock."
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention a guide that birds can use when clouds hide the sky?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 begins with cloudy days and nights and explains that birds can still use the magnetic field then.",
+  "ex": {
+   "hint": "cloudy days and nights → magnetic field → paragraph 4",
+   "evidence": "On cloudy days and nights, when neither the sun nor the stars can be seen, birds can still sense the magnetic field of Earth.",
+   "keys": [
+    "On cloudy days and nights",
+    "can still sense the magnetic field"
+   ],
+   "check": "Think of which guide still works when neither the sun nor the stars can be seen.",
+   "why": "Paragraph 4 begins with cloudy days and nights and explains that birds can still use the magnetic field then.",
+   "ws": [
+    [
+     "On cloudy days and nights",
+     "the situation in the question"
+    ],
+    [
+     "neither the sun nor the stars",
+     "the guides that fail"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 lists the three guides but says nothing about clouds.",
+    "1": "Paragraph 2 explains the sun compass, which needs a visible sun.",
+    "2": "Paragraph 3 explains the star compass, which needs a visible night sky."
+   },
+   "rule": "For a location question, restate the question's idea in your own words, then find the paragraph whose sentences say the same thing.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It talks about the night sky, and clouds make readers think of the sky.",
+    "good": "Paragraph 4",
+    "goodNote": "It starts with \"On cloudy days and nights.\""
+   }
+  },
+  "passage": "R31-P1",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the earliest birds first learned to fly",
+   "Why the ostrich became the heaviest living bird",
+   "Why some birds lost the ability to fly and how they live without it",
+   "How humans brought predators to remote islands"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 says flightless birds gave up flight, paragraph 2 explains why, and paragraphs 3 and 4 show how different flightless birds live and where they are found.",
+  "ex": {
+   "hint": "Topic sentence + examples in every paragraph → birds that gave up flight",
+   "evidence": "they are descended from ancestors that could fly, and they gave up the ability over many generations because it no longer offered enough advantages",
+   "keys": [
+    "gave up the ability",
+    "no longer offered enough advantages"
+   ],
+   "check": "Read the first paragraph and the first sentence of each later paragraph, then find the option that covers all of them.",
+   "why": "Paragraph 1 says flightless birds gave up flight, paragraph 2 explains why, and paragraphs 3 and 4 show how different flightless birds live and where they are found.",
+   "ws": [
+    [
+     "Flightless birds",
+     "the subject of the whole passage"
+    ],
+    [
+     "The main reason is cost",
+     "the passage explains why flight was lost"
+    ]
+   ],
+   "others": {
+    "0": "The passage is about losing flight, not about how flight first began.",
+    "1": "The ostrich is only one example in paragraph 3; the passage does not explain its size.",
+    "3": "Predators brought by humans are mentioned only near the end of paragraph 4; too narrow."
+   },
+   "rule": "A main idea answer must cover the whole passage, not just one paragraph or one example.",
+   "trap": {
+    "bad": "How humans brought predators to remote islands",
+    "badNote": "It is a vivid detail near the end, so it feels important.",
+    "good": "Why some birds lost flight and how they live without it",
+    "goodNote": "Every paragraph is about birds that gave up flying."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"defining\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "rarest",
+   "most characteristic",
+   "oldest",
+   "most difficult"
+  ],
+  "answer": 1,
+  "explanation": "A defining ability is the one that best identifies something; flight is the ability most people see as typical of birds, which is why \"yet\" introduces a surprise.",
+  "ex": {
+   "hint": "\"defining ability of birds\" → the ability that marks birds as birds → most characteristic",
+   "evidence": "Flight is often considered the defining ability of birds, yet dozens of living species cannot leave the ground at all.",
+   "keys": [
+    "defining ability of birds",
+    "yet"
+   ],
+   "check": "Ask what kind of ability people think of first when they picture a bird.",
+   "why": "A defining ability is the one that best identifies something; flight is the ability most people see as typical of birds, which is why \"yet\" introduces a surprise.",
+   "ws": [
+    [
+     "yet",
+     "contrast: what people expect vs. what is true"
+    ],
+    [
+     "often considered",
+     "a common general belief"
+    ]
+   ],
+   "others": {
+    "0": "Flight is common among birds, not rare; the sentence contrasts it with birds that cannot fly.",
+    "2": "The sentence says nothing about age or when flight appeared.",
+    "3": "Nothing suggests that flight is hard for birds; the point is that it is typical of them."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "rarest",
+    "badNote": "The sentence goes on to mention birds that cannot fly, which may suggest something unusual.",
+    "good": "most characteristic",
+    "goodNote": "\"yet\" shows that flightless birds go against what is typical."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": "defining"
+ },
+ {
+  "id": "R31-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"enormous\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "steady",
+   "very large",
+   "unexpected",
+   "measured"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph says the main reason birds gave up flight is its cost, so flying must demand very large amounts of energy.",
+  "ex": {
+   "hint": "\"enormous amounts of energy\" + \"expensive\" → very large",
+   "evidence": "Flying demands enormous amounts of energy, and it requires a body built around that single purpose.",
+   "keys": [
+    "enormous amounts of energy"
+   ],
+   "check": "Look at the paragraph's first sentence: flight is described as costly.",
+   "why": "The paragraph says the main reason birds gave up flight is its cost, so flying must demand very large amounts of energy.",
+   "ws": [
+    [
+     "The main reason is cost",
+     "flying takes a lot"
+    ],
+    [
+     "expensive",
+     "confirms a large amount is needed"
+    ]
+   ],
+   "others": {
+    "0": "\"Steady\" describes regularity, not size; the point is how much energy flight uses.",
+    "2": "Nothing says the amount of energy is a surprise.",
+    "3": "\"Measured\" means careful or limited, almost the opposite of the idea of great cost."
+   },
+   "rule": "Use the paragraph's main point (here, cost) to check which meaning makes sense.",
+   "trap": {
+    "bad": "steady",
+    "badNote": "Energy use in flight can sound continuous, so \"steady\" seems to fit.",
+    "good": "very large",
+    "goodNote": "The paragraph is about cost, so the amount must be great."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": "enormous"
+ },
+ {
+  "id": "R31-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 2 refers to",
+  "options": [
+   "energy",
+   "a body",
+   "purpose",
+   "flying"
+  ],
+  "answer": 3,
+  "explanation": "The two clauses joined by \"and\" share one subject: flying demands energy, and flying requires a special body.",
+  "ex": {
+   "hint": "\"Flying demands ... and it requires\" → same subject in both clauses → flying",
+   "evidence": "Flying demands enormous amounts of energy, and it requires a body built around that single purpose.",
+   "keys": [
+    "Flying demands",
+    "it requires"
+   ],
+   "check": "Find the noun that can do both actions: demand energy and require a body.",
+   "why": "The two clauses joined by \"and\" share one subject: flying demands energy, and flying requires a special body.",
+   "ws": [
+    [
+     "and it requires",
+     "a second clause with the same subject as the first"
+    ]
+   ],
+   "others": {
+    "0": "Energy cannot require a body; energy is what flying uses.",
+    "1": "\"A body\" is the object of \"requires\", so it cannot also be its subject.",
+    "2": "\"Purpose\" comes after the pronoun and names the aim of the body, not what needs it."
+   },
+   "rule": "A pronoun usually refers to a noun before it that fits the verb's meaning; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "energy",
+    "badNote": "\"Energy\" is the noun just before the pronoun.",
+    "good": "flying",
+    "goodNote": "Only flying can both demand energy and require a certain kind of body."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": "it requires"
+ },
+ {
+  "id": "R31-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something a flying bird needs?",
+  "options": [
+   "A long, flexible tail",
+   "Light bones",
+   "Large chest muscles",
+   "Stiff flight feathers"
+  ],
+  "answer": 0,
+  "explanation": "The list names chest muscles, the keel, light bones and flight feathers, but it never mentions a tail.",
+  "ex": {
+   "hint": "List in paragraph 2: chest muscles + keel + light bones + flight feathers → no tail",
+   "evidence": "A flying bird needs large chest muscles, which are attached to a deep ridge on the breastbone called the keel, along with light bones and long, stiff flight feathers.",
+   "keys": [
+    "large chest muscles",
+    "light bones",
+    "long, stiff flight feathers"
+   ],
+   "check": "Find the sentence that lists what a flying bird needs and tick off each option.",
+   "why": "The list names chest muscles, the keel, light bones and flight feathers, but it never mentions a tail.",
+   "ws": [
+    [
+     "A flying bird needs",
+     "a list of requirements follows"
+    ]
+   ],
+   "others": {
+    "1": "Light bones are named in the list.",
+    "2": "Large chest muscles are the first item in the list.",
+    "3": "\"Long, stiff flight feathers\" are named at the end of the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "Stiff flight feathers",
+    "badNote": "The words \"long\" and \"stiff\" in the passage are split between options, so a reader may mix them up.",
+    "good": "A long, flexible tail",
+    "goodNote": "\"Long\" belongs to the feathers; a tail is never mentioned."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that the breastbone of an ostrich",
+  "options": [
+   "grows deeper as the bird gets older",
+   "supports very large chest muscles",
+   "helps the bird run at high speed",
+   "lacks the deep ridge found in flying birds"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 2 says that when birds give up flight the keel flattens, and the ostrich is a flightless bird, so its breastbone most likely has no deep keel.",
+  "ex": {
+   "hint": "Flight lost → \"the keel flattens\"; ostrich cannot fly → no deep keel",
+   "evidence": "Over time the wings shrink, the keel flattens, and the bird becomes bound to the ground.",
+   "keys": [
+    "the keel flattens"
+   ],
+   "check": "Connect what paragraph 2 says happens to the keel with the fact in paragraph 3 that the ostrich cannot fly.",
+   "why": "Paragraph 2 says that when birds give up flight the keel flattens, and the ostrich is a flightless bird, so its breastbone most likely has no deep keel.",
+   "ws": [
+    [
+     "Over time",
+     "a gradual change in flightless birds"
+    ],
+    [
+     "the keel flattens",
+     "the deep ridge disappears"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the keel flattens over generations, not that it grows deeper with age.",
+    "1": "Large chest muscles belong to flying birds; the ostrich has lost flight, so this is reversed.",
+    "2": "The ostrich's speed comes from its legs, not its breastbone."
+   },
+   "rule": "An inference joins two stated facts; it must follow from the passage, not from outside knowledge.",
+   "trap": {
+    "bad": "helps the bird run at high speed",
+    "badNote": "The ostrich is described as a fast runner, so speed seems connected.",
+    "good": "lacks the deep ridge",
+    "goodNote": "Speed is linked to its legs; the keel is what flattens."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how does the kiwi find its food?",
+  "options": [
+   "By smelling prey with nostrils at the tip of its bill",
+   "By watching for insects during the day",
+   "By following larger birds through the forest",
+   "By listening for worms moving under the ground"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the kiwi uses nostrils at the tip of its bill to smell prey in the soil.",
+  "ex": {
+   "hint": "\"nostrils located at the tip of its long bill to smell prey\" → smell",
+   "evidence": "It hunts for worms and insects at night, relying on nostrils located at the tip of its long bill to smell prey in the soil.",
+   "keys": [
+    "nostrils located at the tip of its long bill",
+    "to smell prey"
+   ],
+   "check": "Scan paragraph 3 for the kiwi and the verb \"hunts\".",
+   "why": "The passage says the kiwi uses nostrils at the tip of its bill to smell prey in the soil.",
+   "ws": [
+    [
+     "relying on",
+     "introduces the method the kiwi uses"
+    ]
+   ],
+   "others": {
+    "1": "The kiwi hunts at night, not during the day.",
+    "2": "Nothing says the kiwi follows other birds.",
+    "3": "The passage mentions smell, not hearing."
+   },
+   "rule": "For detail questions, find the exact sentence and match its meaning, not just its words.",
+   "trap": {
+    "bad": "By listening for worms moving under the ground",
+    "badNote": "Worms and soil are in the sentence, so it looks right.",
+    "good": "By smelling prey",
+    "goodNote": "The sense named is smell, through nostrils on the bill."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how the arrival of people affected flightless birds?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says that humans brought rats, cats and other animals to islands and that many flightless birds disappeared.",
+  "ex": {
+   "hint": "\"When humans arrived\" + \"many of them disappeared\" → paragraph 4",
+   "evidence": "When humans arrived with rats, cats, and other animals, the island birds had no means of escape, and many of them disappeared.",
+   "keys": [
+    "When humans arrived",
+    "many of them disappeared"
+   ],
+   "check": "Look for words about humans and what happened to the birds after they came.",
+   "why": "Paragraph 4 says that humans brought rats, cats and other animals to islands and that many flightless birds disappeared.",
+   "ws": [
+    [
+     "When humans arrived",
+     "the arrival of people"
+    ],
+    [
+     "disappeared",
+     "the effect on the birds"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 says where flightless birds live and that their ancestors could fly.",
+    "1": "Paragraph 2 explains the energy cost of flight and the role of natural selection.",
+    "2": "Paragraph 3 describes the ostrich, the kiwi and penguins, not human impact."
+   },
+   "rule": "For location questions, match the idea in the question to the key words of one paragraph.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It says natural selection shaped the birds, which can sound like outside forces acting on them.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 says \"When humans arrived\" and that many birds disappeared."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention penguins in paragraph 3?",
+  "options": [
+   "To give an example of birds whose wings were changed for a different use",
+   "To show that penguins are closely related to ostriches",
+   "To explain why many island birds stopped flying",
+   "To argue that heavy bones make diving more difficult"
+  ],
+  "answer": 0,
+  "explanation": "After the ostrich and the kiwi, whose wings are useless for flight, the author says penguins, by contrast, kept their wings but turned them into flippers for swimming, an example of wings changed for a new use.",
+  "ex": {
+   "hint": "\"by contrast, did not lose the use of their wings\" → wings turned into flippers → another use",
+   "evidence": "Penguins, by contrast, did not lose the use of their wings; they turned them into stiff flippers that push them through the water.",
+   "keys": [
+    "by contrast",
+    "turned them into stiff flippers"
+   ],
+   "check": "Notice the contrast signal and what penguins do with their wings.",
+   "why": "After the ostrich and the kiwi, whose wings are useless for flight, the author says penguins, by contrast, kept their wings but turned them into flippers for swimming, an example of wings changed for a new use.",
+   "ws": [
+    [
+     "by contrast",
+     "penguins differ from the birds just described"
+    ],
+    [
+     "turned them into",
+     "a change to a new use"
+    ]
+   ],
+   "others": {
+    "1": "The passage does not discuss how penguins and ostriches are related.",
+    "2": "Island birds are the subject of paragraph 4, not the reason penguins are mentioned.",
+    "3": "The passage says heavy bones help penguins dive, the opposite of this option."
+   },
+   "rule": "For purpose questions, ask what point the example supports in its paragraph; signal words like \"by contrast\" help.",
+   "trap": {
+    "bad": "To argue that heavy bones make diving more difficult",
+    "badNote": "Heavy bones and diving are both in the paragraph.",
+    "good": "Wings changed for a different use",
+    "goodNote": "The bones help them dive; the main point is wings used as flippers."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the reasons flight first developed in birds",
+   "the way ostriches are raised on farms",
+   "ways of protecting flightless birds that are in danger",
+   "the routes by which rats first reached remote islands"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by introducing efforts to protect surviving flightless birds, so the next paragraph would most likely describe these efforts.",
+  "ex": {
+   "hint": "Last sentence: \"conservationists work to protect the survivors\" → next: how they protect them",
+   "evidence": "Today, conservationists work to protect the survivors, often by moving them to predator-free islands.",
+   "keys": [
+    "conservationists work to protect the survivors"
+   ],
+   "check": "Read the last sentence of the passage; the next paragraph usually develops it.",
+   "why": "The passage ends by introducing efforts to protect surviving flightless birds, so the next paragraph would most likely describe these efforts.",
+   "ws": [
+    [
+     "Today",
+     "moves to the present situation"
+    ],
+    [
+     "protect the survivors",
+     "a new topic that is only introduced"
+    ]
+   ],
+   "others": {
+    "0": "The origin of flight is not the topic of the passage, and nothing at the end leads to it.",
+    "1": "Ostriches were discussed earlier; farming them is not hinted at.",
+    "3": "Rats are only mentioned as a cause of losses; the last sentence points to protection, not to rats."
+   },
+   "rule": "The following paragraph usually continues the idea introduced in the passage's final sentence.",
+   "trap": {
+    "bad": "the routes by which rats reached remote islands",
+    "badNote": "Rats appear in the final paragraph, so the topic seems close.",
+    "good": "ways of protecting flightless birds",
+    "goodNote": "The very last sentence introduces conservation work."
+   }
+  },
+  "passage": "R31-P2",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How young songbirds come to sing the songs of their species",
+   "Why male birds sing more often than female birds",
+   "The differences between the calls of sparrows and finches",
+   "How scientists record the songs of wild birds"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 says young songbirds must learn their songs, and the rest of the passage describes how that learning happens, stage by stage.",
+  "ex": {
+   "hint": "Each paragraph = one step in learning song → the topic is how songbirds learn it",
+   "evidence": "Instead, each young bird must learn its song, much as a human child must learn to speak.",
+   "keys": [
+    "each young bird must learn its song"
+   ],
+   "check": "Read the last sentence of paragraph 1 and the first sentences of the other paragraphs.",
+   "why": "Paragraph 1 says young songbirds must learn their songs, and the rest of the passage describes how that learning happens, stage by stage.",
+   "ws": [
+    [
+     "Instead",
+     "the key point: songs are learned, not inherited"
+    ],
+    [
+     "Once the memory is in place",
+     "the passage moves to the next stage of learning"
+    ]
+   ],
+   "others": {
+    "1": "The passage notes that males chiefly sing, but it never explains why they sing more than females.",
+    "2": "Calls are described only in general in paragraph 1; sparrow and finch calls are never compared.",
+    "3": "Recordings are mentioned only as a tool in one experiment; recording wild birds is not the topic."
+   },
+   "rule": "For main idea questions, choose the answer that covers the whole passage, not just one paragraph or one detail.",
+   "trap": {
+    "bad": "The differences between the calls of sparrows and finches",
+    "badNote": "Calls, sparrows and finches all appear in paragraph 1.",
+    "good": "How young songbirds learn their songs",
+    "goodNote": "Only this idea runs through all four paragraphs."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"elaborate\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "brief",
+   "complex",
+   "loud",
+   "familiar"
+  ],
+  "answer": 1,
+  "explanation": "Songs are set against calls, which are \"short, simple notes,\" so elaborate songs are complex ones with many parts.",
+  "ex": {
+   "hint": "\"by contrast\" with \"short, simple\" calls → elaborate = complex",
+   "evidence": "Songs, by contrast, are longer and more elaborate sequences of notes.",
+   "keys": [
+    "by contrast",
+    "more elaborate"
+   ],
+   "check": "Look at what songs are contrasted with in the sentence before.",
+   "why": "Songs are set against calls, which are \"short, simple notes,\" so elaborate songs are complex ones with many parts.",
+   "ws": [
+    [
+     "by contrast",
+     "the opposite of \"short, simple\""
+    ],
+    [
+     "short, simple",
+     "the meaning to reverse"
+    ]
+   ],
+   "others": {
+    "0": "Brief is the opposite: songs are \"longer\" than calls.",
+    "2": "Nothing in the passage describes how loud songs are.",
+    "3": "Familiar is not contrasted with \"simple\" and does not fit the sentence."
+   },
+   "rule": "For vocabulary questions, use contrast words such as \"by contrast\" or \"whereas\": the word often means the opposite of the idea it is set against.",
+   "trap": {
+    "bad": "loud",
+    "badNote": "Songs seem louder than calls, so it feels natural.",
+    "good": "complex",
+    "goodNote": "The contrast is with \"simple,\" so the meaning is about structure, not volume."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": "elaborate"
+ },
+ {
+  "id": "R31-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a purpose of song?",
+  "options": [
+   "To attract a mate",
+   "To drive rivals from a territory",
+   "To lead other birds to food",
+   "To make a bird's identity known nearby"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 lists three purposes of song: attracting mates, driving away rivals, and announcing identity. Food is never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "Tick off mates, rivals, identity in paragraph 1 → food is left",
+   "evidence": "In many species chiefly the males sing, and they do so to attract mates, to drive rivals away from a territory, and to announce their identity to the birds nearby.",
+   "keys": [
+    "to attract mates",
+    "to drive rivals away from a territory",
+    "to announce their identity"
+   ],
+   "check": "Find the sentence in paragraph 1 that lists why males sing and cross out each purpose you find.",
+   "why": "Paragraph 1 lists three purposes of song: attracting mates, driving away rivals, and announcing identity. Food is never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "they do so to",
+     "a list of purposes follows"
+    ]
+   ],
+   "others": {
+    "0": "Stated: males sing \"to attract mates.\"",
+    "1": "Stated: males sing \"to drive rivals away from a territory.\"",
+    "3": "Stated: males sing \"to announce their identity to the birds nearby.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items, cross out the three that are there, and choose the one left.",
+   "trap": {
+    "bad": "To make a bird's identity known nearby",
+    "badNote": "It is worded differently from the passage, so it looks new.",
+    "good": "To lead other birds to food",
+    "goodNote": "\"Announce their identity\" is a paraphrase; food appears nowhere."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "researchers",
+   "young birds",
+   "recordings",
+   "local dialects"
+  ],
+  "answer": 1,
+  "explanation": "The adults are around the young birds who copy them, so \"them\" refers to the young birds, the subject of the same clause.",
+  "ex": {
+   "hint": "\"young birds copy the adults around them\" → them = young birds",
+   "evidence": "Because young birds copy the adults around them, populations in different areas often develop distinct local dialects.",
+   "keys": [
+    "young birds copy the adults around them"
+   ],
+   "check": "Look back in the same clause for a plural noun that the adults could be around.",
+   "why": "The adults are around the young birds who copy them, so \"them\" refers to the young birds, the subject of the same clause.",
+   "ws": [
+    [
+     "young birds copy",
+     "the subject that \"them\" points back to"
+    ]
+   ],
+   "others": {
+    "0": "Researchers appear earlier in the paragraph, but the sentence is about adult birds that are around the young birds, not around scientists.",
+    "2": "Recordings are not in this sentence, and adults cannot be \"around\" recordings in this sense.",
+    "3": "Dialects are the result that follows, not what the adults are around."
+   },
+   "rule": "For reference questions, test each earlier noun that agrees in number; a pronoun after \"around\" cannot point to the noun it is attached to (the adults), so look to the subject of the clause.",
+   "trap": {
+    "bad": "researchers",
+    "badNote": "Researchers raised the birds in the same paragraph, so they seem to be around them.",
+    "good": "young birds",
+    "goodNote": "Substitute: \"young birds copy the adults around the young birds\" makes sense."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": "them"
+ },
+ {
+  "id": "R31-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"confined\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "extended",
+   "attracted",
+   "restricted",
+   "exposed"
+  ],
+  "answer": 2,
+  "explanation": "Since songs heard after a certain age had little effect, learning is restricted to one limited period of life.",
+  "ex": {
+   "hint": "\"a limited window\" → confined = restricted",
+   "evidence": "Exposure after a certain age had little effect, suggesting that learning is confined to a limited window known as the sensitive period.",
+   "keys": [
+    "had little effect",
+    "confined to a limited window"
+   ],
+   "check": "Notice that later exposure had little effect and that the window is \"limited.\"",
+   "why": "Since songs heard after a certain age had little effect, learning is restricted to one limited period of life.",
+   "ws": [
+    [
+     "a limited window",
+     "the learning time is narrow"
+    ],
+    [
+     "had little effect",
+     "learning does not happen later"
+    ]
+   ],
+   "others": {
+    "0": "Extended means made longer, the opposite of \"limited.\"",
+    "1": "Attracted means drawn toward something; it does not express a limit in time.",
+    "3": "\"Exposure\" appears in the sentence, but exposed does not mean limited."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the clues around it.",
+   "trap": {
+    "bad": "exposed",
+    "badNote": "It echoes the word \"Exposure\" in the same sentence.",
+    "good": "restricted",
+    "goodNote": "The clue is \"limited window,\" not the word exposure."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": "confined"
+ },
+ {
+  "id": "R31-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happened to young white-crowned sparrows that were raised in isolation?",
+  "options": [
+   "They never produced any song at all.",
+   "They sang only a simple, abnormal song.",
+   "They learned the songs of other species.",
+   "They sang normally but began much later."
+  ],
+  "answer": 1,
+  "explanation": "The passage says the isolated birds eventually sang only a simple, abnormal version of their species' song.",
+  "ex": {
+   "hint": "\"raised young males in isolation\" → \"only a simple, abnormal version\"",
+   "evidence": "When researchers raised young males in isolation, the birds eventually produced only a simple, abnormal version of their species' song.",
+   "keys": [
+    "in isolation",
+    "only a simple, abnormal version"
+   ],
+   "check": "Scan paragraph 2 for \"isolation\" and read what the birds produced.",
+   "why": "The passage says the isolated birds eventually sang only a simple, abnormal version of their species' song.",
+   "ws": [
+    [
+     "in isolation",
+     "the group the question asks about"
+    ],
+    [
+     "however",
+     "the next sentence is about a different group"
+    ]
+   ],
+   "others": {
+    "0": "They did sing: they \"eventually produced\" a version of the song.",
+    "2": "No other species' songs are mentioned.",
+    "3": "Normal songs came only from birds that heard recordings, not from isolated birds."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and read that sentence closely.",
+   "trap": {
+    "bad": "They sang normally but began much later.",
+    "badNote": "\"later sang normal songs\" appears in the next sentence.",
+    "good": "They sang only a simple, abnormal song.",
+    "goodNote": "That next sentence describes the birds that heard recordings."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"rambling\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "loud and sharp",
+   "carefully repeated",
+   "loose and unorganized",
+   "brief and sudden"
+  ],
+  "answer": 2,
+  "explanation": "Subsong is compared to a baby's babbling and only later becomes \"more structured,\" so rambling sounds are loose and unorganized.",
+  "ex": {
+   "hint": "later \"grow more structured\" → rambling = without structure",
+   "evidence": "Its first efforts, called subsong, are soft, rambling sounds that researchers compare to the babbling of human infants.",
+   "keys": [
+    "soft, rambling sounds",
+    "babbling of human infants"
+   ],
+   "check": "Compare subsong with the later stage that \"grow more structured.\"",
+   "why": "Subsong is compared to a baby's babbling and only later becomes \"more structured,\" so rambling sounds are loose and unorganized.",
+   "ws": [
+    [
+     "babbling",
+     "sounds with no clear order"
+    ],
+    [
+     "grow more structured",
+     "earlier sounds had little structure"
+    ]
+   ],
+   "others": {
+    "0": "Subsong is described as \"soft,\" not loud and sharp.",
+    "1": "Careful repetition suggests order, but subsong is the least structured stage.",
+    "3": "Nothing says subsong is brief or sudden; it is described as like babbling."
+   },
+   "rule": "For vocabulary questions, use clues in the nearby sentences, such as a comparison or a later change, to work out the meaning.",
+   "trap": {
+    "bad": "carefully repeated",
+    "badNote": "The bird is practicing, and practice often means repetition.",
+    "good": "loose and unorganized",
+    "goodNote": "The next sentence says the attempts only later become structured."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": "rambling"
+ },
+ {
+  "id": "R31-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that an adult zebra finch that hears a new song would most likely",
+  "options": [
+   "replace its own song with the new one",
+   "add parts of the new song in the next breeding season",
+   "stop singing for the rest of the season",
+   "keep singing the song it learned when young"
+  ],
+  "answer": 3,
+  "explanation": "Zebra finches keep the single song learned when young unchanged for life, so an adult would most likely go on singing that song.",
+  "ex": {
+   "hint": "zebra finch = \"keep it unchanged for life\" → no new song",
+   "evidence": "Zebra finches, for instance, learn a single song when young and keep it unchanged for life, whereas canaries can add new material to their repertoires in later breeding seasons.",
+   "keys": [
+    "keep it unchanged for life",
+    "whereas canaries"
+   ],
+   "check": "Separate what the passage says about zebra finches from what it says about canaries.",
+   "why": "Zebra finches keep the single song learned when young unchanged for life, so an adult would most likely go on singing that song.",
+   "ws": [
+    [
+     "whereas",
+     "contrast: canaries behave differently"
+    ],
+    [
+     "unchanged for life",
+     "adult zebra finches do not learn new songs"
+    ]
+   ],
+   "others": {
+    "0": "Replacing the song would change it, but the song stays \"unchanged for life.\"",
+    "1": "Adding new material in later seasons is what canaries do, not zebra finches.",
+    "2": "Nothing suggests that a new song makes a bird stop singing."
+   },
+   "rule": "For inference questions, choose the answer that must follow from what the passage states, and watch for details that belong to a different subject.",
+   "trap": {
+    "bad": "add parts of the new song in the next breeding season",
+    "badNote": "These words are in the same sentence.",
+    "good": "keep singing the song it learned when young",
+    "goodNote": "After \"whereas\" the sentence is about canaries."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward songbirds as subjects of scientific research can best be described as",
+  "options": [
+   "doubtful",
+   "indifferent",
+   "critical",
+   "appreciative"
+  ],
+  "answer": 3,
+  "explanation": "The author calls the parallels \"striking\" and songbirds \"one of the most valuable models,\" which shows a positive, appreciative view.",
+  "ex": {
+   "hint": "\"striking parallels\" + \"most valuable models\" → positive",
+   "evidence": "Such differences, together with the striking parallels between birdsong and a child's progress from babbling to speech, have made songbirds one of the most valuable models for the study of how the brain learns complex vocal skills.",
+   "keys": [
+    "striking parallels",
+    "one of the most valuable models"
+   ],
+   "check": "Look for evaluative words the author uses about songbirds and research.",
+   "why": "The author calls the parallels \"striking\" and songbirds \"one of the most valuable models,\" which shows a positive, appreciative view.",
+   "ws": [
+    [
+     "most valuable",
+     "strong positive judgment"
+    ],
+    [
+     "striking",
+     "the author is impressed"
+    ]
+   ],
+   "others": {
+    "0": "The author never questions the usefulness of songbird research.",
+    "1": "Words like \"striking\" and \"most valuable\" show the author cares; indifferent means having no opinion.",
+    "2": "The author finds nothing wrong with songbirds as research subjects."
+   },
+   "rule": "For tone questions, collect the author's judging words (adjectives and adverbs) and choose the option that matches their direction.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "A textbook passage sounds neutral and factual.",
+    "good": "appreciative",
+    "goodNote": "The last sentence clearly praises songbirds as \"most valuable\" models."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": null
+ },
+ {
+  "id": "R31-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"the babbling of human infants\" in paragraph 3?",
+  "options": [
+   "To point out a likeness between subsong and early human speech",
+   "To show that birds learn to sing faster than children learn to talk",
+   "To explain why young birds sing more softly than adults",
+   "To suggest that young birds can copy human voices"
+  ],
+  "answer": 0,
+  "explanation": "The author uses babbling as a comparison to help readers picture subsong as an early, unformed stage like a baby's first attempts at speech.",
+  "ex": {
+   "hint": "\"compare to\" → the mention is a comparison, a likeness",
+   "evidence": "Its first efforts, called subsong, are soft, rambling sounds that researchers compare to the babbling of human infants.",
+   "keys": [
+    "compare to the babbling of human infants"
+   ],
+   "check": "Ask what job the phrase does in the sentence: it follows \"compare to.\"",
+   "why": "The author uses babbling as a comparison to help readers picture subsong as an early, unformed stage like a baby's first attempts at speech.",
+   "ws": [
+    [
+     "compare to",
+     "a likeness is being drawn"
+    ]
+   ],
+   "others": {
+    "1": "The passage never compares how fast birds and children learn.",
+    "2": "Softness is stated about subsong, but babbling is not used to explain it.",
+    "3": "Nothing says birds copy human voices; the comparison is only about the learning stage."
+   },
+   "rule": "For author's purpose questions, ask why the detail is there: an example, a comparison, a contrast, or support for a claim.",
+   "trap": {
+    "bad": "To explain why young birds sing more softly than adults",
+    "badNote": "\"soft\" is in the same sentence as babbling.",
+    "good": "To point out a likeness between subsong and early human speech",
+    "goodNote": "\"compare to\" signals a comparison, not a cause."
+   }
+  },
+  "passage": "R31-P3",
+  "highlight": "babbling of human infants"
+ },
+ {
+  "id": "R31-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The methods that nineteenth-century hunters used to capture wild birds",
+   "The attempts of zoos to save rare birds by breeding them in captivity",
+   "The feeding habits of birds in the forests of eastern North America",
+   "The reasons a once extremely abundant bird species became extinct"
+  ],
+  "answer": 3,
+  "explanation": "The passage opens with the pigeon's huge numbers and its extinction, then spends every later paragraph explaining why it declined: its biology, hunting, forest clearing and breeding failure.",
+  "ex": {
+   "hint": "Main idea → one topic for all 4 paragraphs: abundance and loss (P1), way of life (P2), hunting (P3), other causes (P4)",
+   "evidence": "The bird's way of life helps to explain both its extraordinary success and its precipitous decline.",
+   "keys": [
+    "extraordinary success",
+    "precipitous decline"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what single story they tell together.",
+   "why": "The passage opens with the pigeon's huge numbers and its extinction, then spends every later paragraph explaining why it declined: its biology, hunting, forest clearing and breeding failure.",
+   "ws": [
+    [
+     "Yet barely a century later the species was gone",
+     "paragraph 1 sets up the puzzle of the extinction"
+    ],
+    [
+     "Whatever the precise combination of causes",
+     "the last paragraph sums up the passage as a discussion of causes"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: hunting methods fill only one sentence of paragraph 3.",
+    "1": "Too narrow: captive breeding is mentioned only briefly in paragraph 4.",
+    "2": "Too narrow: feeding on mast is one detail of paragraph 2."
+   },
+   "rule": "The main idea must cover the whole passage. An option that matches only one paragraph or one sentence is too narrow.",
+   "trap": {
+    "bad": "Methods hunters used to capture birds",
+    "badNote": "Paragraph 3 is vivid, with nets, guns and felled trees, so it feels central.",
+    "good": "Why an abundant bird became extinct",
+    "goodNote": "Only this option fits paragraphs 1 to 4 together."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"gregarious\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "aggressive",
+   "migratory",
+   "cautious",
+   "sociable"
+  ],
+  "answer": 3,
+  "explanation": "The birds roosted and nested together in huge colonies, so \"gregarious\" means fond of living in groups, that is, sociable.",
+  "ex": {
+   "hint": "gregarious → living in groups → sociable",
+   "evidence": "Passenger pigeons were intensely gregarious, roosting and nesting in colonies that could blanket many square miles",
+   "keys": [
+    "intensely gregarious",
+    "in colonies"
+   ],
+   "check": "Look at the words right after the highlighted word: they describe how the birds lived.",
+   "why": "The birds roosted and nested together in huge colonies, so \"gregarious\" means fond of living in groups, that is, sociable.",
+   "ws": [
+    [
+     "roosting and nesting in colonies",
+     "the phrase explains what gregarious means"
+    ],
+    [
+     "Massing together",
+     "later sentence repeats the idea of group living"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the passage says the birds attacked anything; they were the victims of predators.",
+    "1": "The birds did migrate (paragraph 1), but the sentence here is about living in colonies, not traveling.",
+    "2": "Cautious means careful; the sentence says nothing about wariness."
+   },
+   "rule": "For vocabulary in context, use the words around the highlighted word. Replace the word with each option and keep the one that fits the sentence's meaning.",
+   "trap": {
+    "bad": "migratory",
+    "badNote": "Paragraph 1 describes migrating flocks, so the word feels familiar.",
+    "good": "sociable",
+    "goodNote": "The same sentence says they lived in colonies: that is group life, not travel."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": "gregarious"
+ },
+ {
+  "id": "R31-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prodigious\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "irregular",
+   "seasonal",
+   "enormous",
+   "modest"
+  ],
+  "answer": 2,
+  "explanation": "The trees produced huge crops of nuts that could feed billions of birds, so \"prodigious\" means enormous.",
+  "ex": {
+   "hint": "prodigious → huge amounts; \"but unpredictable\" is a separate idea",
+   "evidence": "forest trees produce in prodigious but unpredictable quantities",
+   "keys": [
+    "prodigious but unpredictable"
+   ],
+   "check": "Notice \"but\": it joins two different qualities, so the highlighted word cannot mean the same as \"unpredictable\".",
+   "why": "The trees produced huge crops of nuts that could feed billions of birds, so \"prodigious\" means enormous.",
+   "ws": [
+    [
+     "but unpredictable",
+     "\"but\" marks a contrast, so prodigious ≠ unpredictable"
+    ],
+    [
+     "forest trees produce",
+     "the sentence is about how much the trees produce"
+    ]
+   ],
+   "others": {
+    "0": "Irregular is close to \"unpredictable\", the other word joined by \"but\"; \"but\" shows the two words differ.",
+    "1": "Seasonal is a guess about nut crops; the sentence is about the size of the crops.",
+    "3": "Modest means small, the opposite of crops large enough to feed vast flocks."
+   },
+   "rule": "Contrast words such as but, yet and although join different ideas. The word before the contrast word usually does not mean the same as the word after it.",
+   "trap": {
+    "bad": "irregular",
+    "badNote": "It matches \"unpredictable\" in the same phrase.",
+    "good": "enormous",
+    "goodNote": "\"but\" separates size (prodigious) from reliability (unpredictable)."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": "prodigious"
+ },
+ {
+  "id": "R31-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"enabled them\" in paragraph 3 refers to",
+  "options": [
+   "professional hunters",
+   "the birds",
+   "the railroads",
+   "distant cities"
+  ],
+  "answer": 0,
+  "explanation": "The railroads made it possible for the professional hunters to send the carcasses to city markets; the same hunters are the ones who learned where the birds were nesting.",
+  "ex": {
+   "hint": "them → who shipped the carcasses? → the hunters",
+   "evidence": "the expanding telegraph network allowed professional hunters to learn quickly where the birds were nesting, and the railroads enabled them to ship the carcasses, packed in barrels, to markets in distant cities",
+   "keys": [
+    "professional hunters",
+    "enabled them to ship the carcasses"
+   ],
+   "check": "Put each option in place of \"them\" and ask who shipped the dead birds to market.",
+   "why": "The railroads made it possible for the professional hunters to send the carcasses to city markets; the same hunters are the ones who learned where the birds were nesting.",
+   "ws": [
+    [
+     "allowed professional hunters",
+     "the people named in the first half of the sentence"
+    ],
+    [
+     "to ship the carcasses",
+     "only people can ship goods to market"
+    ]
+   ],
+   "others": {
+    "1": "The birds are the carcasses being shipped, not the ones doing the shipping.",
+    "2": "The railroads are the subject that did the enabling; \"them\" is the object, a different noun.",
+    "3": "The cities are the destination of the shipments, named after the pronoun."
+   },
+   "rule": "A pronoun usually refers to a noun that comes before it and fits the meaning. Test each option in the pronoun's place.",
+   "trap": {
+    "bad": "the birds",
+    "badNote": "\"the birds\" is the noun closest before \"railroads\", so it looks like the antecedent.",
+    "good": "professional hunters",
+    "goodNote": "Birds cannot ship carcasses; the hunters can."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": "enabled them"
+ },
+ {
+  "id": "R31-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in the passage as a way that hunters obtained passenger pigeons?",
+  "options": [
+   "Catching the birds in nets",
+   "Shooting the birds",
+   "Poisoning the birds' food",
+   "Cutting down the trees where the birds nested"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists nets, shooting and felling trees, but it never says that hunters poisoned the birds or their food.",
+  "ex": {
+   "hint": "NOT → find the 3 that are listed; the odd one out is the answer",
+   "evidence": "Hunters captured the pigeons with nets, shot them, and even felled trees to reach the nestlings",
+   "keys": [
+    "with nets",
+    "shot them",
+    "felled trees"
+   ],
+   "check": "Find the sentence that lists the hunters' methods and tick off each option.",
+   "why": "The passage lists nets, shooting and felling trees, but it never says that hunters poisoned the birds or their food.",
+   "ws": [
+    [
+     "captured the pigeons with nets",
+     "option A"
+    ],
+    [
+     "felled trees",
+     "option D: felled = cut down"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"captured the pigeons with nets\".",
+    "1": "Stated: \"shot them\".",
+    "3": "Stated: \"felled trees to reach the nestlings\" (felled = cut down)."
+   },
+   "rule": "For NOT/EXCEPT questions, locate the list in the passage and check off each option. The answer is the one option that the passage does not state.",
+   "trap": {
+    "bad": "Cutting down the trees",
+    "badNote": "The passage says \"felled\", and readers who do not know the word think this option is missing.",
+    "good": "Poisoning the birds' food",
+    "goodNote": "Nothing about poison appears anywhere in the passage."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before the spread of the telegraph and the railroads, hunters",
+  "options": [
+   "killed more passenger pigeons than they did afterward",
+   "found it harder to locate nesting sites and sell the birds far away",
+   "relied mostly on guns rather than nets to catch the birds",
+   "preferred to hunt the pigeons far from the eastern forests"
+  ],
+  "answer": 1,
+  "explanation": "If the telegraph let hunters find nesting sites quickly and the railroads let them ship birds to distant cities, then without these tools finding the colonies and selling far away was harder.",
+  "ex": {
+   "hint": "the new tools \"allowed\" and \"enabled\" → before them, these things were harder",
+   "evidence": "the expanding telegraph network allowed professional hunters to learn quickly where the birds were nesting, and the railroads enabled them to ship the carcasses, packed in barrels, to markets in distant cities",
+   "keys": [
+    "allowed professional hunters to learn quickly",
+    "enabled them to ship"
+   ],
+   "check": "Ask what the telegraph and railroads made possible; before them, those things must have been difficult.",
+   "why": "If the telegraph let hunters find nesting sites quickly and the railroads let them ship birds to distant cities, then without these tools finding the colonies and selling far away was harder.",
+   "ws": [
+    [
+     "allowed",
+     "the telegraph made something possible that was hard before"
+    ],
+    [
+     "enabled",
+     "the railroads made distant markets reachable"
+    ]
+   ],
+   "others": {
+    "0": "Reversed: the passage links the new technology to more killing, not less.",
+    "2": "The passage gives no comparison of guns and nets before the new technology.",
+    "3": "Not supported: the passage says the birds nested in the eastern forests, where the hunting took place."
+   },
+   "rule": "An inference must follow directly from what the passage says. If something \"allowed\" or \"enabled\" an action, you may infer that the action was harder before.",
+   "trap": {
+    "bad": "killed more pigeons before",
+    "badNote": "It mixes up the time order of before and after.",
+    "good": "harder to find colonies and sell far away",
+    "goodNote": "That is exactly what the two new tools changed."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, the idea of a critical threshold helps to explain",
+  "options": [
+   "why market hunters preferred to work at large colonies",
+   "why the species declined so rapidly at the very end",
+   "why the American public was shocked by the extinction",
+   "why eastern forests were cleared for farmland"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the threshold hypothesis would account for \"the startling speed of the final collapse\", that is, why the species disappeared so quickly at the end.",
+  "ex": {
+   "hint": "threshold hypothesis → \"would account for the startling speed of the final collapse\"",
+   "evidence": "This hypothesis would account for the startling speed of the final collapse and for the failure of attempts to breed the birds in captivity.",
+   "keys": [
+    "startling speed of the final collapse"
+   ],
+   "check": "Find the sentence that says what \"this hypothesis\" would account for.",
+   "why": "The passage says the threshold hypothesis would account for \"the startling speed of the final collapse\", that is, why the species disappeared so quickly at the end.",
+   "ws": [
+    [
+     "would account for",
+     "introduces what the hypothesis explains"
+    ],
+    [
+     "final collapse",
+     "= the rapid decline at the very end"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says where hunters preferred to work or links this to the threshold idea.",
+    "2": "The public's shock is mentioned in the last sentence, but it is caused by the loss of the bird, not explained by the threshold.",
+    "3": "Forest clearing is in paragraph 3 and is a cause of decline, not something the hypothesis explains."
+   },
+   "rule": "For stated detail questions, find the exact sentence that answers the question and match its meaning, not just its words, to an option.",
+   "trap": {
+    "bad": "why the public was shocked",
+    "badNote": "The shock appears in the same paragraph, right after the hypothesis.",
+    "good": "why the end came so fast",
+    "goodNote": "\"this hypothesis would account for the startling speed of the final collapse\"."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"the failure of attempts to breed the birds in captivity\" in paragraph 4?",
+  "options": [
+   "To show that zoos were partly to blame for the extinction",
+   "To contrast captive pigeons with the birds that lived in the wild",
+   "To suggest that hunters should have been banned from the forests",
+   "To offer further support for the idea that small groups could not breed well"
+  ],
+  "answer": 3,
+  "explanation": "The author lists the captive failure as something \"this hypothesis would account for\", so it is offered as more evidence that the birds could not breed once their groups fell below a critical size.",
+  "ex": {
+   "hint": "captive flocks were small → they failed → supports the threshold idea",
+   "evidence": "This hypothesis would account for the startling speed of the final collapse and for the failure of attempts to breed the birds in captivity.",
+   "keys": [
+    "This hypothesis would account for",
+    "the failure of attempts to breed the birds in captivity"
+   ],
+   "check": "See which idea the detail is attached to: it is something \"this hypothesis would account for\".",
+   "why": "The author lists the captive failure as something \"this hypothesis would account for\", so it is offered as more evidence that the birds could not breed once their groups fell below a critical size.",
+   "ws": [
+    [
+     "This hypothesis",
+     "points back to the critical-threshold idea"
+    ],
+    [
+     "would account for",
+     "the captive failure is evidence the hypothesis explains"
+    ]
+   ],
+   "others": {
+    "0": "The author blames no zoo; the failure is used to support a theory about the birds' biology.",
+    "1": "No contrast with wild birds is drawn; both the wild collapse and the captive failure are explained the same way.",
+    "2": "The paragraph argues that hunting was not the only cause, and it says nothing about banning hunters."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in its paragraph: example, evidence, contrast or definition. Look at the idea it is linked to.",
+   "trap": {
+    "bad": "Zoos were partly to blame",
+    "badNote": "Captivity and failure sound like a criticism of zoos.",
+    "good": "Evidence for the threshold idea",
+    "goodNote": "The sentence begins \"This hypothesis would account for ...\"."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the view that market hunters alone caused the extinction can best be described as",
+  "options": [
+   "critical",
+   "approving",
+   "indifferent",
+   "amused"
+  ],
+  "answer": 0,
+  "explanation": "Calling the hunters-only explanation \"simplistic\" shows the author finds it too narrow and disagrees with it, which is a critical attitude.",
+  "ex": {
+   "hint": "\"It would be simplistic\" → the author rejects the single-cause view",
+   "evidence": "It would be simplistic, nevertheless, to attribute the extinction solely to the guns and nets of market hunters.",
+   "keys": [
+    "It would be simplistic",
+    "solely"
+   ],
+   "check": "Find the author's own judgment words about the hunters-only explanation.",
+   "why": "Calling the hunters-only explanation \"simplistic\" shows the author finds it too narrow and disagrees with it, which is a critical attitude.",
+   "ws": [
+    [
+     "simplistic",
+     "a negative judgment: too simple to be right"
+    ],
+    [
+     "nevertheless",
+     "signals the author is qualifying the point about hunting"
+    ]
+   ],
+   "others": {
+    "1": "Reversed: the author argues against this view and offers another cause.",
+    "2": "The author takes a clear position and gives a whole paragraph to it, so the attitude is not indifferent.",
+    "3": "Nothing in the serious, academic tone suggests the author finds the view funny."
+   },
+   "rule": "For tone questions, look for evaluative words such as simplistic, remarkable or unfortunately. They show the author's own opinion.",
+   "trap": {
+    "bad": "approving",
+    "badNote": "Paragraph 3 describes the hunters' killing at length, so readers think the author blames only them.",
+    "good": "critical",
+    "goodNote": "Paragraph 4 says blaming hunters alone is \"simplistic\"."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "additional methods that hunters used to catch pigeons",
+   "early laws that were passed to protect wild animals",
+   "the diet that was given to pigeons in zoos",
+   "the reasons that forest trees produce nut crops"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by introducing a new topic, the movement to protect wildlife by law, so the next paragraph most likely describes the laws that this movement produced.",
+  "ex": {
+   "hint": "last sentence → \"a growing movement to protect wildlife by law\" → next: wildlife laws",
+   "evidence": "the loss of a bird once thought inexhaustible shocked the American public and lent urgency to a growing movement to protect wildlife by law",
+   "keys": [
+    "a growing movement to protect wildlife by law"
+   ],
+   "check": "Read the last sentence of the passage; the new idea it introduces is what comes next.",
+   "why": "The passage ends by introducing a new topic, the movement to protect wildlife by law, so the next paragraph most likely describes the laws that this movement produced.",
+   "ws": [
+    [
+     "lent urgency to",
+     "the passage turns to what the extinction led to"
+    ],
+    [
+     "protect wildlife by law",
+     "the new topic the next paragraph will develop"
+    ]
+   ],
+   "others": {
+    "0": "Hunting methods were already covered in paragraph 3; the passage has moved on.",
+    "2": "Captivity is mentioned only in passing, and zoo diets are never raised.",
+    "3": "Mast crops were a detail in paragraph 2, not the point the passage ends on."
+   },
+   "rule": "For following-topic questions, look at the final sentence. It usually introduces the idea the next paragraph develops.",
+   "trap": {
+    "bad": "more hunting methods",
+    "badNote": "Hunting is a big topic of the passage, so it seems likely to continue.",
+    "good": "early wildlife protection laws",
+    "goodNote": "The last sentence points forward to laws protecting wildlife."
+   }
+  },
+  "passage": "R31-P4",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Evidence that crows and ravens can solve complex problems",
+   "The way young New Caledonian crows learn from their parents",
+   "The reasons corvid brains are larger than the brains of apes",
+   "The differences between the diets of crows and ravens"
+  ],
+  "answer": 0,
+  "explanation": "The passage argues that corvids are not mere creatures of instinct and supports this with tool making, laboratory puzzles, and raven planning, so its main subject is their problem-solving ability.",
+  "ex": {
+   "hint": "Every paragraph shows corvids solving problems → the topic is corvid problem solving",
+   "evidence": "Research on the corvid family, which includes crows, ravens, jays, and magpies, has done much to overturn that assumption.",
+   "keys": [
+    "overturn that assumption"
+   ],
+   "check": "Read the first paragraph for the claim, then check that each later paragraph supports it.",
+   "why": "The passage argues that corvids are not mere creatures of instinct and supports this with tool making, laboratory puzzles, and raven planning, so its main subject is their problem-solving ability.",
+   "ws": [
+    [
+     "overturn that assumption",
+     "the passage will give evidence against an old view"
+    ],
+    [
+     "Taken together",
+     "the last paragraph sums up the whole passage"
+    ]
+   ],
+   "others": {
+    "1": "Learning from parents is one detail at the end of paragraph 2; it is too narrow to be the main idea.",
+    "2": "The passage says the corvid brain is small in absolute terms and never says it is larger than an ape's brain.",
+    "3": "Food is mentioned only as the goal of tool use; diets are never compared."
+   },
+   "rule": "The main idea must cover all the paragraphs; an option about one paragraph is too narrow, and an option that twists a detail is wrong.",
+   "trap": {
+    "bad": "How young crows learn from parents",
+    "badNote": "It is a vivid detail, so it feels important.",
+    "good": "Corvids can solve complex problems",
+    "goodNote": "Only this idea covers crows in the wild, crows in the lab, and ravens."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"province\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "domain",
+   "region",
+   "government",
+   "obligation"
+  ],
+  "answer": 0,
+  "explanation": "Here \"province\" means an area of activity or ability that belongs to a particular group, which is a domain.",
+  "ex": {
+   "hint": "\"the near-exclusive province of primates\" → something that belongs only to primates → domain",
+   "evidence": "complex cognition was regarded as the near-exclusive province of primates",
+   "keys": [
+    "near-exclusive province of primates"
+   ],
+   "check": "Replace the word with each option and see which keeps the meaning of \"belonging only to primates.\"",
+   "why": "Here \"province\" means an area of activity or ability that belongs to a particular group, which is a domain.",
+   "ws": [
+    [
+     "near-exclusive",
+     "something owned by one group only"
+    ],
+    [
+     "dismissed as creatures governed largely by instinct",
+     "birds were thought to lack this ability"
+    ]
+   ],
+   "others": {
+    "1": "A region is a physical area of a country; the passage is talking about an ability, not a place.",
+    "2": "A government rules a region; nothing about ruling is meant here.",
+    "3": "An obligation is a duty; cognition is not described as a duty of primates."
+   },
+   "rule": "For vocabulary, choose the meaning that fits this sentence, not the most common meaning of the word.",
+   "trap": {
+    "bad": "region",
+    "badNote": "The common meaning of \"province\" is a region of a country.",
+    "good": "domain",
+    "goodNote": "The sentence is about an ability that belongs to primates, not land."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": "province"
+ },
+ {
+  "id": "R31-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, which feature of the corvid brain is thought to help explain the birds' abilities?",
+  "options": [
+   "Its great size in absolute terms",
+   "Its structural similarity to the primate brain",
+   "Its larger size compared with the brains of great apes",
+   "The tight packing of neurons in its forebrain"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the forebrain has densely packed neurons and that these features are thought to underlie the birds' flexible behavior.",
+  "ex": {
+   "hint": "\"neurons packed with remarkable density\" → tightly packed forebrain neurons",
+   "evidence": "its forebrain contains neurons packed with remarkable density. These anatomical features are thought to underlie behaviors",
+   "keys": [
+    "neurons packed with remarkable density",
+    "thought to underlie behaviors"
+   ],
+   "check": "Find the sentence about the corvid brain in paragraph 1 and see what \"These anatomical features\" refers to.",
+   "why": "The passage says the forebrain has densely packed neurons and that these features are thought to underlie the birds' flexible behavior.",
+   "ws": [
+    [
+     "Although",
+     "a contrast: small overall, but large relative to the body"
+    ],
+    [
+     "These anatomical features",
+     "points back to the brain features just listed"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the opposite: the brain is small in absolute terms.",
+    "1": "No structural similarity to the primate brain is mentioned; only behaviors are compared with apes.",
+    "2": "The passage compares behaviors with those of great apes, not brain size."
+   },
+   "rule": "For stated detail, find the exact sentence and match its meaning; watch for options that reverse or twist a word in it.",
+   "trap": {
+    "bad": "Great size in absolute terms",
+    "badNote": "The word \"large\" appears in the sentence.",
+    "good": "Tightly packed forebrain neurons",
+    "goodNote": "The brain is large only relative to the body; it is small in absolute terms."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"inaccessible to them\" in paragraph 2 refers to",
+  "options": [
+   "beetle larvae",
+   "crevices",
+   "pandanus plants",
+   "New Caledonian crows"
+  ],
+  "answer": 3,
+  "explanation": "The food would be hard to reach for the birds that use the implements, and those birds are the New Caledonian crows.",
+  "ex": {
+   "hint": "Who would not be able to reach the food without tools? → the crows",
+   "evidence": "With such implements they extract beetle larvae from crevices in dead wood, a food source that would otherwise be largely inaccessible to them.",
+   "keys": [
+    "they extract beetle larvae",
+    "inaccessible to them"
+   ],
+   "check": "Ask who uses the tools and who would be unable to reach the food without them.",
+   "why": "The food would be hard to reach for the birds that use the implements, and those birds are the New Caledonian crows.",
+   "ws": [
+    [
+     "With such implements they",
+     "\"they\" = the crows that make the tools"
+    ],
+    [
+     "otherwise",
+     "without the tools"
+    ]
+   ],
+   "others": {
+    "0": "The larvae are the food itself; food cannot be inaccessible to itself.",
+    "1": "The crevices are where the larvae hide; they do not try to reach food.",
+    "2": "Pandanus plants supply the leaves for tools; they do not eat larvae."
+   },
+   "rule": "For reference, put each option in place of the pronoun and choose the one that makes logical sense in the sentence.",
+   "trap": {
+    "bad": "beetle larvae",
+    "badNote": "It is the nearest plural noun before the pronoun.",
+    "good": "New Caledonian crows",
+    "goodNote": "Only the crows would need tools to reach the food."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": "inaccessible to them"
+ },
+ {
+  "id": "R31-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as something New Caledonian crows do in the wild?",
+  "options": [
+   "Trim the side branches from forked twigs",
+   "Carry their tools from one island to another",
+   "Cut tools from the leaves of pandanus plants",
+   "Remove beetle larvae from dead wood"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph mentions trimming twigs, cutting pandanus leaves, and extracting larvae, but it never says the crows carry tools between islands.",
+  "ex": {
+   "hint": "Twigs ✓, pandanus leaves ✓, larvae ✓ → carrying tools between islands is never mentioned",
+   "evidence": "In the wild, these birds fashion hooked tools from forked twigs, trimming away the side branches and sculpting the joint into a hook, and they cut tapered probes from the serrated leaves of pandanus plants. With such implements they extract beetle larvae from crevices in dead wood",
+   "keys": [
+    "trimming away the side branches",
+    "cut tapered probes from the serrated leaves of pandanus plants",
+    "extract beetle larvae"
+   ],
+   "check": "Tick off each option in paragraph 2; the one you cannot find is the answer.",
+   "why": "The paragraph mentions trimming twigs, cutting pandanus leaves, and extracting larvae, but it never says the crows carry tools between islands.",
+   "ws": [
+    [
+     "differ between regions",
+     "this is about tool designs differing, not tools being carried"
+    ],
+    [
+     "In the wild",
+     "starts the list of natural behaviors"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"trimming away the side branches\" of forked twigs.",
+    "2": "Stated: they \"cut tapered probes from the serrated leaves of pandanus plants.\"",
+    "3": "Stated: they \"extract beetle larvae from crevices in dead wood.\""
+   },
+   "rule": "For NOT/EXCEPT, check every option against the passage; three are stated and the answer is the one that is missing or contradicted.",
+   "trap": {
+    "bad": "Cut tools from the leaves of pandanus plants",
+    "badNote": "The hard words \"tapered probes\" and \"serrated leaves\" make it easy to miss that this is stated.",
+    "good": "Carry their tools from one island to another",
+    "goodNote": "The paragraph says tool designs differ between regions; nothing is carried anywhere."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"morsel\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "small piece of food",
+   "light plastic toy",
+   "narrow opening",
+   "drop of water"
+  ],
+  "answer": 0,
+  "explanation": "A \"morsel\" is a small bite of food; the birds drop stones so that the floating food rises to where they can grab it.",
+  "ex": {
+   "hint": "The birds raise the water to reach something they want to eat → a small piece of food",
+   "evidence": "by dropping stones into a narrow tube of water until a floating morsel rose within reach",
+   "keys": [
+    "floating morsel rose within reach"
+   ],
+   "check": "Ask what the birds are trying to get when they raise the water level.",
+   "why": "A \"morsel\" is a small bite of food; the birds drop stones so that the floating food rises to where they can grab it.",
+   "ws": [
+    [
+     "within reach",
+     "the bird wants to take this thing"
+    ],
+    [
+     "floating",
+     "the thing floats on the water"
+    ]
+   ],
+   "others": {
+    "1": "Nothing suggests a toy; the birds work for a reward, as in the other food experiments.",
+    "2": "The narrow opening is the tube itself, which does not rise.",
+    "3": "A drop of water cannot float on water and would not be a goal for the birds."
+   },
+   "rule": "For an unfamiliar word, use the purpose of the action in the sentence to work out what the word must mean.",
+   "trap": {
+    "bad": "drop of water",
+    "badNote": "The sentence is full of water words: tube of water, floating.",
+    "good": "small piece of food",
+    "goodNote": "The stones raise the water so the bird can reach the reward."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": "morsel"
+ },
+ {
+  "id": "R31-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe a bird using one tool to obtain another tool?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 describes crows using a short stick to get a longer stick, which they then use to reach food.",
+  "ex": {
+   "hint": "\"a short stick to retrieve a longer one\" → metatool use → paragraph 3",
+   "evidence": "crows employed a short stick to retrieve a longer one, which they then used to reach food, an accomplishment known as metatool use",
+   "keys": [
+    "a short stick to retrieve a longer one",
+    "metatool use"
+   ],
+   "check": "Scan for a tool that gets another tool rather than food.",
+   "why": "Paragraph 3 describes crows using a short stick to get a longer stick, which they then use to reach food.",
+   "ws": [
+    [
+     "which they then used",
+     "the second tool is used after the first"
+    ],
+    [
+     "metatool use",
+     "the name for using a tool on a tool"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 is about brains and the old view of birds; no tools are described.",
+    "1": "Paragraph 2 describes tools made from twigs and leaves, each used directly to get food.",
+    "3": "Paragraph 4 describes ravens pulling up meat and saving a tool, not using a tool to get a tool."
+   },
+   "rule": "For location questions, scan for the idea in new words (a synonym or definition), then name the paragraph that contains it.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "Ravens \"selecting and saving a tool\" sounds like getting a tool.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 has one tool used to retrieve another."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the ravens that pulled up the meat on their first attempt",
+  "options": [
+   "relied mainly on repeated trial and error",
+   "could not hold the string with their feet",
+   "had been raised by humans in captivity",
+   "may have understood the task before acting"
+  ],
+  "answer": 3,
+  "explanation": "A bird that solves a multistep task at once, with no visible trial and error, probably grasped the solution before it began.",
+  "ex": {
+   "hint": "First attempt + \"without any evident trial and error\" → they probably worked it out in advance",
+   "evidence": "occasionally succeeding on their first attempt without any evident trial and error",
+   "keys": [
+    "first attempt",
+    "without any evident trial and error"
+   ],
+   "check": "Ask what it means if a bird solves a multistep task correctly the first time without experimenting.",
+   "why": "A bird that solves a multistep task at once, with no visible trial and error, probably grasped the solution before it began.",
+   "ws": [
+    [
+     "without any evident trial and error",
+     "not learned by experimenting"
+    ],
+    [
+     "occasionally",
+     "only some ravens did this"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the opposite: there was no evident trial and error.",
+    "1": "The ravens pinned \"the loop underfoot,\" so they did hold the string with their feet.",
+    "2": "The ravens are described as \"wild-caught,\" not raised by humans."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that contradict a word in the passage.",
+   "trap": {
+    "bad": "relied on trial and error",
+    "badNote": "The phrase \"trial and error\" appears in the sentence.",
+    "good": "understood the task before acting",
+    "goodNote": "The sentence says \"without\" trial and error."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A theory is proposed and then tested using evidence from ravens alone.",
+   "Two competing explanations of bird intelligence are compared.",
+   "An old assumption is stated and then challenged with field and laboratory evidence.",
+   "Several bird families are ranked from the least to the most intelligent."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 states the old belief that birds act mainly by instinct, and paragraphs 2 to 4 present wild and laboratory findings that challenge it.",
+  "ex": {
+   "hint": "Old view (birds = instinct) → field evidence (P2) → lab evidence (P3) → ravens + conclusion (P4)",
+   "evidence": "Research on the corvid family, which includes crows, ravens, jays, and magpies, has done much to overturn that assumption.",
+   "keys": [
+    "overturn that assumption"
+   ],
+   "check": "Note what each paragraph does: paragraph 1 states a view, the rest give evidence about it.",
+   "why": "Paragraph 1 states the old belief that birds act mainly by instinct, and paragraphs 2 to 4 present wild and laboratory findings that challenge it.",
+   "ws": [
+    [
+     "In the wild",
+     "field evidence (paragraph 2)"
+    ],
+    [
+     "Laboratory studies",
+     "lab evidence (paragraph 3)"
+    ],
+    [
+     "Taken together",
+     "the conclusion rejects the old notion"
+    ]
+   ],
+   "others": {
+    "0": "Evidence comes from New Caledonian crows and rooks as well as ravens, and the old idea is rejected, not tested.",
+    "1": "Only one view is challenged; no second explanation is set against it.",
+    "3": "The passage discusses only corvids and never ranks bird families."
+   },
+   "rule": "For organization, write a two- or three-word label for each paragraph, then choose the option that matches the whole sequence.",
+   "trap": {
+    "bad": "Two competing explanations",
+    "badNote": "The passage mentions an old view and a new view.",
+    "good": "Old assumption challenged by evidence",
+    "goodNote": "The new view is the result of the evidence, not a rival theory being weighed."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
+ },
+ {
+  "id": "R31-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the problem-solving abilities of corvids can best be described as",
+  "options": [
+   "doubtful",
+   "impressed",
+   "indifferent",
+   "amused"
+  ],
+  "answer": 1,
+  "explanation": "The author calls the ravens' repertoire \"equally impressive\" and uses words such as \"remarkable\" and \"Strikingly,\" which show that the author is impressed.",
+  "ex": {
+   "hint": "\"remarkable\", \"Strikingly\", \"equally impressive\" → impressed",
+   "evidence": "Ravens, the largest corvids, display a different but equally impressive repertoire.",
+   "keys": [
+    "equally impressive repertoire"
+   ],
+   "check": "Collect the judging words the author uses about the birds' behavior.",
+   "why": "The author calls the ravens' repertoire \"equally impressive\" and uses words such as \"remarkable\" and \"Strikingly,\" which show that the author is impressed.",
+   "ws": [
+    [
+     "equally impressive",
+     "direct praise"
+    ],
+    [
+     "Strikingly",
+     "the author finds the fact notable"
+    ],
+    [
+     "remarkable density",
+     "positive judgment"
+    ]
+   ],
+   "others": {
+    "0": "The author never questions the findings; they are used to overturn the old view.",
+    "2": "Words such as \"Strikingly\" and \"impressive\" show interest, not lack of concern.",
+    "3": "Nothing in the passage is treated as funny; the tone is serious and admiring."
+   },
+   "rule": "For tone, look for adjectives and adverbs that judge; an academic passage can still be clearly positive.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "Textbook writing sounds calm and factual.",
+    "good": "impressed",
+    "goodNote": "\"Impressive\" and \"Strikingly\" show the author's admiration."
+   }
+  },
+  "passage": "R31-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -76722,6 +79144,56 @@ const lrPassages = {
    "The first rover to confront this obstacle was Sojourner, a modest six-wheeled vehicle roughly the size of a microwave oven that arrived in 1997 as part of the Mars Pathfinder mission. Sojourner never ventured far from its landing craft, yet it demonstrated a crucial principle: a rover could be given a destination and left to negotiate the intervening terrain on its own, halting whenever its sensors detected a hazard. Rather than issuing a continuous stream of instructions, controllers composed a sequence of commands once each Martian day and then waited, sometimes anxiously, to learn the outcome.",
    "The twin rovers Spirit and Opportunity, which landed in 2004, extended this approach considerably. Equipped with stereo cameras, they could construct three-dimensional maps of the ground ahead and select safe paths without waiting for human approval. Although each was expected to operate for only about three months, both far outlasted that estimate; Opportunity, remarkably, continued working for more than fourteen years and traveled a distance greater than a marathon. Their longevity owed much to the patience of their operators, who learned to plan cautiously and to treat each drive as an experiment whose results would not be known until the next transmission.",
    "Curiosity, a far heavier vehicle that touched down in 2012, carries an onboard laboratory capable of analyzing rock and soil samples. Its greater complexity has not eliminated the fundamental constraint of distance, however; it has merely shifted the balance of labor between human and machine. Scientists on Earth still select promising targets and review the data, but the rover increasingly decides for itself how to reach them. In this sense, the history of Martian exploration illustrates an ingenious compromise: since the gulf between the planets cannot be narrowed, engineers have instead entrusted their machines with an ever-larger share of judgment."
+  ],
+  "n": 5
+ },
+ "R31-P1": {
+  "title": "How Migrating Birds Find Their Way",
+  "paragraphs": [
+   "Every year, billions of birds make long journeys between their summer breeding grounds and their winter homes. Some species travel thousands of kilometers, often across oceans and deserts, and many individuals return to the very same nesting area year after year. Scientists long wondered how such small animals could find their way so accurately. Research shows that birds do not depend on one guide. Instead, they rely on several natural compasses, including the sun, the stars, and the magnetic field of Earth.",
+   "Birds that migrate during the day often use the sun. However, the sun is a tricky guide because its position changes from morning to evening. To use it correctly, a bird must also know the time of day, which it senses with an internal clock. In one famous experiment, starlings were kept in round cages during the migration season. When the birds could see the sun, they faced the direction in which they would normally fly. When mirrors were used to change the apparent position of the sun, the starlings turned and faced a new direction.",
+   "Many small songbirds, however, travel at night, when the sun is not available. Experiments in a planetarium showed that young indigo buntings learn to read the night sky. As the sky turns during the night, the stars seem to circle around one fixed point near the North Star. By watching this motion while growing up, the young birds learn where north lies. When researchers rotated the planetarium sky, the buntings changed their direction to match it.",
+   "On cloudy days and nights, when neither the sun nor the stars can be seen, birds can still sense the magnetic field of Earth. In tests with European robins, scientists used electric coils to alter the magnetic field around the birds, and the robins shifted their heading. Exactly how birds detect this invisible force is still being studied, but one leading idea is that special molecules in their eyes respond to it. By combining these cues, migrating birds can stay on course even when one of them fails."
+  ],
+  "n": 1
+ },
+ "R31-P2": {
+  "title": "Why Some Birds Cannot Fly",
+  "paragraphs": [
+   "Flight is often considered the defining ability of birds, yet dozens of living species cannot leave the ground at all. Flightless birds live in places as different as the plains of Africa and the icy coasts of Antarctica. Scientists have concluded that these birds did not simply fail to develop flight. Instead, they are descended from ancestors that could fly, and they gave up the ability over many generations because it no longer offered enough advantages.",
+   "The main reason is cost. Flying demands enormous amounts of energy, and it requires a body built around that single purpose. A flying bird needs large chest muscles, which are attached to a deep ridge on the breastbone called the keel, along with light bones and long, stiff flight feathers. Maintaining such equipment is expensive. When a species can find food and avoid danger on foot, natural selection favors birds that spend less energy on wings. Over time the wings shrink, the keel flattens, and the bird becomes bound to the ground.",
+   "The ostrich of Africa, the heaviest living bird, is too large to fly, but its powerful legs make it a very fast runner. The kiwi of New Zealand is very different. This shy bird, about the size of a chicken, has tiny wings hidden beneath hairlike feathers. It hunts for worms and insects at night, relying on nostrils located at the tip of its long bill to smell prey in the soil. Penguins, by contrast, did not lose the use of their wings; they turned them into stiff flippers that push them through the water. Their heavy bones, a burden in the air, help them dive.",
+   "Islands have produced many flightless species. Remote islands often had no mammals that hunted on the ground, so birds could feed and nest there safely. Rails, pigeons, and even parrots became flightless in such places; the dodo of Mauritius and the kakapo of New Zealand are examples. This safety, however, proved fragile. When humans arrived with rats, cats, and other animals, the island birds had no means of escape, and many of them disappeared. Today, conservationists work to protect the survivors, often by moving them to predator-free islands."
+  ],
+  "n": 2
+ },
+ "R31-P3": {
+  "title": "How Young Songbirds Learn to Sing",
+  "paragraphs": [
+   "Bird sounds fall into two broad categories. Calls are short, simple notes used to warn of predators or keep a flock together, and most appear to be inborn. Songs, by contrast, are longer and more elaborate sequences of notes. In many species chiefly the males sing, and they do so to attract mates, to drive rivals away from a territory, and to announce their identity to the birds nearby. Among the songbirds, a large group that includes sparrows, finches, and thrushes, songs are not inherited in finished form. Instead, each young bird must learn its song, much as a human child must learn to speak.",
+   "Much of what is known about this process comes from studies of the white-crowned sparrow. When researchers raised young males in isolation, the birds eventually produced only a simple, abnormal version of their species' song. Birds that heard recordings of adult songs early in life, however, later sang normal songs. Exposure after a certain age had little effect, suggesting that learning is confined to a limited window known as the sensitive period. During this phase, the young bird listens to adult tutors, usually its father or neighboring males, and stores a memory of what it hears. Because young birds copy the adults around them, populations in different areas often develop distinct local dialects.",
+   "Once the memory is in place, the bird begins to practice. Its first efforts, called subsong, are soft, rambling sounds that researchers compare to the babbling of human infants. With rehearsal, these attempts grow more structured and are known as plastic song, because they are still changeable. Gradually the bird matches its output to the stored memory until the song becomes fixed, or crystallized. Hearing is essential at this stage: birds deafened after memorizing a song but before practicing it fail to develop a normal version, showing that they must compare their own sounds with that memory.",
+   "Species differ in how long this capacity lasts. Zebra finches, for instance, learn a single song when young and keep it unchanged for life, whereas canaries can add new material to their repertoires in later breeding seasons. Such differences, together with the striking parallels between birdsong and a child's progress from babbling to speech, have made songbirds one of the most valuable models for the study of how the brain learns complex vocal skills."
+  ],
+  "n": 3
+ },
+ "R31-P4": {
+  "title": "The Extinction of the Passenger Pigeon",
+  "paragraphs": [
+   "At the beginning of the nineteenth century, the passenger pigeon was very likely the most numerous bird in North America. Estimates of its population run into the billions, and naturalists of the period left awestruck accounts of migrating flocks so vast that they darkened the sky for hours and took days to pass overhead. Yet barely a century later the species was gone. In 1914 the last known individual, a captive female named Martha, died at the Cincinnati Zoo.",
+   "The bird's way of life helps to explain both its extraordinary success and its precipitous decline. Passenger pigeons were intensely gregarious, roosting and nesting in colonies that could blanket many square miles of the deciduous forests of eastern North America. They fed chiefly on mast, the acorns, beechnuts, and chestnuts that forest trees produce in prodigious but unpredictable quantities. Massing together also afforded protection, since predators could consume only a tiny fraction of a colony. Each pair, however, usually raised just a single chick per nesting, so the species depended on sheer numbers rather than rapid reproduction to sustain itself.",
+   "That dependence proved fatal once commercial exploitation began in earnest. In the second half of the nineteenth century, the expanding telegraph network allowed professional hunters to learn quickly where the birds were nesting, and the railroads enabled them to ship the carcasses, packed in barrels, to markets in distant cities. Hunters captured the pigeons with nets, shot them, and even felled trees to reach the nestlings, killing the birds by the thousands at a single site. At the same time, the clearing of eastern forests for farmland steadily eliminated the mast on which the flocks relied.",
+   "It would be simplistic, nevertheless, to attribute the extinction solely to the guns and nets of market hunters. Many biologists believe that the passenger pigeon required vast colonies to breed successfully, so that once its numbers fell below some critical threshold, the remaining birds could no longer reproduce effectively, even where they were left undisturbed. This hypothesis would account for the startling speed of the final collapse and for the failure of attempts to breed the birds in captivity. Whatever the precise combination of causes, the loss of a bird once thought inexhaustible shocked the American public and lent urgency to a growing movement to protect wildlife by law."
+  ],
+  "n": 4
+ },
+ "R31-P5": {
+  "title": "Problem Solving in Crows and Ravens",
+  "paragraphs": [
+   "For much of the twentieth century, complex cognition was regarded as the near-exclusive province of primates, and birds were frequently dismissed as creatures governed largely by instinct. Research on the corvid family, which includes crows, ravens, jays, and magpies, has done much to overturn that assumption. Although the corvid brain is small in absolute terms, it is large relative to the bird's body, and its forebrain contains neurons packed with remarkable density. These anatomical features are thought to underlie behaviors that rival those of the great apes in flexibility.",
+   "The most celebrated toolmakers among corvids are New Caledonian crows, native to islands in the southwestern Pacific. In the wild, these birds fashion hooked tools from forked twigs, trimming away the side branches and sculpting the joint into a hook, and they cut tapered probes from the serrated leaves of pandanus plants. With such implements they extract beetle larvae from crevices in dead wood, a food source that would otherwise be largely inaccessible to them. Strikingly, pandanus tool designs differ between regions, which some researchers interpret as evidence of cultural transmission, since young crows stay with their parents for an extended period, apparently learning by observation.",
+   "Laboratory studies have extended these observations. In one well-known case, a captive New Caledonian crow given only a straight wire bent it into a hook and used it to lift a small bucket of food from a tube. In other experiments, crows employed a short stick to retrieve a longer one, which they then used to reach food, an accomplishment known as metatool use. Rooks and New Caledonian crows have also reenacted an ancient fable by dropping stones into a narrow tube of water until a floating morsel rose within reach, with the crows preferring objects that sink to those that float.",
+   "Ravens, the largest corvids, display a different but equally impressive repertoire. Confronted with meat dangling from a perch on a long string, some wild-caught ravens hauled it up by pulling a length of string with the beak, pinning the loop underfoot, and repeating the sequence, occasionally succeeding on their first attempt without any evident trial and error. More recent studies suggest that ravens can also plan for the future, selecting and saving a tool that will be useful only later, a capacity once presumed to be uniquely human. Taken together, such findings have led many scientists to abandon the notion that intelligence follows a single evolutionary path; instead, sophisticated cognition appears to have arisen independently in lineages as distant as birds and mammals."
   ],
   "n": 5
  }
@@ -78525,6 +80997,64 @@ const readingPackages = [
    "R30-P5-08",
    "R30-P5-09",
    "R30-P5-10"
+  ]
+ },
+ {
+  "id": 331,
+  "label": "Reading 31",
+  "name": "Reading 31 — Birds",
+  "section": "reading",
+  "questionIds": [
+   "R31-P1-01",
+   "R31-P1-02",
+   "R31-P1-03",
+   "R31-P1-04",
+   "R31-P1-05",
+   "R31-P1-06",
+   "R31-P1-07",
+   "R31-P1-08",
+   "R31-P1-09",
+   "R31-P1-10",
+   "R31-P2-01",
+   "R31-P2-02",
+   "R31-P2-03",
+   "R31-P2-04",
+   "R31-P2-05",
+   "R31-P2-06",
+   "R31-P2-07",
+   "R31-P2-08",
+   "R31-P2-09",
+   "R31-P2-10",
+   "R31-P3-01",
+   "R31-P3-02",
+   "R31-P3-03",
+   "R31-P3-04",
+   "R31-P3-05",
+   "R31-P3-06",
+   "R31-P3-07",
+   "R31-P3-08",
+   "R31-P3-09",
+   "R31-P3-10",
+   "R31-P4-01",
+   "R31-P4-02",
+   "R31-P4-03",
+   "R31-P4-04",
+   "R31-P4-05",
+   "R31-P4-06",
+   "R31-P4-07",
+   "R31-P4-08",
+   "R31-P4-09",
+   "R31-P4-10",
+   "R31-P5-01",
+   "R31-P5-02",
+   "R31-P5-03",
+   "R31-P5-04",
+   "R31-P5-05",
+   "R31-P5-06",
+   "R31-P5-07",
+   "R31-P5-08",
+   "R31-P5-09",
+   "R31-P5-10"
   ]
  }
 ];
