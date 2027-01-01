@@ -60576,6 +60576,2396 @@ const lrQuestions = [
   },
   "passage": "R24-P5",
   "highlight": null
+ },
+ {
+  "id": "R25-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Two early devices that people used to measure time",
+   "The invention of mechanical clocks in medieval Europe",
+   "The way courts in ancient Athens timed their speeches",
+   "The movement of the sun across the sky during the day"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces the sundial and the water clock, and the other paragraphs describe how each one worked and what its limits were, so the whole passage is about these two early timekeeping devices.",
+  "ex": {
+   "hint": "P1 names two devices → P2 sundial → P3 water clock → P4 their limits = early timekeeping devices",
+   "evidence": "Two of the earliest timekeeping devices were the sundial and the water clock.",
+   "keys": [
+    "the sundial and the water clock"
+   ],
+   "check": "Read the first paragraph and the first sentence of each later paragraph, then ask what ties them together.",
+   "why": "Paragraph 1 introduces the sundial and the water clock, and the other paragraphs describe how each one worked and what its limits were, so the whole passage is about these two early timekeeping devices.",
+   "ws": [
+    [
+     "Two of the earliest timekeeping devices",
+     "the topic is named in paragraph 1"
+    ],
+    [
+     "neither device",
+     "paragraph 4 still talks about both devices"
+    ]
+   ],
+   "others": {
+    "1": "Mechanical clocks are mentioned only as a later comparison in paragraphs 1 and 4; they are not the subject.",
+    "2": "The Athenian courts are one example in paragraph 3, so this is too narrow.",
+    "3": "The sun's movement is only part of explaining how a sundial works in paragraph 2."
+   },
+   "rule": "The main idea must cover the whole passage, not just one example or one paragraph.",
+   "trap": {
+    "bad": "The invention of mechanical clocks",
+    "badNote": "Mechanical clocks appear in the first sentence, so they look like the topic.",
+    "good": "Sundials and water clocks",
+    "goodNote": "Every paragraph describes one or both of these two early devices."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"elaborate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "simple",
+   "ancient",
+   "expensive",
+   "complex"
+  ],
+  "answer": 3,
+  "explanation": "The sentence contrasts the Egyptians' simple shadow clocks with the later Greek and Roman dials, so \"more elaborate\" means more detailed and complex.",
+  "ex": {
+   "hint": "\"simple shadow clocks\" ... later \"more elaborate dials\" → contrast with simple = complex",
+   "evidence": "The ancient Egyptians used simple shadow clocks, and later the Greeks and Romans built more elaborate dials for public squares and private gardens.",
+   "keys": [
+    "simple shadow clocks",
+    "more elaborate dials"
+   ],
+   "check": "Look for a word in the same sentence that is contrasted with \"elaborate.\"",
+   "why": "The sentence contrasts the Egyptians' simple shadow clocks with the later Greek and Roman dials, so \"more elaborate\" means more detailed and complex.",
+   "ws": [
+    [
+     "simple",
+     "the opposite idea to the tested word"
+    ],
+    [
+     "and later",
+     "a development from the earlier, plainer clocks"
+    ]
+   ],
+   "others": {
+    "0": "This is the opposite meaning; the sentence contrasts \"simple\" clocks with \"more elaborate\" ones.",
+    "1": "All of these dials were ancient; the word describes how detailed they were, not their age.",
+    "2": "Complex dials may have cost more, but the passage says nothing about price, and \"elaborate\" does not mean costly."
+   },
+   "rule": "For a vocabulary question, use nearby contrast or example words as clues, then test each option in the sentence.",
+   "trap": {
+    "bad": "expensive",
+    "badNote": "Fancy public dials sound costly, so the idea of price seems to fit.",
+    "good": "complex",
+    "goodNote": "\"Elaborate\" is set against \"simple,\" so it describes design, not cost."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": "elaborate"
+ },
+ {
+  "id": "R25-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, a sundial cannot show the time when",
+  "options": [
+   "the sun is high in the sky",
+   "it is placed in a public square",
+   "the sky is covered with clouds",
+   "its hour lines are marked on a flat surface"
+  ],
+  "answer": 2,
+  "explanation": "The last sentence of paragraph 2 says that on cloudy days a sundial cannot show the time, because there is no sunlight to cast a shadow.",
+  "ex": {
+   "hint": "\"on cloudy days it cannot show the time at all\" → cloudy sky",
+   "evidence": "However, a sundial is useless at night, and on cloudy days it cannot show the time at all.",
+   "keys": [
+    "on cloudy days it cannot show the time at all"
+   ],
+   "check": "Scan paragraph 2 for the words \"cannot\" or \"useless.\"",
+   "why": "The last sentence of paragraph 2 says that on cloudy days a sundial cannot show the time, because there is no sunlight to cast a shadow.",
+   "ws": [
+    [
+     "However",
+     "a weakness of the sundial follows"
+    ],
+    [
+     "useless at night",
+     "the sundial needs sunlight"
+    ]
+   ],
+   "others": {
+    "0": "A sundial works while the sun shines, wherever it is in the sky; the passage names night and clouds as the problems.",
+    "1": "Public squares are where the Greeks and Romans placed dials, not a reason a dial fails.",
+    "3": "A flat surface with hour lines is one of the sundial's normal basic parts, not a problem."
+   },
+   "rule": "For a stated detail question, find the key words in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "it is placed in a public square",
+    "badNote": "\"Public squares\" is repeated from the same paragraph.",
+    "good": "the sky is cloudy",
+    "goodNote": "Only night and cloudy days are named as times when a sundial fails."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "the Greeks",
+   "the marks",
+   "water clocks",
+   "courts"
+  ],
+  "answer": 2,
+  "explanation": "The sentence is about water clocks: because they did not need sunlight, water clocks could be used indoors and after dark.",
+  "ex": {
+   "hint": "\"Because water clocks did not depend on sunlight, they could be used indoors\" → they = water clocks",
+   "evidence": "Because water clocks did not depend on sunlight, they could be used indoors and after dark.",
+   "keys": [
+    "water clocks",
+    "they could be used"
+   ],
+   "check": "Look at the noun just before \"they\" in the same sentence and put it in place of the pronoun.",
+   "why": "The sentence is about water clocks: because they did not need sunlight, water clocks could be used indoors and after dark.",
+   "ws": [
+    [
+     "Because",
+     "the cause and the result share one subject"
+    ],
+    [
+     "did not depend on sunlight",
+     "a feature of the devices, not of people"
+    ]
+   ],
+   "others": {
+    "0": "The Greeks named the device, but people are not what could be \"used indoors and after dark.\"",
+    "1": "The marks on the wall are part of a water clock; the sentence is about the whole device.",
+    "3": "Courts are mentioned in the next sentence, after the pronoun, and they used the clocks."
+   },
+   "rule": "Replace the pronoun with each option; the right antecedent makes the sentence say exactly what the passage means.",
+   "trap": {
+    "bad": "courts",
+    "badNote": "Courts are the next plural noun and are linked to using the clocks.",
+    "good": "water clocks",
+    "goodNote": "\"They\" is the subject of the result clause of \"Because water clocks ...\"."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": "they could be used"
+ },
+ {
+  "id": "R25-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature of water clocks?",
+  "options": [
+   "Some had a small hole near the bottom.",
+   "They were powered by falling weights.",
+   "Some let water flow into a marked vessel.",
+   "They could be used after dark."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 mentions the hole, the vessel that fills, and use after dark, but the passage never says that water clocks were powered by falling weights; only water moves in them.",
+  "ex": {
+   "hint": "hole near the bottom ✓, flowing into a vessel ✓, after dark ✓, falling weights ✗",
+   "evidence": "In its simplest form, it was a container with a small hole near the bottom. Water dripped out slowly, and the falling level was measured against marks on the inside wall. Other designs worked in reverse, with water flowing into a marked vessel instead. Because water clocks did not depend on sunlight, they could be used indoors and after dark.",
+   "keys": [
+    "a small hole near the bottom",
+    "water flowing into a marked vessel",
+    "after dark"
+   ],
+   "check": "Check each option against paragraph 3 and cross out the three that are stated.",
+   "why": "Paragraph 3 mentions the hole, the vessel that fills, and use after dark, but the passage never says that water clocks were powered by falling weights; only water moves in them.",
+   "ws": [
+    [
+     "Other designs worked in reverse",
+     "a second kind of water clock is described"
+    ],
+    [
+     "Because",
+     "a further feature: use without sunlight"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the simplest form was \"a container with a small hole near the bottom.\"",
+    "2": "Stated: some designs had \"water flowing into a marked vessel.\"",
+    "3": "Stated: water clocks \"could be used indoors and after dark.\""
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; find them and the one left over is the answer.",
+   "trap": {
+    "bad": "Some let water flow into a marked vessel.",
+    "badNote": "It sounds like the opposite of water dripping out, so it may seem invented.",
+    "good": "They were powered by falling weights.",
+    "goodNote": "The passage speaks only of water; \"falling\" describes the water level, not weights."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that speakers in Athenian courts",
+  "options": [
+   "preferred sundials to water clocks",
+   "could not talk for as long as they wished",
+   "held their trials only at night",
+   "invented the first water clock"
+  ],
+  "answer": 1,
+  "explanation": "If the courts used water clocks to limit how long speeches could last, speakers had to stop when their time ran out and could not talk as long as they liked.",
+  "ex": {
+   "hint": "clocks used \"to limit the length of speeches\" → speakers had a time limit",
+   "evidence": "In ancient Athens, courts used them to limit the length of speeches, so that each speaker had a fair share of time.",
+   "keys": [
+    "to limit the length of speeches",
+    "a fair share of time"
+   ],
+   "check": "Ask what limiting the length of speeches means for a person who is speaking.",
+   "why": "If the courts used water clocks to limit how long speeches could last, speakers had to stop when their time ran out and could not talk as long as they liked.",
+   "ws": [
+    [
+     "limit",
+     "something is kept within a fixed amount"
+    ],
+    [
+     "so that",
+     "the purpose of the limit follows"
+    ]
+   ],
+   "others": {
+    "0": "The courts used water clocks, and nothing suggests anyone preferred sundials.",
+    "2": "Water clocks worked after dark, but the passage does not say trials were held only at night.",
+    "3": "The passage says the courts used water clocks, not that Athenians invented them."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that add facts the passage never gives.",
+   "trap": {
+    "bad": "held their trials only at night",
+    "badNote": "The sentence before says water clocks worked \"after dark.\"",
+    "good": "could not speak as long as they wished",
+    "goodNote": "A limit on the length of speeches means each speaker's time was restricted."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the flow of water slow down as a container emptied?",
+  "options": [
+   "The hole became blocked with dirt.",
+   "The water grew colder over time.",
+   "The upper vessel was kept full.",
+   "The water pressure became lower."
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says that as a container emptied, the water pressure decreased, and that is why the flow slowed.",
+  "ex": {
+   "hint": "\"the pressure of the water decreased, and the flow gradually slowed down\" → lower pressure",
+   "evidence": "As a container emptied, the pressure of the water decreased, and the flow gradually slowed down.",
+   "keys": [
+    "the pressure of the water decreased",
+    "the flow gradually slowed down"
+   ],
+   "check": "Find the sentence in paragraph 4 that contains \"slowed down\" and read what happens just before it.",
+   "why": "Paragraph 4 says that as a container emptied, the water pressure decreased, and that is why the flow slowed.",
+   "ws": [
+    [
+     "As a container emptied",
+     "the cause is described"
+    ],
+    [
+     "and the flow gradually slowed down",
+     "the result of the lower pressure"
+    ]
+   ],
+   "others": {
+    "0": "The passage never mentions dirt or a blocked hole.",
+    "1": "Temperature is not mentioned anywhere in the passage.",
+    "2": "Keeping the upper vessel full was the builders' solution, which made the stream more even; it is the reverse of the cause."
+   },
+   "rule": "For a cause question, find the result in the passage and read the words that explain it; watch for options that give the solution instead.",
+   "trap": {
+    "bad": "The upper vessel was kept full.",
+    "badNote": "It comes from the same paragraph and is about the flow of water.",
+    "good": "The water pressure became lower.",
+    "goodNote": "Keeping the vessel full fixed the problem; falling pressure caused it."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"overcame\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "solved",
+   "ignored",
+   "caused",
+   "discovered"
+  ],
+  "answer": 0,
+  "explanation": "Keeping the upper vessel full produced a more even stream, so the builders found a way past the problem of the slowing flow; they solved it.",
+  "ex": {
+   "hint": "builders \"overcame this difficulty\" by keeping the vessel full → a steadier stream = solved it",
+   "evidence": "Skilled builders overcame this difficulty by keeping the upper vessel constantly full, which produced a more even stream.",
+   "keys": [
+    "overcame this difficulty",
+    "a more even stream"
+   ],
+   "check": "Read what the builders did and what result it produced.",
+   "why": "Keeping the upper vessel full produced a more even stream, so the builders found a way past the problem of the slowing flow; they solved it.",
+   "ws": [
+    [
+     "Skilled builders",
+     "people who fixed something"
+    ],
+    [
+     "which produced a more even stream",
+     "the problem went away"
+    ]
+   ],
+   "others": {
+    "1": "The builders took action against the problem, so they did not ignore it.",
+    "2": "The difficulty came from falling pressure; the builders did not cause it.",
+    "3": "The builders already knew about the difficulty; the sentence tells how they dealt with it."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the result described in the sentence.",
+   "trap": {
+    "bad": "discovered",
+    "badNote": "Builders and inventors often \"discover\" things, so the word feels natural.",
+    "good": "solved",
+    "goodNote": "The result, \"a more even stream,\" shows the problem was fixed, not just found."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": "overcame"
+ },
+ {
+  "id": "R25-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention mechanical clocks in paragraph 4?",
+  "options": [
+   "To show that the early devices were less precise than later ones",
+   "To explain how water clocks were built in ancient Greece",
+   "To argue that sundials were more accurate than water clocks",
+   "To describe how clocks first appeared in medieval Europe"
+  ],
+  "answer": 0,
+  "explanation": "The author brings in mechanical clocks as a standard of comparison, to show that even improved sundials and water clocks were not as precise as later clocks.",
+  "ex": {
+   "hint": "\"neither device could match the precision of the mechanical clocks\" → comparison showing a limit",
+   "evidence": "Even with such improvements, neither device could match the precision of the mechanical clocks that came many centuries later.",
+   "keys": [
+    "neither device could match the precision"
+   ],
+   "check": "Read the sentence with \"mechanical clocks\" and ask what point the comparison makes about the older devices.",
+   "why": "The author brings in mechanical clocks as a standard of comparison, to show that even improved sundials and water clocks were not as precise as later clocks.",
+   "ws": [
+    [
+     "Even with such improvements",
+     "a limit remains despite the fixes"
+    ],
+    [
+     "neither device",
+     "both early devices are being compared"
+    ]
+   ],
+   "others": {
+    "1": "The sentence about mechanical clocks says nothing about how water clocks were built.",
+    "2": "\"Neither device\" puts sundials and water clocks together; the passage never ranks one above the other.",
+    "3": "Medieval Europe is mentioned in paragraph 1, but paragraph 4 gives no account of how mechanical clocks appeared."
+   },
+   "rule": "For an author's purpose question, ask what job the mentioned detail does in its paragraph, such as giving a contrast, an example or a limit.",
+   "trap": {
+    "bad": "To describe how clocks first appeared in medieval Europe",
+    "badNote": "Paragraph 1 links mechanical clocks to medieval Europe.",
+    "good": "To show the early devices were less precise",
+    "goodNote": "In paragraph 4 the mechanical clocks are a yardstick for precision."
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": "mechanical clocks that came many centuries later"
+ },
+ {
+  "id": "R25-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward sundials and water clocks can best be described as",
+  "options": [
+   "strongly critical",
+   "indifferent",
+   "amused",
+   "appreciative"
+  ],
+  "answer": 3,
+  "explanation": "Although the author points out weaknesses, the final sentence calls the devices \"a remarkable achievement\" and praises the careful observation behind them, which shows appreciation.",
+  "ex": {
+   "hint": "flaws admitted, but \"a remarkable achievement\" → appreciative",
+   "evidence": "Still, these early inventions were a remarkable achievement, and they show how carefully ancient people observed the natural world around them.",
+   "keys": [
+    "a remarkable achievement",
+    "how carefully ancient people observed"
+   ],
+   "check": "Look for words that judge the devices, especially in the last paragraph.",
+   "why": "Although the author points out weaknesses, the final sentence calls the devices \"a remarkable achievement\" and praises the careful observation behind them, which shows appreciation.",
+   "ws": [
+    [
+     "Still",
+     "a positive judgment comes after the weaknesses"
+    ],
+    [
+     "remarkable",
+     "a word of praise"
+    ]
+   ],
+   "others": {
+    "0": "The author notes limits but ends with praise, so the attitude is not strongly critical.",
+    "1": "Calling the devices \"a remarkable achievement\" shows real interest, not indifference.",
+    "2": "Nothing in the passage is treated as funny or silly."
+   },
+   "rule": "For a tone question, look for judging words (praise or blame), often near the end, and weigh the overall attitude, not one detail.",
+   "trap": {
+    "bad": "strongly critical",
+    "badNote": "The passage lists several weaknesses of both devices.",
+    "good": "appreciative",
+    "goodNote": "\"Still\" turns from the weaknesses to praise: \"a remarkable achievement.\""
+   }
+  },
+  "passage": "R25-P1",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why the calendar was reformed in 1582 and what the reform changed",
+   "The life and achievements of Pope Gregory XIII",
+   "The methods ancient Romans used to measure the solar year",
+   "The slow acceptance of the new calendar in Protestant nations"
+  ],
+  "answer": 0,
+  "explanation": "The passage explains the problem with the Julian calendar and then describes the two changes of the Gregorian reform, so the whole text is about the reform's causes and content.",
+  "ex": {
+   "hint": "P1 Julian calendar → P2 why it drifted → P3 ten days dropped → P4 new leap-year rule = the 1582 reform",
+   "evidence": "It was designed to replace the Julian calendar, which Julius Caesar had established more than sixteen centuries earlier.",
+   "keys": [
+    "designed to replace the Julian calendar"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage explains the problem with the Julian calendar and then describes the two changes of the Gregorian reform, so the whole text is about the reform's causes and content.",
+   "ws": [
+    [
+     "To correct the error",
+     "the passage moves from the problem to the solution"
+    ],
+    [
+     "The second change",
+     "the reform is described step by step"
+    ]
+   ],
+   "others": {
+    "1": "Gregory is named only as the pope who introduced the calendar; nothing is said about his life.",
+    "2": "The Romans' calendar is described, but the passage never explains how they measured the year.",
+    "3": "Protestant nations appear only in the last sentence, so this is far too narrow."
+   },
+   "rule": "The main idea must cover the whole passage; an option built on one sentence or one paragraph is too narrow.",
+   "trap": {
+    "bad": "The slow acceptance of the new calendar in Protestant nations",
+    "badNote": "It is the last idea you read, so it feels fresh and important.",
+    "good": "Why the calendar was reformed and what changed",
+    "goodNote": "Only this option covers the problem (P1-P2) and both changes (P3-P4)."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"established\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "abolished",
+   "predicted",
+   "borrowed",
+   "set up"
+  ],
+  "answer": 3,
+  "explanation": "The calendar is named after Caesar and was then used for centuries, so he created it and put it in place: he set it up.",
+  "ex": {
+   "hint": "Caesar \"had established\" the calendar = he created it and put it into use → set up",
+   "evidence": "the Julian calendar, which Julius Caesar had established more than sixteen centuries earlier",
+   "keys": [
+    "Julius Caesar had established"
+   ],
+   "check": "Put each option in place of the word and ask what Caesar did to the calendar that carries his name.",
+   "why": "The calendar is named after Caesar and was then used for centuries, so he created it and put it in place: he set it up.",
+   "ws": [
+    [
+     "Julian calendar",
+     "named after Caesar → he was its creator"
+    ]
+   ],
+   "others": {
+    "0": "Abolished is the opposite: Caesar started the calendar; Gregory later replaced it.",
+    "1": "Nobody predicted the calendar; it was a system that Caesar put into use.",
+    "2": "The passage gives no sign that the calendar was taken from someone else."
+   },
+   "rule": "For vocabulary in context, test every option in the sentence and choose the one that keeps the meaning of the whole sentence.",
+   "trap": {
+    "bad": "abolished",
+    "badNote": "The passage is about replacing the Julian calendar, so an \"ending\" word feels right.",
+    "good": "set up",
+    "goodNote": "Caesar began the calendar; it was Gregory who replaced it."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": "established"
+ },
+ {
+  "id": "R25-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the Julian calendar gradually fall out of step with the seasons?",
+  "options": [
+   "It added an extra day to every year instead of every fourth year.",
+   "It started each new year on the date of the spring equinox.",
+   "Its average year was slightly shorter than the solar year.",
+   "Its average year was slightly longer than the solar year."
+  ],
+  "answer": 3,
+  "explanation": "The solar year is shorter than the Julian average of 365.25 days, so the Julian year was about eleven minutes too long and the error added up.",
+  "ex": {
+   "hint": "Julian year 365.25 days; solar year \"slightly shorter\" (365.2422) → the calendar year was too long",
+   "evidence": "the true solar year, the time from one spring equinox to the next, is slightly shorter, about 365.2422 days",
+   "keys": [
+    "slightly shorter",
+    "365.2422 days"
+   ],
+   "check": "Compare the Julian average year in paragraph 1 with the solar year in paragraph 2.",
+   "why": "The solar year is shorter than the Julian average of 365.25 days, so the Julian year was about eleven minutes too long and the error added up.",
+   "ws": [
+    [
+     "Unfortunately",
+     "introduces the problem with the Julian system"
+    ],
+    [
+     "yet it accumulates",
+     "a small error that grows over time"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 says only every fourth year received an extra day.",
+    "1": "The passage never says when the Julian year began; the equinox is used for Easter.",
+    "2": "This reverses the relation: it is the solar year that is shorter, not the calendar year."
+   },
+   "rule": "For stated detail questions, find the exact lines and check the direction of every comparison (shorter/longer, more/less).",
+   "trap": {
+    "bad": "Its average year was slightly shorter than the solar year.",
+    "badNote": "The word \"shorter\" appears in the passage, so the option looks copied from it.",
+    "good": "The Julian year was slightly longer.",
+    "goodNote": "\"Shorter\" describes the solar year, so the calendar year was the longer one."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it used\" in paragraph 2 refers to",
+  "options": [
+   "the calendar",
+   "the Church",
+   "the equinox",
+   "the sixteenth century"
+  ],
+  "answer": 1,
+  "explanation": "The sentence explains why the drift mattered to the Church: the Church used the equinox to work out when Easter falls, and Easter is its most important feast.",
+  "ex": {
+   "hint": "\"mattered greatly to the Church because it used the equinox\" → the Church used it",
+   "evidence": "This mattered greatly to the Church because it used the equinox to calculate the date of Easter, its most important feast.",
+   "keys": [
+    "the Church because it used"
+   ],
+   "check": "Look for the nearest noun before the pronoun that could calculate the date of a feast.",
+   "why": "The sentence explains why the drift mattered to the Church: the Church used the equinox to work out when Easter falls, and Easter is its most important feast.",
+   "ws": [
+    [
+     "because",
+     "gives the Church's reason, so the Church is the subject"
+    ]
+   ],
+   "others": {
+    "0": "A calendar does not calculate Easter; people in the Church did.",
+    "2": "The equinox is the object of \"used\", so it cannot also be the subject \"it\".",
+    "3": "A century cannot use anything or have a feast."
+   },
+   "rule": "For reference questions, replace the pronoun with each option and keep the one that makes sense with the verb.",
+   "trap": {
+    "bad": "the equinox",
+    "badNote": "It sits right after the pronoun and repeats the key idea.",
+    "good": "the Church",
+    "goodNote": "The Church used the equinox; \"it\" is the one doing the using."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": "it used"
+ },
+ {
+  "id": "R25-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"interrupted\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "reversed",
+   "disrupted",
+   "shortened",
+   "announced"
+  ],
+  "answer": 1,
+  "explanation": "The weekdays kept their normal order, Thursday then Friday, so the sequence was not broken or disrupted; only the dates changed.",
+  "ex": {
+   "hint": "weekdays \"not interrupted; only the dates jumped\" → Thursday still led to Friday → not disrupted",
+   "evidence": "The sequence of the days of the week was not interrupted; only the dates jumped forward.",
+   "keys": [
+    "not interrupted",
+    "only the dates jumped forward"
+   ],
+   "check": "Use the example just before: Thursday, October 4, was followed by Friday, October 15.",
+   "why": "The weekdays kept their normal order, Thursday then Friday, so the sequence was not broken or disrupted; only the dates changed.",
+   "ws": [
+    [
+     "only the dates",
+     "contrast: the dates changed, the weekdays did not"
+    ]
+   ],
+   "others": {
+    "0": "Reversed would mean the weekdays ran backward, which nobody suggests.",
+    "2": "Shortened fits the dropped dates, not the sequence of weekdays.",
+    "3": "Announced does not fit \"the sequence ... was not ___\"."
+   },
+   "rule": "Use the contrast or example next to the word to find its meaning in this context.",
+   "trap": {
+    "bad": "shortened",
+    "badNote": "Ten days were removed, so \"shortened\" seems to match the event.",
+    "good": "disrupted",
+    "goodNote": "The word describes the weekday order, which stayed unbroken."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": "interrupted"
+ },
+ {
+  "id": "R25-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of the one-time adjustment made in 1582?",
+  "options": [
+   "Ten dates were dropped from the calendar.",
+   "The weekdays continued in their usual order.",
+   "An extra month was added to the end of the year.",
+   "The equinox went back to its traditional position."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 mentions the ten removed days, the unbroken weekdays, and the equinox's return, but it never mentions adding a month; the reform removed days rather than adding any.",
+  "ex": {
+   "hint": "P3: ten days removed ✓, weekday order kept ✓, equinox returned ✓, extra month ✗",
+   "evidence": "Ten days were simply removed from the calendar, so that Thursday, October 4, 1582, was followed immediately by Friday, October 15. The sequence of the days of the week was not interrupted; only the dates jumped forward. This step returned the equinox to its traditional position",
+   "keys": [
+    "Ten days were simply removed",
+    "was not interrupted",
+    "returned the equinox to its traditional position"
+   ],
+   "check": "Tick off each option against paragraph 3; the one you cannot find is the answer.",
+   "why": "Paragraph 3 mentions the ten removed days, the unbroken weekdays, and the equinox's return, but it never mentions adding a month; the reform removed days rather than adding any.",
+   "ws": [
+    [
+     "The first was a one-time adjustment",
+     "paragraph 3 describes this step"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Ten days were simply removed from the calendar.\"",
+    "1": "Stated: \"The sequence of the days of the week was not interrupted.\"",
+    "3": "Stated: \"This step returned the equinox to its traditional position.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "The weekdays continued in their usual order.",
+    "badNote": "It sounds strange that ten days vanished but the weekdays did not, so it seems invented.",
+    "good": "An extra month was added.",
+    "goodNote": "The reform took days away; nothing was added to 1582."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that without the new leap-year rule",
+  "options": [
+   "the ten dropped days would have had to be restored",
+   "Easter would have fallen on March 11 every year",
+   "the days of the week would have fallen out of order",
+   "the calendar would slowly have drifted from the seasons again"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 3 says dropping days alone could not stop the drift, and paragraph 4 says the leap-year rule dealt with that deeper problem, so without the rule the calendar would have begun drifting again.",
+  "ex": {
+   "hint": "dropping ten days fixed the past but \"could not by itself prevent the drift from starting again\" → the rule prevents future drift",
+   "evidence": "This step returned the equinox to its traditional position, but it could not by itself prevent the drift from starting again.",
+   "keys": [
+    "could not by itself prevent the drift from starting again"
+   ],
+   "check": "Find what the one-time adjustment could not do, and what the second change was meant to fix.",
+   "why": "Paragraph 3 says dropping days alone could not stop the drift, and paragraph 4 says the leap-year rule dealt with that deeper problem, so without the rule the calendar would have begun drifting again.",
+   "ws": [
+    [
+     "but it could not by itself",
+     "the first change was not enough on its own"
+    ],
+    [
+     "addressed that deeper problem",
+     "the leap-year rule stops the drift"
+    ]
+   ],
+   "others": {
+    "0": "Nothing suggests the removed days would ever be put back.",
+    "1": "March 11 is when the equinox arrived before the reform, not a fixed date for Easter.",
+    "2": "The weekday order depends on counting days, not on the leap-year rule; it was never in danger."
+   },
+   "rule": "An inference must follow directly from what the passage says; reject options that go beyond it or mix up details.",
+   "trap": {
+    "bad": "Easter would have fallen on March 11 every year",
+    "badNote": "It combines two real details from paragraph 2 (Easter and March 11).",
+    "good": "The drift would have started again.",
+    "goodNote": "Paragraph 3 says the adjustment alone could not prevent the drift."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, under the new rule a century year is a leap year if it",
+  "options": [
+   "can be divided evenly by 400",
+   "can be divided evenly by 100",
+   "comes after a year of 365 days",
+   "comes at least 400 years after 1582"
+  ],
+  "answer": 0,
+  "explanation": "The passage states the exception directly: a century year keeps its extra day only when it is divisible by 400, as 1600 and 2000 were.",
+  "ex": {
+   "hint": "\"century years would be leap years only if they were divisible by 400\" → 1600, 2000 yes; 1700-1900 no",
+   "evidence": "century years would be leap years only if they were divisible by 400",
+   "keys": [
+    "only if they were divisible by 400"
+   ],
+   "check": "Find the exception to the \"divisible by four\" rule in paragraph 4.",
+   "why": "The passage states the exception directly: a century year keeps its extra day only when it is divisible by 400, as 1600 and 2000 were.",
+   "ws": [
+    [
+     "with one exception",
+     "the special rule for century years follows"
+    ],
+    [
+     "Thus",
+     "examples that apply the rule"
+    ]
+   ],
+   "others": {
+    "1": "Every century year is divisible by 100, yet 1700, 1800, and 1900 were not leap years.",
+    "2": "The passage links leap years to division, not to the length of the year before; 1900 followed a 365-day year and still had no extra day.",
+    "3": "1600 was a leap year even though it came only 18 years after 1582."
+   },
+   "rule": "For stated detail questions, match the option to the exact condition in the passage, including words like \"only if\".",
+   "trap": {
+    "bad": "can be divided evenly by 100",
+    "badNote": "\"Century\" makes 100 feel like the key number.",
+    "good": "can be divided evenly by 400",
+    "goodNote": "1900 is divisible by 100 but did not get an extra day."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the accuracy of the reformed calendar can best be described as",
+  "options": [
+   "skeptical",
+   "disappointed",
+   "impressed",
+   "indifferent"
+  ],
+  "answer": 2,
+  "explanation": "The author calls 365.2425 days \"remarkably close\" to the solar year of about 365.2422 days, which shows admiration for how accurate the reform is.",
+  "ex": {
+   "hint": "\"remarkably close to the solar year\" → positive, admiring → impressed",
+   "evidence": "the reform brought the average calendar year to 365.2425 days, remarkably close to the solar year",
+   "keys": [
+    "remarkably close"
+   ],
+   "check": "Look for evaluative words such as adverbs and adjectives near the numbers in paragraph 4.",
+   "why": "The author calls 365.2425 days \"remarkably close\" to the solar year of about 365.2422 days, which shows admiration for how accurate the reform is.",
+   "ws": [
+    [
+     "remarkably",
+     "a positive word showing the author is impressed"
+    ]
+   ],
+   "others": {
+    "0": "The author never doubts the accuracy; the numbers show the calendar is very close.",
+    "1": "Nothing negative is said about the accuracy; only the slow adoption is a problem.",
+    "3": "\"Remarkably\" shows a clear opinion, so the author is not indifferent."
+   },
+   "rule": "For tone questions, find the author's own evaluative words (remarkably, unfortunately, admirably) rather than the facts.",
+   "trap": {
+    "bad": "disappointed",
+    "badNote": "The passage ends with nations that hesitated, which sounds negative.",
+    "good": "impressed",
+    "goodNote": "The question asks about accuracy, and the author calls it \"remarkably close\"."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "when and how other nations finally adopted the new calendar",
+   "the way Easter was celebrated in ancient Rome",
+   "the life of Julius Caesar and his other reforms",
+   "modern clocks that measure time to a fraction of a second"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying some nations hesitated, so the natural next step is to explain when and how those nations accepted the calendar.",
+  "ex": {
+   "hint": "last sentence: Protestant and Orthodox nations \"hesitated for much longer\" → next: when they adopted it",
+   "evidence": "Catholic countries such as Spain, Portugal, and Italy adopted it almost immediately, but many Protestant and Orthodox nations hesitated for much longer.",
+   "keys": [
+    "hesitated for much longer"
+   ],
+   "check": "Read the last sentence of the passage and ask what question it leaves open.",
+   "why": "The passage ends by saying some nations hesitated, so the natural next step is to explain when and how those nations accepted the calendar.",
+   "ws": [
+    [
+     "Even so",
+     "a new topic begins: the reform's acceptance"
+    ],
+    [
+     "hesitated for much longer",
+     "leaves open when the others adopted it"
+    ]
+   ],
+   "others": {
+    "1": "Easter is mentioned only in paragraph 2 as a reason for the reform; the passage has moved on.",
+    "2": "Caesar appears only in paragraph 1; going back to his life would break the flow.",
+    "3": "Modern clocks are never mentioned and do not follow from the adoption of the calendar."
+   },
+   "rule": "For a following-topic question, base your answer on the last sentence or two; the next paragraph continues that idea.",
+   "trap": {
+    "bad": "the life of Julius Caesar and his other reforms",
+    "badNote": "Caesar is a famous name from the start of the passage.",
+    "good": "when other nations adopted the calendar",
+    "goodNote": "The passage ends on the slow adoption, so that is what comes next."
+   }
+  },
+  "passage": "R25-P2",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the telegraph changed communication between American cities",
+   "How the railroads led the United States to adopt standard time zones",
+   "Why farmers and shopkeepers opposed the use of railroad time",
+   "How longitude came to be measured from Greenwich, England"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 describes local sun time, paragraph 2 shows the trouble it caused for railroads, paragraph 3 explains the railroads' four-zone plan, and paragraph 4 describes how standard time spread and became law.",
+  "ex": {
+   "hint": "Local sun time (P1) → railroad problem (P2) → four zones (P3) → reaction and law (P4)",
+   "evidence": "In the end, it was the railroads themselves that solved the problem.",
+   "keys": [
+    "railroads themselves",
+    "solved the problem"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that connects all four.",
+   "why": "Paragraph 1 describes local sun time, paragraph 2 shows the trouble it caused for railroads, paragraph 3 explains the railroads' four-zone plan, and paragraph 4 describes how standard time spread and became law.",
+   "ws": [
+    [
+     "turned this patchwork of local times into a serious problem",
+     "the problem the passage is about"
+    ],
+    [
+     "divided the country into four zones",
+     "the solution: standard time zones"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: telegraph signals are mentioned once, in paragraph 3, only as a way to set clocks.",
+    "2": "The passage says local time caused farmers and shopkeepers little difficulty; it never says they opposed railroad time.",
+    "3": "Too narrow: the Greenwich meridian appears in one sentence of paragraph 4."
+   },
+   "rule": "The main idea answer must cover the whole passage, not a detail from a single paragraph.",
+   "trap": {
+    "bad": "How longitude came to be measured from Greenwich",
+    "badNote": "It names a real fact from the passage, so it looks familiar.",
+    "good": "Railroads and standard time zones",
+    "goodNote": "Every paragraph is about moving from local time to railroad standard time."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did American towns set their clocks before the late nineteenth century?",
+  "options": [
+   "By following the schedule of the nearest railroad",
+   "By observing the position of the sun",
+   "By receiving telegraph signals from observatories",
+   "By agreeing on a time with neighboring towns"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 says each town declared it noon when the sun was highest in the sky, so towns set their clocks by watching the sun.",
+  "ex": {
+   "hint": "\"set its clocks by the sun\" → sun's position",
+   "evidence": "Each town set its clocks by the sun, declaring it noon when the sun stood highest in the sky.",
+   "keys": [
+    "set its clocks by the sun",
+    "the sun stood highest in the sky"
+   ],
+   "check": "Find the sentence in paragraph 1 that says how towns decided what time it was.",
+   "why": "Paragraph 1 says each town declared it noon when the sun was highest in the sky, so towns set their clocks by watching the sun.",
+   "ws": [
+    [
+     "Until the late nineteenth century",
+     "the time period the question asks about"
+    ],
+    [
+     "set its clocks by the sun",
+     "the method"
+    ]
+   ],
+   "others": {
+    "0": "Railroad time came later; before it, railroads themselves had no common time.",
+    "2": "Telegraph signals were used on November 18, 1883, for the new standard time, not before it.",
+    "3": "The passage says clocks in nearby towns differed, so towns did not agree on one time."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "By receiving telegraph signals",
+    "badNote": "Telegraph signals and clocks appear together in paragraph 3.",
+    "good": "By the sun",
+    "goodNote": "Paragraph 3 is about 1883; the question asks about the earlier period in paragraph 1."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"circulated\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "faded",
+   "competed",
+   "spread",
+   "multiplied"
+  ],
+  "answer": 2,
+  "explanation": "Proposals that circulated for years were passed from person to person and discussed, so they spread.",
+  "ex": {
+   "hint": "Proposals \"circulated for years\" → were passed around, spread among people",
+   "evidence": "Proposals for a uniform system had circulated for years, among them a plan by the educator Charles Dowd",
+   "keys": [
+    "circulated for years"
+   ],
+   "check": "Put each option in place of \"circulated\" and see which keeps the meaning of the sentence.",
+   "why": "Proposals that circulated for years were passed from person to person and discussed, so they spread.",
+   "ws": [
+    [
+     "circulated for years",
+     "ideas moving around over a long time"
+    ],
+    [
+     "among them a plan",
+     "one of the ideas being passed around"
+    ]
+   ],
+   "others": {
+    "0": "\"Faded\" means became weaker or disappeared; the sentence says the proposals stayed around for years.",
+    "1": "Nothing says the proposals competed with each other.",
+    "3": "\"Multiplied\" means increased in number; the sentence is about ideas moving around, not growing in number."
+   },
+   "rule": "For vocabulary in context, choose the word that fits the sentence when you substitute it, not just a word related to the topic.",
+   "trap": {
+    "bad": "multiplied",
+    "badNote": "Many proposals over many years suggests growth in number.",
+    "good": "spread",
+    "goodNote": "Circulate = move around from person to person."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": "circulated"
+ },
+ {
+  "id": "R25-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "proposals",
+   "dispatchers",
+   "trains",
+   "timetables"
+  ],
+  "answer": 0,
+  "explanation": "The phrase \"among them a plan by the educator Charles Dowd\" means that Dowd's plan was one of the proposals for a uniform system.",
+  "ex": {
+   "hint": "\"among them a plan\" → a plan is one of the proposals",
+   "evidence": "Proposals for a uniform system had circulated for years, among them a plan by the educator Charles Dowd",
+   "keys": [
+    "Proposals for a uniform system",
+    "among them a plan"
+   ],
+   "check": "Look just before \"them\" for a plural noun that a plan could belong to.",
+   "why": "The phrase \"among them a plan by the educator Charles Dowd\" means that Dowd's plan was one of the proposals for a uniform system.",
+   "ws": [
+    [
+     "among them",
+     "one member of the group named just before"
+    ]
+   ],
+   "others": {
+    "1": "Dispatchers are people who worried about accidents; a plan cannot be one of them.",
+    "2": "Trains appear in the previous sentence, but a plan is not one of the trains.",
+    "3": "Timetables are mentioned earlier, but Dowd's plan was a proposal, not a timetable."
+   },
+   "rule": "A pronoun usually refers to the nearest noun before it that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "trains",
+    "badNote": "\"Trains\" is a plural noun close to \"them\".",
+    "good": "proposals",
+    "goodNote": "Dowd's plan is one of the proposals for a uniform system."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": "among them"
+ },
+ {
+  "id": "R25-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a problem caused by the many different railroad times?",
+  "options": [
+   "Passengers had to pay higher fares.",
+   "Timetables were difficult to understand.",
+   "Travelers often missed connecting trains.",
+   "Two trains might end up on the same track."
+  ],
+  "answer": 0,
+  "explanation": "The passage lists confusing timetables, missed connections and the danger of two trains on one track, but it never mentions fares.",
+  "ex": {
+   "hint": "Check each option against the list in paragraph 2; the one not listed is the answer",
+   "evidence": "Printed timetables were confusing, travelers frequently missed connections, and dispatchers worried that errors in timekeeping could put two trains on the same track at once.",
+   "keys": [
+    "Printed timetables were confusing",
+    "missed connections",
+    "two trains on the same track"
+   ],
+   "check": "Find the sentence in paragraph 2 that lists the problems and tick off each option.",
+   "why": "The passage lists confusing timetables, missed connections and the danger of two trains on one track, but it never mentions fares.",
+   "ws": [
+    [
+     "Printed timetables were confusing",
+     "problem 1"
+    ],
+    [
+     "missed connections",
+     "problem 2"
+    ],
+    [
+     "two trains on the same track",
+     "problem 3"
+    ]
+   ],
+   "others": {
+    "1": "Stated: \"Printed timetables were confusing.\"",
+    "2": "Stated: \"travelers frequently missed connections.\"",
+    "3": "Stated: dispatchers worried errors could \"put two trains on the same track at once.\""
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; find them, and the one left over is the answer.",
+   "trap": {
+    "bad": "Two trains might end up on the same track.",
+    "badNote": "It sounds like a possible accident rather than a stated problem.",
+    "good": "Higher fares",
+    "goodNote": "Fares are never mentioned anywhere in the passage."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the four time zones were first introduced",
+  "options": [
+   "because of a law passed by Congress in 1883",
+   "by scientists working for the government",
+   "using the local time of the railroads' headquarters",
+   "by the railroads rather than by government order"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 3 says the railroads solved the problem through their own association, and paragraph 2 says no law required them to act; no law required them until 1918, so the zones began by the railroads' choice, not by government order.",
+  "ex": {
+   "hint": "\"the railroads themselves\" solved it → no government order",
+   "evidence": "In the end, it was the railroads themselves that solved the problem.",
+   "keys": [
+    "the railroads themselves"
+   ],
+   "check": "Ask who created and started the new system, according to paragraph 3.",
+   "why": "Paragraph 3 says the railroads solved the problem through their own association, and paragraph 2 says no law required them to act; no law required them until 1918, so the zones began by the railroads' choice, not by government order.",
+   "ws": [
+    [
+     "the railroads themselves",
+     "the railroads, not anyone else"
+    ],
+    [
+     "an association of railroad officials",
+     "a private group made the plan"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 4 says standard time did not become federal law until 1918.",
+    "1": "The plan was drawn up by William F. Allen through an association of railroad officials, not government scientists.",
+    "2": "Using each headquarters' time was the old system in paragraph 2 that caused the problem."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that contradict another part of the passage.",
+   "trap": {
+    "bad": "because of a law passed by Congress in 1883",
+    "badNote": "A national change like this sounds like something a law would do.",
+    "good": "by the railroads rather than by government order",
+    "goodNote": "The railroads acted on their own; the law came only in 1918."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"clung to\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "moved away from",
+   "argued about",
+   "held on to",
+   "returned to"
+  ],
+  "answer": 2,
+  "explanation": "The few places that clung to local time refused to give it up and kept using it, so they held on to it.",
+  "ex": {
+   "hint": "\"clung to local time for years\" → kept using it",
+   "evidence": "a few places clung to local time for years",
+   "keys": [
+    "clung to local time for years"
+   ],
+   "check": "Read the contrast in the sentence: most towns accepted railroad time, but a few places did something else with local time.",
+   "why": "The few places that clung to local time refused to give it up and kept using it, so they held on to it.",
+   "ws": [
+    [
+     "Most cities and towns soon accepted railroad time",
+     "contrast: the few places did the opposite"
+    ],
+    [
+     "for years",
+     "a long time of keeping something"
+    ]
+   ],
+   "others": {
+    "0": "This is the opposite: these places kept local time instead of leaving it.",
+    "1": "Arguing is close to \"protested,\" but \"clung to\" describes what they did with local time, not a debate.",
+    "3": "\"Returned to\" means going back after leaving; these places never gave up local time."
+   },
+   "rule": "Use the logic of the sentence, such as a contrast, to find the meaning of an unfamiliar phrase.",
+   "trap": {
+    "bad": "returned to",
+    "badNote": "It also describes choosing local time over railroad time.",
+    "good": "held on to",
+    "goodNote": "They never stopped using local time, so they did not return to it."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": "clung to"
+ },
+ {
+  "id": "R25-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that for some years after 1883",
+  "options": [
+   "all American towns used railroad time",
+   "the railroads gave up the four-zone system",
+   "the clocks in a few towns did not match standard time",
+   "most countries rejected the Greenwich meridian"
+  ],
+  "answer": 2,
+  "explanation": "If a few places kept local time for years, their clocks showed sun time rather than standard time during those years.",
+  "ex": {
+   "hint": "\"a few places clung to local time for years\" → their clocks differed from standard time",
+   "evidence": "a few places clung to local time for years",
+   "keys": [
+    "a few places",
+    "local time for years"
+   ],
+   "check": "Look for what paragraph 4 says about places that did not accept railroad time.",
+   "why": "If a few places kept local time for years, their clocks showed sun time rather than standard time during those years.",
+   "ws": [
+    [
+     "a few places",
+     "not every town"
+    ],
+    [
+     "for years",
+     "the situation lasted after 1883"
+    ]
+   ],
+   "others": {
+    "0": "The passage says a few places kept local time, so not all towns used railroad time.",
+    "1": "The system \"spread steadily\" and later became federal law, so the railroads kept it.",
+    "3": "An international conference chose Greenwich in 1884; nothing says most countries rejected it."
+   },
+   "rule": "An inference goes one step beyond the words but must be fully supported by them.",
+   "trap": {
+    "bad": "all American towns used railroad time",
+    "badNote": "The passage says most towns accepted it and the system spread.",
+    "good": "a few towns kept different clocks",
+    "goodNote": "\"Most\" is not \"all\"; a few places clung to local time."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the year 1918 in paragraph 4?",
+  "options": [
+   "To show when the railroads first proposed time zones",
+   "To explain why some communities rejected railroad time",
+   "To give the date of the international conference on longitude",
+   "To emphasize that standard time was used long before it became law"
+  ],
+  "answer": 3,
+  "explanation": "The author gives 1918 to point out the long gap between the railroads' adoption of standard time in 1883 and its becoming federal law.",
+  "ex": {
+   "hint": "\"not ... until 1918, a full generation after\" → time zones came long before the law",
+   "evidence": "Standard time did not become federal law in the United States, however, until 1918, a full generation after the railroads had adopted it.",
+   "keys": [
+    "not become federal law",
+    "a full generation after the railroads had adopted it"
+   ],
+   "check": "Read the whole sentence with 1918 and notice the words \"not ... until\" and \"a full generation after.\"",
+   "why": "The author gives 1918 to point out the long gap between the railroads' adoption of standard time in 1883 and its becoming federal law.",
+   "ws": [
+    [
+     "however",
+     "a contrast with the spread of the system"
+    ],
+    [
+     "not become federal law",
+     "the law came late"
+    ],
+    [
+     "a full generation after",
+     "stress on the long delay"
+    ]
+   ],
+   "others": {
+    "0": "The railroads adopted their plan in 1883; proposals had circulated even earlier.",
+    "1": "The reason for the objections (a private industry changing nature's time) is given earlier and has nothing to do with 1918.",
+    "2": "The international conference took place in 1884, not 1918."
+   },
+   "rule": "For author's purpose, ask what the detail does in its sentence: here it shows a contrast or delay, not a new topic.",
+   "trap": {
+    "bad": "To give the date of the international conference",
+    "badNote": "The conference date appears in the sentence just before.",
+    "good": "standard time was used long before it became law",
+    "goodNote": "\"A full generation after\" stresses the delay."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention an earlier proposal that was not put into effect by the railroads?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 mentions Charles Dowd's plan as one of many proposals that had circulated for years without being adopted; the plan actually used was Allen's.",
+  "ex": {
+   "hint": "Earlier proposal → Charles Dowd's plan, paragraph 2 (Allen's plan in paragraph 3 was adopted)",
+   "evidence": "Proposals for a uniform system had circulated for years, among them a plan by the educator Charles Dowd, but no law required the railroads to adopt one.",
+   "keys": [
+    "a plan by the educator Charles Dowd",
+    "no law required the railroads to adopt one"
+   ],
+   "check": "Look for a plan that is mentioned but not the one that went into effect in 1883.",
+   "why": "Paragraph 2 mentions Charles Dowd's plan as one of many proposals that had circulated for years without being adopted; the plan actually used was Allen's.",
+   "ws": [
+    [
+     "Proposals for a uniform system had circulated for years",
+     "earlier ideas"
+    ],
+    [
+     "but no law required",
+     "they were not carried out"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes local sun time and mentions no proposal.",
+    "2": "Paragraph 3 describes Allen's plan, which the railroads did put into effect in 1883.",
+    "3": "Paragraph 4 describes the reaction to the system and the 1884 conference, not an earlier proposal."
+   },
+   "rule": "For a location question, identify what the question describes, then scan each paragraph's main content.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It is the paragraph about the plan for time zones.",
+    "good": "Paragraph 2",
+    "goodNote": "Allen's plan in paragraph 3 was adopted; Dowd's earlier plan is in paragraph 2."
+   }
+  },
+  "passage": "R25-P3",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why France's traditional units were unfair to merchants",
+   "How the metric system was created and later adopted around the world",
+   "The methods scientists used to measure the size of the Earth",
+   "The reasons the United States has kept its older units"
+  ],
+  "answer": 1,
+  "explanation": "The passage describes the confusion that led France to create the metric system, how it was designed, and how it slowly spread to other nations, so the answer covers the whole passage.",
+  "ex": {
+   "hint": "problem (P1) → creation (P2-P3) → slow spread (P4) = origins and spread",
+   "evidence": "Its international spread was similarly gradual.",
+   "keys": [
+    "international spread"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that covers all four.",
+   "why": "The passage describes the confusion that led France to create the metric system, how it was designed, and how it slowly spread to other nations, so the answer covers the whole passage.",
+   "ws": [
+    [
+     "Before the late eighteenth century",
+     "background: the problem before the system"
+    ],
+    [
+     "Its international spread",
+     "the second half of the topic: spread"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: unfair old units are only the background in paragraph 1.",
+    "2": "Too narrow: the survey of the Earth is one detail in paragraph 2.",
+    "3": "Too narrow: the United States is mentioned only in the last sentence."
+   },
+   "rule": "A main-idea answer must cover every paragraph; options that match only one paragraph are too narrow.",
+   "trap": {
+    "bad": "The methods scientists used to measure the size of the Earth",
+    "badNote": "The survey is a vivid, memorable detail in the middle of the passage.",
+    "good": "How the metric system was created and spread",
+    "goodNote": "Only this option includes both the origin (P1-P3) and the spread (P4)."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"hampered\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "encouraged",
+   "regulated",
+   "followed",
+   "hindered"
+  ],
+  "answer": 3,
+  "explanation": "Confusion about measures makes trade harder, and it is paired with \"invited fraud,\" another bad result, so \"hampered\" means hindered.",
+  "ex": {
+   "hint": "confusion ___ commerce and invited fraud → something bad → hindered",
+   "evidence": "This confusion hampered commerce and invited fraud, because buyers could rarely be certain that a measure meant the same thing in two different markets.",
+   "keys": [
+    "confusion hampered commerce",
+    "invited fraud"
+   ],
+   "check": "Decide whether the subject, \"confusion,\" helps or harms commerce.",
+   "why": "Confusion about measures makes trade harder, and it is paired with \"invited fraud,\" another bad result, so \"hampered\" means hindered.",
+   "ws": [
+    [
+     "This confusion",
+     "negative subject → negative effect"
+    ],
+    [
+     "invited fraud",
+     "parallel bad result"
+    ]
+   ],
+   "others": {
+    "0": "Opposite meaning: confusion would not encourage trade.",
+    "1": "Regulating trade means controlling it with rules; confusion made no rules.",
+    "2": "\"Followed\" does not fit; the confusion did not come after commerce."
+   },
+   "rule": "For vocabulary items, use the tone of the sentence (positive or negative) and parallel phrases to test each option in the blank.",
+   "trap": {
+    "bad": "regulated",
+    "badNote": "Measurement standards sound like rules, so \"regulated\" feels related to the topic.",
+    "good": "hindered",
+    "goodNote": "The sentence is about a problem: confusion made trade harder."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": "hampered"
+ },
+ {
+  "id": "R25-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"arduous\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "expensive",
+   "uneventful",
+   "demanding",
+   "precise"
+  ],
+  "answer": 2,
+  "explanation": "The survey took years and was made harder by war and political turmoil, so \"arduous\" means difficult and tiring, or demanding.",
+  "ex": {
+   "hint": "years of surveying, complicated by war and turmoil → hard work → demanding",
+   "evidence": "To determine this length, two astronomers spent several arduous years surveying the arc between Dunkirk and Barcelona, a task complicated by war and political turmoil.",
+   "keys": [
+    "several arduous years",
+    "complicated by war and political turmoil"
+   ],
+   "check": "Look at what follows the word: a task complicated by war and turmoil.",
+   "why": "The survey took years and was made harder by war and political turmoil, so \"arduous\" means difficult and tiring, or demanding.",
+   "ws": [
+    [
+     "a task complicated by",
+     "explains why the years were hard"
+    ]
+   ],
+   "others": {
+    "0": "The sentence says nothing about cost; \"expensive\" is a guess, not the meaning.",
+    "1": "Opposite idea: years full of war and turmoil were not uneventful.",
+    "3": "The survey aimed to be precise, but \"arduous\" describes the years of work, not their accuracy."
+   },
+   "rule": "A phrase that renames or explains the word (here \"a task complicated by ...\") is the best clue to its meaning.",
+   "trap": {
+    "bad": "precise",
+    "badNote": "A careful scientific survey sounds precise, so the option fits the topic.",
+    "good": "demanding",
+    "goodNote": "The clue describes hardship (war, turmoil), not accuracy."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": "arduous"
+ },
+ {
+  "id": "R25-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, which of the following was NOT part of the work on the new system?",
+  "options": [
+   "Defining the meter in terms of the size of the Earth",
+   "Surveying the distance between two cities",
+   "Comparing the old units used in different provinces",
+   "Linking a unit of mass to a volume of water"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 describes an Earth-based meter, a survey between Dunkirk and Barcelona, and a gram based on water, but it never says the scientists compared the old provincial units.",
+  "ex": {
+   "hint": "Earth-based meter ✓, Dunkirk-Barcelona survey ✓, gram from water ✓ → comparing provincial units ✗",
+   "evidence": "The meter was defined as one ten-millionth of the distance from the North Pole to the equator, measured along the meridian passing through Paris. To determine this length, two astronomers spent several arduous years surveying the arc between Dunkirk and Barcelona, a task complicated by war and political turmoil. Units of mass and volume were then derived from the meter; the gram, for instance, was linked to the mass of a cubic centimeter of water.",
+   "keys": [
+    "distance from the North Pole to the equator",
+    "surveying the arc between Dunkirk and Barcelona",
+    "mass of a cubic centimeter of water"
+   ],
+   "check": "Find each option in paragraph 2 and cross out the three that are stated.",
+   "why": "Paragraph 2 describes an Earth-based meter, a survey between Dunkirk and Barcelona, and a gram based on water, but it never says the scientists compared the old provincial units.",
+   "ws": [
+    [
+     "was defined as",
+     "stated feature 1"
+    ],
+    [
+     "surveying the arc",
+     "stated feature 2"
+    ],
+    [
+     "the gram, for instance",
+     "stated feature 3"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the meter was one ten-millionth of the pole-to-equator distance.",
+    "1": "Stated: two astronomers surveyed the arc between Dunkirk and Barcelona.",
+    "3": "Stated: the gram was linked to the mass of a cubic centimeter of water."
+   },
+   "rule": "For NOT/EXCEPT items, check every option against the passage; the answer is the one you cannot find.",
+   "trap": {
+    "bad": "Linking a unit of mass to a volume of water",
+    "badNote": "It sounds too technical to be in the passage, so it may seem invented.",
+    "good": "Comparing the old units used in different provinces",
+    "goodNote": "Paragraph 1 describes the old units, but paragraph 2 never says anyone compared them."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that \"a foot was divided into twelve inches\" in paragraph 3?",
+  "options": [
+   "To show how much simpler metric conversions were than older ones",
+   "To explain how the length of the meter was first chosen",
+   "To suggest that older units were more accurate than metric ones",
+   "To describe a traditional unit that the scientists kept"
+  ],
+  "answer": 0,
+  "explanation": "The foot-and-inches example shows an older system that was not based on ten, which makes metric conversions, done by moving a decimal point, look much easier.",
+  "ex": {
+   "hint": "\"a considerable advantage over older systems in which, for example ...\" → example of a harder old system",
+   "evidence": "Converting between units therefore required nothing more than shifting a decimal point, a considerable advantage over older systems in which, for example, a foot was divided into twelve inches.",
+   "keys": [
+    "nothing more than shifting a decimal point",
+    "a considerable advantage over older systems",
+    "for example"
+   ],
+   "check": "Ask what point the example supports: it follows \"a considerable advantage over older systems.\"",
+   "why": "The foot-and-inches example shows an older system that was not based on ten, which makes metric conversions, done by moving a decimal point, look much easier.",
+   "ws": [
+    [
+     "for example",
+     "an example follows"
+    ],
+    [
+     "advantage over",
+     "comparison: metric is better"
+    ]
+   ],
+   "others": {
+    "1": "The meter's length comes from the Earth (paragraph 2); the foot has nothing to do with it.",
+    "2": "Reversed: the passage presents the old units as a disadvantage, and says nothing about their accuracy.",
+    "3": "The foot belongs to the older systems; nothing says the scientists kept it."
+   },
+   "rule": "For author's-purpose items, find the claim that the example or detail supports; the purpose is to illustrate that claim.",
+   "trap": {
+    "bad": "To describe a traditional unit that the scientists kept",
+    "badNote": "The sentence does describe a traditional unit, so the option seems literally true.",
+    "good": "To show that metric conversions were simpler",
+    "goodNote": "\"Advantage over older systems\" tells you it is a contrast."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they had used\" in paragraph 4 refers to",
+  "options": [
+   "customary units",
+   "these advantages",
+   "traditional measures",
+   "ordinary people"
+  ],
+  "answer": 3,
+  "explanation": "The people were attached to units that they themselves had used all their lives, so \"they\" refers to ordinary people.",
+  "ex": {
+   "hint": "who used units all their lives? → ordinary people",
+   "evidence": "Ordinary people were attached to the customary units they had used all their lives, and many simply ignored the law.",
+   "keys": [
+    "Ordinary people",
+    "they had used all their lives"
+   ],
+   "check": "Put each option in place of \"they\" and see which one can use units for a lifetime.",
+   "why": "The people were attached to units that they themselves had used all their lives, so \"they\" refers to ordinary people.",
+   "ws": [
+    [
+     "all their lives",
+     "only people have lives"
+    ]
+   ],
+   "others": {
+    "0": "The units are what was used (the object of \"used\"), not the ones who used them.",
+    "1": "\"These advantages\" belongs to the previous sentence and cannot use anything.",
+    "2": "\"Traditional measures\" appears later and, like units, is a thing that is used, not a user."
+   },
+   "rule": "For reference items, replace the pronoun with each option; the right one makes sense with the verb and the rest of the clause.",
+   "trap": {
+    "bad": "customary units",
+    "badNote": "It is the plural noun right before \"they.\"",
+    "good": "ordinary people",
+    "goodNote": "\"Used ... all their lives\" needs a living subject."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": "they had used"
+ },
+ {
+  "id": "R25-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that before 1840",
+  "options": [
+   "the metric system had once been required by law in France",
+   "Napoleon had banned every unit based on powers of ten",
+   "most people in France were already using metric units",
+   "other European states had adopted the system before France"
+  ],
+  "answer": 0,
+  "explanation": "\"Again\" shows that the metric system had been required earlier, was then relaxed when Napoleon allowed traditional measures, and was required once more in 1840.",
+  "ex": {
+   "hint": "\"did not become compulsory ... again until 1840\" → it had been compulsory before",
+   "evidence": "Napoleon eventually permitted a return to modified traditional measures, and the metric system did not become compulsory in France again until 1840.",
+   "keys": [
+    "permitted a return",
+    "compulsory in France again"
+   ],
+   "check": "Notice the word \"again\": something can become compulsory again only if it was compulsory before.",
+   "why": "\"Again\" shows that the metric system had been required earlier, was then relaxed when Napoleon allowed traditional measures, and was required once more in 1840.",
+   "ws": [
+    [
+     "again until",
+     "it had happened before"
+    ],
+    [
+     "permitted a return",
+     "the rule was relaxed for a time"
+    ]
+   ],
+   "others": {
+    "1": "Too strong: Napoleon only permitted a return to modified traditional measures; nothing says he banned decimal units.",
+    "2": "Contradicted: people resisted and many ignored the law.",
+    "3": "Contradicted: France created the system first, and other states adopted it during the nineteenth century."
+   },
+   "rule": "An inference must follow from the exact words; small words like \"again,\" \"still\" or \"only\" often carry it. Reject options that go beyond or against the text.",
+   "trap": {
+    "bad": "Napoleon had banned every unit based on powers of ten",
+    "badNote": "Napoleon is linked to the return of old measures, so a ban sounds like a natural step.",
+    "good": "It had once been required by law",
+    "goodNote": "\"Permitted\" is not \"banned\"; \"again\" is the real clue."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Treaty of the Meter",
+  "options": [
+   "renamed the system the International System of Units",
+   "made the metric system compulsory in France",
+   "set up a permanent body to look after the official standards",
+   "required nations to give up their older units at once"
+  ],
+  "answer": 2,
+  "explanation": "The passage says the treaty created a permanent bureau near Paris to maintain the official standards; \"body\" and \"look after\" restate \"bureau\" and \"maintain.\"",
+  "ex": {
+   "hint": "Treaty of the Meter → \"created a permanent bureau ... to maintain the official standards\"",
+   "evidence": "in 1875 representatives of seventeen nations signed the Treaty of the Meter, which created a permanent bureau near Paris to maintain the official standards.",
+   "keys": [
+    "Treaty of the Meter",
+    "created a permanent bureau"
+   ],
+   "check": "Scan for the name \"Treaty of the Meter\" and read the clause that follows it.",
+   "why": "The passage says the treaty created a permanent bureau near Paris to maintain the official standards; \"body\" and \"look after\" restate \"bureau\" and \"maintain.\"",
+   "ws": [
+    [
+     "which created",
+     "says what the treaty did"
+    ]
+   ],
+   "others": {
+    "0": "The renaming to SI happened in 1960, not through the 1875 treaty.",
+    "1": "France made the system compulsory in 1840, before the treaty, and the treaty is not linked to that law.",
+    "3": "Not stated; the passage even says some nations still use older units today."
+   },
+   "rule": "For stated-detail items, locate the key term, read the whole sentence, and pick the option that restates it in other words.",
+   "trap": {
+    "bad": "renamed the system the International System of Units",
+    "badNote": "The renaming is in the very next sentence, so the two facts blur together.",
+    "good": "set up a permanent body for the standards",
+    "goodNote": "The clause right after the treaty's name says what it did."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"maintain\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "preserve",
+   "claim",
+   "inspect",
+   "publish"
+  ],
+  "answer": 0,
+  "explanation": "A permanent bureau keeps the official standards safe and in good condition over time, so \"maintain\" here means preserve.",
+  "ex": {
+   "hint": "a permanent bureau to ___ the official standards → keep them safe and unchanged → preserve",
+   "evidence": "which created a permanent bureau near Paris to maintain the official standards.",
+   "keys": [
+    "permanent bureau",
+    "maintain the official standards"
+   ],
+   "check": "Think about what a permanent office would do with official standards over many years.",
+   "why": "A permanent bureau keeps the official standards safe and in good condition over time, so \"maintain\" here means preserve.",
+   "ws": [
+    [
+     "permanent bureau",
+     "long-term care → keep, preserve"
+    ]
+   ],
+   "others": {
+    "1": "\"Maintain\" can mean \"claim\" (maintain that something is true), but a bureau does not claim standards.",
+    "2": "A bureau might check the standards, but \"inspect\" does not carry the idea of keeping them over time.",
+    "3": "Nothing suggests the bureau's job was to publish the standards."
+   },
+   "rule": "Many words have several meanings; choose the one that fits this sentence, not the most common one.",
+   "trap": {
+    "bad": "claim",
+    "badNote": "\"Maintain\" often means \"claim\" (\"He maintains that ...\").",
+    "good": "preserve",
+    "goodNote": "Standards are objects to be kept, not statements to be argued."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": "maintain"
+ },
+ {
+  "id": "R25-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the astronomers measured the arc between Dunkirk and Barcelona",
+   "why older units remain in everyday use in the United States",
+   "the problems that local units caused in eighteenth-century France",
+   "a new system designed to replace the International System of Units"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by naming the United States as a country that still relies on older units, so the next paragraph would most likely explain this exception.",
+  "ex": {
+   "hint": "last sentence ends on \"the United States ... rely on older units\" → next: why",
+   "evidence": "Today it is the official system of almost every country in the world, although a few nations, most notably the United States, continue to rely on older units in everyday life.",
+   "keys": [
+    "most notably the United States",
+    "continue to rely on older units"
+   ],
+   "check": "Read the last sentence of the passage; the next paragraph usually develops its final idea.",
+   "why": "The passage ends by naming the United States as a country that still relies on older units, so the next paragraph would most likely explain this exception.",
+   "ws": [
+    [
+     "although a few nations",
+     "an exception is introduced at the end"
+    ],
+    [
+     "most notably the United States",
+     "the example to be developed next"
+    ]
+   ],
+   "others": {
+    "0": "The survey was already covered in paragraph 2.",
+    "2": "The problems of local units were already covered in paragraph 1.",
+    "3": "Nothing in the passage mentions a system to replace SI."
+   },
+   "rule": "For following-topic items, the answer continues the idea in the last sentence; topics already covered earlier are wrong.",
+   "trap": {
+    "bad": "the problems that local units caused in eighteenth-century France",
+    "badNote": "It is about old units, like the last sentence.",
+    "good": "why older units remain in use in the United States",
+    "goodNote": "It picks up the exact exception named at the very end."
+   }
+  },
+  "passage": "R25-P4",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The gradual improvement of pendulum and quartz clocks over the centuries",
+   "How atomic clocks achieve their precision and why that precision matters",
+   "The ways in which relativity alters the orbits of navigation satellites",
+   "Recent proposals to replace satellite navigation with optical clocks"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 explains how atomic clocks work, and paragraphs 3 and 4 show why their precision is important for navigation and other systems, so the whole passage is about atomic clocks and the value of their precision.",
+  "ex": {
+   "hint": "P1 old clocks' weakness → P2 how atomic clocks work → P3-P4 why precision matters (GPS, other uses)",
+   "evidence": "Physicists therefore sought a rhythm immune to such disturbances and eventually found one inside the atom itself.",
+   "keys": [
+    "sought a rhythm",
+    "inside the atom itself"
+   ],
+   "check": "Read the first and last sentence of each paragraph and find the idea that links all four.",
+   "why": "Paragraph 2 explains how atomic clocks work, and paragraphs 3 and 4 show why their precision is important for navigation and other systems, so the whole passage is about atomic clocks and the value of their precision.",
+   "ws": [
+    [
+     "Nowhere is the value of such precision more apparent",
+     "precision and its uses are the focus"
+    ],
+    [
+     "Beyond navigation",
+     "more uses of atomic time"
+    ]
+   ],
+   "others": {
+    "0": "Pendulums and quartz appear only in paragraph 1 as background; the passage does not trace their improvement.",
+    "2": "Relativity is one detail in paragraph 3, and it affects clock rates, not satellite orbits.",
+    "3": "Optical clocks may redefine the second; nothing says they will replace satellite navigation."
+   },
+   "rule": "A main-idea answer must cover every paragraph; options built on one paragraph's detail are too narrow.",
+   "trap": {
+    "bad": "The ways in which relativity alters the orbits of navigation satellites",
+    "badNote": "Relativity is a striking detail, so it feels like the topic.",
+    "good": "How atomic clocks work and why their precision matters",
+    "goodNote": "Only this idea covers paragraphs 2, 3 and 4 together."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"vulnerable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "susceptible",
+   "resistant",
+   "attached",
+   "visible"
+  ],
+  "answer": 0,
+  "explanation": "The next sentence shows that temperature and aging change the clocks' rates, so the clocks are easily affected, that is, susceptible, to their surroundings.",
+  "ex": {
+   "hint": "\"vulnerable to its surroundings\" → easily affected by them",
+   "evidence": "Each of these oscillators, however, is vulnerable to its surroundings. A pendulum's period shifts as its rod expands and contracts with temperature",
+   "keys": [
+    "vulnerable to its surroundings",
+    "shifts"
+   ],
+   "check": "Read the next sentence: it gives examples of what the surroundings do to the clocks.",
+   "why": "The next sentence shows that temperature and aging change the clocks' rates, so the clocks are easily affected, that is, susceptible, to their surroundings.",
+   "ws": [
+    [
+     "however",
+     "contrast with the regular rhythm just described"
+    ],
+    [
+     "immune to such disturbances",
+     "the opposite of vulnerable"
+    ]
+   ],
+   "others": {
+    "1": "Resistant is the opposite: the clocks are changed by their surroundings.",
+    "2": "Attached means physically connected, which does not fit \"to its surroundings\" here.",
+    "3": "Visible means able to be seen; the sentence is about being affected, not seen."
+   },
+   "rule": "For vocabulary questions, use the examples or the contrast near the word to test each option in the sentence.",
+   "trap": {
+    "bad": "resistant",
+    "badNote": "\"Immune\" appears nearby, and a quick reader mixes up the two ideas.",
+    "good": "susceptible",
+    "goodNote": "The clocks change with temperature and age, so they are easily affected."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": "vulnerable"
+ },
+ {
+  "id": "R25-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"exploits\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "makes use of",
+   "hides from",
+   "calls into question",
+   "exaggerates"
+  ],
+  "answer": 0,
+  "explanation": "The paragraph describes the clock locking onto the atom's frequency and counting its cycles, so the clock makes use of the fact.",
+  "ex": {
+   "hint": "An atomic clock exploits a fact about atoms → it uses that fact to work",
+   "evidence": "An atomic clock exploits the fact that an atom can absorb or emit radiation only at certain precise frequencies",
+   "keys": [
+    "exploits the fact"
+   ],
+   "check": "Ask what the clock does with this fact in the rest of the paragraph.",
+   "why": "The paragraph describes the clock locking onto the atom's frequency and counting its cycles, so the clock makes use of the fact.",
+   "ws": [
+    [
+     "lock onto that frequency",
+     "the fact is put to work"
+    ]
+   ],
+   "others": {
+    "1": "Nothing is hidden; the clock depends openly on the atom's behavior.",
+    "2": "The passage treats the fact as reliable, not doubtful.",
+    "3": "The clock does not overstate the fact; it simply relies on it."
+   },
+   "rule": "Replace the word with each option; the right one keeps the meaning of the whole paragraph, not just the sentence.",
+   "trap": {
+    "bad": "exaggerates",
+    "badNote": "In everyday English \"exploit\" sounds negative, like taking unfair advantage.",
+    "good": "makes use of",
+    "goodNote": "In science writing, to exploit a fact simply means to use it."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": "exploits"
+ },
+ {
+  "id": "R25-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "electron energy states",
+   "atoms of a given isotope",
+   "precise frequencies",
+   "laboratories in different cities"
+  ],
+  "answer": 1,
+  "explanation": "Atoms are what respond to radiation at certain frequencies; the same sentence has just named all atoms of a given isotope.",
+  "ex": {
+   "hint": "\"all atoms of a given isotope are identical, the frequencies at which they respond\" → they = atoms",
+   "evidence": "Because all atoms of a given isotope are identical, the frequencies at which they respond are universal",
+   "keys": [
+    "all atoms of a given isotope",
+    "they respond"
+   ],
+   "check": "Find the plural noun before \"they\" that can respond to radiation.",
+   "why": "Atoms are what respond to radiation at certain frequencies; the same sentence has just named all atoms of a given isotope.",
+   "ws": [
+    [
+     "Because all atoms of a given isotope are identical",
+     "names the plural subject that \"they\" repeats"
+    ]
+   ],
+   "others": {
+    "0": "Energy states are mentioned in the previous sentence, but states do not respond to radiation; atoms do.",
+    "2": "\"The frequencies at which they respond\" would mean frequencies respond at frequencies, which makes no sense.",
+    "3": "The laboratories come after the pronoun and are only places where the same frequency is found."
+   },
+   "rule": "Put each option in place of the pronoun; the right antecedent agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "precise frequencies",
+    "badNote": "\"Frequencies\" is the nearest plural noun to \"they\".",
+    "good": "atoms of a given isotope",
+    "goodNote": "Only atoms can be the ones that respond at those frequencies."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": "they respond"
+ },
+ {
+  "id": "R25-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of the way a GPS receiver determines its location?",
+  "options": [
+   "Signals from at least four satellites",
+   "The time at which each signal was sent",
+   "The speed at which radio waves travel",
+   "Signals reflected back from the ground"
+  ],
+  "answer": 3,
+  "explanation": "The passage mentions the time stamps, the four satellites and the speed of radio waves, but it never says that signals are reflected back from the ground.",
+  "ex": {
+   "hint": "Tick off time stamp, four satellites, speed of light in paragraph 3 → reflected signals are never mentioned",
+   "evidence": "broadcasts signals stamped with the exact time of transmission. A receiver compares the arrival times of signals from at least four satellites and, since radio waves travel at the speed of light, converts the delays into distances",
+   "keys": [
+    "stamped with the exact time of transmission",
+    "at least four satellites",
+    "radio waves travel at the speed of light"
+   ],
+   "check": "Find the sentences in paragraph 3 that describe the receiver and check each option against them.",
+   "why": "The passage mentions the time stamps, the four satellites and the speed of radio waves, but it never says that signals are reflected back from the ground.",
+   "ws": [
+    [
+     "A receiver compares",
+     "the steps of finding a position follow"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the receiver uses signals from at least four satellites.",
+    "1": "Stated: signals are stamped with the exact time of transmission.",
+    "2": "Stated: radio waves travel at the speed of light, which lets delays become distances."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Signals from at least four satellites",
+    "badNote": "Readers who skim may think the number is a detail the passage did not give.",
+    "good": "Signals reflected back from the ground",
+    "goodNote": "The signals go one way, from satellite to receiver; nothing is reflected."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that if engineers did not adjust the satellite clocks,",
+  "options": [
+   "the satellites would gradually drift out of their orbits",
+   "the satellites would stop broadcasting their signals",
+   "clocks on Earth's surface would begin to run faster",
+   "positions calculated by receivers would become inaccurate"
+  ],
+  "answer": 3,
+  "explanation": "Without the adjustment the satellite clocks would keep a different time, and the paragraph says even tiny timing errors cause positional errors, so calculated positions would be wrong.",
+  "ex": {
+   "hint": "Satellite clocks tick at a different rate + tiny timing errors = position errors → no adjustment means wrong positions",
+   "evidence": "clocks orbiting far above Earth, where gravity is weaker, tick at a slightly different rate from clocks on the surface, so engineers adjust the satellite clocks to compensate",
+   "keys": [
+    "tick at a slightly different rate",
+    "adjust the satellite clocks to compensate"
+   ],
+   "check": "Connect the relativity sentence with the earlier sentence about timing errors and positional errors.",
+   "why": "Without the adjustment the satellite clocks would keep a different time, and the paragraph says even tiny timing errors cause positional errors, so calculated positions would be wrong.",
+   "ws": [
+    [
+     "would translate into a positional error",
+     "timing error leads to position error"
+    ],
+    [
+     "to compensate",
+     "the adjustment prevents a problem"
+    ]
+   ],
+   "others": {
+    "0": "The passage links relativity to clock rates, not to the satellites' orbits.",
+    "1": "Nothing suggests the signals would stop; they would only carry slightly wrong times.",
+    "2": "Ground clocks are not changed; the satellite clocks differ from them."
+   },
+   "rule": "An inference combines two stated facts; it must follow from the passage, not add a new event.",
+   "trap": {
+    "bad": "the satellites would gradually drift out of their orbits",
+    "badNote": "\"Gravity\" and \"orbiting\" in the sentence suggest a problem with orbits.",
+    "good": "calculated positions would become inaccurate",
+    "goodNote": "The clocks' rate affects timing, and timing decides the position."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, a timing error of a few billionths of a second would result in",
+  "options": [
+   "a delay of several seconds in receiving signals",
+   "a positional error of about thirty centimeters",
+   "a positional error of about a meter",
+   "the receiver ignoring the faulty satellite"
+  ],
+  "answer": 2,
+  "explanation": "The sentence states directly that an error of a few billionths of a second would translate into a positional error of about a meter.",
+  "ex": {
+   "hint": "30 cm per billionth; \"a few billionths\" → about a meter",
+   "evidence": "Because light covers roughly thirty centimeters in a billionth of a second, an error of a few billionths of a second would translate into a positional error of about a meter.",
+   "keys": [
+    "a few billionths of a second",
+    "a positional error of about a meter"
+   ],
+   "check": "Find \"a few billionths\" and read what it would translate into.",
+   "why": "The sentence states directly that an error of a few billionths of a second would translate into a positional error of about a meter.",
+   "ws": [
+    [
+     "would translate into",
+     "introduces the result"
+    ]
+   ],
+   "others": {
+    "0": "The passage speaks of billionths of a second, not delays of several seconds.",
+    "1": "Thirty centimeters is the distance for one billionth of a second, not for a few.",
+    "3": "The passage never says the receiver ignores a satellite."
+   },
+   "rule": "For detail questions, match the exact condition in the question; a nearby number may belong to a different condition.",
+   "trap": {
+    "bad": "a positional error of about thirty centimeters",
+    "badNote": "It is the first distance in the sentence.",
+    "good": "about a meter",
+    "goodNote": "Thirty centimeters is for one billionth; a few billionths make about a meter."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, optical clocks differ from cesium clocks in that optical clocks",
+  "options": [
+   "probe atoms with visible light instead of microwaves",
+   "are less affected by changes in their height",
+   "are already the official basis of the second",
+   "were developed before the first quartz clocks"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 says optical clocks probe atoms with visible light rather than microwaves, which is how they differ from cesium clocks.",
+  "ex": {
+   "hint": "\"probe atoms with visible light rather than microwaves\" → the stated difference",
+   "evidence": "researchers have built optical clocks, which probe atoms with visible light rather than microwaves and are far more precise than their cesium predecessors",
+   "keys": [
+    "visible light rather than microwaves"
+   ],
+   "check": "Find \"optical clocks\" in paragraph 4 and read the clause that describes them.",
+   "why": "Paragraph 4 says optical clocks probe atoms with visible light rather than microwaves, which is how they differ from cesium clocks.",
+   "ws": [
+    [
+     "rather than",
+     "marks the contrast between the two clocks"
+    ],
+    [
+     "predecessors",
+     "cesium clocks came first"
+    ]
+   ],
+   "others": {
+    "1": "The opposite: raising an optical clock by less than a meter measurably alters its rate.",
+    "2": "Their success has only prompted discussion of redefining the second; it has not happened yet.",
+    "3": "The passage gives no such date; it calls cesium clocks their predecessors, so optical clocks are the newer design."
+   },
+   "rule": "Check every word of a detail option; a wrong tense (already vs. may) or a reversed comparison makes it false.",
+   "trap": {
+    "bad": "are already the official basis of the second",
+    "badNote": "The last sentence talks about redefining the second.",
+    "good": "use visible light instead of microwaves",
+    "goodNote": "\"Prompted discussion\" means a change is only being considered."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
+ },
+ {
+  "id": "R25-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"conspicuous\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "expensive",
+   "reliable",
+   "noticeable",
+   "modern"
+  ],
+  "answer": 2,
+  "explanation": "Data networks, power grids and market time stamps work out of sight, unlike navigation, so they are less noticeable; conspicuous means noticeable.",
+  "ex": {
+   "hint": "\"less conspicuous systems\" like power grids and data networks → systems people rarely notice",
+   "evidence": "Beyond navigation, atomic time underpins a host of less conspicuous systems.",
+   "keys": [
+    "less conspicuous systems"
+   ],
+   "check": "Compare navigation, which people see on their phones, with the background systems listed next.",
+   "why": "Data networks, power grids and market time stamps work out of sight, unlike navigation, so they are less noticeable; conspicuous means noticeable.",
+   "ws": [
+    [
+     "Beyond navigation",
+     "contrast with a familiar, visible use"
+    ],
+    [
+     "underpins",
+     "works in the background, like a foundation"
+    ]
+   ],
+   "others": {
+    "0": "Cost is never discussed in the paragraph.",
+    "1": "The systems depend on reliable time, but \"less reliable systems\" would contradict the passage.",
+    "3": "Nothing in the paragraph compares how new or old the systems are."
+   },
+   "rule": "For a rare word, use the contrast word nearby (here \"Beyond navigation\") and the examples that follow to guess its meaning.",
+   "trap": {
+    "bad": "reliable",
+    "badNote": "Reliability is a theme of the whole passage, so it seems to fit.",
+    "good": "noticeable",
+    "goodNote": "The listed systems work unseen, so they are less noticeable than navigation."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": "conspicuous"
+ },
+ {
+  "id": "R25-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how a measurement of time is converted into a distance?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 explains that the receiver uses the speed of light to turn signal delays into distances and then into a position.",
+  "ex": {
+   "hint": "Delays → distances → position: the GPS receiver in paragraph 3",
+   "evidence": "since radio waves travel at the speed of light, converts the delays into distances, from which it calculates its position",
+   "keys": [
+    "converts the delays into distances"
+   ],
+   "check": "Look for a sentence that links time (delays) with distance.",
+   "why": "Paragraph 3 explains that the receiver uses the speed of light to turn signal delays into distances and then into a position.",
+   "ws": [
+    [
+     "the delays into distances",
+     "time becomes distance"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes older clocks and their weaknesses, not distances.",
+    "1": "Paragraph 2 explains how atomic clocks count frequencies, but no distance is calculated.",
+    "3": "Paragraph 4 mentions height and gravity mapping, but it does not describe turning time into distance."
+   },
+   "rule": "For location questions, scan each paragraph for the key idea in the question, not just a repeated word.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "\"Less than a meter\" mentions a distance.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 turns time delays into distances."
+   }
+  },
+  "passage": "R25-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -62005,6 +64395,56 @@ const lrPassages = {
    "The modern Christmas tree offers a well-documented illustration. Decorating evergreens in winter had long been a custom in parts of Germany, but elsewhere it remained largely unfamiliar until the nineteenth century. In 1848 a London newspaper published an engraving of Queen Victoria and her German-born husband, Prince Albert, standing with their children beside a candlelit tree. The image was widely reproduced, and within a few decades the fashion had spread through the British middle classes. Shortly afterward, an American magazine printed its own version of the picture, discreetly removing the royal crown and other emblems of monarchy to suit readers in a republic.",
    "What is striking is not merely that the custom traveled but how rapidly its novelty was forgotten. Within a generation, many families regarded the decorated tree as an indispensable element of a supposedly age-old celebration, and writers began to attribute to it origins far older than any surviving evidence could support. A comparable process shaped the figure of Santa Claus in the United States; his familiar appearance owes a great deal to nineteenth-century poems and magazine illustrations rather than to any single medieval legend. Similar claims of antiquity have been made for the distinctive clan tartans of the Scottish Highlands, a system that historians trace largely to the romantic enthusiasms of the early 1800s.",
    "Scholars caution, however, that labeling a custom \"invented\" is not equivalent to dismissing it as fraudulent. Traditions are never simply inherited intact; they are continually selected, adapted, and reinterpreted by each community that observes them. A practice that originated in a royal household or a commercial advertisement can nonetheless acquire genuine emotional significance for the people who adopt it. From this perspective, the pertinent question is less whether a holiday ritual is authentically old than what purposes its observance serves for those who sustain it."
+  ],
+  "n": 5
+ },
+ "R25-P1": {
+  "title": "Sundials and Water Clocks",
+  "paragraphs": [
+   "Long before mechanical clocks appeared in medieval Europe, people in many ancient societies found ways to divide the day into smaller units. Two of the earliest timekeeping devices were the sundial and the water clock. Each relied on a natural process that changes at a steady rate, and each had its own strengths and weaknesses.",
+   "A sundial tells time by the position of a shadow. Its basic parts are a flat surface marked with hour lines and an upright piece, called a gnomon, that casts a shadow onto that surface. As the sun moves across the sky from east to west, the shadow shifts in the opposite direction, pointing to a different line as each hour passes. The ancient Egyptians used simple shadow clocks, and later the Greeks and Romans built more elaborate dials for public squares and private gardens. However, a sundial is useless at night, and on cloudy days it cannot show the time at all.",
+   "The water clock, known to the Greeks as the clepsydra, solved this problem. In its simplest form, it was a container with a small hole near the bottom. Water dripped out slowly, and the falling level was measured against marks on the inside wall. Other designs worked in reverse, with water flowing into a marked vessel instead. Because water clocks did not depend on sunlight, they could be used indoors and after dark. In ancient Athens, courts used them to limit the length of speeches, so that each speaker had a fair share of time.",
+   "Water clocks were not perfect, either. As a container emptied, the pressure of the water decreased, and the flow gradually slowed down. Skilled builders overcame this difficulty by keeping the upper vessel constantly full, which produced a more even stream. Even with such improvements, neither device could match the precision of the mechanical clocks that came many centuries later. Still, these early inventions were a remarkable achievement, and they show how carefully ancient people observed the natural world around them."
+  ],
+  "n": 1
+ },
+ "R25-P2": {
+  "title": "The Gregorian calendar reform of 1582",
+  "paragraphs": [
+   "The calendar used in most of the world today is named after Pope Gregory XIII, who introduced it in 1582. It was designed to replace the Julian calendar, which Julius Caesar had established more than sixteen centuries earlier. The Julian system was admirably simple: an ordinary year had 365 days, and every fourth year received one extra day. This arrangement gave the calendar an average year of exactly 365.25 days.",
+   "Unfortunately, the true solar year, the time from one spring equinox to the next, is slightly shorter, about 365.2422 days. The difference amounts to only about eleven minutes a year, yet it accumulates steadily. Roughly every 128 years, the Julian calendar fell one more day out of step with the seasons. By the sixteenth century, the spring equinox arrived around March 11 rather than near March 21, the date that had been linked to the equinox since the fourth century. This mattered greatly to the Church because it used the equinox to calculate the date of Easter, its most important feast.",
+   "To correct the error, Gregory's advisers, among them the astronomer Christopher Clavius, proposed two changes. The first was a one-time adjustment. Ten days were simply removed from the calendar, so that Thursday, October 4, 1582, was followed immediately by Friday, October 15. The sequence of the days of the week was not interrupted; only the dates jumped forward. This step returned the equinox to its traditional position, but it could not by itself prevent the drift from starting again.",
+   "The second change, a new rule for leap years, addressed that deeper problem. Years divisible by four would still be leap years, with one exception: century years would be leap years only if they were divisible by 400. Thus 1600 and 2000 kept their extra day, while 1700, 1800, and 1900 did not. By omitting three leap days every four centuries, the reform brought the average calendar year to 365.2425 days, remarkably close to the solar year. Even so, the new calendar was not accepted everywhere at once. Catholic countries such as Spain, Portugal, and Italy adopted it almost immediately, but many Protestant and Orthodox nations hesitated for much longer."
+  ],
+  "n": 2
+ },
+ "R25-P3": {
+  "title": "Standard Time Zones and the American Railroads",
+  "paragraphs": [
+   "Until the late nineteenth century, time in the United States was a local matter. Each town set its clocks by the sun, declaring it noon when the sun stood highest in the sky. Because the sun appears to travel from east to west, noon arrives slightly later at every point farther west. As a result, clocks in towns only a short distance apart might differ by several minutes. For farmers and shopkeepers, who seldom traveled far from home, this arrangement caused little difficulty.",
+   "The expansion of the railroads, however, turned this patchwork of local times into a serious problem. Each company generally ran its trains by the time of its headquarters city, so a depot served by several lines might display several clocks, each showing a different hour. Printed timetables were confusing, travelers frequently missed connections, and dispatchers worried that errors in timekeeping could put two trains on the same track at once. Proposals for a uniform system had circulated for years, among them a plan by the educator Charles Dowd, but no law required the railroads to adopt one.",
+   "In the end, it was the railroads themselves that solved the problem. Working through an association of railroad officials, William F. Allen drew up a plan that divided the country into four zones based on meridians fifteen degrees apart. Within each zone all clocks would show the same time, and clocks in neighboring zones would differ by exactly one hour. On November 18, 1883, the plan went into effect, and telegraph signals from observatories allowed stations to adjust their clocks to the new standard. Where clocks had to be turned back, noon came twice that day, which is why the date is remembered as \"the day of two noons.\"",
+   "Public reaction was mixed. Most cities and towns soon accepted railroad time because it simplified daily life, but some communities protested that a private industry had no right to alter the time set by nature, and a few places clung to local time for years. Nevertheless, the system proved so practical that it spread steadily. In 1884 an international conference in Washington chose the meridian through Greenwich, England, as the starting point for measuring longitude worldwide. Standard time did not become federal law in the United States, however, until 1918, a full generation after the railroads had adopted it."
+  ],
+  "n": 3
+ },
+ "R25-P4": {
+  "title": "The Metric System",
+  "paragraphs": [
+   "Before the late eighteenth century, France had no single system of measurement. Units of length, weight, and volume varied from province to province, so that a merchant traveling across the country might encounter hundreds of different standards. This confusion hampered commerce and invited fraud, because buyers could rarely be certain that a measure meant the same thing in two different markets. It took the upheaval of the French Revolution to make sweeping change possible.",
+   "Shortly after the Revolution began, the new government asked the French Academy of Sciences to devise a system that would be rational, uniform, and suitable for all citizens. The scientists chose to base the fundamental unit of length on the Earth itself. The meter was defined as one ten-millionth of the distance from the North Pole to the equator, measured along the meridian passing through Paris. To determine this length, two astronomers spent several arduous years surveying the arc between Dunkirk and Barcelona, a task complicated by war and political turmoil. Units of mass and volume were then derived from the meter; the gram, for instance, was linked to the mass of a cubic centimeter of water.",
+   "The system's most distinctive feature was its consistent use of decimal relationships. Larger and smaller units were formed by multiplying or dividing a base unit by powers of ten and were identified by standard prefixes, such as kilo- for a thousand and milli- for a thousandth. Converting between units therefore required nothing more than shifting a decimal point, a considerable advantage over older systems in which, for example, a foot was divided into twelve inches.",
+   "Despite these advantages, the new system met stubborn resistance. Ordinary people were attached to the customary units they had used all their lives, and many simply ignored the law. Napoleon eventually permitted a return to modified traditional measures, and the metric system did not become compulsory in France again until 1840. Its international spread was similarly gradual. Many European states adopted it during the nineteenth century, partly to ease trade and scientific communication, and in 1875 representatives of seventeen nations signed the Treaty of the Meter, which created a permanent bureau near Paris to maintain the official standards. In 1960 the system was revised and renamed the International System of Units, known by its French abbreviation, SI. Today it is the official system of almost every country in the world, although a few nations, most notably the United States, continue to rely on older units in everyday life."
+  ],
+  "n": 4
+ },
+ "R25-P5": {
+  "title": "Atomic clocks and precise time",
+  "paragraphs": [
+   "For most of human history, timekeeping has depended on a physical process that repeats at a regular rate: the apparent motion of the Sun, the swing of a pendulum, or, in the twentieth century, the vibration of a quartz crystal. Each of these oscillators, however, is vulnerable to its surroundings. A pendulum's period shifts as its rod expands and contracts with temperature, and a quartz crystal's frequency drifts as the crystal ages. Physicists therefore sought a rhythm immune to such disturbances and eventually found one inside the atom itself.",
+   "An atomic clock exploits the fact that an atom can absorb or emit radiation only at certain precise frequencies, which correspond to differences between the energy states of its electrons. Because all atoms of a given isotope are identical, the frequencies at which they respond are universal, the same in a laboratory in Colorado as in one in Tokyo. In a cesium clock, a microwave signal is tuned until it matches the frequency at which cesium atoms most readily change state; electronic circuits then lock onto that frequency and count its cycles. Since 1967, the international definition of the second has rested on this standard rather than on astronomical observation.",
+   "Nowhere is the value of such precision more apparent than in satellite navigation. Each Global Positioning System satellite carries atomic clocks and broadcasts signals stamped with the exact time of transmission. A receiver compares the arrival times of signals from at least four satellites and, since radio waves travel at the speed of light, converts the delays into distances, from which it calculates its position. Because light covers roughly thirty centimeters in a billionth of a second, an error of a few billionths of a second would translate into a positional error of about a meter. The system must also account for relativity: clocks orbiting far above Earth, where gravity is weaker, tick at a slightly different rate from clocks on the surface, so engineers adjust the satellite clocks to compensate.",
+   "Beyond navigation, atomic time underpins a host of less conspicuous systems. Telecommunications networks rely on it to keep data in sequence, power grids use it to coordinate distant generators, and financial markets stamp transactions to tiny fractions of a second. Meanwhile, researchers have built optical clocks, which probe atoms with visible light rather than microwaves and are far more precise than their cesium predecessors. Raising an optical clock by less than a meter measurably alters its rate, an effect that may make such clocks useful for mapping variations in Earth's gravity. Their success has prompted discussion of redefining the second."
   ],
   "n": 5
  }
@@ -63460,6 +65900,64 @@ const readingPackages = [
    "R24-P5-08",
    "R24-P5-09",
    "R24-P5-10"
+  ]
+ },
+ {
+  "id": 325,
+  "label": "Reading 25",
+  "name": "Reading 25 — Clocks, Calendars & Measurement",
+  "section": "reading",
+  "questionIds": [
+   "R25-P1-01",
+   "R25-P1-02",
+   "R25-P1-03",
+   "R25-P1-04",
+   "R25-P1-05",
+   "R25-P1-06",
+   "R25-P1-07",
+   "R25-P1-08",
+   "R25-P1-09",
+   "R25-P1-10",
+   "R25-P2-01",
+   "R25-P2-02",
+   "R25-P2-03",
+   "R25-P2-04",
+   "R25-P2-05",
+   "R25-P2-06",
+   "R25-P2-07",
+   "R25-P2-08",
+   "R25-P2-09",
+   "R25-P2-10",
+   "R25-P3-01",
+   "R25-P3-02",
+   "R25-P3-03",
+   "R25-P3-04",
+   "R25-P3-05",
+   "R25-P3-06",
+   "R25-P3-07",
+   "R25-P3-08",
+   "R25-P3-09",
+   "R25-P3-10",
+   "R25-P4-01",
+   "R25-P4-02",
+   "R25-P4-03",
+   "R25-P4-04",
+   "R25-P4-05",
+   "R25-P4-06",
+   "R25-P4-07",
+   "R25-P4-08",
+   "R25-P4-09",
+   "R25-P4-10",
+   "R25-P5-01",
+   "R25-P5-02",
+   "R25-P5-03",
+   "R25-P5-04",
+   "R25-P5-05",
+   "R25-P5-06",
+   "R25-P5-07",
+   "R25-P5-08",
+   "R25-P5-09",
+   "R25-P5-10"
   ]
  }
 ];
