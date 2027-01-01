@@ -43702,6 +43702,2460 @@ const lrQuestions = [
   },
   "passage": "R17-P5",
   "highlight": null
+ },
+ {
+  "id": "R18-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of the glass trade in the Roman world",
+   "The different tools that glass artists use",
+   "The steps involved in making objects from blown glass",
+   "The reasons that glass was once a luxury item"
+  ],
+  "answer": 2,
+  "explanation": "After a short history, the passage follows glassblowing from the furnace to shaping to slow cooling, so its main subject is how blown glass objects are made.",
+  "ex": {
+   "hint": "Paragraph 1 = origin, paragraphs 2-4 = begins → next → final step → the whole process",
+   "evidence": "The process begins in a furnace, where a mixture of sand, soda, and lime is heated until it melts into a thick, glowing liquid.",
+   "keys": [
+    "The process begins"
+   ],
+   "check": "Look at the first sentence of each paragraph and see what ties them together.",
+   "why": "After a short history, the passage follows glassblowing from the furnace to shaping to slow cooling, so its main subject is how blown glass objects are made.",
+   "ws": [
+    [
+     "The process begins",
+     "starts a step-by-step description"
+    ],
+    [
+     "Next",
+     "moves to the following step"
+    ],
+    [
+     "The final step",
+     "ends the sequence"
+    ]
+   ],
+   "others": {
+    "0": "The Roman world is mentioned only once in paragraph 1; the passage is not about trade.",
+    "1": "Tools appear only in paragraph 3; this is too narrow to be the main topic.",
+    "3": "Glass as a luxury is a detail in paragraph 1, not the subject of the whole passage."
+   },
+   "rule": "The main idea must cover every paragraph. Reject options that match only one paragraph (too narrow) or mention something the passage never develops.",
+   "trap": {
+    "bad": "The different tools that glass artists use",
+    "badNote": "Paragraph 3 lists several tools, so the option looks familiar.",
+    "good": "The steps in making blown glass",
+    "goodNote": "Words like begins, next and final step show the passage is a process from start to finish."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"reserved\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "shy",
+   "booked",
+   "hidden",
+   "limited"
+  ],
+  "answer": 3,
+  "explanation": "Before blowing, glass was kept only for rich people; something reserved for a group is limited to that group.",
+  "ex": {
+   "hint": "\"a luxury reserved for the wealthy\" → only rich people had it → limited",
+   "evidence": "glass became common in ordinary homes instead of remaining a luxury reserved for the wealthy",
+   "keys": [
+    "common in ordinary homes",
+    "reserved for the wealthy"
+   ],
+   "check": "Compare \"common in ordinary homes\" with the phrase after \"instead of\".",
+   "why": "Before blowing, glass was kept only for rich people; something reserved for a group is limited to that group.",
+   "ws": [
+    [
+     "instead of",
+     "sets up a contrast: common for everyone vs. only for the rich"
+    ],
+    [
+     "luxury",
+     "something costly that few people can have"
+    ]
+   ],
+   "others": {
+    "0": "Shy is the meaning of reserved for a quiet person; a luxury cannot be shy.",
+    "1": "Booked is used for seats or rooms held ahead of time, not for who is able to own something.",
+    "2": "Hidden means kept out of sight; the passage is about who could afford glass, not where it was kept."
+   },
+   "rule": "A word can have several meanings. Replace it with each option in the sentence and keep the one that fits the context, not the most common meaning.",
+   "trap": {
+    "bad": "shy",
+    "badNote": "The most familiar meaning of reserved describes a quiet personality.",
+    "good": "limited",
+    "goodNote": "\"A luxury reserved for the wealthy\" = a luxury limited to the wealthy."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": "reserved"
+ },
+ {
+  "id": "R18-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 1 that, before glassblowing was invented, glass containers were",
+  "options": [
+   "more expensive than they later became",
+   "thinner than blown containers",
+   "made only in the Roman world",
+   "found in most ordinary homes"
+  ],
+  "answer": 0,
+  "explanation": "If blowing made containers cheaper and glass stopped being a luxury, then earlier glass containers must have cost more.",
+  "ex": {
+   "hint": "Blowing made glass \"more quickly and cheaply\" → before, it cost more",
+   "evidence": "Blowing allowed workers to produce thin, light containers much more quickly and cheaply. As a result, glass became common in ordinary homes instead of remaining a luxury reserved for the wealthy.",
+   "keys": [
+    "much more quickly and cheaply",
+    "remaining a luxury"
+   ],
+   "check": "Find what changed after blowing was invented and reverse it to see the earlier situation.",
+   "why": "If blowing made containers cheaper and glass stopped being a luxury, then earlier glass containers must have cost more.",
+   "ws": [
+    [
+     "cheaply",
+     "a comparison with the earlier, costlier methods"
+    ],
+    [
+     "As a result",
+     "shows the effect of the new technique"
+    ],
+    [
+     "remaining a luxury",
+     "glass had been a luxury before"
+    ]
+   ],
+   "others": {
+    "1": "The passage says blowing produced thin containers, so earlier ones were not thinner; this reverses the idea.",
+    "2": "The Roman world is where blowing spread later; nothing says earlier glass was made only there.",
+    "3": "Glass became common in ordinary homes only after blowing; before, it was a luxury."
+   },
+   "rule": "For inference questions, choose the idea that must be true from the stated facts; an option that reverses a comparison or moves a detail to the wrong time is wrong.",
+   "trap": {
+    "bad": "thinner than blown containers",
+    "badNote": "The word thin appears in the paragraph, so it feels connected.",
+    "good": "more expensive than later",
+    "goodNote": "Thin describes blown glass; \"cheaply\" and \"luxury\" show older glass cost more."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"gathering\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "collecting",
+   "meeting",
+   "understanding",
+   "folding"
+  ],
+  "answer": 0,
+  "explanation": "Turning the pipe in the melted glass picks up a ball of glass on its end, so gathering means collecting.",
+  "ex": {
+   "hint": "turns the pipe → a small ball of glass builds up on the tip → collecting",
+   "evidence": "dips one end of a long, hollow metal pipe into the furnace and turns it slowly, gathering a small ball of molten glass on the tip",
+   "keys": [
+    "turns it slowly",
+    "gathering a small ball of molten glass"
+   ],
+   "check": "Ask what happens to the glass when the pipe is turned in the furnace.",
+   "why": "Turning the pipe in the melted glass picks up a ball of glass on its end, so gathering means collecting.",
+   "ws": [
+    [
+     "a small ball of molten glass",
+     "the thing that is picked up"
+    ],
+    [
+     "This ball is called a gather",
+     "the noun form names the glass that was collected"
+    ]
+   ],
+   "others": {
+    "1": "Meeting is what people do when they gather together; a pipe does not meet glass in that sense.",
+    "2": "Understanding is the meaning in \"I gather that ...\", which does not fit an action with a pipe.",
+    "3": "Folding means bending something over itself; the glass is picked up, not folded."
+   },
+   "rule": "In vocabulary questions, the object of the verb helps: here the thing gathered is a ball of glass, so choose the meaning that fits picking up material.",
+   "trap": {
+    "bad": "understanding",
+    "badNote": "\"I gather\" can mean \"I understand\" in everyday English.",
+    "good": "collecting",
+    "goodNote": "The pipe picks up (collects) a ball of glass on its tip."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": "gathering"
+ },
+ {
+  "id": "R18-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in the phrase \"its own weight\" in paragraph 3 refers to",
+  "options": [
+   "the pipe",
+   "hot glass",
+   "the furnace",
+   "the glassblower"
+  ],
+  "answer": 1,
+  "explanation": "In the clause \"hot glass sags under its own weight,\" the only thing that sags and has weight pulling on it is the hot glass.",
+  "ex": {
+   "hint": "\"hot glass sags under its own weight\" → the thing that sags = hot glass",
+   "evidence": "Because hot glass sags under its own weight, the glassblower must keep rotating the pipe at all times.",
+   "keys": [
+    "hot glass sags under its own weight"
+   ],
+   "check": "Find the subject of the clause that contains \"its\".",
+   "why": "In the clause \"hot glass sags under its own weight,\" the only thing that sags and has weight pulling on it is the hot glass.",
+   "ws": [
+    [
+     "sags",
+     "drooping is something soft hot glass does"
+    ],
+    [
+     "Because",
+     "gives the reason the pipe must keep turning"
+    ]
+   ],
+   "others": {
+    "0": "The pipe is mentioned after the comma; it is turned to stop the sagging, but it is not what sags.",
+    "2": "The furnace is not in this sentence at all; it is where the glass is melted, not what sags.",
+    "3": "The glassblower rotates the pipe; a person does not sag under his or her own weight here."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "the pipe",
+    "badNote": "The pipe is in the same sentence and is a heavy metal object.",
+    "good": "hot glass",
+    "goodNote": "It is the soft hot glass that sags, which is why the pipe must turn."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": "its own weight"
+ },
+ {
+  "id": "R18-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a tool used to shape the glass?",
+  "options": [
+   "Metal hammers",
+   "Wooden blocks",
+   "Metal tweezers",
+   "Pads of wet newspaper"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 3 names wooden blocks, metal tweezers and pads of wet newspaper, but hammers are never mentioned.",
+  "ex": {
+   "hint": "List in paragraph 3: blocks, tweezers (jacks), newspaper → no hammers",
+   "evidence": "Simple tools, such as wooden blocks, metal tweezers called jacks, and pads of wet newspaper, are used to stretch, narrow, and smooth the form.",
+   "keys": [
+    "wooden blocks",
+    "metal tweezers called jacks",
+    "pads of wet newspaper"
+   ],
+   "check": "Find the sentence that lists the tools and tick off each option.",
+   "why": "Paragraph 3 names wooden blocks, metal tweezers and pads of wet newspaper, but hammers are never mentioned.",
+   "ws": [
+    [
+     "such as",
+     "introduces the list of tools"
+    ],
+    [
+     "Simple tools",
+     "tells you a list is coming"
+    ]
+   ],
+   "others": {
+    "1": "Wooden blocks are the first tool listed in paragraph 3.",
+    "2": "Metal tweezers called jacks are listed in paragraph 3.",
+    "3": "Pads of wet newspaper are the last tool in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and cross out each option that appears; the one left over is the answer.",
+   "trap": {
+    "bad": "Metal tweezers",
+    "badNote": "Tweezers may seem too small for hot glass, so readers guess they are not listed.",
+    "good": "Metal hammers",
+    "goodNote": "Only the word metal is shared; hammers never appear in the list."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 3 about glass that has cooled?",
+  "options": [
+   "It must be shaped by an assistant.",
+   "It is reheated in the same furnace used to melt it.",
+   "It becomes difficult to shape.",
+   "It can be reheated only one time."
+  ],
+  "answer": 2,
+  "explanation": "Glass becomes stiff when it cools, and the worker reheats it so shaping can continue, which means cooled glass is hard to shape.",
+  "ex": {
+   "hint": "\"stiffens as it cools\" + must be reheated → cool glass is hard to shape",
+   "evidence": "Glass stiffens as it cools, so the piece is frequently returned to a second furnace to be reheated.",
+   "keys": [
+    "stiffens as it cools",
+    "returned to a second furnace to be reheated"
+   ],
+   "check": "Ask why the glassblower needs to reheat the piece.",
+   "why": "Glass becomes stiff when it cools, and the worker reheats it so shaping can continue, which means cooled glass is hard to shape.",
+   "ws": [
+    [
+     "stiffens",
+     "becomes hard and less easy to bend"
+    ],
+    [
+     "so",
+     "shows reheating is the result of stiffening"
+    ],
+    [
+     "frequently",
+     "reheating happens many times"
+    ]
+   ],
+   "others": {
+    "0": "An assistant is mentioned only for larger works, and not as a way to handle cooled glass.",
+    "1": "The piece goes to a second furnace, not the one where the mixture was melted.",
+    "3": "The word frequently shows the piece can be reheated many times."
+   },
+   "rule": "An inference must follow from the stated cause and effect; reject options that contradict a detail such as \"second\" or \"frequently\".",
+   "trap": {
+    "bad": "It can be reheated only one time.",
+    "badNote": "Readers may think heating glass again and again would damage it.",
+    "good": "It becomes difficult to shape.",
+    "goodNote": "\"Stiffens\" plus the need to reheat shows cooled glass resists shaping."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, a finished object cannot simply be left on a table to cool because",
+  "options": [
+   "it would sag and lose its shape",
+   "its outside would harden before its inside",
+   "it would stick to the surface of the table",
+   "it would remain too soft to be handled"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the outside would harden faster than the inside, which is the same as saying the outside hardens before the inside.",
+  "ex": {
+   "hint": "\"the outside would harden faster than the inside\" → uneven cooling → crack",
+   "evidence": "A finished object cannot simply be left on a table to cool, because the outside would harden faster than the inside, and the resulting stress could cause the glass to crack.",
+   "keys": [
+    "because the outside would harden faster than the inside"
+   ],
+   "check": "Find the word because in paragraph 4 and read the reason after it.",
+   "why": "The passage says the outside would harden faster than the inside, which is the same as saying the outside hardens before the inside.",
+   "ws": [
+    [
+     "because",
+     "introduces the reason"
+    ],
+    [
+     "faster than",
+     "compares how quickly the two parts harden"
+    ]
+   ],
+   "others": {
+    "0": "Sagging is a problem while the glass is being shaped (paragraph 3), not the reason given for the annealer.",
+    "2": "Nothing in the passage says glass sticks to a table.",
+    "3": "The problem is hardening too unevenly, not staying too soft."
+   },
+   "rule": "Stated detail answers usually restate the passage in different words; match the reason after \"because\" and reject details taken from another paragraph.",
+   "trap": {
+    "bad": "it would sag and lose its shape",
+    "badNote": "Sagging was the problem in paragraph 3, so it sounds familiar.",
+    "good": "its outside would harden before its inside",
+    "goodNote": "Paragraph 4 gives uneven hardening as the reason, not sagging."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stress\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "worry",
+   "emphasis",
+   "heat",
+   "strain"
+  ],
+  "answer": 3,
+  "explanation": "When the outside and inside harden at different speeds, they pull against each other; this pressure inside the material is a strain that can crack it.",
+  "ex": {
+   "hint": "outside hard, inside still soft → force inside the glass → crack → strain",
+   "evidence": "the outside would harden faster than the inside, and the resulting stress could cause the glass to crack",
+   "keys": [
+    "harden faster than the inside",
+    "the resulting stress could cause the glass to crack"
+   ],
+   "check": "Ask what physical force could make the glass crack.",
+   "why": "When the outside and inside harden at different speeds, they pull against each other; this pressure inside the material is a strain that can crack it.",
+   "ws": [
+    [
+     "resulting",
+     "the stress is caused by the uneven hardening"
+    ],
+    [
+     "crack",
+     "the effect of a physical force on the glass"
+    ]
+   ],
+   "others": {
+    "0": "Worry is a feeling of people; glass cannot feel worry.",
+    "1": "Emphasis is the meaning of stress in speech (putting stress on a word), which does not fit a physical object.",
+    "2": "Heat is present in the process, but the stress comes from uneven hardening, not from heat itself."
+   },
+   "rule": "For a word with an everyday and a technical meaning, let the context decide: here the stress is in a material and causes a crack, so the physical meaning is needed.",
+   "trap": {
+    "bad": "worry",
+    "badNote": "In everyday English stress usually means mental pressure.",
+    "good": "strain",
+    "goodNote": "In science, stress is a force inside a material that can break it."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": "stress"
+ },
+ {
+  "id": "R18-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the final cooling step can best be described as",
+  "options": [
+   "doubtful about its usefulness",
+   "convinced of its importance",
+   "amused by its slowness",
+   "uninterested in its details"
+  ],
+  "answer": 1,
+  "explanation": "The author calls the step essential and explains at length why skipping it would crack the glass, which shows the author is convinced it is important.",
+  "ex": {
+   "hint": "\"easy to forget, but it is essential\" → the author stresses that it matters",
+   "evidence": "The final step is easy to forget, but it is essential.",
+   "keys": [
+    "but it is essential"
+   ],
+   "check": "Look for an evaluative word the author uses about the final step.",
+   "why": "The author calls the step essential and explains at length why skipping it would crack the glass, which shows the author is convinced it is important.",
+   "ws": [
+    [
+     "but",
+     "contrasts how people see the step with how the author sees it"
+    ],
+    [
+     "essential",
+     "a strong positive judgment: absolutely necessary"
+    ]
+   ],
+   "others": {
+    "0": "The author never questions the step; calling it essential is the opposite of doubt.",
+    "2": "The slow cooling is explained seriously; nothing in the tone is humorous.",
+    "3": "The author gives details such as the annealer and the many hours, so the author is clearly interested."
+   },
+   "rule": "For tone questions, find the author's judgment words (essential, important, surprising) and pick the attitude they express; neutral or joking options need matching language in the passage.",
+   "trap": {
+    "bad": "doubtful about its usefulness",
+    "badNote": "\"Easy to forget\" can sound as if the step is not needed.",
+    "good": "convinced of its importance",
+    "goodNote": "The word but turns the sentence: others forget it, yet the author calls it essential."
+   }
+  },
+  "passage": "R18-P1",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The rise of factories in nineteenth-century Britain",
+   "The life and poetry of William Morris",
+   "Traditional methods of weaving and dyeing cloth",
+   "A movement that promoted carefully handmade objects"
+  ],
+  "answer": 3,
+  "explanation": "Each paragraph describes the Arts and Crafts movement, which wanted everyday objects to be made by hand with skill and care.",
+  "ex": {
+   "hint": "Protest against machine goods → useful, beautiful, handmade objects = the whole passage",
+   "evidence": "The Arts and Crafts movement arose as a protest against this situation. Its members believed that everyday objects should be both useful and beautiful, and that they should be made by hand with skill and care.",
+   "keys": [
+    "The Arts and Crafts movement",
+    "made by hand with skill and care"
+   ],
+   "check": "Look for the idea that every paragraph develops: its ideas, its name, its problem and its influence.",
+   "why": "Each paragraph describes the Arts and Crafts movement, which wanted everyday objects to be made by hand with skill and care.",
+   "ws": [
+    [
+     "The Arts and Crafts movement arose",
+     "the topic is introduced"
+    ],
+    [
+     "the movement",
+     "the same subject returns in every paragraph"
+    ]
+   ],
+   "others": {
+    "0": "Factories appear only as the background that the movement reacted against.",
+    "1": "Morris is one important figure, but his poetry is not discussed and he is only part of the story.",
+    "2": "Weaving and dyeing are mentioned once as techniques Morris studied; this is far too narrow."
+   },
+   "rule": "For main idea questions, choose the option that covers all paragraphs, not just one detail or the background.",
+   "trap": {
+    "bad": "The life and poetry of William Morris",
+    "badNote": "Morris is named several times, so he seems central.",
+    "good": "A movement that promoted handmade objects",
+    "goodNote": "Morris is one example inside the larger story of the movement."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"clumsy\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "colorful",
+   "expensive",
+   "awkward",
+   "delicate"
+  ],
+  "answer": 2,
+  "explanation": "The critics disliked the factory goods, calling them poorly made, so their decoration was awkward and lacking grace.",
+  "ex": {
+   "hint": "poorly made + clumsy decoration → badly shaped, awkward",
+   "evidence": "many critics felt that these products were poorly made and covered with clumsy decoration",
+   "keys": [
+    "poorly made",
+    "clumsy decoration"
+   ],
+   "check": "Notice that the critics are complaining, so the word must be negative.",
+   "why": "The critics disliked the factory goods, calling them poorly made, so their decoration was awkward and lacking grace.",
+   "ws": [
+    [
+     "poorly made",
+     "the sentence lists faults"
+    ],
+    [
+     "critics felt",
+     "a negative judgment follows"
+    ]
+   ],
+   "others": {
+    "0": "Colorful is not a fault and does not match the critics' complaint about quality.",
+    "1": "The goods were made cheaply, so expensive contradicts the sentence.",
+    "3": "Delicate means fine and graceful, almost the opposite of clumsy."
+   },
+   "rule": "For vocabulary questions, use the tone and the nearby words of the sentence to decide the meaning, then test each option in place of the word.",
+   "trap": {
+    "bad": "delicate",
+    "badNote": "Decoration is often described as delicate, so the word sounds natural.",
+    "good": "awkward",
+    "goodNote": "The critics' complaint needs a negative word."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": "clumsy"
+ },
+ {
+  "id": "R18-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"supplied\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "provided",
+   "questioned",
+   "borrowed",
+   "simplified"
+  ],
+  "answer": 0,
+  "explanation": "Ruskin was the source of the ideas that Morris later put into practice, so he provided them to the movement.",
+  "ex": {
+   "hint": "Ruskin supplied the ideas; Morris put them into practice → Ruskin provided them",
+   "evidence": "The writer John Ruskin supplied many of the movement's ideas.",
+   "keys": [
+    "supplied many of the movement's ideas"
+   ],
+   "check": "Ask what Ruskin did with the ideas before Morris used them.",
+   "why": "Ruskin was the source of the ideas that Morris later put into practice, so he provided them to the movement.",
+   "ws": [
+    [
+     "put these ideas into practice",
+     "someone else used ideas that Ruskin gave"
+    ]
+   ],
+   "others": {
+    "1": "Ruskin believed in these ideas; he did not question them.",
+    "2": "Ruskin was the source of the ideas, not someone who took them from others.",
+    "3": "Nothing suggests that Ruskin made the ideas simpler."
+   },
+   "rule": "Replace the word with each option; the right one keeps the meaning of the whole paragraph.",
+   "trap": {
+    "bad": "borrowed",
+    "badNote": "It also describes moving ideas from one place to another.",
+    "good": "provided",
+    "goodNote": "Ruskin gave the ideas; he did not receive them."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": "supplied"
+ },
+ {
+  "id": "R18-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 3 refers to",
+  "options": [
+   "paintings and sculpture",
+   "its supporters",
+   "a chair or a bowl",
+   "the designer and the maker"
+  ],
+  "answer": 1,
+  "explanation": "The sentence gives the opinion of the people who rejected the common view, and those people are the movement's supporters.",
+  "ex": {
+   "hint": "\"Its supporters rejected the common view ... For them\" → them = supporters",
+   "evidence": "Its supporters rejected the common view that a chair or a bowl was less important than a picture on a wall. For them, the designer and the maker were ideally the same person",
+   "keys": [
+    "Its supporters",
+    "For them"
+   ],
+   "check": "\"For them\" introduces an opinion, so look for the people who hold views.",
+   "why": "The sentence gives the opinion of the people who rejected the common view, and those people are the movement's supporters.",
+   "ws": [
+    [
+     "rejected the common view",
+     "the people with opinions are named"
+    ],
+    [
+     "ideally",
+     "an opinion is being stated"
+    ]
+   ],
+   "others": {
+    "0": "Paintings and sculpture are objects; they cannot hold an opinion about designers.",
+    "2": "A chair or a bowl is an example inside the supporters' argument, not the holder of the opinion.",
+    "3": "The designer and the maker are what the opinion is about; they come after the pronoun."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check that the sentence still makes sense.",
+   "trap": {
+    "bad": "a chair or a bowl",
+    "badNote": "It is the nearest noun phrase before the pronoun.",
+    "good": "its supporters",
+    "goodNote": "Only people can hold the view that follows \"For them\"."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": "For them"
+ },
+ {
+  "id": "R18-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "The passage mentions all of the following as goods produced by the firm that Morris founded EXCEPT",
+  "options": [
+   "glazed pottery",
+   "wallpaper",
+   "stained glass",
+   "furniture"
+  ],
+  "answer": 0,
+  "explanation": "Pottery does not appear in the list of the firm's products, while the other three options do.",
+  "ex": {
+   "hint": "List: wallpaper, textiles, stained glass, furniture → pottery is missing",
+   "evidence": "In 1861 he and several friends founded a firm that produced wallpaper, textiles, stained glass, and furniture.",
+   "keys": [
+    "wallpaper, textiles, stained glass, and furniture"
+   ],
+   "check": "Find the list of the firm's products and tick off each option.",
+   "why": "Pottery does not appear in the list of the firm's products, while the other three options do.",
+   "ws": [
+    [
+     "founded a firm that produced",
+     "a list of products follows"
+    ]
+   ],
+   "others": {
+    "1": "Wallpaper is the first item in the list of the firm's products.",
+    "2": "Stained glass is named in the same list.",
+    "3": "Furniture is the last item in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated in the passage; the remaining one is the answer.",
+   "trap": {
+    "bad": "furniture",
+    "badNote": "Factory furniture is criticized in paragraph 1, which may make readers doubt it.",
+    "good": "glazed pottery",
+    "goodNote": "Pottery is never named in the passage."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Ruskin believed modern factory workers",
+  "options": [
+   "earned more money than medieval craftsmen had",
+   "needed to operate machines more skillfully",
+   "were better trained than medieval craftsmen",
+   "found little personal satisfaction in their work"
+  ],
+  "answer": 3,
+  "explanation": "Ruskin contrasted medieval craftsmen, who enjoyed their work, with factory workers treated as machine parts, so he must have thought factory workers got little pleasure from their jobs.",
+  "ex": {
+   "hint": "Medieval craftsmen took pleasure; factory labor reduced workers to machine parts → no satisfaction",
+   "evidence": "He admired the craftsmen of the Middle Ages, who, in his view, took pleasure in their work and expressed themselves freely through it. Modern factory labor, he argued, reduced workers to parts of a machine.",
+   "keys": [
+    "took pleasure in their work",
+    "reduced workers to parts of a machine"
+   ],
+   "check": "Compare what Ruskin said about medieval craftsmen with what he said about factory workers.",
+   "why": "Ruskin contrasted medieval craftsmen, who enjoyed their work, with factory workers treated as machine parts, so he must have thought factory workers got little pleasure from their jobs.",
+   "ws": [
+    [
+     "admired",
+     "a positive picture of the past"
+    ],
+    [
+     "reduced workers to parts of a machine",
+     "a negative contrast with the present"
+    ]
+   ],
+   "others": {
+    "0": "Wages are never discussed in the passage.",
+    "1": "Ruskin criticized machine labor itself; he did not want workers to become better at it.",
+    "2": "Ruskin admired medieval craftsmen and saw factory workers as parts of a machine, so he did not think they were better trained."
+   },
+   "rule": "For inference questions, choose the idea that must be true from the stated facts, without adding information the passage does not give.",
+   "trap": {
+    "bad": "needed to operate machines more skillfully",
+    "badNote": "The paragraph mentions machines and skill, so it sounds related.",
+    "good": "found little satisfaction in their work",
+    "goodNote": "Ruskin contrasts pleasure in medieval work with machine-like factory labor."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Arts and Crafts Exhibition Society was formed in order to",
+  "options": [
+   "train young people in traditional crafts",
+   "display decorative work together with fine art",
+   "sell Morris's furniture to wealthy buyers",
+   "protest against conditions in British factories"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the society was formed to display decorative work alongside paintings and sculpture, which are fine art.",
+  "ex": {
+   "hint": "formed ... to display decorative work alongside paintings and sculpture",
+   "evidence": "which was formed in London in the late 1880s to display decorative work alongside paintings and sculpture",
+   "keys": [
+    "to display decorative work alongside paintings and sculpture"
+   ],
+   "check": "Find the words \"formed\" and \"to\", which give the purpose of the society.",
+   "why": "The passage says the society was formed to display decorative work alongside paintings and sculpture, which are fine art.",
+   "ws": [
+    [
+     "was formed in London",
+     "the society's purpose comes next"
+    ],
+    [
+     "alongside",
+     "together with"
+    ]
+   ],
+   "others": {
+    "0": "Craft training is mentioned in paragraph 4 as a later effect of the movement, not as the society's purpose.",
+    "2": "Wealthy buyers appear in paragraph 4, but the society is not said to sell anything.",
+    "3": "The movement as a whole began as a protest against machine goods; the society's stated purpose was to display work."
+   },
+   "rule": "For stated detail questions, find the exact place in the passage and pick the option that restates it in other words.",
+   "trap": {
+    "bad": "protest against conditions in British factories",
+    "badNote": "The word \"protest\" appears in paragraph 1 about the movement.",
+    "good": "display decorative work with fine art",
+    "goodNote": "The sentence about the society states its purpose directly."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that Morris complained he spent his life serving the luxury of the rich?",
+  "options": [
+   "To show that Morris later gave up making handmade goods",
+   "To explain why the movement's ideas spread to the United States",
+   "To suggest that Morris's designs were poorly made",
+   "To illustrate a problem that the movement was unable to overcome"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph opens with a difficulty the movement never solved, high prices that only the rich could pay, and Morris's complaint gives a personal example of that problem.",
+  "ex": {
+   "hint": "\"a difficulty that it never fully solved\" → Morris's complaint is an example of it",
+   "evidence": "However, the movement faced a difficulty that it never fully solved. Because handmade goods took a long time to produce, they were expensive, and only wealthy customers could afford them. Morris himself complained that he spent his life serving the luxury of the rich.",
+   "keys": [
+    "a difficulty that it never fully solved",
+    "Morris himself complained"
+   ],
+   "check": "Read the sentence before the complaint to see what point it supports.",
+   "why": "The paragraph opens with a difficulty the movement never solved, high prices that only the rich could pay, and Morris's complaint gives a personal example of that problem.",
+   "ws": [
+    [
+     "never fully solved",
+     "a lasting problem is introduced"
+    ],
+    [
+     "himself",
+     "the founder's own words support the point"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says that Morris stopped making handmade goods.",
+    "1": "The spread of the ideas is mentioned after \"Nevertheless\", as a separate point, not as a result of the complaint.",
+    "2": "The complaint is about who could buy the goods, not about their quality."
+   },
+   "rule": "For author's purpose questions, ask what larger point the detail supports; look at the sentence that introduces it.",
+   "trap": {
+    "bad": "To suggest that Morris's designs were poorly made",
+    "badNote": "\"Complained\" makes it sound as if something was wrong with his work.",
+    "good": "To illustrate an unsolved problem",
+    "goodNote": "The complaint is about price and buyers, the difficulty named just before it."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that the Arts and Crafts movement",
+  "options": [
+   "had an influence even though few people could buy its products",
+   "was most popular among ordinary working families",
+   "came to an end when its goods became too costly",
+   "was rejected by designers in the United States"
+  ],
+  "answer": 0,
+  "explanation": "Although only wealthy customers could afford the goods, the movement still changed attitudes and encouraged craft training, so its influence reached far more people than its buyers.",
+  "ex": {
+   "hint": "only the wealthy could afford the goods + Nevertheless, it changed attitudes → influence beyond its buyers",
+   "evidence": "only wealthy customers could afford them. Morris himself complained that he spent his life serving the luxury of the rich. Nevertheless, the movement changed attitudes toward design and encouraged new schools of craft training.",
+   "keys": [
+    "only wealthy customers could afford them",
+    "Nevertheless, the movement changed attitudes toward design"
+   ],
+   "check": "Notice the contrast word \"Nevertheless\" and connect the sentences on both sides of it.",
+   "why": "Although only wealthy customers could afford the goods, the movement still changed attitudes and encouraged craft training, so its influence reached far more people than its buyers.",
+   "ws": [
+    [
+     "Nevertheless",
+     "a contrast: success in spite of the problem"
+    ],
+    [
+     "changed attitudes toward design",
+     "influence beyond sales"
+    ]
+   ],
+   "others": {
+    "1": "Only wealthy customers could afford the goods, so ordinary families were not its main buyers.",
+    "2": "The passage says the movement changed attitudes and spread abroad; it does not say that high costs ended it.",
+    "3": "American designers adapted the ideas, which means they accepted them, not rejected them."
+   },
+   "rule": "For inference questions, link two stated facts, especially across a contrast word, and choose the conclusion they support together.",
+   "trap": {
+    "bad": "came to an end when its goods became too costly",
+    "badNote": "High cost is the movement's problem, so this seems a logical result.",
+    "good": "had an influence though few could buy its products",
+    "goodNote": "\"Nevertheless\" shows the movement succeeded in spite of the cost."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the early life and writings of John Ruskin",
+   "the decline of factory production in Britain",
+   "how American designers changed Arts and Crafts ideas",
+   "the first exhibition held by the society in London"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by introducing American designers who adapted the movement's ideas, so the next paragraph would most likely explain how they did so.",
+  "ex": {
+   "hint": "Last sentence: designers in the United States were adapting the ideas → next: how they did it",
+   "evidence": "Its ideas also spread beyond Britain, and by the end of the century designers in the United States were adapting them to American tastes.",
+   "keys": [
+    "designers in the United States were adapting them to American tastes"
+   ],
+   "check": "Read the last sentence of the passage; it usually opens the next topic.",
+   "why": "The passage ends by introducing American designers who adapted the movement's ideas, so the next paragraph would most likely explain how they did so.",
+   "ws": [
+    [
+     "also spread beyond Britain",
+     "a new direction is opened"
+    ],
+    [
+     "adapting them to American tastes",
+     "a topic that has not yet been explained"
+    ]
+   ],
+   "others": {
+    "0": "Ruskin was covered in paragraph 2; the passage has moved on from him.",
+    "1": "The passage never says factory production declined, and it ends with the movement abroad.",
+    "3": "The society was discussed in paragraph 3; the passage does not return to it at the end."
+   },
+   "rule": "For following-topic questions, focus on the final sentence: the next paragraph develops the new idea it introduces.",
+   "trap": {
+    "bad": "the first exhibition held by the society in London",
+    "badNote": "The exhibition society is a memorable detail from the passage.",
+    "good": "how American designers changed the ideas",
+    "goodNote": "The final sentence points forward to the United States."
+   }
+  },
+  "passage": "R18-P2",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why synthetic dyes replaced natural dyes in Europe",
+   "Pattern-making techniques of Japan, Java, and West Africa",
+   "The plants that dyers cultivated in different climates",
+   "How a blue dye has been made and used in many parts of the world"
+  ],
+  "answer": 3,
+  "explanation": "Every paragraph is about indigo: where it came from, how the dye works, how different cultures made patterns with it, and how its trade changed, so the passage covers the dye across many regions.",
+  "ex": {
+   "hint": "P1 origins + plants → P2 chemistry of the vat → P3 patterns → P4 trade and synthetic dye",
+   "evidence": "few have traveled as widely or been prized as highly as indigo",
+   "keys": [
+    "traveled as widely",
+    "indigo"
+   ],
+   "check": "Find the one subject that paragraph 1 introduces and every later paragraph develops.",
+   "why": "Every paragraph is about indigo: where it came from, how the dye works, how different cultures made patterns with it, and how its trade changed, so the passage covers the dye across many regions.",
+   "ws": [
+    [
+     "indigo",
+     "the subject named in every paragraph"
+    ],
+    [
+     "Over the centuries, communities",
+     "the passage moves from chemistry to cultures"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: synthetic indigo appears only near the end of paragraph 4.",
+    "1": "Too narrow: these techniques are the topic of paragraph 3 only.",
+    "2": "Too narrow: the different plants are listed in the last sentence of paragraph 1."
+   },
+   "rule": "The main idea must cover all the paragraphs; an answer about one paragraph or one detail is too narrow.",
+   "trap": {
+    "bad": "Pattern-making techniques of Japan, Java, and West Africa",
+    "badNote": "Paragraph 3 is vivid and full of named places, so it seems central.",
+    "good": "Making and using indigo around the world",
+    "goodNote": "Chemistry, patterns and trade are all parts of one story about the dye."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"prized\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "awarded",
+   "examined",
+   "valued",
+   "traded"
+  ],
+  "answer": 2,
+  "explanation": "Something that is \"prized highly\" is regarded as very precious, so \"valued\" fits the sentence with the same meaning.",
+  "ex": {
+   "hint": "\"prized as highly\" → thought of as very precious → valued",
+   "evidence": "few have traveled as widely or been prized as highly as indigo",
+   "keys": [
+    "prized as highly"
+   ],
+   "check": "Read the phrase around the word and replace it with each option.",
+   "why": "Something that is \"prized highly\" is regarded as very precious, so \"valued\" fits the sentence with the same meaning.",
+   "ws": [
+    [
+     "as highly as",
+     "a degree of esteem, how much people value it"
+    ]
+   ],
+   "others": {
+    "0": "\"Awarded\" links \"prize\" to a competition; indigo was not given as a reward.",
+    "1": "\"Examined\" (studied closely) does not go with \"highly\" and changes the meaning.",
+    "3": "Indigo was traded, but \"traded highly\" makes no sense; the sentence is about esteem, not commerce."
+   },
+   "rule": "In vocabulary questions, substitute each option into the sentence and keep the one that preserves the meaning, not the one that only looks related.",
+   "trap": {
+    "bad": "awarded",
+    "badNote": "It comes from the same word family as \"prize\".",
+    "good": "valued",
+    "goodNote": "\"prized as highly\" = \"valued as highly\"."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": "prized"
+ },
+ {
+  "id": "R18-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"peculiar\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "amusing",
+   "minor",
+   "unusual",
+   "ancient"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph explains that indigo, unlike many other dyes, cannot simply be boiled into cloth, so its challenge is special or \"unusual\".",
+  "ex": {
+   "hint": "\"peculiar challenge\" → a problem not shared by most dyes → unusual",
+   "evidence": "it cannot simply be boiled into cloth the way many other dyes are",
+   "keys": [
+    "the way many other dyes are"
+   ],
+   "check": "Look at the sentences after the word: they explain what is strange about indigo.",
+   "why": "The paragraph explains that indigo, unlike many other dyes, cannot simply be boiled into cloth, so its challenge is special or \"unusual\".",
+   "ws": [
+    [
+     "Instead",
+     "indigo needs a different method from other dyes"
+    ],
+    [
+     "many other dyes",
+     "contrast that shows what is unusual"
+    ]
+   ],
+   "others": {
+    "0": "\"Peculiar\" can mean funny in casual speech, but nothing here is amusing.",
+    "1": "The challenge is not small: it requires a special vat and chemistry.",
+    "3": "The dye is old, but the word describes the kind of challenge, not its age."
+   },
+   "rule": "When a word has several meanings, choose the meaning that the following sentences explain.",
+   "trap": {
+    "bad": "amusing",
+    "badNote": "In everyday English \"peculiar\" can mean strange in a funny way.",
+    "good": "unusual",
+    "goodNote": "Indigo works differently from \"many other dyes\"."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": "peculiar"
+ },
+ {
+  "id": "R18-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"locking it\" in paragraph 2 refers to",
+  "options": [
+   "the air",
+   "the dye",
+   "a piece of fabric",
+   "oxygen"
+  ],
+  "answer": 1,
+  "explanation": "Oxygen turns the dye insoluble, and this traps the dye inside the fibers of the cloth; the fabric cannot be inside its own fibers.",
+  "ex": {
+   "hint": "What is locked inside the fibers? → the dye",
+   "evidence": "as oxygen returns the dye to its insoluble state, locking it inside the fibers",
+   "keys": [
+    "the dye",
+    "locking it inside the fibers"
+   ],
+   "check": "Replace \"it\" with each option and ask what can be locked inside the fibers.",
+   "why": "Oxygen turns the dye insoluble, and this traps the dye inside the fibers of the cloth; the fabric cannot be inside its own fibers.",
+   "ws": [
+    [
+     "returns the dye to its insoluble state",
+     "the noun just before the pronoun"
+    ],
+    [
+     "inside the fibers",
+     "only the dye can be held there"
+    ]
+   ],
+   "others": {
+    "0": "The air is what the fabric is lifted into; it is not held inside the fibers.",
+    "2": "The fibers belong to the fabric, so the fabric cannot be locked inside them.",
+    "3": "Oxygen does the locking; it is the subject of the action, not the thing locked."
+   },
+   "rule": "A pronoun usually refers to a noun nearby that makes sense in its place; test each option in the sentence.",
+   "trap": {
+    "bad": "oxygen",
+    "badNote": "It is the closest noun doing the action in the clause.",
+    "good": "the dye",
+    "goodNote": "Oxygen changes the dye and so locks the dye in the fibers."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": "locking it"
+ },
+ {
+  "id": "R18-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a way of keeping parts of the cloth from taking up the dye?",
+  "options": [
+   "Stitching the fabric",
+   "Applying hot wax",
+   "Painting on starch paste",
+   "Pressing the cloth between boards"
+  ],
+  "answer": 3,
+  "explanation": "Stitching, hot wax and starch paste are all described in paragraph 3, but pressing cloth between boards is never mentioned.",
+  "ex": {
+   "hint": "Tick off each option in paragraph 3 → boards never appear",
+   "evidence": "binding, folding, or stitching fabric so that parts of it would resist the dye. Javanese batik makers applied hot wax to cloth before dipping it, and Yoruba women in what is now Nigeria painted starch paste onto cotton",
+   "keys": [
+    "stitching fabric",
+    "applied hot wax",
+    "painted starch paste"
+   ],
+   "check": "Find each option in paragraph 3 and cross it off when you see it.",
+   "why": "Stitching, hot wax and starch paste are all described in paragraph 3, but pressing cloth between boards is never mentioned.",
+   "ws": [
+    [
+     "binding, folding, or stitching",
+     "the Japanese methods"
+    ],
+    [
+     "hot wax",
+     "the Javanese method"
+    ],
+    [
+     "starch paste",
+     "the Yoruba method"
+    ]
+   ],
+   "others": {
+    "0": "Mentioned: shibori includes stitching fabric.",
+    "1": "Mentioned: Javanese batik makers applied hot wax.",
+    "2": "Mentioned: Yoruba women painted starch paste onto cotton."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one left over is the answer.",
+   "trap": {
+    "bad": "Applying hot wax",
+    "badNote": "Wax sounds unrelated to dyeing, so it seems like an outsider.",
+    "good": "Pressing the cloth between boards",
+    "goodNote": "Boards sound plausible but appear nowhere in the passage."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that European growers of woad",
+  "options": [
+   "feared competition from imported indigo",
+   "moved their farms to plantations in the Americas",
+   "helped chemists manufacture synthetic indigo",
+   "preferred dye from India to their own crop"
+  ],
+  "answer": 0,
+  "explanation": "Woad also produced blue dye, so the arrival of large amounts of Indian indigo threatened their business; that is why they protested and wanted imports restricted.",
+  "ex": {
+   "hint": "Imports arrive → woad growers protest → they were worried about losing sales",
+   "evidence": "When large quantities began arriving in Europe from India, growers of woad protested, and some governments tried to restrict the import of the foreign dye.",
+   "keys": [
+    "growers of woad protested",
+    "restrict the import"
+   ],
+   "check": "Ask why people who grew a blue-dye plant would object to blue dye from India.",
+   "why": "Woad also produced blue dye, so the arrival of large amounts of Indian indigo threatened their business; that is why they protested and wanted imports restricted.",
+   "ws": [
+    [
+     "protested",
+     "a negative reaction to the imports"
+    ],
+    [
+     "restrict the import",
+     "the aim was to keep the rival dye out"
+    ]
+   ],
+   "others": {
+    "1": "Plantations in the Americas are mentioned, but nothing links them to woad growers.",
+    "2": "The chemists of the late nineteenth century are not connected to woad growers.",
+    "3": "The opposite: protesting against the imports shows they did not want the Indian dye."
+   },
+   "rule": "An inference must follow from the stated facts; do not combine unrelated details from the same paragraph.",
+   "trap": {
+    "bad": "preferred dye from India to their own crop",
+    "badNote": "It mentions both India and woad from the sentence.",
+    "good": "feared competition",
+    "goodNote": "People protest against a rival product that could take their market."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, synthetic indigo replaced the natural dye because it was",
+  "options": [
+   "less expensive and more consistent",
+   "chemically different and stronger",
+   "easier to use without a vat",
+   "a brighter shade of blue"
+  ],
+  "answer": 0,
+  "explanation": "The passage states that synthetic indigo was cheaper and more uniform, which is a paraphrase of \"less expensive and more consistent\".",
+  "ex": {
+   "hint": "\"cheaper and more uniform\" = less expensive and more consistent",
+   "evidence": "Synthetic indigo, which is chemically identical to the natural pigment, was cheaper and more uniform",
+   "keys": [
+    "cheaper and more uniform",
+    "chemically identical"
+   ],
+   "check": "Scan paragraph 4 for the sentence about synthetic indigo and the reasons given for its success.",
+   "why": "The passage states that synthetic indigo was cheaper and more uniform, which is a paraphrase of \"less expensive and more consistent\".",
+   "ws": [
+    [
+     "cheaper",
+     "lower cost"
+    ],
+    [
+     "more uniform",
+     "the same every time"
+    ]
+   ],
+   "others": {
+    "1": "The passage says it is chemically identical to the natural pigment, not different.",
+    "2": "Nothing says synthetic indigo can be used without a vat.",
+    "3": "The passage says nothing about a brighter shade."
+   },
+   "rule": "Stated-detail answers usually paraphrase the passage; match meaning, not just words.",
+   "trap": {
+    "bad": "chemically different and stronger",
+    "badNote": "It sounds like a natural reason why a lab product would win.",
+    "good": "less expensive and more consistent",
+    "goodNote": "\"cheaper and more uniform\" in paragraph 4."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward traditional indigo dyeing can best be described as",
+  "options": [
+   "disapproving",
+   "indifferent",
+   "skeptical",
+   "appreciative"
+  ],
+  "answer": 3,
+  "explanation": "The author calls the variety of plants remarkable, describes the techniques with interest, and ends by praising the older methods for qualities a factory cannot copy, so the attitude is positive and appreciative.",
+  "ex": {
+   "hint": "\"prized\", \"Remarkably\", \"subtle variations... no factory can reproduce\" → positive",
+   "evidence": "valued as much for their cultural meaning as for the subtle variations in color that no factory can reproduce",
+   "keys": [
+    "cultural meaning",
+    "no factory can reproduce"
+   ],
+   "check": "Look for evaluative words such as \"Remarkably\" and the praise in the last sentence.",
+   "why": "The author calls the variety of plants remarkable, describes the techniques with interest, and ends by praising the older methods for qualities a factory cannot copy, so the attitude is positive and appreciative.",
+   "ws": [
+    [
+     "Remarkably",
+     "the author finds the facts impressive"
+    ],
+    [
+     "no factory can reproduce",
+     "praise for handmade work"
+    ]
+   ],
+   "others": {
+    "0": "Slavery is mentioned as a fact, but the author never criticizes indigo dyeing itself.",
+    "1": "Words like \"Remarkably\" and the praise at the end show interest, not indifference.",
+    "2": "The author does not doubt any claim about indigo or its methods."
+   },
+   "rule": "To find tone, collect the author's evaluative words; a mostly factual passage with a few positive words is usually appreciative or objective, rarely negative.",
+   "trap": {
+    "bad": "disapproving",
+    "badNote": "The mention of enslaved laborers makes the passage feel critical.",
+    "good": "appreciative",
+    "goodNote": "The final sentence praises the handmade dye."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"subtle\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "sudden",
+   "delicate",
+   "deliberate",
+   "obvious"
+  ],
+  "answer": 1,
+  "explanation": "Factory dye is \"more uniform\", so handmade dye is valued for small, fine differences in color: \"delicate\" keeps that meaning.",
+  "ex": {
+   "hint": "\"subtle variations\" that machines cannot copy → fine, slight → delicate",
+   "evidence": "the subtle variations in color that no factory can reproduce",
+   "keys": [
+    "subtle variations"
+   ],
+   "check": "Think about what kind of color differences a factory's uniform product would lack.",
+   "why": "Factory dye is \"more uniform\", so handmade dye is valued for small, fine differences in color: \"delicate\" keeps that meaning.",
+   "ws": [
+    [
+     "more uniform",
+     "factory dye is all the same"
+    ],
+    [
+     "no factory can reproduce",
+     "the differences are small and fine"
+    ]
+   ],
+   "others": {
+    "0": "The color changes are not about speed or surprise.",
+    "2": "\"Deliberate\" means intentional; the passage does not say the variations are planned.",
+    "3": "\"Obvious\" is nearly the opposite of subtle."
+   },
+   "rule": "Use contrast in the paragraph (here, \"more uniform\" factory dye) to work out a word's meaning.",
+   "trap": {
+    "bad": "obvious",
+    "badNote": "Variations are differences that people notice, so \"obvious\" seems to fit.",
+    "good": "delicate",
+    "goodNote": "Subtle = small and fine, hard to notice."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": "subtle"
+ },
+ {
+  "id": "R18-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author identify a principle shared by several different techniques?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 describes shibori, batik and adire, then states that all of them depend on the same principle of shielding areas from the vat.",
+  "ex": {
+   "hint": "\"each depends on the same principle\" → paragraph 3",
+   "evidence": "Although these methods differ in detail, each depends on the same principle: areas shielded from the vat remain pale",
+   "keys": [
+    "each depends on the same principle"
+   ],
+   "check": "Scan for words like \"same\" or \"principle\" that signal something shared.",
+   "why": "Paragraph 3 describes shibori, batik and adire, then states that all of them depend on the same principle of shielding areas from the vat.",
+   "ws": [
+    [
+     "the same principle",
+     "something shared by all the methods"
+    ],
+    [
+     "these methods differ in detail",
+     "several techniques are compared"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 lists different plants, but it does not state a shared principle for techniques.",
+    "1": "Paragraph 2 explains the chemistry of one process, not several techniques.",
+    "3": "Paragraph 4 compares natural and synthetic dye in trade, not shared techniques."
+   },
+   "rule": "For location questions, match the idea in the question to signal words in one paragraph, and check that the whole idea is there.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It explains the basic chemistry, which sounds like a \"principle\".",
+    "good": "Paragraph 3",
+    "goodNote": "It states the principle that links shibori, batik and adire."
+   }
+  },
+  "passage": "R18-P3",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and career of the architect Walter Gropius",
+   "The furniture and lamps designed by Bauhaus students",
+   "The aims, development, and closing of an influential design school",
+   "The conflict between German artists and the National Socialists"
+  ],
+  "answer": 2,
+  "explanation": "The passage follows the Bauhaus from its founding ideas through its teaching methods and its move to Dessau to its closing in 1933, so it is about the aims, development, and end of the school.",
+  "ex": {
+   "hint": "One topic per paragraph (founding idea, teaching, move to Dessau, closing) → the whole story of the school",
+   "evidence": "Few institutions have shaped the look of the modern world as profoundly as the Bauhaus, a German school of art and design that operated for only fourteen years.",
+   "keys": [
+    "the Bauhaus, a German school of art and design",
+    "operated for only fourteen years"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject they all share.",
+   "why": "The passage follows the Bauhaus from its founding ideas through its teaching methods and its move to Dessau to its closing in 1933, so it is about the aims, development, and end of the school.",
+   "ws": [
+    [
+     "operated for only fourteen years",
+     "the whole life span of the school is covered"
+    ],
+    [
+     "The curriculum reflected this conviction",
+     "a paragraph on how the school taught"
+    ],
+    [
+     "closed its doors in 1933",
+     "a paragraph on its end"
+    ]
+   ],
+   "others": {
+    "0": "Gropius appears in several paragraphs, but only as the school's founder and director; his life and later career are not the subject.",
+    "1": "Breuer's chairs and Brandt's lamps are named in one sentence as examples; this is too narrow.",
+    "3": "The National Socialists are mentioned only in paragraph 4 as the reason the school closed; this is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option built on one sentence or one person is too narrow.",
+   "trap": {
+    "bad": "The life and career of Walter Gropius",
+    "badNote": "Gropius is the name that appears most often, so the option looks central.",
+    "good": "The aims, development, and closing of the school",
+    "goodNote": "Each paragraph is about the Bauhaus itself; Gropius is only part of its story."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"profoundly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "briefly",
+   "deeply",
+   "openly",
+   "unexpectedly"
+  ],
+  "answer": 1,
+  "explanation": "The sentence says few schools have influenced modern design as strongly as the Bauhaus, so \"profoundly\" means deeply or to a great extent.",
+  "ex": {
+   "hint": "\"shaped the look of the modern world as profoundly as\" → to a great degree → deeply",
+   "evidence": "Few institutions have shaped the look of the modern world as profoundly as the Bauhaus",
+   "keys": [
+    "shaped the look of the modern world",
+    "profoundly"
+   ],
+   "check": "Ask how much the Bauhaus shaped the modern world, then find the option that expresses that degree.",
+   "why": "The sentence says few schools have influenced modern design as strongly as the Bauhaus, so \"profoundly\" means deeply or to a great extent.",
+   "ws": [
+    [
+     "Few institutions",
+     "the Bauhaus is special in how much it shaped design"
+    ],
+    [
+     "shaped the look of the modern world",
+     "a strong, lasting influence"
+    ]
+   ],
+   "others": {
+    "0": "\"Briefly\" matches \"only fourteen years\" later in the sentence, but that describes how long the school existed, not how strong its influence was.",
+    "2": "Nothing in the sentence is about doing something publicly; \"openly\" does not describe a degree of influence.",
+    "3": "The sentence does not say the influence was surprising; it says the influence was very great."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "briefly",
+    "badNote": "\"only fourteen years\" is in the same sentence, so a time word feels right.",
+    "good": "deeply",
+    "goodNote": "\"profoundly\" describes how much the school shaped the world, not how long."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": "profoundly"
+ },
+ {
+  "id": "R18-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fledgling\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "wealthy",
+   "conservative",
+   "newly established",
+   "celebrated"
+  ],
+  "answer": 2,
+  "explanation": "The Bauhaus had opened only in 1919, so it was still new; famous artists gave the young, newly established school a reputation it did not yet have.",
+  "ex": {
+   "hint": "A young school gains \"prestige\" from famous teachers → fledgling = new, not yet established",
+   "evidence": "Celebrated artists such as Paul Klee and Wassily Kandinsky joined the faculty, and their presence lent the fledgling school considerable prestige.",
+   "keys": [
+    "lent the fledgling school considerable prestige"
+   ],
+   "check": "Think about why a school would need famous artists to give it prestige.",
+   "why": "The Bauhaus had opened only in 1919, so it was still new; famous artists gave the young, newly established school a reputation it did not yet have.",
+   "ws": [
+    [
+     "founded in 1919",
+     "the school was young"
+    ],
+    [
+     "lent",
+     "the prestige came from outside, because the school had little of its own yet"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about the school being rich; in fact, its funding was later reduced.",
+    "1": "The word \"conservative\" describes the regional government in paragraph 3, not the school, which rejected academic habits.",
+    "3": "\"Celebrated\" describes the artists, not the school; the school gained prestige because it was not yet famous."
+   },
+   "rule": "Use the logic of the sentence: if something is given prestige by others, it did not have much before, which points to the meaning of the word.",
+   "trap": {
+    "bad": "celebrated",
+    "badNote": "\"Celebrated\" is a word from the same sentence, so it looks connected.",
+    "good": "newly established",
+    "goodNote": "A school that needs others to lend it prestige is young and new."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": "fledgling"
+ },
+ {
+  "id": "R18-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in the phrase \"their presence\" in paragraph 2 refers to",
+  "options": [
+   "the specialized workshops",
+   "the masters of craft",
+   "Paul Klee and Wassily Kandinsky",
+   "the new students"
+  ],
+  "answer": 2,
+  "explanation": "The sentence says the famous artists joined the faculty and that their presence gave the school prestige, so \"their\" refers to Paul Klee and Wassily Kandinsky.",
+  "ex": {
+   "hint": "\"Klee and Kandinsky joined the faculty, and their presence lent ... prestige\" → the two artists",
+   "evidence": "Celebrated artists such as Paul Klee and Wassily Kandinsky joined the faculty, and their presence lent the fledgling school considerable prestige.",
+   "keys": [
+    "Paul Klee and Wassily Kandinsky",
+    "their presence"
+   ],
+   "check": "Look at the plural noun just before \"their\" in the same sentence.",
+   "why": "The sentence says the famous artists joined the faculty and that their presence gave the school prestige, so \"their\" refers to Paul Klee and Wassily Kandinsky.",
+   "ws": [
+    [
+     "Celebrated artists such as",
+     "the plural subject of the sentence"
+    ],
+    [
+     "joined the faculty",
+     "the artists' arrival is what gave prestige"
+    ]
+   ],
+   "others": {
+    "0": "The workshops are described in an earlier sentence; they did not join the faculty.",
+    "1": "The masters of craft are mentioned in the sentence before, but the prestige came from the celebrated artists who joined.",
+    "3": "New students are in the first part of the paragraph; students would not lend a school prestige by joining its faculty."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees with it in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "the masters of craft",
+    "badNote": "They are plural and close to the pronoun, in the sentence just before.",
+    "good": "Paul Klee and Wassily Kandinsky",
+    "goodNote": "Only the celebrated artists joined the faculty in the same sentence as \"their\"."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": "their presence"
+ },
+ {
+  "id": "R18-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, the preliminary course encouraged students to experiment with all of the following materials EXCEPT",
+  "options": [
+   "wood",
+   "stone",
+   "paper",
+   "glass"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists wood, paper, and glass as materials in the preliminary course; stone is never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "List in the text: \"wood, paper, and glass\" → stone is missing",
+   "evidence": "Every new student began with a preliminary course that stripped away academic habits and encouraged direct experimentation with color, form, and materials such as wood, paper, and glass.",
+   "keys": [
+    "materials such as wood, paper, and glass"
+   ],
+   "check": "Find the list of materials in paragraph 2 and tick off each option.",
+   "why": "The passage lists wood, paper, and glass as materials in the preliminary course; stone is never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "materials such as",
+     "a list of the materials follows"
+    ]
+   ],
+   "others": {
+    "0": "Wood is named in the list of materials.",
+    "2": "Paper is named in the list of materials.",
+    "3": "Glass is named in the list of materials."
+   },
+   "rule": "For NOT/EXCEPT questions, find the list in the passage and eliminate each option that is in it; the one left is the answer.",
+   "trap": {
+    "bad": "glass",
+    "badNote": "Glass is also a building material of the Dessau complex, so readers may think it belongs only there.",
+    "good": "stone",
+    "goodNote": "Stone is the only option that never appears in the list or anywhere else."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before 1925 the Bauhaus workshops mainly produced",
+  "options": [
+   "designs intended for factory production",
+   "buildings of glass, steel, and concrete",
+   "prototypes of tubular steel furniture",
+   "individual objects made by hand"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the move brought a change of emphasis: the workshops increasingly made prototypes instead of unique handmade objects, so before 1925 they mostly made individual handmade items.",
+  "ex": {
+   "hint": "\"Rather than producing unique handmade objects, ... increasingly\" → before the change: handmade objects",
+   "evidence": "Rather than producing unique handmade objects, the workshops increasingly developed prototypes that manufacturers could reproduce in large quantities at modest cost.",
+   "keys": [
+    "Rather than producing unique handmade objects",
+    "increasingly"
+   ],
+   "check": "Find the sentence that describes the change after the move, then think about what came before it.",
+   "why": "The passage says the move brought a change of emphasis: the workshops increasingly made prototypes instead of unique handmade objects, so before 1925 they mostly made individual handmade items.",
+   "ws": [
+    [
+     "a decisive change in emphasis",
+     "something was different after the move"
+    ],
+    [
+     "Rather than",
+     "the old practice is contrasted with the new one"
+    ],
+    [
+     "increasingly",
+     "the new practice grew after 1925"
+    ]
+   ],
+   "others": {
+    "0": "Designs for factory production are what the workshops turned to after the move; this reverses the time order.",
+    "1": "The glass, steel, and concrete complex was designed by Gropius in Dessau, not made by the workshops before 1925.",
+    "2": "Breuer's tubular steel chairs are given as examples of the later, industrial work, not the earlier work."
+   },
+   "rule": "An inference answer is not stated directly but must follow from the text; contrast words such as \"rather than\" and \"increasingly\" often show what was true before a change.",
+   "trap": {
+    "bad": "designs intended for factory production",
+    "badNote": "Factory production is the main idea of the paragraph, so it feels like the answer.",
+    "good": "individual objects made by hand",
+    "goodNote": "The question asks about before 1925; factory designs came after the move."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the Bauhaus move to Dessau in 1925?",
+  "options": [
+   "Its original building in Weimar had been destroyed.",
+   "Gropius wanted the school closer to factories that used its designs.",
+   "The National Socialists had ordered it to leave Weimar.",
+   "An unfriendly regional government had cut its funding."
+  ],
+  "answer": 3,
+  "explanation": "The passage states that the school relocated while facing hostility from a conservative regional government that had reduced its funding; \"unfriendly\" restates \"hostility\" and \"cut\" restates \"reduced\".",
+  "ex": {
+   "hint": "\"facing hostility from a conservative regional government that had reduced its funding\" → the reason",
+   "evidence": "In 1925, facing hostility from a conservative regional government that had reduced its funding, the Bauhaus relocated to the industrial city of Dessau.",
+   "keys": [
+    "facing hostility",
+    "had reduced its funding"
+   ],
+   "check": "Find 1925 in paragraph 3 and read the phrase that explains the move.",
+   "why": "The passage states that the school relocated while facing hostility from a conservative regional government that had reduced its funding; \"unfriendly\" restates \"hostility\" and \"cut\" restates \"reduced\".",
+   "ws": [
+    [
+     "facing hostility",
+     "the cause of the move is given"
+    ],
+    [
+     "reduced its funding",
+     "the government took money away"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says any Weimar building was destroyed.",
+    "1": "Dessau is called an industrial city, but the passage does not give nearness to factories as the reason for moving.",
+    "2": "The National Socialists appear only in paragraph 4, in connection with the school's closing in 1933."
+   },
+   "rule": "For a stated detail, find the exact place in the passage and choose the option that restates it in other words; reject options that add reasons the passage does not give.",
+   "trap": {
+    "bad": "Gropius wanted the school closer to factories",
+    "badNote": "\"industrial city\" and the later focus on manufacturing make this sound logical.",
+    "good": "An unfriendly regional government had cut its funding",
+    "goodNote": "The passage gives hostility and reduced funding as the reason, nothing else."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, who moved the Bauhaus to Berlin?",
+  "options": [
+   "Ludwig Mies van der Rohe",
+   "Walter Gropius",
+   "Hannes Meyer",
+   "Marcel Breuer"
+  ],
+  "answer": 0,
+  "explanation": "The relative clause \"who moved it to Berlin\" follows the name Ludwig Mies van der Rohe, the last director, so he moved the school.",
+  "ex": {
+   "hint": "\"then by Ludwig Mies van der Rohe, who moved it to Berlin\" → \"who\" = Mies",
+   "evidence": "After Gropius resigned in 1928, the school was directed first by Hannes Meyer and then by Ludwig Mies van der Rohe, who moved it to Berlin in a final attempt to keep it alive.",
+   "keys": [
+    "Ludwig Mies van der Rohe, who moved it to Berlin"
+   ],
+   "check": "Find Berlin in paragraph 4 and see which name comes directly before \"who moved it\".",
+   "why": "The relative clause \"who moved it to Berlin\" follows the name Ludwig Mies van der Rohe, the last director, so he moved the school.",
+   "ws": [
+    [
+     "first by ... and then by",
+     "two directors in time order"
+    ],
+    [
+     "who moved it to Berlin",
+     "the clause describes the name just before it"
+    ]
+   ],
+   "others": {
+    "1": "Gropius had already resigned in 1928; he moved the school to Dessau, not Berlin.",
+    "2": "Hannes Meyer was the first director after Gropius, but the move to Berlin is linked to the next director.",
+    "3": "Marcel Breuer is mentioned only as a designer of tubular steel chairs in paragraph 3."
+   },
+   "rule": "In a sentence with several names, a \"who\" clause describes the name directly before it.",
+   "trap": {
+    "bad": "Hannes Meyer",
+    "badNote": "Meyer is in the same clause and is named first as a director.",
+    "good": "Ludwig Mies van der Rohe",
+    "goodNote": "\"who moved it to Berlin\" comes right after Mies's name."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"Denounced\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "ignored",
+   "condemned",
+   "funded",
+   "investigated"
+  ],
+  "answer": 1,
+  "explanation": "Calling the school a source of subversive ideas is a harsh public accusation that led to its closing, so \"denounced\" means condemned.",
+  "ex": {
+   "hint": "Called \"a source of foreign and subversive ideas\" and then closed → publicly attacked → condemned",
+   "evidence": "Denounced by the National Socialists as a source of foreign and subversive ideas, the Bauhaus closed its doors in 1933.",
+   "keys": [
+    "Denounced",
+    "a source of foreign and subversive ideas",
+    "closed its doors"
+   ],
+   "check": "Look at what the National Socialists called the school and what happened to it next.",
+   "why": "Calling the school a source of subversive ideas is a harsh public accusation that led to its closing, so \"denounced\" means condemned.",
+   "ws": [
+    [
+     "subversive",
+     "a negative label, an accusation"
+    ],
+    [
+     "closed its doors",
+     "the result was hostile action"
+    ]
+   ],
+   "others": {
+    "0": "The school was not ignored; it was given a strong negative label and then closed.",
+    "2": "Giving money is the opposite of the hostile treatment described; the school closed.",
+    "3": "\"Investigated\" means examined; the sentence describes an open accusation, not a study of the school."
+   },
+   "rule": "When a word is unfamiliar, use the tone of the surrounding words (positive or negative) and the result that follows to choose its meaning.",
+   "trap": {
+    "bad": "investigated",
+    "badNote": "Investigating sounds like something a government would do to a suspicious school.",
+    "good": "condemned",
+    "goodNote": "The label \"subversive\" is an attack, not an examination."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": "Denounced"
+ },
+ {
+  "id": "R18-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how former Bauhaus teachers spread its methods in other countries",
+   "why the National Socialists objected to modern art",
+   "how the Dessau building was designed and constructed",
+   "what students studied in the preliminary course"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by saying the school's influence did not end and that its emigrant teachers would pass on its approach, so the next paragraph most likely explains how they did this abroad.",
+  "ex": {
+   "hint": "Last sentence: teachers emigrated and \"would transmit the Bauhaus approach\" → next: how they spread it abroad",
+   "evidence": "Many of its teachers emigrated, and in the countries that received them, they would transmit the Bauhaus approach to an entirely new generation of designers.",
+   "keys": [
+    "Many of its teachers emigrated",
+    "would transmit the Bauhaus approach"
+   ],
+   "check": "Read the last sentence of the passage and ask what idea it introduces but does not yet develop.",
+   "why": "The passage ends by saying the school's influence did not end and that its emigrant teachers would pass on its approach, so the next paragraph most likely explains how they did this abroad.",
+   "ws": [
+    [
+     "paradoxically, did not end its influence",
+     "a new idea about the school's lasting influence"
+    ],
+    [
+     "would transmit",
+     "future action that has not been described yet"
+    ]
+   ],
+   "others": {
+    "1": "The National Socialists' view is mentioned only briefly as a reason for the closing; the final sentence moves away from it.",
+    "2": "The Dessau building was already discussed in paragraph 3; the passage has moved on to later events.",
+    "3": "The preliminary course was already described in paragraph 2."
+   },
+   "rule": "For a following-topic question, the last sentence usually introduces the next topic; reject topics the passage has already covered.",
+   "trap": {
+    "bad": "why the National Socialists objected to modern art",
+    "badNote": "The National Socialists appear in the final paragraph, so they seem to be the current topic.",
+    "good": "how former Bauhaus teachers spread its methods",
+    "goodNote": "The very last sentence points forward to the emigrant teachers."
+   }
+  },
+  "passage": "R18-P4",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "A Japanese building tradition that joins timbers without metal fasteners, and its advantages",
+   "The history of two famous religious sites, Ise and Horyu-ji, in premodern Japan",
+   "The reasons Japanese carpenters replaced iron nails with modern steel connectors",
+   "The hand tools that Japanese carpenters use to cut intricate wooden joints"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces nail-free joinery, and paragraphs 2-4 give its reasons and benefits (climate, earthquakes, repair), so the passage as a whole is about this tradition and its advantages.",
+  "ex": {
+   "hint": "Every paragraph → joints without nails: what they are, why used, earthquakes, repair",
+   "evidence": "held together not by nails or metal brackets but by the precise interlocking of the wood itself",
+   "keys": [
+    "not by nails or metal brackets",
+    "precise interlocking of the wood itself"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Paragraph 1 introduces nail-free joinery, and paragraphs 2-4 give its reasons and benefits (climate, earthquakes, repair), so the passage as a whole is about this tradition and its advantages.",
+   "ws": [
+    [
+     "Several circumstances encouraged",
+     "paragraph 2 gives reasons for the tradition"
+    ],
+    [
+     "most celebrated advantage",
+     "paragraph 3 gives a benefit"
+    ],
+    [
+     "also rendered buildings remarkably amenable to repair",
+     "paragraph 4 adds another benefit"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: Ise and Horyu-ji are only examples in paragraphs 3 and 4.",
+    "2": "Reversed: the passage says the joints avoid metal; steel connectors are only mentioned as a modern contrast.",
+    "3": "Tools are never described in the passage."
+   },
+   "rule": "A main-idea answer must cover every paragraph, not just one example or detail.",
+   "trap": {
+    "bad": "The history of Ise and Horyu-ji",
+    "badNote": "These proper names stand out and seem important.",
+    "good": "Nail-free joinery and its advantages",
+    "goodNote": "The sites appear only as examples supporting the larger topic."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"discerned\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "altered",
+   "measured",
+   "protected",
+   "perceived"
+  ],
+  "answer": 3,
+  "explanation": "Once the joint is assembled, its inner shape is hidden, so it cannot be seen or noticed, which is the meaning of \"perceived.\"",
+  "ex": {
+   "hint": "\"cannot be discerned once ... assembled\" → hidden inside → cannot be seen",
+   "evidence": "some so intricate that their internal geometry cannot be discerned once the pieces have been assembled",
+   "keys": [
+    "internal geometry cannot be discerned"
+   ],
+   "check": "Ask what happens to the inside shape of a joint when the pieces are put together.",
+   "why": "Once the joint is assembled, its inner shape is hidden, so it cannot be seen or noticed, which is the meaning of \"perceived.\"",
+   "ws": [
+    [
+     "internal geometry",
+     "the hidden inside shape"
+    ],
+    [
+     "once the pieces have been assembled",
+     "the joint is closed, so the inside is out of view"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says the geometry cannot be changed; the point is that it is hidden.",
+    "1": "\"Measured\" fits geometry loosely, but the sentence is about being hidden from view, not about measuring.",
+    "2": "\"Protected\" does not fit \"cannot be ___\"; the joint is not said to be unprotected."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "measured",
+    "badNote": "\"Geometry\" suggests measurement.",
+    "good": "perceived",
+    "goodNote": "\"Internal\" + \"once assembled\" shows the problem is seeing it."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": "discerned"
+ },
+ {
+  "id": "R18-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"scarce\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "durable",
+   "rare",
+   "valuable",
+   "heavy"
+  ],
+  "answer": 1,
+  "explanation": "\"Whereas\" contrasts iron with \"abundant\" timber, so iron was the opposite of abundant, that is, hard to find or rare.",
+  "ex": {
+   "hint": "\"scarce\" ... \"whereas\" ... \"abundant timber\" → opposite of abundant → rare",
+   "evidence": "Iron was comparatively scarce and costly in premodern Japan, whereas the archipelago's forests supplied abundant timber",
+   "keys": [
+    "scarce",
+    "whereas",
+    "abundant timber"
+   ],
+   "check": "Look at the contrast word \"whereas\" and the word on the other side of it.",
+   "why": "\"Whereas\" contrasts iron with \"abundant\" timber, so iron was the opposite of abundant, that is, hard to find or rare.",
+   "ws": [
+    [
+     "whereas",
+     "contrast: the two sides have opposite meanings"
+    ],
+    [
+     "abundant",
+     "the opposite of scarce"
+    ]
+   ],
+   "others": {
+    "0": "Durability of iron is not the point of the contrast with abundant timber.",
+    "2": "\"Costly\" comes right after \"scarce\" and means valuable, but \"scarce\" is about quantity, not price.",
+    "3": "Weight is never discussed."
+   },
+   "rule": "Contrast signals such as whereas, but and by contrast often give the opposite of the tested word.",
+   "trap": {
+    "bad": "valuable",
+    "badNote": "It matches \"costly,\" the next word in the same phrase.",
+    "good": "rare",
+    "goodNote": "\"Scarce\" is paired against \"abundant,\" so it is about amount."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": "scarce"
+ },
+ {
+  "id": "R18-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"that grip it\" in paragraph 2 refers to",
+  "options": [
+   "the nail",
+   "the beam",
+   "the surrounding wood",
+   "the humid climate"
+  ],
+  "answer": 0,
+  "explanation": "The nail is driven into the beam, so the beam's fibers grip the nail; if the nail splits those fibers, it loses its hold.",
+  "ex": {
+   "hint": "\"the nail may work loose or split the very fibers that grip it\" → the fibers hold the nail",
+   "evidence": "the nail may work loose or split the very fibers that grip it",
+   "keys": [
+    "the nail",
+    "fibers that grip it"
+   ],
+   "check": "Ask what the wood fibers are holding tightly.",
+   "why": "The nail is driven into the beam, so the beam's fibers grip the nail; if the nail splits those fibers, it loses its hold.",
+   "ws": [
+    [
+     "a nail driven into a beam",
+     "the nail sits inside the wood"
+    ],
+    [
+     "the very fibers",
+     "the wood's fibers that hold the nail"
+    ]
+   ],
+   "others": {
+    "1": "The fibers are part of the beam; they cannot grip the beam itself.",
+    "2": "The surrounding wood is what the fibers belong to, not what they hold.",
+    "3": "Fibers cannot grip a climate; the climate is the cause of the problem."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun and keep the one that makes sense with the verb.",
+   "trap": {
+    "bad": "the beam",
+    "badNote": "The beam is a nearby noun in the same sentence.",
+    "good": "the nail",
+    "goodNote": "The fibers of the beam grip the nail driven into it."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": "that grip it"
+ },
+ {
+  "id": "R18-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 2 as a reason Japanese carpenters relied on wood alone?",
+  "options": [
+   "Iron was expensive and difficult to obtain.",
+   "Suitable timber was plentiful in the forests.",
+   "Laws restricted the use of metal in temples.",
+   "Moisture could damage metal fasteners."
+  ],
+  "answer": 2,
+  "explanation": "The paragraph gives the cost and scarcity of iron, plentiful timber, and rust in a humid climate; it never mentions any law against metal.",
+  "ex": {
+   "hint": "Check each option in paragraph 2: cost of iron ✓, abundant timber ✓, humid climate/rust ✓, laws ✗",
+   "evidence": "Iron was comparatively scarce and costly in premodern Japan, whereas the archipelago's forests supplied abundant timber, notably the straight-grained hinoki cypress. Moreover, the country's humid climate posed a particular difficulty for metal fasteners: a nail driven into a beam tends to rust over time",
+   "keys": [
+    "scarce and costly",
+    "abundant timber",
+    "humid climate posed a particular difficulty for metal fasteners"
+   ],
+   "check": "Find the three reasons the paragraph gives, then spot the option that is not among them.",
+   "why": "The paragraph gives the cost and scarcity of iron, plentiful timber, and rust in a humid climate; it never mentions any law against metal.",
+   "ws": [
+    [
+     "Several circumstances",
+     "a list of reasons follows"
+    ],
+    [
+     "Moreover",
+     "adds another reason"
+    ]
+   ],
+   "others": {
+    "0": "Stated: iron was \"comparatively scarce and costly.\"",
+    "1": "Stated: the forests \"supplied abundant timber.\"",
+    "3": "Stated: the humid climate made nails \"rust over time.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Iron was expensive and difficult to obtain.",
+    "badNote": "Readers may not match 'scarce and costly' with 'expensive and difficult to obtain', so they think it is missing.",
+    "good": "Laws restricted the use of metal in temples.",
+    "goodNote": "Paragraph 2 gives only cost, supply and climate; no law is mentioned."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a wooden frame whose members were rigidly fixed would",
+  "options": [
+   "be easier to take apart and repair",
+   "flex more freely during a tremor",
+   "be more likely to break in a strong earthquake",
+   "last longer than the buildings at Horyu-ji"
+  ],
+  "answer": 2,
+  "explanation": "The joints survive tremors because they are not rigid and can flex; a rigidly fixed frame could not absorb that energy and so would be more likely to be damaged.",
+  "ex": {
+   "hint": "\"Because the members are not rigidly fixed\" → can flex → survives; rigid → cannot flex → breaks",
+   "evidence": "Because the members are not rigidly fixed, a frame assembled by joinery can flex slightly and dissipate some of the energy of a tremor, much as a woven basket yields under pressure without breaking",
+   "keys": [
+    "not rigidly fixed",
+    "can flex slightly",
+    "without breaking"
+   ],
+   "check": "Find what the passage says the non-rigid joints allow, then reverse it.",
+   "why": "The joints survive tremors because they are not rigid and can flex; a rigidly fixed frame could not absorb that energy and so would be more likely to be damaged.",
+   "ws": [
+    [
+     "Because",
+     "gives the cause of the benefit"
+    ],
+    [
+     "without breaking",
+     "what flexing prevents"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 4 links easy repair to having no fasteners to pry out; nothing says a rigidly fixed frame would be easier to take apart.",
+    "1": "Reversed: flexing is what the non-rigid frame does.",
+    "3": "The passage credits Horyu-ji's survival to flexible connections, so a rigid frame would not be expected to last longer."
+   },
+   "rule": "An inference must follow from the passage; reversing a stated cause-effect relation is a common way to infer.",
+   "trap": {
+    "bad": "flex more freely",
+    "badNote": "\"Flex\" is repeated from the passage.",
+    "good": "more likely to break",
+    "goodNote": "Only non-rigid members flex; rigid ones cannot yield."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, a decayed member of a joined building could be replaced easily because",
+  "options": [
+   "steel connectors held the new piece firmly in place",
+   "no fastener had to be removed first",
+   "the whole shrine was rebuilt every twenty years",
+   "power tools could cut an exact copy quickly"
+  ],
+  "answer": 1,
+  "explanation": "The passage says a decayed piece could be pulled out and replaced since there was no nail or other fastener to pry out first.",
+  "ex": {
+   "hint": "\"Since no fastener had to be pried out\" → reason → easy replacement",
+   "evidence": "Since no fastener had to be pried out, a decayed member could be withdrawn and replaced with a freshly cut copy",
+   "keys": [
+    "Since no fastener had to be pried out",
+    "replaced with a freshly cut copy"
+   ],
+   "check": "Look for the cause word \"Since\" near \"decayed member.\"",
+   "why": "The passage says a decayed piece could be pulled out and replaced since there was no nail or other fastener to pry out first.",
+   "ws": [
+    [
+     "Since",
+     "introduces the reason"
+    ],
+    [
+     "pried out",
+     "removed with force"
+    ]
+   ],
+   "others": {
+    "0": "Steel connectors are a modern contrast, not part of traditional joinery.",
+    "2": "The Ise rebuilding is a separate example of passing on skills, not the reason a single member could be replaced.",
+    "3": "The passage contrasts power tools with joints cut by hand; they are not the reason."
+   },
+   "rule": "For stated-detail questions, find the sentence with the key words and match its meaning, not just its words.",
+   "trap": {
+    "bad": "power tools cut copies",
+    "badNote": "\"Freshly cut copy\" and \"power tools\" both appear in paragraph 4.",
+    "good": "no fastener to remove",
+    "goodNote": "The cause is given right after \"Since.\""
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author compare a building frame to an everyday object?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "In paragraph 3 the author says a joined frame flexes \"much as a woven basket yields,\" comparing it to a common household object.",
+  "ex": {
+   "hint": "\"much as a woven basket yields\" → comparison → paragraph 3",
+   "evidence": "much as a woven basket yields under pressure without breaking",
+   "keys": [
+    "much as a woven basket"
+   ],
+   "check": "Scan for comparison signals such as \"like\" or \"much as.\"",
+   "why": "In paragraph 3 the author says a joined frame flexes \"much as a woven basket yields,\" comparing it to a common household object.",
+   "ws": [
+    [
+     "much as",
+     "signals a comparison"
+    ],
+    [
+     "woven basket",
+     "the everyday object"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 compares two kinds of joints, not a frame and an object.",
+    "1": "Paragraph 2 contrasts nails with joints; no everyday object is used as a comparison.",
+    "3": "Paragraph 4 mentions furniture makers, but it does not compare a frame to an object."
+   },
+   "rule": "For location questions, scan for the signal words of the function asked about (comparison, example, definition) and note the paragraph.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "\"Furniture\" looks like an everyday object.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 uses a comparison signal, \"much as.\""
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward traditional Japanese joinery can best be described as",
+  "options": [
+   "critical of its slowness",
+   "doubtful about its strength",
+   "indifferent to its future",
+   "appreciative of its ingenuity"
+  ],
+  "answer": 3,
+  "explanation": "The author praises the joints throughout with words like \"celebrated,\" \"ingenuity\" and \"remarkably,\" so the attitude is one of appreciation.",
+  "ex": {
+   "hint": "\"celebrated\", \"ingenuity\", \"remarkably\", \"renewed admiration\" → positive → appreciative",
+   "evidence": "Builders of Buddhist pagodas exploited this property with particular ingenuity",
+   "keys": [
+    "particular ingenuity"
+   ],
+   "check": "Collect the evaluative words the author uses about the joints and their makers.",
+   "why": "The author praises the joints throughout with words like \"celebrated,\" \"ingenuity\" and \"remarkably,\" so the attitude is one of appreciation.",
+   "ws": [
+    [
+     "most celebrated advantage",
+     "positive judgment"
+    ],
+    [
+     "remarkably amenable to repair",
+     "praise"
+    ],
+    [
+     "renewed admiration",
+     "the work is admired"
+    ]
+   ],
+   "others": {
+    "0": "\"Painstaking\" shows care, but the author never criticizes the work as slow.",
+    "1": "The author credits the joints with surviving earthquakes, so there is no doubt about their strength.",
+    "2": "The author notes with interest that the craft continues and is admired abroad; that is not indifference."
+   },
+   "rule": "For tone questions, base the answer on the author's own evaluative words across the passage, not on one fact.",
+   "trap": {
+    "bad": "critical of its slowness",
+    "badNote": "\"Painstaking\" and \"by hand\" suggest slow work.",
+    "good": "appreciative",
+    "goodNote": "The author's word choices are consistently positive."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
+ },
+ {
+  "id": "R18-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the Grand Shrine at Ise in paragraph 4?",
+  "options": [
+   "To illustrate how repeated rebuilding has helped carpenters pass on their skills",
+   "To identify one of the oldest wooden buildings that still survive in the world",
+   "To contrast hand-cut joints with the steel connectors used in modern buildings",
+   "To show that entire buildings were often moved to new locations in the past"
+  ],
+  "answer": 0,
+  "explanation": "The author says the regular rebuilding of Ise has acted as \"a living school\" where each generation teaches the next, so it illustrates how the skills are preserved.",
+  "ex": {
+   "hint": "Ise \"rebuilt ... every twenty years\" → \"living school\" → skills passed to next generation",
+   "evidence": "has served as a living school in which each generation of carpenters transmits its techniques to the next",
+   "keys": [
+    "living school",
+    "transmits its techniques to the next"
+   ],
+   "check": "Read the rest of the Ise sentence to see what point the example makes.",
+   "why": "The author says the regular rebuilding of Ise has acted as \"a living school\" where each generation teaches the next, so it illustrates how the skills are preserved.",
+   "ws": [
+    [
+     "ritually rebuilt at intervals of roughly twenty years",
+     "repeated rebuilding"
+    ],
+    [
+     "living school",
+     "a place where skills are taught"
+    ]
+   ],
+   "others": {
+    "1": "The oldest wooden buildings are those at Horyu-ji in paragraph 3, not Ise.",
+    "2": "Steel connectors appear in the next sentence, but the Ise example is not used to make that contrast.",
+    "3": "Moving a building is mentioned only as possible \"in principle\"; Ise is said to be rebuilt, not moved, and nothing says this was done often."
+   },
+   "rule": "For author's-purpose questions, ask what point the example supports in its own sentence and paragraph.",
+   "trap": {
+    "bad": "buildings were moved",
+    "badNote": "The sentence before Ise mentions reassembling a structure elsewhere.",
+    "good": "skills passed on",
+    "goodNote": "The Ise sentence itself ends with techniques transmitted to the next generation."
+   }
+  },
+  "passage": "R18-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -44782,6 +47236,56 @@ const lrPassages = {
    "Subsequent investigations using electronic mail and the records of online platforms have largely corroborated Milgram's intuition, and some have reported even shorter average distances. Because a virus, a rumor, or an innovation can travel along the same shortcuts that link far-flung communities, the structure of social networks helps determine how swiftly such phenomena diffuse, a consideration that now informs research in fields as diverse as epidemiology and marketing."
   ],
   "n": 5
+ },
+ "R18-P1": {
+  "title": "How glassblowing works",
+  "paragraphs": [
+   "Glassblowing is the craft of shaping melted glass by filling it with air. The technique probably began in the eastern Mediterranean region around the first century B.C. and soon spread throughout the Roman world. Before its invention, glass vessels were made slowly, often by pouring hot glass into molds or by building it up around a core. Blowing allowed workers to produce thin, light containers much more quickly and cheaply. As a result, glass became common in ordinary homes instead of remaining a luxury reserved for the wealthy.",
+   "The process begins in a furnace, where a mixture of sand, soda, and lime is heated until it melts into a thick, glowing liquid. The glassblower dips one end of a long, hollow metal pipe into the furnace and turns it slowly, gathering a small ball of molten glass on the tip. This ball is called a gather. The worker then rolls the glass on a flat table called a marver, which slightly cools the outer layer and evens the shape. Next, the glassblower blows gently through the pipe, and a bubble forms inside the glass.",
+   "Shaping the bubble requires constant motion. Because hot glass sags under its own weight, the glassblower must keep rotating the pipe at all times. Simple tools, such as wooden blocks, metal tweezers called jacks, and pads of wet newspaper, are used to stretch, narrow, and smooth the form. Glass stiffens as it cools, so the piece is frequently returned to a second furnace to be reheated. Larger works may require several gathers and the help of an assistant.",
+   "The final step is easy to forget, but it is essential. A finished object cannot simply be left on a table to cool, because the outside would harden faster than the inside, and the resulting stress could cause the glass to crack. Instead, it is placed in an oven called an annealer, where the temperature is lowered gradually over many hours. Only then is the glass strong enough to use. Experienced glassblowers therefore consider patience as important as speed."
+  ],
+  "n": 1
+ },
+ "R18-P2": {
+  "title": "The Arts and Crafts Movement",
+  "paragraphs": [
+   "In the middle of the nineteenth century, British shops were filled with goods produced by machines. Factories could turn out furniture, fabrics, and household ornaments quickly and cheaply, but many critics felt that these products were poorly made and covered with clumsy decoration. The Arts and Crafts movement arose as a protest against this situation. Its members believed that everyday objects should be both useful and beautiful, and that they should be made by hand with skill and care.",
+   "The writer John Ruskin supplied many of the movement's ideas. He admired the craftsmen of the Middle Ages, who, in his view, took pleasure in their work and expressed themselves freely through it. Modern factory labor, he argued, reduced workers to parts of a machine. William Morris, a designer and poet, put these ideas into practice. In 1861 he and several friends founded a firm that produced wallpaper, textiles, stained glass, and furniture. Morris studied old techniques such as hand weaving and natural dyeing, and his patterns of flowers, leaves, and birds are still popular today.",
+   "The movement took its name from the Arts and Crafts Exhibition Society, which was formed in London in the late 1880s to display decorative work alongside paintings and sculpture. Its supporters rejected the common view that a chair or a bowl was less important than a picture on a wall. For them, the designer and the maker were ideally the same person, and the value of an object lay partly in the labor that went into it.",
+   "However, the movement faced a difficulty that it never fully solved. Because handmade goods took a long time to produce, they were expensive, and only wealthy customers could afford them. Morris himself complained that he spent his life serving the luxury of the rich. Nevertheless, the movement changed attitudes toward design and encouraged new schools of craft training. Its ideas also spread beyond Britain, and by the end of the century designers in the United States were adapting them to American tastes."
+  ],
+  "n": 2
+ },
+ "R18-P3": {
+  "title": "Indigo dyeing around the world",
+  "paragraphs": [
+   "Of all the natural dyes used to color textiles, few have traveled as widely or been prized as highly as indigo. Its deep blue has been found on fabrics thousands of years old, and the dye was known in ancient India, Egypt, China, and the Americas. Remarkably, the same color came from several unrelated plants: species of Indigofera in the tropics, a plant called woad in Europe, and a relative of buckwheat in Japan.",
+   "Whatever its source, indigo poses a peculiar challenge. The leaves contain not the blue pigment itself but a colorless compound, which is released when they are soaked in water and allowed to ferment. The resulting pigment is insoluble in water, so it cannot simply be boiled into cloth the way many other dyes are. Instead, dyers prepare a vat in which bacteria or chemicals remove oxygen from the pigment and convert it into a soluble, yellowish-green form. Fabric dipped into this bath and lifted into the air emerges green but turns blue within minutes, as oxygen returns the dye to its insoluble state, locking it inside the fibers. Repeated dipping produces progressively darker shades.",
+   "Over the centuries, communities developed distinctive ways of using this process to create patterns. In Japan, artisans practiced shibori, binding, folding, or stitching fabric so that parts of it would resist the dye. Javanese batik makers applied hot wax to cloth before dipping it, and Yoruba women in what is now Nigeria painted starch paste onto cotton to produce the cloth known as adire. Although these methods differ in detail, each depends on the same principle: areas shielded from the vat remain pale, leaving a design against a blue ground.",
+   "Indigo was also a major commodity in world trade. When large quantities began arriving in Europe from India, growers of woad protested, and some governments tried to restrict the import of the foreign dye. By the eighteenth century, indigo was being grown on plantations in the Americas, often by enslaved laborers. The trade collapsed after chemists learned to manufacture the dye in the late nineteenth century. Synthetic indigo, which is chemically identical to the natural pigment, was cheaper and more uniform, and it now colors most of the world's blue jeans. Nevertheless, small workshops in many regions continue the older methods, valued as much for their cultural meaning as for the subtle variations in color that no factory can reproduce."
+  ],
+  "n": 3
+ },
+ "R18-P4": {
+  "title": "The Bauhaus school of design",
+  "paragraphs": [
+   "Few institutions have shaped the look of the modern world as profoundly as the Bauhaus, a German school of art and design that operated for only fourteen years. It was founded in 1919 in the city of Weimar by the architect Walter Gropius, who merged an existing academy of fine arts with a school of arts and crafts. Gropius believed that the traditional separation between the artist and the craftsman was artificial and harmful. In the school's founding manifesto, he urged painters, sculptors, and architects to return to the workshop and to collaborate on a single ultimate goal, which he identified as the building.",
+   "The curriculum reflected this conviction. Every new student began with a preliminary course that stripped away academic habits and encouraged direct experimentation with color, form, and materials such as wood, paper, and glass. Only after completing this introduction did students enter one of the specialized workshops, which included weaving, pottery, metalwork, cabinetmaking, and wall painting. Each workshop was initially supervised jointly by two instructors: a \"master of form,\" usually a painter, and a \"master of craft,\" a skilled artisan responsible for technique. Celebrated artists such as Paul Klee and Wassily Kandinsky joined the faculty, and their presence lent the fledgling school considerable prestige.",
+   "In 1925, facing hostility from a conservative regional government that had reduced its funding, the Bauhaus relocated to the industrial city of Dessau. There Gropius designed a new complex of glass, steel, and concrete whose unornamented facades embodied the school's principles. The move accompanied a decisive change in emphasis. Rather than producing unique handmade objects, the workshops increasingly developed prototypes that manufacturers could reproduce in large quantities at modest cost. Marcel Breuer's chairs of bent tubular steel and Marianne Brandt's lamps and tea sets are well-known examples of this effort to reconcile artistic quality with industrial production.",
+   "Political pressures, however, never disappeared. After Gropius resigned in 1928, the school was directed first by Hannes Meyer and then by Ludwig Mies van der Rohe, who moved it to Berlin in a final attempt to keep it alive. Denounced by the National Socialists as a source of foreign and subversive ideas, the Bauhaus closed its doors in 1933. Its dissolution, paradoxically, did not end its influence. Many of its teachers emigrated, and in the countries that received them, they would transmit the Bauhaus approach to an entirely new generation of designers."
+  ],
+  "n": 4
+ },
+ "R18-P5": {
+  "title": "Japanese wood joinery without nails",
+  "paragraphs": [
+   "For more than a thousand years, Japanese carpenters have erected temples, houses, and furniture in which the principal members are held together not by nails or metal brackets but by the precise interlocking of the wood itself. This tradition of joinery, refined over generations of apprenticeship, is commonly divided into two broad families. Tsugite are joints that lengthen a member by uniting two pieces end to end, whereas shiguchi connect timbers that meet at an angle, as where a beam rests upon a post. Within each family, craftsmen devised hundreds of variations, some so intricate that their internal geometry cannot be discerned once the pieces have been assembled.",
+   "Several circumstances encouraged this reliance on wood alone. Iron was comparatively scarce and costly in premodern Japan, whereas the archipelago's forests supplied abundant timber, notably the straight-grained hinoki cypress. Moreover, the country's humid climate posed a particular difficulty for metal fasteners: a nail driven into a beam tends to rust over time, and as the surrounding wood swells and shrinks with the seasons, the nail may work loose or split the very fibers that grip it. A well-cut joint, by contrast, permits the timbers to move in concert, so that seasonal expansion tightens rather than weakens the connection.",
+   "Perhaps the most celebrated advantage of such joints, however, is their behavior during earthquakes. Because the members are not rigidly fixed, a frame assembled by joinery can flex slightly and dissipate some of the energy of a tremor, much as a woven basket yields under pressure without breaking. Builders of Buddhist pagodas exploited this property with particular ingenuity, and the survival of ancient structures such as those at Horyu-ji, which are counted among the oldest wooden buildings in the world, is often attributed in part to the resilience of their connections.",
+   "Joinery also rendered buildings remarkably amenable to repair. Since no fastener had to be pried out, a decayed member could be withdrawn and replaced with a freshly cut copy, and an entire structure could, in principle, be dismantled and reassembled elsewhere. The Grand Shrine at Ise, whose main sanctuaries have been ritually rebuilt at intervals of roughly twenty years for many centuries, has served as a living school in which each generation of carpenters transmits its techniques to the next. Today, although power tools and steel connectors have become ubiquitous, a small number of master carpenters continue to cut these joints by hand, and their painstaking work has attracted renewed admiration from architects and furniture makers abroad."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -45829,6 +48333,64 @@ const readingPackages = [
    "R17-P5-08",
    "R17-P5-09",
    "R17-P5-10"
+  ]
+ },
+ {
+  "id": 318,
+  "label": "Reading 18",
+  "name": "Reading 18 — Crafts & Design",
+  "section": "reading",
+  "questionIds": [
+   "R18-P1-01",
+   "R18-P1-02",
+   "R18-P1-03",
+   "R18-P1-04",
+   "R18-P1-05",
+   "R18-P1-06",
+   "R18-P1-07",
+   "R18-P1-08",
+   "R18-P1-09",
+   "R18-P1-10",
+   "R18-P2-01",
+   "R18-P2-02",
+   "R18-P2-03",
+   "R18-P2-04",
+   "R18-P2-05",
+   "R18-P2-06",
+   "R18-P2-07",
+   "R18-P2-08",
+   "R18-P2-09",
+   "R18-P2-10",
+   "R18-P3-01",
+   "R18-P3-02",
+   "R18-P3-03",
+   "R18-P3-04",
+   "R18-P3-05",
+   "R18-P3-06",
+   "R18-P3-07",
+   "R18-P3-08",
+   "R18-P3-09",
+   "R18-P3-10",
+   "R18-P4-01",
+   "R18-P4-02",
+   "R18-P4-03",
+   "R18-P4-04",
+   "R18-P4-05",
+   "R18-P4-06",
+   "R18-P4-07",
+   "R18-P4-08",
+   "R18-P4-09",
+   "R18-P4-10",
+   "R18-P5-01",
+   "R18-P5-02",
+   "R18-P5-03",
+   "R18-P5-04",
+   "R18-P5-05",
+   "R18-P5-06",
+   "R18-P5-07",
+   "R18-P5-08",
+   "R18-P5-09",
+   "R18-P5-10"
   ]
  }
 ];
