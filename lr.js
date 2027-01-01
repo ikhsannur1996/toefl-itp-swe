@@ -67786,6 +67786,2360 @@ const lrQuestions = [
   },
   "passage": "R27-P5",
   "highlight": null
+ },
+ {
+  "id": "R28-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life cycle of the moth that produces silk",
+   "The reasons Romans bought luxury goods from China",
+   "How silk is made and how it spread from China to other lands",
+   "The religions and ideas exchanged between distant cultures"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1 and 2 explain where silk comes from and how it is produced, and paragraphs 3 and 4 explain how it was traded along the Silk Road and how its production spread, so the passage covers both the making and the spread of silk.",
+  "ex": {
+   "hint": "Subject shared by all four paragraphs → silk: how it is made and how it traveled",
+   "evidence": "Merchants carried it west along a network of trade routes later called the Silk Road.",
+   "keys": [
+    "carried it west",
+    "the Silk Road"
+   ],
+   "check": "Look at the first sentence of each paragraph and find the one subject they all share.",
+   "why": "Paragraphs 1 and 2 explain where silk comes from and how it is produced, and paragraphs 3 and 4 explain how it was traded along the Silk Road and how its production spread, so the passage covers both the making and the spread of silk.",
+   "ws": [
+    [
+     "Producing silk",
+     "the making of silk"
+    ],
+    [
+     "carried it west",
+     "the movement of silk"
+    ]
+   ],
+   "others": {
+    "0": "The silkworm's life cycle appears only in paragraph 1; it is background, not the main subject.",
+    "1": "Rome is mentioned once in paragraph 3 as the end of the route; Roman buying habits are not discussed.",
+    "3": "Religions and ideas are listed only in the last sentence of the passage; they are a detail."
+   },
+   "rule": "A main idea answer must cover all the paragraphs. Reject options that match only one paragraph or a single detail.",
+   "trap": {
+    "bad": "The life cycle of the moth",
+    "badNote": "It comes first in the passage, so it seems to be the topic.",
+    "good": "How silk is made and spread",
+    "goodNote": "Every paragraph is about silk; the moth only introduces it."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"constant\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "continuous",
+   "careful",
+   "slow",
+   "occasional"
+  ],
+  "answer": 0,
+  "explanation": "The caterpillar keeps eating for several weeks without a break until it is ready to change, so \"constant\" means continuous.",
+  "ex": {
+   "hint": "\"constant\" + feeding for several weeks before the change → without stopping",
+   "evidence": "After several weeks of constant feeding, the caterpillar is ready to change into an adult moth.",
+   "keys": [
+    "constant feeding"
+   ],
+   "check": "Read the sentence before it: the silkworm eats almost nothing but mulberry leaves, for weeks.",
+   "why": "The caterpillar keeps eating for several weeks without a break until it is ready to change, so \"constant\" means continuous.",
+   "ws": [
+    [
+     "several weeks of",
+     "a long, unbroken period"
+    ]
+   ],
+   "others": {
+    "1": "\"Careful\" describes how something is done, not how often; the sentence is about the feeding never stopping.",
+    "2": "\"Slow\" describes speed; nothing in the sentence says the caterpillar eats slowly.",
+    "3": "\"Occasional\" means now and then, which is the opposite of constant."
+   },
+   "rule": "For vocabulary questions, put each option into the sentence and keep the one that fits the meaning of the whole context.",
+   "trap": {
+    "bad": "occasional",
+    "badNote": "It is a frequency word like \"constant,\" so it looks related.",
+    "good": "continuous",
+    "goodNote": "\"Constant\" means happening all the time, not once in a while."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": "constant"
+ },
+ {
+  "id": "R28-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fine\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "excellent",
+   "costly",
+   "pure",
+   "thin"
+  ],
+  "answer": 3,
+  "explanation": "Workers join several strands because one strand alone is too thin and weak, so \"fine\" here means thin.",
+  "ex": {
+   "hint": "\"too fine to use alone\" + strands twisted together to be strong → very thin",
+   "evidence": "Because a single strand is too fine to use alone, several strands are twisted together to form a thread strong enough for weaving.",
+   "keys": [
+    "too fine to use alone",
+    "strong enough"
+   ],
+   "check": "Notice the contrast: one strand is too fine, so several are joined to make a strong thread.",
+   "why": "Workers join several strands because one strand alone is too thin and weak, so \"fine\" here means thin.",
+   "ws": [
+    [
+     "too fine",
+     "a problem with size"
+    ],
+    [
+     "strong enough",
+     "the strands are joined to add thickness"
+    ]
+   ],
+   "others": {
+    "0": "\"Excellent\" is the everyday meaning of \"fine,\" but an excellent strand would not need to be combined with others.",
+    "1": "Cost is not discussed in this sentence; the problem is the strand's size and strength.",
+    "2": "\"Pure\" does not explain why a strand is too weak to use alone."
+   },
+   "rule": "A familiar word can have a less common meaning. Check which meaning the rest of the sentence supports.",
+   "trap": {
+    "bad": "excellent",
+    "badNote": "\"Fine\" often means very good in everyday English.",
+    "good": "thin",
+    "goodNote": "The sentence says several strands must be joined to be strong enough."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": "fine"
+ },
+ {
+  "id": "R28-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"They\" in paragraph 2 refers to",
+  "options": [
+   "the cocoons",
+   "workers",
+   "the insects",
+   "several strands"
+  ],
+  "answer": 1,
+  "explanation": "The word \"then\" continues the steps begun by \"Workers first heat,\" and only people can find the loose end and unwind the thread, so \"They\" means the workers.",
+  "ex": {
+   "hint": "\"They then find ... and unwind\" → people doing the work",
+   "evidence": "Workers first heat the cocoons in hot water or steam, which kills the insect inside and softens the natural gum that holds the thread together. They then find the loose end of the thread and carefully unwind it.",
+   "keys": [
+    "Workers first heat",
+    "They then find"
+   ],
+   "check": "Look back to the sentence before for a plural noun that can find and unwind a thread.",
+   "why": "The word \"then\" continues the steps begun by \"Workers first heat,\" and only people can find the loose end and unwind the thread, so \"They\" means the workers.",
+   "ws": [
+    [
+     "first",
+     "step one of a process"
+    ],
+    [
+     "then",
+     "the next step by the same doers"
+    ]
+   ],
+   "others": {
+    "0": "The cocoons are what the thread is unwound from; they cannot find or unwind anything.",
+    "2": "The insect inside has already been killed by the heat, and \"insect\" is singular in the passage.",
+    "3": "The strands are mentioned after \"They\" and are what the thread becomes, not who does the work."
+   },
+   "rule": "For reference questions, find the noun before the pronoun that agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "the cocoons",
+    "badNote": "\"Cocoons\" is the nearest plural noun.",
+    "good": "workers",
+    "goodNote": "Only people can find the loose end and unwind the thread."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": "They then"
+ },
+ {
+  "id": "R28-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a step in producing silk thread?",
+  "options": [
+   "Heating the cocoons in water or steam",
+   "Dyeing the thread in bright colors",
+   "Unwinding the thread from the cocoon",
+   "Twisting several strands together"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 describes heating, unwinding and twisting strands together, but it says nothing about giving the thread color, so dyeing is not mentioned.",
+  "ex": {
+   "hint": "Check each option against paragraph 2 → dyeing is never mentioned",
+   "evidence": "Workers first heat the cocoons in hot water or steam, which kills the insect inside and softens the natural gum that holds the thread together. They then find the loose end of the thread and carefully unwind it. Because a single strand is too fine to use alone, several strands are twisted together",
+   "keys": [
+    "heat the cocoons",
+    "unwind it",
+    "twisted together"
+   ],
+   "check": "Find the steps in paragraph 2 and tick off each option that appears there.",
+   "why": "Paragraph 2 describes heating, unwinding and twisting strands together, but it says nothing about giving the thread color, so dyeing is not mentioned.",
+   "ws": [
+    [
+     "first",
+     "the start of a list of steps"
+    ],
+    [
+     "then",
+     "the next step"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Workers first heat the cocoons in hot water or steam.\"",
+    "2": "Stated: \"find the loose end of the thread and carefully unwind it.\"",
+    "3": "Stated: \"several strands are twisted together to form a thread.\""
+   },
+   "rule": "For NOT/EXCEPT questions, three options are in the passage. Find each one; the option you cannot find is the answer.",
+   "trap": {
+    "bad": "Twisting several strands together",
+    "badNote": "It is the last step and easy to overlook.",
+    "good": "Dyeing the thread",
+    "goodNote": "Color is never mentioned anywhere in the passage."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that silk in Rome",
+  "options": [
+   "cost much more than it did in China",
+   "was made by Roman workers",
+   "was used mainly as money",
+   "was sold directly by Chinese merchants"
+  ],
+  "answer": 0,
+  "explanation": "If the price went up at every stop on the way west, silk had to be far more expensive in Rome, at the end of the route, than in China, where it started.",
+  "ex": {
+   "hint": "Price rose at every stop + only the wealthy in Rome could buy it → much more expensive at the end",
+   "evidence": "Instead, goods passed from one merchant to another, and the price of silk rose at every stop. By the time it reached Rome, silk was a luxury that only the wealthy could afford.",
+   "keys": [
+    "the price of silk rose at every stop",
+    "only the wealthy could afford"
+   ],
+   "check": "Find what happened to the price of silk as it moved from China toward Rome.",
+   "why": "If the price went up at every stop on the way west, silk had to be far more expensive in Rome, at the end of the route, than in China, where it started.",
+   "ws": [
+    [
+     "rose at every stop",
+     "a growing price"
+    ],
+    [
+     "By the time it reached Rome",
+     "the end of the journey"
+    ]
+   ],
+   "others": {
+    "1": "The passage says silk making stayed secret in China for a long time; nothing says Romans made it.",
+    "2": "Silk was used as payment in China, not in Rome; in Rome it was a luxury.",
+    "3": "The passage says few traders traveled the whole distance and goods passed between merchants, so Chinese sellers did not sell directly in Rome."
+   },
+   "rule": "An inference must follow from what the passage says. Combine two stated facts, and reject options that the passage contradicts.",
+   "trap": {
+    "bad": "was used mainly as money",
+    "badNote": "The passage says silk was used as payment.",
+    "good": "cost much more than in China",
+    "goodNote": "The price rose at every stop before Rome."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the story in paragraph 4, how were silkworm eggs taken to the Byzantine Empire?",
+  "options": [
+   "They were carried in bags of mulberry leaves",
+   "They were hidden inside hollow walking sticks",
+   "They were sent as a gift from a Chinese ruler",
+   "They were bought from merchants in Persia"
+  ],
+  "answer": 1,
+  "explanation": "The story says the monks smuggled the eggs by hiding them inside hollow walking sticks.",
+  "ex": {
+   "hint": "\"smuggled ... by hiding them inside hollow walking sticks\" → secret, hidden",
+   "evidence": "two monks smuggled silkworm eggs to the Byzantine Empire by hiding them inside hollow walking sticks",
+   "keys": [
+    "hiding them inside hollow walking sticks"
+   ],
+   "check": "Scan paragraph 4 for \"silkworm eggs\" and read how they were moved.",
+   "why": "The story says the monks smuggled the eggs by hiding them inside hollow walking sticks.",
+   "ws": [
+    [
+     "smuggled",
+     "moved secretly"
+    ],
+    [
+     "by hiding",
+     "the method used"
+    ]
+   ],
+   "others": {
+    "0": "Mulberry leaves are mentioned in paragraph 1 as the silkworm's food, not as a way to carry eggs.",
+    "2": "Silk was given to foreign rulers as a gift, but the eggs were smuggled, not given.",
+    "3": "Persia is named only as a place on the trade routes; no one bought eggs there."
+   },
+   "rule": "For stated detail questions, scan for the key words of the question, then read that sentence carefully. The answer restates it.",
+   "trap": {
+    "bad": "sent as a gift from a Chinese ruler",
+    "badNote": "Paragraph 3 says silk was a gift to foreign rulers.",
+    "good": "hidden in hollow walking sticks",
+    "goodNote": "\"Smuggled\" means moved in secret, not given openly."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the story about the two monks can best be described as",
+  "options": [
+   "admiring",
+   "disapproving",
+   "amused",
+   "cautious"
+  ],
+  "answer": 3,
+  "explanation": "The author calls it only a \"story\" and \"tale\" and says \"whether or not\" it is true, so the author repeats it without claiming it really happened, which is a cautious attitude.",
+  "ex": {
+   "hint": "\"one well-known story\" + \"Whether or not the tale is true\" → not sure it happened",
+   "evidence": "Whether or not the tale is true, silk production gradually spread to other regions.",
+   "keys": [
+    "Whether or not the tale is true"
+   ],
+   "check": "Look for words that show how sure the author is about the story.",
+   "why": "The author calls it only a \"story\" and \"tale\" and says \"whether or not\" it is true, so the author repeats it without claiming it really happened, which is a cautious attitude.",
+   "ws": [
+    [
+     "well-known story",
+     "something told, not proven"
+    ],
+    [
+     "Whether or not",
+     "uncertainty"
+    ]
+   ],
+   "others": {
+    "0": "The author does not praise the monks; the story is reported, not celebrated.",
+    "1": "No words criticize the monks or their smuggling.",
+    "2": "Nothing suggests the author finds the story funny; it is told in a neutral, factual way."
+   },
+   "rule": "For tone questions, find the author's own words of judgment or doubt, and choose the option that matches their strength.",
+   "trap": {
+    "bad": "admiring",
+    "badNote": "Smuggling eggs in walking sticks sounds clever and bold.",
+    "good": "cautious",
+    "goodNote": "\"Whether or not the tale is true\" shows doubt."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 4 about China?",
+  "options": [
+   "It stopped trading silk with the West",
+   "It sent monks to teach silk making abroad",
+   "It eventually lost complete control over silk making",
+   "It began to buy silk from the Byzantine Empire"
+  ],
+  "answer": 2,
+  "explanation": "Once the secret left China and silk production spread to other regions, China was no longer the only place that could make silk, so it lost its complete control.",
+  "ex": {
+   "hint": "Secret did not stay in China + production spread to other regions → China was no longer the only maker",
+   "evidence": "The secret of silk making did not stay in China forever.",
+   "keys": [
+    "did not stay in China forever"
+   ],
+   "check": "Compare paragraph 3 (China guarded the method) with paragraph 4 (the secret did not stay in China).",
+   "why": "Once the secret left China and silk production spread to other regions, China was no longer the only place that could make silk, so it lost its complete control.",
+   "ws": [
+    [
+     "did not stay",
+     "a change from the earlier situation"
+    ],
+    [
+     "gradually spread",
+     "others began to produce"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says China stopped trading; it says only that others also began to make silk.",
+    "1": "The monks smuggled eggs out secretly; nothing suggests China sent them to teach.",
+    "3": "Nothing in the passage says China bought silk from anyone."
+   },
+   "rule": "For inference questions, choose the option that must be true from the passage, not one that only might be true.",
+   "trap": {
+    "bad": "It sent monks to teach silk making abroad",
+    "badNote": "Monks and silk making appear together in paragraph 4.",
+    "good": "It lost complete control over silk making",
+    "goodNote": "The secret spread, so China was no longer the only maker."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": null
+ },
+ {
+  "id": "R28-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"spices, paper, new religions, and new ideas\" in paragraph 4?",
+  "options": [
+   "To show that the routes carried more than fabric",
+   "To list goods that were more valuable than silk",
+   "To explain why silk prices rose along the way",
+   "To name products that China made in secret"
+  ],
+  "answer": 0,
+  "explanation": "The sentence before the list says the Silk Road carried far more than fabric, and the list gives examples of those other things, including religions and ideas.",
+  "ex": {
+   "hint": "\"Yet the Silk Road carried far more than fabric\" → the list gives examples",
+   "evidence": "Yet the Silk Road carried far more than fabric. Along with silk, travelers exchanged spices, paper, new religions, and new ideas",
+   "keys": [
+    "carried far more than fabric",
+    "Along with silk"
+   ],
+   "check": "Read the sentence just before the list; it states the point the list supports.",
+   "why": "The sentence before the list says the Silk Road carried far more than fabric, and the list gives examples of those other things, including religions and ideas.",
+   "ws": [
+    [
+     "Yet",
+     "a new point that adds to the topic"
+    ],
+    [
+     "Along with",
+     "items in addition to silk"
+    ]
+   ],
+   "others": {
+    "1": "The passage never compares the value of these goods with silk.",
+    "2": "Rising silk prices are explained in paragraph 3 by goods passing between many merchants, not by this list.",
+    "3": "Only the method of making silk is described as a secret; the list is about things travelers exchanged."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in the paragraph. Look at the sentence it supports.",
+   "trap": {
+    "bad": "To list goods more valuable than silk",
+    "badNote": "The list contains famous trade goods.",
+    "good": "To show the routes carried more than fabric",
+    "goodNote": "The sentence before says the Silk Road carried far more than fabric."
+   }
+  },
+  "passage": "R28-P1",
+  "highlight": "spices, paper, new religions, and new ideas"
+ },
+ {
+  "id": "R28-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The life and later career of Eli Whitney",
+   "The differences between two varieties of cotton",
+   "The rise of textile mills in Britain and New England",
+   "The invention of the cotton gin and its effects on the South"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 sets up the seed problem, paragraph 2 describes the gin, and paragraphs 3 and 4 explain its economic and social effects on the South, so the gin and its effects cover the whole passage.",
+  "ex": {
+   "hint": "Main idea → cover the whole passage: problem (P1), machine (P2), consequences (P3-4)",
+   "evidence": "The consequences were far greater than Whitney could have foreseen.",
+   "keys": [
+    "The consequences were far greater"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what links all of them.",
+   "why": "Paragraph 1 sets up the seed problem, paragraph 2 describes the gin, and paragraphs 3 and 4 explain its economic and social effects on the South, so the gin and its effects cover the whole passage.",
+   "ws": [
+    [
+     "consequences",
+     "the passage moves from the invention to its results"
+    ],
+    [
+     "devised a machine to solve this problem",
+     "the gin is the center of the passage"
+    ]
+   ],
+   "others": {
+    "0": "Whitney appears only in paragraph 2, and his later career is not discussed at all.",
+    "1": "The two varieties are compared only in paragraph 1 as background.",
+    "2": "The mills are mentioned only briefly, in paragraph 1 and the last sentence."
+   },
+   "rule": "A main idea answer must cover every paragraph. Options about one person, one paragraph or one passing mention are too narrow.",
+   "trap": {
+    "bad": "The life and later career of Eli Whitney",
+    "badNote": "Whitney's name is the most famous name in the passage, so it feels like the topic.",
+    "good": "The gin and its effects on the South",
+    "goodNote": "Most of the passage is about what the machine did and what followed from it."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"tedious\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "dangerous",
+   "delicate",
+   "monotonous",
+   "costly"
+  ],
+  "answer": 2,
+  "explanation": "Picking seeds out one by one all day is dull and repetitive, which is what \"monotonous\" means; \"tedious\" is paired with \"slow\" to describe that kind of boring work.",
+  "ex": {
+   "hint": "\"slow and tedious work\" → dull, repetitive work",
+   "evidence": "Separating them by hand was slow and tedious work; a laborer might clean only about a pound of fiber a day.",
+   "keys": [
+    "slow and tedious work"
+   ],
+   "check": "Look at the word paired with it (\"slow\") and the example that follows.",
+   "why": "Picking seeds out one by one all day is dull and repetitive, which is what \"monotonous\" means; \"tedious\" is paired with \"slow\" to describe that kind of boring work.",
+   "ws": [
+    [
+     "slow and",
+     "a second adjective with a similar feeling"
+    ],
+    [
+     "only about a pound of fiber a day",
+     "shows the work was long and repetitive"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence suggests the work could hurt anyone.",
+    "1": "\"Delicate\" describes something easily damaged, not boring work.",
+    "3": "The sentence is about time and effort, not about money."
+   },
+   "rule": "For vocabulary in context, use nearby words such as a paired adjective or an example, then test each option in the sentence.",
+   "trap": {
+    "bad": "costly",
+    "badNote": "Slow work can seem expensive, so test takers add an idea the sentence does not state.",
+    "good": "monotonous",
+    "goodNote": "\"slow and tedious\" describes dull, repetitive work."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": "tedious"
+ },
+ {
+  "id": "R28-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"devised\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "purchased",
+   "tested",
+   "described",
+   "invented"
+  ],
+  "answer": 3,
+  "explanation": "The rest of the paragraph calls the gin \"his invention\" and describes how he designed it, so \"devised\" means \"invented.\"",
+  "ex": {
+   "hint": "\"devised a machine to solve this problem\" → created something new",
+   "evidence": "Eli Whitney, a young Yale graduate visiting a Georgia plantation, devised a machine to solve this problem.",
+   "keys": [
+    "devised a machine"
+   ],
+   "check": "Ask what a person does with a new machine \"to solve this problem.\"",
+   "why": "The rest of the paragraph calls the gin \"his invention\" and describes how he designed it, so \"devised\" means \"invented.\"",
+   "ws": [
+    [
+     "his invention",
+     "confirms that he created the machine"
+    ]
+   ],
+   "others": {
+    "0": "Whitney did not buy the machine; it did not exist before he made it.",
+    "1": "Testing comes after a machine exists; the sentence is about creating it.",
+    "2": "The paragraph describes the gin, but \"devised\" is what Whitney did, not what the author does."
+   },
+   "rule": "Replace the word with each option. Only one fits the sentence and agrees with later clues in the paragraph.",
+   "trap": {
+    "bad": "described",
+    "badNote": "The paragraph goes on to describe the gin, so this word seems related.",
+    "good": "invented",
+    "goodNote": "Later the passage calls it \"his invention.\""
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": "devised"
+ },
+ {
+  "id": "R28-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the fibers",
+   "the slots",
+   "the teeth",
+   "the seeds"
+  ],
+  "answer": 3,
+  "explanation": "The seeds could not pass through the slots, so the seeds dropped off; the fibers were pulled through and then brushed off the teeth.",
+  "ex": {
+   "hint": "\"too small for the seeds to pass, so they fell away\" → the seeds fell away",
+   "evidence": "The slots were too small for the seeds to pass, so they fell away, and a rotating brush then swept the cleaned lint off the teeth.",
+   "keys": [
+    "too small for the seeds to pass",
+    "they fell away"
+   ],
+   "check": "Find the plural noun just before \"they\" that could logically \"fall away.\"",
+   "why": "The seeds could not pass through the slots, so the seeds dropped off; the fibers were pulled through and then brushed off the teeth.",
+   "ws": [
+    [
+     "so",
+     "shows the result: what could not pass fell away"
+    ]
+   ],
+   "others": {
+    "0": "The fibers were pulled through the slots and later brushed off the teeth; they did not fall away.",
+    "1": "The slots are part of the fixed grate; they cannot fall away.",
+    "2": "The teeth stay on the cylinder; the brush sweeps lint off them."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and choose the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "the slots",
+    "badNote": "\"The slots\" is the subject of the sentence, so it looks like the natural antecedent.",
+    "good": "the seeds",
+    "goodNote": "Only the seeds, blocked by the slots, would fall away."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": "they fell away"
+ },
+ {
+  "id": "R28-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a part of Whitney's cotton gin?",
+  "options": [
+   "A pair of wooden rollers",
+   "A cylinder with wire teeth",
+   "A crank turned by a worker",
+   "A rotating brush"
+  ],
+  "answer": 0,
+  "explanation": "The passage names a cylinder with wire teeth, a crank, a metal grate and a rotating brush, but it never mentions rollers.",
+  "ex": {
+   "hint": "NOT question → find the three parts in paragraph 2; the one left over is the answer",
+   "evidence": "consisted of a wooden cylinder fitted with rows of wire teeth. As a worker turned a crank, the teeth dragged the fibers through narrow slots in a metal grate. The slots were too small for the seeds to pass, so they fell away, and a rotating brush then swept the cleaned lint off the teeth.",
+   "keys": [
+    "a wooden cylinder fitted with rows of wire teeth",
+    "a worker turned a crank",
+    "a rotating brush"
+   ],
+   "check": "Read the description of the gin in paragraph 2 and tick off each part.",
+   "why": "The passage names a cylinder with wire teeth, a crank, a metal grate and a rotating brush, but it never mentions rollers.",
+   "ws": [
+    [
+     "consisted of",
+     "introduces the parts of the machine"
+    ]
+   ],
+   "others": {
+    "1": "The gin \"consisted of a wooden cylinder fitted with rows of wire teeth.\"",
+    "2": "\"As a worker turned a crank\" names the crank.",
+    "3": "\"A rotating brush then swept the cleaned lint off the teeth.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage. The three that are there are wrong answers; the one missing is correct.",
+   "trap": {
+    "bad": "A cylinder with wire teeth",
+    "badNote": "A turning cylinder seems like a roller, so readers think rollers are mentioned and cross out the cylinder instead.",
+    "good": "A pair of wooden rollers",
+    "goodNote": "The passage names one cylinder with teeth, never a pair of rollers."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Whitney's patent",
+  "options": [
+   "did not effectively stop others from using his design",
+   "was granted before he built his first machine",
+   "covered both the short-staple and long-staple varieties",
+   "made him one of the wealthiest men in Georgia"
+  ],
+  "answer": 0,
+  "explanation": "A patent is meant to stop copying, yet many planters still built their own gins and Whitney earned little, so the patent clearly did not protect his design well.",
+  "ex": {
+   "hint": "patent in 1794 + \"many planters built their own versions\" → the patent did not protect him well",
+   "evidence": "Whitney obtained a patent in 1794, but he earned relatively little from his invention, because the design was easy to copy and many planters built their own versions.",
+   "keys": [
+    "earned relatively little",
+    "many planters built their own versions"
+   ],
+   "check": "Connect the patent with what happened afterwards in the same sentence.",
+   "why": "A patent is meant to stop copying, yet many planters still built their own gins and Whitney earned little, so the patent clearly did not protect his design well.",
+   "ws": [
+    [
+     "but",
+     "contrast: he had a patent, yet he earned little"
+    ],
+    [
+     "because",
+     "gives the reason he earned little"
+    ]
+   ],
+   "others": {
+    "1": "He built the gin in 1793 and got the patent in 1794, so the patent came after the machine.",
+    "2": "The passage says nothing about what the patent covered.",
+    "3": "The passage says he \"earned relatively little,\" the opposite of great wealth."
+   },
+   "rule": "An inference must follow from facts stated in the passage. Reject options that add new facts or contradict the text.",
+   "trap": {
+    "bad": "made him one of the wealthiest men in Georgia",
+    "badNote": "A famous, useful invention seems as if it must have made its inventor rich.",
+    "good": "did not effectively stop others",
+    "goodNote": "Copies were built anyway, and he earned little."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, after the cotton gin came into use, planters",
+  "options": [
+   "returned to growing mainly long-staple cotton",
+   "spread cotton across the interior and into western lands",
+   "needed far fewer workers on their plantations",
+   "stopped selling raw cotton to other countries"
+  ],
+  "answer": 1,
+  "explanation": "The passage states directly that planters spread short-staple cotton across the interior and then into new western lands.",
+  "ex": {
+   "hint": "\"planters spread the crop across the interior ... and later into newly acquired lands to the west\"",
+   "evidence": "Because short-staple cotton could now be processed profitably, planters spread the crop across the interior of the South and later into newly acquired lands to the west.",
+   "keys": [
+    "planters spread the crop across the interior of the South",
+    "newly acquired lands to the west"
+   ],
+   "check": "Scan paragraph 3 for the word \"planters\" and read what they did.",
+   "why": "The passage states directly that planters spread short-staple cotton across the interior and then into new western lands.",
+   "ws": [
+    [
+     "Because",
+     "gives the reason for the spread of cotton"
+    ]
+   ],
+   "others": {
+    "0": "Planters grew more short-staple cotton, the kind the gin could clean.",
+    "2": "The gin \"greatly increased the demand for workers\"; it did not reduce it.",
+    "3": "The United States became \"the world's leading supplier of raw cotton,\" so it sold more, not less."
+   },
+   "rule": "For stated detail questions, find the key word in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "needed far fewer workers",
+    "badNote": "The gin \"reduced the work of cleaning cotton,\" so it seems to save labor.",
+    "good": "spread cotton across the interior and west",
+    "goodNote": "The gin saved cleaning work but led to much more planting and picking."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author mention the forced movement of enslaved people?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "The last sentence of paragraph 3 describes how enslaved people were forcibly moved from the Upper South to the Deep South.",
+  "ex": {
+   "hint": "\"forcibly moved from the Upper South\" → paragraph 3",
+   "evidence": "Many enslaved people were forcibly moved from the Upper South to new cotton plantations in the Deep South, often separated from their families.",
+   "keys": [
+    "forcibly moved"
+   ],
+   "check": "Scan each paragraph for a word meaning \"forced\" or \"moved.\"",
+   "why": "The last sentence of paragraph 3 describes how enslaved people were forcibly moved from the Upper South to the Deep South.",
+   "ws": [
+    [
+     "forcibly moved",
+     "the forced movement of people"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes cotton varieties and the seed problem; slavery is not mentioned.",
+    "1": "Paragraph 2 describes Whitney and how the gin worked.",
+    "3": "Paragraph 4 mentions slavery and the divisions before the Civil War, but not the movement of people."
+   },
+   "rule": "For location questions, look for a word in the passage that matches the idea in the question, then check the other paragraphs to be sure.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "Paragraph 4 also talks about slavery, so readers choose it without checking the details.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 describes people being forcibly moved."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why did the cotton gin increase the demand for enslaved labor?",
+  "options": [
+   "Operating its crank required many workers at once.",
+   "It could be used only on large coastal plantations.",
+   "It made cotton profitable, so more workers were needed to plant and pick it.",
+   "It was too expensive for farmers to buy without borrowing."
+  ],
+  "answer": 2,
+  "explanation": "The gin made short-staple cotton profitable, so planters grew much more of it, and growing more cotton meant more people were needed to plant and pick it.",
+  "ex": {
+   "hint": "\"reduced the work of cleaning\" but \"increased the demand for workers to plant and pick it\"",
+   "evidence": "Although the gin reduced the work of cleaning cotton, it greatly increased the demand for workers to plant and pick it.",
+   "keys": [
+    "reduced the work of cleaning cotton",
+    "increased the demand for workers to plant and pick it"
+   ],
+   "check": "Find the sentence in paragraph 3 that links the gin to the demand for workers.",
+   "why": "The gin made short-staple cotton profitable, so planters grew much more of it, and growing more cotton meant more people were needed to plant and pick it.",
+   "ws": [
+    [
+     "Although",
+     "contrast: less cleaning work, but more field work"
+    ],
+    [
+     "processed profitably",
+     "why planters grew more cotton"
+    ]
+   ],
+   "others": {
+    "0": "The passage says one person could clean many times more cotton, so the gin itself needed few workers.",
+    "1": "Long-staple cotton was the coastal crop; the gin made interior short-staple cotton profitable.",
+    "3": "The passage says nothing about the gin's price; many planters simply built their own."
+   },
+   "rule": "For \"why\" detail questions, find the cause-and-effect words in the passage and match the option to that exact cause.",
+   "trap": {
+    "bad": "Operating its crank required many workers at once.",
+    "badNote": "The crank is a part of the gin, so readers link the machine itself to the need for labor.",
+    "good": "More cotton meant more planting and picking.",
+    "goodNote": "The demand was for field work, not for running the machine."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "Whitney's later inventions and business ventures",
+   "the growth of cotton textile factories in New England",
+   "the events that ended the Civil War",
+   "the differences between upland and long-staple cotton"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by introducing a new idea, that Southern cotton was changing New England's factories, so the next paragraph would most likely develop that idea.",
+  "ex": {
+   "hint": "last sentence → \"transforming the factories of New England\" → next paragraph",
+   "evidence": "Meanwhile, Southern cotton was also transforming the factories of New England.",
+   "keys": [
+    "transforming the factories of New England"
+   ],
+   "check": "Read the final sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by introducing a new idea, that Southern cotton was changing New England's factories, so the next paragraph would most likely develop that idea.",
+   "ws": [
+    [
+     "Meanwhile",
+     "signals a shift to a related new topic"
+    ],
+    [
+     "also",
+     "adds a new area affected by cotton"
+    ]
+   ],
+   "others": {
+    "0": "Whitney's later life is not mentioned anywhere near the end of the passage.",
+    "2": "The Civil War is mentioned only as something that came later; the last sentence turns to New England.",
+    "3": "The two varieties were already covered in paragraph 1."
+   },
+   "rule": "For a following-topic question, the last sentence of the passage is the key: it usually introduces the subject of the next paragraph.",
+   "trap": {
+    "bad": "the events that ended the Civil War",
+    "badNote": "The Civil War is mentioned in the final paragraph, so it seems like the next step.",
+    "good": "New England's cotton factories",
+    "goodNote": "The very last sentence points to New England."
+   }
+  },
+  "passage": "R28-P2",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How Levi Strauss built a wholesale business in San Francisco",
+   "Why denim became the favorite fabric of Western miners",
+   "How patent laws shaped the American clothing industry",
+   "How riveted work pants were invented and later became fashion"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains how Strauss and Davis created riveted work pants in the 1870s and then how those pants changed from work clothing into fashion in the twentieth century.",
+  "ex": {
+   "hint": "Origins (P1) → merchant + tailor (P2) → rivets + patent (P3) → work wear to fashion (P4)",
+   "evidence": "Their story brings together two immigrants, a merchant and a tailor, whose partnership in the 1870s produced one of the most durable designs in the history of clothing",
+   "keys": [
+    "two immigrants, a merchant and a tailor",
+    "one of the most durable designs"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one idea that runs from paragraph 1 to paragraph 4.",
+   "why": "The passage explains how Strauss and Davis created riveted work pants in the 1870s and then how those pants changed from work clothing into fashion in the twentieth century.",
+   "ws": [
+    [
+     "Their story brings together",
+     "introduces the topic of the whole passage"
+    ],
+    [
+     "In the twentieth century, however",
+     "the last part: the move from work wear to fashion"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: Strauss's business is only the background in paragraph 2.",
+    "1": "Too narrow: denim and miners appear only in paragraph 4.",
+    "2": "Too broad: only one patent is mentioned, and the passage never discusses patent law in general."
+   },
+   "rule": "The main idea must cover the whole passage, not just the detail of one paragraph.",
+   "trap": {
+    "bad": "How Levi Strauss built a wholesale business",
+    "badNote": "Strauss's name is the most famous one, so it feels like the topic.",
+    "good": "The invention of riveted work pants and their rise to fashion",
+    "goodNote": "Only this covers paragraphs 1 through 4."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"rugged\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "colorful",
+   "tough",
+   "borrowed",
+   "stylish"
+  ],
+  "answer": 1,
+  "explanation": "Clothing made for laborers had to survive heavy use, so \"rugged\" means tough.",
+  "ex": {
+   "hint": "rugged → strong enough for hard use",
+   "evidence": "yet they began as rugged work clothing for laborers in the American West",
+   "keys": [
+    "rugged work clothing",
+    "laborers"
+   ],
+   "check": "Look at who wore the clothing and what it was for: laborers doing hard work.",
+   "why": "Clothing made for laborers had to survive heavy use, so \"rugged\" means tough.",
+   "ws": [
+    [
+     "laborers",
+     "hard physical work needs strong clothing"
+    ],
+    [
+     "yet they began as",
+     "contrast between fashion today and work wear then"
+    ]
+   ],
+   "others": {
+    "0": "Color has nothing to do with work clothing that must last; the sentence is about strength, not appearance.",
+    "2": "Nothing suggests the clothing was taken from someone else.",
+    "3": "The word \"yet\" contrasts today's fashionable use with the work-wear origin, so \"stylish\" reverses the meaning."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the whole sentence, including contrast words like \"yet\".",
+   "trap": {
+    "bad": "stylish",
+    "badNote": "Jeans are fashionable today, so the word seems to fit the topic.",
+    "good": "tough",
+    "goodNote": "\"yet\" shows the origin was the opposite of today's fashion: work wear for laborers."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": "rugged"
+ },
+ {
+  "id": "R28-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"scattered\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "hidden",
+   "closed",
+   "spread",
+   "crowded"
+  ],
+  "answer": 2,
+  "explanation": "Shops located here and there across several states are spread out over a large area.",
+  "ex": {
+   "hint": "scattered across → spread over a wide area",
+   "evidence": "it supplied fabric, blankets, and clothing to small shops scattered across the western states",
+   "keys": [
+    "small shops scattered across the western states"
+   ],
+   "check": "Look at the phrase that follows: \"across the western states\".",
+   "why": "Shops located here and there across several states are spread out over a large area.",
+   "ws": [
+    [
+     "across the western states",
+     "a wide area, many places"
+    ]
+   ],
+   "others": {
+    "0": "The shops were customers of a supplier; nothing suggests they were secret or hidden.",
+    "1": "The shops were buying goods, so they were open for business, not closed.",
+    "3": "\"Crowded\" means close together, the opposite of shops spread across many states."
+   },
+   "rule": "Use the words right after the target word; a phrase like \"across the western states\" often explains it.",
+   "trap": {
+    "bad": "crowded",
+    "badNote": "Many shops in one sentence can make you think of a crowded place.",
+    "good": "spread",
+    "goodNote": "\"across the western states\" means over a wide area, not close together."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": "scattered"
+ },
+ {
+  "id": "R28-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 2 about Jacob Davis?",
+  "options": [
+   "He had once worked as a clerk in Strauss's firm.",
+   "He was familiar with Strauss's company before they became partners.",
+   "He sold his finished pants in shops owned by Strauss.",
+   "He was the largest customer of Strauss's firm in Nevada."
+  ],
+  "answer": 1,
+  "explanation": "Davis was already a regular customer of the firm, so he knew the company before he wrote to Strauss and proposed the patent.",
+  "ex": {
+   "hint": "regularly bought cloth from Strauss's company → already knew the firm",
+   "evidence": "One of those customers was Jacob Davis, a tailor in Reno, Nevada, who regularly bought heavy cotton cloth from Strauss's company",
+   "keys": [
+    "One of those customers",
+    "regularly bought heavy cotton cloth"
+   ],
+   "check": "Find what paragraph 2 says Davis did before the patent story in paragraph 3 begins.",
+   "why": "Davis was already a regular customer of the firm, so he knew the company before he wrote to Strauss and proposed the patent.",
+   "ws": [
+    [
+     "regularly",
+     "an ongoing relationship, not a first contact"
+    ],
+    [
+     "One of those customers",
+     "Davis bought from the firm"
+    ]
+   ],
+   "others": {
+    "0": "Davis is called a tailor in Reno and a customer; nothing says he worked for the firm.",
+    "2": "The firm did not sell to the public and is described as a supplier to small shops, not as a shop owner.",
+    "3": "The passage says he was one customer; it gives no comparison with other customers."
+   },
+   "rule": "An inference must follow from what the passage states; reject options that add facts, numbers or comparisons the passage never gives.",
+   "trap": {
+    "bad": "He was the largest customer of Strauss's firm in Nevada.",
+    "badNote": "\"regularly bought\" and \"Nevada\" both appear, so it sounds supported.",
+    "good": "He already knew the company as a customer.",
+    "goodNote": "\"regularly bought\" proves a relationship, not size."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, how did Davis make the pants harder to tear?",
+  "options": [
+   "He sewed two layers of denim together.",
+   "He used strong thread from horse blankets.",
+   "He replaced the pockets with leather patches.",
+   "He fastened copper rivets at weak points."
+  ],
+  "answer": 3,
+  "explanation": "The passage says Davis strengthened the places where pants usually failed by adding small copper rivets.",
+  "ex": {
+   "hint": "reinforced ... with small copper rivets → metal rivets at the weak spots",
+   "evidence": "Davis reinforced the points where work pants typically failed, such as the corners of the pockets, with small copper rivets of the kind used on horse blankets",
+   "keys": [
+    "points where work pants typically failed",
+    "small copper rivets"
+   ],
+   "check": "Scan paragraph 3 for the verb that means \"made stronger\" and read what follows it.",
+   "why": "The passage says Davis strengthened the places where pants usually failed by adding small copper rivets.",
+   "ws": [
+    [
+     "reinforced",
+     "made stronger"
+    ],
+    [
+     "typically failed",
+     "the weak points"
+    ]
+   ],
+   "others": {
+    "0": "The passage never mentions sewing extra layers of cloth.",
+    "1": "Horse blankets are mentioned only to describe the kind of rivet, not a source of thread.",
+    "2": "The pockets were kept; their corners were strengthened, not replaced with leather."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning, not just a word it contains.",
+   "trap": {
+    "bad": "He used strong thread from horse blankets.",
+    "badNote": "\"horse blankets\" is copied from the sentence, so it looks right.",
+    "good": "Copper rivets at weak points",
+    "goodNote": "The rivets were \"of the kind used on horse blankets\"; blankets are only a comparison."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"one\" in paragraph 3 refers to",
+  "options": [
+   "an idea",
+   "a fee",
+   "a pair of pants",
+   "a patent"
+  ],
+  "answer": 3,
+  "explanation": "Davis could not pay for a patent alone, so he proposed that he and Strauss apply for a patent together; the next sentence confirms that they received one.",
+  "ex": {
+   "hint": "apply for one → apply for a patent",
+   "evidence": "unable to pay the fee for a patent on his own, Davis wrote to Strauss and proposed that they apply for one together",
+   "keys": [
+    "a patent",
+    "apply for one together"
+   ],
+   "check": "Ask what a person applies for, then look back for that noun in the same sentence.",
+   "why": "Davis could not pay for a patent alone, so he proposed that he and Strauss apply for a patent together; the next sentence confirms that they received one.",
+   "ws": [
+    [
+     "apply for",
+     "what you apply for: a patent"
+    ],
+    [
+     "received a United States patent",
+     "confirms the thing they applied for"
+    ]
+   ],
+   "others": {
+    "0": "The idea already existed; one does not apply for an idea, and \"the idea\" has \"the\", not \"a\".",
+    "1": "Davis could not pay the fee; people pay fees, they do not apply for them together.",
+    "2": "The pants were already made and popular; they did not apply for a pair of pants."
+   },
+   "rule": "Replace the pronoun with each option; the right noun makes sense in the sentence and agrees with the next sentence.",
+   "trap": {
+    "bad": "a fee",
+    "badNote": "\"fee\" is the noun closest to the phrase \"for a patent\", so it is tempting.",
+    "good": "a patent",
+    "goodNote": "You apply for a patent, and the next sentence says they received one."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": "one together"
+ },
+ {
+  "id": "R28-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of paragraph 3?",
+  "options": [
+   "It compares two accounts of who first designed work pants.",
+   "It states a general rule and then gives several examples.",
+   "It tells in order how a request led to an invention and a patent.",
+   "It lists the effects of the rivets in order of importance."
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 moves step by step from a customer's request, to the riveted pants, to their popularity, to the partnership and the 1873 patent.",
+  "ex": {
+   "hint": "request → rivets → popularity → letter → patent → move: a story in time order",
+   "evidence": "Around 1870, according to the usual account, a woman asked Davis to make a pair of pants that her husband, a laborer, could not easily tear apart. Davis reinforced the points where work pants typically failed, such as the corners of the pockets, with small copper rivets of the kind used on horse blankets. The pants proved so popular that other workers soon requested them. Recognizing that the idea was valuable but unable to pay the fee for a patent on his own, Davis wrote to Strauss and proposed that they apply for one together. Strauss agreed, and in 1873 the two men received a United States patent for the use of rivets to strengthen work clothing.",
+   "keys": [
+    "Around 1870",
+    "a woman asked Davis",
+    "Strauss agreed, and in 1873 the two men received a United States patent"
+   ],
+   "check": "Look at the time words and the first words of each sentence in paragraph 3.",
+   "why": "Paragraph 3 moves step by step from a customer's request, to the riveted pants, to their popularity, to the partnership and the 1873 patent.",
+   "ws": [
+    [
+     "Around 1870",
+     "the starting point in time"
+    ],
+    [
+     "in 1873",
+     "a later step"
+    ],
+    [
+     "Davis then moved",
+     "the next event in the sequence"
+    ]
+   ],
+   "others": {
+    "0": "\"according to the usual account\" gives one account only; no second version is compared.",
+    "1": "The paragraph tells one specific story; it does not state a general rule.",
+    "3": "The paragraph describes events, not a ranked list of the rivets' effects."
+   },
+   "rule": "To find how a paragraph is organized, follow its signal words (time words, contrast words, lists) from first sentence to last.",
+   "trap": {
+    "bad": "It compares two accounts of who first designed work pants.",
+    "badNote": "The phrase \"according to the usual account\" suggests other accounts exist.",
+    "good": "A story told in time order",
+    "goodNote": "Only one account is told, from 1870 to 1873 and after."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a group that valued the early waist overalls?",
+  "options": [
+   "Sailors",
+   "Miners",
+   "Farmers",
+   "Railroad workers"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 4 names miners, farmers and railroad workers; sailors are never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "List in paragraph 4: miners, farmers, railroad workers → sailors is missing",
+   "evidence": "Miners, farmers, and railroad workers valued them because they withstood hard wear far longer than ordinary trousers",
+   "keys": [
+    "Miners, farmers, and railroad workers"
+   ],
+   "check": "Find the list of workers in paragraph 4 and tick off each option.",
+   "why": "Paragraph 4 names miners, farmers and railroad workers; sailors are never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "valued them",
+     "introduces the group that liked the overalls"
+    ]
+   ],
+   "others": {
+    "1": "Miners are the first group named in paragraph 4.",
+    "2": "Farmers are named in the same list in paragraph 4.",
+    "3": "Railroad workers complete the list in paragraph 4."
+   },
+   "rule": "For NOT / EXCEPT questions, find the sentence that lists the items and eliminate every option that appears in it.",
+   "trap": {
+    "bad": "Railroad workers",
+    "badNote": "It is the longest option and the last item in the list, so it is easy to miss.",
+    "good": "Sailors",
+    "goodNote": "Check each option against the list; sailors never appear."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"staple\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "a metal fastener",
+   "a basic item",
+   "a brief fad",
+   "a costly luxury"
+  ],
+  "answer": 1,
+  "explanation": "Jeans became a standard, everyday part of fashion worn everywhere, so \"staple\" here means a basic item.",
+  "ex": {
+   "hint": "a staple of fashion → a standard, basic part of fashion",
+   "evidence": "What had been designed to survive a mine or a ranch eventually became a staple of fashion, a remarkable transformation that neither of its inventors could have foreseen",
+   "keys": [
+    "a staple of fashion"
+   ],
+   "check": "Remember that paragraph 1 says jeans are now worn in offices, schools and concert halls around the world.",
+   "why": "Jeans became a standard, everyday part of fashion worn everywhere, so \"staple\" here means a basic item.",
+   "ws": [
+    [
+     "eventually became",
+     "a lasting final state"
+    ],
+    [
+     "around the world",
+     "worn everywhere, a basic piece of clothing"
+    ]
+   ],
+   "others": {
+    "0": "This is another meaning of \"staple\" (a small metal wire for paper); it does not fit \"a staple of fashion\".",
+    "2": "The passage shows jeans lasting for decades and spreading worldwide, not a short-lived trend.",
+    "3": "Nothing in the passage says jeans became expensive or a luxury."
+   },
+   "rule": "Many words have several meanings; choose the meaning that fits this context, not the most common one.",
+   "trap": {
+    "bad": "a metal fastener",
+    "badNote": "The passage is about rivets, so a metal meaning seems connected.",
+    "good": "a basic item",
+    "goodNote": "\"a staple of fashion\" means a standard part of what people wear."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": "staple"
+ },
+ {
+  "id": "R28-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the history of blue jeans can best be described as",
+  "options": [
+   "appreciative",
+   "critical",
+   "indifferent",
+   "regretful"
+  ],
+  "answer": 0,
+  "explanation": "The author calls jeans \"one of the most durable designs in the history of clothing\" and their change \"a remarkable transformation\", which shows appreciation.",
+  "ex": {
+   "hint": "\"one of the most durable designs\" + \"a remarkable transformation\" → positive",
+   "evidence": "What had been designed to survive a mine or a ranch eventually became a staple of fashion, a remarkable transformation that neither of its inventors could have foreseen",
+   "keys": [
+    "a remarkable transformation"
+   ],
+   "check": "Look for judgment words the author uses, especially in the first and last paragraphs.",
+   "why": "The author calls jeans \"one of the most durable designs in the history of clothing\" and their change \"a remarkable transformation\", which shows appreciation.",
+   "ws": [
+    [
+     "remarkable",
+     "positive judgment"
+    ],
+    [
+     "one of the most durable designs",
+     "praise for the design"
+    ]
+   ],
+   "others": {
+    "1": "The author never finds fault with jeans, their inventors or their rise to fashion.",
+    "2": "Words such as \"remarkable\" and \"most durable\" show interest, not a lack of feeling.",
+    "3": "The author does not wish the change had not happened; \"mild rebellion\" describes young people, not the author's regret."
+   },
+   "rule": "For tone questions, collect the author's own judgment words (adjectives and adverbs) and choose the option that matches all of them.",
+   "trap": {
+    "bad": "indifferent",
+    "badNote": "Textbook passages are mostly factual, so they can seem neutral.",
+    "good": "appreciative",
+    "goodNote": "\"remarkable\" and \"most durable\" are clear positive judgments."
+   }
+  },
+  "passage": "R28-P3",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The method used to make indigo dissolve in water",
+   "The reasons purple was linked with power in ancient Rome",
+   "The career of William Henry Perkin as a manufacturer",
+   "Natural dyes of the past and the discovery that began to replace them"
+  ],
+  "answer": 3,
+  "explanation": "The passage describes three famous natural dyes and then explains how Perkin's mauve started the move to synthetic colors, so it covers both the old dyes and what replaced them.",
+  "ex": {
+   "hint": "P1 = almost all dyes natural; P2-P3 = indigo, madder, Tyrian purple; P4 = Perkin's mauve ends their dominance → natural dyes + their replacement",
+   "evidence": "almost every colored fabric owed its hue to a natural source",
+   "keys": [
+    "owed its hue to a natural source"
+   ],
+   "check": "Read the first sentence of every paragraph before choosing.",
+   "why": "The passage describes three famous natural dyes and then explains how Perkin's mauve started the move to synthetic colors, so it covers both the old dyes and what replaced them.",
+   "ws": [
+    [
+     "The dominance of natural dyes ended abruptly",
+     "the last paragraph turns to the replacement"
+    ],
+    [
+     "Among the most widely used plant dyes",
+     "the middle paragraphs describe natural dyes"
+    ]
+   ],
+   "others": {
+    "0": "The indigo process is only part of paragraph 2; it is too narrow for the whole passage.",
+    "1": "Roman use of purple is one sentence in paragraph 3, not the main subject.",
+    "2": "Perkin appears only in the last paragraph, and his factory is mentioned in a single clause."
+   },
+   "rule": "The main idea must fit every paragraph; an answer about one paragraph is too narrow.",
+   "trap": {
+    "bad": "The career of William Henry Perkin",
+    "badNote": "Perkin is the only person named and his discovery is dramatic, so he seems central.",
+    "good": "Natural dyes + the discovery that replaced them",
+    "goodNote": "Three of the four paragraphs are about natural dyes, not about Perkin."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"laborious\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "requiring much effort",
+   "poorly understood",
+   "closely guarded",
+   "costly to import"
+  ],
+  "answer": 0,
+  "explanation": "Processes that demand a great deal of work make a product rare and expensive, which explains why colored cloth showed wealth; laborious means requiring much effort.",
+  "ex": {
+   "hint": "\"scarce\" materials OR \"laborious\" processes → both make cloth rare → processes that take a lot of work",
+   "evidence": "Because the raw materials were scarce or the processes laborious, brightly colored cloth was frequently a mark of wealth and rank.",
+   "keys": [
+    "the processes laborious",
+    "a mark of wealth and rank"
+   ],
+   "check": "Ask why the processes would make colored cloth a sign of wealth.",
+   "why": "Processes that demand a great deal of work make a product rare and expensive, which explains why colored cloth showed wealth; laborious means requiring much effort.",
+   "ws": [
+    [
+     "Because",
+     "gives the reason colored cloth was a luxury"
+    ],
+    [
+     "scarce or",
+     "a second, parallel reason for rarity"
+    ]
+   ],
+   "others": {
+    "1": "The sentence is about how hard the work was, not about how well dyers understood it.",
+    "2": "Secrecy is mentioned in the previous sentence about knowledge, not as the meaning of this word.",
+    "3": "The word describes the processes, not the cost of bringing materials from abroad."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the logic of the whole sentence.",
+   "trap": {
+    "bad": "closely guarded",
+    "badNote": "The sentence just before says knowledge was guarded within families and guilds.",
+    "good": "requiring much effort",
+    "goodNote": "Laborious describes the processes themselves, a parallel reason with scarce materials."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": "laborious"
+ },
+ {
+  "id": "R28-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"coveted\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "feared",
+   "imitated",
+   "desired",
+   "criticized"
+  ],
+  "answer": 2,
+  "explanation": "A color so valuable that Roman law kept it for emperors and officials was one that people wanted very much, so coveted means desired.",
+  "ex": {
+   "hint": "\"No natural dye was as coveted\" + linked with power, reserved for emperors → wanted by everyone = desired",
+   "evidence": "No natural dye was as coveted as Tyrian purple.",
+   "keys": [
+    "as coveted as Tyrian purple"
+   ],
+   "check": "Look at how the rest of paragraph 3 describes the value of Tyrian purple.",
+   "why": "A color so valuable that Roman law kept it for emperors and officials was one that people wanted very much, so coveted means desired.",
+   "ws": [
+    [
+     "restricted its use to emperors",
+     "the color was highly wanted and prestigious"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the paragraph suggests people were afraid of the dye.",
+    "1": "The paragraph says nothing about copying the dye; it stresses its value.",
+    "3": "The paragraph presents the dye as prestigious, not as something people disapproved of."
+   },
+   "rule": "Use the surrounding sentences as clues: words describing value and prestige point to the meaning of an unknown adjective.",
+   "trap": {
+    "bad": "imitated",
+    "badNote": "Valuable things are often copied, so the idea seems logical.",
+    "good": "desired",
+    "goodNote": "The paragraph is about how much people wanted the color, not about copies."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": "coveted"
+ },
+ {
+  "id": "R28-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 4 refers to",
+  "options": [
+   "chemists across Europe",
+   "other colors",
+   "synthetic versions of alizarin and indigo",
+   "the plant-based originals"
+  ],
+  "answer": 2,
+  "explanation": "The sentence compares the new synthetic dyes with the natural ones, so \"they\" must be the synthetic versions of alizarin and indigo.",
+  "ex": {
+   "hint": "\"synthetic versions ... had been produced, and they were cheaper ... than the plant-based originals\" → they = the synthetic versions",
+   "evidence": "synthetic versions of alizarin, the red in madder, and of indigo had been produced, and they were cheaper and more uniform than the plant-based originals",
+   "keys": [
+    "synthetic versions",
+    "they were cheaper",
+    "than the plant-based originals"
+   ],
+   "check": "Find the plural noun just before \"they\" that can be compared with the plant-based originals.",
+   "why": "The sentence compares the new synthetic dyes with the natural ones, so \"they\" must be the synthetic versions of alizarin and indigo.",
+   "ws": [
+    [
+     "than the plant-based originals",
+     "the other side of the comparison, so not the referent"
+    ]
+   ],
+   "others": {
+    "0": "Chemists are people; it makes no sense to call them cheaper and more uniform than dyes.",
+    "1": "\"Other colors\" is in the previous sentence and is too general; the sentence is about alizarin and indigo.",
+    "3": "The originals are what \"they\" are compared with, so they cannot be the same thing."
+   },
+   "rule": "For a pronoun, test each option in its place; the referent must agree in number and make sense with the verb and the rest of the clause.",
+   "trap": {
+    "bad": "the plant-based originals",
+    "badNote": "It is the nearest plural noun phrase in the same clause.",
+    "good": "synthetic versions",
+    "goodNote": "Something cannot be cheaper than itself; the originals are the comparison."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": "they were cheaper"
+ },
+ {
+  "id": "R28-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 1 as a source of dyes?",
+  "options": [
+   "Flowers",
+   "Roots",
+   "Insects",
+   "Bark"
+  ],
+  "answer": 0,
+  "explanation": "Roots, insects and bark all appear in the list of dye sources, but flowers are never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "List in P1: roots, leaves, bark, insects, shellfish → flowers are missing",
+   "evidence": "Dyers drew their colors from roots, leaves, bark, insects, and even shellfish",
+   "keys": [
+    "roots, leaves, bark, insects, and even shellfish"
+   ],
+   "check": "Find the list of sources in paragraph 1 and tick off each option.",
+   "why": "Roots, insects and bark all appear in the list of dye sources, but flowers are never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "drew their colors from",
+     "introduces the list of sources"
+    ]
+   ],
+   "others": {
+    "1": "Roots are the first item in the list.",
+    "2": "Insects are named in the list.",
+    "3": "Bark is named in the list."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and cross out every option that appears; the one left is the answer.",
+   "trap": {
+    "bad": "Insects",
+    "badNote": "Insects sound like an unlikely source of color, so test-takers guess it is the odd one out.",
+    "good": "Flowers",
+    "goodNote": "Insects are in the list; flowers are not mentioned at all."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that cloth dyed with madder but not treated with a mordant would most likely",
+  "options": [
+   "turn blue when exposed to the air",
+   "become a deeper crimson over time",
+   "need to be fermented before use",
+   "hold the color poorly"
+  ],
+  "answer": 3,
+  "explanation": "The mordant was needed because madder did not bond well with fibers; without it, the red would not be fixed and would likely wash out or fade.",
+  "ex": {
+   "hint": "madder \"bonded poorly with fibers\" → mordant \"fixed the dye\" → without it, the dye would not stay",
+   "evidence": "madder bonded poorly with fibers, so textiles first had to be treated with a mordant, a metallic salt such as alum that fixed the dye to the cloth",
+   "keys": [
+    "bonded poorly with fibers",
+    "fixed the dye to the cloth"
+   ],
+   "check": "Find what the mordant did for madder and imagine the cloth without it.",
+   "why": "The mordant was needed because madder did not bond well with fibers; without it, the red would not be fixed and would likely wash out or fade.",
+   "ws": [
+    [
+     "Unlike indigo, however",
+     "madder behaves differently from indigo"
+    ],
+    [
+     "so",
+     "the mordant is the solution to the bonding problem"
+    ]
+   ],
+   "others": {
+    "0": "Turning blue in the air describes indigo, not madder.",
+    "1": "Nothing suggests the color would deepen; the passage points to the dye failing to stay on the cloth.",
+    "2": "Fermentation is part of the indigo process, and it concerns the plant material, not the cloth."
+   },
+   "rule": "An inference goes one small step beyond the text: combine two stated facts (problem + solution) to see what happens without the solution.",
+   "trap": {
+    "bad": "turn blue when exposed to the air",
+    "badNote": "It is a vivid detail from the same paragraph.",
+    "good": "hold the color poorly",
+    "goodNote": "That detail is about indigo; madder's problem was poor bonding."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, one quality of Tyrian purple was that it",
+  "options": [
+   "came from a common Mediterranean plant",
+   "did not fade easily in sunlight",
+   "was first produced in Rome",
+   "was the cheapest dye of its time"
+  ],
+  "answer": 1,
+  "explanation": "The passage states directly that the color resisted fading in sunlight, which is a paraphrase of not fading easily.",
+  "ex": {
+   "hint": "\"which resisted fading in sunlight\" = did not fade easily",
+   "evidence": "The color, which resisted fading in sunlight, became so closely associated with power",
+   "keys": [
+    "resisted fading in sunlight"
+   ],
+   "check": "Scan paragraph 3 for a description of the color itself.",
+   "why": "The passage states directly that the color resisted fading in sunlight, which is a paraphrase of not fading easily.",
+   "ws": [
+    [
+     "which resisted",
+     "adds a fact about the color itself"
+    ]
+   ],
+   "others": {
+    "0": "The dye came from sea snails, not from a plant.",
+    "2": "It is named for Tyre, a Phoenician port; Rome only regulated its use.",
+    "3": "Many thousands of snails were needed for one gram, so it was costly, not cheap."
+   },
+   "rule": "For stated details, find the matching sentence and choose the option that paraphrases it; reject options that mix up facts from the passage.",
+   "trap": {
+    "bad": "was first produced in Rome",
+    "badNote": "Rome is mentioned in the same paragraph.",
+    "good": "did not fade easily",
+    "goodNote": "Rome only restricted the dye; it was named for Tyre."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 3 about the production of Tyrian purple?",
+  "options": [
+   "It was carried out mainly by Roman officials.",
+   "It yielded very little dye from a great deal of raw material.",
+   "It required the same mordant that was used for madder.",
+   "It took place far from the sea."
+  ],
+  "answer": 1,
+  "explanation": "If many thousands of snails gave only one gram, the process produced very little dye for the amount of raw material, which also explains its great value.",
+  "ex": {
+   "hint": "\"many thousands of the creatures\" → \"a single gram\" → huge input, tiny output",
+   "evidence": "many thousands of the creatures were needed to produce a single gram",
+   "keys": [
+    "many thousands of the creatures",
+    "a single gram"
+   ],
+   "check": "Compare the amount of snails used with the amount of dye obtained.",
+   "why": "If many thousands of snails gave only one gram, the process produced very little dye for the amount of raw material, which also explains its great value.",
+   "ws": [
+    [
+     "were needed to produce a single gram",
+     "small output from large input"
+    ]
+   ],
+   "others": {
+    "0": "Officials were allowed to wear the color; nothing says they made it.",
+    "2": "The mordant is mentioned only for madder in paragraph 2.",
+    "3": "The dye came from Mediterranean sea snails and is named for a port, which suggests the sea was close."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that move a detail to the wrong person or the wrong dye.",
+   "trap": {
+    "bad": "carried out mainly by Roman officials",
+    "badNote": "Officials appear in the same paragraph in connection with the dye.",
+    "good": "very little dye from much material",
+    "goodNote": "Officials only used the color; the numbers describe the production."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, what was Perkin trying to make when he discovered mauve?",
+  "options": [
+   "A purple dye for silk",
+   "A substitute for natural indigo",
+   "A medicine for treating malaria",
+   "A cheaper form of coal tar"
+  ],
+  "answer": 2,
+  "explanation": "The passage says Perkin was trying to make quinine, a drug used against malaria; mauve was an accidental result.",
+  "ex": {
+   "hint": "\"attempting to synthesize quinine, a drug used against malaria\" → a malaria medicine; the dye was an accident",
+   "evidence": "was attempting to synthesize quinine, a drug used against malaria, from compounds derived from coal tar",
+   "keys": [
+    "attempting to synthesize quinine",
+    "a drug used against malaria"
+   ],
+   "check": "Find the verb that tells what Perkin was attempting to do.",
+   "why": "The passage says Perkin was trying to make quinine, a drug used against malaria; mauve was an accidental result.",
+   "ws": [
+    [
+     "largely by accident",
+     "the result was not what he planned"
+    ],
+    [
+     "attempting to",
+     "his real goal"
+    ]
+   ],
+   "others": {
+    "0": "The purple dye was the accidental result, not his aim.",
+    "1": "Synthetic indigo came decades later and was made by others.",
+    "3": "Coal tar was his starting material, not the product he wanted."
+   },
+   "rule": "Separate the goal of an action from its result; words like attempting and by accident signal the difference.",
+   "trap": {
+    "bad": "A purple dye for silk",
+    "badNote": "Purple and silk both appear in the paragraph, right next to the discovery.",
+    "good": "A medicine for malaria",
+    "goodNote": "The discovery was largely by accident; his aim was quinine."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "further experiments Perkin carried out on quinine",
+   "the way Tyrian purple is produced today",
+   "the chemistry of mordants used in modern dyeing",
+   "the economic effects of synthetic dyes on dye-growing regions"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by introducing a new idea, the harm synthetic dyes did to regions that depended on dye crops, so the next paragraph would most likely explain those economic effects.",
+  "ex": {
+   "hint": "Last sentence: the laboratory's triumph \"proved ruinous for the regions\" that grew dye crops → next: effects on those regions",
+   "evidence": "Yet the triumph of the laboratory proved ruinous for the regions whose prosperity had rested for centuries on dye crops.",
+   "keys": [
+    "proved ruinous for the regions",
+    "dye crops"
+   ],
+   "check": "Read the final sentence of the passage and ask what it leads into.",
+   "why": "The passage ends by introducing a new idea, the harm synthetic dyes did to regions that depended on dye crops, so the next paragraph would most likely explain those economic effects.",
+   "ws": [
+    [
+     "Yet",
+     "a new, contrasting point is being introduced"
+    ],
+    [
+     "prosperity",
+     "the topic is economic"
+    ]
+   ],
+   "others": {
+    "0": "Perkin's quinine work failed and the passage has already moved on from it.",
+    "1": "Tyrian purple belongs to paragraph 3; the passage ends on the synthetic period.",
+    "2": "Mordants were discussed in paragraph 2 and are not raised again at the end."
+   },
+   "rule": "For the following topic, use the last sentence: it usually introduces the idea the next paragraph develops.",
+   "trap": {
+    "bad": "further experiments Perkin carried out",
+    "badNote": "Perkin is the main figure of the last paragraph.",
+    "good": "effects on dye-growing regions",
+    "goodNote": "The final sentence shifts from the laboratory to the regions it ruined."
+   }
+  },
+  "passage": "R28-P4",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The commercial rivalry between DuPont and Japanese silk producers",
+   "The scientific debate over the structure of natural rubber",
+   "How research on polymers led to nylon and its first popular use",
+   "The shortages of consumer goods during the Second World War"
+  ],
+  "answer": 2,
+  "explanation": "The passage follows Carothers's polymer research from a theoretical question to the invention of nylon and its success in stockings, and the last sentence sums up that path.",
+  "ex": {
+   "hint": "Debate on molecules → Carothers builds chains → nylon 1935 → stockings 1940 → one story from lab to shop",
+   "evidence": "In retrospect, the episode illustrates how research initially undertaken to settle a theoretical dispute could transform ordinary consumer habits.",
+   "keys": [
+    "research initially undertaken",
+    "transform ordinary consumer habits"
+   ],
+   "check": "Read the first sentence of each paragraph and the closing sentence, then pick the option that covers all four paragraphs.",
+   "why": "The passage follows Carothers's polymer research from a theoretical question to the invention of nylon and its success in stockings, and the last sentence sums up that path.",
+   "ws": [
+    [
+     "In retrospect, the episode illustrates",
+     "the author's own summary of the whole passage"
+    ]
+   ],
+   "others": {
+    "0": "Japanese silk is mentioned only once, as a reason for choosing hosiery; no rivalry is described.",
+    "1": "Too narrow: the debate about giant molecules is only the starting point in paragraph 1.",
+    "3": "Too narrow: wartime scarcity is one detail in paragraph 4."
+   },
+   "rule": "A main-idea answer must cover the whole passage, not just the opening problem or one later detail.",
+   "trap": {
+    "bad": "The scientific debate over the structure of natural rubber",
+    "badNote": "It is the topic of the first paragraph, so it looks like the main subject.",
+    "good": "polymer research → nylon → stockings",
+    "goodNote": "Paragraphs 2-4 move on to the invention and its use, so the answer must include them."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"furnished\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "decorated",
+   "provided",
+   "required",
+   "concealed"
+  ],
+  "answer": 1,
+  "explanation": "Experiments that produce convincing evidence give or supply it, so \"furnished\" here means provided.",
+  "ex": {
+   "hint": "experiments furnished persuasive evidence → they gave evidence → provided",
+   "evidence": "These experiments furnished persuasive evidence that polymers were indeed macromolecules",
+   "keys": [
+    "furnished persuasive evidence"
+   ],
+   "check": "Look at the object of the verb: the experiments did something to \"persuasive evidence\".",
+   "why": "Experiments that produce convincing evidence give or supply it, so \"furnished\" here means provided.",
+   "ws": [
+    [
+     "persuasive evidence",
+     "something the experiments produced and offered"
+    ]
+   ],
+   "others": {
+    "0": "Sound-alike trap: \"furnish\" a room means decorate it, but evidence is not decorated.",
+    "2": "The experiments did not need evidence; they produced it.",
+    "3": "Opposite idea: persuasive evidence is shown, not hidden."
+   },
+   "rule": "For a word with several meanings, test each option in the sentence with the same object; only one fits the context.",
+   "trap": {
+    "bad": "decorated",
+    "badNote": "The everyday meaning of \"furnish\" is to put furniture in a room.",
+    "good": "provided",
+    "goodNote": "Experiments supply evidence, which is the older, general meaning of \"furnish\"."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": "furnished"
+ },
+ {
+  "id": "R28-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did Julian Hill notice in 1930?",
+  "options": [
+   "That the new polymer could be made from silk and rubber",
+   "That stretching a cooled strand of polymer made it stronger",
+   "That the new polymer dissolved quickly in hot water",
+   "That small molecules could not be linked end to end"
+  ],
+  "answer": 1,
+  "explanation": "The passage states directly that stretching the cooled strand made it much stronger and shinier.",
+  "ex": {
+   "hint": "1930 → Julian Hill → stretching the cooled strand → markedly stronger",
+   "evidence": "In 1930 a member of his group, Julian Hill, noticed that a sticky polymer could be drawn from a flask into a fine filament and that stretching the cooled strand made it markedly stronger and more lustrous.",
+   "keys": [
+    "Julian Hill, noticed",
+    "stretching the cooled strand made it markedly stronger"
+   ],
+   "check": "Scan for the date 1930 and the name Julian Hill, then read what follows \"noticed that\".",
+   "why": "The passage states directly that stretching the cooled strand made it much stronger and shinier.",
+   "ws": [
+    [
+     "noticed that",
+     "introduces exactly what Hill observed"
+    ]
+   ],
+   "others": {
+    "0": "Silk and rubber appear in paragraph 1 as natural substances, not as ingredients Hill used.",
+    "2": "The problem in paragraph 2 is a low melting point, not dissolving in water.",
+    "3": "Opposite: Carothers's group did link small molecules end to end."
+   },
+   "rule": "For stated-detail questions, find the key name or date in the passage and match the option to the words right after it.",
+   "trap": {
+    "bad": "That the new polymer dissolved quickly in hot water",
+    "badNote": "The paragraph mentions that early fibers could not stand washing, which suggests water.",
+    "good": "stretching made it stronger",
+    "goodNote": "Hill's observation is about stretching; the washing problem is a separate point about melting."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the chains",
+   "the experiments",
+   "the discoveries",
+   "the reactions"
+  ],
+  "answer": 0,
+  "explanation": "Cold drawing lines up the chains, and the result is that the chains lie parallel to one another.",
+  "ex": {
+   "hint": "cold drawing aligns the chains so that they lie parallel → they = the chains",
+   "evidence": "This process, later termed cold drawing, aligns the chains so that they lie parallel to one another.",
+   "keys": [
+    "aligns the chains",
+    "they lie parallel"
+   ],
+   "check": "Find the nearest plural noun before \"they\" in the same sentence and test it in place of the pronoun.",
+   "why": "Cold drawing lines up the chains, and the result is that the chains lie parallel to one another.",
+   "ws": [
+    [
+     "so that",
+     "result clause; its subject is the thing that was aligned"
+    ]
+   ],
+   "others": {
+    "1": "The experiments are in an earlier sentence and cannot lie parallel to one another.",
+    "2": "Discoveries are ideas, not physical things that can be lined up.",
+    "3": "The reactions linked molecules; they are not what cold drawing aligns."
+   },
+   "rule": "Replace the pronoun with each option; the right antecedent usually comes just before it and makes the sentence logical.",
+   "trap": {
+    "bad": "the experiments",
+    "badNote": "\"These experiments\" is the plural subject of an earlier sentence in the paragraph.",
+    "good": "the chains",
+    "goodNote": "Only chains can be aligned and lie parallel."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": "they"
+ },
+ {
+  "id": "R28-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"languished\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "expanded quickly",
+   "ended permanently",
+   "became secret",
+   "made little progress"
+  ],
+  "answer": 3,
+  "explanation": "Because the fibers melted too easily, the work stalled for a while; it continued later, since paragraph 3 reports success in 1935.",
+  "ex": {
+   "hint": "fibers melted too easily + however + for a time → the project was stuck for a while → made little progress",
+   "evidence": "The earliest fibers, however, melted at temperatures too low to withstand washing and ironing, and for a time the project languished.",
+   "keys": [
+    "however",
+    "for a time the project languished"
+   ],
+   "check": "Note the problem in the sentence and the phrase \"for a time\", which shows the situation was temporary.",
+   "why": "Because the fibers melted too easily, the work stalled for a while; it continued later, since paragraph 3 reports success in 1935.",
+   "ws": [
+    [
+     "however",
+     "contrast: bad news after the good discoveries"
+    ],
+    [
+     "for a time",
+     "the condition was temporary, not final"
+    ]
+   ],
+   "others": {
+    "0": "Opposite: a melting problem would slow the project, not speed it up.",
+    "1": "\"For a time\" and the 1935 success show the project did not end for good.",
+    "2": "Nothing suggests the work was hidden; the issue was lack of progress."
+   },
+   "rule": "Use the logic of the sentence (a problem, a contrast word, a time phrase) to narrow the meaning of a hard word.",
+   "trap": {
+    "bad": "ended permanently",
+    "badNote": "A failed fiber sounds like the end of the project.",
+    "good": "made little progress",
+    "goodNote": "\"For a time\" plus the later breakthrough show the work only slowed down."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": "languished"
+ },
+ {
+  "id": "R28-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a quality of the polyamide made in 1935?",
+  "options": [
+   "It was transparent.",
+   "It was sturdy.",
+   "It was elastic.",
+   "It resisted heat."
+  ],
+  "answer": 0,
+  "explanation": "The passage lists three qualities, sturdy, elastic and resistant to heat; transparency is never mentioned.",
+  "ex": {
+   "hint": "sturdy ✓ elastic ✓ resistant to heat ✓ → transparent ✗",
+   "evidence": "In 1935 Carothers's team synthesized a polyamide from two compounds, hexamethylenediamine and adipic acid, that proved sturdy, elastic, and resistant to heat.",
+   "keys": [
+    "sturdy, elastic, and resistant to heat"
+   ],
+   "check": "Find the list of qualities after \"proved\" and tick off each option.",
+   "why": "The passage lists three qualities, sturdy, elastic and resistant to heat; transparency is never mentioned.",
+   "ws": [
+    [
+     "proved",
+     "introduces the list of the polymer's qualities"
+    ]
+   ],
+   "others": {
+    "1": "Stated: the polyamide \"proved sturdy\".",
+    "2": "Stated: it was \"elastic\".",
+    "3": "Stated: it was \"resistant to heat\"."
+   },
+   "rule": "For NOT/EXCEPT, check every option against the passage; the three that appear are wrong answers and the missing one is correct.",
+   "trap": {
+    "bad": "It was elastic.",
+    "badNote": "Readers who half-remember the list may think only strength and heat resistance were named.",
+    "good": "It was transparent.",
+    "goodNote": "Transparency is not in the list at all."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that the American market depended heavily on silk imported from Japan?",
+  "options": [
+   "To explain why hosiery was a wise first use for nylon",
+   "To show that nylon was first developed in Japan",
+   "To argue that silk stockings were better than nylon ones",
+   "To describe how the war damaged the Japanese silk trade"
+  ],
+  "answer": 0,
+  "explanation": "The silk fact follows \"because\" and explains why choosing stockings was a clever decision: nylon could replace an uncertain foreign supply.",
+  "ex": {
+   "hint": "a shrewd decision because ... silk imported from Japan → the fact gives the reason for the choice",
+   "evidence": "DuPont's executives selected women's hosiery as the first major application, a shrewd decision because the American market depended heavily on silk imported from Japan, and political relations between the two countries were deteriorating.",
+   "keys": [
+    "a shrewd decision because",
+    "silk imported from Japan"
+   ],
+   "check": "Look at the word that links the fact to the rest of the sentence: \"because\".",
+   "why": "The silk fact follows \"because\" and explains why choosing stockings was a clever decision: nylon could replace an uncertain foreign supply.",
+   "ws": [
+    [
+     "because",
+     "the following fact gives a reason"
+    ],
+    [
+     "shrewd decision",
+     "the fact supports the author's positive judgment"
+    ]
+   ],
+   "others": {
+    "1": "Nylon was made by Carothers's team at DuPont, an American company.",
+    "2": "The author never compares the quality of silk and nylon stockings.",
+    "3": "The passage says nothing about what happened to the Japanese silk trade."
+   },
+   "rule": "To find why a detail is mentioned, look at the linking word near it (because, for example, however) and at the claim it supports.",
+   "trap": {
+    "bad": "To describe how the war damaged the Japanese silk trade",
+    "badNote": "The sentence mentions worsening relations and the next sentence mentions the war.",
+    "good": "to explain why hosiery was a wise choice",
+    "goodNote": "The fact comes right after \"a shrewd decision because\"."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happened to nylon after the United States entered the Second World War?",
+  "options": [
+   "It was sold mainly through department stores.",
+   "It was replaced by silk in military equipment.",
+   "It was used for items such as parachutes and tents.",
+   "It was painted onto stockings to imitate seams."
+  ],
+  "answer": 2,
+  "explanation": "The government redirected nylon to wartime goods, including parachutes and tents.",
+  "ex": {
+   "hint": "After ... entered the war → government diverted the fiber to parachutes, ropes, and tents",
+   "evidence": "After the United States entered the Second World War, however, the government diverted the fiber to parachutes, ropes, and tents",
+   "keys": [
+    "diverted the fiber to parachutes, ropes, and tents"
+   ],
+   "check": "Find the time clause \"After the United States entered the Second World War\" and read the main clause.",
+   "why": "The government redirected nylon to wartime goods, including parachutes and tents.",
+   "ws": [
+    [
+     "diverted",
+     "moved away from its normal use to another use"
+    ]
+   ],
+   "others": {
+    "0": "Department stores are mentioned for the 1940 sale, before the war, and wartime stockings were scarce.",
+    "1": "Reversed: the passage says the fiber itself was diverted to military goods; silk is not mentioned as replacing nylon.",
+    "3": "Women painted seams on bare legs because there were no stockings; nylon was not painted."
+   },
+   "rule": "Match the time signal in the question to the same signal in the passage, then read only that part closely.",
+   "trap": {
+    "bad": "It was painted onto stockings to imitate seams.",
+    "badNote": "It repeats words from the same sentence about painted seams.",
+    "good": "used for parachutes and tents",
+    "goodNote": "Painted seams replaced stockings on bare legs; the fiber itself went to the military."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, when it was first made in 1935, nylon",
+  "options": [
+   "was already being worn by the public",
+   "melted too easily to be washed",
+   "was shown at a world's fair that same year",
+   "could not yet be produced cheaply in large amounts"
+  ],
+  "answer": 3,
+  "explanation": "If the company needed several years after 1935 to find cheap, large-scale production methods, nylon could not yet be made that way when it was first synthesized.",
+  "ex": {
+   "hint": "DuPont then spent several years devising ways to produce ... cheaply ... on an industrial scale → in 1935 it could not yet",
+   "evidence": "DuPont then spent several years devising ways to produce the ingredients cheaply and to spin the polymer on an industrial scale.",
+   "keys": [
+    "spent several years",
+    "produce the ingredients cheaply",
+    "on an industrial scale"
+   ],
+   "check": "Ask what DuPont still had to work on after 1935; that shows what was missing at first.",
+   "why": "If the company needed several years after 1935 to find cheap, large-scale production methods, nylon could not yet be made that way when it was first synthesized.",
+   "ws": [
+    [
+     "then spent several years",
+     "work still needed after the discovery"
+    ]
+   ],
+   "others": {
+    "0": "Stockings went on general sale only in 1940, so the public was not wearing nylon in 1935.",
+    "1": "That was true of the earliest fibers; the 1935 polyamide was \"resistant to heat\".",
+    "2": "The world's fair display was in 1939, not 1935."
+   },
+   "rule": "An inference must follow from the passage without extra facts; if a later step was needed, the earlier situation lacked it.",
+   "trap": {
+    "bad": "melted too easily to be washed",
+    "badNote": "Paragraph 2 says the earliest fibers melted at low temperatures.",
+    "good": "not yet cheap or large-scale",
+    "goodNote": "The melting problem belonged to earlier fibers; the 1935 polymer was heat-resistant."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
+ },
+ {
+  "id": "R28-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward DuPont's choice of hosiery as nylon's first major product can best be described as",
+  "options": [
+   "doubtful",
+   "approving",
+   "indifferent",
+   "sarcastic"
+  ],
+  "answer": 1,
+  "explanation": "The author calls the choice \"shrewd\", meaning clever and well judged, and then gives a reason that supports it, so the attitude is approving.",
+  "ex": {
+   "hint": "\"a shrewd decision\" → shrewd = clever, wise → approving",
+   "evidence": "DuPont's executives selected women's hosiery as the first major application, a shrewd decision because the American market depended heavily on silk imported from Japan",
+   "keys": [
+    "a shrewd decision"
+   ],
+   "check": "Look for an evaluating adjective the author attaches to the decision.",
+   "why": "The author calls the choice \"shrewd\", meaning clever and well judged, and then gives a reason that supports it, so the attitude is approving.",
+   "ws": [
+    [
+     "shrewd",
+     "positive word for a clever, practical judgment"
+    ]
+   ],
+   "others": {
+    "0": "The author shows no doubt; the reason given supports the decision.",
+    "2": "\"Shrewd\" is an evaluation, so the author is not neutral or uninterested.",
+    "3": "The sentence is serious and supported by a reason; nothing is mocking."
+   },
+   "rule": "Tone questions turn on the author's own evaluative words (adjectives and adverbs), not on events described in the passage.",
+   "trap": {
+    "bad": "doubtful",
+    "badNote": "\"Shrewd\" can sound like \"sly\", and the next sentences describe wartime problems.",
+    "good": "approving",
+    "goodNote": "The wartime scarcity came later; at the time the choice is praised as clever."
+   }
+  },
+  "passage": "R28-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -69366,6 +71720,56 @@ const lrPassages = {
    "Paradoxically, the very harshness that makes the Atacama inhospitable to most organisms is precisely what renders the desert valuable to researchers. Planetary scientists regard its hyperarid core as one of the closest terrestrial analogues to the surface of Mars. The soils there are nearly devoid of organic matter and contain oxidizing salts, such as perchlorates, that have also been detected on the Martian surface. Consequently, space agencies have tested rovers and life-detection instruments there before sending comparable equipment to other worlds. If an instrument cannot identify the scant microbes in Atacama soil, investigators reason, it is unlikely to succeed on a planet where life, if present at all, would be even more elusive.",
    "Microbiologists, for their part, explore the desert to determine the limits of life itself. In certain locations, communities of microorganisms survive inside translucent crusts of rock salt. The salt absorbs water vapor from the humid air that occasionally drifts in, thereby furnishing a thin film of moisture in which these organisms can remain metabolically active. Such discoveries suggest that life may endure in environments once assumed to be entirely sterile.",
    "The Atacama's aridity also benefits astronomers. At high elevations, the thin, cloudless, and exceptionally dry atmosphere allows telescopes to observe the sky with remarkable clarity, which is why several major observatories have been constructed on its plateaus and mountaintops. Thus, a landscape that appears barren at first glance has become an indispensable natural laboratory for disciplines ranging from geology to astrophysics."
+  ],
+  "n": 5
+ },
+ "R28-P1": {
+  "title": "Silk and the Silk Road",
+  "paragraphs": [
+   "Silk is one of the world's most admired fabrics, and its story begins with a small insect. The silkworm is not really a worm but the caterpillar of a moth. It eats almost nothing except the leaves of the mulberry tree. After several weeks of constant feeding, the caterpillar is ready to change into an adult moth. To protect itself during this change, it spins a cocoon from a single long thread that comes out of its head. This thread can be hundreds of meters long.",
+   "Producing silk from these cocoons requires patience and skill. Workers first heat the cocoons in hot water or steam, which kills the insect inside and softens the natural gum that holds the thread together. They then find the loose end of the thread and carefully unwind it. Because a single strand is too fine to use alone, several strands are twisted together to form a thread strong enough for weaving. Hundreds of cocoons are needed to make one silk shirt.",
+   "The Chinese learned to make silk thousands of years ago, and for a long time they guarded the method closely. Silk became so valuable that it was used as payment and as a gift to foreign rulers. Merchants carried it west along a network of trade routes later called the Silk Road. These routes linked China with Central Asia, Persia, and the Mediterranean region. Few traders ever traveled the entire distance. Instead, goods passed from one merchant to another, and the price of silk rose at every stop. By the time it reached Rome, silk was a luxury that only the wealthy could afford.",
+   "The secret of silk making did not stay in China forever. According to one well-known story, two monks smuggled silkworm eggs to the Byzantine Empire by hiding them inside hollow walking sticks. Whether or not the tale is true, silk production gradually spread to other regions. Yet the Silk Road carried far more than fabric. Along with silk, travelers exchanged spices, paper, new religions, and new ideas, making these routes a remarkable link between distant cultures."
+  ],
+  "n": 1
+ },
+ "R28-P2": {
+  "title": "Cotton and the Cotton Gin",
+  "paragraphs": [
+   "In the late eighteenth century, cotton was a minor crop in the American South. A hardy variety called upland, or short-staple, cotton grew across much of the interior, but its green seeds clung tightly to the fibers. Separating them by hand was slow and tedious work; a laborer might clean only about a pound of fiber a day. Long-staple cotton released its seeds more easily, yet it grew well only along the coast. As a result, Southern farms could not keep up with the growing appetite of British textile mills.",
+   "In 1793, Eli Whitney, a young Yale graduate visiting a Georgia plantation, devised a machine to solve this problem. His cotton gin consisted of a wooden cylinder fitted with rows of wire teeth. As a worker turned a crank, the teeth dragged the fibers through narrow slots in a metal grate. The slots were too small for the seeds to pass, so they fell away, and a rotating brush then swept the cleaned lint off the teeth. With this simple device, one person could clean many times more cotton than before. Whitney obtained a patent in 1794, but he earned relatively little from his invention, because the design was easy to copy and many planters built their own versions.",
+   "The consequences were far greater than Whitney could have foreseen. Because short-staple cotton could now be processed profitably, planters spread the crop across the interior of the South and later into newly acquired lands to the west. Within a few decades, the United States had become the world's leading supplier of raw cotton. This boom, however, rested on enslaved labor. Although the gin reduced the work of cleaning cotton, it greatly increased the demand for workers to plant and pick it. Slavery, which some Americans had expected to decline, instead expanded, and the enslaved population grew from roughly 700,000 in 1790 to nearly four million by 1860. Many enslaved people were forcibly moved from the Upper South to new cotton plantations in the Deep South, often separated from their families.",
+   "The gin thus bound the Southern economy ever more tightly to slavery, a dependence that sharpened tensions between North and South before the Civil War. Meanwhile, Southern cotton was also transforming the factories of New England."
+  ],
+  "n": 2
+ },
+ "R28-P3": {
+  "title": "Blue Jeans and the Riveted Work Pants",
+  "paragraphs": [
+   "Few garments have traveled as far from their origins as blue jeans. Today they are worn in offices, schools, and concert halls around the world, yet they began as rugged work clothing for laborers in the American West. Their story brings together two immigrants, a merchant and a tailor, whose partnership in the 1870s produced one of the most durable designs in the history of clothing.",
+   "Levi Strauss was born in Bavaria and came to the United States as a young man. In the early 1850s, during the California Gold Rush, he settled in San Francisco and established a wholesale dry goods business. His firm did not sell directly to the public; instead, it supplied fabric, blankets, and clothing to small shops scattered across the western states. One of those customers was Jacob Davis, a tailor in Reno, Nevada, who regularly bought heavy cotton cloth from Strauss's company.",
+   "Around 1870, according to the usual account, a woman asked Davis to make a pair of pants that her husband, a laborer, could not easily tear apart. Davis reinforced the points where work pants typically failed, such as the corners of the pockets, with small copper rivets of the kind used on horse blankets. The pants proved so popular that other workers soon requested them. Recognizing that the idea was valuable but unable to pay the fee for a patent on his own, Davis wrote to Strauss and proposed that they apply for one together. Strauss agreed, and in 1873 the two men received a United States patent for the use of rivets to strengthen work clothing. Davis then moved to San Francisco to oversee production for the company.",
+   "The early garments, known as \"waist overalls,\" were made chiefly of denim, a sturdy twill fabric dyed with indigo. Miners, farmers, and railroad workers valued them because they withstood hard wear far longer than ordinary trousers. For decades the pants remained strictly practical. In the twentieth century, however, their image gradually changed. Western films presented them as the clothing of independent cowboys, and in the 1950s young people adopted them as a symbol of casual style and mild rebellion. What had been designed to survive a mine or a ranch eventually became a staple of fashion, a remarkable transformation that neither of its inventors could have foreseen."
+  ],
+  "n": 3
+ },
+ "R28-P4": {
+  "title": "Natural dyes and Perkin's mauve",
+  "paragraphs": [
+   "For thousands of years before the middle of the nineteenth century, almost every colored fabric owed its hue to a natural source. Dyers drew their colors from roots, leaves, bark, insects, and even shellfish, and the knowledge of how to extract and fix these pigments was often guarded within families and guilds. Because the raw materials were scarce or the processes laborious, brightly colored cloth was frequently a mark of wealth and rank.",
+   "Among the most widely used plant dyes were indigo and madder. Indigo, obtained chiefly from the leaves of tropical plants, presented dyers with a peculiar difficulty: the blue compound does not dissolve in water. The leaves were therefore steeped and fermented, producing a soluble, nearly colorless form of the dye. Cloth dipped into the vat emerged yellowish green and turned blue only as it was exposed to the air. Madder, by contrast, came from the roots of a plant cultivated across Europe and Asia and yielded reds ranging from pink to deep crimson. Unlike indigo, however, madder bonded poorly with fibers, so textiles first had to be treated with a mordant, a metallic salt such as alum that fixed the dye to the cloth.",
+   "No natural dye was as coveted as Tyrian purple. Named for the Phoenician port of Tyre, it was extracted from a gland of certain Mediterranean sea snails, and many thousands of the creatures were needed to produce a single gram. The color, which resisted fading in sunlight, became so closely associated with power that Roman law at times restricted its use to emperors and high officials.",
+   "The dominance of natural dyes ended abruptly, and largely by accident. In 1856, William Henry Perkin, an eighteen-year-old chemistry student in London, was attempting to synthesize quinine, a drug used against malaria, from compounds derived from coal tar. His experiment left only a dark residue, but when he rinsed the flask with alcohol, the solution turned a striking purple that stained silk. Perkin patented the dye, which became known as mauve, and opened a factory to manufacture it. Mauve soon became fashionable, and chemists across Europe began searching coal tar for other colors. Within a few decades, synthetic versions of alizarin, the red in madder, and of indigo had been produced, and they were cheaper and more uniform than the plant-based originals. Yet the triumph of the laboratory proved ruinous for the regions whose prosperity had rested for centuries on dye crops."
+  ],
+  "n": 4
+ },
+ "R28-P5": {
+  "title": "The invention of nylon",
+  "paragraphs": [
+   "In the early twentieth century, chemists still disputed whether substances such as rubber, cellulose, and silk were composed of genuinely gigantic molecules or merely of small molecules clustered loosely together. The question was not purely academic, for whoever understood these materials might eventually learn to manufacture them. In 1928 the DuPont Company, then best known for explosives and dyes, recruited Wallace Carothers, a young organic chemist teaching at Harvard, to direct a program of fundamental research, an unusual commitment for an American corporation at the time.",
+   "Carothers approached the controversy methodically. Rather than dissecting natural fibers, he set out to assemble long chains deliberately, linking small molecules end to end through reactions that released water as a by-product. These experiments furnished persuasive evidence that polymers were indeed macromolecules, and the same work yielded practical discoveries as well. In 1930 a member of his group, Julian Hill, noticed that a sticky polymer could be drawn from a flask into a fine filament and that stretching the cooled strand made it markedly stronger and more lustrous. This process, later termed cold drawing, aligns the chains so that they lie parallel to one another. The earliest fibers, however, melted at temperatures too low to withstand washing and ironing, and for a time the project languished.",
+   "In 1935 Carothers's team synthesized a polyamide from two compounds, hexamethylenediamine and adipic acid, that proved sturdy, elastic, and resistant to heat. DuPont then spent several years devising ways to produce the ingredients cheaply and to spin the polymer on an industrial scale. Carothers died in 1937 and consequently never witnessed the commercial fruits of his labor. The company announced the new fiber, which it called nylon, in 1938 and exhibited it at the 1939 New York World's Fair.",
+   "DuPont's executives selected women's hosiery as the first major application, a shrewd decision because the American market depended heavily on silk imported from Japan, and political relations between the two countries were deteriorating. When nylon stockings went on general sale in 1940, customers formed long lines outside department stores, and millions of pairs were purchased within days. After the United States entered the Second World War, however, the government diverted the fiber to parachutes, ropes, and tents, and stockings became so scarce that some women painted imitation seams on their bare legs. The postwar return of nylon hosiery provoked crowds so unruly that newspapers reported \"nylon riots.\" In retrospect, the episode illustrates how research initially undertaken to settle a theoretical dispute could transform ordinary consumer habits."
   ],
   "n": 5
  }
@@ -70995,6 +73399,64 @@ const readingPackages = [
    "R27-P5-08",
    "R27-P5-09",
    "R27-P5-10"
+  ]
+ },
+ {
+  "id": 328,
+  "label": "Reading 28",
+  "name": "Reading 28 — Textiles & Fashion History",
+  "section": "reading",
+  "questionIds": [
+   "R28-P1-01",
+   "R28-P1-02",
+   "R28-P1-03",
+   "R28-P1-04",
+   "R28-P1-05",
+   "R28-P1-06",
+   "R28-P1-07",
+   "R28-P1-08",
+   "R28-P1-09",
+   "R28-P1-10",
+   "R28-P2-01",
+   "R28-P2-02",
+   "R28-P2-03",
+   "R28-P2-04",
+   "R28-P2-05",
+   "R28-P2-06",
+   "R28-P2-07",
+   "R28-P2-08",
+   "R28-P2-09",
+   "R28-P2-10",
+   "R28-P3-01",
+   "R28-P3-02",
+   "R28-P3-03",
+   "R28-P3-04",
+   "R28-P3-05",
+   "R28-P3-06",
+   "R28-P3-07",
+   "R28-P3-08",
+   "R28-P3-09",
+   "R28-P3-10",
+   "R28-P4-01",
+   "R28-P4-02",
+   "R28-P4-03",
+   "R28-P4-04",
+   "R28-P4-05",
+   "R28-P4-06",
+   "R28-P4-07",
+   "R28-P4-08",
+   "R28-P4-09",
+   "R28-P4-10",
+   "R28-P5-01",
+   "R28-P5-02",
+   "R28-P5-03",
+   "R28-P5-04",
+   "R28-P5-05",
+   "R28-P5-06",
+   "R28-P5-07",
+   "R28-P5-08",
+   "R28-P5-09",
+   "R28-P5-10"
   ]
  }
 ];
