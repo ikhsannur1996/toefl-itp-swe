@@ -55725,6 +55725,2413 @@ const lrQuestions = [
   },
   "passage": "R22-P5",
   "highlight": null
+ },
+ {
+  "id": "R23-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The kinds of animals that live in frozen lakes",
+   "Why ice cubes float in a cold drink",
+   "How the way water changes density makes lakes freeze at the surface first",
+   "The methods scientists use to measure lake temperatures"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 1 says the passage will explain why lakes freeze from the top down, and paragraphs 2-4 explain water's density, autumn mixing and the ice layer, all parts of that explanation.",
+  "ex": {
+   "hint": "Title idea in paragraph 1 → why lakes freeze from the top down; every paragraph explains one step",
+   "evidence": "This belief is only partly correct, and the exception to it explains why lakes freeze from the top down.",
+   "keys": [
+    "explains why lakes freeze from the top down"
+   ],
+   "check": "Read the last sentence of paragraph 1, then see whether each later paragraph supports it.",
+   "why": "Paragraph 1 says the passage will explain why lakes freeze from the top down, and paragraphs 2-4 explain water's density, autumn mixing and the ice layer, all parts of that explanation.",
+   "ws": [
+    [
+     "explains why",
+     "announces the topic"
+    ],
+    [
+     "This unusual property",
+     "links density to what happens in lakes"
+    ]
+   ],
+   "others": {
+    "0": "Fish, turtles and insect larvae are mentioned only in paragraph 4 as a result; too narrow.",
+    "1": "Floating ice is one detail in paragraph 2, not the topic of the whole passage.",
+    "3": "The passage never describes how scientists measure temperatures."
+   },
+   "rule": "A main idea answer covers the whole passage, not just one paragraph or one example; check it against every paragraph.",
+   "trap": {
+    "bad": "The kinds of animals that live in frozen lakes",
+    "badNote": "The last paragraph names animals, so it feels like the point.",
+    "good": "How water's density makes lakes freeze on top",
+    "goodNote": "Every paragraph builds toward the top-down freezing explanation."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"contracts\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "agrees",
+   "freezes",
+   "spreads",
+   "shrinks"
+  ],
+  "answer": 3,
+  "explanation": "Water that contracts takes up less space and so grows denser; the paragraph later contrasts this with water that expands instead of shrinking, so contracts means shrinks.",
+  "ex": {
+   "hint": "contracts ... grows denser ↔ expands ... instead of shrinking → contracts = shrinks",
+   "evidence": "Like most liquids, water contracts and grows denser as it cools, but only until it reaches about 4 degrees Celsius.",
+   "keys": [
+    "contracts and grows denser"
+   ],
+   "check": "Look for an opposite word later in the paragraph: expands ... instead of shrinking.",
+   "why": "Water that contracts takes up less space and so grows denser; the paragraph later contrasts this with water that expands instead of shrinking, so contracts means shrinks.",
+   "ws": [
+    [
+     "grows denser",
+     "takes up less space"
+    ],
+    [
+     "expands slightly instead of shrinking",
+     "the opposite change, which shows the meaning"
+    ]
+   ],
+   "others": {
+    "0": "\"Agrees\" fits contract as an agreement, a different meaning from this sentence.",
+    "1": "Water is still above 4 degrees here; it does not freeze until 0 degrees.",
+    "2": "\"Spreads\" is close to expands, the opposite of contracts."
+   },
+   "rule": "For vocabulary in context, read the whole sentence and nearby clues, then choose the option that can replace the word without changing the meaning.",
+   "trap": {
+    "bad": "agrees",
+    "badNote": "A contract is a legal agreement, so the familiar meaning jumps out.",
+    "good": "shrinks",
+    "goodNote": "Here contract is a verb about size, paired with grows denser."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": "contracts"
+ },
+ {
+  "id": "R23-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happens to water as it cools below about 4 degrees Celsius?",
+  "options": [
+   "It expands slightly.",
+   "It becomes heavier and sinks.",
+   "It freezes immediately.",
+   "It loses its hydrogen bonds."
+  ],
+  "answer": 0,
+  "explanation": "The passage says that below about 4 degrees the molecules form a more open arrangement, so the water expands slightly.",
+  "ex": {
+   "hint": "Below that temperature ... the water expands slightly → answer restates it",
+   "evidence": "Below that temperature, the water molecules begin to link together in a more open arrangement held by hydrogen bonds. As a result, the water expands slightly instead of shrinking.",
+   "keys": [
+    "the water expands slightly"
+   ],
+   "check": "Find the words Below that temperature in paragraph 2 and read the next two sentences.",
+   "why": "The passage says that below about 4 degrees the molecules form a more open arrangement, so the water expands slightly.",
+   "ws": [
+    [
+     "Below that temperature",
+     "points to the answer"
+    ],
+    [
+     "As a result",
+     "gives the effect"
+    ]
+   ],
+   "others": {
+    "1": "This is what happens above 4 degrees; below it, water becomes lighter, not heavier.",
+    "2": "Water does not freeze until it reaches 0 degrees Celsius.",
+    "3": "The hydrogen bonds hold the open arrangement together; they are not lost."
+   },
+   "rule": "For a stated detail, find the sentence that answers the question and pick the option that restates it in different words.",
+   "trap": {
+    "bad": "It becomes heavier and sinks.",
+    "badNote": "It matches the common belief in paragraph 1 and the first half of paragraph 2.",
+    "good": "It expands slightly.",
+    "goodNote": "The change reverses below 4 degrees."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"its\" in paragraph 3 refers to",
+  "options": [
+   "the air",
+   "the lake",
+   "the warmer water from below",
+   "the surface water"
+  ],
+  "answer": 3,
+  "explanation": "The surface water sinks and leaves its position, and the warmer water rises to fill the place of the surface water.",
+  "ex": {
+   "hint": "surface water ... sinks, while warmer water rises to take its place → its = the surface water's",
+   "evidence": "As the air grows colder, the surface water loses heat, becomes denser, and sinks, while warmer water from below rises to take its place.",
+   "keys": [
+    "the surface water",
+    "sinks",
+    "take its place"
+   ],
+   "check": "Ask whose place becomes empty: something sinks, and the warmer water moves into that space.",
+   "why": "The surface water sinks and leaves its position, and the warmer water rises to fill the place of the surface water.",
+   "ws": [
+    [
+     "sinks, while warmer water from below rises",
+     "one thing leaves, another replaces it"
+    ]
+   ],
+   "others": {
+    "0": "The air does not move into or out of the lake; only the water changes place.",
+    "1": "The lake as a whole does not move; only the surface water leaves a place, and the warmer water fills it.",
+    "2": "The warmer water is the thing that moves; it cannot take its own place."
+   },
+   "rule": "For a reference question, look back before the pronoun for a noun that agrees with it, then put each option in its place to test the meaning.",
+   "trap": {
+    "bad": "the warmer water from below",
+    "badNote": "It is the nearest noun before its.",
+    "good": "the surface water",
+    "goodNote": "It is the water that sinks and leaves a place to fill."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": "its place"
+ },
+ {
+  "id": "R23-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that just before ice begins to form on a lake, the water at the bottom is",
+  "options": [
+   "colder than the water at the surface",
+   "slightly warmer than the water at the surface",
+   "already partly frozen",
+   "rising quickly toward the surface"
+  ],
+  "answer": 1,
+  "explanation": "After mixing stops, only the surface keeps cooling down to the freezing point while the water below stays near 4 degrees, so the bottom water is slightly warmer than the surface.",
+  "ex": {
+   "hint": "Whole lake ≈ 4°C → surface keeps cooling to 0°C and stays on top → bottom is warmer",
+   "evidence": "This mixing continues until the entire lake reaches roughly 4 degrees Celsius. From then on, further cooling makes the surface water lighter rather than heavier, so it stays on top. Eventually this thin upper layer reaches the freezing point and turns to ice.",
+   "keys": [
+    "the entire lake reaches roughly 4 degrees Celsius",
+    "further cooling makes the surface water lighter",
+    "reaches the freezing point"
+   ],
+   "check": "Compare the temperature of the surface layer at freezing (0 degrees) with the rest of the lake (about 4 degrees).",
+   "why": "After mixing stops, only the surface keeps cooling down to the freezing point while the water below stays near 4 degrees, so the bottom water is slightly warmer than the surface.",
+   "ws": [
+    [
+     "From then on",
+     "the mixing has stopped"
+    ],
+    [
+     "stays on top",
+     "the cold layer does not sink"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the facts: the surface cools to 0 degrees, while the bottom stays near 4 degrees.",
+    "2": "Only the thin upper layer reaches the freezing point; the bottom does not freeze.",
+    "3": "Rising and sinking stop once the lake reaches about 4 degrees, because the cold surface water stays on top."
+   },
+   "rule": "An inference is not stated directly but must follow from facts in the passage; join the facts and reject options that go beyond them or contradict them.",
+   "trap": {
+    "bad": "colder than the water at the surface",
+    "badNote": "People expect the deepest water to be the coldest.",
+    "good": "slightly warmer than the surface water",
+    "goodNote": "The surface keeps cooling after the rest of the lake stops at 4 degrees."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sustain\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "weaken",
+   "hide",
+   "support",
+   "warm"
+  ],
+  "answer": 2,
+  "explanation": "The unfrozen water is good for aquatic life because it keeps the animals alive through winter; in other words, it supports them.",
+  "ex": {
+   "hint": "fortunate for aquatic life ... sustain fish ... through the coldest months → keep alive = support",
+   "evidence": "This is fortunate for aquatic life, since the unfrozen water below can sustain fish, turtles, and insect larvae through the coldest months.",
+   "keys": [
+    "fortunate for aquatic life",
+    "sustain"
+   ],
+   "check": "Notice that the sentence calls the situation fortunate, so sustain must be something good for the animals.",
+   "why": "The unfrozen water is good for aquatic life because it keeps the animals alive through winter; in other words, it supports them.",
+   "ws": [
+    [
+     "fortunate",
+     "a positive result"
+    ],
+    [
+     "through the coldest months",
+     "keeping them alive over time"
+    ]
+   ],
+   "others": {
+    "0": "\"Weaken\" is negative and cannot explain why the situation is fortunate.",
+    "1": "The water is not described as hiding the animals; it keeps them alive.",
+    "3": "The water stays near 4 degrees, which is cold; the point is survival, not warming."
+   },
+   "rule": "For vocabulary in context, read the whole sentence and nearby clues, then choose the option that can replace the word without changing the meaning.",
+   "trap": {
+    "bad": "warm",
+    "badNote": "The bottom water is warmer than the ice, so warm seems to fit.",
+    "good": "support",
+    "goodNote": "Sustain means keep alive or support over time."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": "sustain"
+ },
+ {
+  "id": "R23-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a kind of animal that lives through the winter in the water under the ice?",
+  "options": [
+   "Fish",
+   "Water birds",
+   "Turtles",
+   "Insect larvae"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists fish, turtles and insect larvae, but it never mentions birds.",
+  "ex": {
+   "hint": "List in paragraph 4: fish, turtles, and insect larvae → birds are not in the list",
+   "evidence": "This is fortunate for aquatic life, since the unfrozen water below can sustain fish, turtles, and insect larvae through the coldest months.",
+   "keys": [
+    "fish, turtles, and insect larvae"
+   ],
+   "check": "Find the list of animals in paragraph 4 and tick off each option.",
+   "why": "The passage lists fish, turtles and insect larvae, but it never mentions birds.",
+   "ws": [
+    [
+     "fish, turtles, and insect larvae",
+     "the three animals that are mentioned"
+    ]
+   ],
+   "others": {
+    "0": "Fish are the first animal named in the list in paragraph 4.",
+    "2": "Turtles are named in the list in paragraph 4.",
+    "3": "Insect larvae are named at the end of the list in paragraph 4."
+   },
+   "rule": "For NOT/EXCEPT, find the place where the passage lists the items, tick off the three that appear, and choose the one that is missing.",
+   "trap": {
+    "bad": "Insect larvae",
+    "badNote": "Larvae is a less familiar word, so readers may not notice it was listed.",
+    "good": "Water birds",
+    "goodNote": "No bird appears anywhere in the passage."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that a very shallow pond",
+  "options": [
+   "is more likely than a deep lake to freeze completely",
+   "never develops a layer of ice on its surface",
+   "stays at about 4 degrees Celsius all winter",
+   "freezes from the bottom up instead of the top down"
+  ],
+  "answer": 0,
+  "explanation": "A deep lake escapes freezing solid because the slowly growing ice never reaches the bottom; in a very shallow pond the ice has much less distance to grow, so the whole pond is more likely to freeze.",
+  "ex": {
+   "hint": "Ice thickens gradually → a DEEP lake almost never freezes to the bottom → a shallow pond can",
+   "evidence": "Because the ice thickens so gradually, a deep lake almost never freezes all the way to the bottom, and the water there usually stays near 4 degrees Celsius all winter.",
+   "keys": [
+    "a deep lake almost never freezes all the way to the bottom"
+   ],
+   "check": "Notice the word deep: the protection depends on there being a lot of water under the ice.",
+   "why": "A deep lake escapes freezing solid because the slowly growing ice never reaches the bottom; in a very shallow pond the ice has much less distance to grow, so the whole pond is more likely to freeze.",
+   "ws": [
+    [
+     "so gradually",
+     "ice grows a little at a time"
+    ],
+    [
+     "a deep lake",
+     "the rule is limited to deep water"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 says lakes and ponds develop ice on their surface in cold regions.",
+    "2": "This is said about the bottom water of a deep lake, not about a shallow pond.",
+    "3": "All ice forms at the surface because it floats; freezing from the bottom up happens only if ice were denser than water."
+   },
+   "rule": "An inference is not stated directly but must follow from facts in the passage; join the facts and reject options that go beyond them or contradict them.",
+   "trap": {
+    "bad": "freezes from the bottom up instead of the top down",
+    "badNote": "The phrase from the bottom up appears in paragraph 4.",
+    "good": "more likely to freeze completely",
+    "goodNote": "Shallow water gives the slowly growing ice less distance to reach the bottom."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the belief that water always becomes heavier as it gets colder can best be described as",
+  "options": [
+   "fully supportive",
+   "mildly critical",
+   "amused",
+   "indifferent"
+  ],
+  "answer": 1,
+  "explanation": "The author says the belief is only partly correct and then explains the exception, which is a mild, reasoned criticism rather than full agreement or rejection.",
+  "ex": {
+   "hint": "only partly correct → the author accepts part of it but corrects it = mildly critical",
+   "evidence": "Many people assume that water, like most substances, simply becomes heavier the colder it gets. This belief is only partly correct, and the exception to it explains why lakes freeze from the top down.",
+   "keys": [
+    "This belief is only partly correct"
+   ],
+   "check": "Find the author's own judgment of the belief in paragraph 1.",
+   "why": "The author says the belief is only partly correct and then explains the exception, which is a mild, reasoned criticism rather than full agreement or rejection.",
+   "ws": [
+    [
+     "only partly correct",
+     "not fully right, but not fully wrong"
+    ],
+    [
+     "the exception",
+     "the part the author corrects"
+    ]
+   ],
+   "others": {
+    "0": "The author says the belief is only partly correct, so the author does not fully support it.",
+    "2": "Nothing in the passage jokes about or laughs at the belief.",
+    "3": "The author cares about the belief enough to correct it and build the passage on the exception."
+   },
+   "rule": "For tone and attitude, look for the author's judgment words (adjectives and adverbs such as only partly, fortunate, remarkable) and match them to the option with the same strength.",
+   "trap": {
+    "bad": "fully supportive",
+    "badNote": "The author agrees that water gets denser as it cools down to 4 degrees.",
+    "good": "mildly critical",
+    "goodNote": "Only partly correct signals a correction."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward water's unusual behavior?",
+  "options": [
+   "alarmed",
+   "skeptical",
+   "uninterested",
+   "admiring"
+  ],
+  "answer": 3,
+  "explanation": "The author calls the property remarkable and its result fortunate, showing admiration for the way water's behavior allows life to survive.",
+  "ex": {
+   "hint": "fortunate + remarkable property → positive, admiring",
+   "evidence": "In this way, a remarkable property of an ordinary substance makes winter survival possible beneath the ice.",
+   "keys": [
+    "a remarkable property",
+    "makes winter survival possible"
+   ],
+   "check": "Look at the adjectives the author chooses in the last paragraph.",
+   "why": "The author calls the property remarkable and its result fortunate, showing admiration for the way water's behavior allows life to survive.",
+   "ws": [
+    [
+     "remarkable",
+     "strong positive judgment"
+    ],
+    [
+     "fortunate",
+     "a welcome result"
+    ]
+   ],
+   "others": {
+    "0": "The only danger, lakes filling with ice, is described as something that would happen if ice were denser, so there is nothing to be alarmed about.",
+    "1": "The author presents the facts with confidence and never doubts them.",
+    "2": "Words such as remarkable and fortunate show strong interest, not a lack of it."
+   },
+   "rule": "For tone and attitude, look for the author's judgment words (adjectives and adverbs such as only partly, fortunate, remarkable) and match them to the option with the same strength.",
+   "trap": {
+    "bad": "alarmed",
+    "badNote": "The last paragraph mentions lakes filling with ice from the bottom up.",
+    "good": "admiring",
+    "goodNote": "That danger is only imagined; the author's real words are remarkable and fortunate."
+   }
+  },
+  "passage": "R23-P1",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The ways rivers and lakes are formed by heavy rainfall",
+   "The continuous movement of water among the oceans, air, and land",
+   "The reasons the oceans contain most of Earth's water",
+   "How groundwater is stored beneath the surface for long periods"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 1 names the water cycle, and the other paragraphs follow water from the oceans into the air, back to the ground, and through rivers to the sea again.",
+  "ex": {
+   "hint": "P1 water always moving → P2 evaporation and clouds → P3 precipitation and groundwater → P4 rivers, lakes and ice",
+   "evidence": "Scientists call this continuous circulation the water cycle, or hydrologic cycle.",
+   "keys": [
+    "continuous circulation",
+    "the water cycle"
+   ],
+   "check": "Read the first sentence of each paragraph and look for the one idea that links all four.",
+   "why": "Paragraph 1 names the water cycle, and the other paragraphs follow water from the oceans into the air, back to the ground, and through rivers to the sea again.",
+   "ws": [
+    [
+     "constantly on the move",
+     "the passage is about water moving from place to place"
+    ],
+    [
+     "where the journey begins again",
+     "the passage describes a full cycle, not one stage"
+    ]
+   ],
+   "others": {
+    "0": "Rivers and lakes are only one part of the cycle, discussed mainly in paragraph 4, and the passage does not explain how they are formed.",
+    "2": "The oceans holding most of the water is a single detail in paragraph 2; no reasons are given.",
+    "3": "Groundwater is described in only one sentence of paragraph 3, so this is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage; an option built on one sentence or one paragraph is too narrow.",
+   "trap": {
+    "bad": "How groundwater is stored beneath the surface",
+    "badNote": "The striking detail about thousands of years underground is easy to remember.",
+    "good": "The continuous movement of water among oceans, air and land",
+    "goodNote": "Only this option includes every stage the passage describes."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, how do plants add water vapor to the air?",
+  "options": [
+   "By absorbing rainwater through their roots",
+   "By warming the air around their leaves",
+   "By collecting particles of dust and salt",
+   "By releasing moisture through small openings in their leaves"
+  ],
+  "answer": 3,
+  "explanation": "The passage says plants release moisture from tiny pores in their leaves; \"small openings\" is a paraphrase of \"tiny pores.\"",
+  "ex": {
+   "hint": "\"transpiration\" = releasing moisture from tiny pores in leaves",
+   "evidence": "Plants add more vapor to the air through transpiration, releasing moisture from tiny pores in their leaves.",
+   "keys": [
+    "through transpiration",
+    "releasing moisture from tiny pores in their leaves"
+   ],
+   "check": "Scan paragraph 2 for the word \"Plants\" and read that sentence closely.",
+   "why": "The passage says plants release moisture from tiny pores in their leaves; \"small openings\" is a paraphrase of \"tiny pores.\"",
+   "ws": [
+    [
+     "through transpiration",
+     "introduces the process by which plants add vapor"
+    ]
+   ],
+   "others": {
+    "0": "Roots absorbing water is mentioned in paragraph 3, but it takes water out of the soil; it does not add vapor to the air.",
+    "1": "Sunlight warms the sea surface; the passage never says leaves warm the air.",
+    "2": "Dust and salt particles are where vapor condenses into droplets; plants do not collect them."
+   },
+   "rule": "For a stated detail question, find the sentence with the key word and choose the option that restates it in different words.",
+   "trap": {
+    "bad": "By absorbing rainwater through their roots",
+    "badNote": "Roots and plants are mentioned together in the passage, so it sounds familiar.",
+    "good": "By releasing moisture through small openings in their leaves",
+    "goodNote": "\"Small openings\" = \"tiny pores\"; the moisture goes out into the air."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain why some precipitation flows over the land while some sinks into the soil?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 explains that on steep or paved ground water flows away as runoff, while on soft, porous soil much of it soaks in.",
+  "ex": {
+   "hint": "runoff vs. soaking in → the type of surface → paragraph 3",
+   "evidence": "What happens next depends largely on the surface where the water lands.",
+   "keys": [
+    "depends largely on the surface"
+   ],
+   "check": "Look for the paragraph that contrasts steep or paved ground with soft soil.",
+   "why": "Paragraph 3 explains that on steep or paved ground water flows away as runoff, while on soft, porous soil much of it soaks in.",
+   "ws": [
+    [
+     "On steep or paved ground",
+     "first case: water runs off"
+    ],
+    [
+     "On soft, porous soil",
+     "second case: water soaks in"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 only introduces the water cycle in general terms.",
+    "1": "Paragraph 2 covers evaporation, transpiration and cloud formation, before any water reaches the ground.",
+    "3": "Paragraph 4 mentions runoff and groundwater reaching rivers, but it does not explain why water runs off or soaks in."
+   },
+   "rule": "For a location question, match the idea in the question to the paragraph whose sentences actually explain it, not one that only repeats a key word.",
+   "trap": {
+    "bad": "Paragraph 4",
+    "badNote": "The word \"runoff\" appears there too.",
+    "good": "Paragraph 3",
+    "goodNote": "Only paragraph 3 gives the reason: the kind of surface the water lands on."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"suspended\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "floating",
+   "delayed",
+   "dissolved",
+   "frozen"
+  ],
+  "answer": 0,
+  "explanation": "Before they fall, the droplets stay up in the air, so \"suspended\" here means floating or hanging in the air.",
+  "ex": {
+   "hint": "droplets too heavy to remain suspended → then they fall → floating in the air",
+   "evidence": "When cloud droplets collide and merge, they eventually grow too heavy to remain suspended, and they fall to the ground as precipitation",
+   "keys": [
+    "too heavy to remain suspended",
+    "they fall to the ground"
+   ],
+   "check": "Ask what droplets do before they become too heavy and fall.",
+   "why": "Before they fall, the droplets stay up in the air, so \"suspended\" here means floating or hanging in the air.",
+   "ws": [
+    [
+     "too heavy",
+     "the opposite of staying up in the air"
+    ],
+    [
+     "fall to the ground",
+     "what happens when they can no longer stay suspended"
+    ]
+   ],
+   "others": {
+    "1": "\"Suspended\" can mean stopped for a time (a suspended game), but here the contrast is with falling, not with starting again.",
+    "2": "Nothing is mixed into a liquid; the droplets are in the air.",
+    "3": "Snow and hail are mentioned, but the word describes staying in the air, not turning to ice."
+   },
+   "rule": "For vocabulary in context, use the words around the target; a common dictionary meaning that does not fit the sentence is a trap.",
+   "trap": {
+    "bad": "delayed",
+    "badNote": "\"Suspended\" often means temporarily stopped, as in a suspended meeting.",
+    "good": "floating",
+    "goodNote": "The droplets hang in the air until they are too heavy and fall."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": "suspended"
+ },
+ {
+  "id": "R23-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a form of precipitation?",
+  "options": [
+   "snow",
+   "fog",
+   "sleet",
+   "hail"
+  ],
+  "answer": 1,
+  "explanation": "The passage lists rain, snow, sleet and hail; fog is never mentioned.",
+  "ex": {
+   "hint": "list after the colon: rain, snow, sleet, hail → fog is missing",
+   "evidence": "they fall to the ground as precipitation: rain, snow, sleet, or hail",
+   "keys": [
+    "precipitation: rain, snow, sleet, or hail"
+   ],
+   "check": "Find the list of precipitation types in paragraph 3 and tick off each option.",
+   "why": "The passage lists rain, snow, sleet and hail; fog is never mentioned.",
+   "ws": [
+    [
+     "precipitation:",
+     "the colon introduces the list of forms"
+    ]
+   ],
+   "others": {
+    "0": "Snow is in the list in paragraph 3.",
+    "2": "Sleet is in the list in paragraph 3.",
+    "3": "Hail is in the list in paragraph 3."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and eliminate every option that appears; the one left is the answer.",
+   "trap": {
+    "bad": "sleet",
+    "badNote": "Sleet is an unfamiliar word, so readers may think it was not in the passage.",
+    "good": "fog",
+    "goodNote": "Fog is a kind of weather involving water, but the passage never names it."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that some of the water flowing in rivers today",
+  "options": [
+   "has never been part of the ocean",
+   "may have fallen as precipitation a very long time ago",
+   "was taken directly from the air by plant roots",
+   "comes mainly from paved areas in cities"
+  ],
+  "answer": 1,
+  "explanation": "Groundwater comes from precipitation and can stay underground for thousands of years before it flows into rivers, so some river water fell long ago.",
+  "ex": {
+   "hint": "groundwater stays underground for thousands of years → then flows into rivers → some river water is very old",
+   "evidence": "the rest seeps deeper and becomes groundwater, which may remain underground for thousands of years before it returns to the surface through springs or flows slowly into rivers",
+   "keys": [
+    "may remain underground for thousands of years",
+    "flows slowly into rivers"
+   ],
+   "check": "Connect what the passage says about groundwater with where that water finally goes.",
+   "why": "Groundwater comes from precipitation and can stay underground for thousands of years before it flows into rivers, so some river water fell long ago.",
+   "ws": [
+    [
+     "thousands of years",
+     "a very long delay"
+    ],
+    [
+     "flows slowly into rivers",
+     "the old water ends up in rivers"
+    ]
+   ],
+   "others": {
+    "0": "Nothing supports never; the passage says water molecules travel endlessly among the oceans, the atmosphere and the land, and rivers return water to the sea.",
+    "2": "Roots absorb water from the soil, not from the air, and that water is not said to go to rivers.",
+    "3": "Paved ground is one source of runoff, but nothing says it is the main source of river water."
+   },
+   "rule": "An inference must follow from the stated facts; combine two statements in the passage rather than adding outside ideas.",
+   "trap": {
+    "bad": "comes mainly from paved areas in cities",
+    "badNote": "Paved ground and runoff into rivers are both in the paragraph.",
+    "good": "may have fallen as precipitation a very long time ago",
+    "goodNote": "Groundwater can wait thousands of years before reaching a river."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"They\" in paragraph 4 refers to",
+  "options": [
+   "the oceans",
+   "springs",
+   "plant roots",
+   "rivers and lakes"
+  ],
+  "answer": 3,
+  "explanation": "The sentence before names rivers and lakes, and the next sentence says they collect water and deliver it back to the sea.",
+  "ex": {
+   "hint": "\"Rivers and lakes ... They collect runoff\" → rivers and lakes",
+   "evidence": "Rivers and lakes therefore occupy a central place in the cycle. They collect runoff and groundwater from the surrounding land",
+   "keys": [
+    "Rivers and lakes",
+    "They collect runoff"
+   ],
+   "check": "Look at the subject of the sentence just before \"They.\"",
+   "why": "The sentence before names rivers and lakes, and the next sentence says they collect water and deliver it back to the sea.",
+   "ws": [
+    [
+     "therefore occupy a central place",
+     "rivers and lakes are the topic of the paragraph"
+    ]
+   ],
+   "others": {
+    "0": "The oceans are where the water is delivered, so they cannot be what delivers it \"back to the sea.\"",
+    "1": "Springs are mentioned at the end of paragraph 3 as a way groundwater returns to the surface; they are not the subject here.",
+    "2": "Plant roots absorb water from the soil in paragraph 3; they do not deliver water to the sea."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense in the sentence; test each option in place of the pronoun.",
+   "trap": {
+    "bad": "springs",
+    "badNote": "Springs are the last plural noun before paragraph 4 begins.",
+    "good": "rivers and lakes",
+    "goodNote": "Put it in the sentence: rivers and lakes collect runoff and deliver it to the sea."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": "They collect"
+ },
+ {
+  "id": "R23-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accumulates\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "melts",
+   "flows",
+   "builds up",
+   "disappears"
+  ],
+  "answer": 2,
+  "explanation": "The snow collects and stays frozen until it melts later, so \"accumulates\" means builds up or piles up.",
+  "ex": {
+   "hint": "snow that accumulates ... stays frozen for months → piles up",
+   "evidence": "Snow that accumulates in mountains may stay frozen for months, and water locked in glaciers can be stored for centuries.",
+   "keys": [
+    "accumulates in mountains",
+    "stay frozen for months"
+   ],
+   "check": "Ask what snow does in mountains if it stays frozen and is later released.",
+   "why": "The snow collects and stays frozen until it melts later, so \"accumulates\" means builds up or piles up.",
+   "ws": [
+    [
+     "stay frozen for months",
+     "the snow remains and collects"
+    ],
+    [
+     "stored",
+     "water is kept, not lost"
+    ]
+   ],
+   "others": {
+    "0": "Melting comes later (\"Seasonal melting then releases this water\"); the snow stays frozen at first.",
+    "1": "Frozen snow does not flow; the sentence is about water being held in place.",
+    "3": "The snow is stored and released later, so it does not disappear."
+   },
+   "rule": "Replace the word with each option; only the right one keeps the meaning of the sentence and fits the words around it.",
+   "trap": {
+    "bad": "melts",
+    "badNote": "Melting is mentioned in the next sentence, so it sits close to the word.",
+    "good": "builds up",
+    "goodNote": "Snow that builds up and stays frozen fits \"stored\" in the same sentence."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": "accumulates"
+ },
+ {
+  "id": "R23-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that a river fed mainly by mountain snow would probably",
+  "options": [
+   "flow at about the same level throughout the year",
+   "carry the most water in the middle of winter",
+   "dry up completely once glaciers begin to form",
+   "carry less water in winter than in late spring"
+  ],
+  "answer": 3,
+  "explanation": "In winter the snow stays frozen in the mountains, and it reaches the river only when it melts in spring, so the river should be lower in winter than in late spring.",
+  "ex": {
+   "hint": "snow stays frozen for months → melting in spring → river highest in spring, lower in winter",
+   "evidence": "Seasonal melting then releases this water, which is why many rivers run highest in spring and early summer.",
+   "keys": [
+    "Seasonal melting then releases this water",
+    "run highest in spring and early summer"
+   ],
+   "check": "Combine when the snow stays frozen with when it melts and reaches the river.",
+   "why": "In winter the snow stays frozen in the mountains, and it reaches the river only when it melts in spring, so the river should be lower in winter than in late spring.",
+   "ws": [
+    [
+     "In cold regions, however, the process can be delayed",
+     "water is held back during the cold season"
+    ],
+    [
+     "run highest in spring",
+     "the peak comes after melting, not in winter"
+    ]
+   ],
+   "others": {
+    "0": "The passage says such rivers run highest in spring and early summer, so the level changes with the seasons.",
+    "1": "In winter the snow is still frozen, so it has not yet reached the river.",
+    "2": "Glaciers store water and release it by melting; nothing suggests the river dries up."
+   },
+   "rule": "For an inference question, pick the option that must be true if the passage is true; reject options that contradict a stated fact.",
+   "trap": {
+    "bad": "carry the most water in the middle of winter",
+    "badNote": "Winter is when the most snow falls, so it seems like the wettest time.",
+    "good": "carry less water in winter than in late spring",
+    "goodNote": "Snow helps the river only after it melts."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "ways in which human activities affect the water cycle",
+   "how sunlight causes ocean water to evaporate",
+   "the different types of clouds in the atmosphere",
+   "why glaciers form only in mountain regions"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by announcing that human activities are changing the water cycle, so the next paragraph would most likely explain how.",
+  "ex": {
+   "hint": "last sentence: \"Human activities, too, have begun to alter this ancient pattern\" → next: human effects",
+   "evidence": "Human activities, too, have begun to alter this ancient pattern in important ways.",
+   "keys": [
+    "Human activities",
+    "alter this ancient pattern"
+   ],
+   "check": "Read the last sentence of the passage; it introduces the next topic.",
+   "why": "The passage ends by announcing that human activities are changing the water cycle, so the next paragraph would most likely explain how.",
+   "ws": [
+    [
+     "Human activities, too",
+     "a new topic is introduced at the very end"
+    ]
+   ],
+   "others": {
+    "1": "Evaporation was already explained in paragraph 2, so the author would not return to it next.",
+    "2": "Clouds are mentioned only briefly in paragraph 2, and the passage ends on a different subject.",
+    "3": "The passage never says glaciers form only in mountains, and the last sentence points to human activities."
+   },
+   "rule": "For a following-topic question, the last sentence usually introduces the next topic; a topic already covered earlier is a trap.",
+   "trap": {
+    "bad": "how sunlight causes ocean water to evaporate",
+    "badNote": "It is a key part of the passage, so it feels like a natural topic.",
+    "good": "ways in which human activities affect the water cycle",
+    "goodNote": "The final sentence opens this new subject without explaining it."
+   }
+  },
+  "passage": "R23-P2",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why Lake Superior is the largest of the Great Lakes",
+   "How rising water threatens cities on the Great Lakes",
+   "How glaciers shaped the Great Lakes and still affect them",
+   "The different kinds of rock found near the Great Lakes"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 explains how the ice carved the basins, paragraph 3 how meltwater filled them, and paragraph 4 how the ice still affects them, so the whole passage is about glaciers forming the lakes.",
+  "ex": {
+   "hint": "Paragraph 1 says the lakes are young + paragraphs 2-4 follow the ice → glaciers made the lakes",
+   "evidence": "Their basins were carved by the repeated ice advances of the most recent ice age, the Pleistocene, and the water that fills them arrived even later, as the last great ice sheet melted away.",
+   "keys": [
+    "carved by the repeated ice advances of the most recent ice age",
+    "as the last great ice sheet melted away"
+   ],
+   "check": "Read the last two sentences of paragraph 1, then ask what each later paragraph describes.",
+   "why": "Paragraph 2 explains how the ice carved the basins, paragraph 3 how meltwater filled them, and paragraph 4 how the ice still affects them, so the whole passage is about glaciers forming the lakes.",
+   "ws": [
+    [
+     "The story begins",
+     "the start of the main account: the ice sheet"
+    ],
+    [
+     "The glacier's influence did not end",
+     "the last paragraph continues the same topic into the present"
+    ]
+   ],
+   "others": {
+    "0": "Lake Superior is only named in a list; its size is never discussed.",
+    "1": "Water creeping higher on southern shores is one small detail in paragraph 4; cities are not mentioned.",
+    "3": "Shale and harder layers are mentioned only to explain erosion in paragraph 2; too narrow."
+   },
+   "rule": "A main-idea answer must cover every paragraph, not one detail or one example.",
+   "trap": {
+    "bad": "How rising water threatens cities",
+    "badNote": "Paragraph 4 says water is creeping higher on some shores, which sounds alarming.",
+    "good": "How glaciers made the lakes and still affect them",
+    "goodNote": "Rising water is only one effect of rebound; the ice is the subject of every paragraph."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"remarkably\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "strikingly",
+   "apparently",
+   "partly",
+   "officially"
+  ],
+  "answer": 0,
+  "explanation": "\"Remarkably\" means to a degree that is worth noticing or surprising, which is the meaning of \"strikingly.\"",
+  "ex": {
+   "hint": "\"remarkably young\" = young enough to be worth noticing → strikingly",
+   "evidence": "In geological terms, however, they are remarkably young.",
+   "keys": [
+    "remarkably young"
+   ],
+   "check": "Read the sentence before it: huge lakes, but \"however\" signals a surprising contrast.",
+   "why": "\"Remarkably\" means to a degree that is worth noticing or surprising, which is the meaning of \"strikingly.\"",
+   "ws": [
+    [
+     "however",
+     "contrast: something surprising about such huge lakes"
+    ]
+   ],
+   "others": {
+    "1": "\"Apparently\" means seeming to be; the author states the lakes' youth as a fact.",
+    "2": "\"Partly\" means to some extent only; the sentence stresses how young they are, not that they are partly young.",
+    "3": "\"Officially\" means by an authority's decision; no official ruling is meant."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that keeps the sentence's meaning.",
+   "trap": {
+    "bad": "apparently",
+    "badNote": "\"Apparently\" also fits the grammar of \"___ young\" and sounds academic.",
+    "good": "strikingly",
+    "goodNote": "The author is certain and stresses the surprise, not an appearance."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": "remarkably"
+ },
+ {
+  "id": "R23-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"resisted\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "withstood",
+   "reversed",
+   "produced",
+   "followed"
+  ],
+  "answer": 0,
+  "explanation": "Soft rock was dug out deeply, but harder layers were not worn away as much, so they withstood erosion.",
+  "ex": {
+   "hint": "soft rock dug deeply, \"while\" harder layers resisted → they held out against erosion → withstood",
+   "evidence": "It tended to follow existing river valleys and to dig most deeply into soft rocks such as shale, while harder layers resisted erosion.",
+   "keys": [
+    "dig most deeply into soft rocks",
+    "harder layers resisted erosion"
+   ],
+   "check": "Find the contrast word \"while\" and compare soft rocks with harder layers.",
+   "why": "Soft rock was dug out deeply, but harder layers were not worn away as much, so they withstood erosion.",
+   "ws": [
+    [
+     "while",
+     "contrast between soft rocks and harder layers"
+    ],
+    [
+     "harder",
+     "hard rock does not wear away easily"
+    ]
+   ],
+   "others": {
+    "1": "\"Reversed\" means turned back the other way; the rock did not undo erosion.",
+    "2": "\"Produced\" would mean the hard rock caused erosion, the opposite of the contrast.",
+    "3": "\"Followed\" repeats a word from the same sentence (the ice followed valleys) but does not fit here."
+   },
+   "rule": "Use contrast signals such as \"while\" or \"but\" to predict a word's meaning from the opposite idea.",
+   "trap": {
+    "bad": "followed",
+    "badNote": "\"Follow\" appears earlier in the same sentence, so it feels connected.",
+    "good": "withstood",
+    "goodNote": "Hard layers are contrasted with soft ones that were dug deeply: they held out."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": "resisted"
+ },
+ {
+  "id": "R23-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"their levels\" in paragraph 3 refers to the levels of",
+  "options": [
+   "the basins",
+   "the modern lakes",
+   "the ice sheets",
+   "the early lakes"
+  ],
+  "answer": 3,
+  "explanation": "The sentence is about the early lakes: they were larger than today's lakes, and their water levels changed greatly.",
+  "ex": {
+   "hint": "\"The early lakes were often larger ..., and their levels rose and fell\" → the early lakes",
+   "evidence": "The early lakes were often larger than the modern ones, and their levels rose and fell dramatically.",
+   "keys": [
+    "The early lakes",
+    "their levels rose and fell dramatically"
+   ],
+   "check": "Find the plural subject of the same sentence before \"their.\"",
+   "why": "The sentence is about the early lakes: they were larger than today's lakes, and their water levels changed greatly.",
+   "ws": [
+    [
+     "and their levels",
+     "\"their\" points back to the subject of the same sentence"
+    ]
+   ],
+   "others": {
+    "0": "The basins are mentioned in the sentence before, but basins do not have water levels that rise and fall.",
+    "1": "\"the modern ones\" is only the comparison; the changing levels belong to the early lakes.",
+    "2": "The passage speaks of a single ice sheet, and ice does not have levels that rise and fall like lake water."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense; check the meaning, not only the distance.",
+   "trap": {
+    "bad": "the modern lakes",
+    "badNote": "\"the modern ones\" is the plural noun closest to \"their.\"",
+    "good": "the early lakes",
+    "goodNote": "The sentence describes the early lakes; the modern ones are only a comparison."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": "their levels"
+ },
+ {
+  "id": "R23-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned as effects of the advancing ice EXCEPT",
+  "options": [
+   "scraping away soil",
+   "grinding down bedrock",
+   "widening and deepening low areas",
+   "digging most deeply into hard rock"
+  ],
+  "answer": 3,
+  "explanation": "The passage says the ice dug most deeply into soft rocks and that harder layers resisted erosion, so deep digging into hard rock is not mentioned; it reverses the passage.",
+  "ex": {
+   "hint": "Passage: soft rocks dug most deeply, harder layers resisted → \"hard rock\" is the reverse",
+   "evidence": "As it crept forward, it scraped away soil and ground down the bedrock. The ice did not wear down the land evenly, however. It tended to follow existing river valleys and to dig most deeply into soft rocks such as shale, while harder layers resisted erosion. With each advance, these low areas were widened and deepened into the broad basins that the lakes occupy today.",
+   "keys": [
+    "scraped away soil and ground down the bedrock",
+    "dig most deeply into soft rocks",
+    "widened and deepened"
+   ],
+   "check": "Tick each option against paragraph 2 and watch for a reversed detail.",
+   "why": "The passage says the ice dug most deeply into soft rocks and that harder layers resisted erosion, so deep digging into hard rock is not mentioned; it reverses the passage.",
+   "ws": [
+    [
+     "soft rocks",
+     "the rock that was dug most deeply"
+    ],
+    [
+     "harder layers resisted",
+     "hard rock was eroded least"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the ice \"scraped away soil.\"",
+    "1": "Stated: it \"ground down the bedrock.\"",
+    "2": "Stated: low areas \"were widened and deepened into the broad basins.\""
+   },
+   "rule": "In NOT/EXCEPT questions, find three options in the passage; the answer is the one that is missing or reversed.",
+   "trap": {
+    "bad": "digging most deeply into hard rock",
+    "badNote": "\"dig most deeply\" and \"harder layers\" both appear, so the option looks stated.",
+    "good": "the deepest digging was in soft rock",
+    "goodNote": "The option swaps soft for hard; read the adjective carefully."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the route through the St. Lawrence River",
+  "options": [
+   "was the earliest outlet used by the glacial lakes",
+   "carried water toward the Mississippi River",
+   "was blocked by ice while the lakes drained southward",
+   "was higher than the channels used before it"
+  ],
+  "answer": 2,
+  "explanation": "The lakes drained south because the northeastern outlets were covered by ice; the St. Lawrence route was reached only after lower northeastern outlets were uncovered, so it must have been blocked while the water went south.",
+  "ex": {
+   "hint": "northeast outlets blocked → water went south; later lower northeast outlets uncovered → St. Lawrence",
+   "evidence": "Because the ice still blocked the outlets to the northeast, the water at first drained southward through channels leading toward the Mississippi River. As the ice front withdrew, lower outlets to the northeast were uncovered, and the lakes found new routes, eventually settling into today's drainage through the St. Lawrence River.",
+   "keys": [
+    "the ice still blocked the outlets to the northeast",
+    "lower outlets to the northeast were uncovered",
+    "eventually settling into today's drainage through the St. Lawrence River"
+   ],
+   "check": "Link the blocked northeastern outlets to the route the lakes used in the end.",
+   "why": "The lakes drained south because the northeastern outlets were covered by ice; the St. Lawrence route was reached only after lower northeastern outlets were uncovered, so it must have been blocked while the water went south.",
+   "ws": [
+    [
+     "at first",
+     "the southern route came before the later ones"
+    ],
+    [
+     "eventually",
+     "the St. Lawrence route came last"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the water \"at first\" went south; the St. Lawrence route came \"eventually.\"",
+    "1": "The Mississippi route was the early southern one, a different route.",
+    "3": "The newly uncovered outlets are called \"lower,\" not higher."
+   },
+   "rule": "An inference must follow from what is stated; combine two stated facts, and reject options that contradict a detail.",
+   "trap": {
+    "bad": "was higher than the channels used before it",
+    "badNote": "Outlets and levels are both discussed, so a height comparison seems reasonable.",
+    "good": "was blocked by ice while the lakes drained south",
+    "goodNote": "The text calls the uncovered outlets \"lower\" and says the ice blocked the northeast first."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why is the uplift of the land greatest in the north?",
+  "options": [
+   "The lakes are deepest there.",
+   "The ice was thickest there.",
+   "The moraines are highest there.",
+   "The water drains fastest there."
+  ],
+  "answer": 1,
+  "explanation": "The passage directly gives the reason: the ice was thickest in the north, so the crust there was pressed down most and now rises most.",
+  "ex": {
+   "hint": "\"Because the ice was thickest in the north, the uplift is greatest there\"",
+   "evidence": "Because the ice was thickest in the north, the uplift is greatest there, so the basins are gradually tilting and water is creeping higher along some southern shores.",
+   "keys": [
+    "Because the ice was thickest in the north",
+    "the uplift is greatest there"
+   ],
+   "check": "Scan paragraph 4 for \"north\" and a cause word such as \"because.\"",
+   "why": "The passage directly gives the reason: the ice was thickest in the north, so the crust there was pressed down most and now rises most.",
+   "ws": [
+    [
+     "Because",
+     "introduces the stated reason"
+    ],
+    [
+     "uplift",
+     "another word for the land rising"
+    ]
+   ],
+   "others": {
+    "0": "The depth of the lakes is never given as a cause of uplift.",
+    "2": "Moraines are discussed in paragraph 3 as shaping shorelines, not as a cause of rising land.",
+    "3": "Drainage speed is not mentioned in connection with uplift."
+   },
+   "rule": "For stated-detail questions, find the key word in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "The water drains fastest there.",
+    "badNote": "Drainage is a major topic of paragraph 3, so it sounds related.",
+    "good": "The ice was thickest there.",
+    "goodNote": "The cause is given in the same sentence as the uplift, after \"Because.\""
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Niagara in paragraph 4?",
+  "options": [
+   "To explain how the lake basins were first carved",
+   "To show that Lake Erie is the shallowest of the lakes",
+   "To identify the place where the ice sheet began",
+   "To give another example of change since the ice left"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 argues that the glacier's effects continue; after rebound, the falls moving upstream since the ice withdrew is another example of continuing change.",
+  "ex": {
+   "hint": "\"influence did not end\" + \"Meanwhile\" → Niagara is a second ongoing change",
+   "evidence": "Meanwhile, at Niagara, the river linking Lake Erie with Lake Ontario plunges over a ledge of hard rock, and the falls have steadily worn their way upstream since the ice withdrew.",
+   "keys": [
+    "Meanwhile",
+    "have steadily worn their way upstream since the ice withdrew"
+   ],
+   "check": "Read the first sentence of paragraph 4 to see what point the examples support.",
+   "why": "Paragraph 4 argues that the glacier's effects continue; after rebound, the falls moving upstream since the ice withdrew is another example of continuing change.",
+   "ws": [
+    [
+     "did not end",
+     "the paragraph's point: effects continue today"
+    ],
+    [
+     "Meanwhile",
+     "adds a second example alongside rebound"
+    ]
+   ],
+   "others": {
+    "0": "The carving of the basins is described in paragraph 2, not in the sentence about Niagara.",
+    "1": "The depth of Lake Erie is never discussed.",
+    "2": "The ice sheet came from Canada (paragraph 2); Niagara is not where it began."
+   },
+   "rule": "To find why an author mentions something, connect it to the main point of its paragraph.",
+   "trap": {
+    "bad": "To explain how the lake basins were first carved",
+    "badNote": "Niagara involves rock wearing away, which sounds like the carving in paragraph 2.",
+    "good": "Another example of ongoing change",
+    "goodNote": "The falls have moved \"since the ice withdrew,\" so this is after the carving, as the paragraph says."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the idea that the Great Lakes are permanent, unchanging features can best be described as",
+  "options": [
+   "accepting",
+   "doubtful",
+   "amused",
+   "indifferent"
+  ],
+  "answer": 1,
+  "explanation": "The author concludes that the lakes are \"far from\" fixed and are still changing, so the author doubts the idea that they are permanent and unchanging.",
+  "ex": {
+   "hint": "\"Far from being fixed features ... still responding\" → the author rejects the idea of permanence",
+   "evidence": "Far from being fixed features of the map, then, the Great Lakes are still responding to the ice that made them.",
+   "keys": [
+    "Far from being fixed features of the map",
+    "still responding"
+   ],
+   "check": "Look at the concluding sentence, where authors usually show their view.",
+   "why": "The author concludes that the lakes are \"far from\" fixed and are still changing, so the author doubts the idea that they are permanent and unchanging.",
+   "ws": [
+    [
+     "Far from",
+     "signals that the author rejects the following idea"
+    ],
+    [
+     "still responding",
+     "the lakes are still changing"
+    ]
+   ],
+   "others": {
+    "0": "The author argues against permanence, so the author does not accept it.",
+    "2": "Nothing in the passage is humorous; the tone is serious and informative.",
+    "3": "The author makes a point of the lakes' change, so the author is not indifferent."
+   },
+   "rule": "For attitude questions, look for evaluative signal words, especially in the conclusion.",
+   "trap": {
+    "bad": "accepting",
+    "badNote": "The words \"fixed features of the map\" appear in the passage, so readers may think the author holds this view.",
+    "good": "doubtful",
+    "goodNote": "\"Far from being\" means the opposite is true."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "Several competing theories are compared and then judged.",
+   "The five lakes are described one by one from west to east.",
+   "The lakes' formation is traced step by step, from the ice to today.",
+   "A problem is stated and several solutions are proposed."
+  ],
+  "answer": 2,
+  "explanation": "The passage follows events in time: the ice advances and carves basins, then melts and fills them, and finally its effects continue after it disappears.",
+  "ex": {
+   "hint": "P1 intro → P2 ice advances → P3 ice retreats, meltwater fills → P4 effects today = time order",
+   "evidence": "The glacier's influence did not end when the ice disappeared.",
+   "keys": [
+    "did not end when the ice disappeared"
+   ],
+   "check": "Note the time words that open each paragraph: \"The story begins,\" \"When the climate warmed,\" \"did not end.\"",
+   "why": "The passage follows events in time: the ice advances and carves basins, then melts and fills them, and finally its effects continue after it disappears.",
+   "ws": [
+    [
+     "The story begins",
+     "start of a sequence"
+    ],
+    [
+     "When the climate warmed",
+     "the next stage in time"
+    ],
+    [
+     "did not end",
+     "the final stage, continuing to the present"
+    ]
+   ],
+   "others": {
+    "0": "Only one explanation, the glacial one, is given; no competing theories are compared.",
+    "1": "The lakes are only listed once in paragraph 1; they are not described one by one.",
+    "3": "No problem and no solutions are presented; the passage explains a natural process."
+   },
+   "rule": "For organization questions, note what each paragraph does and the signal words that connect them.",
+   "trap": {
+    "bad": "The five lakes are described one by one",
+    "badNote": "All five names appear in paragraph 1, so a lake-by-lake plan seems likely.",
+    "good": "A step-by-step account in time order",
+    "goodNote": "Each paragraph is a stage in the ice's story, not a different lake."
+   }
+  },
+  "passage": "R23-P3",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How underground rivers and caverns are formed",
+   "The history of farming on the Great Plains",
+   "What aquifers are and why depleting them is risky",
+   "How engineers drill wells that flow at the surface"
+  ],
+  "answer": 2,
+  "explanation": "The passage defines aquifers, explains how they fill and how water moves through them, and then describes the harm caused by pumping too much. Only this option covers all of it.",
+  "ex": {
+   "hint": "Aquifers defined (P1-P2) → slow water, overuse dangers (P3-P4) → nature + risks",
+   "evidence": "A geologic formation that both stores such water and transmits it readily enough to supply wells or springs is known as an aquifer.",
+   "keys": [
+    "is known as an aquifer"
+   ],
+   "check": "Read the first paragraph for the topic, then skim the first sentence of each later paragraph.",
+   "why": "The passage defines aquifers, explains how they fill and how water moves through them, and then describes the harm caused by pumping too much. Only this option covers all of it.",
+   "ws": [
+    [
+     "is known as an aquifer",
+     "the key term the whole passage explains"
+    ],
+    [
+     "Such concerns",
+     "the last part turns to risks"
+    ]
+   ],
+   "others": {
+    "0": "The passage says most groundwater is NOT in underground rivers or caverns; this is the misconception it rejects.",
+    "1": "The Great Plains appear only as one example in paragraph 4; too narrow.",
+    "3": "Artesian wells are one detail in paragraph 2, not the main subject."
+   },
+   "rule": "A main idea answer must cover every paragraph. Reject options that match only one example or detail.",
+   "trap": {
+    "bad": "How underground rivers and caverns are formed",
+    "badNote": "The words \"underground rivers\" and \"cavernous lakes\" appear in paragraph 1.",
+    "good": "What aquifers are and the risks of depleting them",
+    "goodNote": "Paragraph 1 rejects the river idea; the rest is about aquifers and overuse."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"grudgingly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "reluctantly",
+   "rapidly",
+   "evenly",
+   "completely"
+  ],
+  "answer": 0,
+  "explanation": "Clay holds water but lets it go so unwillingly that it blocks the water's movement, so \"grudgingly\" means \"reluctantly.\"",
+  "ex": {
+   "hint": "clay \"yields it so grudgingly\" → \"impede its movement\" → gives water up unwillingly",
+   "evidence": "dense clay and shale, though they may hold considerable moisture, yield it so grudgingly that they tend to impede its movement",
+   "keys": [
+    "yield it so grudgingly",
+    "impede its movement"
+   ],
+   "check": "See what the result of yielding water \"grudgingly\" is: the clay slows the water down.",
+   "why": "Clay holds water but lets it go so unwillingly that it blocks the water's movement, so \"grudgingly\" means \"reluctantly.\"",
+   "ws": [
+    [
+     "whereas",
+     "contrast with the productive aquifers"
+    ],
+    [
+     "impede",
+     "block, slow down"
+    ]
+   ],
+   "others": {
+    "1": "Giving water up quickly would not \"impede its movement\"; this is the opposite.",
+    "2": "Nothing in the sentence is about giving water up at an even rate.",
+    "3": "If clay gave up all its water, it would not block the water's movement."
+   },
+   "rule": "Use the contrast word and the result clause (\"so ... that ...\") around the target word to find its meaning.",
+   "trap": {
+    "bad": "rapidly",
+    "badNote": "\"Yield\" suggests giving something up, and a reader may guess speed.",
+    "good": "reluctantly",
+    "goodNote": "The result \"impede its movement\" shows slow, unwilling release."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": "grudgingly"
+ },
+ {
+  "id": "R23-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"percolate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "evaporate",
+   "accumulate",
+   "trickle",
+   "circulate"
+  ],
+  "answer": 2,
+  "explanation": "Rain and snowmelt move slowly down through the soil to the saturated zone, so \"percolate\" means \"trickle.\"",
+  "ex": {
+   "hint": "rain \"percolate downward until they reach\" the saturated zone → slowly seep down",
+   "evidence": "rain and snowmelt percolate downward until they reach the zone of saturation",
+   "keys": [
+    "percolate downward"
+   ],
+   "check": "Notice the direction word \"downward\" and where the water ends up.",
+   "why": "Rain and snowmelt move slowly down through the soil to the saturated zone, so \"percolate\" means \"trickle.\"",
+   "ws": [
+    [
+     "downward",
+     "movement down through the soil"
+    ],
+    [
+     "until they reach",
+     "movement toward a place"
+    ]
+   ],
+   "others": {
+    "0": "Evaporating water goes up into the air, not down to the zone of saturation.",
+    "1": "Collecting happens in the saturated zone; the word describes the movement toward it.",
+    "3": "\"Circulate\" means moving around in a loop, not moving downward."
+   },
+   "rule": "A direction word next to the target (downward, upward, outward) often shows what kind of movement the verb describes.",
+   "trap": {
+    "bad": "accumulate",
+    "badNote": "The water does collect in the end, so this idea is near the word.",
+    "good": "trickle",
+    "goodNote": "\"Downward until they reach\" describes the movement, not the collecting."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": "percolate"
+ },
+ {
+  "id": "R23-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"it contains\" in paragraph 2 refers to",
+  "options": [
+   "the water table",
+   "the overlying soil",
+   "an unconfined aquifer",
+   "a confined aquifer"
+  ],
+  "answer": 3,
+  "explanation": "The sentence is about a confined aquifer, and the water under pressure is the water held in that aquifer.",
+  "ex": {
+   "hint": "\"A confined aquifer ... and the water it contains\" → it = the confined aquifer",
+   "evidence": "A confined aquifer, by contrast, is sandwiched between impermeable strata, and the water it contains is often under considerable pressure.",
+   "keys": [
+    "A confined aquifer",
+    "the water it contains"
+   ],
+   "check": "Look back to the subject of the same sentence: what is holding the water?",
+   "why": "The sentence is about a confined aquifer, and the water under pressure is the water held in that aquifer.",
+   "ws": [
+    [
+     "by contrast",
+     "a new subject: the confined aquifer"
+    ],
+    [
+     "under considerable pressure",
+     "true of confined aquifers"
+    ]
+   ],
+   "others": {
+    "0": "The water table is a boundary; it does not contain water under pressure, and it is in the previous sentence.",
+    "1": "The soil belongs to the previous sentence about unconfined aquifers.",
+    "2": "The unconfined aquifer is contrasted with the one that \"it\" refers to."
+   },
+   "rule": "For a pronoun, first check the subject of the same sentence, then replace the pronoun with each option and see which makes sense.",
+   "trap": {
+    "bad": "an unconfined aquifer",
+    "badNote": "It is also an aquifer and is named just before.",
+    "good": "a confined aquifer",
+    "goodNote": "\"By contrast\" starts a new subject, the confined aquifer."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": "it contains"
+ },
+ {
+  "id": "R23-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a material that makes a productive aquifer?",
+  "options": [
+   "Loose sand",
+   "Solid granite",
+   "Porous sandstone",
+   "Fractured limestone"
+  ],
+  "answer": 1,
+  "explanation": "Sand, sandstone and limestone are all named as productive aquifer materials; granite is never mentioned in the passage.",
+  "ex": {
+   "hint": "List: sand and gravel, sandstone, limestone → granite is missing",
+   "evidence": "Loose sand and gravel, porous sandstone, and fractured limestone make especially productive aquifers",
+   "keys": [
+    "Loose sand and gravel",
+    "porous sandstone",
+    "fractured limestone"
+   ],
+   "check": "Find the list of good aquifer materials in paragraph 1 and tick off each option.",
+   "why": "Sand, sandstone and limestone are all named as productive aquifer materials; granite is never mentioned in the passage.",
+   "ws": [
+    [
+     "make especially productive aquifers",
+     "the list of good materials"
+    ],
+    [
+     "whereas",
+     "poor materials follow"
+    ]
+   ],
+   "others": {
+    "0": "Loose sand is named first in the list.",
+    "2": "Porous sandstone is named in the list.",
+    "3": "Fractured limestone is named in the list."
+   },
+   "rule": "For NOT/EXCEPT, find the place where the items are listed and cross out each option that appears there; the one left is the answer.",
+   "trap": {
+    "bad": "Fractured limestone",
+    "badNote": "Limestone is linked in many minds to caves, the idea the passage rejects.",
+    "good": "Solid granite",
+    "goodNote": "Granite appears nowhere in the passage."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the water table",
+  "options": [
+   "stays at the same depth once an aquifer is full",
+   "is always above the ground where artesian wells exist",
+   "is found only in confined aquifers",
+   "is likely to be lower in a long drought than in a wet year"
+  ],
+  "answer": 3,
+  "explanation": "Since the water table moves with cycles of drought, and recharge comes from rain and snowmelt, it will usually drop in a long dry period.",
+  "ex": {
+   "hint": "water table \"rises and falls ... with longer cycles of drought\" → lower when dry",
+   "evidence": "The upper boundary of this zone, the water table, rises and falls with the seasons and with longer cycles of drought.",
+   "keys": [
+    "rises and falls",
+    "cycles of drought"
+   ],
+   "check": "Find what the water table does over time and what makes it change.",
+   "why": "Since the water table moves with cycles of drought, and recharge comes from rain and snowmelt, it will usually drop in a long dry period.",
+   "ws": [
+    [
+     "rises and falls",
+     "the level changes"
+    ],
+    [
+     "drought",
+     "less rain → less recharge"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the level rises and falls, so it does not stay the same.",
+    "1": "Artesian water rises in the well, not the water table above the ground.",
+    "2": "The water table is described as touching the soil in an unconfined aquifer."
+   },
+   "rule": "An inference goes one small step beyond the text. Reject options that contradict a stated fact.",
+   "trap": {
+    "bad": "is always above the ground where artesian wells exist",
+    "badNote": "Water flowing at the surface sounds like a high water table.",
+    "good": "lower in a long drought",
+    "goodNote": "It is the well water that rises under pressure, not the water table."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why may water drawn from a deep aquifer be thousands of years old?",
+  "options": [
+   "Deep aquifers receive no recharge from rain or snow.",
+   "Groundwater usually moves through rock very slowly.",
+   "Pollutants prevent the water from leaving the aquifer.",
+   "The water is stored in large underground lakes."
+  ],
+  "answer": 1,
+  "explanation": "The passage states the cause directly: groundwater moves only centimeters to meters a day, so it stays underground a very long time.",
+  "ex": {
+   "hint": "\"Because groundwater migrates slowly\" → old water",
+   "evidence": "Because groundwater migrates slowly, often only a few centimeters to a few meters per day, water drawn from a deep aquifer may have been underground for thousands of years.",
+   "keys": [
+    "Because groundwater migrates slowly",
+    "thousands of years"
+   ],
+   "check": "Look for the cause word \"because\" near \"thousands of years.\"",
+   "why": "The passage states the cause directly: groundwater moves only centimeters to meters a day, so it stays underground a very long time.",
+   "ws": [
+    [
+     "Because",
+     "the reason follows"
+    ],
+    [
+     "migrates slowly",
+     "moves slowly"
+    ]
+   ],
+   "others": {
+    "0": "The passage says deep aquifers fill slowly over millennia, not that they get no recharge at all.",
+    "2": "Pollution is a result discussed later, not the reason the water is old.",
+    "3": "Paragraph 1 says most groundwater is not in underground lakes."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and read the sentence closely; the answer restates it.",
+   "trap": {
+    "bad": "Deep aquifers receive no recharge from rain or snow.",
+    "badNote": "\"Cannot be replenished quickly\" can be misread as \"not at all.\"",
+    "good": "Groundwater moves very slowly.",
+    "goodNote": "The \"because\" clause gives the reason directly."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that an aquifer polluted by a leaking fuel tank",
+  "options": [
+   "may stay contaminated long after the leak is repaired",
+   "can be cleaned cheaply by adding fresh rainwater",
+   "will quickly carry the fuel to distant regions",
+   "can usually be cleaned up within a few months"
+  ],
+  "answer": 0,
+  "explanation": "If pollutants stay for decades and cleanup is hard, the aquifer would probably remain polluted even after the tank stops leaking.",
+  "ex": {
+   "hint": "pollutants \"can linger for decades\" → problem lasts after the source stops",
+   "evidence": "pollutants that seep into it from leaking fuel tanks, landfills, or fertilized fields can linger for decades, making remediation both difficult and costly",
+   "keys": [
+    "can linger for decades",
+    "difficult and costly"
+   ],
+   "check": "Find what happens to pollutants once they are in the aquifer.",
+   "why": "If pollutants stay for decades and cleanup is hard, the aquifer would probably remain polluted even after the tank stops leaking.",
+   "ws": [
+    [
+     "linger",
+     "stay for a long time"
+    ],
+    [
+     "sluggish pace",
+     "slow movement → slow flushing"
+    ]
+   ],
+   "others": {
+    "1": "The passage says cleanup is \"difficult and costly,\" and recharge is slow.",
+    "2": "Groundwater moves slowly, so pollutants would not travel quickly.",
+    "3": "Pollutants \"can linger for decades,\" and cleanup is \"difficult and costly,\" so a quick cleanup is unlikely."
+   },
+   "rule": "Base an inference on the stated facts (slow movement, long-lasting pollution) and choose the option that follows logically from them.",
+   "trap": {
+    "bad": "will quickly carry the fuel to distant regions",
+    "badNote": "Many readers expect water to spread pollution fast, as rivers do.",
+    "good": "may stay contaminated for a long time",
+    "goodNote": "The paragraph stresses the slow, \"sluggish\" pace of groundwater."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, what can happen when too much water is pumped from an aquifer in a coastal region?",
+  "options": [
+   "The aquifer becomes artesian.",
+   "Nearby rivers begin to flood.",
+   "Seawater may move into the aquifer.",
+   "Local rainfall may increase."
+  ],
+  "answer": 2,
+  "explanation": "The passage says excessive withdrawal near coasts can pull seawater into freshwater aquifers.",
+  "ex": {
+   "hint": "\"in coastal regions it can draw seawater into freshwater aquifers\"",
+   "evidence": "in coastal regions it can draw seawater into freshwater aquifers",
+   "keys": [
+    "in coastal regions",
+    "draw seawater into freshwater aquifers"
+   ],
+   "check": "Scan paragraph 4 for the word \"coastal.\"",
+   "why": "The passage says excessive withdrawal near coasts can pull seawater into freshwater aquifers.",
+   "ws": [
+    [
+     "Excessive withdrawal",
+     "too much pumping"
+    ],
+    [
+     "coastal regions",
+     "near the sea"
+    ]
+   ],
+   "others": {
+    "0": "Artesian wells come from pressure in confined aquifers (paragraph 2), not from overpumping.",
+    "1": "Overpumping can diminish rivers, the opposite of flooding.",
+    "3": "Nothing links pumping to more rain."
+   },
+   "rule": "Scan for a distinctive word from the question (here \"coastal\") and read that part of the sentence carefully.",
+   "trap": {
+    "bad": "Nearby rivers begin to flood.",
+    "badNote": "Rivers are mentioned in the same paragraph.",
+    "good": "Seawater may move into the aquifer.",
+    "goodNote": "Overpumping makes rivers smaller, not larger."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the soils of the Great Plains were formed",
+   "ways to balance groundwater use with recharge",
+   "how artesian wells were first discovered",
+   "why underground rivers form in limestone"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying managers are trying strategies to balance pumping and recharge, so the next paragraph would most likely describe them.",
+  "ex": {
+   "hint": "Last sentence: managers \"test strategies for bringing withdrawal and recharge back into balance\" → next: those strategies",
+   "evidence": "Recognizing these links, water managers have begun to test strategies for bringing withdrawal and recharge back into balance.",
+   "keys": [
+    "test strategies",
+    "back into balance"
+   ],
+   "check": "Read the last sentence of the passage; it often introduces the next topic.",
+   "why": "The passage ends by saying managers are trying strategies to balance pumping and recharge, so the next paragraph would most likely describe them.",
+   "ws": [
+    [
+     "have begun to test strategies",
+     "new topic introduced at the end"
+    ]
+   ],
+   "others": {
+    "0": "The Great Plains were only an example of overpumping; soil formation is never raised.",
+    "2": "Artesian wells were covered in paragraph 2; the passage has moved on.",
+    "3": "Paragraph 1 rejects the idea that most groundwater flows in underground rivers; the passage does not return to it."
+   },
+   "rule": "For the following topic, use the final sentence: the new idea it introduces is what the next paragraph develops.",
+   "trap": {
+    "bad": "how artesian wells were first discovered",
+    "badNote": "Artesian wells are an interesting detail earlier in the passage.",
+    "good": "ways to balance use and recharge",
+    "goodNote": "Only the last sentence points forward."
+   }
+  },
+  "passage": "R23-P4",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The formation and disappearance of Lake Bonneville in the ice age",
+   "The methods scientists use to measure evaporation in dry regions",
+   "The commercial value of brine shrimp harvested from Utah's lakes",
+   "Why some lakes become salty and what organisms can live in them"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains why salt lakes are salty, and paragraphs 2-5 use the Great Salt Lake to show the organisms that live in such brine and why they are vulnerable. Only this option covers the whole passage.",
+  "ex": {
+   "hint": "P1 = why lakes get salty; P2-P5 = Great Salt Lake and its life → cover both halves",
+   "evidence": "A salt lake, by contrast, usually occupies a closed, or endorheic, basin from which no river escapes.",
+   "keys": [
+    "A salt lake, by contrast",
+    "closed, or endorheic, basin"
+   ],
+   "check": "Look at what paragraph 1 explains and what paragraphs 3 and 4 describe, then find the option that covers both.",
+   "why": "Paragraph 1 explains why salt lakes are salty, and paragraphs 2-5 use the Great Salt Lake to show the organisms that live in such brine and why they are vulnerable. Only this option covers the whole passage.",
+   "ws": [
+    [
+     "by contrast",
+     "sets salt lakes against ordinary freshwater lakes: the topic of the passage"
+    ],
+    [
+     "Nevertheless, the lake is far from lifeless",
+     "turns the passage to the second topic: life in salty water"
+    ]
+   ],
+   "others": {
+    "0": "Lake Bonneville is mentioned in only two sentences of paragraph 2 as background.",
+    "1": "Evaporation is named as the cause of saltiness, but no way of measuring it is described.",
+    "2": "The egg harvest is one sentence in paragraph 4; it is a detail, not the main topic."
+   },
+   "rule": "A main-idea answer must fit every paragraph. Reject options that match only one sentence or one paragraph, even if they repeat words from the passage.",
+   "trap": {
+    "bad": "The commercial value of brine shrimp",
+    "badNote": "Brine shrimp appear in paragraphs 4 and 5, so the option feels familiar.",
+    "good": "Why lakes get salty and what lives in them",
+    "goodNote": "Check paragraph 1: it is about saltiness, which the shrimp option ignores."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 1, why does the water in a salt lake become increasingly salty over time?",
+  "options": [
+   "Its tributaries flow over rock that is unusually rich in salt.",
+   "Water escapes by evaporation, while the dissolved salts remain.",
+   "Winds carry salt into the lake from the surrounding deserts.",
+   "Its outlet river removes fresh water faster than rain returns it."
+  ],
+  "answer": 1,
+  "explanation": "The passage states that evaporation removes only the water and leaves the salts in the lake, so the salt becomes more concentrated over time.",
+  "ex": {
+   "hint": "\"only exit ... is evaporation\" + \"leaving the dissolved salts behind\" → water goes, salt stays",
+   "evidence": "the only exit available to the water itself is evaporation, a process that removes water molecules while leaving the dissolved salts behind",
+   "keys": [
+    "only exit",
+    "evaporation",
+    "leaving the dissolved salts behind"
+   ],
+   "check": "Find the sentence in paragraph 1 that says how water leaves a salt lake.",
+   "why": "The passage states that evaporation removes only the water and leaves the salts in the lake, so the salt becomes more concentrated over time.",
+   "ws": [
+    [
+     "the only exit",
+     "the one way water leaves: the key to the cause"
+    ],
+    [
+     "this imbalance",
+     "refers back to water leaving but salts staying"
+    ]
+   ],
+   "others": {
+    "0": "The rock adds only \"minute quantities\" of ions; the passage never says the rock is unusually salty.",
+    "2": "Wind is mentioned only in paragraph 5, and there it carries dust away from the lake, not salt into it.",
+    "3": "A salt lake has no outlet: it lies in a basin \"from which no river escapes.\""
+   },
+   "rule": "For a stated-detail question, go back to the paragraph named, find the sentence with the same idea, and choose the option that paraphrases it, not one that only shares words.",
+   "trap": {
+    "bad": "Its outlet river removes fresh water",
+    "badNote": "Outlets are mentioned in the first sentence, about ordinary lakes.",
+    "good": "Water escapes by evaporation; salts remain",
+    "goodNote": "The outlet belongs to freshwater lakes; salt lakes have none."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"minute\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "tiny",
+   "brief",
+   "precise",
+   "steady"
+  ],
+  "answer": 0,
+  "explanation": "Here \"minute\" is an adjective meaning extremely small: the rivers carry only tiny amounts of salt, which build up slowly over thousands of years.",
+  "ex": {
+   "hint": "minute (my-NOOT) + \"quantities\" → very small amounts, not time",
+   "evidence": "Its tributaries still deliver minute quantities of sodium, chloride, and other ions from the surrounding rock",
+   "keys": [
+    "minute quantities"
+   ],
+   "check": "Notice that \"minute\" describes \"quantities\", an amount, not a length of time.",
+   "why": "Here \"minute\" is an adjective meaning extremely small: the rivers carry only tiny amounts of salt, which build up slowly over thousands of years.",
+   "ws": [
+    [
+     "minute quantities",
+     "an amount word follows, so the meaning is size, not time"
+    ],
+    [
+     "Over thousands of years",
+     "small amounts need a long time to add up"
+    ]
+   ],
+   "others": {
+    "1": "\"Brief\" is linked to the noun \"minute\" (sixty seconds), but quantities cannot be short in time.",
+    "2": "\"Precise\" fits \"minute detail\" in other contexts, but the sentence is about how little salt arrives.",
+    "3": "\"Steady\" describes a regular flow, not the size of the amount."
+   },
+   "rule": "In vocabulary questions, test each option in the sentence. Watch for words with two meanings and pick the sense that fits the words around them.",
+   "trap": {
+    "bad": "brief",
+    "badNote": "Most students know \"minute\" as a unit of time.",
+    "good": "tiny",
+    "goodNote": "Read the noun after it: \"quantities\" needs a size word."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": "minute"
+ },
+ {
+  "id": "R23-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"fluctuate\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "vary",
+   "decline",
+   "recover",
+   "stabilize"
+  ],
+  "answer": 0,
+  "explanation": "The colon is followed by two opposite changes, diluted in wet years and saltier in droughts, so \"fluctuate\" means to change up and down, that is, to vary.",
+  "ex": {
+   "hint": "wet years diluted ↔ droughts saltier → goes up and down → vary",
+   "evidence": "its area and salinity fluctuate considerably with the volume of river inflow: in wet years its waters are diluted, whereas during droughts they grow markedly saltier",
+   "keys": [
+    "fluctuate",
+    "in wet years",
+    "whereas during droughts"
+   ],
+   "check": "Read the words after the colon; they give examples of what \"fluctuate\" means.",
+   "why": "The colon is followed by two opposite changes, diluted in wet years and saltier in droughts, so \"fluctuate\" means to change up and down, that is, to vary.",
+   "ws": [
+    [
+     "whereas",
+     "contrasts two opposite directions of change"
+    ],
+    [
+     "in wet years",
+     "one direction of the change: the lake is diluted"
+    ]
+   ],
+   "others": {
+    "1": "\"Decline\" is only one direction; the lake also becomes diluted in wet years.",
+    "2": "\"Recover\" suggests returning to a good state, which the sentence does not describe.",
+    "3": "\"Stabilize\" means to stay the same, the opposite of changing with the inflow."
+   },
+   "rule": "When a colon or \"for example\" follows the word, use the examples as a definition clue. Two opposite examples usually mean \"change\" or \"vary\".",
+   "trap": {
+    "bad": "decline",
+    "badNote": "The lake is described as shrunken, so \"go down\" seems likely.",
+    "good": "vary",
+    "goodNote": "The examples go in both directions, not just down."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": "fluctuate"
+ },
+ {
+  "id": "R23-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Lake Bonneville in paragraph 2?",
+  "options": [
+   "To compare the depths of two lakes that exist in Utah today",
+   "To explain how the Great Salt Lake came to hold so much salt",
+   "To prove that salt lakes can form only during an ice age",
+   "To describe the wildlife that lived in the region long ago"
+  ],
+  "answer": 1,
+  "explanation": "The author describes Lake Bonneville shrinking so that its salts became concentrated, which explains how the Great Salt Lake got its salt.",
+  "ex": {
+   "hint": "Bonneville shrank → its salts concentrated in today's lake → origin of the salt",
+   "evidence": "As the climate dried, the ancient lake contracted, and its salts became concentrated in the far smaller lake that survives today.",
+   "keys": [
+    "contracted",
+    "its salts became concentrated"
+   ],
+   "check": "Ask what the sentences about Lake Bonneville add to the topic sentence \"The Great Salt Lake of Utah illustrates this pattern.\"",
+   "why": "The author describes Lake Bonneville shrinking so that its salts became concentrated, which explains how the Great Salt Lake got its salt.",
+   "ws": [
+    [
+     "illustrates this pattern",
+     "Bonneville is part of the example of how salt builds up"
+    ],
+    [
+     "its salts became concentrated",
+     "links the ancient lake to the salt in today's lake"
+    ]
+   ],
+   "others": {
+    "0": "Lake Bonneville no longer exists; it \"covered much of the region\" during the ice age, and no depths are compared.",
+    "2": "The passage says salt builds up wherever a basin is closed and dry; it never says an ice age is required.",
+    "3": "No ancient wildlife is described; the organisms discussed live in the lake today."
+   },
+   "rule": "For \"Why does the author mention X?\", look at the sentence or idea that X supports, not at X itself.",
+   "trap": {
+    "bad": "To prove salt lakes form only during an ice age",
+    "badNote": "\"Last ice age\" is in the same sentence as Bonneville.",
+    "good": "To explain where the lake's salt came from",
+    "goodNote": "The next sentence says the salts became concentrated: that is the point."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 3 refers to",
+  "options": [
+   "glycerol",
+   "Dunaliella",
+   "the dehydrating effect",
+   "salt"
+  ],
+  "answer": 0,
+  "explanation": "\"Which\" follows \"glycerol\" directly, and glycerol is the substance that balances the concentration inside and outside the cells.",
+  "ex": {
+   "hint": "\"producing glycerol, which balances\" → the thing produced does the balancing",
+   "evidence": "A green alga called Dunaliella counters the dehydrating effect of salt by producing glycerol, which balances the concentration of dissolved substances inside and outside its cells.",
+   "keys": [
+    "producing glycerol, which balances"
+   ],
+   "check": "Look at the noun just before the comma and test it in place of \"which\".",
+   "why": "\"Which\" follows \"glycerol\" directly, and glycerol is the substance that balances the concentration inside and outside the cells.",
+   "ws": [
+    [
+     "by producing glycerol",
+     "names how the alga copes: glycerol is the tool"
+    ],
+    [
+     "by producing glycerol, which",
+     "\"which\" follows glycerol directly and describes it"
+    ]
+   ],
+   "others": {
+    "1": "Dunaliella produces the glycerol; the clause after the comma describes what the glycerol does, not the alga.",
+    "2": "The dehydrating effect is the problem being countered, so it cannot balance anything.",
+    "3": "Salt causes the imbalance; it does not correct it."
+   },
+   "rule": "A relative pronoun such as \"which\" usually refers to the noun right before it. Replace the pronoun with each option and check that the sentence still makes sense.",
+   "trap": {
+    "bad": "Dunaliella",
+    "badNote": "The alga is the main subject of the sentence.",
+    "good": "glycerol",
+    "goodNote": "The alga produces it; glycerol does the balancing."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": "which balances"
+ },
+ {
+  "id": "R23-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the northern arm of the Great Salt Lake is saltier than the southern arm because the northern arm",
+  "options": [
+   "lies in an area that receives heavier rainfall",
+   "is much deeper and holds more ancient salt",
+   "receives comparatively little of the river water",
+   "contains pink microbes that release salt into it"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph says river water dilutes the lake and that most of it goes to the southern arm, so the northern arm gets little fresh water and stays saltier.",
+  "ex": {
+   "hint": "south gets most river water + north far more saline → less fresh water = saltier",
+   "evidence": "A railroad causeway built across the lake has further divided it into a southern arm, which receives most of the river water, and a northern arm that is far more saline.",
+   "keys": [
+    "receives most of the river water",
+    "far more saline"
+   ],
+   "check": "Combine two facts: which arm gets the river water, and what river inflow does to salinity earlier in the paragraph.",
+   "why": "The paragraph says river water dilutes the lake and that most of it goes to the southern arm, so the northern arm gets little fresh water and stays saltier.",
+   "ws": [
+    [
+     "in wet years its waters are diluted",
+     "more river water means less salt"
+    ],
+    [
+     "which receives most of the river water",
+     "the southern arm gets the fresh water, not the northern"
+    ]
+   ],
+   "others": {
+    "0": "More rain would dilute the water; the passage links saltiness to dryness, not heavy rainfall.",
+    "1": "The passage calls the lake shallow and never compares the depths of the two arms.",
+    "3": "The pink microbes only tint the water in paragraph 3; they are a result of the salt, not its source."
+   },
+   "rule": "An inference must follow from what the passage says, usually by joining two stated facts. Reject options that add new facts or reverse cause and effect.",
+   "trap": {
+    "bad": "contains pink microbes that release salt",
+    "badNote": "Paragraph 3 links the pink color to the northern arm.",
+    "good": "gets little river water",
+    "goodNote": "The microbes live in the salt; they do not make it."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 4 as an animal supported by the lake's food web?",
+  "options": [
+   "Brine flies",
+   "Grebes",
+   "Pelicans",
+   "Phalaropes"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 4 names brine shrimp, brine flies, grebes and phalaropes, but pelicans never appear in the passage.",
+  "ex": {
+   "hint": "Scan paragraph 4: shrimp, flies, grebes, phalaropes ✓ → pelicans ✗",
+   "evidence": "brine flies, whose larvae develop in the shallows, reach enormous numbers. They, in turn, nourish millions of migratory birds, including grebes and phalaropes",
+   "keys": [
+    "brine flies",
+    "grebes and phalaropes"
+   ],
+   "check": "Cross off each option you find in paragraph 4; the one left is the answer.",
+   "why": "Paragraph 4 names brine shrimp, brine flies, grebes and phalaropes, but pelicans never appear in the passage.",
+   "ws": [
+    [
+     "including",
+     "introduces the specific birds that are named"
+    ]
+   ],
+   "others": {
+    "0": "Brine flies are named: their larvae \"develop in the shallows.\"",
+    "1": "Grebes are named among the migratory birds.",
+    "3": "Phalaropes are named together with grebes."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage and one is not. Check every option against the text; do not pick one just because it sounds unfamiliar or familiar.",
+   "trap": {
+    "bad": "Phalaropes",
+    "badNote": "It is an unusual word, so it feels like something the passage would not mention.",
+    "good": "Pelicans",
+    "goodNote": "A common bird that fits the topic, but it never appears."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention that brine shrimp eggs are sold as feed for fish and shrimp farms?",
+  "options": [
+   "To explain why the number of brine shrimp has been falling",
+   "To show that the lake's life has economic as well as natural value",
+   "To suggest that fish could be raised in the lake itself",
+   "To contrast brine shrimp with the birds that feed on them"
+  ],
+  "answer": 1,
+  "explanation": "After describing the shrimp as food for birds, the author adds that their eggs are sold, showing that the lake's organisms matter to people's livelihoods too, an idea repeated in paragraph 5.",
+  "ex": {
+   "hint": "\"also harvested commercially\" → adds money value to the ecological role",
+   "evidence": "Brine shrimp eggs are also harvested commercially and sold as feed for fish and shrimp farms.",
+   "keys": [
+    "also",
+    "harvested commercially"
+   ],
+   "check": "Notice the word \"also\": the sentence adds a new kind of value after the food-web description.",
+   "why": "After describing the shrimp as food for birds, the author adds that their eggs are sold, showing that the lake's organisms matter to people's livelihoods too, an idea repeated in paragraph 5.",
+   "ws": [
+    [
+     "also harvested commercially",
+     "adds a human, economic use to the ecological one"
+    ],
+    [
+     "wildlife and regional economies",
+     "paragraph 5 confirms the two kinds of value"
+    ]
+   ],
+   "others": {
+    "0": "The sentence says nothing about shrimp numbers falling; paragraph 4 says they reach enormous numbers.",
+    "2": "Paragraph 3 says no fish can survive in the lake's open waters; the fish are raised on farms elsewhere.",
+    "3": "Shrimp and birds are linked as prey and predator, not contrasted, and the sale of eggs does not concern birds."
+   },
+   "rule": "To find an author's purpose, ask what the detail adds to the paragraph's main point. Signal words such as \"also\" show that a new kind of information is being added.",
+   "trap": {
+    "bad": "To suggest that fish could be raised in the lake",
+    "badNote": "The sentence mentions fish farms, so fish seem connected to the lake.",
+    "good": "To show economic value",
+    "goodNote": "Paragraph 3 rules out fish in the lake."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
+ },
+ {
+  "id": "R23-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 5, which of the following may result from diverting water away from the lake's tributaries?",
+  "options": [
+   "A drop in salinity as the shallower lake loses its water",
+   "Brine shrimp that gradually adapt to higher levels of salt",
+   "Dust that is blown into the lake from nearby communities",
+   "Conditions that become too saline even for brine shrimp"
+  ],
+  "answer": 3,
+  "explanation": "The passage says diversion makes the lake shrink and its salinity rise until it is higher than even brine shrimp can survive, which is what this option says in other words.",
+  "ex": {
+   "hint": "diverted → lake shrinks → salinity climbs → \"exceeding what even brine shrimp can tolerate\"",
+   "evidence": "When water is diverted from tributaries to supply farms and cities, the lake shrinks and its salinity climbs, eventually exceeding what even brine shrimp can tolerate.",
+   "keys": [
+    "its salinity climbs",
+    "exceeding what even brine shrimp can tolerate"
+   ],
+   "check": "Find the sentence that begins with \"When water is diverted\" and follow the chain of results.",
+   "why": "The passage says diversion makes the lake shrink and its salinity rise until it is higher than even brine shrimp can survive, which is what this option says in other words.",
+   "ws": [
+    [
+     "When water is diverted",
+     "introduces the cause; the results follow"
+    ],
+    [
+     "even brine shrimp",
+     "stresses that the hardiest animals are affected"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the passage: when the lake shrinks, its salinity climbs rather than drops.",
+    "1": "The passage says the salinity exceeds what brine shrimp can tolerate, not that they adapt to it.",
+    "2": "This reverses the direction: dust is released from the exposed lakebed into nearby communities."
+   },
+   "rule": "For detail questions on cause and effect, trace the chain in the text and check the direction of each change. Many wrong options reverse a cause, an effect or a direction.",
+   "trap": {
+    "bad": "Dust blown into the lake from nearby communities",
+    "badNote": "It uses the passage's words dust and communities.",
+    "good": "Too saline even for brine shrimp",
+    "goodNote": "The dust goes from the lakebed to the towns, not the other way."
+   }
+  },
+  "passage": "R23-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -57053,6 +59460,57 @@ const lrPassages = {
    "For centuries the craft remained confined to East Asia, reaching Korea and Japan long before it traveled westward. According to a popular account, Chinese artisans taken prisoner after a battle in Central Asia in the eighth century taught their skills to their captors in Samarkand, although many historians regard this story as a simplification of a more gradual diffusion along caravan routes. Whatever its exact path, papermaking flourished in the Islamic world, and by about 800 Baghdad had become a center of production. Scholars there found paper far cheaper than parchment and easier to obtain than papyrus, and its abundance sustained an extraordinary output of treatises.",
    "Paper entered Europe through Muslim Spain and Sicily, and by the late thirteenth century Italian mills, notably those at Fabriano, had introduced refinements of their own. Water-driven hammers replaced the laborious pounding of fibers, sheets were coated with animal gelatin so that ink would not spread, and wire designs on the molds left watermarks identifying each mill. When the printing press generated an insatiable appetite for paper in the fifteenth century, European mills, which depended on discarded linen and cotton rags, periodically struggled to secure enough raw material.",
    "Two nineteenth-century innovations finally overcame the constraints of manual production. The first was a machine, devised in France and perfected in England with the backing of the Fourdrinier brothers, that formed paper on a moving belt of wire mesh, yielding a continuous roll rather than individual sheets. The second was the substitution of wood pulp for rags, which made paper plentiful and inexpensive enough for mass-circulation newspapers. This triumph carried a hidden cost, however. Much wood-pulp paper made between the mid-1800s and the late twentieth century was acidic, and it has yellowed and crumbled, confronting librarians with the daunting task of preserving millions of deteriorating volumes."
+  ],
+  "n": 5
+ },
+ "R23-P1": {
+  "title": "Why Lakes Freeze from the Top Down",
+  "paragraphs": [
+   "Every winter in cold regions, lakes and ponds develop a layer of ice on their surface while the water underneath remains liquid. Many people assume that water, like most substances, simply becomes heavier the colder it gets. This belief is only partly correct, and the exception to it explains why lakes freeze from the top down.",
+   "Like most liquids, water contracts and grows denser as it cools, but only until it reaches about 4 degrees Celsius. Below that temperature, the water molecules begin to link together in a more open arrangement held by hydrogen bonds. As a result, the water expands slightly instead of shrinking. When water freezes at 0 degrees Celsius, this open pattern becomes fixed, so ice is less dense than liquid water. That is why ice floats, whereas the solid forms of most other substances sink in their own liquids.",
+   "This unusual property controls what happens in a lake during autumn. As the air grows colder, the surface water loses heat, becomes denser, and sinks, while warmer water from below rises to take its place. This mixing continues until the entire lake reaches roughly 4 degrees Celsius. From then on, further cooling makes the surface water lighter rather than heavier, so it stays on top. Eventually this thin upper layer reaches the freezing point and turns to ice.",
+   "Once it forms, the ice works like an insulating lid. It slows the escape of heat from the water beneath, and a covering of snow slows the process even more. Because the ice thickens so gradually, a deep lake almost never freezes all the way to the bottom, and the water there usually stays near 4 degrees Celsius all winter. This is fortunate for aquatic life, since the unfrozen water below can sustain fish, turtles, and insect larvae through the coldest months. If ice were denser than water, it would sink as it formed, and many lakes could fill with ice from the bottom up. In this way, a remarkable property of an ordinary substance makes winter survival possible beneath the ice."
+  ],
+  "n": 1
+ },
+ "R23-P2": {
+  "title": "The water cycle",
+  "paragraphs": [
+   "Water on Earth is constantly on the move. Although the total amount of water on the planet changes very little over time, individual molecules travel endlessly among the oceans, the atmosphere, and the land. Scientists call this continuous circulation the water cycle, or hydrologic cycle. It has no true beginning or end, and it is driven by energy from the Sun and by the pull of gravity.",
+   "The cycle is often traced from the oceans, which hold the vast majority of Earth's water. As sunlight warms the sea surface, some of the water evaporates, becoming an invisible gas called water vapor. Plants add more vapor to the air through transpiration, releasing moisture from tiny pores in their leaves. Because warm, moist air tends to rise, the vapor is carried upward, where temperatures are lower. There it cools and condenses onto tiny particles of dust and salt, forming the droplets that make up clouds.",
+   "When cloud droplets collide and merge, they eventually grow too heavy to remain suspended, and they fall to the ground as precipitation: rain, snow, sleet, or hail. What happens next depends largely on the surface where the water lands. On steep or paved ground, much of it flows downhill as runoff, gathering in streams that feed rivers and lakes. On soft, porous soil, a large share soaks into the ground instead. Some of this water is absorbed by plant roots, while the rest seeps deeper and becomes groundwater, which may remain underground for thousands of years before it returns to the surface through springs or flows slowly into rivers.",
+   "Rivers and lakes therefore occupy a central place in the cycle. They collect runoff and groundwater from the surrounding land and eventually deliver much of it back to the sea, where the journey begins again. In cold regions, however, the process can be delayed. Snow that accumulates in mountains may stay frozen for months, and water locked in glaciers can be stored for centuries. Seasonal melting then releases this water, which is why many rivers run highest in spring and early summer. Human activities, too, have begun to alter this ancient pattern in important ways."
+  ],
+  "n": 2
+ },
+ "R23-P3": {
+  "title": "The Great Lakes and the glaciers that formed them",
+  "paragraphs": [
+   "The Great Lakes of North America lie along the border between Canada and the United States. The five lakes, Superior, Michigan, Huron, Erie, and Ontario, hold roughly one-fifth of the fresh surface water on Earth. In geological terms, however, they are remarkably young. Their basins were carved by the repeated ice advances of the most recent ice age, the Pleistocene, and the water that fills them arrived even later, as the last great ice sheet melted away.",
+   "The story begins with the Laurentide Ice Sheet, a vast ice mass that advanced southward from Canada again and again. In places the ice was more than a mile thick, and its tremendous weight let it work like a giant file. As it crept forward, it scraped away soil and ground down the bedrock. The ice did not wear down the land evenly, however. It tended to follow existing river valleys and to dig most deeply into soft rocks such as shale, while harder layers resisted erosion. With each advance, these low areas were widened and deepened into the broad basins that the lakes occupy today.",
+   "When the climate warmed and the ice retreated, meltwater collected in the basins and along the glacier's edge. The early lakes were often larger than the modern ones, and their levels rose and fell dramatically. Because the ice still blocked the outlets to the northeast, the water at first drained southward through channels leading toward the Mississippi River. As the ice front withdrew, lower outlets to the northeast were uncovered, and the lakes found new routes, eventually settling into today's drainage through the St. Lawrence River. Ridges of debris called moraines, dropped at the glacier's margins, also helped shape many shorelines.",
+   "The glacier's influence did not end when the ice disappeared. The ice had pressed the Earth's crust downward, and the land has been slowly rising ever since, a process called isostatic rebound. Because the ice was thickest in the north, the uplift is greatest there, so the basins are gradually tilting and water is creeping higher along some southern shores. Meanwhile, at Niagara, the river linking Lake Erie with Lake Ontario plunges over a ledge of hard rock, and the falls have steadily worn their way upstream since the ice withdrew. Far from being fixed features of the map, then, the Great Lakes are still responding to the ice that made them."
+  ],
+  "n": 3
+ },
+ "R23-P4": {
+  "title": "Aquifers and Groundwater",
+  "paragraphs": [
+   "Beneath nearly every continent lies a vast, hidden reservoir of fresh water. Contrary to a widespread misconception, most of this groundwater does not flow through underground rivers or collect in cavernous lakes. Instead, it occupies the minute pores and fractures within sediment and rock, much as water saturates a sponge. A geologic formation that both stores such water and transmits it readily enough to supply wells or springs is known as an aquifer. Loose sand and gravel, porous sandstone, and fractured limestone make especially productive aquifers, whereas dense clay and shale, though they may hold considerable moisture, yield it so grudgingly that they tend to impede its movement.",
+   "Water enters an aquifer through a process called recharge, in which rain and snowmelt percolate downward until they reach the zone of saturation, where every opening is filled. The upper boundary of this zone, the water table, rises and falls with the seasons and with longer cycles of drought. In an unconfined aquifer, the water table is in direct contact with the overlying soil. A confined aquifer, by contrast, is sandwiched between impermeable strata, and the water it contains is often under considerable pressure. When a well penetrates such a formation, the water may rise above the top of the aquifer and even flow freely at the surface; such wells are described as artesian.",
+   "Because groundwater migrates slowly, often only a few centimeters to a few meters per day, water drawn from a deep aquifer may have been underground for thousands of years. This sluggish pace has important consequences. An aquifer that took millennia to fill cannot be replenished quickly once it is depleted, and pollutants that seep into it from leaking fuel tanks, landfills, or fertilized fields can linger for decades, making remediation both difficult and costly.",
+   "Such concerns are far from hypothetical. In many regions, pumping for irrigation, industry, and cities now exceeds the rate of natural recharge. The Ogallala Aquifer, which lies beneath the Great Plains of the United States, sustains much of the nation's irrigated agriculture, yet in some areas its water level has dropped sharply over recent decades. Excessive withdrawal can also cause the ground to subside as sediments compact, and in coastal regions it can draw seawater into freshwater aquifers. Because many streams are fed by groundwater during dry periods, overpumping can even diminish rivers that seem independent of what lies below. Recognizing these links, water managers have begun to test strategies for bringing withdrawal and recharge back into balance."
+  ],
+  "n": 4
+ },
+ "R23-P5": {
+  "title": "Salt lakes: why they are salty and what lives in them",
+  "paragraphs": [
+   "Most lakes contain fresh water because they are open systems: streams carry water in, an outlet carries it away, and dissolved minerals are flushed downstream before they can accumulate. A salt lake, by contrast, usually occupies a closed, or endorheic, basin from which no river escapes. Its tributaries still deliver minute quantities of sodium, chloride, and other ions from the surrounding rock, but the only exit available to the water itself is evaporation, a process that removes water molecules while leaving the dissolved salts behind. Over thousands of years, this imbalance concentrates the minerals, especially in arid regions.",
+   "The Great Salt Lake of Utah illustrates this pattern. It is a shrunken remnant of Lake Bonneville, a vast lake that covered much of the region during the last ice age. As the climate dried, the ancient lake contracted, and its salts became concentrated in the far smaller lake that survives today. Because the lake is shallow, its area and salinity fluctuate considerably with the volume of river inflow: in wet years its waters are diluted, whereas during droughts they grow markedly saltier. A railroad causeway built across the lake has further divided it into a southern arm, which receives most of the river water, and a northern arm that is far more saline.",
+   "Such brine is hostile to most aquatic organisms, and no fish can survive in the lake's open waters. Nevertheless, the lake is far from lifeless. Salt-tolerant microorganisms, known collectively as halophiles, flourish there, and some accumulate pigments that tint the northern arm a striking reddish pink. A green alga called Dunaliella counters the dehydrating effect of salt by producing glycerol, which balances the concentration of dissolved substances inside and outside its cells.",
+   "These microbes sustain a food web that is simple yet remarkably productive. Brine shrimp, tiny crustaceans that graze on algae, and brine flies, whose larvae develop in the shallows, reach enormous numbers. They, in turn, nourish millions of migratory birds, including grebes and phalaropes, which refuel there on their long flights. Brine shrimp eggs are also harvested commercially and sold as feed for fish and shrimp farms.",
+   "Because this ecosystem depends on a narrow range of salinity, it is vulnerable to human activity. When water is diverted from tributaries to supply farms and cities, the lake shrinks and its salinity climbs, eventually exceeding what even brine shrimp can tolerate. Exposed lakebed may also release windblown dust into nearby communities. Recent low water has prompted efforts to secure more inflow for a lake that supports both wildlife and regional economies."
   ],
   "n": 5
  }
@@ -58392,6 +60850,64 @@ const readingPackages = [
    "R22-P5-08",
    "R22-P5-09",
    "R22-P5-10"
+  ]
+ },
+ {
+  "id": 323,
+  "label": "Reading 23",
+  "name": "Reading 23 — Rivers, Lakes & Water",
+  "section": "reading",
+  "questionIds": [
+   "R23-P1-01",
+   "R23-P1-02",
+   "R23-P1-03",
+   "R23-P1-04",
+   "R23-P1-05",
+   "R23-P1-06",
+   "R23-P1-07",
+   "R23-P1-08",
+   "R23-P1-09",
+   "R23-P1-10",
+   "R23-P2-01",
+   "R23-P2-02",
+   "R23-P2-03",
+   "R23-P2-04",
+   "R23-P2-05",
+   "R23-P2-06",
+   "R23-P2-07",
+   "R23-P2-08",
+   "R23-P2-09",
+   "R23-P2-10",
+   "R23-P3-01",
+   "R23-P3-02",
+   "R23-P3-03",
+   "R23-P3-04",
+   "R23-P3-05",
+   "R23-P3-06",
+   "R23-P3-07",
+   "R23-P3-08",
+   "R23-P3-09",
+   "R23-P3-10",
+   "R23-P4-01",
+   "R23-P4-02",
+   "R23-P4-03",
+   "R23-P4-04",
+   "R23-P4-05",
+   "R23-P4-06",
+   "R23-P4-07",
+   "R23-P4-08",
+   "R23-P4-09",
+   "R23-P4-10",
+   "R23-P5-01",
+   "R23-P5-02",
+   "R23-P5-03",
+   "R23-P5-04",
+   "R23-P5-05",
+   "R23-P5-06",
+   "R23-P5-07",
+   "R23-P5-08",
+   "R23-P5-09",
+   "R23-P5-10"
   ]
  }
 ];
