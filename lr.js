@@ -17171,6 +17171,2417 @@ const lrQuestions = [
   },
   "passage": "R06-P5",
   "highlight": null
+ },
+ {
+  "id": "R07-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history and features of the cliff dwellings at Mesa Verde",
+   "The methods archaeologists use to date ancient buildings",
+   "The farming practices of the modern Hopi people",
+   "The reasons national parks were created in Colorado"
+  ],
+  "answer": 0,
+  "explanation": "Each paragraph tells part of the story of the Mesa Verde cliff dwellings: who built them, how people lived before them, how they were built, and why they were left.",
+  "ex": {
+   "hint": "Topic in every paragraph: who built the cliff dwellings, how, and why they were left → history + features",
+   "evidence": "These are the cliff dwellings of Mesa Verde, a name that means \"green table\" in Spanish.",
+   "keys": [
+    "cliff dwellings of Mesa Verde"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea they all share.",
+   "why": "Each paragraph tells part of the story of the Mesa Verde cliff dwellings: who built them, how people lived before them, how they were built, and why they were left.",
+   "ws": [
+    [
+     "cliff dwellings",
+     "the subject named in paragraphs 1, 3 and 4"
+    ],
+    [
+     "Mesa Verde",
+     "the place the whole passage is about"
+    ]
+   ],
+   "others": {
+    "1": "Dating methods appear only in one phrase about tree rings in paragraph 4; too narrow.",
+    "2": "The Hopi are mentioned once as descendants; their farming is not discussed.",
+    "3": "The passage says the area is a national park but never explains why parks were created."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one detail from a single paragraph.",
+   "trap": {
+    "bad": "The methods archaeologists use to date ancient buildings",
+    "badNote": "Scientists and tree rings are mentioned, so it sounds academic and right.",
+    "good": "History and features of the cliff dwellings",
+    "goodNote": "Every paragraph is about the dwellings themselves."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"shallow\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "dark",
+   "not deep",
+   "very narrow",
+   "damp"
+  ],
+  "answer": 1,
+  "explanation": "An alcove is a small space cut back into a wall, so \"shallow\" caves are ones that are not deep.",
+  "ex": {
+   "hint": "\"shallow caves, or alcoves\" carved into a wall → caves that do not go far in → not deep",
+   "evidence": "Only near the end of the 1100s did many families move down into the shallow caves, or alcoves, that wind and water had carved into the canyon walls.",
+   "keys": [
+    "shallow caves",
+    "alcoves"
+   ],
+   "check": "Look at the noun it describes (caves) and the word that renames it (alcoves).",
+   "why": "An alcove is a small space cut back into a wall, so \"shallow\" caves are ones that are not deep.",
+   "ws": [
+    [
+     "or alcoves",
+     "a second name that explains the caves"
+    ]
+   ],
+   "others": {
+    "0": "Caves are often dark, but the word describes their depth, not their light.",
+    "2": "Narrow describes width, not how far the cave goes into the rock.",
+    "3": "Nothing in the sentence talks about water inside the caves."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the sentence and its clues.",
+   "trap": {
+    "bad": "dark",
+    "badNote": "People picture caves as dark places.",
+    "good": "not deep",
+    "goodNote": "\"Shallow\" is about depth; alcoves are small, open spaces."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": "shallow"
+ },
+ {
+  "id": "R07-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"supported\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "decorated",
+   "held up",
+   "covered",
+   "replaced"
+  ],
+  "answer": 1,
+  "explanation": "Beams are strong pieces of wood placed under a roof to carry its weight, so they held the roofs up.",
+  "ex": {
+   "hint": "Beams + roofs → beams keep roofs from falling → held up",
+   "evidence": "Wooden beams supported the roofs.",
+   "keys": [
+    "Wooden beams supported the roofs"
+   ],
+   "check": "Ask what wooden beams do for a roof in a building.",
+   "why": "Beams are strong pieces of wood placed under a roof to carry its weight, so they held the roofs up.",
+   "ws": [
+    [
+     "Wooden beams",
+     "building parts that carry weight"
+    ]
+   ],
+   "others": {
+    "0": "Beams are structural parts; the passage says nothing about decoration.",
+    "2": "Covering is what a roof does, not what beams do to a roof.",
+    "3": "Nothing was taken away or changed; the beams were part of the original building."
+   },
+   "rule": "Use the words around the target word (who does what to what) to decide its meaning here.",
+   "trap": {
+    "bad": "covered",
+    "badNote": "Roofs and covering go together in everyday thinking.",
+    "good": "held up",
+    "goodNote": "Beams are under the roof and carry it."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": "supported"
+ },
+ {
+  "id": "R07-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in paragraph 3 refers to",
+  "options": [
+   "the canyon floor",
+   "the rock",
+   "the high position of the alcoves",
+   "the summer heat"
+  ],
+  "answer": 2,
+  "explanation": "The sentence lists two benefits of the same thing: the position offered shelter, and it also made defense easier. The position is the alcoves' place high above the canyon floor.",
+  "ex": {
+   "hint": "\"This position offered shelter ..., and it may also have made the villages easier to defend\" → it = this position",
+   "evidence": "This position offered shelter from winter winds and summer heat, and it may also have made the villages easier to defend.",
+   "keys": [
+    "This position",
+    "it may also"
+   ],
+   "check": "Find the subject of the first half of the same sentence; \"also\" adds a second benefit of that subject.",
+   "why": "The sentence lists two benefits of the same thing: the position offered shelter, and it also made defense easier. The position is the alcoves' place high above the canyon floor.",
+   "ws": [
+    [
+     "This position",
+     "the subject that \"it\" repeats"
+    ],
+    [
+     "also",
+     "adds a second benefit of the same thing"
+    ]
+   ],
+   "others": {
+    "0": "The canyon floor is below the villages; being far from it is the point, not the floor itself.",
+    "1": "The rock has the handholds, but the sentence is about the benefits of the position.",
+    "3": "Heat is something the position protected people from, not something that helped defense."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the right one keeps the sentence logical and is usually the nearest matching noun phrase.",
+   "trap": {
+    "bad": "the rock",
+    "badNote": "\"the rock\" is the last noun before \"This position,\" so it looks close.",
+    "good": "the high position of the alcoves",
+    "goodNote": "\"also\" shows \"it\" is the same thing that offered shelter."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": "it may also"
+ },
+ {
+  "id": "R07-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as part of the construction of the cliff dwellings?",
+  "options": [
+   "Blocks of sandstone",
+   "Mortar made of mud and water",
+   "Wooden beams for the roofs",
+   "Bricks made of baked clay"
+  ],
+  "answer": 3,
+  "explanation": "The passage names sandstone blocks, mud mortar and wooden beams, but it never mentions bricks or baking clay.",
+  "ex": {
+   "hint": "Sandstone ✓ mortar ✓ beams ✓ → baked bricks ✗",
+   "evidence": "Workers shaped blocks of sandstone and set them in a mortar of mud and water. Wooden beams supported the roofs",
+   "keys": [
+    "blocks of sandstone",
+    "a mortar of mud and water",
+    "Wooden beams"
+   ],
+   "check": "Find the sentences about how the dwellings were built and tick off each option.",
+   "why": "The passage names sandstone blocks, mud mortar and wooden beams, but it never mentions bricks or baking clay.",
+   "ws": [
+    [
+     "Workers shaped",
+     "starts the list of building materials"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Workers shaped blocks of sandstone.\"",
+    "1": "Stated: \"set them in a mortar of mud and water.\"",
+    "2": "Stated: \"Wooden beams supported the roofs.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Mortar made of mud and water",
+    "badNote": "Mud sounds like clay, so learners mix it up with bricks.",
+    "good": "Bricks made of baked clay",
+    "goodNote": "The walls were stone blocks; no bricks are mentioned."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the Ancestral Puebloans",
+  "options": [
+   "first settled in the alcoves of the canyon walls",
+   "moved onto the mesa tops because of floods",
+   "built stone villages before they dug pit houses",
+   "lived at Mesa Verde for a long time before building in the cliffs"
+  ],
+  "answer": 3,
+  "explanation": "If they did not live in the cliffs for most of their history there, they must have lived at Mesa Verde for a long time before moving into the cliff dwellings.",
+  "ex": {
+   "hint": "\"For most of their history ... did not live in the cliffs\" + \"Only near the end\" → long time first, cliffs later",
+   "evidence": "For most of their history at Mesa Verde, the Ancestral Puebloans did not live in the cliffs at all.",
+   "keys": [
+    "For most of their history",
+    "did not live in the cliffs"
+   ],
+   "check": "Follow the time words in paragraph 2: early homes, over time, only near the end.",
+   "why": "If they did not live in the cliffs for most of their history there, they must have lived at Mesa Verde for a long time before moving into the cliff dwellings.",
+   "ws": [
+    [
+     "For most of their history",
+     "most of the time was spent elsewhere"
+    ],
+    [
+     "Only near the end",
+     "the cliff move came late"
+    ]
+   ],
+   "others": {
+    "0": "The opposite: their early homes were pit houses on top of the mesa.",
+    "1": "No floods are mentioned; water is mentioned only for rainwater and carving the alcoves.",
+    "2": "Reversed order: pit houses came first, then villages above ground."
+   },
+   "rule": "An inference must follow from what the passage states; reject options that reverse the order of events or add new causes.",
+   "trap": {
+    "bad": "built stone villages before they dug pit houses",
+    "badNote": "Both homes are mentioned, so the option sounds familiar.",
+    "good": "lived there a long time before the cliffs",
+    "goodNote": "\"Early\" pit houses → \"over time\" villages → \"only near the end\" cliffs."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did residents get in and out of the cliff dwellings?",
+  "options": [
+   "By crossing wooden bridges over the canyon",
+   "By walking up stairways of sandstone",
+   "By climbing holds cut into the rock",
+   "By using ropes lowered from the mesa top"
+  ],
+  "answer": 2,
+  "explanation": "The passage says residents climbed in and out using handholds and toeholds cut into the rock.",
+  "ex": {
+   "hint": "\"climbed in and out using handholds and toeholds cut into the rock\" → climbing holds",
+   "evidence": "Because the alcoves were high above the canyon floor, residents climbed in and out using handholds and toeholds cut into the rock.",
+   "keys": [
+    "climbed in and out",
+    "handholds and toeholds cut into the rock"
+   ],
+   "check": "Scan paragraph 3 for the question words \"in and out.\"",
+   "why": "The passage says residents climbed in and out using handholds and toeholds cut into the rock.",
+   "ws": [
+    [
+     "in and out",
+     "the same words as the question"
+    ]
+   ],
+   "others": {
+    "0": "Wood is mentioned only for roof beams; no bridges are described.",
+    "1": "Sandstone was used for walls, not stairways.",
+    "3": "Ropes are never mentioned."
+   },
+   "rule": "For stated detail questions, find the question's key words in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "By walking up stairways of sandstone",
+    "badNote": "Sandstone is a word from the same paragraph.",
+    "good": "By climbing holds cut into the rock",
+    "goodNote": "\"handholds and toeholds\" are holds for hands and feet."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "What can be inferred from paragraph 4 about the study of tree rings?",
+  "options": [
+   "It proves that conflict was the only cause of the departure.",
+   "It shows that ranchers built some of the dwellings.",
+   "It was used by the Ancestral Puebloans to plan their harvests.",
+   "It can reveal information about the climate of the past."
+  ],
+  "answer": 3,
+  "explanation": "A drought is a climate event, and tree-ring scientists found evidence of one from about 700 years ago, so tree rings can tell us about past climate.",
+  "ex": {
+   "hint": "Tree-ring scientists found \"evidence of a long drought\" → tree rings tell us about past climate",
+   "evidence": "Scientists who study tree rings have found evidence of a long drought during this period",
+   "keys": [
+    "study tree rings",
+    "evidence of a long drought"
+   ],
+   "check": "Find who studies tree rings and what they found.",
+   "why": "A drought is a climate event, and tree-ring scientists found evidence of one from about 700 years ago, so tree rings can tell us about past climate.",
+   "ws": [
+    [
+     "evidence of a long drought",
+     "tree rings record dry years"
+    ]
+   ],
+   "others": {
+    "0": "The passage says several causes \"together\" drove people away, and tree rings showed a drought, not conflict.",
+    "1": "Ranchers only came upon the buildings in the late 1800s.",
+    "2": "The passage says modern scientists study tree rings, not the Ancestral Puebloans."
+   },
+   "rule": "Choose the inference that goes only one small step beyond the text; reject options with extreme words like \"only\" that the passage does not support.",
+   "trap": {
+    "bad": "It proves that conflict was the only cause",
+    "badNote": "Conflict is mentioned in the same sentence.",
+    "good": "It can reveal information about past climate",
+    "goodNote": "The finding was a drought, which is about climate."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author suggest possible advantages of living in the alcoves?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 2,
+  "explanation": "The last sentence of paragraph 3 gives two benefits of the alcoves: shelter from weather and, possibly, easier defense.",
+  "ex": {
+   "hint": "\"offered shelter\" + \"easier to defend\" = advantages → paragraph 3",
+   "evidence": "This position offered shelter from winter winds and summer heat, and it may also have made the villages easier to defend.",
+   "keys": [
+    "offered shelter",
+    "easier to defend"
+   ],
+   "check": "Scan for words that describe benefits, such as \"shelter\" or \"easier.\"",
+   "why": "The last sentence of paragraph 3 gives two benefits of the alcoves: shelter from weather and, possibly, easier defense.",
+   "ws": [
+    [
+     "may also have made",
+     "signals a possible (suggested) benefit"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 introduces the dwellings and the park.",
+    "1": "Paragraph 2 says when people moved into the alcoves, not why the alcoves were good places to live.",
+    "3": "Paragraph 4 explains why people left the dwellings."
+   },
+   "rule": "For location questions, turn the question into key ideas (here: good points of the alcoves) and check each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "It is the first paragraph that mentions the alcoves.",
+    "good": "Paragraph 3",
+    "goodNote": "Only it says what the alcoves offered."
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": null
+ },
+ {
+  "id": "R07-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"a shortage of firewood and game\" in paragraph 4?",
+  "options": [
+   "To give examples of problems that may have led the people to leave",
+   "To show that the people stopped hunting after the drought",
+   "To describe the goods the people carried south with them",
+   "To explain why the buildings remained in good condition"
+  ],
+  "answer": 0,
+  "explanation": "The phrase is one item in a list of problems that researchers think together drove people away from Mesa Verde.",
+  "ex": {
+   "hint": "Listed with \"poor harvests\" and \"conflict\" that \"together drove the population away\" → examples of causes for leaving",
+   "evidence": "many researchers believe that poor harvests, a shortage of firewood and game, and growing conflict together drove the population away",
+   "keys": [
+    "a shortage of firewood and game",
+    "together drove the population away"
+   ],
+   "check": "Read the whole list the phrase belongs to and the verb that ends the sentence.",
+   "why": "The phrase is one item in a list of problems that researchers think together drove people away from Mesa Verde.",
+   "ws": [
+    [
+     "together drove the population away",
+     "the list gives causes of leaving"
+    ]
+   ],
+   "others": {
+    "1": "A shortage of game means animals were scarce, not that people chose to stop hunting.",
+    "2": "Nothing is said about goods carried south.",
+    "3": "The buildings stayed intact because the rock protected them from rain, a different sentence."
+   },
+   "rule": "For purpose questions, ask what job the words do in their sentence: example, reason, contrast or evidence.",
+   "trap": {
+    "bad": "To show that the people stopped hunting",
+    "badNote": "\"game\" means hunted animals, so hunting seems related.",
+    "good": "Examples of problems that led people to leave",
+    "goodNote": "The list ends with \"drove the population away.\""
+   }
+  },
+  "passage": "R07-P1",
+  "highlight": "a shortage of firewood and game"
+ },
+ {
+  "id": "R07-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How radiocarbon dating uses the decay of carbon-14 to find the age of once-living things",
+   "The career of Willard Libby and the awards he received for his research",
+   "The way cosmic rays produce new elements in the upper atmosphere",
+   "Why archaeologists cannot use radiocarbon dating on stone tools"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph explains part of the same process: how carbon-14 enters living things, how it decays after death, and how scientists turn the remaining amount into an age.",
+  "ex": {
+   "hint": "P1 what it is → P2 where carbon-14 comes from → P3 how decay gives an age → P4 corrections and limits → how radiocarbon dating works",
+   "evidence": "By measuring how much carbon-14 is left in a sample, scientists can calculate how long ago the organism died.",
+   "keys": [
+    "measuring how much carbon-14 is left",
+    "how long ago the organism died"
+   ],
+   "check": "Read the first sentence of each paragraph and look for the one idea that ties all four together.",
+   "why": "Every paragraph explains part of the same process: how carbon-14 enters living things, how it decays after death, and how scientists turn the remaining amount into an age.",
+   "ws": [
+    [
+     "The method depends on",
+     "the passage explains how the technique works"
+    ],
+    [
+     "Libby's original method",
+     "later improvements to the same method"
+    ]
+   ],
+   "others": {
+    "1": "Libby is mentioned only in paragraph 1 and at the start of paragraph 4; his career is not the topic.",
+    "2": "Cosmic rays appear in one sentence of paragraph 2 as a detail about where carbon-14 comes from.",
+    "3": "Stone tools are one detail in paragraph 3, so this answer is too narrow."
+   },
+   "rule": "The main idea must cover the whole passage; an option that matches only one sentence or one paragraph is too narrow.",
+   "trap": {
+    "bad": "The career of Willard Libby",
+    "badNote": "His name appears in the first and last paragraphs, so it feels central.",
+    "good": "How radiocarbon dating finds the age of once-living things",
+    "goodNote": "Only this option fits all four paragraphs."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"profoundly\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "quickly",
+   "deeply",
+   "recently",
+   "slightly"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph says scholars moved from only ordering layers to counting actual years, a very great change, so \"profoundly\" means deeply.",
+  "ex": {
+   "hint": "\"changed archaeology as profoundly as\" + the big change that follows → deeply",
+   "evidence": "Few discoveries have changed archaeology as profoundly as radiocarbon dating.",
+   "keys": [
+    "profoundly"
+   ],
+   "check": "Read the sentences after the word to see how big the change was.",
+   "why": "The paragraph says scholars moved from only ordering layers to counting actual years, a very great change, so \"profoundly\" means deeply.",
+   "ws": [
+    [
+     "Few discoveries",
+     "the change was unusually large"
+    ],
+    [
+     "how many years had passed",
+     "a major new ability, not a small one"
+    ]
+   ],
+   "others": {
+    "0": "The passage is about how great the change was, not how fast it happened.",
+    "2": "\"Recently\" is about time; the sentence compares the size of the effect.",
+    "3": "\"Slightly\" is the opposite: the paragraph describes a very large change."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that fits the meaning of the whole sentence and the sentences around it.",
+   "trap": {
+    "bad": "quickly",
+    "badNote": "\"Changed quickly\" sounds natural in English.",
+    "good": "deeply",
+    "goodNote": "The paragraph stresses how big the change was, not its speed."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": "profoundly"
+ },
+ {
+  "id": "R07-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"which\" in paragraph 2 refers to",
+  "options": [
+   "cosmic rays",
+   "nitrogen atoms",
+   "oxygen",
+   "carbon dioxide"
+  ],
+  "answer": 3,
+  "explanation": "\"Which\" follows \"carbon dioxide\" and tells what plants absorb during photosynthesis; plants take in carbon dioxide.",
+  "ex": {
+   "hint": "\"carbon dioxide, which plants absorb\" → the noun just before the comma",
+   "evidence": "The new carbon combines with oxygen to form carbon dioxide, which plants absorb during photosynthesis.",
+   "keys": [
+    "carbon dioxide, which plants absorb"
+   ],
+   "check": "Look at the noun directly before \"which\" and test whether plants absorb it in photosynthesis.",
+   "why": "\"Which\" follows \"carbon dioxide\" and tells what plants absorb during photosynthesis; plants take in carbon dioxide.",
+   "ws": [
+    [
+     "to form carbon dioxide,",
+     "the noun that the clause describes"
+    ],
+    [
+     "plants absorb",
+     "what plants take in during photosynthesis"
+    ]
+   ],
+   "others": {
+    "0": "Cosmic rays are in the previous sentence and are not absorbed by plants in photosynthesis.",
+    "1": "Nitrogen atoms are what the particles strike, in the previous sentence.",
+    "2": "Oxygen combines with the carbon; the clause describes the resulting compound, carbon dioxide."
+   },
+   "rule": "A relative pronoun like \"which\" usually refers to the noun right before it; check that the meaning makes sense when you put that noun in its place.",
+   "trap": {
+    "bad": "oxygen",
+    "badNote": "It is a nearby noun in the same sentence.",
+    "good": "carbon dioxide",
+    "goodNote": "It stands directly before \"which\", and plants absorb it."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": "which plants absorb"
+ },
+ {
+  "id": "R07-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how do animals take in carbon-14?",
+  "options": [
+   "By breathing it in directly from the upper atmosphere",
+   "By eating plants or other animals",
+   "By absorbing it from sunlight through their skin",
+   "By drinking water that contains nitrogen"
+  ],
+  "answer": 1,
+  "explanation": "The passage states directly that animals get carbon-14 when they eat plants or other animals.",
+  "ex": {
+   "hint": "\"Animals take in the same carbon when they eat\" → through food",
+   "evidence": "Animals take in the same carbon when they eat plants or other animals.",
+   "keys": [
+    "when they eat plants or other animals"
+   ],
+   "check": "Scan paragraph 2 for the word \"Animals\".",
+   "why": "The passage states directly that animals get carbon-14 when they eat plants or other animals.",
+   "ws": [
+    [
+     "Animals take in",
+     "the answer follows right here"
+    ]
+   ],
+   "others": {
+    "0": "Breathing is not mentioned; plants, not animals, absorb carbon dioxide in the passage.",
+    "2": "Sunlight is never mentioned as a way carbon enters the body.",
+    "3": "Nitrogen is mentioned only as the gas that cosmic-ray particles strike."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "By breathing it in directly from the upper atmosphere",
+    "badNote": "The paragraph talks about carbon-14 in the air, so breathing seems logical.",
+    "good": "By eating plants or other animals",
+    "goodNote": "The sentence about animals names eating, not breathing."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"gradually\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "suddenly",
+   "partly",
+   "repeatedly",
+   "slowly"
+  ],
+  "answer": 3,
+  "explanation": "The decay happens little by little at a steady rate over thousands of years, so \"gradually\" means slowly.",
+  "ex": {
+   "hint": "\"gradually ... at a steady, predictable rate\" + thousands of years → slowly",
+   "evidence": "gradually turning back into nitrogen at a steady, predictable rate",
+   "keys": [
+    "gradually",
+    "steady, predictable rate"
+   ],
+   "check": "Look at the words right after \"gradually\" that describe the rate.",
+   "why": "The decay happens little by little at a steady rate over thousands of years, so \"gradually\" means slowly.",
+   "ws": [
+    [
+     "steady, predictable rate",
+     "a slow, even process"
+    ],
+    [
+     "After about 5,730 years",
+     "the change takes a very long time"
+    ]
+   ],
+   "others": {
+    "0": "\"Suddenly\" is the opposite of a steady process that takes thousands of years.",
+    "1": "\"Partly\" is about amount, not about how the change happens over time.",
+    "2": "The decay is continuous, not something that happens again and again."
+   },
+   "rule": "Use the nearby clue words (here \"steady, predictable rate\") to decide the meaning of an unfamiliar word.",
+   "trap": {
+    "bad": "partly",
+    "badNote": "Only half disappears in each period, so \"partly\" seems to fit.",
+    "good": "slowly",
+    "goodNote": "The word describes how the change happens: little by little."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": "gradually"
+ },
+ {
+  "id": "R07-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as a material that can be dated by the radiocarbon method?",
+  "options": [
+   "Charcoal",
+   "Shell",
+   "Iron",
+   "Cloth"
+  ],
+  "answer": 2,
+  "explanation": "Charcoal, shell and cloth are all in the list of datable materials in paragraph 3; iron is never mentioned.",
+  "ex": {
+   "hint": "List in paragraph 3: wood, charcoal, bone, shell, cloth → iron is missing",
+   "evidence": "The technique can be used on wood, charcoal, bone, shell, and cloth, but not on stone tools, which never contained living carbon.",
+   "keys": [
+    "wood, charcoal, bone, shell, and cloth"
+   ],
+   "check": "Find the list of materials in paragraph 3 and tick off each option.",
+   "why": "Charcoal, shell and cloth are all in the list of datable materials in paragraph 3; iron is never mentioned.",
+   "ws": [
+    [
+     "can be used on",
+     "a list of datable materials follows"
+    ],
+    [
+     "never contained living carbon",
+     "only once-living material works"
+    ]
+   ],
+   "others": {
+    "0": "Charcoal is named in the list of datable materials.",
+    "1": "Shell is named in the list of datable materials.",
+    "3": "Cloth is named at the end of the list of datable materials."
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items and eliminate every option that appears; the one left is the answer.",
+   "trap": {
+    "bad": "Cloth",
+    "badNote": "It is the last item and the easiest to overlook.",
+    "good": "Iron",
+    "goodNote": "It never appears in the passage at all."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a piece of charcoal about 11,500 years old would contain",
+  "options": [
+   "about one-quarter of its original carbon-14",
+   "about one-half of its original carbon-14",
+   "no carbon-14 that could still be measured",
+   "the same amount of carbon-14 as a living tree"
+  ],
+  "answer": 0,
+  "explanation": "About 11,500 years is two periods of 5,730 years; half is lost in the first and half of the rest in the second, leaving about one-quarter.",
+  "ex": {
+   "hint": "5,730 years → half left; another 5,730 (about 11,500 in all) → half of a half = one-quarter",
+   "evidence": "After about 5,730 years, half of the original carbon-14 has disappeared; after roughly another 5,730 years, half of what remained is gone, and so on.",
+   "keys": [
+    "half of the original carbon-14 has disappeared",
+    "half of what remained is gone"
+   ],
+   "check": "Count how many 5,730-year periods fit into 11,500 years.",
+   "why": "About 11,500 years is two periods of 5,730 years; half is lost in the first and half of the rest in the second, leaving about one-quarter.",
+   "ws": [
+    [
+     "half of what remained",
+     "the second loss is half of the half, not another half of the original"
+    ],
+    [
+     "and so on",
+     "the halving repeats"
+    ]
+   ],
+   "others": {
+    "1": "One-half would remain after only one period of about 5,730 years.",
+    "2": "The passage says measurement fails only after about 50,000 years, far older than this.",
+    "3": "After death the carbon-14 decays, so it cannot still match a living tree."
+   },
+   "rule": "An inference answer must follow logically from what the passage states; sometimes you must combine two facts or do a simple step of reasoning.",
+   "trap": {
+    "bad": "about one-half of its original carbon-14",
+    "badNote": "\"Half\" is the number repeated in the sentence.",
+    "good": "about one-quarter of its original carbon-14",
+    "goodNote": "Two halvings leave half of a half."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, why do scientists compare radiocarbon results with the growth rings of old trees?",
+  "options": [
+   "To learn exactly how old the trees themselves are",
+   "To make the samples they need much smaller",
+   "To raise the amount of carbon-14 in each sample",
+   "To correct for past changes in the level of atmospheric carbon-14"
+  ],
+  "answer": 3,
+  "explanation": "The sentence gives the purpose as correcting for \"these variations\", which the previous sentence identifies as changes in the atmospheric level of carbon-14.",
+  "ex": {
+   "hint": "\"To correct for these variations\" → variations in the level of carbon-14 in the air",
+   "evidence": "To correct for these variations, scientists compare radiocarbon results with samples of known age, such as the annual growth rings of old trees, a process known as calibration.",
+   "keys": [
+    "To correct for these variations",
+    "samples of known age"
+   ],
+   "check": "Find \"growth rings\" and read the purpose phrase at the start of the same sentence, then check what \"these variations\" refers to.",
+   "why": "The sentence gives the purpose as correcting for \"these variations\", which the previous sentence identifies as changes in the atmospheric level of carbon-14.",
+   "ws": [
+    [
+     "To correct for",
+     "purpose of the comparison"
+    ],
+    [
+     "had varied over time",
+     "what the variations are"
+    ]
+   ],
+   "others": {
+    "0": "The rings are used because their age is already known; dating the trees is not the goal.",
+    "1": "Tiny samples are an advantage of accelerator mass spectrometry, a different improvement.",
+    "2": "Nothing in the passage says calibration adds carbon-14 to a sample."
+   },
+   "rule": "When a detail sentence uses \"these\" or \"this\", read the sentence before it to understand the full answer.",
+   "trap": {
+    "bad": "To make the samples they need much smaller",
+    "badNote": "Small samples are mentioned in the very next sentence.",
+    "good": "To correct for past changes in atmospheric carbon-14",
+    "goodNote": "The purpose phrase \"To correct for these variations\" points back to the changing carbon-14 level."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author point out an assumption in the original method that turned out to be incorrect?",
+  "options": [
+   "The sentence beginning \"Before the technique was introduced\" (paragraph 1)",
+   "The sentence beginning \"Libby's original method assumed\" (paragraph 4)",
+   "The sentence beginning \"As a result, every living organism\" (paragraph 2)",
+   "The sentence beginning \"The technique can be used on wood\" (paragraph 3)"
+  ],
+  "answer": 1,
+  "explanation": "This sentence states the original assumption of a constant carbon-14 level, and the next sentence says researchers found the level had varied, so the assumption was incorrect.",
+  "ex": {
+   "hint": "\"assumed ... always been constant\" + \"Researchers later found ... varied\" → an assumption that proved wrong",
+   "evidence": "Libby's original method assumed that the level of carbon-14 in the atmosphere had always been constant.",
+   "keys": [
+    "original method assumed",
+    "always been constant"
+   ],
+   "check": "Look for the words \"original\" and \"assumed\" and then for a sentence showing the idea was later proved wrong.",
+   "why": "This sentence states the original assumption of a constant carbon-14 level, and the next sentence says researchers found the level had varied, so the assumption was incorrect.",
+   "ws": [
+    [
+     "Researchers later found",
+     "the earlier idea was corrected"
+    ],
+    [
+     "original method",
+     "the first version of the technique"
+    ]
+   ],
+   "others": {
+    "0": "This sentence describes what scholars could do before the method existed, not an assumption within it.",
+    "2": "This sentence states a fact the method still relies on; the passage never says it was wrong.",
+    "3": "This sentence gives a limit of the method, not a mistaken assumption that was later corrected."
+   },
+   "rule": "For location questions, match the exact idea in the question (here: an assumption later shown to be wrong) to one sentence, not just to a related topic.",
+   "trap": {
+    "bad": "The sentence beginning \"The technique can be used on wood\"",
+    "badNote": "It mentions a weakness (stone tools cannot be dated), which feels like a problem with the method.",
+    "good": "The sentence beginning \"Libby's original method assumed\"",
+    "goodNote": "Only this sentence names an assumption that later research showed was false."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the early life and education of Willard Libby",
+   "the way trees form a new growth ring each year",
+   "dating methods that can be used on remains older than radiocarbon can measure",
+   "the effect of carbon dioxide on plant growth"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying other techniques are needed for older remains, so the next paragraph most likely describes those techniques.",
+  "ex": {
+   "hint": "Last sentence: \"for older remains archaeologists must turn to other techniques\" → next: those other techniques",
+   "evidence": "Even so, radiocarbon dating cannot reach far back in time, so for older remains archaeologists must turn to other techniques.",
+   "keys": [
+    "for older remains",
+    "other techniques"
+   ],
+   "check": "Read the last sentence of the passage and ask what the writer has just set up.",
+   "why": "The passage ends by saying other techniques are needed for older remains, so the next paragraph most likely describes those techniques.",
+   "ws": [
+    [
+     "Even so",
+     "a limitation is introduced at the end"
+    ],
+    [
+     "other techniques",
+     "the new topic the writer points toward"
+    ]
+   ],
+   "others": {
+    "0": "Libby's life was mentioned only briefly at the start and is not where the passage is heading.",
+    "1": "Tree rings were a detail of calibration, and the passage has already moved past them.",
+    "3": "Carbon dioxide in plants was covered in paragraph 2 and is not linked to the last sentence."
+   },
+   "rule": "For a following-topic question, base your answer on the final sentence; writers usually end a passage by pointing to what comes next.",
+   "trap": {
+    "bad": "the way trees form a new growth ring each year",
+    "badNote": "Tree rings appear in the last paragraph, so the topic seems close.",
+    "good": "dating methods for remains older than radiocarbon can measure",
+    "goodNote": "The final sentence names \"other techniques\" for older remains."
+   }
+  },
+  "passage": "R07-P2",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The founding of the first schools for deaf students in the United States",
+   "The way sign languages gradually developed out of spoken languages",
+   "The differences between American and British Sign Language",
+   "The evidence that sign languages are complete languages with complex structure"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 states the claim that sign languages are full natural languages, and paragraphs 2-4 give evidence for it: independent origins, Stokoe's analysis of sign structure, spatial and facial grammar, and brain studies.",
+  "ex": {
+   "hint": "Thesis at the end of paragraph 1 → every later paragraph supports it",
+   "evidence": "Decades of research have shown that sign languages are complete natural languages, with grammars as intricate as those of English or Japanese.",
+   "keys": [
+    "sign languages are complete natural languages",
+    "grammars as intricate"
+   ],
+   "check": "Find the sentence in paragraph 1 that the rest of the passage keeps proving.",
+   "why": "Paragraph 1 states the claim that sign languages are full natural languages, and paragraphs 2-4 give evidence for it: independent origins, Stokoe's analysis of sign structure, spatial and facial grammar, and brain studies.",
+   "ws": [
+    [
+     "Decades of research have shown",
+     "the thesis the passage will support"
+    ],
+    [
+     "Perhaps the most persuasive evidence",
+     "later paragraphs are evidence for that thesis"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the school founded with Laurent Clerc is only one detail in paragraph 2.",
+    "1": "Contradicts the passage, which says sign languages are not codes for spoken languages and arise independently.",
+    "2": "Too narrow: the ASL and British Sign Language comparison is one example in paragraph 2."
+   },
+   "rule": "The main idea covers the whole passage; an option that matches only one paragraph or one example is too narrow.",
+   "trap": {
+    "bad": "The differences between American and British Sign Language",
+    "badNote": "It is a memorable, specific example from paragraph 2.",
+    "good": "Sign languages are complete, complex languages",
+    "goodNote": "Every paragraph supports this one claim."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"crude\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "unsophisticated",
+   "vulgar",
+   "temporary",
+   "ancient"
+  ],
+  "answer": 0,
+  "explanation": "People who dismissed sign languages thought of them as simple, undeveloped gesture systems, so crude here means unsophisticated.",
+  "ex": {
+   "hint": "\"crude systems of gesture\" paired with \"mere codes\" → simple, unrefined",
+   "evidence": "dismissed as crude systems of gesture or as mere codes for spoken languages",
+   "keys": [
+    "dismissed as crude systems of gesture"
+   ],
+   "check": "Look at \"dismissed as\": the word must describe something people saw as simple and inferior.",
+   "why": "People who dismissed sign languages thought of them as simple, undeveloped gesture systems, so crude here means unsophisticated.",
+   "ws": [
+    [
+     "dismissed as",
+     "a negative judgment: the thing was seen as inferior"
+    ],
+    [
+     "little more than pantomime",
+     "the sign systems were thought to be simple"
+    ]
+   ],
+   "others": {
+    "1": "Crude can mean rude or vulgar, but the passage is about how simple the systems seemed, not about bad manners.",
+    "2": "Nothing suggests the systems were thought to be short-lived.",
+    "3": "Age is not the point; the criticism was about lack of complexity."
+   },
+   "rule": "Many words have several meanings; choose the one that fits the surrounding sentence, not the most common one.",
+   "trap": {
+    "bad": "vulgar",
+    "badNote": "It is a familiar everyday meaning of crude.",
+    "good": "unsophisticated",
+    "goodNote": "The context is about simplicity versus intricate grammar."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": "crude"
+ },
+ {
+  "id": "R07-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the early belief that signing was little more than pantomime can best be described as",
+  "options": [
+   "approving",
+   "uncertain",
+   "critical",
+   "amused"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the old assumptions badly mistaken and says linguists reject them, which is a clearly critical attitude.",
+  "ex": {
+   "hint": "\"badly mistaken\" + \"reject them\" → the author disagrees strongly",
+   "evidence": "These assumptions, though widespread, were badly mistaken, and linguists today reject them almost entirely.",
+   "keys": [
+    "badly mistaken",
+    "reject them almost entirely"
+   ],
+   "check": "Look for evaluative words the author uses right after describing the old belief.",
+   "why": "The author calls the old assumptions badly mistaken and says linguists reject them, which is a clearly critical attitude.",
+   "ws": [
+    [
+     "badly mistaken",
+     "strong negative judgment by the author"
+    ],
+    [
+     "though widespread",
+     "admits the view was common but still wrong"
+    ]
+   ],
+   "others": {
+    "0": "The author rejects the belief rather than supporting it.",
+    "1": "\"Badly mistaken\" and \"almost entirely\" show confidence, not doubt.",
+    "3": "The author is serious; nothing suggests the belief is treated as a joke."
+   },
+   "rule": "For tone questions, find the author's own judgment words (adjectives and adverbs) instead of the views the author reports.",
+   "trap": {
+    "bad": "uncertain",
+    "badNote": "The phrase \"though widespread\" sounds like a concession.",
+    "good": "critical",
+    "goodNote": "The concession is followed by \"badly mistaken\"."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, ASL is historically related to French Sign Language because",
+  "options": [
+   "Americans and the French share the same spoken language",
+   "a deaf teacher from France helped establish an early American school for deaf students",
+   "British Sign Language developed much later than French Sign Language",
+   "William Stokoe based his analysis of ASL on French signs"
+  ],
+  "answer": 1,
+  "explanation": "The passage gives the reason directly: a deaf French teacher, Laurent Clerc, helped found the first permanent school for deaf students in the United States.",
+  "ex": {
+   "hint": "\"because\" in paragraph 2 → Laurent Clerc and the first school",
+   "evidence": "ASL is historically closer to French Sign Language, because a deaf French teacher, Laurent Clerc, helped found the first permanent school for deaf students in the United States",
+   "keys": [
+    "because a deaf French teacher",
+    "helped found the first permanent school"
+   ],
+   "check": "Scan paragraph 2 for \"French Sign Language\" and read the reason after \"because\".",
+   "why": "The passage gives the reason directly: a deaf French teacher, Laurent Clerc, helped found the first permanent school for deaf students in the United States.",
+   "ws": [
+    [
+     "because",
+     "introduces the stated reason"
+    ],
+    [
+     "Laurent Clerc",
+     "the person who links France and the American school"
+    ]
+   ],
+   "others": {
+    "0": "Americans and the French do not share a spoken language, and the passage says shared speech does not decide sign language anyway.",
+    "2": "The passage says nothing about when British Sign Language developed.",
+    "3": "Stokoe is discussed in paragraph 3 and is not connected to French signs."
+   },
+   "rule": "For a stated-detail question, locate the key phrase in the named paragraph and read the words right around it.",
+   "trap": {
+    "bad": "Americans and the French share the same spoken language",
+    "badNote": "Paragraph 2 talks about shared spoken languages, so the idea seems relevant.",
+    "good": "A French deaf teacher helped found an American school",
+    "goodNote": "The \"because\" clause names Laurent Clerc."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The phrase \"one of them\" in paragraph 3 refers to one of the",
+  "options": [
+   "consonants and vowels of speech",
+   "signs of ASL",
+   "colleagues of Stokoe",
+   "components of a sign"
+  ],
+  "answer": 3,
+  "explanation": "The clause is about these components; changing one of them, such as the location (forehead instead of chin), produces a different sign.",
+  "ex": {
+   "hint": "\"these components ... replacing just one of them\" → one component",
+   "evidence": "these components are limited in number, and replacing just one of them, as when a sign is made at the forehead rather than the chin, can produce an entirely different sign",
+   "keys": [
+    "these components",
+    "replacing just one of them"
+   ],
+   "check": "Find the subject of the clause before \"one of them\" and test it with the forehead/chin example.",
+   "why": "The clause is about these components; changing one of them, such as the location (forehead instead of chin), produces a different sign.",
+   "ws": [
+    [
+     "these components",
+     "the plural noun that \"them\" points back to"
+    ],
+    [
+     "at the forehead rather than the chin",
+     "a change of location, which is one component"
+    ]
+   ],
+   "others": {
+    "0": "Consonants and vowels are mentioned only as a comparison; the example of the forehead and chin is about signs, not speech.",
+    "1": "Replacing one whole sign cannot be what produces a different sign; the change is inside a sign.",
+    "2": "Stokoe's colleagues are mentioned in the next sentence and have nothing to do with making signs."
+   },
+   "rule": "For a reference question, put each option in place of the pronoun and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "consonants and vowels of speech",
+    "badNote": "It is the nearest plural noun before \"them\".",
+    "good": "components of a sign",
+    "goodNote": "The example after the pronoun is about where a sign is made."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": "one of them"
+ },
+ {
+  "id": "R07-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that before Stokoe's analysis",
+  "options": [
+   "many people regarded each sign as a single whole that could not be divided into parts",
+   "ASL was not taught at any school in the United States",
+   "Stokoe himself believed that signs were better described as pictures than as words",
+   "his colleagues at Gallaudet College were already studying the parts of signs"
+  ],
+  "answer": 0,
+  "explanation": "\"Far from being a holistic picture\" contrasts Stokoe's finding with the earlier view, and calling his work a turning point that met skepticism shows that most people had not seen signs as made of smaller parts.",
+  "ex": {
+   "hint": "\"far from being a holistic picture\" + \"turning point\" → the old view saw signs as undivided wholes",
+   "evidence": "Stokoe showed that each sign, far from being a holistic picture, can be broken down into a small set of recurring components",
+   "keys": [
+    "far from being a holistic picture",
+    "can be broken down"
+   ],
+   "check": "Ask what view Stokoe's finding corrected, given that it was a turning point and met skepticism.",
+   "why": "\"Far from being a holistic picture\" contrasts Stokoe's finding with the earlier view, and calling his work a turning point that met skepticism shows that most people had not seen signs as made of smaller parts.",
+   "ws": [
+    [
+     "far from being",
+     "rejects an earlier or common view"
+    ],
+    [
+     "turning point",
+     "things were understood differently before"
+    ],
+    [
+     "at first skeptical",
+     "his idea was new and not yet accepted"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 2 says a school for deaf students existed in the early nineteenth century; nothing suggests signing was never taught.",
+    "2": "This reverses Stokoe's position; he showed that signs are not holistic pictures.",
+    "3": "His colleagues were skeptical, which suggests they were not already doing this kind of analysis."
+   },
+   "rule": "An inference must follow from the passage's words; contrast markers like \"far from\" often reveal the view that came before.",
+   "trap": {
+    "bad": "Stokoe believed signs were better described as pictures",
+    "badNote": "The word \"picture\" appears in the sentence about Stokoe.",
+    "good": "Before Stokoe, signs were seen as undivided wholes",
+    "goodNote": "\"Far from being\" means Stokoe rejected the picture view."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"intact\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "hidden",
+   "undamaged",
+   "slower",
+   "simplified"
+  ],
+  "answer": 1,
+  "explanation": "The sentence contrasts signing with other skills that are impaired, so signing that stays intact is undamaged, still working normally.",
+  "ex": {
+   "hint": "left damage → language disorders; right damage → signing \"intact\" → undamaged",
+   "evidence": "whereas damage to the right hemisphere tends to leave their signing intact even when other spatial skills are impaired",
+   "keys": [
+    "leave their signing intact",
+    "impaired"
+   ],
+   "check": "Use the contrast with \"whereas\" and \"impaired\": intact must mean the opposite of damaged.",
+   "why": "The sentence contrasts signing with other skills that are impaired, so signing that stays intact is undamaged, still working normally.",
+   "ws": [
+    [
+     "whereas",
+     "signals a contrast with the left-hemisphere result"
+    ],
+    [
+     "even when",
+     "contrasts intact signing with impaired skills"
+    ]
+   ],
+   "others": {
+    "0": "Nothing is concealed; the point is that signing still works.",
+    "2": "Speed is not discussed; the contrast is between damaged and undamaged abilities.",
+    "3": "The passage does not say the signing changes or becomes simpler."
+   },
+   "rule": "When a word is set against its opposite (here \"impaired\"), the contrast gives you its meaning.",
+   "trap": {
+    "bad": "simplified",
+    "badNote": "Brain damage makes it seem that the signing must change somehow.",
+    "good": "undamaged",
+    "goodNote": "It is contrasted with \"impaired\"."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": "intact"
+ },
+ {
+  "id": "R07-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author discuss evidence from people with brain injuries?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 introduces evidence from neuroscience and describes signers with damage to the left or right hemisphere of the brain.",
+  "ex": {
+   "hint": "brain, hemisphere, neuroscience → last paragraph",
+   "evidence": "Deaf signers with damage to the brain's left hemisphere often develop language disorders strikingly similar to those of hearing patients",
+   "keys": [
+    "damage to the brain's left hemisphere"
+   ],
+   "check": "Scan for words about the brain, such as \"neuroscience\" or \"hemisphere\".",
+   "why": "Paragraph 4 introduces evidence from neuroscience and describes signers with damage to the left or right hemisphere of the brain.",
+   "ws": [
+    [
+     "neuroscience",
+     "the paragraph turns to brain evidence"
+    ],
+    [
+     "hemisphere",
+     "names the parts of the brain that were damaged"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes early beliefs and states the main claim; it mentions no brain studies.",
+    "1": "Paragraph 2 is about the variety and history of sign languages.",
+    "2": "Paragraph 3 is about Stokoe's analysis of the parts of signs."
+   },
+   "rule": "For location questions, scan each paragraph for key words that match the question instead of rereading everything.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It describes scientific research, which sounds like the right kind of evidence.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 mentions the brain and damage to it."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 4, signers can do all of the following EXCEPT",
+  "options": [
+   "assign a person to a point in the space in front of them",
+   "refer to something by moving a verb toward a location",
+   "follow the word order of the spoken language around them",
+   "use raised eyebrows to mark a yes-no question"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 4 mentions assigning people to points in space, moving verbs toward those points and using raised eyebrows for questions, but it never says signers follow the word order of a spoken language; paragraph 1 even rejects the idea that signing is a code for speech.",
+  "ex": {
+   "hint": "Check each option against paragraph 4 → word order of speech is never mentioned",
+   "evidence": "Signers can assign a person or object to a point in the space before them and later refer to it by pointing to that spot or by moving a verb toward it. Facial expressions carry grammatical meaning as well; in ASL, raised eyebrows can mark a yes-no question.",
+   "keys": [
+    "assign a person or object to a point in the space",
+    "moving a verb toward it",
+    "raised eyebrows can mark a yes-no question"
+   ],
+   "check": "Tick off the three grammatical devices paragraph 4 describes and find the option that is left over.",
+   "why": "Paragraph 4 mentions assigning people to points in space, moving verbs toward those points and using raised eyebrows for questions, but it never says signers follow the word order of a spoken language; paragraph 1 even rejects the idea that signing is a code for speech.",
+   "ws": [
+    [
+     "as well",
+     "adds one more device to the list"
+    ],
+    [
+     "no exact counterpart in speech",
+     "the devices are different from spoken grammar"
+    ]
+   ],
+   "others": {
+    "0": "Stated: signers can assign a person or object to a point in the space before them.",
+    "1": "Stated: they can refer to it by moving a verb toward it.",
+    "3": "Stated: in ASL, raised eyebrows can mark a yes-no question."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; check each one and choose the option you cannot find.",
+   "trap": {
+    "bad": "refer to something by moving a verb toward a location",
+    "badNote": "Moving a verb sounds unusual, so it seems invented.",
+    "good": "follow the word order of the spoken language",
+    "goodNote": "The paragraph stresses devices with no counterpart in speech."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "How does the author appear to regard the evidence from neuroscience described in paragraph 4?",
+  "options": [
+   "As interesting but too limited to support any conclusion",
+   "As less convincing than the evidence from grammar",
+   "As perhaps the strongest support for the passage's main claim",
+   "As evidence that contradicts Stokoe's earlier findings"
+  ],
+  "answer": 2,
+  "explanation": "The author calls the neuroscience findings perhaps the most persuasive evidence and uses them to conclude that language is not bound to the voice and ear, so the author sees them as the strongest support for the main claim.",
+  "ex": {
+   "hint": "\"Perhaps the most persuasive evidence\" → the author finds it especially convincing",
+   "evidence": "Perhaps the most persuasive evidence, however, comes from neuroscience.",
+   "keys": [
+    "the most persuasive evidence"
+   ],
+   "check": "Find the author's own evaluation in the sentence that introduces the brain studies.",
+   "why": "The author calls the neuroscience findings perhaps the most persuasive evidence and uses them to conclude that language is not bound to the voice and ear, so the author sees them as the strongest support for the main claim.",
+   "ws": [
+    [
+     "most persuasive",
+     "the author's own high rating of the evidence"
+    ],
+    [
+     "Such findings suggest",
+     "the author draws the main conclusion from them"
+    ]
+   ],
+   "others": {
+    "0": "The author draws a broad conclusion from these findings instead of calling them too limited.",
+    "1": "This reverses the author's view: the neuroscience evidence is ranked above the grammatical evidence.",
+    "3": "The brain studies support Stokoe's view that sign languages are real languages; nothing says they contradict him."
+   },
+   "rule": "An author's evaluation words (such as \"most persuasive\" or \"badly mistaken\") show the attitude; a hedge like \"perhaps\" softens it but does not reverse it.",
+   "trap": {
+    "bad": "As less convincing than the evidence from grammar",
+    "badNote": "The word \"however\" seems to signal a weaker point.",
+    "good": "Perhaps the strongest support for the main claim",
+    "goodNote": "\"However\" introduces something more persuasive, not less."
+   }
+  },
+  "passage": "R07-P3",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why teosinte was difficult for early farmers to grow and eat",
+   "How maize spread from Mexico to other parts of the Americas",
+   "The personal rivalry between George Beadle and Paul Mangelsdorf",
+   "How researchers determined that maize was domesticated from teosinte"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 poses the puzzle of where maize came from, and the rest of the passage shows how the debate, genetic studies and archaeological finds point to teosinte as its ancestor.",
+  "ex": {
+   "hint": "P1 the puzzle of maize's origin → P2 teosinte vs. a rival theory → P3 DNA answer → P4 archaeology = where maize came from",
+   "evidence": "for much of the twentieth century its origin remained a puzzle",
+   "keys": [
+    "its origin remained a puzzle"
+   ],
+   "check": "Find the question raised in paragraph 1 and see whether the later paragraphs answer it.",
+   "why": "Paragraph 1 poses the puzzle of where maize came from, and the rest of the passage shows how the debate, genetic studies and archaeological finds point to teosinte as its ancestor.",
+   "ws": [
+    [
+     "its origin remained a puzzle",
+     "sets up the question the whole passage answers"
+    ],
+    [
+     "Genetic evidence has largely settled the question",
+     "paragraph 3 gives the answer"
+    ]
+   ],
+   "others": {
+    "0": "The hard casing of teosinte is only one detail in paragraph 2; the passage does not discuss how hard teosinte was to farm.",
+    "1": "The spread of maize is mentioned only in the last sentence of the passage; this is far too narrow.",
+    "2": "The two scientists appear only in paragraph 2, and the passage describes a scientific debate, not a personal rivalry."
+   },
+   "rule": "The main idea must cover every paragraph. Reject options built on a single detail, a single paragraph or a closing sentence.",
+   "trap": {
+    "bad": "The rivalry between Beadle and Mangelsdorf",
+    "badNote": "Named people stand out, so the debate in paragraph 2 feels central.",
+    "good": "How scientists traced maize back to teosinte",
+    "goodNote": "Paragraphs 1-4 all serve the question of maize's origin."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"counterpart\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "opponent",
+   "successor",
+   "equivalent",
+   "explanation"
+  ],
+  "answer": 2,
+  "explanation": "The author says maize looks like no wild plant, so its ears have no match or equivalent among wild plants.",
+  "ex": {
+   "hint": "\"no obvious counterpart in nature\" → nothing similar in the wild → equivalent",
+   "evidence": "Its ears, packed with hundreds of plump kernels, have no obvious counterpart in nature",
+   "keys": [
+    "no obvious counterpart in nature"
+   ],
+   "check": "Reread the sentence before it: maize bears little resemblance to any wild plant.",
+   "why": "The author says maize looks like no wild plant, so its ears have no match or equivalent among wild plants.",
+   "ws": [
+    [
+     "bears little resemblance to any wild plant",
+     "the next sentence repeats this idea: nothing similar exists"
+    ]
+   ],
+   "others": {
+    "0": "An opponent is someone or something that fights against another; nothing in the sentence is about conflict.",
+    "1": "A successor comes after something; the sentence is about similarity, not order in time.",
+    "3": "An explanation is a reason; the sentence does not say that maize's ears have no reason, but no match."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the idea of the surrounding sentences.",
+   "trap": {
+    "bad": "successor",
+    "badNote": "The passage is about ancestors and descendants, so a time word seems to fit.",
+    "good": "equivalent",
+    "goodNote": "The sentence before says maize resembles no wild plant: no match, no equivalent."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": "counterpart"
+ },
+ {
+  "id": "R07-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"propagate\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "defend",
+   "nourish",
+   "reproduce",
+   "support"
+  ],
+  "answer": 2,
+  "explanation": "The reason is that the kernels, which are the seeds, do not fall and scatter, so the plant cannot produce new plants, that is, reproduce, on its own.",
+  "ex": {
+   "hint": "cannot propagate itself ... kernels stay fixed to the cob instead of scattering → cannot spread its seeds → reproduce",
+   "evidence": "the plant cannot even propagate itself without human help, since its tightly wrapped kernels stay fixed to the cob instead of scattering to the ground",
+   "keys": [
+    "propagate itself",
+    "instead of scattering to the ground"
+   ],
+   "check": "Look at the reason given after \"since\".",
+   "why": "The reason is that the kernels, which are the seeds, do not fall and scatter, so the plant cannot produce new plants, that is, reproduce, on its own.",
+   "ws": [
+    [
+     "since",
+     "introduces the reason: the seeds do not scatter"
+    ],
+    [
+     "scattering to the ground",
+     "how wild plants start new plants"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence is about protecting the plant from danger.",
+    "1": "Feeding the plant is not the issue; the problem is that the seeds never reach the soil.",
+    "3": "\"Support\" would mean holding the plant up, which has nothing to do with seeds scattering."
+   },
+   "rule": "Use the clause that explains the word (here the \"since\" clause) to test each option.",
+   "trap": {
+    "bad": "nourish",
+    "badNote": "Human help with a crop often means watering or feeding it.",
+    "good": "reproduce",
+    "goodNote": "Seeds that never reach the ground mean no new plants."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": "propagate"
+ },
+ {
+  "id": "R07-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"their\" in paragraph 2 refers to",
+  "options": [
+   "teosinte and maize",
+   "Beadle and Mangelsdorf",
+   "the ears and the seeds",
+   "Mexico and Central America"
+  ],
+  "answer": 0,
+  "explanation": "\"Their\" follows \"the two,\" which means teosinte and maize, the two plants that can be crossed and produce fertile offspring.",
+  "ex": {
+   "hint": "\"the two could be crossed ... and their offspring\" → the two = teosinte and maize",
+   "evidence": "teosinte was the progenitor of maize, pointing out that the two could be crossed readily and that their offspring were fertile",
+   "keys": [
+    "the two could be crossed readily",
+    "their offspring"
+   ],
+   "check": "Find the plural noun just before \"their\" that can be crossed and have offspring.",
+   "why": "\"Their\" follows \"the two,\" which means teosinte and maize, the two plants that can be crossed and produce fertile offspring.",
+   "ws": [
+    [
+     "the two",
+     "a plural phrase standing for teosinte and maize"
+    ],
+    [
+     "crossed",
+     "only plants can be crossed and have offspring"
+    ]
+   ],
+   "others": {
+    "1": "Mangelsdorf is not mentioned until the next sentence, and scientists are not the ones being crossed.",
+    "2": "The ears and seeds are discussed earlier, but parts of one plant cannot be crossed with each other to produce offspring.",
+    "3": "Places are where teosinte grows; they cannot be crossed or have offspring."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun phrase that makes sense with the verb around it.",
+   "trap": {
+    "bad": "Beadle and Mangelsdorf",
+    "badNote": "Two names appear close by, and \"their\" seems to point to people.",
+    "good": "teosinte and maize",
+    "goodNote": "Only \"the two\" plants can be crossed and have offspring."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": "their"
+ },
+ {
+  "id": "R07-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in the passage as a feature of teosinte?",
+  "options": [
+   "It has many branches.",
+   "Its kernels are enclosed in hard casings.",
+   "Its ears hold hundreds of kernels.",
+   "Its ripe ears break apart."
+  ],
+  "answer": 2,
+  "explanation": "Teosinte ears hold only about a dozen kernels; \"hundreds of plump kernels\" describes maize in paragraph 1.",
+  "ex": {
+   "hint": "Check each option in paragraph 2: branches ✓, stony casing ✓, shatter ✓, hundreds of kernels ✗ (that is maize)",
+   "evidence": "Teosinte is bushy, with many branches, and each of its slender ears holds only about a dozen kernels, every one sealed inside a stony casing hard enough to chip a tooth. When ripe, the ears shatter, scattering the seeds.",
+   "keys": [
+    "with many branches",
+    "only about a dozen kernels",
+    "stony casing",
+    "the ears shatter"
+   ],
+   "check": "Go to the description of teosinte in paragraph 2 and tick off each option.",
+   "why": "Teosinte ears hold only about a dozen kernels; \"hundreds of plump kernels\" describes maize in paragraph 1.",
+   "ws": [
+    [
+     "only about a dozen",
+     "teosinte has few kernels per ear"
+    ],
+    [
+     "hundreds of plump kernels",
+     "this belongs to maize, not teosinte"
+    ]
+   ],
+   "others": {
+    "0": "Stated: teosinte is \"bushy, with many branches.\"",
+    "1": "Stated: every kernel is \"sealed inside a stony casing.\"",
+    "3": "Stated: \"When ripe, the ears shatter.\""
+   },
+   "rule": "For NOT/EXCEPT, find the three options the passage states; the answer is the one left over, often a detail that belongs to something else.",
+   "trap": {
+    "bad": "Its ears hold hundreds of kernels",
+    "badNote": "The number \"hundreds\" does appear in the passage.",
+    "good": "That number describes maize",
+    "goodNote": "Teosinte has \"only about a dozen\" kernels per ear."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that Mangelsdorf's explanation of the origin of maize",
+  "options": [
+   "was confirmed by later studies of maize DNA",
+   "is no longer accepted by most researchers",
+   "was proposed after the genetic studies were done",
+   "was based on crossing maize with teosinte"
+  ],
+  "answer": 1,
+  "explanation": "Mangelsdorf opposed Beadle, and the evidence has settled the question in Beadle's favor, so Mangelsdorf's idea of an extinct wild maize has lost support.",
+  "ex": {
+   "hint": "Rival school (P2) + \"largely settled the question in Beadle's favor\" (P3) → the rival view lost",
+   "evidence": "Genetic evidence has largely settled the question in Beadle's favor.",
+   "keys": [
+    "largely settled the question in Beadle's favor"
+   ],
+   "check": "See which side the genetic evidence supports, then apply it to the rival side.",
+   "why": "Mangelsdorf opposed Beadle, and the evidence has settled the question in Beadle's favor, so Mangelsdorf's idea of an extinct wild maize has lost support.",
+   "ws": [
+    [
+     "rival school",
+     "Mangelsdorf opposed Beadle"
+    ],
+    [
+     "in Beadle's favor",
+     "the debate was decided for the other side"
+    ]
+   ],
+   "others": {
+    "0": "The DNA evidence supports Beadle, the opposite of Mangelsdorf's view.",
+    "2": "Mangelsdorf's view was part of a controversy that lasted for decades before the genetic studies settled it.",
+    "3": "The crossing of maize and teosinte was Beadle's argument, not Mangelsdorf's."
+   },
+   "rule": "An inference must follow from stated facts. Combine two statements (who opposed whom, and who was proved right) to reach the conclusion.",
+   "trap": {
+    "bad": "based on crossing maize with teosinte",
+    "badNote": "Crossing is mentioned in the same paragraph as Mangelsdorf.",
+    "good": "no longer widely accepted",
+    "goodNote": "The evidence went Beadle's way, against Mangelsdorf."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the gene teosinte branched1 affects the plant by",
+  "options": [
+   "limiting side branches so that the plant forms a few large ears",
+   "removing the hard casing that surrounds each kernel",
+   "causing the ripe ears to shatter and scatter their kernels",
+   "increasing the number of branches on each stalk"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the gene holds back side branches, so the plant puts its resources into a few large ears.",
+  "ex": {
+   "hint": "teosinte branched1 \"suppresses the growth of side branches\" → few large ears",
+   "evidence": "One of them, known as teosinte branched1, suppresses the growth of side branches, concentrating the plant's resources in a few large ears",
+   "keys": [
+    "suppresses the growth of side branches",
+    "a few large ears"
+   ],
+   "check": "Find the gene's name in paragraph 3 and read what comes right after it.",
+   "why": "The passage says the gene holds back side branches, so the plant puts its resources into a few large ears.",
+   "ws": [
+    [
+     "suppresses",
+     "holds back, limits"
+    ],
+    [
+     "another",
+     "a second gene with a different job begins"
+    ]
+   ],
+   "others": {
+    "1": "Changing the casing is the job of \"another\" gene, not teosinte branched1.",
+    "2": "Shattering ears belong to wild teosinte; no gene in the passage is said to cause it.",
+    "3": "This is the reverse: the gene suppresses branches instead of adding them."
+   },
+   "rule": "For a stated detail, find the exact sentence and match its meaning; watch for details that belong to a neighboring item.",
+   "trap": {
+    "bad": "removing the hard casing",
+    "badNote": "It is in the same sentence, right after the semicolon.",
+    "good": "fewer side branches, a few large ears",
+    "goodNote": "\"another\" signals that the casing is a different gene."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"complements\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "contradicts",
+   "adds to",
+   "praises",
+   "replaces"
+  ],
+  "answer": 1,
+  "explanation": "The cobs and starch traces support and extend the genetic account, so archaeology adds to the picture.",
+  "ex": {
+   "hint": "\"Archaeology complements this picture\" + finds that agree with the DNA evidence → adds to",
+   "evidence": "Archaeology complements this picture.",
+   "keys": [
+    "complements this picture"
+   ],
+   "check": "Check whether the archaeological finds agree or disagree with the genetic picture in paragraph 3.",
+   "why": "The cobs and starch traces support and extend the genetic account, so archaeology adds to the picture.",
+   "ws": [
+    [
+     "this picture",
+     "refers back to the genetic findings of paragraph 3"
+    ],
+    [
+     "push the record back even earlier",
+     "archaeology extends the story"
+    ]
+   ],
+   "others": {
+    "0": "The finds agree with the genetic account; nothing in paragraph 4 contradicts it.",
+    "2": "This is the sound-alike trap \"compliment\"; archaeology does not praise anything.",
+    "3": "Archaeology works alongside the DNA evidence; it does not take its place."
+   },
+   "rule": "Watch for sound-alike words (complement / compliment). Decide meaning from what the paragraph actually does.",
+   "trap": {
+    "bad": "praises",
+    "badNote": "\"Complement\" sounds like \"compliment.\"",
+    "good": "adds to",
+    "goodNote": "The finds support and extend the DNA picture."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": "complements"
+ },
+ {
+  "id": "R07-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward Beadle's view of the origin of maize can best be described as",
+  "options": [
+   "doubtful, because maize and teosinte look so different",
+   "approving, because later evidence supports it",
+   "neutral, because the debate remains open",
+   "critical, because it ignored archaeological evidence"
+  ],
+  "answer": 1,
+  "explanation": "The author presents the DNA evidence as having settled the debate for Beadle and then adds archaeological support, so the author clearly accepts his view.",
+  "ex": {
+   "hint": "\"largely settled the question in Beadle's favor\" → the author accepts Beadle's view",
+   "evidence": "Genetic evidence has largely settled the question in Beadle's favor.",
+   "keys": [
+    "in Beadle's favor"
+   ],
+   "check": "Look for evaluative words the author uses when reporting the outcome of the debate.",
+   "why": "The author presents the DNA evidence as having settled the debate for Beadle and then adds archaeological support, so the author clearly accepts his view.",
+   "ws": [
+    [
+     "largely settled",
+     "the author treats the debate as decided"
+    ],
+    [
+     "complements this picture",
+     "more evidence agreeing with Beadle"
+    ]
+   ],
+   "others": {
+    "0": "The different appearance is described only as a first impression (\"At first glance\"), which the later evidence overturns.",
+    "2": "The author says the question has been largely settled, not that it remains open.",
+    "3": "The author never criticizes Beadle; archaeology is presented as agreeing with his view."
+   },
+   "rule": "Tone comes from the author's own judgments. Words like \"settled\" and \"in favor\" show acceptance.",
+   "trap": {
+    "bad": "doubtful, because they look so different",
+    "badNote": "The passage stresses how unlike the two plants seemed.",
+    "good": "approving, because evidence supports it",
+    "goodNote": "\"At first glance\" signals a view the author later corrects."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the discovery of the gene teosinte branched1",
+   "the later career of George Beadle",
+   "the reasons that teosinte ears shatter when ripe",
+   "the role of maize in the diet and culture of early American societies"
+  ],
+  "answer": 3,
+  "explanation": "The passage ends by saying maize had become the basis of the diet in many societies, so the next paragraph would most likely describe that role.",
+  "ex": {
+   "hint": "Last sentence: maize became the foundation of the diet in many societies → next: maize in those societies",
+   "evidence": "By the time maize had spread south into South America and north into what is now the southwestern United States, it had become the foundation of the diet in many societies.",
+   "keys": [
+    "the foundation of the diet in many societies"
+   ],
+   "check": "Read the last sentence of the passage; it usually introduces the next topic.",
+   "why": "The passage ends by saying maize had become the basis of the diet in many societies, so the next paragraph would most likely describe that role.",
+   "ws": [
+    [
+     "By the time",
+     "moves the story forward to a later period"
+    ],
+    [
+     "the foundation of the diet",
+     "the new idea the next paragraph would develop"
+    ]
+   ],
+   "others": {
+    "0": "The gene was already covered in paragraph 3; the passage has moved past it.",
+    "1": "Beadle appears only in the debate of paragraphs 2 and 3; the ending does not point back to him.",
+    "2": "Shattering is a detail from paragraph 2, not the idea the final sentence opens up."
+   },
+   "rule": "The following paragraph usually develops the new idea introduced in the passage's final sentence, not a topic already discussed.",
+   "trap": {
+    "bad": "the discovery of teosinte branched1",
+    "badNote": "The gene is a striking detail from earlier in the passage.",
+    "good": "maize in the diet of early societies",
+    "goodNote": "The final sentence opens exactly this topic."
+   }
+  },
+  "passage": "R07-P4",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How scholars gradually learned to read Maya writing",
+   "Why Spanish missionaries destroyed most Maya books",
+   "The long rivalry between Eric Thompson and Yuri Knorozov",
+   "The Maya calendar and its base-twenty arithmetic"
+  ],
+  "answer": 0,
+  "explanation": "The passage starts with a script nobody could read and follows each step until scholars can read most inscriptions, so it is about the whole decipherment.",
+  "ex": {
+   "hint": "P1 script unreadable → P2 numbers only → P3 new ideas → P4 most texts read = the story of the decipherment",
+   "evidence": "Zealous missionaries had burned nearly all Maya books, and by the nineteenth century no living person could read the script",
+   "keys": [
+    "no living person could read the script"
+   ],
+   "check": "Read the first and last sentence of each paragraph and find the one idea that runs through all four.",
+   "why": "The passage starts with a script nobody could read and follows each step until scholars can read most inscriptions, so it is about the whole decipherment.",
+   "ws": [
+    [
+     "no living person could read the script",
+     "the problem the passage sets out to explain"
+    ],
+    [
+     "scholars can now read most known inscriptions",
+     "the end point of the story"
+    ]
+   ],
+   "others": {
+    "1": "The burning of books is one sentence in paragraph 1; the passage does not explain the missionaries' reasons.",
+    "2": "Thompson and Knorozov are two people in the story; their conflict is only part of paragraphs 2 to 4.",
+    "3": "The calendar and base-twenty counting appear only in paragraph 2."
+   },
+   "rule": "The main idea must cover every paragraph; an option that fits only one paragraph or one person is too narrow.",
+   "trap": {
+    "bad": "The rivalry between Thompson and Knorozov",
+    "badNote": "Both men are named more than once, so the conflict looks central.",
+    "good": "How scholars learned to read Maya writing",
+    "goodNote": "Only this option also covers Landa, Förstemann, Proskouriakoff and Palenque."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"resurfaced\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "was copied",
+   "was rewritten",
+   "was translated",
+   "reappeared"
+  ],
+  "answer": 3,
+  "explanation": "The manuscript had been out of sight for about three hundred years and then was found in a library, so it reappeared.",
+  "ex": {
+   "hint": "resurfaced = came back into view after being lost → reappeared",
+   "evidence": "When his manuscript resurfaced in a Madrid library in the 1860s, however, efforts to read texts letter by letter yielded only nonsense",
+   "keys": [
+    "resurfaced in a Madrid library"
+   ],
+   "check": "Ask what happens to a centuries-old manuscript that scholars suddenly start using again.",
+   "why": "The manuscript had been out of sight for about three hundred years and then was found in a library, so it reappeared.",
+   "ws": [
+    [
+     "in a Madrid library in the 1860s",
+     "found again in a place, long after it was written"
+    ],
+    [
+     "When his manuscript",
+     "the thing that came back into view"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says anyone copied the manuscript; it was found.",
+    "1": "The text was not changed; scholars used Landa's list as he left it.",
+    "2": "Translation is about language; the sentence is about the manuscript being found."
+   },
+   "rule": "For a vocabulary question, replace the word with each option and keep the one that fits the whole sentence, not just the topic.",
+   "trap": {
+    "bad": "was translated",
+    "badNote": "The passage is about reading a script, so a word about language feels right.",
+    "good": "reappeared",
+    "goodNote": "re- (again) + surface (come up): it came to light again."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": "resurfaced"
+ },
+ {
+  "id": "R07-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, Diego de Landa's account of Yucatán contained",
+  "options": [
+   "a description of how Maya books were made",
+   "a translation of a complete Maya codex",
+   "a list pairing Spanish letters with Maya signs",
+   "a record of the dates of Maya kings"
+  ],
+  "answer": 2,
+  "explanation": "The passage says Landa recorded a supposed alphabet that matched Spanish letters with glyphs, which is a list pairing letters with signs.",
+  "ex": {
+   "hint": "Landa → \"pairing Spanish letters with glyphs\" → a letter-and-sign list",
+   "evidence": "In an account of Yucatán he recorded what he believed was a Maya alphabet, pairing Spanish letters with glyphs drawn by a native informant",
+   "keys": [
+    "what he believed was a Maya alphabet",
+    "pairing Spanish letters with glyphs"
+   ],
+   "check": "Scan paragraph 1 for the name Yucatán and read that sentence only.",
+   "why": "The passage says Landa recorded a supposed alphabet that matched Spanish letters with glyphs, which is a list pairing letters with signs.",
+   "ws": [
+    [
+     "pairing",
+     "matching two things one to one"
+    ],
+    [
+     "what he believed was",
+     "his idea, later shown to be wrong"
+    ]
+   ],
+   "others": {
+    "0": "The passage never explains how Maya books were made.",
+    "1": "Landa burned books; he did not translate a codex. The codex in the passage is the one in Dresden.",
+    "3": "Dates of kings come from monuments studied by Proskouriakoff, not from Landa."
+   },
+   "rule": "For a stated detail, find the key word from the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "a translation of a complete Maya codex",
+    "badNote": "Codex and Landa are both in the passage, so the option sounds familiar.",
+    "good": "a list pairing Spanish letters with Maya signs",
+    "goodNote": "The passage speaks of letters and glyphs, not of a whole book."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"lopsided\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "outdated",
+   "hopeful",
+   "unbalanced",
+   "popular"
+  ],
+  "answer": 2,
+  "explanation": "The findings were real but made scholars see only the calendar side of the script and ignore its language side, so the view was unbalanced.",
+  "ex": {
+   "hint": "lopsided = heavier on one side → unbalanced (only time and gods, no language)",
+   "evidence": "These findings were genuine, yet they reinforced a lopsided view of the script",
+   "keys": [
+    "genuine, yet",
+    "lopsided view"
+   ],
+   "check": "Read the next sentence: it shows what was wrong with the view of the script.",
+   "why": "The findings were real but made scholars see only the calendar side of the script and ignore its language side, so the view was unbalanced.",
+   "ws": [
+    [
+     "yet",
+     "contrast: true findings, but a flawed result"
+    ],
+    [
+     "concerned chiefly",
+     "the view stressed one side only"
+    ]
+   ],
+   "others": {
+    "0": "The view was new and widely held then; being old is not the problem.",
+    "1": "Hope has nothing to do with the contrast after yet.",
+    "3": "The view was popular, but lopsided describes its flaw, not how many held it."
+   },
+   "rule": "A contrast word such as yet shows the target word carries a negative idea; use the following sentence to see exactly what that is.",
+   "trap": {
+    "bad": "popular",
+    "badNote": "Thompson's view was widely held, so this looks true.",
+    "good": "unbalanced",
+    "goodNote": "The view stressed time and gods and left out sound, one side only."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": "lopsided"
+ },
+ {
+  "id": "R07-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The words \"His authority\" in paragraph 2 refer to the authority of",
+  "options": [
+   "Ernst Förstemann",
+   "Eric Thompson",
+   "Diego de Landa",
+   "Yuri Knorozov"
+  ],
+  "answer": 1,
+  "explanation": "The sentence before names Thompson as the dominant scholar who opposed phonetic ideas; his authority is why other proposals were not heard.",
+  "ex": {
+   "hint": "His → the last man named before it, who \"vigorously opposed\" → Thompson",
+   "evidence": "The British scholar Eric Thompson, the dominant Mayanist of the mid-twentieth century, held that the inscriptions concerned chiefly the measurement of time and the worship of deities, and he vigorously opposed any suggestion that the glyphs recorded the sounds of spoken language",
+   "keys": [
+    "Eric Thompson",
+    "the dominant Mayanist",
+    "he vigorously opposed"
+   ],
+   "check": "Look at the sentence just before His and find the man who is its subject.",
+   "why": "The sentence before names Thompson as the dominant scholar who opposed phonetic ideas; his authority is why other proposals were not heard.",
+   "ws": [
+    [
+     "the dominant Mayanist",
+     "a person with authority"
+    ],
+    [
+     "dissenting proposals",
+     "ideas that disagreed with him"
+    ]
+   ],
+   "others": {
+    "0": "Förstemann is named earlier in paragraph 2, but the sentence between them is about Thompson.",
+    "2": "Landa is in paragraph 1 and lived centuries earlier.",
+    "3": "Knorozov is named only in paragraph 3; he made one of the dissenting proposals."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that makes sense; test it by putting the option in its place.",
+   "trap": {
+    "bad": "Yuri Knorozov",
+    "badNote": "He is the scholar whose idea was not given a fair hearing, so his name comes to mind.",
+    "good": "Eric Thompson",
+    "goodNote": "The authority belonged to the man who blocked the ideas, not to the man blocked."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": "His authority"
+ },
+ {
+  "id": "R07-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, Knorozov argued all of the following EXCEPT that",
+  "options": [
+   "Landa's list was really a partial syllabary",
+   "the Maya had borrowed signs from Egyptian writing",
+   "some Maya signs stood for entire words",
+   "Landa's informant wrote syllables when asked for letters"
+  ],
+  "answer": 1,
+  "explanation": "The passage only says Egyptian hieroglyphs use the same kind of mixture; it never says the Maya took signs from Egypt.",
+  "ex": {
+   "hint": "Check each option: syllabary ✓, whole words ✓, b → be ✓, borrowed from Egypt ✗",
+   "evidence": "Landa's list was not an alphabet at all but a partial syllabary: the informant, asked for the Spanish letter b, had evidently written the sign for the syllable be. Knorozov concluded that the script mixed logograms, signs standing for whole words, with phonetic signs representing syllables, a mixture also used in Egyptian hieroglyphs",
+   "keys": [
+    "a partial syllabary",
+    "the sign for the syllable be",
+    "signs standing for whole words"
+   ],
+   "check": "Find each option in paragraph 3 and cross it out; the one left over is the answer.",
+   "why": "The passage only says Egyptian hieroglyphs use the same kind of mixture; it never says the Maya took signs from Egypt.",
+   "ws": [
+    [
+     "also used in",
+     "a similarity, not a borrowing"
+    ],
+    [
+     "not an alphabet at all but",
+     "Knorozov's main claim"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the list was not an alphabet but a partial syllabary.",
+    "2": "Stated: logograms are signs standing for whole words.",
+    "3": "Stated: asked for the letter b, the informant wrote the syllable be."
+   },
+   "rule": "In a NOT/EXCEPT question, three options are in the passage; an option that changes a comparison into a cause or a borrowing is a common answer.",
+   "trap": {
+    "bad": "the Maya had borrowed signs from Egyptian writing",
+    "badNote": "Egyptian hieroglyphs are really mentioned, so the option feels stated.",
+    "good": "this claim is not in the passage",
+    "goodNote": "also used in means the two systems are alike, not that one copied the other."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did Proskouriakoff observe about the dates at Piedras Negras?",
+  "options": [
+   "They were carved only on temples and never on monuments.",
+   "They matched the calendar cycles in the Dresden codex.",
+   "They marked eclipses and other events in the sky.",
+   "They fell into groups that each fit within one lifetime."
+  ],
+  "answer": 3,
+  "explanation": "The passage says the dates formed groups no longer than a human life, which is what the option restates.",
+  "ex": {
+   "hint": "Piedras Negras → \"groups, none spanning more than a human lifetime\"",
+   "evidence": "the dates on monuments at Piedras Negras fell into groups, none spanning more than a human lifetime, each beginning with a birth followed by an accession to the throne",
+   "keys": [
+    "fell into groups",
+    "none spanning more than a human lifetime"
+   ],
+   "check": "Scan paragraph 3 for Piedras Negras and read what the dates did.",
+   "why": "The passage says the dates formed groups no longer than a human life, which is what the option restates.",
+   "ws": [
+    [
+     "none spanning more than",
+     "a limit on length"
+    ],
+    [
+     "each beginning with a birth",
+     "a life story, not astronomy"
+    ]
+   ],
+   "others": {
+    "0": "The passage says the dates were on monuments, the opposite of this option.",
+    "1": "The Dresden codex belongs to Förstemann's work in paragraph 2, not to Proskouriakoff.",
+    "2": "Events in the sky fit Thompson's old view; Proskouriakoff found births and accessions."
+   },
+   "rule": "For a detail question, match the option to the exact sentence; an option that brings in another scholar's idea is a trap.",
+   "trap": {
+    "bad": "They marked eclipses and other events in the sky.",
+    "badNote": "Maya dates and astronomy are often linked, and Thompson held that view.",
+    "good": "groups that each fit within one lifetime",
+    "goodNote": "Births and accessions are events in people's lives."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that Thompson's death in 1975",
+  "options": [
+   "ended serious study of the Maya calendar",
+   "removed a major obstacle to phonetic readings",
+   "led Proskouriakoff to give up her historical approach",
+   "delayed the scholarly conference held at Palenque"
+  ],
+  "answer": 1,
+  "explanation": "Thompson fought phonetic readings until he died, and they were widely accepted only afterward, so his death took away the main barrier to them.",
+  "ex": {
+   "hint": "he attacked phonetic readings for life + only after his death did they gain acceptance → he was the obstacle",
+   "evidence": "he attacked phonetic readings for the rest of his life, and only after his death in 1975 did they gain broad acceptance",
+   "keys": [
+    "attacked phonetic readings",
+    "only after his death in 1975"
+   ],
+   "check": "Link what Thompson did while alive with what happened after he died.",
+   "why": "Thompson fought phonetic readings until he died, and they were widely accepted only afterward, so his death took away the main barrier to them.",
+   "ws": [
+    [
+     "only after",
+     "the change waited for this event"
+    ],
+    [
+     "for the rest of his life",
+     "his opposition never stopped"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says study of the calendar ended; paragraph 4 is about phonetic readings gaining acceptance.",
+    "2": "Proskouriakoff's approach was used at Palenque and Thompson accepted it; she did not give it up.",
+    "3": "The Palenque conference was in 1973, two years before his death."
+   },
+   "rule": "An inference answer is not written word for word but follows directly from two stated facts; check dates and names against the passage.",
+   "trap": {
+    "bad": "delayed the scholarly conference held at Palenque",
+    "badNote": "The conference is in the same paragraph, right after his death is mentioned.",
+    "good": "removed a major obstacle to phonetic readings",
+    "goodNote": "1973 comes before 1975, and acceptance came only after he died."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the 1973 conference at Palenque?",
+  "options": [
+   "To show how joining two new approaches brought quick results",
+   "To show where Thompson finally accepted phonetic readings",
+   "To identify the place where Landa's manuscript was found",
+   "To explain why some inscriptions still cannot be read"
+  ],
+  "answer": 0,
+  "explanation": "The author uses the conference as an example of the two new ideas working together, producing a king list in days and spreading quickly.",
+  "ex": {
+   "hint": "combining Knorozov's method with Proskouriakoff's approach + within days → proof that the new ideas worked fast",
+   "evidence": "a small group combining Knorozov's method with Proskouriakoff's historical approach reconstructed, within days, a sequence of that city's kings. Their success proved contagious",
+   "keys": [
+    "combining Knorozov's method with Proskouriakoff's historical approach",
+    "within days",
+    "Their success proved contagious"
+   ],
+   "check": "Ask what the Palenque example proves about the two ideas from paragraph 3.",
+   "why": "The author uses the conference as an example of the two new ideas working together, producing a king list in days and spreading quickly.",
+   "ws": [
+    [
+     "combining",
+     "two approaches used together"
+    ],
+    [
+     "within days",
+     "the results came fast"
+    ]
+   ],
+   "others": {
+    "1": "Thompson attacked phonetic readings for the rest of his life; he never accepted them.",
+    "2": "Landa's manuscript was found in a Madrid library, not at Palenque.",
+    "3": "The paragraph stresses that most inscriptions can now be read, not why some cannot."
+   },
+   "rule": "For an author's purpose question, ask what the example proves for the paragraph's main point, not just what it says.",
+   "trap": {
+    "bad": "To show where Thompson finally accepted phonetic readings",
+    "badNote": "Thompson is named just before the conference, so readers link them.",
+    "good": "joining two new approaches brought quick results",
+    "goodNote": "The sentence names both Knorozov and Proskouriakoff and says within days."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
+ },
+ {
+  "id": "R07-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A long-standing problem is described, followed by the steps that solved it.",
+   "Two competing theories are described, and the author rejects both.",
+   "A single discovery is presented, and its causes are then analyzed.",
+   "Several examples are listed to support a definition of writing."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 sets out a script nobody could read, paragraphs 2 and 3 give the steps toward reading it in time order, and paragraph 4 shows the problem largely solved.",
+  "ex": {
+   "hint": "P1 no one could read it (problem) → P2-P4 numbers, syllables, history, Palenque (steps) → most texts read (solved)",
+   "evidence": "Their success proved contagious; scholars can now read most known inscriptions, which record royal marriages, wars, alliances and rituals",
+   "keys": [
+    "scholars can now read most known inscriptions"
+   ],
+   "check": "Label each paragraph in a few words, then compare the pattern with the options.",
+   "why": "Paragraph 1 sets out a script nobody could read, paragraphs 2 and 3 give the steps toward reading it in time order, and paragraph 4 shows the problem largely solved.",
+   "ws": [
+    [
+     "no living person could read the script",
+     "the problem"
+    ],
+    [
+     "Progress came first",
+     "the first step of the solution"
+    ],
+    [
+     "scholars can now read",
+     "the problem is solved"
+    ]
+   ],
+   "others": {
+    "1": "The author accepts Knorozov's and Proskouriakoff's ideas; only Thompson's view is shown to be lopsided.",
+    "2": "The passage covers many discoveries over a century, not one discovery and its causes.",
+    "3": "The passage defines no general idea of writing; it tells the history of one script."
+   },
+   "rule": "For an organization question, summarize each paragraph first; the right option matches the order of those summaries, not just one part.",
+   "trap": {
+    "bad": "Two competing theories are described, and the author rejects both.",
+    "badNote": "Thompson's view and Knorozov's view do compete in the passage.",
+    "good": "A problem is described, followed by the steps that solved it",
+    "goodNote": "The author sides with the new ideas and ends with the script read."
+   }
+  },
+  "passage": "R07-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -17699,6 +20110,56 @@ const lrPassages = {
    "The commercial consequences were swift. Because messages were charged by the word at steep rates, firms devised elaborate codebooks in which a single word could stand for an entire phrase. Even so, learning distant prices in minutes rather than days transformed trade. Economic historians have found that the gap between cotton prices quoted in New York and in Liverpool narrowed markedly once dealers could respond almost instantly to conditions abroad."
   ],
   "n": 5
+ },
+ "R07-P1": {
+  "title": "The cliff dwellings of Mesa Verde",
+  "paragraphs": [
+   "In the canyons of southwestern Colorado stand some of the best-preserved ancient buildings in North America. These are the cliff dwellings of Mesa Verde, a name that means \"green table\" in Spanish. They were built more than seven hundred years ago by the Ancestral Puebloans, a farming people whose descendants include the modern Hopi and the Pueblo communities of New Mexico. Today the area is protected as a national park.",
+   "For most of their history at Mesa Verde, the Ancestral Puebloans did not live in the cliffs at all. Their early homes were pit houses, partly dug into the ground on top of the mesa. Over time they began to build villages above ground, with rooms made of stone. On the flat mesa tops they grew corn, beans, and squash, and they collected rainwater in small reservoirs. Only near the end of the 1100s did many families move down into the shallow caves, or alcoves, that wind and water had carved into the canyon walls.",
+   "There they built their famous dwellings. Workers shaped blocks of sandstone and set them in a mortar of mud and water. Wooden beams supported the roofs. The largest site, now called Cliff Palace, contains more than one hundred rooms as well as several kivas, round underground rooms used for ceremonies and meetings. Because the alcoves were high above the canyon floor, residents climbed in and out using handholds and toeholds cut into the rock. This position offered shelter from winter winds and summer heat, and it may also have made the villages easier to defend.",
+   "Surprisingly, the cliff dwellings were occupied for less than a century. By about 1300, the people had left Mesa Verde and moved south into what is now New Mexico and Arizona. Scientists who study tree rings have found evidence of a long drought during this period, and many researchers believe that poor harvests, a shortage of firewood and game, and growing conflict together drove the population away. Protected from rain by the overhanging rock, the buildings they left behind remained remarkably intact until ranchers came upon them in the late 1800s."
+  ],
+  "n": 1
+ },
+ "R07-P2": {
+  "title": "How Radiocarbon Dating Works",
+  "paragraphs": [
+   "Few discoveries have changed archaeology as profoundly as radiocarbon dating. Before the technique was introduced by the American chemist Willard Libby in the late 1940s, scholars could often say only that one layer of a site was older than another. Radiocarbon dating gave them a way to estimate how many years had passed since an ancient plant or animal died, and Libby later received the Nobel Prize in Chemistry for his work.",
+   "The method depends on carbon-14, a rare, radioactive form of carbon. Carbon-14 is produced continuously in the upper atmosphere when particles created by cosmic rays strike nitrogen atoms. The new carbon combines with oxygen to form carbon dioxide, which plants absorb during photosynthesis. Animals take in the same carbon when they eat plants or other animals. As a result, every living organism contains a small amount of carbon-14, and the proportion in its tissues stays nearly the same as in the air.",
+   "When an organism dies, however, it stops taking in carbon. The carbon-14 already in its body begins to decay, gradually turning back into nitrogen at a steady, predictable rate. After about 5,730 years, half of the original carbon-14 has disappeared; after roughly another 5,730 years, half of what remained is gone, and so on. By measuring how much carbon-14 is left in a sample, scientists can calculate how long ago the organism died. The technique can be used on wood, charcoal, bone, shell, and cloth, but not on stone tools, which never contained living carbon. Moreover, after about 50,000 years so little carbon-14 remains that it can no longer be measured reliably.",
+   "Libby's original method assumed that the level of carbon-14 in the atmosphere had always been constant. Researchers later found that this level had varied over time, partly because of changes in the sun's activity and in Earth's magnetic field. To correct for these variations, scientists compare radiocarbon results with samples of known age, such as the annual growth rings of old trees, a process known as calibration. Modern laboratories also use accelerator mass spectrometry, which counts carbon-14 atoms directly and requires only a tiny sample. Even so, radiocarbon dating cannot reach far back in time, so for older remains archaeologists must turn to other techniques."
+  ],
+  "n": 2
+ },
+ "R07-P3": {
+  "title": "Sign Languages as Full Natural Languages",
+  "paragraphs": [
+   "For centuries, the sign languages used by deaf communities were dismissed as crude systems of gesture or as mere codes for spoken languages. Many educators believed that signing was little more than pantomime, able to name concrete objects but not to express abstract ideas. These assumptions, though widespread, were badly mistaken, and linguists today reject them almost entirely. Decades of research have shown that sign languages are complete natural languages, with grammars as intricate as those of English or Japanese.",
+   "Contrary to popular belief, there is no single universal sign language. Sign languages arise independently wherever deaf people form communities, and most are not mutually intelligible. American Sign Language (ASL) and British Sign Language, for example, are quite distinct, even though Americans and Britons largely share a spoken language. ASL is historically closer to French Sign Language, because a deaf French teacher, Laurent Clerc, helped found the first permanent school for deaf students in the United States in the early nineteenth century.",
+   "The turning point in the scientific study of signing came in 1960, when William Stokoe, a professor at Gallaudet College, published an analysis of ASL. Stokoe showed that each sign, far from being a holistic picture, can be broken down into a small set of recurring components, such as handshape, location, and movement. Like the consonants and vowels of speech, these components are limited in number, and replacing just one of them, as when a sign is made at the forehead rather than the chin, can produce an entirely different sign. Many of his colleagues were at first skeptical, but his work eventually transformed the field.",
+   "Sign languages also possess grammatical devices with no exact counterpart in speech. Signers can assign a person or object to a point in the space before them and later refer to it by pointing to that spot or by moving a verb toward it. Facial expressions carry grammatical meaning as well; in ASL, raised eyebrows can mark a yes-no question. Perhaps the most persuasive evidence, however, comes from neuroscience. Deaf signers with damage to the brain's left hemisphere often develop language disorders strikingly similar to those of hearing patients, whereas damage to the right hemisphere tends to leave their signing intact even when other spatial skills are impaired. Such findings suggest that the human capacity for language is not bound to the voice and the ear."
+  ],
+  "n": 3
+ },
+ "R07-P4": {
+  "title": "The domestication of maize from teosinte",
+  "paragraphs": [
+   "Few crops have had a greater global impact than maize, known in the United States as corn. Today it is grown on every inhabited continent, yet for much of the twentieth century its origin remained a puzzle. The difficulty was that maize bears little resemblance to any wild plant. Its ears, packed with hundreds of plump kernels, have no obvious counterpart in nature, and the plant cannot even propagate itself without human help, since its tightly wrapped kernels stay fixed to the cob instead of scattering to the ground.",
+   "The leading candidate for the wild ancestor was teosinte, a grass native to Mexico and Central America. At first glance, the two plants seemed an improbable pair. Teosinte is bushy, with many branches, and each of its slender ears holds only about a dozen kernels, every one sealed inside a stony casing hard enough to chip a tooth. When ripe, the ears shatter, scattering the seeds. In the 1930s the geneticist George Beadle nonetheless argued that teosinte was the progenitor of maize, pointing out that the two could be crossed readily and that their offspring were fertile. A rival school led by Paul Mangelsdorf held instead that maize descended from a wild maize that had since vanished, and the controversy persisted for decades.",
+   "Genetic evidence has largely settled the question in Beadle's favor. DNA comparisons of maize and teosinte populations across Mexico indicate that maize was domesticated from a lowland variety of teosinte in the Balsas River valley of southern Mexico roughly 9,000 years ago, probably in a single process rather than in several regions. Researchers have also pinpointed a small number of genes with disproportionately large effects. One of them, known as teosinte branched1, suppresses the growth of side branches, concentrating the plant's resources in a few large ears; another alters the hard casing so that the kernels are exposed and easy to eat.",
+   "Archaeology complements this picture. Tiny cobs recovered from a cave in the highlands of Oaxaca are among the oldest physical remains of maize, and traces of maize starch on ancient grinding stones from the Balsas region push the record back even earlier. Such finds suggest that the transformation was gradual: over thousands of years, early farmers who saved seed from plants with desirable traits slowly reshaped the crop. By the time maize had spread south into South America and north into what is now the southwestern United States, it had become the foundation of the diet in many societies."
+  ],
+  "n": 4
+ },
+ "R07-P5": {
+  "title": "The Decipherment of Maya Writing",
+  "paragraphs": [
+   "For centuries after the Spanish conquest, the inscriptions carved on ancient Maya temples and monuments remained silent. Zealous missionaries had burned nearly all Maya books, and by the nineteenth century no living person could read the script. Ironically, one of the chief destroyers, the sixteenth-century Franciscan bishop Diego de Landa, also bequeathed the most valuable clue. In an account of Yucatán he recorded what he believed was a Maya alphabet, pairing Spanish letters with glyphs drawn by a native informant. When his manuscript resurfaced in a Madrid library in the 1860s, however, efforts to read texts letter by letter yielded only nonsense, and the supposed alphabet was dismissed as a colonial blunder.",
+   "Progress came first with numbers. Studying a codex preserved in Dresden, the German librarian Ernst Förstemann demonstrated in the late nineteenth century that the Maya counted in a base-twenty system and tracked time through interlocking calendrical cycles. These findings were genuine, yet they reinforced a lopsided view of the script. The British scholar Eric Thompson, the dominant Mayanist of the mid-twentieth century, held that the inscriptions concerned chiefly the measurement of time and the worship of deities, and he vigorously opposed any suggestion that the glyphs recorded the sounds of spoken language. His authority was such that dissenting proposals were seldom given a fair hearing.",
+   "This orthodoxy was challenged from two directions. In 1952 the Soviet linguist Yuri Knorozov argued that Landa's list was not an alphabet at all but a partial syllabary: the informant, asked for the Spanish letter b, had evidently written the sign for the syllable be. Knorozov concluded that the script mixed logograms, signs standing for whole words, with phonetic signs representing syllables, a mixture also used in Egyptian hieroglyphs. In 1960, the American scholar Tatiana Proskouriakoff noticed that the dates on monuments at Piedras Negras fell into groups, none spanning more than a human lifetime, each beginning with a birth followed by an accession to the throne. The texts, she reasoned, chronicled the careers of actual rulers.",
+   "Thompson eventually conceded that Proskouriakoff was right, but he attacked phonetic readings for the rest of his life, and only after his death in 1975 did they gain broad acceptance. Younger epigraphers, however, had already begun to test them. At a 1973 conference at Palenque, a small group combining Knorozov's method with Proskouriakoff's historical approach reconstructed, within days, a sequence of that city's kings. Their success proved contagious; scholars can now read most known inscriptions, which record royal marriages, wars, alliances and rituals."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -18108,6 +20569,64 @@ const readingPackages = [
    "R06-P5-08",
    "R06-P5-09",
    "R06-P5-10"
+  ]
+ },
+ {
+  "id": 307,
+  "label": "Reading 07",
+  "name": "Reading 07 — Anthropology, Archaeology & Linguistics",
+  "section": "reading",
+  "questionIds": [
+   "R07-P1-01",
+   "R07-P1-02",
+   "R07-P1-03",
+   "R07-P1-04",
+   "R07-P1-05",
+   "R07-P1-06",
+   "R07-P1-07",
+   "R07-P1-08",
+   "R07-P1-09",
+   "R07-P1-10",
+   "R07-P2-01",
+   "R07-P2-02",
+   "R07-P2-03",
+   "R07-P2-04",
+   "R07-P2-05",
+   "R07-P2-06",
+   "R07-P2-07",
+   "R07-P2-08",
+   "R07-P2-09",
+   "R07-P2-10",
+   "R07-P3-01",
+   "R07-P3-02",
+   "R07-P3-03",
+   "R07-P3-04",
+   "R07-P3-05",
+   "R07-P3-06",
+   "R07-P3-07",
+   "R07-P3-08",
+   "R07-P3-09",
+   "R07-P3-10",
+   "R07-P4-01",
+   "R07-P4-02",
+   "R07-P4-03",
+   "R07-P4-04",
+   "R07-P4-05",
+   "R07-P4-06",
+   "R07-P4-07",
+   "R07-P4-08",
+   "R07-P4-09",
+   "R07-P4-10",
+   "R07-P5-01",
+   "R07-P5-02",
+   "R07-P5-03",
+   "R07-P5-04",
+   "R07-P5-05",
+   "R07-P5-06",
+   "R07-P5-07",
+   "R07-P5-08",
+   "R07-P5-09",
+   "R07-P5-10"
   ]
  }
 ];
