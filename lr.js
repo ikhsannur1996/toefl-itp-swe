@@ -14741,6 +14741,2436 @@ const lrQuestions = [
   },
   "passage": "R05-P5",
   "highlight": null
+ },
+ {
+  "id": "R06-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How the first department stores changed the way people shopped",
+   "The life and career of the founder of the Bon Marché",
+   "The growth of newspaper advertising in large cities",
+   "The reasons small shops disappeared from city centers"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 states the topic, and the rest of the passage describes the early department stores and the new shopping habits they created.",
+  "ex": {
+   "hint": "Main idea → old shops (P1), first stores (P2), new practices (P3), causes and effects (P4)",
+   "evidence": "The department store, which appeared in Europe and the United States in the mid-1800s, changed these habits and helped create the modern idea of shopping.",
+   "keys": [
+    "changed these habits",
+    "helped create the modern idea of shopping"
+   ],
+   "check": "Read the last sentence of paragraph 1, then check that your choice fits all four paragraphs.",
+   "why": "Paragraph 1 states the topic, and the rest of the passage describes the early department stores and the new shopping habits they created.",
+   "ws": [
+    [
+     "changed these habits",
+     "announces the topic: how shopping changed"
+    ],
+    [
+     "The new stores also introduced practices",
+     "continues the same topic with new details"
+    ]
+   ],
+   "others": {
+    "1": "Boucicaut is named only once in paragraph 2; his life and career are not described. Too narrow.",
+    "2": "Newspaper advertisements appear in one sentence of paragraph 4. Too narrow.",
+    "3": "The passage never says that small shops disappeared; it only describes how shopping was done before department stores."
+   },
+   "rule": "The main idea covers the whole passage, not one detail. Test each option against every paragraph.",
+   "trap": {
+    "bad": "The founder of the Bon Marché",
+    "badNote": "A famous store and a personal name stand out in paragraph 2.",
+    "good": "How department stores changed shopping",
+    "goodNote": "Every paragraph adds to this one idea."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what did owners of small shops expect from people who entered their shops?",
+  "options": [
+   "They would ask for a fixed price.",
+   "They would return unwanted goods.",
+   "They would visit other merchants first.",
+   "They would buy something before leaving."
+  ],
+  "answer": 3,
+  "explanation": "The passage says shopkeepers expected visitors to buy something once they walked in, which is why just looking was uncommon.",
+  "ex": {
+   "hint": "\"expected visitors to buy something\" → entering meant buying",
+   "evidence": "Shopkeepers also expected visitors to buy something once they walked in, so simply looking around was uncommon.",
+   "keys": [
+    "expected visitors to buy something"
+   ],
+   "check": "Find the word \"expected\" in paragraph 1 and read what follows it.",
+   "why": "The passage says shopkeepers expected visitors to buy something once they walked in, which is why just looking was uncommon.",
+   "ws": [
+    [
+     "expected visitors",
+     "points straight to what shopkeepers wanted"
+    ],
+    [
+     "so simply looking around was uncommon",
+     "result that confirms the expectation"
+    ]
+   ],
+   "others": {
+    "0": "Fixed prices came with department stores (paragraph 3); in small shops prices were settled through bargaining.",
+    "1": "Returning goods is a department store practice described in paragraph 3, not something small shops expected.",
+    "2": "Visiting three merchants is what a customer might have to do, not what shopkeepers expected."
+   },
+   "rule": "For stated detail questions, find the key word from the question in the passage and read that sentence carefully.",
+   "trap": {
+    "bad": "They would return unwanted goods.",
+    "badNote": "Returns are mentioned in the passage, but for a different kind of store.",
+    "good": "They would buy something.",
+    "goodNote": "Paragraph 1 says so directly."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"modest\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "shy",
+   "costly",
+   "small",
+   "honest"
+  ],
+  "answer": 2,
+  "explanation": "The shop grew into an enormous store, so at first it was small; here \"modest\" means small in size.",
+  "ex": {
+   "hint": "\"grew from a modest shop ... into an enormous store\" → modest is the opposite of enormous",
+   "evidence": "One of the best-known early examples was the Bon Marché in Paris, which grew from a modest shop selling fabrics into an enormous store under the direction of Aristide Boucicaut.",
+   "keys": [
+    "grew from a modest shop",
+    "into an enormous store"
+   ],
+   "check": "Look at the contrast \"from ... into an enormous store\" in the same sentence.",
+   "why": "The shop grew into an enormous store, so at first it was small; here \"modest\" means small in size.",
+   "ws": [
+    [
+     "grew from",
+     "shows a change from one size to another"
+    ],
+    [
+     "into an enormous store",
+     "the contrast word tells you the opposite: small"
+    ]
+   ],
+   "others": {
+    "0": "\"Shy\" describes a person's manner; a shop cannot be shy.",
+    "1": "\"Costly\" means expensive; nothing in the sentence is about price.",
+    "3": "\"Honest\" describes character, not the size of a business."
+   },
+   "rule": "Vocabulary words often have several meanings. Choose the meaning that fits the sentence, and use contrast clues like \"from ... into ...\".",
+   "trap": {
+    "bad": "shy",
+    "badNote": "\"Modest\" often describes a person who is shy or humble.",
+    "good": "small",
+    "goodNote": "The contrast with \"enormous\" shows the meaning is about size."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": "modest"
+ },
+ {
+  "id": "R06-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in the phrase \"arranging them\" in paragraph 2 refers to",
+  "options": [
+   "these stores",
+   "many kinds of goods",
+   "separate sections",
+   "large quantities"
+  ],
+  "answer": 1,
+  "explanation": "The stores arranged the goods in sections; \"arranging many kinds of goods in separate sections\" makes sense.",
+  "ex": {
+   "hint": "\"gathered many kinds of goods ..., arranging them in separate sections\" → the goods were arranged",
+   "evidence": "These stores gathered many kinds of goods under one roof, arranging them in separate sections, or departments, for clothing, furniture, household items, and much more.",
+   "keys": [
+    "many kinds of goods",
+    "arranging them"
+   ],
+   "check": "Look for the plural noun just before \"arranging them\" and test it in place of the pronoun.",
+   "why": "The stores arranged the goods in sections; \"arranging many kinds of goods in separate sections\" makes sense.",
+   "ws": [
+    [
+     "gathered many kinds of goods",
+     "the plural noun that \"them\" replaces"
+    ]
+   ],
+   "others": {
+    "0": "The stores are the ones doing the arranging, so they cannot also be what is arranged.",
+    "2": "The sections are where things are placed; \"arranging sections in separate sections\" makes no sense.",
+    "3": "\"Large quantities\" comes in a later sentence and is about buying merchandise."
+   },
+   "rule": "A pronoun usually refers to a noun that comes before it. Replace the pronoun with each option and check the meaning.",
+   "trap": {
+    "bad": "these stores",
+    "badNote": "It is the subject of the sentence and the first plural noun you see.",
+    "good": "many kinds of goods",
+    "goodNote": "Only goods can be put into sections."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": "arranging them"
+ },
+ {
+  "id": "R06-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the Bon Marché in paragraph 2?",
+  "options": [
+   "To argue that Paris had the finest stores in Europe",
+   "To give an example of an early department store",
+   "To explain why fabric shops were popular in Paris",
+   "To show that department stores began in the United States"
+  ],
+  "answer": 1,
+  "explanation": "The author calls the Bon Marché one of the best-known early examples, so it illustrates what an early department store was like.",
+  "ex": {
+   "hint": "\"One of the best-known early examples was the Bon Marché\" → it is an example",
+   "evidence": "One of the best-known early examples was the Bon Marché in Paris,",
+   "keys": [
+    "One of the best-known early examples"
+   ],
+   "check": "Read the words just before the name of the store.",
+   "why": "The author calls the Bon Marché one of the best-known early examples, so it illustrates what an early department store was like.",
+   "ws": [
+    [
+     "early examples",
+     "signals an illustration of the general idea"
+    ]
+   ],
+   "others": {
+    "0": "The author does not compare stores in Paris with other stores or call any of them the finest.",
+    "2": "The store began as a fabric shop, but the author does not explain why fabric shops were popular.",
+    "3": "The Bon Marché was in Paris, and paragraph 1 says the stores appeared in both Europe and the United States."
+   },
+   "rule": "For author's purpose questions, ask what job the detail does in the paragraph: example, contrast, cause, or evidence.",
+   "trap": {
+    "bad": "Fabric shops in Paris",
+    "badNote": "\"Shop selling fabrics\" is in the same sentence.",
+    "good": "An example of an early store",
+    "goodNote": "The word \"examples\" tells you its role."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"obligation\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "requirement",
+   "desire",
+   "permission",
+   "chance"
+  ],
+  "answer": 0,
+  "explanation": "In the new stores, shoppers could look around and were not required to buy, so \"obligation\" means requirement.",
+  "ex": {
+   "hint": "\"welcome to ... browse without any obligation to buy\" → no one had to buy",
+   "evidence": "Shoppers were welcome to enter and browse without any obligation to buy, and many stores allowed unwanted goods to be returned.",
+   "keys": [
+    "without any obligation to buy"
+   ],
+   "check": "Compare this sentence with paragraph 1, where shopkeepers expected visitors to buy something.",
+   "why": "In the new stores, shoppers could look around and were not required to buy, so \"obligation\" means requirement.",
+   "ws": [
+    [
+     "were welcome to enter and browse",
+     "tells you shoppers were free, not forced"
+    ],
+    [
+     "expected visitors to buy something",
+     "the old rule that the new stores removed"
+    ]
+   ],
+   "others": {
+    "1": "\"Without any desire to buy\" changes the meaning; the point is about what was required, not what shoppers wanted.",
+    "2": "\"Without any permission to buy\" would mean shoppers were not allowed to buy, which is the opposite of the idea.",
+    "3": "\"Without any chance to buy\" would mean buying was impossible, which does not fit a store."
+   },
+   "rule": "Replace the word with each option and keep the one that fits the logic of the whole sentence and paragraph.",
+   "trap": {
+    "bad": "permission",
+    "badNote": "Both words are about rules, so they feel close.",
+    "good": "requirement",
+    "goodNote": "An obligation is something you must do, not something you are allowed to do."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": "obligation"
+ },
+ {
+  "id": "R06-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as something department stores offered their customers?",
+  "options": [
+   "Prices marked on tags",
+   "The return of unwanted goods",
+   "Places to eat and read",
+   "Delivery of purchases to their homes"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 3 mentions price tags, returns, and restaurants and reading rooms, but it never says that stores delivered goods to customers' homes.",
+  "ex": {
+   "hint": "Check each option in paragraph 3; delivery is never mentioned",
+   "evidence": "Each item carried a fixed price marked on a tag, so bargaining was no longer necessary. Shoppers were welcome to enter and browse without any obligation to buy, and many stores allowed unwanted goods to be returned. To attract crowds, owners installed large glass display windows and built grand interiors with wide staircases and, later, elevators. Some stores even offered restaurants, reading rooms, and restrooms,",
+   "keys": [
+    "a fixed price marked on a tag",
+    "unwanted goods to be returned",
+    "restaurants, reading rooms"
+   ],
+   "check": "Find each option in paragraph 3 and cross out the ones you find.",
+   "why": "Paragraph 3 mentions price tags, returns, and restaurants and reading rooms, but it never says that stores delivered goods to customers' homes.",
+   "ws": [
+    [
+     "many stores allowed unwanted goods to be returned",
+     "option B is stated"
+    ],
+    [
+     "restaurants, reading rooms",
+     "option C is stated"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"Each item carried a fixed price marked on a tag.\"",
+    "1": "Stated: \"many stores allowed unwanted goods to be returned.\"",
+    "2": "Stated: \"Some stores even offered restaurants, reading rooms, and restrooms.\""
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage. Find and cross them out; the one left is the answer.",
+   "trap": {
+    "bad": "Prices marked on tags",
+    "badNote": "Readers remember that prices used to be bargained and think tags were not offered.",
+    "good": "Home delivery",
+    "goodNote": "It is the only option that never appears in the passage."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that before department stores appeared, two customers buying the same item in a shop",
+  "options": [
+   "usually paid the price shown on a tag",
+   "had to order the item from another city",
+   "received a discount for buying in large quantities",
+   "might have paid different amounts for it"
+  ],
+  "answer": 3,
+  "explanation": "If each price was agreed through bargaining, the result depended on the customer, so two people could pay different amounts for the same item.",
+  "ex": {
+   "hint": "Prices were \"settled through bargaining\" → each customer could get a different price",
+   "evidence": "A customer who needed cloth, gloves, and a hat might have to visit three different merchants, and in each shop the price was usually settled through bargaining.",
+   "keys": [
+    "the price was usually settled through bargaining"
+   ],
+   "check": "Find how prices were set in the old shops in paragraph 1.",
+   "why": "If each price was agreed through bargaining, the result depended on the customer, so two people could pay different amounts for the same item.",
+   "ws": [
+    [
+     "settled through bargaining",
+     "price was agreed person by person, not fixed"
+    ],
+    [
+     "a fixed price marked on a tag",
+     "the later system, which made prices the same for everyone"
+    ]
+   ],
+   "others": {
+    "0": "Price tags came with department stores; before them, prices were bargained.",
+    "1": "Nothing suggests that items had to be ordered from another city.",
+    "2": "Buying in large quantities is what department stores did (paragraph 2), not something customers did for a discount."
+   },
+   "rule": "An inference is not stated directly, but it must follow logically from what the passage says. Reject options that add new information.",
+   "trap": {
+    "bad": "paid the price shown on a tag",
+    "badNote": "Price tags are mentioned in the passage, but for the later stores.",
+    "good": "might have paid different amounts",
+    "goodNote": "Bargaining means the price changed from customer to customer."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how department stores were able to keep their prices low?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "The last sentence of paragraph 2 gives the reason: buying in large quantities let the stores sell at lower prices and still make a profit.",
+  "ex": {
+   "hint": "\"bought merchandise in large quantities ... sell it at lower prices\" → paragraph 2",
+   "evidence": "Because they bought merchandise in large quantities, they could sell it at lower prices and still earn a profit through a high volume of sales.",
+   "keys": [
+    "in large quantities",
+    "lower prices"
+   ],
+   "check": "Scan for words about low prices and a reason word such as \"Because.\"",
+   "why": "The last sentence of paragraph 2 gives the reason: buying in large quantities let the stores sell at lower prices and still make a profit.",
+   "ws": [
+    [
+     "Because they bought",
+     "signals the cause"
+    ],
+    [
+     "lower prices",
+     "matches the idea in the question"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 says prices in small shops were bargained, but it does not explain low prices.",
+    "2": "Paragraph 3 says prices were fixed, not why they were low.",
+    "3": "Paragraph 4 is about transportation, advertising, and effects on city life."
+   },
+   "rule": "For location questions, turn the question into key words (here: low prices + reason) and scan each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It talks about prices on tags, so it seems to be about prices.",
+    "good": "Paragraph 2",
+    "goodNote": "Only it explains why prices were low."
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention railways and streetcars in paragraph 4?",
+  "options": [
+   "To explain why the stores were built beside train stations",
+   "To contrast shoppers in the city with shoppers in the country",
+   "To show how people from farther away could reach the stores",
+   "To describe how large amounts of goods were shipped to the stores"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph lists developments that the stores depended on, and railways and streetcars are mentioned because they brought shoppers from distant places to the stores.",
+  "ex": {
+   "hint": "\"carried shoppers from distant neighborhoods\" → transport brought customers",
+   "evidence": "Railways and streetcars carried shoppers from distant neighborhoods and nearby towns, while newspapers printed advertisements that announced sales and new arrivals.",
+   "keys": [
+    "carried shoppers from distant neighborhoods"
+   ],
+   "check": "Read the first sentence of paragraph 4 to see what point the example supports.",
+   "why": "The paragraph lists developments that the stores depended on, and railways and streetcars are mentioned because they brought shoppers from distant places to the stores.",
+   "ws": [
+    [
+     "depended on other developments",
+     "the topic that the example supports"
+    ],
+    [
+     "carried shoppers",
+     "shows what the railways did for the stores"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says where the stores were built.",
+    "1": "Towns are mentioned only as places shoppers came from; city and country shoppers are not compared.",
+    "3": "The railways are said to carry shoppers, not goods."
+   },
+   "rule": "To find the author's purpose for a detail, connect it to the main point of its paragraph, usually in the first sentence.",
+   "trap": {
+    "bad": "Goods shipped to the stores",
+    "badNote": "Railways are often linked with moving goods, and the stores bought in large quantities.",
+    "good": "Shoppers reaching the stores",
+    "goodNote": "The sentence says the railways \"carried shoppers.\""
+   }
+  },
+  "passage": "R06-P1",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why barter is still common in small communities today",
+   "The role of Chinese dynasties in the growth of world trade",
+   "The method the Lydians used to make the first coins",
+   "How forms of money developed from barter to coins and paper notes"
+  ],
+  "answer": 3,
+  "explanation": "Each paragraph describes the next stage in the history of money, from barter through commodity money and coins to paper notes, so the passage as a whole traces how money developed.",
+  "ex": {
+   "hint": "Barter (P1) → commodity money (P2) → coins (P3) → paper money (P4) → the history of money's forms",
+   "evidence": "Long before money existed, people obtained the goods they needed through barter",
+   "keys": [
+    "Long before money existed"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "Each paragraph describes the next stage in the history of money, from barter through commodity money and coins to paper notes, so the passage as a whole traces how money developed.",
+   "ws": [
+    [
+     "Long before money existed",
+     "the story starts at the very beginning"
+    ],
+    [
+     "appeared later",
+     "the passage moves forward in time, stage by stage"
+    ]
+   ],
+   "others": {
+    "0": "The passage describes barter only as an early stage that was replaced; it says nothing about barter today.",
+    "1": "China appears only in paragraph 4, and the topic there is paper money, not world trade in general.",
+    "2": "The Lydian coins are one detail of paragraph 3, so this answer is too narrow."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The method the Lydians used to make the first coins",
+    "badNote": "It is a memorable, specific detail in the middle of the passage.",
+    "good": "How forms of money developed from barter to coins and paper notes",
+    "goodNote": "Only this option includes all four stages the paragraphs describe."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what was the main weakness of barter?",
+  "options": [
+   "It could be used only for trading food.",
+   "A trade required each person to want what the other offered.",
+   "Neighbors in small communities did not trust one another.",
+   "Economists did not approve of it."
+  ],
+  "answer": 1,
+  "explanation": "The passage explains barter's weakness as the double coincidence of wants: a trade happened only when each person wanted exactly what the other had.",
+  "ex": {
+   "hint": "\"a serious weakness\" → the double coincidence of wants → both sides must want what the other has",
+   "evidence": "a trade could take place only if each person happened to want exactly what the other had to offer",
+   "keys": [
+    "only if each person happened to want exactly what the other had to offer"
+   ],
+   "check": "Find the words \"serious weakness\" in paragraph 1 and read the sentence that follows.",
+   "why": "The passage explains barter's weakness as the double coincidence of wants: a trade happened only when each person wanted exactly what the other had.",
+   "ws": [
+    [
+     "serious weakness",
+     "the answer is explained right after this"
+    ],
+    [
+     "only if",
+     "states the condition that made barter difficult"
+    ]
+   ],
+   "others": {
+    "0": "Barter included pottery, furs and tools, not just food.",
+    "2": "The passage says barter worked well where neighbors knew one another; it does not say they lacked trust.",
+    "3": "Economists only give the problem a name; the passage does not say they disapproved of barter."
+   },
+   "rule": "For a stated detail question, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "Neighbors in small communities did not trust one another.",
+    "badNote": "It repeats the words \"small communities\" and \"neighbors\" from the passage.",
+    "good": "Each person had to want what the other offered.",
+    "goodNote": "This restates the \"double coincidence of wants\"."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"perishable\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "heavy",
+   "valuable",
+   "common",
+   "likely to spoil"
+  ],
+  "answer": 3,
+  "explanation": "\"Perishable\" describes things that decay or go bad over time, which is a real problem for money made of grain or animals.",
+  "ex": {
+   "hint": "Grain and cattle cannot be kept forever → \"perishable\" = likely to spoil",
+   "evidence": "Such items were useful, but they were often bulky, perishable, or hard to divide into smaller amounts.",
+   "keys": [
+    "but",
+    "perishable"
+   ],
+   "check": "Notice that \"perishable\" is in a list of problems, after \"but\", and think about goods like grain and cattle.",
+   "why": "\"Perishable\" describes things that decay or go bad over time, which is a real problem for money made of grain or animals.",
+   "ws": [
+    [
+     "but they were often",
+     "a list of disadvantages follows"
+    ],
+    [
+     "Cattle, salt, grain, and shells",
+     "some of these, such as grain and cattle, can spoil or die, which explains the word"
+    ]
+   ],
+   "others": {
+    "0": "\"Heavy\" is close to \"bulky\", the word just before it, but \"perishable\" names a different problem.",
+    "1": "The word is in a list of drawbacks after \"but\", so it cannot be a positive quality such as \"valuable\".",
+    "2": "Being common is not a problem listed here, and the word has nothing to do with how often the goods are found."
+   },
+   "rule": "When a word sits in a list after \"but\", it names a drawback; check that your choice is a drawback that fits the goods described.",
+   "trap": {
+    "bad": "heavy",
+    "badNote": "It is suggested by the neighboring word \"bulky\".",
+    "good": "likely to spoil",
+    "goodNote": "Grain and cattle do not last, which is the meaning of \"perishable\"."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": "perishable"
+ },
+ {
+  "id": "R06-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an item that served as commodity money?",
+  "options": [
+   "Salt",
+   "Furs",
+   "Cattle",
+   "Shells"
+  ],
+  "answer": 1,
+  "explanation": "Furs are mentioned only in paragraph 1, as something a hunter might trade in a barter exchange, not as commodity money.",
+  "ex": {
+   "hint": "Commodity money list = cattle, salt, grain, shells; furs appear only in the barter example",
+   "evidence": "Cattle, salt, grain, and shells all served this purpose in different parts of the world.",
+   "keys": [
+    "Cattle, salt, grain, and shells"
+   ],
+   "check": "Find the list of commodity money in paragraph 2 and cross out each option that appears in it.",
+   "why": "Furs are mentioned only in paragraph 1, as something a hunter might trade in a barter exchange, not as commodity money.",
+   "ws": [
+    [
+     "served this purpose",
+     "introduces the items used as commodity money"
+    ],
+    [
+     "a hunter might offer furs",
+     "furs belong to the barter example, not the money list"
+    ]
+   ],
+   "others": {
+    "0": "Salt is named in the list of commodity money in paragraph 2.",
+    "2": "Cattle are the first item in that list.",
+    "3": "Shells are in the list, and cowrie shells are given as an example."
+   },
+   "rule": "For NOT/EXCEPT questions, check every option against the passage; a word that appears elsewhere in a different role is still the answer.",
+   "trap": {
+    "bad": "Salt",
+    "badNote": "Test-takers who do not check the list may pick any option that sounds unusual as money.",
+    "good": "Furs",
+    "goodNote": "Furs appear in the passage, but only as a barter good in paragraph 1."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in the phrase \"they had to be weighed\" in paragraph 3 refers to",
+  "options": [
+   "pieces of gold, silver, and copper",
+   "the first true coins",
+   "buyers",
+   "many of these problems"
+  ],
+  "answer": 0,
+  "explanation": "The subject of the sentence is \"Pieces of gold, silver, and copper\"; these pieces were easy to carry, yet they had to be weighed whenever something was sold.",
+  "ex": {
+   "hint": "What had to be weighed before coins existed? → the pieces of metal",
+   "evidence": "Pieces of gold, silver, and copper were durable and could be carried easily, yet for a long time they had to be weighed at every sale.",
+   "keys": [
+    "Pieces of gold, silver, and copper",
+    "they had to be weighed"
+   ],
+   "check": "Look for the plural noun in the same sentence that could be weighed.",
+   "why": "The subject of the sentence is \"Pieces of gold, silver, and copper\"; these pieces were easy to carry, yet they had to be weighed whenever something was sold.",
+   "ws": [
+    [
+     "yet",
+     "the same subject continues after the contrast"
+    ],
+    [
+     "weighed",
+     "only a physical object such as metal can be weighed"
+    ]
+   ],
+   "others": {
+    "1": "The first true coins come in the next sentence and were stamped so that they did not need weighing.",
+    "2": "Buyers are mentioned later and are the people who used scales, not the things weighed.",
+    "3": "Problems cannot be weighed; this phrase is from the sentence before."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "the first true coins",
+    "badNote": "Coins are metal too, and they appear right after the pronoun.",
+    "good": "pieces of gold, silver, and copper",
+    "goodNote": "The weighing happened before coins existed; the stamp ended it."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": "they had to be weighed"
+ },
+ {
+  "id": "R06-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that the mark stamped on the first coins was important because it",
+  "options": [
+   "let people trust a coin's value without checking it themselves",
+   "showed the name of the worker who made each coin",
+   "made the coins stronger and harder to break",
+   "allowed the coins to be used only inside Lydia"
+  ],
+  "answer": 0,
+  "explanation": "Because the ruler guaranteed each coin's weight and purity, buyers no longer had to weigh the metal, which means they could accept the coin's value on trust.",
+  "ex": {
+   "hint": "Ruler guaranteed weight and purity → no scales needed → people could trust the coin as it was",
+   "evidence": "were stamped with a mark showing that the ruler guaranteed their weight and purity. Because buyers no longer needed scales, trade became faster",
+   "keys": [
+    "the ruler guaranteed their weight and purity",
+    "no longer needed scales"
+   ],
+   "check": "Connect what the mark showed with the result in the next sentence.",
+   "why": "Because the ruler guaranteed each coin's weight and purity, buyers no longer had to weigh the metal, which means they could accept the coin's value on trust.",
+   "ws": [
+    [
+     "guaranteed",
+     "someone else has already checked, so users can rely on it"
+    ],
+    [
+     "Because buyers no longer needed scales",
+     "the result of the mark"
+    ]
+   ],
+   "others": {
+    "1": "The mark showed the ruler's guarantee; the passage says nothing about the names of workers.",
+    "2": "Metal was already durable; the mark was about weight and purity, not strength.",
+    "3": "The passage says the idea of coinage spread to Greece, Persia and beyond, so coins were not limited to Lydia."
+   },
+   "rule": "An inference must follow from what the passage states; link a cause and its result instead of adding outside details.",
+   "trap": {
+    "bad": "made the coins stronger and harder to break",
+    "badNote": "The word \"durable\" appears just before, in the same paragraph.",
+    "good": "let people trust a coin's value without checking it",
+    "goodNote": "The guarantee replaced the scales."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"issuing\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "collecting",
+   "questioning",
+   "putting out",
+   "hiding"
+  ],
+  "answer": 2,
+  "explanation": "To issue money is to produce it and put it into circulation; the government took over this role from private agents.",
+  "ex": {
+   "hint": "The government began \"issuing printed notes\" → producing and putting them into use",
+   "evidence": "In the early eleventh century, under the Song dynasty, the government itself began issuing printed notes.",
+   "keys": [
+    "the government itself began issuing printed notes"
+   ],
+   "check": "Ask what a government does with notes it has printed so that people can use them.",
+   "why": "To issue money is to produce it and put it into circulation; the government took over this role from private agents.",
+   "ws": [
+    [
+     "the government itself",
+     "the government now did what merchants' agents had done"
+    ],
+    [
+     "printed notes",
+     "something made and given out for people to use"
+    ]
+   ],
+   "others": {
+    "0": "Collecting means taking in; a government that prints notes gives them out.",
+    "1": "Questioning would mean doubting the notes, the opposite of supplying them.",
+    "3": "Hiding makes no sense for money meant to be used in trade."
+   },
+   "rule": "Replace the word with each option; only the one that keeps the sentence's meaning and logic is correct.",
+   "trap": {
+    "bad": "collecting",
+    "badNote": "Governments also collect money as taxes, so it sounds familiar.",
+    "good": "putting out",
+    "goodNote": "The notes were printed to be given out and used."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": "issuing"
+ },
+ {
+  "id": "R06-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Marco Polo in paragraph 4?",
+  "options": [
+   "To explain how paper money first reached Venice",
+   "To argue that Chinese paper notes had no real value",
+   "To show that paper money was unfamiliar to Europeans at that time",
+   "To suggest that Europeans used paper money before the Chinese did"
+  ],
+  "answer": 2,
+  "explanation": "Europeans could hardly believe his report, which shows that paper money was still strange to them while China had used it for centuries.",
+  "ex": {
+   "hint": "Europeans \"found his account hard to believe\" → paper money was new to them",
+   "evidence": "When the Venetian traveler Marco Polo described the paper currency of China in the thirteenth century, many Europeans found his account hard to believe.",
+   "keys": [
+    "many Europeans found his account hard to believe"
+   ],
+   "check": "Look at how Europeans reacted to Marco Polo's description.",
+   "why": "Europeans could hardly believe his report, which shows that paper money was still strange to them while China had used it for centuries.",
+   "ws": [
+    [
+     "hard to believe",
+     "shows surprise at something unknown"
+    ],
+    [
+     "Yet",
+     "the author turns to why the idea still matters"
+    ]
+   ],
+   "others": {
+    "0": "The passage says Marco Polo described paper money; it does not say he brought it to Venice.",
+    "1": "The author says money can be valuable because people trust it, so the passage does not call the notes worthless.",
+    "3": "Paper money appeared in China and surprised Europeans, so Europe did not use it first."
+   },
+   "rule": "For author's purpose, ask what point the detail supports in its paragraph, not just what the detail says.",
+   "trap": {
+    "bad": "To explain how paper money first reached Venice",
+    "badNote": "Marco Polo is described as Venetian, so readers connect him to Venice.",
+    "good": "To show that paper money was unfamiliar to Europeans",
+    "goodNote": "The reaction \"hard to believe\" is the point."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's tone in the passage can best be described as",
+  "options": [
+   "critical",
+   "humorous",
+   "nostalgic",
+   "informative"
+  ],
+  "answer": 3,
+  "explanation": "The author explains terms, gives examples and describes stages of history in a neutral way, the style of a textbook that informs readers.",
+  "ex": {
+   "hint": "Definitions, examples, places and dates, no judgment → informative",
+   "evidence": "Economists call it the problem of the \"double coincidence of wants\"",
+   "keys": [
+    "Economists call it"
+   ],
+   "check": "Notice the kind of language the author uses: definitions, examples and historical facts.",
+   "why": "The author explains terms, gives examples and describes stages of history in a neutral way, the style of a textbook that informs readers.",
+   "ws": [
+    [
+     "for example",
+     "the author explains with examples"
+    ],
+    [
+     "that is,",
+     "the author defines a term for the reader"
+    ]
+   ],
+   "others": {
+    "0": "The author points out weaknesses of barter but does not attack anyone or any idea.",
+    "1": "The fisherman example is simple, but the passage does not try to make readers laugh.",
+    "2": "The author does not express longing for the past or a wish to return to older forms of money."
+   },
+   "rule": "In an academic passage full of definitions and facts without personal opinion, the tone is usually informative or objective.",
+   "trap": {
+    "bad": "critical",
+    "badNote": "The passage mentions a \"serious weakness\" and \"problems\", which can sound negative.",
+    "good": "informative",
+    "goodNote": "Naming weaknesses is part of explaining history, not criticizing."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how trust supports the value of the money people use today",
+   "how farmers and potters carried out barter exchanges",
+   "the details of Marco Polo's journey to China",
+   "the methods the Lydians used to mine gold and silver"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends by linking trust to modern currency, so the next paragraph would most likely explain how trust gives today's money its value.",
+  "ex": {
+   "hint": "Last sentence: trust \"remains the foundation of modern currency\" → next: trust and modern money",
+   "evidence": "Yet the principle he observed, that money can be valuable simply because people trust it, remains the foundation of modern currency.",
+   "keys": [
+    "money can be valuable simply because people trust it",
+    "foundation of modern currency"
+   ],
+   "check": "Read the last sentence of the passage and ask what topic it opens.",
+   "why": "The passage ends by linking trust to modern currency, so the next paragraph would most likely explain how trust gives today's money its value.",
+   "ws": [
+    [
+     "remains",
+     "connects the past to the present"
+    ],
+    [
+     "modern currency",
+     "the new topic the passage points to"
+    ]
+   ],
+   "others": {
+    "1": "Barter was covered in paragraph 1; the passage has already moved past it.",
+    "2": "Marco Polo is only a supporting detail; his journey is not the point of the final sentence.",
+    "3": "Lydia was discussed in paragraph 3, and the passage never discusses mining."
+   },
+   "rule": "The following topic usually continues the idea in the passage's final sentence, not an earlier detail.",
+   "trap": {
+    "bad": "the details of Marco Polo's journey to China",
+    "badNote": "Marco Polo is named in the last paragraph, so he seems recent.",
+    "good": "how trust supports the value of today's money",
+    "goodNote": "The last words point to modern currency."
+   }
+  },
+  "passage": "R06-P2",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The reasons early automobiles were affordable only for the wealthy",
+   "The development of the moving assembly line and its effects",
+   "The role of Chicago meatpacking plants in American industry",
+   "Ford's decision to raise the wages of its workers in 1914"
+  ],
+  "answer": 1,
+  "explanation": "The passage explains where the moving assembly line came from, how it worked, what it changed and what it cost workers, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "Cover all four paragraphs → old method (1), how the line worked (2), results (3), costs to workers (4)",
+   "evidence": "Few innovations have reshaped industry as thoroughly as the moving assembly line",
+   "keys": [
+    "reshaped industry",
+    "moving assembly line"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one idea that ties them together.",
+   "why": "The passage explains where the moving assembly line came from, how it worked, what it changed and what it cost workers, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "Few innovations have reshaped industry",
+     "the opening sentence names the topic: the assembly line as a major innovation"
+    ],
+    [
+     "The consequences were dramatic",
+     "paragraph 3 turns to the effects of the line"
+    ]
+   ],
+   "others": {
+    "0": "Costly early cars are only the background in paragraph 1; too narrow.",
+    "2": "The meatpacking plants are one example in paragraph 2; too narrow.",
+    "3": "The five-dollar wage is one detail in paragraph 4; too narrow."
+   },
+   "rule": "A main idea answer must fit every paragraph; an option built on one detail or one paragraph is too narrow.",
+   "trap": {
+    "bad": "Ford's decision to raise wages in 1914",
+    "badNote": "It is a memorable detail with a date and a number, so it stands out.",
+    "good": "The assembly line and its effects",
+    "goodNote": "The wage rise is only one of the effects discussed."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"stationary\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "motionless",
+   "portable",
+   "metal",
+   "unfinished"
+  ],
+  "answer": 0,
+  "explanation": "In the old method the car stayed in one spot while workers came to it, so the frame was motionless, the opposite of the moving line.",
+  "ex": {
+   "hint": "\"stationary frame\" is contrasted with the later \"moving\" line → not moving",
+   "evidence": "teams of skilled workers gathering parts and fitting them together around a stationary frame",
+   "keys": [
+    "around a stationary frame"
+   ],
+   "check": "Compare the old method with the new one: in the new one the chassis moves.",
+   "why": "In the old method the car stayed in one spot while workers came to it, so the frame was motionless, the opposite of the moving line.",
+   "ws": [
+    [
+     "built in one spot",
+     "the car did not move"
+    ],
+    [
+     "moving assembly line",
+     "the new method is defined by movement, the old one by its absence"
+    ]
+   ],
+   "others": {
+    "1": "Portable means easy to carry, nearly the opposite of staying in one spot.",
+    "2": "The material of the frame is not described.",
+    "3": "The frame was unfinished while being built, but that is not the meaning of the word."
+   },
+   "rule": "For vocabulary questions, use the surrounding sentence and any contrast in the passage; replace the word with each option and keep the one that keeps the meaning.",
+   "trap": {
+    "bad": "unfinished",
+    "badNote": "A frame being built is not yet finished, so the option sounds logical.",
+    "good": "motionless",
+    "goodNote": "\"in one spot\" tells you the word is about not moving."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": "stationary"
+ },
+ {
+  "id": "R06-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the meatpacking plants of Chicago in paragraph 2?",
+  "options": [
+   "To argue that factory work was more dangerous in the meat industry",
+   "To explain why Ford chose to build its plant in the Midwest",
+   "To show that one idea used in the assembly line already existed",
+   "To contrast a slow, traditional industry with a modern one"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph begins by saying Ford's engineers did not invent everything, and the meatpacking plants show that moving work past a row of workers was already in use.",
+  "ex": {
+   "hint": "\"did not invent every element\" + \"already used\" → an example of an earlier idea Ford borrowed",
+   "evidence": "Ford's engineers did not invent every element of the new system. Interchangeable parts, machined so precisely that any one could replace another of the same kind, had been developed during the nineteenth century, and the meatpacking plants of Chicago already used overhead trolleys to carry carcasses past a row of butchers.",
+   "keys": [
+    "did not invent every element",
+    "already used overhead trolleys"
+   ],
+   "check": "Look at the topic sentence of paragraph 2 to see what the example is meant to support.",
+   "why": "The paragraph begins by saying Ford's engineers did not invent everything, and the meatpacking plants show that moving work past a row of workers was already in use.",
+   "ws": [
+    [
+     "did not invent every element",
+     "the examples that follow are earlier inventions"
+    ],
+    [
+     "already",
+     "the practice existed before Ford"
+    ]
+   ],
+   "others": {
+    "0": "Danger in meatpacking is never discussed.",
+    "1": "The location of Ford's plant is not linked to Chicago in any way.",
+    "3": "The meatpacking plants already used a moving system, so they are not presented as slow or traditional."
+   },
+   "rule": "For author's purpose questions, ask what point the example supports; the answer is usually in the topic sentence just before it.",
+   "trap": {
+    "bad": "To contrast a slow, traditional industry with a modern one",
+    "badNote": "Butchers and carcasses sound old-fashioned next to automobiles.",
+    "good": "An earlier idea Ford borrowed",
+    "goodNote": "\"already used\" shows similarity, not contrast."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"precisely\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "exactly",
+   "rapidly",
+   "cheaply",
+   "roughly"
+  ],
+  "answer": 0,
+  "explanation": "Parts can replace one another only if they are made to exactly the same measurements, so precisely means exactly.",
+  "ex": {
+   "hint": "\"so precisely that any one could replace another\" → made to the exact same size",
+   "evidence": "machined so precisely that any one could replace another of the same kind",
+   "keys": [
+    "so precisely that any one could replace another"
+   ],
+   "check": "Read the result clause after \"so ... that\": what made the parts interchangeable?",
+   "why": "Parts can replace one another only if they are made to exactly the same measurements, so precisely means exactly.",
+   "ws": [
+    [
+     "so precisely that",
+     "the result clause explains the adverb"
+    ],
+    [
+     "Interchangeable parts",
+     "parts that are identical and can be swapped"
+    ]
+   ],
+   "others": {
+    "1": "Speed of machining would not make parts interchangeable.",
+    "2": "Cost is not the point of the sentence.",
+    "3": "Roughly is nearly the opposite; rough parts would not fit in place of one another."
+   },
+   "rule": "In a \"so + adverb + that\" sentence, the result clause tells you what the adverb must mean.",
+   "trap": {
+    "bad": "rapidly",
+    "badNote": "The passage is about speeding up production, so a speed word feels right.",
+    "good": "exactly",
+    "goodNote": "Only exact measurements let any part replace another."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": "precisely"
+ },
+ {
+  "id": "R06-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, what did each worker on the new assembly line do?",
+  "options": [
+   "Followed one chassis through every stage of the factory",
+   "Gathered parts from storerooms for a team of builders",
+   "Built a complete engine by hand at a separate bench",
+   "Performed one limited task while staying in one place"
+  ],
+  "answer": 3,
+  "explanation": "The passage says each worker stood at a fixed station and did a single, narrowly defined task, which this option restates.",
+  "ex": {
+   "hint": "\"fixed station\" + \"single, narrowly defined task\" → one job, one place",
+   "evidence": "while each worker stood at a fixed station and performed a single, narrowly defined task",
+   "keys": [
+    "stood at a fixed station",
+    "a single, narrowly defined task"
+   ],
+   "check": "Find the sentence that describes the new arrangement and look for what the worker, not the chassis, did.",
+   "why": "The passage says each worker stood at a fixed station and did a single, narrowly defined task, which this option restates.",
+   "ws": [
+    [
+     "In the new arrangement",
+     "the sentence describes the new method"
+    ],
+    [
+     "each worker",
+     "the detail is about the individual worker"
+    ]
+   ],
+   "others": {
+    "0": "It was the chassis that moved through the factory, not the worker.",
+    "1": "Gathering parts in teams describes the old method in paragraph 1.",
+    "2": "Building a complete engine by hand is not mentioned and goes against the idea of one small task."
+   },
+   "rule": "For stated detail questions, find the exact sentence and match its meaning, not its words; watch for options that swap who does what.",
+   "trap": {
+    "bad": "Followed one chassis through every stage",
+    "badNote": "The chassis does move through the factory, so the movement idea is familiar.",
+    "good": "One limited task in one place",
+    "goodNote": "The worker stood at a fixed station; only the chassis moved."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, all of the following were results of the moving assembly line EXCEPT",
+  "options": [
+   "a lower price for the Model T",
+   "more ordinary families owning cars",
+   "the use of the method by other companies",
+   "a need for many more factory workers"
+  ],
+  "answer": 3,
+  "explanation": "The paragraph says Ford built more cars with the same number of workers, so needing many more workers was not a result; the other three are stated.",
+  "ex": {
+   "hint": "Price down ✓, families buying cars ✓, rivals copying ✓ → \"same number of workers\" rules out more workers",
+   "evidence": "Because the company could now build far more cars with the same number of workers, it was able to lower the price of the Model T again and again, and millions of ordinary families purchased their first automobile. Rival manufacturers soon adopted the technique",
+   "keys": [
+    "with the same number of workers",
+    "lower the price of the Model T",
+    "Rival manufacturers soon adopted the technique"
+   ],
+   "check": "Tick off each option against paragraph 3; the one you cannot tick (or that the paragraph contradicts) is the answer.",
+   "why": "The paragraph says Ford built more cars with the same number of workers, so needing many more workers was not a result; the other three are stated.",
+   "ws": [
+    [
+     "far more cars",
+     "output rose without extra workers"
+    ],
+    [
+     "the same number of workers",
+     "the workforce did not grow"
+    ]
+   ],
+   "others": {
+    "0": "Stated: the company was able to lower the price of the Model T again and again.",
+    "1": "Stated: millions of ordinary families purchased their first automobile.",
+    "2": "Stated: rival manufacturers soon adopted the technique."
+   },
+   "rule": "For NOT/EXCEPT questions, check every option against the passage; three are stated, and the answer is the one that is missing or contradicted.",
+   "trap": {
+    "bad": "a need for many more factory workers",
+    "badNote": "More cars sounds as if it should mean more workers.",
+    "good": "Same workforce, more cars",
+    "goodNote": "The passage says \"the same number of workers\"."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 4 refers to",
+  "options": [
+   "the workers",
+   "the costs",
+   "the films",
+   "the engineers"
+  ],
+  "answer": 1,
+  "explanation": "It is the costs that fell mainly on the workers; putting \"the costs\" in place of \"they\" keeps the sentence logical.",
+  "ex": {
+   "hint": "\"The system also had costs, and they fell ...\" → costs fall on someone",
+   "evidence": "The system also had costs, and they fell mainly on the workers.",
+   "keys": [
+    "had costs",
+    "they fell mainly on the workers"
+   ],
+   "check": "Look for the plural noun just before the pronoun and test it in the pronoun's place.",
+   "why": "It is the costs that fell mainly on the workers; putting \"the costs\" in place of \"they\" keeps the sentence logical.",
+   "ws": [
+    [
+     "also had costs",
+     "the new plural noun that the pronoun picks up"
+    ],
+    [
+     "fell mainly on",
+     "something falls on the workers, so it cannot be the workers themselves"
+    ]
+   ],
+   "others": {
+    "0": "The workers are where the costs fell; they cannot fall on themselves.",
+    "2": "Films are mentioned later in the paragraph, after the pronoun.",
+    "3": "The engineers appear in paragraph 2, not in this sentence."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense; substitute each option to test it.",
+   "trap": {
+    "bad": "the workers",
+    "badNote": "It is plural and sits right next to the pronoun.",
+    "good": "the costs",
+    "goodNote": "The workers come after the pronoun, as the ones who bear the costs."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": "they"
+ },
+ {
+  "id": "R06-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"monotonous\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "tedious",
+   "hazardous",
+   "complicated",
+   "brief"
+  ],
+  "answer": 0,
+  "explanation": "Doing the same motion over and over is boring and repetitive, which is what tedious means.",
+  "ex": {
+   "hint": "\"Repeating the same motion hundreds of times a day\" → dull and repetitive",
+   "evidence": "Repeating the same motion hundreds of times a day was exhausting and monotonous",
+   "keys": [
+    "Repeating the same motion hundreds of times a day"
+   ],
+   "check": "Look at the subject of the sentence: what is it like to repeat one motion all day?",
+   "why": "Doing the same motion over and over is boring and repetitive, which is what tedious means.",
+   "ws": [
+    [
+     "the same motion",
+     "sameness points to boredom"
+    ],
+    [
+     "hundreds of times a day",
+     "constant repetition"
+    ]
+   ],
+   "others": {
+    "1": "Hazardous means dangerous; danger is not the point of the sentence.",
+    "2": "Each task was simple and narrowly defined, not complicated.",
+    "3": "The work went on all day, so it was not brief."
+   },
+   "rule": "Use the words around the target word, especially its subject and any words joined to it by \"and\", to guess its meaning.",
+   "trap": {
+    "bad": "hazardous",
+    "badNote": "Factory work and \"exhausting\" suggest physical risk.",
+    "good": "tedious",
+    "goodNote": "\"the same motion hundreds of times\" describes boredom, not danger."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": "monotonous"
+ },
+ {
+  "id": "R06-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that before 1914 the Ford Motor Company",
+  "options": [
+   "paid its workers more than other factories did",
+   "kept most of its workers for many years",
+   "had difficulty keeping enough employees",
+   "had already shortened the working day"
+  ],
+  "answer": 2,
+  "explanation": "Employees quit quickly and Ford raised wages in response to reduce turnover, so the company must have struggled to keep enough workers.",
+  "ex": {
+   "hint": "many quit after a few weeks + wage raised + \"reduced turnover\" → keeping workers was a problem",
+   "evidence": "many employees quit after only a few weeks. In 1914 Ford responded by roughly doubling the daily wage to five dollars, a bold move that reduced turnover",
+   "keys": [
+    "quit after only a few weeks",
+    "responded by",
+    "reduced turnover"
+   ],
+   "check": "Ask what problem the 1914 wage increase was a response to.",
+   "why": "Employees quit quickly and Ford raised wages in response to reduce turnover, so the company must have struggled to keep enough workers.",
+   "ws": [
+    [
+     "responded by",
+     "the wage rise answered an earlier problem"
+    ],
+    [
+     "reduced turnover",
+     "the problem was workers leaving"
+    ]
+   ],
+   "others": {
+    "0": "The passage never compares Ford's earlier wages with those of other factories, so this cannot be inferred.",
+    "1": "This contradicts the statement that many employees quit after only a few weeks.",
+    "3": "The length of the working day is never mentioned."
+   },
+   "rule": "An inference must follow from what the passage says; reject options that contradict it or add information it never gives.",
+   "trap": {
+    "bad": "paid its workers more than other factories did",
+    "badNote": "The famous five-dollar wage was high, so it is easy to assume earlier wages were high too.",
+    "good": "had difficulty keeping employees",
+    "goodNote": "The question asks about before 1914, when workers were quitting."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward the moving assembly line?",
+  "options": [
+   "Wholly enthusiastic about its results",
+   "Strongly opposed to its use in factories",
+   "Uninterested in its effects on society",
+   "Balanced, noting both benefits and drawbacks"
+  ],
+  "answer": 3,
+  "explanation": "The author praises the line's achievements, devotes a paragraph to its human costs and criticism, and ends by noting its lasting importance, which is a balanced view.",
+  "ex": {
+   "hint": "Praise (\"reshaped industry\", \"dramatic\") + \"also had costs\" + \"Even so\" → both sides",
+   "evidence": "Critics nonetheless argued that the assembly line turned people into mere extensions of machines, a complaint that later found vivid expression in films and novels. Even so, the principle of dividing work into simple, continuous steps remains central to modern manufacturing.",
+   "keys": [
+    "Critics nonetheless argued",
+    "Even so",
+    "remains central to modern manufacturing"
+   ],
+   "check": "Notice how the passage moves from achievements to costs and then weighs them in the last sentences.",
+   "why": "The author praises the line's achievements, devotes a paragraph to its human costs and criticism, and ends by noting its lasting importance, which is a balanced view.",
+   "ws": [
+    [
+     "The system also had costs",
+     "the author turns to drawbacks"
+    ],
+    [
+     "Even so",
+     "the author weighs the criticism against the benefits"
+    ]
+   ],
+   "others": {
+    "0": "Not wholly enthusiastic: paragraph 4 describes exhausting, monotonous work and criticism.",
+    "1": "Not opposed: the author calls the results dramatic and says the principle remains central.",
+    "2": "The author discusses effects on families, workers and industry in detail, so the attitude is not uninterested."
+   },
+   "rule": "For tone questions, look at the whole passage and at contrast words such as \"also\", \"nonetheless\" and \"even so\"; extreme words like \"wholly\" or \"strongly\" are usually wrong for textbook passages.",
+   "trap": {
+    "bad": "Wholly enthusiastic about its results",
+    "badNote": "The first three paragraphs praise the line's achievements.",
+    "good": "Balanced",
+    "goodNote": "Paragraph 4 adds the costs, and \"Even so\" weighs both sides."
+   }
+  },
+  "passage": "R06-P3",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How supply and demand interact to set and change market prices",
+   "How droughts and frosts raise the prices of farm products",
+   "Why governments should control the prices of essential goods",
+   "How market economies replaced economies run by central authorities"
+  ],
+  "answer": 0,
+  "explanation": "Every paragraph explains one part of how the forces of supply and demand produce prices and move them: the two laws, equilibrium, changes in conditions and the limits of the process.",
+  "ex": {
+   "hint": "P1 defines supply and demand → P2 equilibrium → P3 shifts → P4 limits and controls = how prices form",
+   "evidence": "prices are not set by a central authority but emerge from the interaction of buyers and sellers, which economists analyze in terms of supply and demand",
+   "keys": [
+    "emerge from the interaction of buyers and sellers",
+    "supply and demand"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one idea that links all four.",
+   "why": "Every paragraph explains one part of how the forces of supply and demand produce prices and move them: the two laws, equilibrium, changes in conditions and the limits of the process.",
+   "ws": [
+    [
+     "in terms of supply and demand",
+     "announces the topic of the whole passage"
+    ],
+    [
+     "however",
+     "paragraph 3 moves from a fixed equilibrium to changing prices"
+    ]
+   ],
+   "others": {
+    "1": "Droughts and frosts are only one example in paragraph 3; this is far too narrow.",
+    "2": "Price controls appear only in paragraph 4, and the author presents them as debated, not as something governments should do.",
+    "3": "The passage never tells the history of how market economies replaced other systems; the central authority is mentioned only as a contrast."
+   },
+   "rule": "The main idea must cover the whole passage. Reject options that match just one example or one paragraph, or that add an opinion the author does not give.",
+   "trap": {
+    "bad": "Governments should control prices",
+    "badNote": "Paragraph 4 ends the passage, so its topic feels important.",
+    "good": "How supply and demand set and change prices",
+    "goodNote": "Only this idea runs through all four paragraphs."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"emerge\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "arise",
+   "vanish",
+   "compete",
+   "decline"
+  ],
+  "answer": 0,
+  "explanation": "Prices are not fixed by an authority; instead they come into being from what buyers and sellers do, so \"emerge\" means \"arise\".",
+  "ex": {
+   "hint": "\"not set by a central authority but emerge from the interaction\" → come out of = arise",
+   "evidence": "prices are not set by a central authority but emerge from the interaction of buyers and sellers",
+   "keys": [
+    "not set by a central authority",
+    "emerge from the interaction"
+   ],
+   "check": "Notice the contrast \"not ... but\": the word is the opposite of being set by someone.",
+   "why": "Prices are not fixed by an authority; instead they come into being from what buyers and sellers do, so \"emerge\" means \"arise\".",
+   "ws": [
+    [
+     "not set by a central authority but",
+     "contrast: the word describes the other way prices come about"
+    ],
+    [
+     "from the interaction",
+     "the word tells where prices come from"
+    ]
+   ],
+   "others": {
+    "1": "\"Vanish\" means disappear, the opposite of coming out of the interaction.",
+    "2": "Buyers and sellers may compete, but prices themselves do not \"compete from\" an interaction.",
+    "3": "\"Decline\" means fall; the sentence is about where prices come from, not whether they go down."
+   },
+   "rule": "For vocabulary items, replace the word with each option and keep the one that fits the logic of the whole sentence, especially any contrast signal.",
+   "trap": {
+    "bad": "compete",
+    "badNote": "Buyers and sellers competing is a familiar market idea.",
+    "good": "arise",
+    "goodNote": "\"emerge from\" = \"arise from\": come into being out of something."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": "emerge"
+ },
+ {
+  "id": "R06-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, producers tend to expand output when prices rise because",
+  "options": [
+   "consumers want to buy more at higher prices",
+   "central authorities require them to do so",
+   "raw materials become cheaper at the same time",
+   "production becomes more profitable for them"
+  ],
+  "answer": 3,
+  "explanation": "The passage states that a higher price makes production more profitable, and that is why firms produce more.",
+  "ex": {
+   "hint": "Law of supply: \"a higher price makes production more profitable\" → firms expand output",
+   "evidence": "a higher price makes production more profitable and therefore encourages firms to expand output",
+   "keys": [
+    "more profitable",
+    "therefore encourages firms to expand output"
+   ],
+   "check": "Find the sentence about the law of supply and read the cause before \"therefore\".",
+   "why": "The passage states that a higher price makes production more profitable, and that is why firms produce more.",
+   "ws": [
+    [
+     "therefore",
+     "links the cause (more profit) to the result (more output)"
+    ],
+    [
+     "the opposite tendency among producers",
+     "the law of supply is being contrasted with the law of demand"
+    ]
+   ],
+   "others": {
+    "0": "This reverses the law of demand: the passage says consumers buy less when prices rise.",
+    "1": "The passage says prices are not set by a central authority, and it never says anyone orders firms to produce.",
+    "2": "The cost of raw materials is mentioned in paragraph 3 as a separate factor, not as the reason in the law of supply."
+   },
+   "rule": "For stated-detail questions, find the exact sentence in the passage and match its meaning; reject options that reverse a relation or borrow words from another part.",
+   "trap": {
+    "bad": "Consumers want to buy more at higher prices",
+    "badNote": "It mixes up the two laws, which sit next to each other.",
+    "good": "Production becomes more profitable",
+    "goodNote": "The law of supply is about producers and profit."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"accumulates\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "spoils",
+   "builds up",
+   "is hidden",
+   "is counted"
+  ],
+  "answer": 1,
+  "explanation": "When sellers bring more than buyers take, the unsold goods grow into a pile, so \"accumulates\" means \"builds up\".",
+  "ex": {
+   "hint": "More goods than buyers want → unsold goods pile up = builds up",
+   "evidence": "sellers bring more goods to market than buyers wish to take, and a surplus accumulates",
+   "keys": [
+    "more goods to market than buyers wish to take",
+    "a surplus accumulates"
+   ],
+   "check": "Ask what happens to extra goods when buyers take fewer than sellers bring.",
+   "why": "When sellers bring more than buyers take, the unsold goods grow into a pile, so \"accumulates\" means \"builds up\".",
+   "ws": [
+    [
+     "more goods to market than buyers wish to take",
+     "extra goods are left over, so the surplus grows"
+    ],
+    [
+     "until the surplus is gone",
+     "the surplus has become large enough to need removing"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence says the goods go bad; they are simply unsold.",
+    "2": "The surplus is not hidden; sellers notice it and cut prices.",
+    "3": "Counting the goods does not follow from having too many; the point is that they pile up."
+   },
+   "rule": "Use the cause-and-result logic of the sentence to test each option in place of the word.",
+   "trap": {
+    "bad": "spoils",
+    "badNote": "Unsold goods sometimes go bad in real life, so it sounds reasonable.",
+    "good": "builds up",
+    "goodNote": "A surplus that \"accumulates\" keeps growing."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": "accumulates"
+ },
+ {
+  "id": "R06-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"bring it about\" in paragraph 2 refers to",
+  "options": [
+   "the price",
+   "balance",
+   "a shortage",
+   "competition"
+  ],
+  "answer": 1,
+  "explanation": "No single buyer or seller intends to cause the balance; it happens through the market, so \"it\" refers to balance.",
+  "ex": {
+   "hint": "\"moves toward balance without any single participant intending to bring it about\" → it = balance",
+   "evidence": "The market thus moves toward balance without any single participant intending to bring it about",
+   "keys": [
+    "moves toward balance",
+    "bring it about"
+   ],
+   "check": "Look for the nearest singular noun before \"it\" that makes sense with \"bring about\" (cause to happen).",
+   "why": "No single buyer or seller intends to cause the balance; it happens through the market, so \"it\" refers to balance.",
+   "ws": [
+    [
+     "thus",
+     "the sentence sums up the result of the price adjustments"
+    ],
+    [
+     "bring it about",
+     "means cause something to happen; the thing caused is the balance"
+    ]
+   ],
+   "others": {
+    "0": "The price is what adjusts along the way; what no one intends to bring about is the overall balance the market moves toward.",
+    "2": "A shortage is in the previous sentence and is what the market moves away from, not what it brings about.",
+    "3": "Competition is a process among buyers, not the outcome that no one intends to create."
+   },
+   "rule": "For a pronoun, find the closest earlier noun that agrees in number and makes sense when you put it in place of the pronoun.",
+   "trap": {
+    "bad": "a shortage",
+    "badNote": "It is a nearby singular noun in the sentence just before.",
+    "good": "balance",
+    "goodNote": "Put it back in: \"intending to bring balance about\" makes sense."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": "bring it about"
+ },
+ {
+  "id": "R06-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in the passage as something that can change the supply of a good?",
+  "options": [
+   "The cost of raw materials",
+   "Improvements in technology",
+   "Taxes placed on producers",
+   "Droughts or frosts"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists raw-material costs, technology and natural events as causes of supply changes, but it never mentions taxes on producers.",
+  "ex": {
+   "hint": "Supply list in paragraph 3: raw materials, technology, natural events; taxes never appear",
+   "evidence": "Supply responds to changes in the cost of raw materials, to improvements in technology, and to natural events such as droughts or frosts that reduce harvests",
+   "keys": [
+    "cost of raw materials",
+    "improvements in technology",
+    "droughts or frosts"
+   ],
+   "check": "Find the sentence that lists what supply responds to and tick off each option.",
+   "why": "The passage lists raw-material costs, technology and natural events as causes of supply changes, but it never mentions taxes on producers.",
+   "ws": [
+    [
+     "Supply responds to",
+     "introduces the list of supply factors"
+    ],
+    [
+     "such as",
+     "gives examples of natural events"
+    ]
+   ],
+   "others": {
+    "0": "Stated: supply responds to changes in the cost of raw materials.",
+    "1": "Stated: supply responds to improvements in technology.",
+    "3": "Stated: droughts or frosts are the natural events that reduce harvests."
+   },
+   "rule": "For NOT/EXCEPT items, find the passage's list and check off each option; the answer is the one you cannot find.",
+   "trap": {
+    "bad": "Droughts or frosts",
+    "badNote": "They appear as examples inside \"such as\", so they may seem less official.",
+    "good": "Taxes placed on producers",
+    "goodNote": "Taxes sound like an economics idea but are never mentioned."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the coffee example in paragraph 3 that",
+  "options": [
+   "consumers soon stop buying coffee after a poor harvest",
+   "coffee prices are usually set by central authorities",
+   "a price can rise even when demand stays the same",
+   "growers earn less from a poor harvest than from a good one"
+  ],
+  "answer": 2,
+  "explanation": "In the example, only supply falls while consumers want coffee just as much, yet the price climbs; so a price can rise with no change in demand.",
+  "ex": {
+   "hint": "Supply falls + \"desire ... has not changed\" → price up with no change in demand",
+   "evidence": "A poor coffee harvest, for instance, reduces the quantity reaching world markets, and the price of coffee typically climbs even though consumers' desire for the beverage has not changed",
+   "keys": [
+    "reduces the quantity reaching world markets",
+    "even though consumers' desire for the beverage has not changed"
+   ],
+   "check": "Notice what changes in the example (supply) and what stays the same (consumers' desire).",
+   "why": "In the example, only supply falls while consumers want coffee just as much, yet the price climbs; so a price can rise with no change in demand.",
+   "ws": [
+    [
+     "even though",
+     "signals something surprising: price up without more demand"
+    ],
+    [
+     "for instance",
+     "the coffee case is an example of a supply change"
+    ]
+   ],
+   "others": {
+    "0": "The passage says desire for coffee has not changed; nothing suggests people stop buying it.",
+    "1": "The passage says prices in a market economy are not set by a central authority.",
+    "3": "The passage says nothing about growers' earnings; a higher price might even raise them."
+   },
+   "rule": "An inference must follow directly from what the passage says; reject options that contradict it or add ideas it never mentions.",
+   "trap": {
+    "bad": "Growers earn less from a poor harvest",
+    "badNote": "It sounds like common sense that a bad harvest hurts farmers.",
+    "good": "A price can rise even when demand stays the same",
+    "goodNote": "The example stresses that desire \"has not changed\"."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author give an example of a government policy intended to help people who rent their homes?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Rent controls are given in paragraph 4 as an example of a price ceiling, a measure meant to protect vulnerable consumers such as renters.",
+  "ex": {
+   "hint": "\"price ceilings, such as rent controls\" → paragraph 4",
+   "evidence": "Governments sometimes intervene by imposing price ceilings, such as rent controls",
+   "keys": [
+    "Governments sometimes intervene",
+    "rent controls"
+   ],
+   "check": "Scan for words about government and about renting or housing.",
+   "why": "Rent controls are given in paragraph 4 as an example of a price ceiling, a measure meant to protect vulnerable consumers such as renters.",
+   "ws": [
+    [
+     "such as rent controls",
+     "the example of a price ceiling"
+    ],
+    [
+     "protect vulnerable consumers",
+     "shows the purpose of such measures"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 mentions a central authority only as a contrast and gives no government policy.",
+    "1": "Paragraph 2 explains equilibrium, surpluses and shortages; no government action appears.",
+    "2": "Paragraph 3 is about changes in supply and demand, such as the coffee harvest, not government policy."
+   },
+   "rule": "For location items, scan for key words from the question (or their synonyms) and check that the paragraph really contains that idea.",
+   "trap": {
+    "bad": "Paragraph 1",
+    "badNote": "\"central authority\" in paragraph 1 sounds like government.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 names a real policy: rent controls."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward government price controls can best be described as",
+  "options": [
+   "strongly supportive",
+   "openly hostile",
+   "completely indifferent",
+   "cautious and balanced"
+  ],
+  "answer": 3,
+  "explanation": "The author mentions the aims of price controls, reports economists' warnings and calls the question a debate that depends on the market, so the attitude is cautious and balanced.",
+  "ex": {
+   "hint": "Intended to protect ... but economists caution ... \"remains a subject of lively debate\" → balanced",
+   "evidence": "Whether the benefits of these policies outweigh their costs remains a subject of lively debate, and the answer often depends on the particular market in question",
+   "keys": [
+    "benefits of these policies outweigh their costs",
+    "remains a subject of lively debate",
+    "depends on the particular market"
+   ],
+   "check": "Look for words that show both sides: purposes and benefits on one hand, costs and warnings on the other.",
+   "why": "The author mentions the aims of price controls, reports economists' warnings and calls the question a debate that depends on the market, so the attitude is cautious and balanced.",
+   "ws": [
+    [
+     "Although",
+     "gives the good intention before the warning"
+    ],
+    [
+     "lively debate",
+     "the author does not take a side"
+    ]
+   ],
+   "others": {
+    "0": "The author never praises price controls and reports warnings about their effects.",
+    "1": "The author notes the protective purpose of the measures and says the question is still debated, so the tone is not hostile.",
+    "2": "The author discusses the benefits and costs with care, so the author is not indifferent."
+   },
+   "rule": "Judge tone from the author's own choice of words; a text that gives both sides and calls a question open is balanced, not for or against.",
+   "trap": {
+    "bad": "openly hostile",
+    "badNote": "The warning that controls can create shortages sounds like criticism.",
+    "good": "cautious and balanced",
+    "goodNote": "The author gives both sides and leaves the debate open."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the definitions of supply and demand",
+   "how price controls have worked in particular markets",
+   "the history of coffee growing around the world",
+   "how the market-clearing price was first discovered"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by saying the value of price controls depends on the particular market, so the next paragraph would most likely look at how such policies have worked in specific markets.",
+  "ex": {
+   "hint": "Last sentence: the answer \"depends on the particular market\" → next: specific markets with price controls",
+   "evidence": "Whether the benefits of these policies outweigh their costs remains a subject of lively debate, and the answer often depends on the particular market in question",
+   "keys": [
+    "these policies",
+    "depends on the particular market in question"
+   ],
+   "check": "Read the last sentence and ask what the writer would naturally explain next.",
+   "why": "The passage ends by saying the value of price controls depends on the particular market, so the next paragraph would most likely look at how such policies have worked in specific markets.",
+   "ws": [
+    [
+     "the particular market in question",
+     "points ahead to examples of specific markets"
+    ],
+    [
+     "these policies",
+     "price controls are the topic still open at the end"
+    ]
+   ],
+   "others": {
+    "0": "Supply and demand were already defined in paragraph 1.",
+    "2": "Coffee was a single example in paragraph 3; the passage has moved on to government policy.",
+    "3": "The passage never discusses who discovered the market-clearing price, and the ending does not lead there."
+   },
+   "rule": "The following paragraph continues the topic of the last sentence; reject topics already covered or mentioned only in passing earlier.",
+   "trap": {
+    "bad": "the history of coffee growing",
+    "badNote": "The coffee example is vivid and memorable.",
+    "good": "how price controls have worked in particular markets",
+    "goodNote": "The last sentence points straight to particular markets."
+   }
+  },
+  "passage": "R06-P4",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The scientific career of the physicist William Thomson",
+   "The reasons the 1858 cable failed after a few weeks",
+   "The use of codebooks by nineteenth-century trading firms",
+   "The difficult creation of an Atlantic cable and its effect on trade"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains why the cable was wanted, traces the failed and successful attempts to lay it, and ends with its effect on commerce, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "P1 the need + P2-P3 attempts + P4 effects on trade → the whole story of the cable",
+   "evidence": "In the 1850s the American businessman Cyrus Field resolved to eliminate this delay by laying an insulated cable along the ocean floor between Ireland and Newfoundland",
+   "keys": [
+    "resolved to eliminate this delay",
+    "laying an insulated cable"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that links all four.",
+   "why": "The passage explains why the cable was wanted, traces the failed and successful attempts to lay it, and ends with its effect on commerce, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "resolved to eliminate this delay",
+     "the goal the rest of the passage follows"
+    ],
+    [
+     "The commercial consequences",
+     "the last paragraph turns to effects on trade"
+    ]
+   ],
+   "others": {
+    "0": "Thomson appears only in paragraphs 2 and 3, as one part of the story.",
+    "1": "The 1858 failure is covered in paragraph 2 only; it is too narrow.",
+    "2": "Codebooks are one detail in paragraph 4."
+   },
+   "rule": "A main idea answer must cover every paragraph; an option that fits only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The reasons the 1858 cable failed",
+    "badNote": "Paragraph 2 gives this in detail, so it feels important.",
+    "good": "The cable's creation and its effect on trade",
+    "goodNote": "Only this option also covers paragraphs 1, 3 and 4."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"formidable\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "celebrated",
+   "costly",
+   "daunting",
+   "brief"
+  ],
+  "answer": 2,
+  "explanation": "The colon introduces a list of severe difficulties, so formidable here means daunting, that is, very hard and likely to discourage people.",
+  "ex": {
+   "hint": "formidable: + a list of hard demands (span, withstand, remain watertight) → daunting",
+   "evidence": "The undertaking was formidable: the line would have to span nearly the entire width of the North Atlantic, withstand enormous pressure at great depths, and remain watertight for years",
+   "keys": [
+    "formidable",
+    "would have to span",
+    "withstand enormous pressure"
+   ],
+   "check": "Read what follows the colon: it explains the word.",
+   "why": "The colon introduces a list of severe difficulties, so formidable here means daunting, that is, very hard and likely to discourage people.",
+   "ws": [
+    [
+     "formidable:",
+     "the colon introduces an explanation"
+    ],
+    [
+     "would have to",
+     "a list of demands, i.e. difficulties"
+    ]
+   ],
+   "others": {
+    "0": "Nothing after the colon says the project was famous or praised.",
+    "1": "Money is not mentioned in this sentence; the list is about physical challenges.",
+    "3": "The project is described as long and demanding, the opposite of brief."
+   },
+   "rule": "For vocabulary in context, use the words around the target, especially a colon, dash or example list, which often define it.",
+   "trap": {
+    "bad": "costly",
+    "badNote": "A huge project sounds expensive, so this feels logical.",
+    "good": "daunting",
+    "goodNote": "The colon's list is all about difficulty, not price."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": "formidable"
+ },
+ {
+  "id": "R06-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sluggishly\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "irregularly",
+   "slowly",
+   "faintly",
+   "noisily"
+  ],
+  "answer": 1,
+  "explanation": "The result is that a short message took hours, which means the signals moved slowly.",
+  "ex": {
+   "hint": "so sluggishly that ... took hours → slowly",
+   "evidence": "Signals passed through the line so sluggishly that even a brief message took hours to transmit",
+   "keys": [
+    "so sluggishly that",
+    "took hours to transmit"
+   ],
+   "check": "Look at the result in the so ... that clause.",
+   "why": "The result is that a short message took hours, which means the signals moved slowly.",
+   "ws": [
+    [
+     "so sluggishly that",
+     "so ... that gives the result of the word"
+    ],
+    [
+     "took hours",
+     "a clue to lack of speed"
+    ]
+   ],
+   "others": {
+    "0": "Irregularly means at uneven intervals; the clue \"took hours to transmit\" is about lack of speed, not unevenness.",
+    "2": "Faint describes weak strength; the clue 'took hours' is about time.",
+    "3": "Sound is not mentioned at all."
+   },
+   "rule": "In a so ... that sentence, the that-clause shows the result and helps you guess the meaning of the word after so.",
+   "trap": {
+    "bad": "faintly",
+    "badNote": "Weak signals and the later stronger currents make strength seem to be the point.",
+    "good": "slowly",
+    "goodNote": "'Took hours' measures time, so the word is about speed."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": "sluggishly"
+ },
+ {
+  "id": "R06-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The words \"he maintained\" in paragraph 2 refer to",
+  "options": [
+   "William Thomson",
+   "James Buchanan",
+   "the chief electrician",
+   "Cyrus Field"
+  ],
+  "answer": 0,
+  "explanation": "Thomson is the subject of 'had argued', and 'and he maintained' continues the same sentence with the same subject.",
+  "ex": {
+   "hint": "The physicist William Thomson ... had argued ..., and he maintained → Thomson",
+   "evidence": "The physicist William Thomson, later Lord Kelvin, had argued that long submarine cables inevitably blur and retard electrical pulses, and he maintained that the remedy lay not in stronger currents",
+   "keys": [
+    "William Thomson",
+    "had argued",
+    "he maintained"
+   ],
+   "check": "Find the subject of the first half of the same sentence.",
+   "why": "Thomson is the subject of 'had argued', and 'and he maintained' continues the same sentence with the same subject.",
+   "ws": [
+    [
+     "and he maintained",
+     "same subject as the first clause"
+    ],
+    [
+     "not in stronger currents",
+     "rejects the electrician's method, so he is not the electrician"
+    ]
+   ],
+   "others": {
+    "1": "Buchanan is mentioned only as exchanging greetings, in an earlier sentence.",
+    "2": "The electrician used high voltages; 'he' rejects stronger currents, so it cannot be the electrician.",
+    "3": "Field appears only in paragraph 1."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that makes sense; check that the antecedent fits the meaning of the pronoun's clause.",
+   "trap": {
+    "bad": "the chief electrician",
+    "badNote": "The electrician is the last man named in the sentence before.",
+    "good": "William Thomson",
+    "goodNote": "He is the subject of the same sentence, and he opposes stronger currents."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": "he maintained"
+ },
+ {
+  "id": "R06-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "All of the following are mentioned in paragraph 1 as demands the cable would have to meet EXCEPT",
+  "options": [
+   "crossing almost the whole width of the ocean",
+   "enduring great pressure in deep water",
+   "resisting damage from ships' anchors",
+   "staying watertight for many years"
+  ],
+  "answer": 2,
+  "explanation": "The passage lists three demands: spanning the ocean, withstanding pressure and staying watertight. Nothing is said about anchors.",
+  "ex": {
+   "hint": "span + withstand pressure + remain watertight are listed; anchors are not",
+   "evidence": "the line would have to span nearly the entire width of the North Atlantic, withstand enormous pressure at great depths, and remain watertight for years",
+   "keys": [
+    "span nearly the entire width",
+    "withstand enormous pressure",
+    "remain watertight for years"
+   ],
+   "check": "Find the list after 'formidable:' and tick off each option.",
+   "why": "The passage lists three demands: spanning the ocean, withstanding pressure and staying watertight. Nothing is said about anchors.",
+   "ws": [
+    [
+     "would have to",
+     "introduces the list of demands"
+    ]
+   ],
+   "others": {
+    "0": "Stated: 'span nearly the entire width of the North Atlantic'.",
+    "1": "Stated: 'withstand enormous pressure at great depths'.",
+    "3": "Stated: 'remain watertight for years'."
+   },
+   "rule": "For NOT/EXCEPT, find the list in the passage and match three options to it; the one left over is the answer.",
+   "trap": {
+    "bad": "enduring great pressure in deep water",
+    "badNote": "It uses different words (enduring, deep water) and may look unmentioned.",
+    "good": "resisting damage from ships' anchors",
+    "goodNote": "Anchors never appear in the passage."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that Thomson regarded the chief electrician's use of high voltages as",
+  "options": [
+   "the most practical solution then available",
+   "based on a mistaken view of the problem",
+   "too cautious to produce clear signals",
+   "identical to the method he himself proposed"
+  ],
+  "answer": 1,
+  "explanation": "The electrician tried to force signals through with high voltages, but Thomson said the answer was not stronger currents, so he must have seen that approach as mistaken.",
+  "ex": {
+   "hint": "remedy lay not in stronger currents but in ... → he thought the high-voltage method was wrong",
+   "evidence": "he maintained that the remedy lay not in stronger currents but in a thicker conductor and a far more sensitive receiving instrument",
+   "keys": [
+    "not in stronger currents",
+    "but in a thicker conductor"
+   ],
+   "check": "Compare what the electrician did with what Thomson said the remedy was.",
+   "why": "The electrician tried to force signals through with high voltages, but Thomson said the answer was not stronger currents, so he must have seen that approach as mistaken.",
+   "ws": [
+    [
+     "not in stronger currents but",
+     "rejects one idea and gives another"
+    ],
+    [
+     "excessively high voltages",
+     "the electrician's method"
+    ]
+   ],
+   "others": {
+    "0": "Thomson rejected stronger currents, so he did not see them as the best solution.",
+    "2": "Using excessive voltage is the opposite of being too cautious.",
+    "3": "Thomson proposed a thicker conductor and a sensitive instrument, not higher voltage."
+   },
+   "rule": "In inference questions, connect two statements in the passage; the answer is what must be true if both are true.",
+   "trap": {
+    "bad": "too cautious to produce clear signals",
+    "badNote": "The signals were weak, so a weak method seems to be the cause.",
+    "good": "based on a mistaken view",
+    "goodNote": "The voltages were excessive, and Thomson said stronger currents were not the remedy."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, the Great Eastern was especially suited to the task because it",
+  "options": [
+   "had already laid the cable of 1858",
+   "could hold the whole cable at one time",
+   "was the fastest steamship of its day",
+   "had been designed by William Thomson"
+  ],
+  "answer": 1,
+  "explanation": "The passage says the ship was so large that it could carry the entire cable, which is what this option restates.",
+  "ex": {
+   "hint": "so immense that it could carry the entire cable → it could hold the whole cable",
+   "evidence": "the Great Eastern, an iron steamship so immense that it could carry the entire cable in its holds",
+   "keys": [
+    "so immense",
+    "carry the entire cable"
+   ],
+   "check": "Scan paragraph 3 for the ship's name and read the description after it.",
+   "why": "The passage says the ship was so large that it could carry the entire cable, which is what this option restates.",
+   "ws": [
+    [
+     "so immense that",
+     "gives the ship's special quality and its result"
+    ]
+   ],
+   "others": {
+    "0": "The ship was chartered only when work resumed after the war; nothing links it to the 1858 cable.",
+    "2": "Its size, not its speed, is mentioned.",
+    "3": "Thomson's principles guided the cables, not the design of the ship."
+   },
+   "rule": "For a stated detail, find the key word (here the ship's name) and match the option to a paraphrase of that sentence.",
+   "trap": {
+    "bad": "had been designed by William Thomson",
+    "badNote": "Thomson's name appears at the end of the same paragraph.",
+    "good": "could hold the whole cable at one time",
+    "goodNote": "It paraphrases 'carry the entire cable in its holds'."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 4 that, before the cable was in service, cotton prices in New York and Liverpool",
+  "options": [
+   "were fixed by the same group of dealers",
+   "rose steadily in both cities together",
+   "were identical on any given day",
+   "differed more widely than they did later"
+  ],
+  "answer": 3,
+  "explanation": "If the gap narrowed after the cable, it must have been larger before it, so prices in the two cities differed more widely.",
+  "ex": {
+   "hint": "the gap ... narrowed markedly once dealers could respond → the gap was wider before",
+   "evidence": "the gap between cotton prices quoted in New York and in Liverpool narrowed markedly once dealers could respond almost instantly to conditions abroad",
+   "keys": [
+    "the gap",
+    "narrowed markedly",
+    "once dealers could respond"
+   ],
+   "check": "Ask what 'narrowed' tells you about the gap before the change.",
+   "why": "If the gap narrowed after the cable, it must have been larger before it, so prices in the two cities differed more widely.",
+   "ws": [
+    [
+     "narrowed",
+     "smaller after, so bigger before"
+    ],
+    [
+     "once",
+     "marks the time of the change"
+    ]
+   ],
+   "others": {
+    "0": "Dealers in both cities are mentioned, but nothing says one group fixed the prices.",
+    "1": "The passage speaks of a gap between prices, not of prices rising.",
+    "2": "A gap existed, so the prices were not identical."
+   },
+   "rule": "Words of change (narrowed, grew, fell) imply the earlier state: if something narrowed, it was wider before.",
+   "trap": {
+    "bad": "were identical on any given day",
+    "badNote": "'Narrowed markedly' can make readers think of prices becoming equal, then mix up before and after.",
+    "good": "differed more widely than later",
+    "goodNote": "A gap that narrowed was wider before."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Which of the following best describes the organization of the passage?",
+  "options": [
+   "A problem is described, efforts to solve it are traced, and the results are noted.",
+   "Two rival theories are compared, and the weaker one is finally rejected.",
+   "A device is defined and then classified according to its main parts.",
+   "A series of events is presented in reverse order, from recent to earlier."
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 presents the problem of slow news, paragraphs 2 and 3 trace the attempts to lay a cable, and paragraph 4 describes its commercial results.",
+  "ex": {
+   "hint": "P1 slow news (problem) → P2-P3 attempts (1857, 1858, 1865, 1866) → P4 consequences",
+   "evidence": "so merchants and diplomats on each side were obliged to act on reports that were already stale",
+   "keys": [
+    "obliged to act on reports that were already stale"
+   ],
+   "check": "Label each paragraph with one word (problem, attempt, attempt, result) and compare the pattern with the options.",
+   "why": "Paragraph 1 presents the problem of slow news, paragraphs 2 and 3 trace the attempts to lay a cable, and paragraph 4 describes its commercial results.",
+   "ws": [
+    [
+     "After an attempt in 1857",
+     "the story of the attempts begins"
+    ],
+    [
+     "The commercial consequences",
+     "the results of the finished cable"
+    ]
+   ],
+   "others": {
+    "1": "Only Thomson's view is described; no two theories are weighed against each other.",
+    "2": "The passage tells a history; it does not classify the cable's parts.",
+    "3": "The dates move forward from the 1850s to 1866, not backward."
+   },
+   "rule": "For organization questions, summarize each paragraph's role in a word or two and look for the option with the same sequence.",
+   "trap": {
+    "bad": "Two rival theories are compared",
+    "badNote": "Paragraph 2 contrasts the electrician's method with Thomson's view.",
+    "good": "Problem, attempts, results",
+    "goodNote": "That contrast is only one part of paragraph 2, not the plan of the whole passage."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
+ },
+ {
+  "id": "R06-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "In which paragraph does the author explain how businesses reduced the expense of sending messages?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says messages were charged by the word, so firms used codebooks in which one word replaced a whole phrase, which cut the cost.",
+  "ex": {
+   "hint": "charged by the word + codebooks (one word for a phrase) → paragraph 4",
+   "evidence": "Because messages were charged by the word at steep rates, firms devised elaborate codebooks in which a single word could stand for an entire phrase",
+   "keys": [
+    "charged by the word",
+    "codebooks",
+    "a single word could stand for an entire phrase"
+   ],
+   "check": "Scan for words about cost, such as charged, rates or price.",
+   "why": "Paragraph 4 says messages were charged by the word, so firms used codebooks in which one word replaced a whole phrase, which cut the cost.",
+   "ws": [
+    [
+     "charged by the word at steep rates",
+     "the cost problem"
+    ],
+    [
+     "codebooks",
+     "the firms' way to save money"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 is about slow news by ship and the design of the cable.",
+    "1": "Paragraph 2 is about the 1858 cable and why it failed.",
+    "2": "Paragraph 3 mentions financial misgivings about the project, not the cost of messages."
+   },
+   "rule": "For a location question, turn the question into key words and scan each paragraph for them or their synonyms.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "'Financial misgivings' sounds like money and expense.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 talks about the price of each message and how firms cut it."
+   }
+  },
+  "passage": "R06-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -15219,6 +17649,56 @@ const lrPassages = {
    "In the decades after the Civil War, a new generation turned away from romance toward realism, the faithful representation of ordinary life. William Dean Howells championed this approach as an editor and critic, Henry James refined it in subtle studies of consciousness, and Mark Twain, in Adventures of Huckleberry Finn, demonstrated that the vernacular speech of an uneducated boy could carry a serious novel. When the United States finally extended copyright protection to foreign authors near the end of the century, American novelists were no longer competing against free reprints—yet by then they had already established a distinctly national literature."
   ],
   "n": 5
+ },
+ "R06-P1": {
+  "title": "The first department stores",
+  "paragraphs": [
+   "Before the middle of the nineteenth century, most city shoppers bought goods in small, specialized shops. A customer who needed cloth, gloves, and a hat might have to visit three different merchants, and in each shop the price was usually settled through bargaining. Shopkeepers also expected visitors to buy something once they walked in, so simply looking around was uncommon. The department store, which appeared in Europe and the United States in the mid-1800s, changed these habits and helped create the modern idea of shopping.",
+   "One of the best-known early examples was the Bon Marché in Paris, which grew from a modest shop selling fabrics into an enormous store under the direction of Aristide Boucicaut. Similar businesses opened in New York, Chicago, Philadelphia, and London during the same period. These stores gathered many kinds of goods under one roof, arranging them in separate sections, or departments, for clothing, furniture, household items, and much more. Because they bought merchandise in large quantities, they could sell it at lower prices and still earn a profit through a high volume of sales.",
+   "The new stores also introduced practices that customers soon came to expect. Each item carried a fixed price marked on a tag, so bargaining was no longer necessary. Shoppers were welcome to enter and browse without any obligation to buy, and many stores allowed unwanted goods to be returned. To attract crowds, owners installed large glass display windows and built grand interiors with wide staircases and, later, elevators. Some stores even offered restaurants, reading rooms, and restrooms, which made these buildings comfortable places for middle-class women to spend an afternoon in the city.",
+   "The growth of department stores depended on other developments of the period. Railways and streetcars carried shoppers from distant neighborhoods and nearby towns, while newspapers printed advertisements that announced sales and new arrivals. In turn, the stores reshaped urban life by turning shopping from a necessary chore into a popular leisure activity."
+  ],
+  "n": 1
+ },
+ "R06-P2": {
+  "title": "From Barter to Coins and Paper Money",
+  "paragraphs": [
+   "Long before money existed, people obtained the goods they needed through barter, the direct exchange of one item for another. A farmer with extra grain might trade it to a potter for a set of bowls, or a hunter might offer furs in return for tools. Barter worked reasonably well in small communities where neighbors knew one another, but it had a serious weakness. Economists call it the problem of the \"double coincidence of wants\": a trade could take place only if each person happened to want exactly what the other had to offer. A fisherman who needed shoes could not easily trade with a shoemaker who did not care for fish.",
+   "To overcome this difficulty, many societies began to use commodity money, that is, goods that were widely accepted in exchange because they had value of their own. Cattle, salt, grain, and shells all served this purpose in different parts of the world. Cowrie shells, for example, circulated as money across large areas of Africa and Asia. Such items were useful, but they were often bulky, perishable, or hard to divide into smaller amounts.",
+   "Metal solved many of these problems. Pieces of gold, silver, and copper were durable and could be carried easily, yet for a long time they had to be weighed at every sale. The first true coins, made in the kingdom of Lydia in what is now Turkey around the seventh century B.C., were stamped with a mark showing that the ruler guaranteed their weight and purity. Because buyers no longer needed scales, trade became faster, and the idea of coinage soon spread to Greece, Persia, and beyond.",
+   "Paper money appeared later, in China. As early as the Tang dynasty, merchants who did not want to carry heavy strings of coins began leaving them with trusted agents in exchange for paper certificates. In the early eleventh century, under the Song dynasty, the government itself began issuing printed notes. When the Venetian traveler Marco Polo described the paper currency of China in the thirteenth century, many Europeans found his account hard to believe. Yet the principle he observed, that money can be valuable simply because people trust it, remains the foundation of modern currency."
+  ],
+  "n": 2
+ },
+ "R06-P3": {
+  "title": "The Moving Assembly Line",
+  "paragraphs": [
+   "Few innovations have reshaped industry as thoroughly as the moving assembly line, which the Ford Motor Company introduced at its Highland Park plant in Michigan in 1913. Before that time, automobiles were usually built in one spot, with teams of skilled workers gathering parts and fitting them together around a stationary frame. This method produced sturdy vehicles, but it was slow and costly, and cars remained a luxury that only the wealthy could afford.",
+   "Ford's engineers did not invent every element of the new system. Interchangeable parts, machined so precisely that any one could replace another of the same kind, had been developed during the nineteenth century, and the meatpacking plants of Chicago already used overhead trolleys to carry carcasses past a row of butchers. The engineers' achievement was to combine these ideas and apply them to a far more complex product. In the new arrangement, a chassis was pulled slowly along the factory floor by a rope or chain, while each worker stood at a fixed station and performed a single, narrowly defined task. As a result, the time required to assemble a Model T chassis dropped from more than twelve hours to roughly an hour and a half.",
+   "The consequences were dramatic. Because the company could now build far more cars with the same number of workers, it was able to lower the price of the Model T again and again, and millions of ordinary families purchased their first automobile. Rival manufacturers soon adopted the technique, and mass production spread to goods as varied as radios, refrigerators, and, later, aircraft.",
+   "The system also had costs, and they fell mainly on the workers. Repeating the same motion hundreds of times a day was exhausting and monotonous, and many employees quit after only a few weeks. In 1914 Ford responded by roughly doubling the daily wage to five dollars, a bold move that reduced turnover and helped build a loyal workforce. Critics nonetheless argued that the assembly line turned people into mere extensions of machines, a complaint that later found vivid expression in films and novels. Even so, the principle of dividing work into simple, continuous steps remains central to modern manufacturing."
+  ],
+  "n": 3
+ },
+ "R06-P4": {
+  "title": "Supply, demand and market prices",
+  "paragraphs": [
+   "In a market economy, prices are not set by a central authority but emerge from the interaction of buyers and sellers, which economists analyze in terms of supply and demand. Demand is the quantity of a good that consumers are willing and able to purchase at each possible price, while supply is the quantity that producers are willing to sell. According to the law of demand, when the price of a good rises, consumers generally buy less of it; they may turn to a cheaper alternative or simply go without. The law of supply predicts the opposite tendency among producers: a higher price makes production more profitable and therefore encourages firms to expand output.",
+   "The point at which the quantity demanded equals the quantity supplied is called the equilibrium, and the corresponding price is known as the market-clearing price. If the price is above this level, sellers bring more goods to market than buyers wish to take, and a surplus accumulates. Sellers then cut prices until the surplus is gone. Conversely, a price below equilibrium produces a shortage, because eager buyers outnumber the available goods, and competition among buyers tends to push the price upward. The market thus moves toward balance without any single participant intending to bring it about.",
+   "Equilibrium, however, is rarely fixed for long, because the conditions behind supply and demand are constantly changing. Demand for a product may increase when consumer incomes rise, when the price of a related good changes, or when tastes shift. Supply responds to changes in the cost of raw materials, to improvements in technology, and to natural events such as droughts or frosts that reduce harvests. A poor coffee harvest, for instance, reduces the quantity reaching world markets, and the price of coffee typically climbs even though consumers' desire for the beverage has not changed.",
+   "None of this implies that markets always function smoothly. Housing, for example, takes years to build, so its supply adjusts only sluggishly to higher prices, and shortages can persist. Governments sometimes intervene by imposing price ceilings, such as rent controls, or price floors, such as guaranteed minimum prices for certain crops. Although such measures are usually intended to protect vulnerable consumers or producers, many economists caution that they can create lasting shortages or surpluses of precisely the kind that freely moving prices would otherwise eliminate. Whether the benefits of these policies outweigh their costs remains a subject of lively debate, and the answer often depends on the particular market in question."
+  ],
+  "n": 4
+ },
+ "R06-P5": {
+  "title": "The Transatlantic Telegraph Cable",
+  "paragraphs": [
+   "For most of the nineteenth century, news crossed the Atlantic Ocean no faster than the ships that carried it. A letter sent from London typically needed more than a week to reach New York, so merchants and diplomats on each side were obliged to act on reports that were already stale. In the 1850s the American businessman Cyrus Field resolved to eliminate this delay by laying an insulated cable along the ocean floor between Ireland and Newfoundland. The undertaking was formidable: the line would have to span nearly the entire width of the North Atlantic, withstand enormous pressure at great depths, and remain watertight for years. Its copper core was therefore sheathed in gutta-percha, a rubbery substance obtained from the sap of Southeast Asian trees.",
+   "After an attempt in 1857 ended when the cable snapped, a second expedition in 1858 joined the two shores, and Queen Victoria exchanged greetings with President James Buchanan. The public jubilation proved short-lived, however. Signals passed through the line so sluggishly that even a brief message took hours to transmit, and within a few weeks the cable fell silent altogether. Many engineers blamed the company's chief electrician, who had applied excessively high voltages in an effort to force signals through the wire and had thereby damaged its insulation. The physicist William Thomson, later Lord Kelvin, had argued that long submarine cables inevitably blur and retard electrical pulses, and he maintained that the remedy lay not in stronger currents but in a thicker conductor and a far more sensitive receiving instrument.",
+   "Financial misgivings and the American Civil War postponed further efforts for several years. When work resumed, the promoters chartered the Great Eastern, an iron steamship so immense that it could carry the entire cable in its holds. A line laid in 1865 parted in mid-ocean, but in 1866 the vessel completed a new one, and its crew then retrieved the lost end of the earlier cable from the seabed and spliced it to finish a second connection. Built according to Thomson's principles, both cables operated dependably.",
+   "The commercial consequences were swift. Because messages were charged by the word at steep rates, firms devised elaborate codebooks in which a single word could stand for an entire phrase. Even so, learning distant prices in minutes rather than days transformed trade. Economic historians have found that the gap between cotton prices quoted in New York and in Liverpool narrowed markedly once dealers could respond almost instantly to conditions abroad."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -15570,6 +18050,64 @@ const readingPackages = [
    "R05-P5-08",
    "R05-P5-09",
    "R05-P5-10"
+  ]
+ },
+ {
+  "id": 306,
+  "label": "Reading 06",
+  "name": "Reading 06 — Economics, Business & Technology",
+  "section": "reading",
+  "questionIds": [
+   "R06-P1-01",
+   "R06-P1-02",
+   "R06-P1-03",
+   "R06-P1-04",
+   "R06-P1-05",
+   "R06-P1-06",
+   "R06-P1-07",
+   "R06-P1-08",
+   "R06-P1-09",
+   "R06-P1-10",
+   "R06-P2-01",
+   "R06-P2-02",
+   "R06-P2-03",
+   "R06-P2-04",
+   "R06-P2-05",
+   "R06-P2-06",
+   "R06-P2-07",
+   "R06-P2-08",
+   "R06-P2-09",
+   "R06-P2-10",
+   "R06-P3-01",
+   "R06-P3-02",
+   "R06-P3-03",
+   "R06-P3-04",
+   "R06-P3-05",
+   "R06-P3-06",
+   "R06-P3-07",
+   "R06-P3-08",
+   "R06-P3-09",
+   "R06-P3-10",
+   "R06-P4-01",
+   "R06-P4-02",
+   "R06-P4-03",
+   "R06-P4-04",
+   "R06-P4-05",
+   "R06-P4-06",
+   "R06-P4-07",
+   "R06-P4-08",
+   "R06-P4-09",
+   "R06-P4-10",
+   "R06-P5-01",
+   "R06-P5-02",
+   "R06-P5-03",
+   "R06-P5-04",
+   "R06-P5-05",
+   "R06-P5-06",
+   "R06-P5-07",
+   "R06-P5-08",
+   "R06-P5-09",
+   "R06-P5-10"
   ]
  }
 ];
