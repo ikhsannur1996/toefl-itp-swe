@@ -26850,6 +26850,2406 @@ const lrQuestions = [
   },
   "passage": "R10-P5",
   "highlight": null
+ },
+ {
+  "id": "R11-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The career of a YMCA physical education instructor",
+   "The differences between basketball and football",
+   "How the rules of basketball changed in the twentieth century",
+   "The origin and early development of basketball"
+  ],
+  "answer": 3,
+  "explanation": "The passage tells why basketball was invented, how Naismith designed it, what the first game was like, and how quickly the game spread, so it covers the origin and early development of the sport.",
+  "ex": {
+   "hint": "P1 why the game was needed → P2 how it was designed → P3 first game → P4 how it spread → the birth and growth of basketball",
+   "evidence": "basketball can be traced to a single person and a single winter",
+   "keys": [
+    "traced to a single person",
+    "a single winter"
+   ],
+   "check": "Read the first sentence of each paragraph and find the idea that all four share.",
+   "why": "The passage tells why basketball was invented, how Naismith designed it, what the first game was like, and how quickly the game spread, so it covers the origin and early development of the sport.",
+   "ws": [
+    [
+     "can be traced to",
+     "introduces the origin of the sport as the topic"
+    ],
+    [
+     "The spread of basketball",
+     "the last paragraph continues the story into the game's early growth"
+    ]
+   ],
+   "others": {
+    "0": "Naismith is the central figure, but the passage is about the game he invented, not his whole career.",
+    "1": "Football is mentioned only in paragraph 2 as a game Naismith studied; too narrow.",
+    "2": "The passage covers only the first years of the game, not rule changes across the twentieth century."
+   },
+   "rule": "The main idea answer must cover every paragraph, not one person, one comparison or one detail.",
+   "trap": {
+    "bad": "The career of a YMCA physical education instructor",
+    "badNote": "Naismith's name appears in every paragraph, so the passage can look like a biography.",
+    "good": "The origin and early development of basketball",
+    "goodNote": "Each paragraph is about the game itself: its purpose, design, first play and spread."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"restless\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "sleepy",
+   "uneasy",
+   "careless",
+   "hopeful"
+  ],
+  "answer": 1,
+  "explanation": "Students who cannot do the activities they enjoy become impatient and unable to relax, which is the meaning of uneasy.",
+  "ex": {
+   "hint": "\"restless\" = could not play outdoor sports → bored and unable to keep still → uneasy",
+   "evidence": "students grew restless when they could not play outdoor sports",
+   "keys": [
+    "grew restless",
+    "could not play outdoor sports"
+   ],
+   "check": "Read why the students felt this way: they were kept indoors without their usual sports.",
+   "why": "Students who cannot do the activities they enjoy become impatient and unable to relax, which is the meaning of uneasy.",
+   "ws": [
+    [
+     "could not play outdoor sports",
+     "gives the cause of the feeling: lack of activity"
+    ],
+    [
+     "seemed dull to them",
+     "shows the students were unhappy with what they had"
+    ]
+   ],
+   "others": {
+    "0": "Sleepy suggests a lack of energy; restless means the opposite, too much unused energy.",
+    "2": "Careless means not paying attention to mistakes; the passage is about boredom, not carelessness.",
+    "3": "Hopeful is a positive feeling; the context describes dissatisfaction."
+   },
+   "rule": "For vocabulary questions, use the surrounding cause and effect to test each option; the right word fits the situation described.",
+   "trap": {
+    "bad": "sleepy",
+    "badNote": "Long winter days indoors sound tiring, so a word about being tired seems to fit.",
+    "good": "uneasy",
+    "goodNote": "\"Rest-less\" means without rest: unable to stay calm or still."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": "restless"
+ },
+ {
+  "id": "R11-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"dull\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "boring",
+   "difficult",
+   "dangerous",
+   "simple"
+  ],
+  "answer": 0,
+  "explanation": "The department wanted a game that would hold the students' interest, which shows that the old exercises were uninteresting, or boring.",
+  "ex": {
+   "hint": "marching and gymnastics did not hold the students' interest → \"dull\" = boring",
+   "evidence": "the indoor exercises they did instead, such as marching and gymnastics, seemed dull to them",
+   "keys": [
+    "seemed dull",
+    "marching and gymnastics"
+   ],
+   "check": "Look at the next sentence: the new game had to \"hold the students' interest\".",
+   "why": "The department wanted a game that would hold the students' interest, which shows that the old exercises were uninteresting, or boring.",
+   "ws": [
+    [
+     "hold the students' interest",
+     "shows that the problem was a lack of interest"
+    ]
+   ],
+   "others": {
+    "1": "Nothing says the exercises were hard; the problem was that they were not interesting.",
+    "2": "Danger is discussed in paragraph 2 about football and rugby, not about marching and gymnastics.",
+    "3": "Simple describes how easy an activity is; the passage's point is that the exercises failed to hold the students' interest, which is what dull means here."
+   },
+   "rule": "Check the option against the clue the author gives nearby; here the clue is the need to \"hold the students' interest\".",
+   "trap": {
+    "bad": "dangerous",
+    "badNote": "The word \"dangerous\" appears in the next paragraph, so it is in the reader's mind.",
+    "good": "boring",
+    "goodNote": "The exercises failed to keep the students interested, so they were boring."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": "dull"
+ },
+ {
+  "id": "R11-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"these\" in paragraph 2 refers to",
+  "options": [
+   "square boxes",
+   "teammates",
+   "the players' heads",
+   "peach baskets"
+  ],
+  "answer": 3,
+  "explanation": "The janitor brought peach baskets, and these baskets were then nailed to the railing to serve as goals.",
+  "ex": {
+   "hint": "\"these were nailed to a railing\" → look back at the nearest plural noun that can be nailed up → peach baskets",
+   "evidence": "so he brought two old peach baskets instead, and these were nailed to a railing about ten feet above the floor",
+   "keys": [
+    "two old peach baskets",
+    "these were nailed"
+   ],
+   "check": "Find the plural noun just before \"these\" and test it in the sentence: \"the peach baskets were nailed to a railing\".",
+   "why": "The janitor brought peach baskets, and these baskets were then nailed to the railing to serve as goals.",
+   "ws": [
+    [
+     "instead",
+     "shows the baskets replaced the boxes, so the boxes were never used"
+    ]
+   ],
+   "others": {
+    "0": "The janitor could not find the boxes, so they could not have been nailed to the railing.",
+    "1": "Teammates are people who receive passes; they were not nailed to anything.",
+    "2": "The goal was placed above the players' heads; the heads themselves were not nailed up."
+   },
+   "rule": "Replace the pronoun with each option; the right antecedent is usually the nearest noun that agrees in number and makes sense.",
+   "trap": {
+    "bad": "square boxes",
+    "badNote": "The boxes are mentioned in the same sentence and were Naismith's first choice.",
+    "good": "peach baskets",
+    "goodNote": "\"Instead\" shows the boxes were not found; only the baskets were put up."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": "these were nailed"
+ },
+ {
+  "id": "R11-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 2, Naismith designed the game in all of the following ways EXCEPT",
+  "options": [
+   "players had to pass the ball instead of running with it",
+   "the goal was placed above the players' heads",
+   "players wore padding to protect them from tackles",
+   "scoring depended on accuracy instead of force"
+  ],
+  "answer": 2,
+  "explanation": "Padding is never mentioned; Naismith avoided rough tackling by changing the rules, not by protecting the players.",
+  "ex": {
+   "hint": "Tick each option in paragraph 2: passing ✓, high goal ✓, accuracy ✓, padding ✗ → padding is the answer",
+   "evidence": "To reduce physical contact, he decided that players could not run while holding the ball; instead, they would have to pass it to teammates. He also placed the goal high above the players' heads, so that scoring would depend on accuracy rather than force.",
+   "keys": [
+    "they would have to pass it",
+    "placed the goal high",
+    "accuracy rather than force"
+   ],
+   "check": "Find each design choice in paragraph 2 and cross it off; the one left is not mentioned.",
+   "why": "Padding is never mentioned; Naismith avoided rough tackling by changing the rules, not by protecting the players.",
+   "ws": [
+    [
+     "To reduce physical contact",
+     "introduces the rules that replaced tackling"
+    ],
+    [
+     "He also",
+     "adds a second design choice"
+    ]
+   ],
+   "others": {
+    "0": "Stated: players could not run with the ball and had to pass it.",
+    "1": "Stated: he placed the goal high above the players' heads.",
+    "3": "Stated: scoring would depend on accuracy rather than force."
+   },
+   "rule": "In NOT/EXCEPT questions, three options are in the passage; find and cross them off, and the one you cannot find is the answer.",
+   "trap": {
+    "bad": "scoring depended on accuracy instead of force",
+    "badNote": "The option says \"instead of\" while the passage says \"rather than\", so it can look unstated at a quick glance.",
+    "good": "players wore padding to protect them from tackles",
+    "goodNote": "Tackling is mentioned, but only as something Naismith wanted to avoid; no padding appears."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that dribbling",
+  "options": [
+   "was Naismith's favorite part of the game",
+   "made the game more dangerous",
+   "was not part of the game when it was first played",
+   "was first used by women's teams"
+  ],
+  "answer": 2,
+  "explanation": "The skill appears among the changes that came in the years after the first game, and players had to learn it, so it was not part of the original game.",
+  "ex": {
+   "hint": "\"Over the next two decades ... players learned to bounce the ball\" → it came later → not in the first game",
+   "evidence": "Over the next two decades, the baskets were replaced by metal hoops, the nets were opened at the bottom, and players learned to bounce the ball while moving, a skill now called dribbling.",
+   "keys": [
+    "Over the next two decades",
+    "players learned to bounce the ball while moving"
+   ],
+   "check": "Look at the time signal before the mention of dribbling.",
+   "why": "The skill appears among the changes that came in the years after the first game, and players had to learn it, so it was not part of the original game.",
+   "ws": [
+    [
+     "Over the next two decades",
+     "places the change after the first game"
+    ],
+    [
+     "learned",
+     "shows the skill was new to the players"
+    ]
+   ],
+   "others": {
+    "0": "The passage never says which part of the game Naismith liked best.",
+    "1": "Nothing links dribbling to danger; danger is mentioned only for tackling in football and rugby.",
+    "3": "Women's teams are mentioned in paragraph 4, but not in connection with dribbling."
+   },
+   "rule": "An inference must follow from the words in the passage; reject options that add feelings or facts the passage does not give.",
+   "trap": {
+    "bad": "made the game more dangerous",
+    "badNote": "Moving with the ball sounds like the running Naismith tried to prevent.",
+    "good": "was not part of the game when it was first played",
+    "goodNote": "The time phrase \"over the next two decades\" shows dribbling came later."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, how did basketball spread beyond Springfield?",
+  "options": [
+   "Graduates of the training school took it to other YMCA branches.",
+   "Naismith traveled abroad to teach the thirteen rules.",
+   "Newspapers printed the rules in cities across the country.",
+   "The Olympic Games introduced the game to colleges."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the school's graduates carried basketball to YMCA branches at home and abroad.",
+  "ex": {
+   "hint": "\"carried it to YMCA branches\" → the school's graduates spread the game",
+   "evidence": "Graduates of the training school carried it to YMCA branches across the country and abroad",
+   "keys": [
+    "Graduates of the training school",
+    "carried it to YMCA branches"
+   ],
+   "check": "Scan paragraph 4 for who carried the game to new places.",
+   "why": "The passage says the school's graduates carried basketball to YMCA branches at home and abroad.",
+   "ws": [
+    [
+     "carried it",
+     "tells who spread the game and how"
+    ]
+   ],
+   "others": {
+    "1": "Naismith is mentioned in paragraph 4 only as being present at the 1936 Olympics, not as traveling to teach.",
+    "2": "Newspapers are not mentioned; the passage names only the school's graduates as carrying the game.",
+    "3": "Colleges had formed teams long before basketball became an Olympic sport in 1936."
+   },
+   "rule": "For stated detail questions, find the exact sentence and choose the option that restates it; reject options that mix in other details.",
+   "trap": {
+    "bad": "Naismith traveled abroad to teach the thirteen rules.",
+    "badNote": "The words \"abroad\" and \"thirteen rules\" both appear in the passage.",
+    "good": "Graduates of the training school took it to other YMCA branches.",
+    "goodNote": "It was the graduates, not Naismith, who carried the game."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention Senda Berenson in paragraph 4?",
+  "options": [
+   "To explain why women's rules are different today",
+   "To identify the first Olympic basketball coach",
+   "To show how quickly women began to play the game",
+   "To contrast college teams with YMCA teams"
+  ],
+  "answer": 2,
+  "explanation": "Berenson adapted the rules in 1892, only about a year after the game was invented, which supports the claim that women began playing almost immediately.",
+  "ex": {
+   "hint": "\"Women began playing almost immediately;\" + example → Berenson illustrates how early women played",
+   "evidence": "Women began playing almost immediately; Senda Berenson, a teacher at Smith College, adapted the rules for her students in 1892.",
+   "keys": [
+    "Women began playing almost immediately",
+    "in 1892"
+   ],
+   "check": "Read the clause just before her name; the example supports that statement.",
+   "why": "Berenson adapted the rules in 1892, only about a year after the game was invented, which supports the claim that women began playing almost immediately.",
+   "ws": [
+    [
+     "almost immediately",
+     "the main point that the example supports"
+    ],
+    [
+     "The spread of basketball was remarkably rapid",
+     "the paragraph's topic: fast spread"
+    ]
+   ],
+   "others": {
+    "0": "The passage says nothing about women's rules today.",
+    "1": "Berenson was a college teacher in 1892; the passage does not link her to the Olympics.",
+    "3": "Colleges and YMCA branches are both mentioned, but never compared."
+   },
+   "rule": "When asked why the author mentions something, find the general statement that the example supports.",
+   "trap": {
+    "bad": "To explain why women's rules are different today",
+    "badNote": "She \"adapted the rules\", so the answer seems to be about different rules.",
+    "good": "To show how quickly women began to play the game",
+    "goodNote": "The sentence begins with \"almost immediately\" and gives an early date."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"remarkably\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "slightly",
+   "extraordinarily",
+   "steadily",
+   "secretly"
+  ],
+  "answer": 1,
+  "explanation": "The paragraph shows the game reaching colleges, women's teams and the Olympics within a few decades, so the spread was unusually, or extraordinarily, fast.",
+  "ex": {
+   "hint": "\"remarkably rapid\" + spread to colleges, women, the Olympics → unusually fast → extraordinarily",
+   "evidence": "The spread of basketball was remarkably rapid.",
+   "keys": [
+    "remarkably rapid"
+   ],
+   "check": "Read the rest of the paragraph: it lists how far and how fast the game spread.",
+   "why": "The paragraph shows the game reaching colleges, women's teams and the Olympics within a few decades, so the spread was unusually, or extraordinarily, fast.",
+   "ws": [
+    [
+     "rapid",
+     "the word being intensified"
+    ],
+    [
+     "around the world",
+     "shows how great the spread was"
+    ]
+   ],
+   "others": {
+    "0": "Slightly would weaken \"rapid\"; the examples show very great growth.",
+    "2": "Steadily describes even, regular speed, not unusual speed.",
+    "3": "Nothing suggests the game spread in secret; it spread openly through schools and colleges."
+   },
+   "rule": "For an adverb before an adjective, decide whether it strengthens or weakens the adjective, then check the examples that follow.",
+   "trap": {
+    "bad": "steadily",
+    "badNote": "It also describes how something moves forward and fits with \"spread\".",
+    "good": "extraordinarily",
+    "goodNote": "\"Remarkably\" means worth remarking on: unusually, to a surprising degree."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": "remarkably"
+ },
+ {
+  "id": "R11-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the growth of basketball can best be described as",
+  "options": [
+   "disapproving",
+   "appreciative",
+   "uncertain",
+   "amused"
+  ],
+  "answer": 1,
+  "explanation": "The author stresses how quickly and widely the game spread, presenting its growth from a small winter solution to a world sport in a positive way.",
+  "ex": {
+   "hint": "\"remarkably rapid\", \"enjoyed the new game enormously\", \"a game played around the world\" → positive → appreciative",
+   "evidence": "What had begun as a solution to a winter problem had become a game played around the world.",
+   "keys": [
+    "had become",
+    "a game played around the world"
+   ],
+   "check": "Look at the adjectives and adverbs the author uses about the game's success.",
+   "why": "The author stresses how quickly and widely the game spread, presenting its growth from a small winter solution to a world sport in a positive way.",
+   "ws": [
+    [
+     "remarkably rapid",
+     "positive emphasis on the game's success"
+    ],
+    [
+     "played around the world",
+     "stresses how far the game reached"
+    ]
+   ],
+   "others": {
+    "0": "The author never criticizes the game or its spread.",
+    "2": "The author states facts confidently; there is no doubt about the game's success.",
+    "3": "The first game was \"far from smooth\", but the author does not treat the story as funny."
+   },
+   "rule": "Judge tone from the author's word choices across the whole passage; ITP authors are usually neutral or mildly positive, rarely extreme.",
+   "trap": {
+    "bad": "amused",
+    "badNote": "Peach baskets and climbing up after every score sound comic.",
+    "good": "appreciative",
+    "goodNote": "The author's emphasis is on the game's remarkable success, not on its funny details."
+   }
+  },
+  "passage": "R11-P1",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The sports that were played at ancient Olympia",
+   "Why Coubertin criticized the schools of France",
+   "The problems of the Games held in Paris and St. Louis",
+   "How the ancient Olympic Games were revived as a modern international event"
+  ],
+  "answer": 3,
+  "explanation": "The passage traces the Olympic Games from their ancient end, through new interest in the nineteenth century, to Coubertin's international revival and the first modern Games in 1896.",
+  "ex": {
+   "hint": "P1 ancient Games end → P2 interest returns → P3 Coubertin founds the IOC → P4 first modern Games → revival of the Olympics",
+   "evidence": "The man who turned the idea into an international movement was Pierre de Coubertin",
+   "keys": [
+    "turned the idea into an international movement"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one subject that connects all four.",
+   "why": "The passage traces the Olympic Games from their ancient end, through new interest in the nineteenth century, to Coubertin's international revival and the first modern Games in 1896.",
+   "ws": [
+    [
+     "Interest in the ancient festival returned",
+     "the passage moves from the old Games to their revival"
+    ],
+    [
+     "the first modern Games",
+     "the revival itself is the goal of the story"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: the ancient sports are listed in only one sentence of paragraph 1.",
+    "1": "Too narrow: Coubertin's view of French schools is one detail in paragraph 3.",
+    "2": "Too narrow: the Paris and St. Louis Games are mentioned only in the last sentence."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that fit only one paragraph or one detail.",
+   "trap": {
+    "bad": "The sports played at ancient Olympia",
+    "badNote": "Paragraph 1 opens with the ancient Games, so it looks like the topic.",
+    "good": "How the Olympics were revived as a modern event",
+    "goodNote": "Paragraphs 2-4 are all about bringing the Games back."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"victors\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "judges",
+   "winners",
+   "priests",
+   "visitors"
+  ],
+  "answer": 1,
+  "explanation": "A crown is a prize for success in a competition, so the victors are the winners of the contests.",
+  "ex": {
+   "hint": "\"victors\" were \"rewarded\" with crowns → the people who won → winners",
+   "evidence": "the victors were rewarded with simple crowns of olive leaves",
+   "keys": [
+    "victors were rewarded"
+   ],
+   "check": "Ask who would receive a prize at the end of a sports contest.",
+   "why": "A crown is a prize for success in a competition, so the victors are the winners of the contests.",
+   "ws": [
+    [
+     "rewarded",
+     "a prize for success follows"
+    ],
+    [
+     "compete",
+     "the sentence is about contests with winners"
+    ]
+   ],
+   "others": {
+    "0": "Judges decide contests; they are not the ones rewarded for winning.",
+    "2": "Priests suit a festival for Zeus, but the crowns go to successful athletes.",
+    "3": "Visitors came to watch; nothing says they received prizes."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "priests",
+    "badNote": "The festival honored a god, so a religious word seems to fit.",
+    "good": "winners",
+    "goodNote": "Only winners are rewarded with crowns in a sports contest."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": "victors"
+ },
+ {
+  "id": "R11-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"fascinated with\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "confused by",
+   "worried about",
+   "very interested in",
+   "disappointed by"
+  ],
+  "answer": 2,
+  "explanation": "The sentence explains why interest in the Games came back, so Europeans became very interested in Greek culture.",
+  "ex": {
+   "hint": "interest \"returned\" + archaeologists uncover ruins → people wanted to know more → very interested in",
+   "evidence": "Interest in the ancient festival returned in the nineteenth century, when archaeologists began to uncover the ruins of Olympia and educated Europeans grew fascinated with Greek culture.",
+   "keys": [
+    "Interest in the ancient festival returned",
+    "grew fascinated with"
+   ],
+   "check": "Look at the word \"Interest\" at the start of the same sentence.",
+   "why": "The sentence explains why interest in the Games came back, so Europeans became very interested in Greek culture.",
+   "ws": [
+    [
+     "Interest",
+     "the sentence is about a strong positive attraction"
+    ],
+    [
+     "returned",
+     "attention to the past grows again"
+    ]
+   ],
+   "others": {
+    "0": "Confused suggests not understanding; the sentence describes growing interest, not confusion.",
+    "1": "Worried shows fear; nothing in the paragraph is a danger.",
+    "3": "Disappointed is negative; the interest led people to hold new Olympic contests."
+   },
+   "rule": "Use the clue words around the tested word; here the sentence itself names the feeling as interest.",
+   "trap": {
+    "bad": "confused by",
+    "badNote": "Greek culture was ancient and unfamiliar, so confusion seems possible.",
+    "good": "very interested in",
+    "goodNote": "The sentence begins with \"Interest ... returned.\""
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": "fascinated with"
+ },
+ {
+  "id": "R11-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "English schools",
+   "young people",
+   "French schools",
+   "delegates"
+  ],
+  "answer": 3,
+  "explanation": "The delegates were invited to the congress, and at that congress they agreed to found the International Olympic Committee.",
+  "ex": {
+   "hint": "\"invited delegates ... to a congress, where they agreed\" → the people at the congress → delegates",
+   "evidence": "In 1894 he invited delegates from a number of countries to a congress in Paris, where they agreed to found the International Olympic Committee",
+   "keys": [
+    "invited delegates",
+    "they agreed"
+   ],
+   "check": "Find who was at the congress in Paris, since \"they\" agreed there.",
+   "why": "The delegates were invited to the congress, and at that congress they agreed to found the International Olympic Committee.",
+   "ws": [
+    [
+     "where",
+     "points to the congress, where the delegates were"
+    ],
+    [
+     "invited delegates",
+     "the plural noun just before the pronoun"
+    ]
+   ],
+   "others": {
+    "0": "English schools are mentioned earlier as a model; schools cannot attend a congress and vote.",
+    "1": "Young people are the ones Coubertin hoped to help, not the ones meeting in Paris.",
+    "2": "French schools were what Coubertin criticized; they did not found the committee."
+   },
+   "rule": "A pronoun usually refers to the nearest noun that agrees in number and makes sense in the sentence.",
+   "trap": {
+    "bad": "young people",
+    "badNote": "It is a plural noun close to the pronoun, in the sentence before.",
+    "good": "delegates",
+    "goodNote": "Only people invited to the congress could agree on something there."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": "they agreed"
+ },
+ {
+  "id": "R11-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, Coubertin believed all of the following EXCEPT:",
+  "options": [
+   "French schools did not give enough attention to physical training.",
+   "Athletes should be rewarded with crowns of olive leaves.",
+   "International competition could improve young people's health.",
+   "Sports contests could encourage friendship among nations."
+  ],
+  "answer": 1,
+  "explanation": "Olive crowns are described in paragraph 1 as prizes in the ancient Games; the passage never says that Coubertin wanted them for modern athletes.",
+  "ex": {
+   "hint": "Check each option in P3: neglected training ✓, health ✓, friendship ✓; olive crowns are from P1, not Coubertin → not stated",
+   "evidence": "Coubertin believed that French schools neglected physical training, and he admired the way English schools used team sports to build character. He became convinced that regular international competition could improve the health of young people and encourage friendship among nations.",
+   "keys": [
+    "neglected physical training",
+    "improve the health of young people",
+    "encourage friendship among nations"
+   ],
+   "check": "Find the sentences that state Coubertin's beliefs and tick off each option.",
+   "why": "Olive crowns are described in paragraph 1 as prizes in the ancient Games; the passage never says that Coubertin wanted them for modern athletes.",
+   "ws": [
+    [
+     "believed that",
+     "Coubertin's first belief is stated"
+    ],
+    [
+     "became convinced that",
+     "more of his beliefs follow"
+    ]
+   ],
+   "others": {
+    "0": "Stated: he believed that French schools \"neglected physical training.\"",
+    "2": "Stated: competition \"could improve the health of young people.\"",
+    "3": "Stated: competition could \"encourage friendship among nations.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the answer is the one left over.",
+   "trap": {
+    "bad": "French schools did not give enough attention to training",
+    "badNote": "\"did not give enough attention\" looks different from \"neglected.\"",
+    "good": "Athletes should be rewarded with olive crowns",
+    "goodNote": "The olive crowns belong to the ancient Games in paragraph 1, not to Coubertin's beliefs."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that before the nineteenth century, the site of ancient Olympia",
+  "options": [
+   "had been largely buried or hidden",
+   "was the location of the Much Wenlock games",
+   "was visited by thousands of athletes each year",
+   "had been rebuilt as a modern stadium"
+  ],
+  "answer": 0,
+  "explanation": "Something can only be uncovered if it was covered before, so the ruins of Olympia were largely buried or hidden until archaeologists began digging.",
+  "ex": {
+   "hint": "archaeologists \"began to uncover the ruins\" in the 1800s → before that, the ruins were covered → buried or hidden",
+   "evidence": "archaeologists began to uncover the ruins of Olympia",
+   "keys": [
+    "began to uncover the ruins"
+   ],
+   "check": "Ask what must have been true about the ruins if they had to be uncovered.",
+   "why": "Something can only be uncovered if it was covered before, so the ruins of Olympia were largely buried or hidden until archaeologists began digging.",
+   "ws": [
+    [
+     "began to uncover",
+     "something covered is now being revealed"
+    ]
+   ],
+   "others": {
+    "1": "Much Wenlock is an English village, not the site of Olympia in Greece.",
+    "2": "Paragraph 1 says the Games ended in the fourth century and survived only in books.",
+    "3": "The restored stadium of paragraph 4 is in Athens in 1896, not at Olympia before the 1800s."
+   },
+   "rule": "An inference must follow from the passage's words; choose the option that must be true, not one that only uses familiar names.",
+   "trap": {
+    "bad": "was the location of the Much Wenlock games",
+    "badNote": "Much Wenlock is named in the same paragraph.",
+    "good": "had been largely buried or hidden",
+    "goodNote": "\"Uncover\" means the ruins were covered before."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 3, why was Athens chosen for the first modern Games?",
+  "options": [
+   "It had the largest stadium in Europe.",
+   "Coubertin was living there at the time.",
+   "It honored the Greek origins of the festival.",
+   "The congress of 1894 had been held there."
+  ],
+  "answer": 2,
+  "explanation": "The passage calls Athens \"a choice that honored the festival's Greek origins,\" which is the reason for choosing it.",
+  "ex": {
+   "hint": "\"in Athens, a choice that honored the festival's Greek origins\" → reason stated directly",
+   "evidence": "to hold the first modern Games two years later in Athens, a choice that honored the festival's Greek origins",
+   "keys": [
+    "a choice that honored the festival's Greek origins"
+   ],
+   "check": "Scan paragraph 3 for the word \"Athens\" and read what follows it.",
+   "why": "The passage calls Athens \"a choice that honored the festival's Greek origins,\" which is the reason for choosing it.",
+   "ws": [
+    [
+     "a choice that",
+     "the reason for the choice follows"
+    ]
+   ],
+   "others": {
+    "0": "The passage mentions a restored marble stadium but never says it was the largest in Europe.",
+    "1": "Coubertin is described as a French aristocrat; nothing says he lived in Athens.",
+    "3": "The congress was held in Paris, not in Athens."
+   },
+   "rule": "For stated detail questions, find the exact place in the passage and choose the option that restates it.",
+   "trap": {
+    "bad": "The congress of 1894 had been held there.",
+    "badNote": "Both the congress and Athens appear in the same sentence.",
+    "good": "It honored the festival's Greek origins.",
+    "goodNote": "The congress met in Paris; Athens was chosen for its Greek link."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe how people reacted to the first modern Games?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 is about the 1896 Athens Games and describes the crowds and the joy of Greek spectators.",
+  "ex": {
+   "hint": "Reaction words: \"Large crowds filled\" + \"spectators were overjoyed\" → paragraph 4",
+   "evidence": "Large crowds filled the restored marble stadium, and Greek spectators were overjoyed",
+   "keys": [
+    "Large crowds filled",
+    "spectators were overjoyed"
+   ],
+   "check": "Look for words about crowds, spectators or feelings connected with the 1896 Games.",
+   "why": "Paragraph 4 is about the 1896 Athens Games and describes the crowds and the joy of Greek spectators.",
+   "ws": [
+    [
+     "spectators were overjoyed",
+     "people's reaction to an event"
+    ],
+    [
+     "The Athens Games of 1896",
+     "the paragraph is about the first modern Games"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 describes the ancient Games and their end, not the modern ones.",
+    "1": "Paragraph 2 describes nineteenth-century interest and small earlier contests.",
+    "2": "Paragraph 3 explains Coubertin's ideas and the 1894 congress; the Games had not yet been held."
+   },
+   "rule": "For location questions, find the paragraph whose key words match the question's topic, not just its names.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "Athens and the first modern Games are first named at the end of paragraph 3.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 describes the Games actually taking place and the crowds' response."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Tone & attitude",
+  "question": "The author's attitude toward the 1896 Athens Games can best be described as",
+  "options": [
+   "approving, while noting their limitations",
+   "critical, because they excluded women",
+   "neutral, offering no judgment at all",
+   "doubtful about their lasting importance"
+  ],
+  "answer": 0,
+  "explanation": "The author admits the Games were modest and small but then calls them \"a remarkable success,\" which is an approving view.",
+  "ex": {
+   "hint": "\"modest\" + \"Nevertheless ... a remarkable success\" → some limits, but praise → approving",
+   "evidence": "Nevertheless, the event was a remarkable success.",
+   "keys": [
+    "Nevertheless",
+    "a remarkable success"
+   ],
+   "check": "Look for the author's judgment words about the 1896 Games, especially after a contrast word.",
+   "why": "The author admits the Games were modest and small but then calls them \"a remarkable success,\" which is an approving view.",
+   "ws": [
+    [
+     "Nevertheless",
+     "the author's real judgment comes after the limits"
+    ],
+    [
+     "remarkable success",
+     "positive evaluation"
+    ]
+   ],
+   "others": {
+    "1": "The author mentions that women could not compete, but only as a fact, and still calls the Games a success.",
+    "2": "\"Remarkable success\" is a clear judgment, so the author is not neutral.",
+    "3": "The author says Coubertin's creation survived, which shows lasting importance rather than doubt."
+   },
+   "rule": "Tone questions are answered by the author's evaluative words (success, remarkable, poorly), not by the facts alone.",
+   "trap": {
+    "bad": "critical, because they excluded women",
+    "badNote": "The passage does say that no women were allowed to compete.",
+    "good": "approving, while noting their limitations",
+    "goodNote": "The limits are listed first, then \"Nevertheless\" introduces praise."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the Olympic Games grew into a major international event",
+   "the rules of wrestling and boxing in ancient Greece",
+   "the early childhood of Pierre de Coubertin",
+   "the first excavations at the site of ancient Olympia"
+  ],
+  "answer": 0,
+  "explanation": "The passage ends with the Games surviving their early years, so the next paragraph would most likely describe how they grew afterward.",
+  "ex": {
+   "hint": "Last sentence: the Games \"survived its difficult early years\" → next: what happened after, their growth",
+   "evidence": "yet Coubertin's creation survived its difficult early years",
+   "keys": [
+    "survived its difficult early years"
+   ],
+   "check": "Read the last sentence of the passage and ask what the story would naturally tell next.",
+   "why": "The passage ends with the Games surviving their early years, so the next paragraph would most likely describe how they grew afterward.",
+   "ws": [
+    [
+     "survived its difficult early years",
+     "the story is ready to move to later years"
+    ],
+    [
+     "The Games that followed",
+     "the passage is moving forward in time"
+    ]
+   ],
+   "others": {
+    "1": "Ancient sports belong to paragraph 1; the passage has already moved far past them.",
+    "2": "Coubertin's childhood would go back in time, not forward from the 1900s.",
+    "3": "The excavations were mentioned in paragraph 2; the passage has moved on to the modern Games."
+   },
+   "rule": "The following paragraph usually continues the topic of the last sentence, moving forward, not back to earlier points.",
+   "trap": {
+    "bad": "the first excavations at ancient Olympia",
+    "badNote": "The excavations are mentioned in the passage, so they seem related.",
+    "good": "how the Olympics grew into a major event",
+    "goodNote": "The last sentence ends with the Games surviving; their later growth comes next."
+   }
+  },
+  "passage": "R11-P2",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "What research on chess players has revealed about expert skill",
+   "How the chess rating system was developed",
+   "Why chess masters calculate more moves than beginners",
+   "How chess practice can improve a person's general memory"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 1 introduces chess as a laboratory for studying expertise, paragraphs 2 and 3 report what de Groot and Chase and Simon found, and paragraph 4 draws conclusions about how expertise develops.",
+  "ex": {
+   "hint": "Old belief (P1) → research (P2, P3) → what it means for expertise (P4)",
+   "evidence": "chess became an ideal laboratory for investigating how expertise develops",
+   "keys": [
+    "investigating how expertise develops"
+   ],
+   "check": "Read the first and last sentence of each paragraph and find the idea that links all four.",
+   "why": "Paragraph 1 introduces chess as a laboratory for studying expertise, paragraphs 2 and 3 report what de Groot and Chase and Simon found, and paragraph 4 draws conclusions about how expertise develops.",
+   "ws": [
+    [
+     "psychologists began to study chess players",
+     "the topic: research on players"
+    ],
+    [
+     "how expertise develops",
+     "the real focus of the passage"
+    ]
+   ],
+   "others": {
+    "1": "Too narrow: the rating system is mentioned only once, in paragraph 1, and its history is not discussed.",
+    "2": "This is the popular assumption that the research challenged, not what the passage supports.",
+    "3": "The passage says masters' memory was not exceptional in general; it never claims chess improves memory."
+   },
+   "rule": "A main idea answer must cover the whole passage, not one detail, and must agree with what the passage actually says.",
+   "trap": {
+    "bad": "Why chess masters calculate more moves than beginners",
+    "badNote": "It repeats an idea from paragraph 1, so it looks familiar.",
+    "good": "Research on chess players and expertise",
+    "goodNote": "The passage rejects the calculation idea; the research runs from paragraph 1 to 4."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"systematically\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "quickly",
+   "secretly",
+   "occasionally",
+   "methodically"
+  ],
+  "answer": 3,
+  "explanation": "Scientific study that produces findings is done in an organized, planned way, so \"systematically\" means methodically.",
+  "ex": {
+   "hint": "systematically → with a careful plan or method",
+   "evidence": "psychologists began to study chess players systematically, and their findings challenged this popular assumption",
+   "keys": [
+    "study chess players systematically"
+   ],
+   "check": "Look at what the psychologists were doing: scientific study that produced findings.",
+   "why": "Scientific study that produces findings is done in an organized, planned way, so \"systematically\" means methodically.",
+   "ws": [
+    [
+     "psychologists began to study",
+     "scientific research, done with method"
+    ],
+    [
+     "their findings",
+     "the result of careful, organized study"
+    ]
+   ],
+   "others": {
+    "0": "Speed is not the point; scientific study is careful, not necessarily fast.",
+    "1": "Nothing suggests the research was hidden; its findings became widely known.",
+    "2": "\"Occasionally\" means now and then, the opposite of steady, organized study."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "quickly",
+    "badNote": "It fits the grammar of the sentence, so it sounds possible.",
+    "good": "methodically",
+    "goodNote": "Research that produces findings follows a method."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": "systematically"
+ },
+ {
+  "id": "R11-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 2, de Groot found that the masters in his study",
+  "options": [
+   "examined far more possible moves than weaker players",
+   "relied mainly on deep calculation to choose a move",
+   "noticed promising moves almost immediately",
+   "remembered random positions better than weaker players"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 says the best players seemed to notice promising options almost at once; \"almost immediately\" is a restatement of \"almost at once.\"",
+  "ex": {
+   "hint": "what de Groot found → \"notice promising options almost at once\"",
+   "evidence": "the best players seemed to notice promising options almost at once, while ignoring poor ones that weaker players wasted time analyzing",
+   "keys": [
+    "notice promising options almost at once"
+   ],
+   "check": "Find the sentence in paragraph 2 that says what made the masters different.",
+   "why": "Paragraph 2 says the best players seemed to notice promising options almost at once; \"almost immediately\" is a restatement of \"almost at once.\"",
+   "ws": [
+    [
+     "What distinguished them",
+     "introduces the difference between masters and weaker players"
+    ],
+    [
+     "almost at once",
+     "immediately"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 says the masters did not consider noticeably more possibilities than weaker players.",
+    "1": "The passage says the difference was the quality of the moves they examined, not deeper calculation.",
+    "3": "Random positions come from the later work of Chase and Simon in paragraph 3, and there the experts' advantage largely disappeared."
+   },
+   "rule": "For stated detail questions, find the exact sentence in the paragraph named and choose the option that restates it in different words.",
+   "trap": {
+    "bad": "examined far more possible moves than weaker players",
+    "badNote": "It matches the popular belief described in paragraph 1.",
+    "good": "noticed promising moves almost immediately",
+    "goodNote": "De Groot found quality, not quantity, made the difference."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"associated with it\" in paragraph 3 refers to",
+  "options": [
+   "a player",
+   "the board",
+   "the masters' memory",
+   "each familiar pattern"
+  ],
+  "answer": 3,
+  "explanation": "The clause says each familiar pattern brought to mind the plans and moves normally associated with it, so \"it\" is the pattern itself.",
+  "ex": {
+   "hint": "it → a singular noun earlier in the same clause → \"each familiar pattern\"",
+   "evidence": "each familiar pattern also brought to mind the plans and moves normally associated with it",
+   "keys": [
+    "each familiar pattern",
+    "associated with it"
+   ],
+   "check": "Look back in the same clause for a singular noun that plans and moves could be linked to.",
+   "why": "The clause says each familiar pattern brought to mind the plans and moves normally associated with it, so \"it\" is the pattern itself.",
+   "ws": [
+    [
+     "each familiar pattern",
+     "the singular subject that \"it\" points back to"
+    ],
+    [
+     "brought to mind the plans and moves",
+     "what is linked to the pattern"
+    ]
+   ],
+   "others": {
+    "0": "\"A player\" appears in the first half of the sentence, but the plans and moves are associated with the pattern, not with the player.",
+    "1": "The board is mentioned earlier in the paragraph, but it is not what plans and moves are associated with here.",
+    "2": "The masters' memory is discussed two sentences earlier and is not part of this clause."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun and check which one makes sense in the sentence.",
+   "trap": {
+    "bad": "a player",
+    "badNote": "It is the nearest person mentioned in the same sentence.",
+    "good": "each familiar pattern",
+    "goodNote": "Plans and moves are associated with a pattern, the subject of the clause."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": "associated with it"
+ },
+ {
+  "id": "R11-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT given in paragraph 3 as an example of a chunk?",
+  "options": [
+   "A typical pawn structure",
+   "A standard series of opening moves",
+   "A common attacking formation",
+   "The pieces that shelter a castled king"
+  ],
+  "answer": 1,
+  "explanation": "The list names a pawn structure, an attacking formation and the pieces around a castled king; a series of opening moves is never mentioned.",
+  "ex": {
+   "hint": "NOT question → find the \"such as\" list and cross out the three that are in it",
+   "evidence": "familiar patterns, or \"chunks,\" such as a typical pawn structure, a common attacking formation, or the group of pieces that usually shelters a castled king",
+   "keys": [
+    "a typical pawn structure",
+    "a common attacking formation",
+    "shelters a castled king"
+   ],
+   "check": "Find the list of examples after \"such as\" in paragraph 3.",
+   "why": "The list names a pawn structure, an attacking formation and the pieces around a castled king; a series of opening moves is never mentioned.",
+   "ws": [
+    [
+     "such as",
+     "introduces the list of examples"
+    ],
+    [
+     "chunks",
+     "the word the examples explain"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"a typical pawn structure.\"",
+    "2": "Stated: \"a common attacking formation.\"",
+    "3": "Stated: \"the group of pieces that usually shelters a castled king.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find where the passage lists the items, cross out each option you find there, and the one left is the answer.",
+   "trap": {
+    "bad": "The pieces that shelter a castled king",
+    "badNote": "It uses different words from the passage, so it may seem unstated.",
+    "good": "A standard series of opening moves",
+    "goodNote": "It sounds like chess knowledge, but the passage never lists it."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"crucial\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "difficult",
+   "final",
+   "surprising",
+   "vital"
+  ],
+  "answer": 3,
+  "explanation": "The random-position test was the one that showed the masters' memory was not exceptional in general, so it was extremely important, or vital.",
+  "ex": {
+   "hint": "crucial test → the test that decided the question → vital",
+   "evidence": "they added a crucial test: pieces placed randomly on the board",
+   "keys": [
+    "a crucial test"
+   ],
+   "check": "See what the test did: its result changed how the masters' memory was explained.",
+   "why": "The random-position test was the one that showed the masters' memory was not exceptional in general, so it was extremely important, or vital.",
+   "ws": [
+    [
+     "This result suggested",
+     "the test's outcome was the key evidence"
+    ],
+    [
+     "largely disappeared",
+     "the important finding the test produced"
+    ]
+   ],
+   "others": {
+    "0": "Nothing says the test was hard to do or hard for the players.",
+    "1": "The test was added to the research, but the passage does not say it was the last one.",
+    "2": "The result may have been surprising, but the word describes the test's importance, not its effect on people."
+   },
+   "rule": "For vocabulary questions, use the sentences around the word to see what role the thing plays, then pick the option that matches that role.",
+   "trap": {
+    "bad": "surprising",
+    "badNote": "The result of the test was unexpected, so this seems to fit.",
+    "good": "vital",
+    "goodNote": "The test was the key evidence; \"crucial\" means extremely important."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": "crucial"
+ },
+ {
+  "id": "R11-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, when the pieces were placed randomly, the experts",
+  "options": [
+   "remembered the positions better than real game positions",
+   "refused to take part in the memory test",
+   "recalled the positions only about as well as novices",
+   "used calculation to rebuild the positions exactly"
+  ],
+  "answer": 2,
+  "explanation": "If the experts' advantage over novices largely disappeared, their recall of random positions must have been close to that of the novices.",
+  "ex": {
+   "hint": "advantage \"largely disappeared\" → experts ≈ novices",
+   "evidence": "When the arrangements were random, the experts' advantage largely disappeared.",
+   "keys": [
+    "the experts' advantage largely disappeared"
+   ],
+   "check": "Find what happened to the experts' advantage over novices with random positions.",
+   "why": "If the experts' advantage over novices largely disappeared, their recall of random positions must have been close to that of the novices.",
+   "ws": [
+    [
+     "largely disappeared",
+     "the gap between experts and novices almost vanished"
+    ],
+    [
+     "not exceptional in general",
+     "experts' memory is ordinary without familiar patterns"
+    ]
+   ],
+   "others": {
+    "0": "The opposite: they recalled real game positions far better; with random ones their advantage disappeared.",
+    "1": "Nothing in the passage says any player refused to take part.",
+    "3": "The passage explains their memory through patterns, not calculation, and random positions removed their advantage."
+   },
+   "rule": "An inference must follow directly from what the passage says; reject options that go against the text or add new facts.",
+   "trap": {
+    "bad": "used calculation to rebuild the positions exactly",
+    "badNote": "Strong players are famous for calculation, so this sounds like expert behavior.",
+    "good": "recalled them about as well as novices",
+    "goodNote": "No advantage left means experts and novices did about the same."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe a research method in which players reported their thoughts while choosing a move?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 2 says de Groot asked players to think aloud while deciding on a move, which is a method of reporting their thoughts.",
+  "ex": {
+   "hint": "reported their thoughts → \"think aloud\" → paragraph 2",
+   "evidence": "asked players of different strengths to think aloud while deciding on a move",
+   "keys": [
+    "think aloud while deciding on a move"
+   ],
+   "check": "Scan for words about speaking or thinking during play, not just about memory.",
+   "why": "Paragraph 2 says de Groot asked players to think aloud while deciding on a move, which is a method of reporting their thoughts.",
+   "ws": [
+    [
+     "think aloud",
+     "players say their thoughts out loud"
+    ],
+    [
+     "while deciding on a move",
+     "during the choice of a move"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 gives the popular belief and why chess suits research, but describes no method.",
+    "2": "Paragraph 3 describes a memory test with real and random positions, not players reporting their thoughts.",
+    "3": "Paragraph 4 is about practice and how long expertise takes to build."
+   },
+   "rule": "For location questions, turn the question's words into words the passage might use and scan each paragraph for them.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It also describes a research method, so it seems to match.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 has players thinking aloud as they choose."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"acquired\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "measured",
+   "gained",
+   "shared",
+   "tested"
+  ],
+  "answer": 1,
+  "explanation": "The passage says expertise needs a huge store of patterns and around a decade of study, so it cannot be gained quickly.",
+  "ex": {
+   "hint": "acquired quickly → gained quickly (built up over time)",
+   "evidence": "If expertise depends on an enormous store of patterns, then it cannot be acquired quickly.",
+   "keys": [
+    "acquired quickly"
+   ],
+   "check": "Read the next sentence: it says how long players needed to reach the top.",
+   "why": "The passage says expertise needs a huge store of patterns and around a decade of study, so it cannot be gained quickly.",
+   "ws": [
+    [
+     "enormous store of patterns",
+     "something built up little by little"
+    ],
+    [
+     "around a decade of intense study",
+     "the time needed to gain expertise"
+    ]
+   ],
+   "others": {
+    "0": "Measuring expertise is not the point; the paragraph is about how long it takes to get it.",
+    "2": "Sharing expertise with others is never discussed.",
+    "3": "Testing players is research, but the sentence is about how players obtain skill."
+   },
+   "rule": "For vocabulary questions, the sentence after the word often explains it; use it to check your choice.",
+   "trap": {
+    "bad": "tested",
+    "badNote": "Research and testing appear all through the passage, so it seems related.",
+    "good": "gained",
+    "goodNote": "Expertise takes a decade of study to gain."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": "acquired"
+ },
+ {
+  "id": "R11-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention medicine, music, and sports in paragraph 4?",
+  "options": [
+   "To show that findings about chess expertise apply to other skills",
+   "To compare the difficulty of chess with other activities",
+   "To suggest that chess players often have other talents",
+   "To list the fields Ericsson studied before chess"
+  ],
+  "answer": 0,
+  "explanation": "The sentence says the conclusions have spread far beyond chess, and the three fields are examples of other areas of skill where the ideas are used.",
+  "ex": {
+   "hint": "\"far beyond chess\" → the findings apply to other fields",
+   "evidence": "These conclusions have spread far beyond chess, influencing how researchers think about skill in fields as diverse as medicine, music, and sports.",
+   "keys": [
+    "spread far beyond chess",
+    "skill in fields as diverse as"
+   ],
+   "check": "Ask what the list of fields is an example of in that sentence.",
+   "why": "The sentence says the conclusions have spread far beyond chess, and the three fields are examples of other areas of skill where the ideas are used.",
+   "ws": [
+    [
+     "far beyond chess",
+     "the ideas reach other areas"
+    ],
+    [
+     "influencing how researchers think about skill",
+     "the purpose of the examples"
+    ]
+   ],
+   "others": {
+    "1": "The passage never says whether chess is harder or easier than these activities.",
+    "2": "Nothing is said about chess players being good at medicine, music or sports.",
+    "3": "The passage does not say Ericsson worked in these fields; it says the conclusions influenced researchers there."
+   },
+   "rule": "For author's purpose questions, ask what job the example does in its sentence, not just what it is about.",
+   "trap": {
+    "bad": "To list the fields Ericsson studied before chess",
+    "badNote": "Ericsson is named just before the list, so the two seem connected.",
+    "good": "The chess findings apply to other skills",
+    "goodNote": "The list shows how far the conclusions have spread."
+   }
+  },
+  "passage": "R11-P3",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of the curveball in professional baseball",
+   "The techniques pitchers use to hide a curveball from hitters",
+   "The reasons a curveball is only an optical illusion",
+   "The physical and visual explanations for how a curveball behaves"
+  ],
+  "answer": 3,
+  "explanation": "The passage explains the physics of the curve (spin, the Magnus force, speed, air density) and then why batters see a sudden break, so it covers both physical and visual explanations.",
+  "ex": {
+   "hint": "P1 = the ball really curves (air + spin); P2-P3 = physics; P4 = how the eye sees it → physics + perception",
+   "evidence": "the ball really does curve, because of the interaction between a spinning sphere and the surrounding air",
+   "keys": [
+    "the ball really does curve",
+    "spinning sphere and the surrounding air"
+   ],
+   "check": "Read the last sentence of paragraph 1 and the first sentence of each later paragraph.",
+   "why": "The passage explains the physics of the curve (spin, the Magnus force, speed, air density) and then why batters see a sudden break, so it covers both physical and visual explanations.",
+   "ws": [
+    [
+     "The key to the pitch is spin",
+     "paragraphs 2-3 give the physics"
+    ],
+    [
+     "Yet physics alone does not fully explain",
+     "paragraph 4 adds the visual side"
+    ]
+   ],
+   "others": {
+    "0": "Early skeptics are mentioned in one sentence, but the passage does not trace the pitch's history in the sport.",
+    "1": "The passage never discusses hiding the pitch; it explains why the ball bends.",
+    "2": "The passage says the ball really does curve; only the sudden break may be partly an illusion."
+   },
+   "rule": "The main idea covers the whole passage: check that the answer fits every paragraph, not just one.",
+   "trap": {
+    "bad": "The reasons a curveball is only an optical illusion",
+    "badNote": "The word illusion appears in paragraphs 1 and 4, so it feels central.",
+    "good": "Physics + perception of the curveball",
+    "goodNote": "Paragraph 1 says the ball really does curve; the illusion is only part of paragraph 4."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"baffled\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "amused",
+   "puzzled",
+   "injured",
+   "impressed"
+  ],
+  "answer": 1,
+  "explanation": "A pitch that seems to swerve at the last moment confuses hitters, so baffled means puzzled.",
+  "ex": {
+   "hint": "\"baffled hitters\" + a pitch that \"appears to swerve sharply\" → hitters cannot work it out = puzzled",
+   "evidence": "baseball pitchers have baffled hitters with the curveball, a pitch that appears to swerve sharply just before it reaches home plate",
+   "keys": [
+    "baffled hitters",
+    "appears to swerve sharply"
+   ],
+   "check": "Look at what the curveball does to hitters in the rest of the sentence.",
+   "why": "A pitch that seems to swerve at the last moment confuses hitters, so baffled means puzzled.",
+   "ws": [
+    [
+     "appears to swerve sharply",
+     "the pitch is hard to understand or predict"
+    ]
+   ],
+   "others": {
+    "0": "Nothing in the sentence suggests hitters find the pitch funny.",
+    "2": "The pitch confuses hitters; the passage says nothing about anyone being hurt.",
+    "3": "Hitters might admire the pitch, but the sentence stresses that they cannot predict it."
+   },
+   "rule": "For vocabulary questions, replace the word with each option and keep the one that fits the meaning of the whole sentence.",
+   "trap": {
+    "bad": "impressed",
+    "badNote": "A surprising pitch could impress people, so it sounds positive and possible.",
+    "good": "puzzled",
+    "goodNote": "The pitch seems to swerve unexpectedly, so hitters are confused, not admiring."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": "baffled"
+ },
+ {
+  "id": "R11-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"imparts\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "removes",
+   "reveals",
+   "limits",
+   "gives"
+  ],
+  "answer": 3,
+  "explanation": "The snap of the wrist is what makes the ball spin, so it gives the ball its rotation.",
+  "ex": {
+   "hint": "snap of the wrist \"imparts rapid rotation to the ball\" → the wrist puts spin on the ball = gives",
+   "evidence": "a sharp downward snap of the pitcher's wrist imparts rapid rotation to the ball",
+   "keys": [
+    "imparts rapid rotation to the ball"
+   ],
+   "check": "Ask what the wrist does to the ball's rotation: adds it or takes it away?",
+   "why": "The snap of the wrist is what makes the ball spin, so it gives the ball its rotation.",
+   "ws": [
+    [
+     "The key to the pitch is spin",
+     "the wrist is the source of the spin"
+    ],
+    [
+     "rapid rotation",
+     "something the ball receives"
+    ]
+   ],
+   "others": {
+    "0": "The wrist creates spin; it does not take spin away from the ball.",
+    "1": "Nothing hidden is being shown; the ball receives rotation.",
+    "2": "The rotation is described as rapid, so the wrist is not restricting it."
+   },
+   "rule": "Use the logic of the sentence: the subject (the wrist) causes the object (rotation) to go to the ball.",
+   "trap": {
+    "bad": "reveals",
+    "badNote": "Imparts looks like a formal verb for telling or showing information.",
+    "good": "gives",
+    "goodNote": "Here the thing passed on is spin, so imparts = gives or transfers."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": "imparts"
+ },
+ {
+  "id": "R11-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"around with it\" in paragraph 2 refers to",
+  "options": [
+   "a spinning ball",
+   "a thin layer of air",
+   "the pitcher's wrist",
+   "the batter"
+  ],
+  "answer": 0,
+  "explanation": "The ball drags the air, so the air moves around with the ball; it refers to a spinning ball.",
+  "ex": {
+   "hint": "\"A spinning ball drags a thin layer of air around with it\" → the air goes around with the ball",
+   "evidence": "A spinning ball drags a thin layer of air around with it",
+   "keys": [
+    "A spinning ball drags",
+    "around with it"
+   ],
+   "check": "Find the subject that does the dragging; the air is carried around with that thing.",
+   "why": "The ball drags the air, so the air moves around with the ball; it refers to a spinning ball.",
+   "ws": [
+    [
+     "A spinning ball drags",
+     "the subject of the sentence"
+    ],
+    [
+     "around with",
+     "the air moves together with the subject"
+    ]
+   ],
+   "others": {
+    "1": "The layer of air is what is dragged; it cannot be dragged around with itself.",
+    "2": "The wrist appears in the previous sentence and does not drag the air.",
+    "3": "The batter is mentioned only as the direction of the spin, not in this sentence."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun; only one fits both grammar and meaning.",
+   "trap": {
+    "bad": "a thin layer of air",
+    "badNote": "It is the noun closest to the pronoun, so it looks like the natural match.",
+    "good": "a spinning ball",
+    "goodNote": "The ball drags the air around with it (itself)."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": "around with it"
+ },
+ {
+  "id": "R11-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a factor that affects how much a curveball bends?",
+  "options": [
+   "How fast the ball spins",
+   "How heavy the ball is",
+   "How thin the air is",
+   "How long the ball is in the air"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 names spin speed, time in the air and air density; the weight of the ball is not mentioned anywhere.",
+  "ex": {
+   "hint": "P3 lists spin speed, time in the air and air density → weight is never mentioned",
+   "evidence": "The faster the ball spins, the stronger the push, and the longer the pitch stays in the air, the more time the force has to act; curveballs, which are usually thrown more slowly than fastballs, therefore have more time to bend. Air density matters as well. At high altitudes, where the air is thinner, the same pitch breaks noticeably less",
+   "keys": [
+    "The faster the ball spins",
+    "the longer the pitch stays in the air",
+    "Air density matters as well"
+   ],
+   "check": "Find the list of factors in paragraph 3 and tick off each option.",
+   "why": "Paragraph 3 names spin speed, time in the air and air density; the weight of the ball is not mentioned anywhere.",
+   "ws": [
+    [
+     "Several factors determine",
+     "a list of factors follows"
+    ],
+    [
+     "as well",
+     "adds another factor to the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: \"The faster the ball spins, the stronger the push.\"",
+    "2": "Stated: thinner air at high altitudes makes the pitch break less.",
+    "3": "Stated: the longer the pitch stays in the air, the more time the force has to act."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "How thin the air is",
+    "badNote": "The word density may not look like thin at first glance.",
+    "good": "How heavy the ball is",
+    "goodNote": "Density is explained with thinner air; weight is never discussed."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from the passage that",
+  "options": [
+   "a ball without stitches cannot curve at all",
+   "curveballs break more sharply in thin mountain air",
+   "the direction of a ball's spin affects the direction in which it curves",
+   "a pitch thrown faster always curves more than a slower one"
+  ],
+  "answer": 2,
+  "explanation": "Since topspin produces a downward push, the way a ball spins decides which way the Magnus force pushes it, so spin direction affects curve direction.",
+  "ex": {
+   "hint": "topspin → pushed downward; the push goes opposite to the deflected air → a different spin would push a different way",
+   "evidence": "Because a pitch with topspin is pushed downward, moreover, the Magnus force reinforces gravity",
+   "keys": [
+    "a pitch with topspin is pushed downward"
+   ],
+   "check": "Notice that the passage links a particular kind of spin (topspin) to a particular direction (downward).",
+   "why": "Since topspin produces a downward push, the way a ball spins decides which way the Magnus force pushes it, so spin direction affects curve direction.",
+   "ws": [
+    [
+     "topspin",
+     "names one kind of spin"
+    ],
+    [
+     "pushed downward",
+     "gives the direction that this spin causes"
+    ]
+   ],
+   "others": {
+    "0": "Too strong: paragraph 2 says a smooth ball would curve far less, not that it could not curve at all.",
+    "1": "Reversed: paragraph 3 says the pitch breaks noticeably less where the air is thinner.",
+    "3": "Paragraph 3 says the slower curveball has more time to bend, so a faster pitch does not always curve more."
+   },
+   "rule": "An inference must follow from what is stated; reject options that exaggerate (cannot, always) or reverse the passage.",
+   "trap": {
+    "bad": "a ball without stitches cannot curve at all",
+    "badNote": "The passage does say stitches help the ball curve.",
+    "good": "spin direction → curve direction",
+    "goodNote": "Topspin is linked to a downward push, so spin decides the direction."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, measurements show that a curveball",
+  "options": [
+   "moves along a smooth, unbroken curve",
+   "changes direction suddenly near the plate",
+   "travels in a straight line for most of its flight",
+   "curves most during the first half of its flight"
+  ],
+  "answer": 0,
+  "explanation": "The passage says the ball follows a smooth, continuous arc, which is the same as a smooth, unbroken curve.",
+  "ex": {
+   "hint": "\"smooth, continuous arc rather than changing direction abruptly\" → smooth, unbroken curve",
+   "evidence": "Measurements show that the ball follows a smooth, continuous arc rather than changing direction abruptly",
+   "keys": [
+    "smooth, continuous arc"
+   ],
+   "check": "Scan paragraph 4 for the word Measurements.",
+   "why": "The passage says the ball follows a smooth, continuous arc, which is the same as a smooth, unbroken curve.",
+   "ws": [
+    [
+     "rather than",
+     "rejects the idea of a sudden change"
+    ]
+   ],
+   "others": {
+    "1": "This is what hitters feel, but the measurements show the opposite.",
+    "2": "The ball follows an arc; the passage never says it flies straight for most of the way.",
+    "3": "Reversed: the larger part of the sideways movement happens in the second half."
+   },
+   "rule": "For stated detail questions, find the key word in the question, read that sentence, and pick the option that restates it.",
+   "trap": {
+    "bad": "changes direction suddenly near the plate",
+    "badNote": "It matches what hitters describe as \"falling off a table.\"",
+    "good": "a smooth, continuous arc",
+    "goodNote": "The sentence with Measurements says rather than changing direction abruptly."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Tone & attitude",
+  "question": "What is the author's attitude toward the claim that the curveball is an optical illusion?",
+  "options": [
+   "Full agreement, because the ball's path only seems curved",
+   "Firm rejection, because no part of the claim has merit",
+   "Indifference, because the question cannot be settled",
+   "Partial acceptance, because only the sudden break may be illusory"
+  ],
+  "answer": 3,
+  "explanation": "The author says the curve itself is real but that the sudden break batters see may be partly an illusion, so the author accepts only part of the claim.",
+  "ex": {
+   "hint": "P1: the ball really does curve; P4: its most dramatic feature may be partly an illusion → partly right",
+   "evidence": "The curveball, then, is a genuine physical phenomenon whose most dramatic feature may be partly an illusion",
+   "keys": [
+    "genuine physical phenomenon",
+    "may be partly an illusion"
+   ],
+   "check": "Compare paragraph 1 (the ball really curves) with the last sentence of paragraph 4.",
+   "why": "The author says the curve itself is real but that the sudden break batters see may be partly an illusion, so the author accepts only part of the claim.",
+   "ws": [
+    [
+     "then",
+     "introduces the author's conclusion"
+    ],
+    [
+     "partly",
+     "the author limits the claim"
+    ]
+   ],
+   "others": {
+    "0": "The author says the ball really does curve, so the path does not only seem curved.",
+    "1": "The author grants that the dramatic break may be partly an illusion, so the claim is not without merit.",
+    "2": "The author says the matter has been settled by cameras and wind tunnels."
+   },
+   "rule": "For attitude questions, look for the author's own conclusion and for limiting words such as partly, may and nonetheless.",
+   "trap": {
+    "bad": "Firm rejection",
+    "badNote": "Paragraph 1 says the matter is settled, which sounds like a full rejection.",
+    "good": "Partial acceptance",
+    "goodNote": "The last sentence keeps part of the idea: the sudden break may be partly an illusion."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why must a batter rely on peripheral vision as the ball approaches?",
+  "options": [
+   "Because the pitch is thrown too slowly to be seen clearly",
+   "Because the stitches make the spinning ball hard to see",
+   "Because the eye can no longer follow the ball directly",
+   "Because peripheral vision judges motion more accurately"
+  ],
+  "answer": 2,
+  "explanation": "The batter switches to peripheral vision because, near the plate, the eye can no longer track the ball directly.",
+  "ex": {
+   "hint": "\"the eye can no longer follow it directly, and the batter must rely on peripheral vision\" → cause = eye cannot follow directly",
+   "evidence": "as the ball nears the plate, the eye can no longer follow it directly, and the batter must rely on peripheral vision, which judges motion less accurately",
+   "keys": [
+    "the eye can no longer follow it directly",
+    "must rely on peripheral vision"
+   ],
+   "check": "Find the words peripheral vision in paragraph 4 and read what comes just before them.",
+   "why": "The batter switches to peripheral vision because, near the plate, the eye can no longer track the ball directly.",
+   "ws": [
+    [
+     "can no longer",
+     "the reason the batter changes how he or she looks"
+    ],
+    [
+     "less accurately",
+     "describes peripheral vision"
+    ]
+   ],
+   "others": {
+    "0": "Curveballs are slower than fastballs, but the passage never says they are too slow to see.",
+    "1": "The stitches help the ball grip the air; they are not linked to seeing the ball.",
+    "3": "Reversed: peripheral vision judges motion less accurately."
+   },
+   "rule": "For why-questions, find the result in the passage and look for the cause right beside it.",
+   "trap": {
+    "bad": "peripheral vision judges motion more accurately",
+    "badNote": "The option uses the exact words from the passage but flips less to more.",
+    "good": "the eye can no longer follow the ball directly",
+    "goodNote": "The cause comes just before must rely on peripheral vision."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how the curveball was first invented",
+   "how the Magnus force affects balls in other sports",
+   "ways coaches train hitters to deal with curveballs",
+   "why thin air reduces the break of a pitch"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying coaches have changed how they train hitters, so the next paragraph most likely describes that training.",
+  "ex": {
+   "hint": "last words: \"led some coaches to rethink how hitters are trained\" → next: coaches' training methods",
+   "evidence": "an insight that has led some coaches to rethink how hitters are trained",
+   "keys": [
+    "rethink how hitters are trained"
+   ],
+   "check": "Read the very last sentence of the passage; the next paragraph usually develops its final idea.",
+   "why": "The passage ends by saying coaches have changed how they train hitters, so the next paragraph most likely describes that training.",
+   "ws": [
+    [
+     "has led some coaches to rethink",
+     "introduces a new idea that is not yet explained"
+    ]
+   ],
+   "others": {
+    "0": "The pitch's early history is not the focus of the passage, and the ending points to training, not invention.",
+    "1": "Other sports are never mentioned, and the ending does not lead there.",
+    "3": "Thin air was already explained in paragraph 3, so it would not come next."
+   },
+   "rule": "For following-topic questions, take the idea introduced in the last sentence but not yet explained.",
+   "trap": {
+    "bad": "why thin air reduces the break of a pitch",
+    "badNote": "It is a topic from the passage, so it feels familiar.",
+    "good": "ways coaches train hitters",
+    "goodNote": "The last sentence mentions coaches rethinking how hitters are trained."
+   }
+  },
+  "passage": "R11-P4",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The methods archaeologists use to date ancient game boards",
+   "What two ancient board games reveal about the societies that played them",
+   "The religious rituals of ancient Egypt and Mesopotamia",
+   "How the rules of senet changed over many centuries"
+  ],
+  "answer": 1,
+  "explanation": "The passage describes senet and the Royal Game of Ur and explains what they show about belief, contact and exchange, so the main idea is what these two games reveal about the people who played them.",
+  "ex": {
+   "hint": "Last sentence of paragraph 1 names the two games + what boards reveal → main idea",
+   "evidence": "Two games, the Egyptian senet and the Mesopotamian Royal Game of Ur, are documented well enough to illustrate how intimately play could be entwined with other spheres of life.",
+   "keys": [
+    "Two games",
+    "entwined with other spheres of life"
+   ],
+   "check": "Read the end of paragraph 1, where the author states what the rest of the passage will show.",
+   "why": "The passage describes senet and the Royal Game of Ur and explains what they show about belief, contact and exchange, so the main idea is what these two games reveal about the people who played them.",
+   "ws": [
+    [
+     "Two games, the Egyptian senet",
+     "announces the two topics the passage develops"
+    ],
+    [
+     "reveal much about the beliefs",
+     "signals the passage's real focus: what the boards tell us"
+    ]
+   ],
+   "others": {
+    "0": "Dating methods are never explained; the passage gives dates but not how they were found.",
+    "2": "Religion is only one part of paragraph 2; trade and contact in paragraph 4 are not rituals.",
+    "3": "The passage says the rules of senet are unknown, so it cannot trace how they changed."
+   },
+   "rule": "A main-idea answer must cover the whole passage. Check the thesis at the end of paragraph 1 and make sure every paragraph supports the option.",
+   "trap": {
+    "bad": "The religious rituals of ancient Egypt and Mesopotamia",
+    "badNote": "Paragraph 2 talks a lot about the afterlife, so religion seems central.",
+    "good": "What two games reveal about their societies",
+    "goodNote": "Paragraphs 3 and 4 are about the Ur game and cultural exchange, not ritual."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"lavished\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "reluctantly granted",
+   "briefly paid",
+   "generously given",
+   "formally denied"
+  ],
+  "answer": 2,
+  "explanation": "To lavish something is to give it in large, generous amounts. Temples and inscriptions received much attention, while games were thought \"scarcely worth\" it.",
+  "ex": {
+   "hint": "\"attention lavished on temples\" vs. \"scarcely worth\" games → a lot of attention → generously given",
+   "evidence": "Archaeologists once regarded such objects as trivial amusements, scarcely worth the attention lavished on temples and royal inscriptions.",
+   "keys": [
+    "scarcely worth the attention lavished on temples"
+   ],
+   "check": "Compare how much attention games got with how much temples got.",
+   "why": "To lavish something is to give it in large, generous amounts. Temples and inscriptions received much attention, while games were thought \"scarcely worth\" it.",
+   "ws": [
+    [
+     "scarcely worth",
+     "sets up a contrast: little attention for games, much for temples"
+    ]
+   ],
+   "others": {
+    "0": "\"Reluctantly granted\" suggests unwillingness; the sentence implies temples got plenty of willing attention.",
+    "1": "\"Briefly paid\" means little attention, the opposite of the contrast with games.",
+    "3": "\"Formally denied\" means refused, which makes no sense for the attention temples received."
+   },
+   "rule": "For vocabulary questions, use contrast words in the sentence and test each option in the word's place.",
+   "trap": {
+    "bad": "briefly paid",
+    "badNote": "\"Paid attention\" is a common phrase, so \"paid\" looks natural here.",
+    "good": "generously given",
+    "goodNote": "The contrast with \"scarcely worth\" shows temples got a great deal of attention."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": "lavished"
+ },
+ {
+  "id": "R11-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"secular\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "ancient",
+   "costly",
+   "nonreligious",
+   "solitary"
+  ],
+  "answer": 2,
+  "explanation": "\"Although\" contrasts how senet began with what it became: religious. So at first it was a \"secular,\" or nonreligious, pastime.",
+  "ex": {
+   "hint": "\"Although ... secular ... it gradually acquired ... religious\" → contrast → nonreligious",
+   "evidence": "Although senet seems to have begun as a secular pastime, it gradually acquired profound religious connotations.",
+   "keys": [
+    "Although",
+    "secular pastime",
+    "religious connotations"
+   ],
+   "check": "Notice the contrast word \"Although\" and what the game later became.",
+   "why": "\"Although\" contrasts how senet began with what it became: religious. So at first it was a \"secular,\" or nonreligious, pastime.",
+   "ws": [
+    [
+     "Although",
+     "signals contrast between the two halves of the sentence"
+    ],
+    [
+     "gradually acquired",
+     "shows a change from one state to another"
+    ]
+   ],
+   "others": {
+    "0": "\"Ancient\" is true of senet but is not contrasted with \"religious\" in the sentence.",
+    "1": "Nothing in the sentence is about price or cost.",
+    "3": "\"Solitary\" means alone; senet had players who competed, and the contrast is with religion."
+   },
+   "rule": "When a sentence contrasts two ideas, the unknown word often means the opposite of the other side.",
+   "trap": {
+    "bad": "ancient",
+    "badNote": "Senet is described as very old, so \"ancient\" fits the paragraph.",
+    "good": "nonreligious",
+    "goodNote": "The word must be the opposite of \"religious\" after \"Although.\""
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": "secular"
+ },
+ {
+  "id": "R11-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that the rules of senet used today",
+  "options": [
+   "were copied from inscriptions on the walls of royal tombs",
+   "were worked out from a tablet written by a Babylonian scribe",
+   "have remained unchanged since the New Kingdom",
+   "may not match the way the Egyptians actually played"
+  ],
+  "answer": 3,
+  "explanation": "Modern rules are educated guesses because no Egyptian text records the original rules, so they may differ from how the game was really played.",
+  "ex": {
+   "hint": "No text gives the rules + modern rules are \"conjectural reconstructions\" → they may be wrong",
+   "evidence": "Frustratingly, no surviving Egyptian text sets out the rules, so the versions played today are conjectural reconstructions.",
+   "keys": [
+    "no surviving Egyptian text sets out the rules",
+    "conjectural reconstructions"
+   ],
+   "check": "Find what the author says about where today's senet rules come from.",
+   "why": "Modern rules are educated guesses because no Egyptian text records the original rules, so they may differ from how the game was really played.",
+   "ws": [
+    [
+     "conjectural",
+     "based on guesses, not proof"
+    ],
+    [
+     "Frustratingly",
+     "the author regrets a gap in the evidence"
+    ]
+   ],
+   "others": {
+    "0": "The passage says no surviving text gives the rules, so they were not copied from tombs.",
+    "1": "The Babylonian tablet describes the Royal Game of Ur, not senet.",
+    "2": "Since the original rules are unknown, no one can say the rules are unchanged."
+   },
+   "rule": "An inference must follow from the stated facts; reject options that contradict the text or mix up two topics.",
+   "trap": {
+    "bad": "were worked out from a tablet written by a Babylonian scribe",
+    "badNote": "The tablet is mentioned in the passage, right after senet.",
+    "good": "may not match how Egyptians played",
+    "goodNote": "The tablet belongs to the Ur game; senet's rules are only guesses."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention the tomb of Tutankhamun?",
+  "options": [
+   "To give an example of a burial in which senet boards were found",
+   "To explain how the rules of senet were finally discovered",
+   "To show that only kings were permitted to play senet",
+   "To identify the place where senet was first depicted"
+  ],
+  "answer": 0,
+  "explanation": "The author first says boards were placed in burials and then names Tutankhamun's tomb as a specific case where boards were found.",
+  "ex": {
+   "hint": "\"boards were routinely placed in burials ...; several were recovered from the tomb of Tutankhamun\" → example",
+   "evidence": "boards were routinely placed in burials for use in the afterlife; several were recovered from the tomb of Tutankhamun",
+   "keys": [
+    "routinely placed in burials",
+    "several were recovered from the tomb of Tutankhamun"
+   ],
+   "check": "Look at the general statement just before the mention of Tutankhamun.",
+   "why": "The author first says boards were placed in burials and then names Tutankhamun's tomb as a specific case where boards were found.",
+   "ws": [
+    [
+     "routinely",
+     "the practice was common; the tomb is one instance of it"
+    ]
+   ],
+   "others": {
+    "1": "The next sentence says no text gives senet's rules, so the tomb did not reveal them.",
+    "2": "The passage says boards were placed in burials routinely, not that only kings played.",
+    "3": "Early depictions are mentioned in the first sentence of the paragraph, not linked to this tomb."
+   },
+   "rule": "For purpose questions, ask what job the detail does: a famous name after a general claim is usually an example.",
+   "trap": {
+    "bad": "To show that only kings were permitted to play senet",
+    "badNote": "Tutankhamun was a king, so the mention seems to be about royalty.",
+    "good": "An example of a burial with boards",
+    "goodNote": "The general point is about burials; the king's tomb illustrates it."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"it\" in the phrase \"that it was\" in paragraph 3 refers to",
+  "options": [
+   "the tablet",
+   "the British Museum",
+   "the track",
+   "the game"
+  ],
+  "answer": 3,
+  "explanation": "Only a game can be \"a race game\"; the sentence before it mentions \"a version of the game,\" which is what \"it\" points back to.",
+  "ex": {
+   "hint": "\"described a version of the game ... concluded that it was a race game\" → it = the game",
+   "evidence": "Drawing on this text, scholars have concluded that it was a race game in which opponents moved pieces along a fixed track",
+   "keys": [
+    "it was a race game"
+   ],
+   "check": "Put each option in place of \"it\" and see which one can be \"a race game.\"",
+   "why": "Only a game can be \"a race game\"; the sentence before it mentions \"a version of the game,\" which is what \"it\" points back to.",
+   "ws": [
+    [
+     "a version of the game",
+     "the nearest noun that fits \"a race game\""
+    ],
+    [
+     "Drawing on this text",
+     "the tablet is the source of the conclusion, not its subject"
+    ]
+   ],
+   "others": {
+    "0": "The tablet is the text scholars drew on; a tablet cannot be a race game.",
+    "1": "The museum employed the curator; it is not what was described.",
+    "2": "The track is part of the game, mentioned after the pronoun; it is not itself a race game."
+   },
+   "rule": "For reference questions, substitute each option for the pronoun and keep the one that makes sense with the rest of the clause.",
+   "trap": {
+    "bad": "the tablet",
+    "badNote": "\"This text\" is the noun closest before \"it.\"",
+    "good": "the game",
+    "goodNote": "The tablet is what scholars used; the game is what they concluded about."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": "that it was"
+ },
+ {
+  "id": "R11-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a feature of the finest board from Ur?",
+  "options": [
+   "Inlays of lapis lazuli",
+   "A total of twenty squares",
+   "Decoration with shell",
+   "Playing pieces carved from ivory"
+  ],
+  "answer": 3,
+  "explanation": "The board's shell, lapis lazuli and twenty squares are all listed, but the passage never mentions ivory playing pieces.",
+  "ex": {
+   "hint": "List: shell + red limestone + lapis lazuli + twenty squares; ivory pieces not listed → NOT",
+   "evidence": "the finest of these boards is inlaid with shell, red limestone, and lapis lazuli and divided into twenty squares",
+   "keys": [
+    "shell",
+    "lapis lazuli",
+    "twenty squares"
+   ],
+   "check": "Find the sentence describing the finest board and tick off each option.",
+   "why": "The board's shell, lapis lazuli and twenty squares are all listed, but the passage never mentions ivory playing pieces.",
+   "ws": [
+    [
+     "inlaid with",
+     "introduces the list of materials"
+    ],
+    [
+     "divided into",
+     "introduces the layout of the board"
+    ]
+   ],
+   "others": {
+    "0": "Lapis lazuli is listed as one of the inlays.",
+    "1": "The board is \"divided into twenty squares.\"",
+    "2": "Shell is listed as one of the inlays."
+   },
+   "rule": "For NOT/EXCEPT questions, find each option in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "A total of twenty squares",
+    "badNote": "Senet had thirty squares, so readers may think twenty is wrong for Ur.",
+    "good": "Playing pieces carved from ivory",
+    "goodNote": "Twenty squares is stated for Ur; ivory appears nowhere in the passage."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, twenty-square boards have been found",
+  "options": [
+   "only in the royal cemetery at Ur",
+   "at sites from the eastern Mediterranean to the Indian subcontinent",
+   "mainly in the tombs of Egyptian kings",
+   "in the same places as the oldest senet boards"
+  ],
+  "answer": 1,
+  "explanation": "The passage directly says these boards were found at widely scattered sites between the eastern Mediterranean and the Indian subcontinent.",
+  "ex": {
+   "hint": "\"turned up at sites scattered from the eastern Mediterranean to the Indian subcontinent\"",
+   "evidence": "Twenty-square boards have turned up at sites scattered from the eastern Mediterranean to the Indian subcontinent",
+   "keys": [
+    "from the eastern Mediterranean to the Indian subcontinent"
+   ],
+   "check": "Scan paragraph 4 for \"Twenty-square boards\" and read where they were found.",
+   "why": "The passage directly says these boards were found at widely scattered sites between the eastern Mediterranean and the Indian subcontinent.",
+   "ws": [
+    [
+     "scattered",
+     "many places, spread far apart"
+    ],
+    [
+     "their mobility",
+     "the games traveled widely"
+    ]
+   ],
+   "others": {
+    "0": "\"Scattered\" sites across a wide region contradict \"only\" at Ur.",
+    "2": "The passage mentions game boxes in Egypt, not that the boards were mainly in kings' tombs.",
+    "3": "The passage never says where the oldest senet boards were found or compares locations."
+   },
+   "rule": "For stated-detail questions, scan for the key words of the question and match the option to the sentence.",
+   "trap": {
+    "bad": "only in the royal cemetery at Ur",
+    "badNote": "Ur is where the famous boards were dug up, so it is remembered.",
+    "good": "Across a wide region",
+    "goodNote": "Paragraph 4 stresses spread: \"scattered\" and \"mobility.\""
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
+ },
+ {
+  "id": "R11-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"supplanting\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "replacing",
+   "imitating",
+   "outlasting",
+   "improving"
+  ],
+  "answer": 0,
+  "explanation": "Because the boxes carry both senet and the twenty-square game, the new game did not take senet's place; to supplant is to replace.",
+  "ex": {
+   "hint": "foreign game absorbed \"without supplanting the older one\" → boxes hold both → without replacing it",
+   "evidence": "suggesting that the foreign game was absorbed into Egyptian leisure without supplanting the older one",
+   "keys": [
+    "without supplanting the older one"
+   ],
+   "check": "Remember that the boxes have both games, one on each face.",
+   "why": "Because the boxes carry both senet and the twenty-square game, the new game did not take senet's place; to supplant is to replace.",
+   "ws": [
+    [
+     "on one face ... on the other",
+     "both games existed side by side"
+    ],
+    [
+     "absorbed into",
+     "the foreign game was added, not swapped in"
+    ]
+   ],
+   "others": {
+    "1": "\"Imitating\" means copying; the point is whether senet survived, not whether it was copied.",
+    "2": "\"Outlasting\" means surviving longer; the sentence is about taking another's place.",
+    "3": "\"Improving\" means making better; nothing suggests the new game changed senet."
+   },
+   "rule": "For vocabulary questions, use the facts around the word (here, boxes with two games) to test each option.",
+   "trap": {
+    "bad": "outlasting",
+    "badNote": "The sentence compares a foreign game and an \"older one,\" suggesting time.",
+    "good": "replacing",
+    "goodNote": "Both games sit on the same box, so neither replaced the other."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": "supplanting"
+ },
+ {
+  "id": "R11-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author compare a game's rules with a decorative motif in paragraph 4?",
+  "options": [
+   "To argue that games were more valuable than decorated pottery",
+   "To show that decorative motifs were rarely copied between cultures",
+   "To explain why the spread of a game indicates close contact between peoples",
+   "To suggest that ancient games had no fixed rules at all"
+  ],
+  "answer": 2,
+  "explanation": "A motif can be copied just by seeing it, but rules must be taught person to person, so a game that spreads shows that people were in real, ongoing contact.",
+  "ex": {
+   "hint": "rules \"must be taught by one player to another\" → spread \"presupposes sustained interaction\"",
+   "evidence": "Because a game's rules, unlike a decorative motif, must be taught by one player to another, the diffusion of a game presupposes sustained interaction among merchants, soldiers, and envoys.",
+   "keys": [
+    "unlike a decorative motif",
+    "must be taught by one player to another",
+    "presupposes sustained interaction"
+   ],
+   "check": "Follow the \"Because ...\" clause to the conclusion it supports.",
+   "why": "A motif can be copied just by seeing it, but rules must be taught person to person, so a game that spreads shows that people were in real, ongoing contact.",
+   "ws": [
+    [
+     "unlike",
+     "sets up the contrast between copying a design and learning rules"
+    ],
+    [
+     "Because",
+     "the comparison is a reason for the conclusion"
+    ],
+    [
+     "presupposes",
+     "the spread requires something before it: contact"
+    ]
+   ],
+   "others": {
+    "0": "The author compares how things spread, not which objects were more valuable.",
+    "1": "The author does not claim motifs were rarely copied; the contrast is that they need no teaching.",
+    "3": "The sentence says rules must be taught, which assumes games did have fixed rules."
+   },
+   "rule": "When the author makes a comparison, ask what conclusion it supports; the purpose is usually the point after \"Because\" or \"so.\"",
+   "trap": {
+    "bad": "To argue that games were more valuable than decorated pottery",
+    "badNote": "Paragraph 4 opens with what makes games \"valuable to historians.\"",
+    "good": "The spread of a game shows close contact",
+    "goodNote": "The comparison leads to \"sustained interaction,\" not to value."
+   }
+  },
+  "passage": "R11-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -27578,6 +29978,56 @@ const lrPassages = {
    "Finally, the brain integrates these chemical signals with information from the other senses, and the resulting perception is remarkably susceptible to expectation. In several well-known experiments, tasters served white wine tinted red with a flavorless dye described it in terms ordinarily reserved for red wines. Such findings suggest that flavor is less a direct readout of the chemistry of food than an inference the brain constructs from converging, and occasionally misleading, cues. For researchers, this malleability is both an obstacle and an opportunity, since it complicates the measurement of flavor while pointing toward ways of making healthier foods more appealing."
   ],
   "n": 5
+ },
+ "R11-P1": {
+  "title": "The invention of basketball",
+  "paragraphs": [
+   "Unlike most sports, which developed gradually over centuries, basketball can be traced to a single person and a single winter. In December 1891, James Naismith, an instructor at a YMCA training school in Springfield, Massachusetts, was given a difficult assignment. During the cold winters, students grew restless when they could not play outdoor sports, and the indoor exercises they did instead, such as marching and gymnastics, seemed dull to them. The head of the department asked Naismith to invent a game that could be played indoors and would hold the students' interest.",
+   "Naismith first noticed that football and rugby involved rough tackling, which would be dangerous on a hard gymnasium floor. To reduce physical contact, he decided that players could not run while holding the ball; instead, they would have to pass it to teammates. He also placed the goal high above the players' heads, so that scoring would depend on accuracy rather than force. A janitor could not find the square boxes Naismith requested, so he brought two old peach baskets instead, and these were nailed to a railing about ten feet above the floor.",
+   "Naismith wrote thirteen basic rules. The first game was played with a soccer ball, and it was far from smooth. Because the baskets still had bottoms, someone had to climb up and retrieve the ball each time a player scored. Nevertheless, the students enjoyed the new game enormously. Over the next two decades, the baskets were replaced by metal hoops, the nets were opened at the bottom, and players learned to bounce the ball while moving, a skill now called dribbling.",
+   "The spread of basketball was remarkably rapid. Graduates of the training school carried it to YMCA branches across the country and abroad, and colleges soon formed teams. Women began playing almost immediately; Senda Berenson, a teacher at Smith College, adapted the rules for her students in 1892. By 1936, basketball had become an official Olympic sport, and Naismith himself was present to see it. What had begun as a solution to a winter problem had become a game played around the world."
+  ],
+  "n": 1
+ },
+ "R11-P2": {
+  "title": "The Revival of the Modern Olympic Games",
+  "paragraphs": [
+   "For more than a thousand years, athletes from across the Greek world gathered every four years at Olympia, in southern Greece, to compete in a festival honoring the god Zeus. The ancient Olympic Games included footraces, wrestling, boxing, and chariot racing, and the victors were rewarded with simple crowns of olive leaves. After Greece came under Roman rule, however, the festival slowly lost its importance, and it came to an end in the late fourth century A.D. For many centuries afterward, the Games survived only in the pages of classical literature.",
+   "Interest in the ancient festival returned in the nineteenth century, when archaeologists began to uncover the ruins of Olympia and educated Europeans grew fascinated with Greek culture. Several small \"Olympic\" contests were held during this period, including yearly games in the English village of Much Wenlock and a series of national competitions in Greece. These events, however, remained local or national affairs.",
+   "The man who turned the idea into an international movement was Pierre de Coubertin, a French aristocrat who cared deeply about education. Coubertin believed that French schools neglected physical training, and he admired the way English schools used team sports to build character. He became convinced that regular international competition could improve the health of young people and encourage friendship among nations. In 1894 he invited delegates from a number of countries to a congress in Paris, where they agreed to found the International Olympic Committee and to hold the first modern Games two years later in Athens, a choice that honored the festival's Greek origins.",
+   "The Athens Games of 1896 were modest by today's standards. Only a few hundred athletes took part, nearly all of them from Europe and the United States, and no women were allowed to compete. Nevertheless, the event was a remarkable success. Large crowds filled the restored marble stadium, and Greek spectators were overjoyed when a local water carrier, Spyridon Louis, won the marathon, a new race inspired by an ancient legend. The Games that followed in Paris and St. Louis were poorly organized and overshadowed by world's fairs, yet Coubertin's creation survived its difficult early years."
+  ],
+  "n": 2
+ },
+ "R11-P3": {
+  "title": "Chess and the Psychology of Expertise",
+  "paragraphs": [
+   "For centuries, chess has been regarded as a test of pure intelligence, and strong players were assumed to have extraordinary powers of calculation. It seemed natural to suppose that a grandmaster simply examines many more possible moves than a beginner. In the twentieth century, however, psychologists began to study chess players systematically, and their findings challenged this popular assumption. Because the game has a precise rating system and a vast written record of games, chess became an ideal laboratory for investigating how expertise develops.",
+   "One of the pioneers of this research was the Dutch psychologist Adriaan de Groot, who asked players of different strengths to think aloud while deciding on a move. To his surprise, the masters did not consider noticeably more possibilities than the weaker players did. What distinguished them was the quality of the moves they examined: the best players seemed to notice promising options almost at once, while ignoring poor ones that weaker players wasted time analyzing. De Groot also found that masters could reconstruct a position from an actual game with remarkable accuracy after viewing it for only a few seconds.",
+   "In the 1970s, the researchers William Chase and Herbert Simon extended this work. They confirmed that experts recalled positions from real games far better than novices, but they added a crucial test: pieces placed randomly on the board. When the arrangements were random, the experts' advantage largely disappeared. This result suggested that the masters' memory was not exceptional in general. Instead, they had stored a huge number of familiar patterns, or \"chunks,\" such as a typical pawn structure, a common attacking formation, or the group of pieces that usually shelters a castled king. Recognizing a chunk allowed a player to encode several pieces as a single unit, and each familiar pattern also brought to mind the plans and moves normally associated with it.",
+   "If expertise depends on an enormous store of patterns, then it cannot be acquired quickly. Later studies found that even talented players typically needed around a decade of intense study before reaching the top level. The psychologist K. Anders Ericsson argued that what matters is not merely the number of hours spent playing but \"deliberate practice,\" such as analyzing the games of masters and working on specific weaknesses. These conclusions have spread far beyond chess, influencing how researchers think about skill in fields as diverse as medicine, music, and sports."
+  ],
+  "n": 3
+ },
+ "R11-P4": {
+  "title": "The physics of the curveball",
+  "paragraphs": [
+   "For over a century, baseball pitchers have baffled hitters with the curveball, a pitch that appears to swerve sharply just before it reaches home plate. Early skeptics insisted that a thrown ball could not change course in midair and that the curve was merely an optical illusion. High-speed cameras and wind tunnels have since settled the matter: the ball really does curve, because of the interaction between a spinning sphere and the surrounding air.",
+   "The key to the pitch is spin. At release, a sharp downward snap of the pitcher's wrist imparts rapid rotation to the ball, typically with its top turning forward, toward the batter. A spinning ball drags a thin layer of air around with it and deflects the air flowing past to one side. As Newton's third law requires, the air pushes back on the ball in the opposite direction. This sideways push is called the Magnus force, after the nineteenth-century German physicist who investigated it. The raised stitches on a baseball help its surface grip the air, so a smooth ball would curve far less.",
+   "Several factors determine how much a curveball bends. The faster the ball spins, the stronger the push, and the longer the pitch stays in the air, the more time the force has to act; curveballs, which are usually thrown more slowly than fastballs, therefore have more time to bend. Air density matters as well. At high altitudes, where the air is thinner, the same pitch breaks noticeably less, a fact that has long frustrated pitchers in mountain cities. Because a pitch with topspin is pushed downward, moreover, the Magnus force reinforces gravity, causing the ball to drop more steeply than a batter expects.",
+   "Yet physics alone does not fully explain why hitters describe the pitch as \"falling off a table.\" Measurements show that the ball follows a smooth, continuous arc rather than changing direction abruptly. Because the sideways displacement accumulates over time, however, the larger part of it occurs during the second half of the flight, when the batter has little time to react. The sense of a sudden break may also arise partly in the visual system itself: as the ball nears the plate, the eye can no longer follow it directly, and the batter must rely on peripheral vision, which judges motion less accurately. The curveball, then, is a genuine physical phenomenon whose most dramatic feature may be partly an illusion, an insight that has led some coaches to rethink how hitters are trained."
+  ],
+  "n": 4
+ },
+ "R11-P5": {
+  "title": "Board Games in the Ancient World",
+  "paragraphs": [
+   "Long before chess existed, peoples of the ancient Near East were moving pieces across marked boards. Archaeologists once regarded such objects as trivial amusements, scarcely worth the attention lavished on temples and royal inscriptions. That view has shifted, however, because surviving boards reveal much about the beliefs and long-distance contacts of the societies that produced them. Two games, the Egyptian senet and the Mesopotamian Royal Game of Ur, are documented well enough to illustrate how intimately play could be entwined with other spheres of life.",
+   "Senet, whose name is usually translated as \"passing,\" is among the oldest board games known; depictions of it appear in some of the earliest Egyptian tombs. Its board had thirty squares in three rows of ten, and moves were set by throws of casting sticks. Although senet seems to have begun as a secular pastime, it gradually acquired profound religious connotations. By the New Kingdom, progress across the board was thought to mirror the soul's perilous journey through the underworld, and boards were routinely placed in burials for use in the afterlife; several were recovered from the tomb of Tutankhamun. Frustratingly, no surviving Egyptian text sets out the rules, so the versions played today are conjectural reconstructions.",
+   "The Royal Game of Ur takes its name from the royal cemetery at Ur, in southern Mesopotamia, where the British archaeologist Leonard Woolley unearthed several exquisite boards in the 1920s. Dating to the middle of the third millennium B.C., the finest of these boards is inlaid with shell, red limestone, and lapis lazuli and divided into twenty squares; players threw pyramid-shaped dice. For decades the game's rules remained as obscure as those of senet. Then a British Museum curator deciphered a much later cuneiform tablet in which a Babylonian scribe described a version of the game. Drawing on this text, scholars have concluded that it was a race game in which opponents moved pieces along a fixed track.",
+   "To historians, these games are valuable for their mobility. Twenty-square boards have turned up at sites scattered from the eastern Mediterranean to the Indian subcontinent, and in Egypt some game boxes bear a senet grid on one face and a twenty-square track on the other, suggesting that the foreign game was absorbed into Egyptian leisure without supplanting the older one. Because a game's rules, unlike a decorative motif, must be taught by one player to another, the diffusion of a game presupposes sustained interaction among merchants, soldiers, and envoys. Ancient boards thus offer tangible evidence of cultural exchange that written records rarely acknowledge."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -28219,6 +30669,64 @@ const readingPackages = [
    "R10-P5-08",
    "R10-P5-09",
    "R10-P5-10"
+  ]
+ },
+ {
+  "id": 311,
+  "label": "Reading 11",
+  "name": "Reading 11 — Sports & Games",
+  "section": "reading",
+  "questionIds": [
+   "R11-P1-01",
+   "R11-P1-02",
+   "R11-P1-03",
+   "R11-P1-04",
+   "R11-P1-05",
+   "R11-P1-06",
+   "R11-P1-07",
+   "R11-P1-08",
+   "R11-P1-09",
+   "R11-P1-10",
+   "R11-P2-01",
+   "R11-P2-02",
+   "R11-P2-03",
+   "R11-P2-04",
+   "R11-P2-05",
+   "R11-P2-06",
+   "R11-P2-07",
+   "R11-P2-08",
+   "R11-P2-09",
+   "R11-P2-10",
+   "R11-P3-01",
+   "R11-P3-02",
+   "R11-P3-03",
+   "R11-P3-04",
+   "R11-P3-05",
+   "R11-P3-06",
+   "R11-P3-07",
+   "R11-P3-08",
+   "R11-P3-09",
+   "R11-P3-10",
+   "R11-P4-01",
+   "R11-P4-02",
+   "R11-P4-03",
+   "R11-P4-04",
+   "R11-P4-05",
+   "R11-P4-06",
+   "R11-P4-07",
+   "R11-P4-08",
+   "R11-P4-09",
+   "R11-P4-10",
+   "R11-P5-01",
+   "R11-P5-02",
+   "R11-P5-03",
+   "R11-P5-04",
+   "R11-P5-05",
+   "R11-P5-06",
+   "R11-P5-07",
+   "R11-P5-08",
+   "R11-P5-09",
+   "R11-P5-10"
   ]
  }
 ];
