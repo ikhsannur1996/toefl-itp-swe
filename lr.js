@@ -31653,6 +31653,2416 @@ const lrQuestions = [
   },
   "passage": "R12-P5",
   "highlight": null
+ },
+ {
+  "id": "R13-P1-01",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of windmills that were used on farms",
+   "The reasons wind power costs less than other energy",
+   "The ways engineers design the wings of airplanes",
+   "How the parts of a wind turbine work together to make electricity"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 says a turbine has parts that work together to turn wind energy into usable power, and paragraphs 2-4 describe the blades, the nacelle and generator, and the features that help it capture energy.",
+  "ex": {
+   "hint": "Topic sentence at the end of paragraph 1 → parts of a turbine work together to turn wind into electricity",
+   "evidence": "it contains several parts that work together to change the energy of the wind into a form that homes and businesses can use",
+   "keys": [
+    "several parts that work together",
+    "change the energy of the wind"
+   ],
+   "check": "Read the last sentence of paragraph 1, then check that each later paragraph describes one stage of the process.",
+   "why": "Paragraph 1 says a turbine has parts that work together to turn wind energy into usable power, and paragraphs 2-4 describe the blades, the nacelle and generator, and the features that help it capture energy.",
+   "ws": [
+    [
+     "several parts that work together",
+     "announces the topic of the whole passage"
+    ],
+    [
+     "The turning rotor",
+     "paragraph 3 continues the step-by-step process"
+    ]
+   ],
+   "others": {
+    "0": "Too narrow: old windmills appear only in the first two sentences as background.",
+    "1": "The passage never compares the cost of wind power with other energy sources.",
+    "2": "Airplane wings are mentioned only once, to describe the shape of the blades."
+   },
+   "rule": "The main idea covers the whole passage, not one detail; the topic sentence is often at the end of the first paragraph.",
+   "trap": {
+    "bad": "The history of windmills",
+    "badNote": "The passage opens with windmills, so the first words seem to name the topic.",
+    "good": "How a turbine's parts make electricity",
+    "goodNote": "Paragraphs 2, 3 and 4 all explain parts and steps of the modern turbine."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P1-02",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"performs\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "avoids",
+   "repairs",
+   "measures",
+   "carries out"
+  ],
+  "answer": 3,
+  "explanation": "A turbine does the job of producing electricity, so \"performs\" means carries out.",
+  "ex": {
+   "hint": "\"performs a different job\" = does a job → carries out",
+   "evidence": "a modern version of the windmill, called a wind turbine, performs a different job: it produces electricity",
+   "keys": [
+    "performs a different job",
+    "it produces electricity"
+   ],
+   "check": "Look at the object of the verb: a turbine \"performs\" a job.",
+   "why": "A turbine does the job of producing electricity, so \"performs\" means carries out.",
+   "ws": [
+    [
+     "performs a different job",
+     "a job is something you do"
+    ],
+    [
+     "it produces electricity",
+     "the colon explains the job being done"
+    ]
+   ],
+   "others": {
+    "0": "The turbine does the job of making electricity; it does not avoid it.",
+    "1": "Nothing in the sentence is being fixed or repaired.",
+    "2": "\"Measures\" appears in paragraph 4 about sensors, not about the turbine's job."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that leaves the meaning of the sentence unchanged.",
+   "trap": {
+    "bad": "measures",
+    "badNote": "The word \"measure\" appears elsewhere in the passage, so it looks familiar.",
+    "good": "carries out",
+    "goodNote": "\"A wind turbine carries out a different job\" keeps the meaning exactly."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": "performs"
+ },
+ {
+  "id": "R13-P1-03",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"visible\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "heavy",
+   "delicate",
+   "noticeable",
+   "useful"
+  ],
+  "answer": 2,
+  "explanation": "The blades are the parts people see most easily on a turbine, so \"visible\" means noticeable or easy to see.",
+  "ex": {
+   "hint": "\"most visible parts\" = the parts you see first → noticeable",
+   "evidence": "The most visible parts of a turbine are its blades",
+   "keys": [
+    "most visible parts"
+   ],
+   "check": "Think about what makes the blades stand out when you look at a turbine.",
+   "why": "The blades are the parts people see most easily on a turbine, so \"visible\" means noticeable or easy to see.",
+   "ws": [
+    [
+     "most visible",
+     "the parts that are easiest to see"
+    ],
+    [
+     "from a distance",
+     "paragraph 1 already talks about how a turbine looks"
+    ]
+   ],
+   "others": {
+    "0": "The sentence says nothing about the weight of the blades.",
+    "1": "Nothing suggests the blades are fragile or easily broken.",
+    "3": "The blades are useful, but the word describes how easily they are seen, not their value."
+   },
+   "rule": "For vocabulary in context, replace the word with each option and keep the one that leaves the meaning of the sentence unchanged.",
+   "trap": {
+    "bad": "useful",
+    "badNote": "Blades really are important parts, so a word about value seems to fit.",
+    "good": "noticeable",
+    "goodNote": "\"The most noticeable parts of a turbine are its blades\" keeps the meaning."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": "visible"
+ },
+ {
+  "id": "R13-P1-04",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "the blades",
+   "the sails",
+   "the old windmills",
+   "the wings"
+  ],
+  "answer": 0,
+  "explanation": "The previous sentence says the blades are not flat, and \"Instead\" introduces what the blades are like: they are shaped like airplane wings.",
+  "ex": {
+   "hint": "\"they are shaped much like the wings\" → the blades are shaped like wings",
+   "evidence": "The blades are not flat like the sails of old windmills. Instead, they are shaped much like the wings of an airplane.",
+   "keys": [
+    "The blades are not flat",
+    "they are shaped"
+   ],
+   "check": "Go back to the sentence before and find the plural noun that \"Instead\" contrasts.",
+   "why": "The previous sentence says the blades are not flat, and \"Instead\" introduces what the blades are like: they are shaped like airplane wings.",
+   "ws": [
+    [
+     "Instead",
+     "gives the opposite description of the same subject, the blades"
+    ],
+    [
+     "The blades",
+     "the subject of the sentence before"
+    ]
+   ],
+   "others": {
+    "1": "The sails are the flat things the blades are compared with, not the things shaped like wings.",
+    "2": "The old windmills are only mentioned to describe their sails.",
+    "3": "Something cannot be shaped like itself; the wings are what \"they\" are compared to."
+   },
+   "rule": "For reference questions, put each option in place of the pronoun; the right one makes sense and usually is the subject of the nearby earlier sentence.",
+   "trap": {
+    "bad": "the sails",
+    "badNote": "\"The sails\" is the nearest plural noun before the pronoun.",
+    "good": "the blades",
+    "goodNote": "\"Instead, the blades are shaped like wings\" completes the contrast with \"The blades are not flat\"."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": "they are shaped"
+ },
+ {
+  "id": "R13-P1-05",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "How does the author explain the shape of the turbine blades in paragraph 2?",
+  "options": [
+   "By giving the exact measurements of a typical blade",
+   "By listing the materials that blades are made from",
+   "By comparing the blades with something familiar, the wings of an airplane",
+   "By contrasting the speed of a turbine with the speed of an airplane"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 2 does not give sizes or materials; it describes the blades' shape by comparing them with airplane wings, a shape readers already know, and then uses that shape to explain lift.",
+  "ex": {
+   "hint": "\"shaped much like the wings of an airplane\" → a comparison with a familiar object",
+   "evidence": "Instead, they are shaped much like the wings of an airplane.",
+   "keys": [
+    "shaped much like",
+    "the wings of an airplane"
+   ],
+   "check": "Find the sentence in paragraph 2 about the blades' shape and ask what method the author uses: numbers, a list, or a comparison.",
+   "why": "Paragraph 2 does not give sizes or materials; it describes the blades' shape by comparing them with airplane wings, a shape readers already know, and then uses that shape to explain lift.",
+   "ws": [
+    [
+     "shaped much like",
+     "signals a comparison"
+    ],
+    [
+     "Instead",
+     "the author sets the new shape against flat windmill sails"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 2 gives no measurements of any blade.",
+    "1": "The passage never says what blades are made of.",
+    "3": "Airplane wings are used only to describe shape; no speeds are compared."
+   },
+   "rule": "For organization questions, ask how the author presents the information: with an example, a comparison, a contrast, a list, numbers or a sequence.",
+   "trap": {
+    "bad": "contrasting the speed of a turbine with an airplane",
+    "badNote": "The word \"airplane\" appears in the paragraph, so an option that mentions it looks right.",
+    "good": "comparing the blades with airplane wings",
+    "goodNote": "\"Shaped much like\" shows the method is a comparison of shape."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": "the wings of an airplane"
+ },
+ {
+  "id": "R13-P1-06",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 3, all of the following are housed in the nacelle EXCEPT",
+  "options": [
+   "the shaft",
+   "a battery",
+   "the gearbox",
+   "the generator"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 3 lists the shaft, the gearbox, and the generator as parts in the nacelle; a battery is never mentioned anywhere in the passage.",
+  "ex": {
+   "hint": "List in paragraph 3: shaft, gearbox, generator → a battery is not mentioned",
+   "evidence": "The nacelle houses the main working parts of the machine, including the shaft, the gearbox, and the generator.",
+   "keys": [
+    "the shaft, the gearbox, and the generator"
+   ],
+   "check": "Find the sentence that lists what the nacelle houses and tick off each option.",
+   "why": "Paragraph 3 lists the shaft, the gearbox, and the generator as parts in the nacelle; a battery is never mentioned anywhere in the passage.",
+   "ws": [
+    [
+     "houses",
+     "introduces what is inside the nacelle"
+    ],
+    [
+     "including",
+     "a list of items follows"
+    ]
+   ],
+   "others": {
+    "0": "The shaft is listed as a part in the nacelle.",
+    "2": "The gearbox is listed as a part in the nacelle.",
+    "3": "The generator is listed as a part in the nacelle."
+   },
+   "rule": "For NOT/EXCEPT questions, find the three options that are stated; the remaining one is the answer.",
+   "trap": {
+    "bad": "the generator",
+    "badNote": "The generator seems separate because the electricity leaves it and travels down the tower.",
+    "good": "a battery",
+    "goodNote": "Electricity goes straight to the cables and grid; no battery is named."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P1-07",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that a generator",
+  "options": [
+   "turns more slowly than the blades of a turbine",
+   "is placed at the bottom of the tower",
+   "works best when its shaft spins faster than the rotor",
+   "is turned directly by the blades in every turbine"
+  ],
+  "answer": 2,
+  "explanation": "A gearbox is used because the blades are slow and the shaft that drives the generator must spin fast, so a generator works better at a higher speed than the rotor's.",
+  "ex": {
+   "hint": "Blades turn slowly → gearbox speeds up the shaft → the generator needs fast spinning",
+   "evidence": "The blades of a large turbine turn rather slowly, so many turbines use a gearbox to increase the speed of the shaft. The fast-spinning shaft then drives the generator.",
+   "keys": [
+    "turn rather slowly",
+    "increase the speed of the shaft",
+    "The fast-spinning shaft then drives the generator"
+   ],
+   "check": "Ask why engineers would add a gearbox between the slow rotor and the generator.",
+   "why": "A gearbox is used because the blades are slow and the shaft that drives the generator must spin fast, so a generator works better at a higher speed than the rotor's.",
+   "ws": [
+    [
+     "so",
+     "shows the gearbox is a result of the slow blades"
+    ],
+    [
+     "fast-spinning",
+     "the generator is driven by a faster shaft"
+    ]
+   ],
+   "others": {
+    "0": "The opposite: the gearbox makes the shaft that drives the generator faster than the blades.",
+    "1": "The generator is in the nacelle, which sits on top of the tower.",
+    "3": "Many turbines use a gearbox between the blades and the generator, so the blades do not turn it directly in every turbine."
+   },
+   "rule": "An inference is not stated directly but must follow from the passage; it never contradicts a stated fact.",
+   "trap": {
+    "bad": "turns more slowly than the blades",
+    "badNote": "The word \"slowly\" appears in the sentence, so it is easy to attach it to the wrong part.",
+    "good": "needs a faster shaft",
+    "goodNote": "The gearbox exists only to make the shaft spin faster for the generator."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P1-08",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what produces the electric current inside the generator?",
+  "options": [
+   "Magnets and coils of wire moving past each other",
+   "Air moving faster across one side of a blade",
+   "A gearbox that slows down the shaft",
+   "Cables that run down inside the tower"
+  ],
+  "answer": 0,
+  "explanation": "The passage states directly that the motion of magnets and coils of wire past each other produces the current.",
+  "ex": {
+   "hint": "\"magnets and coils of wire move past each other, and this motion produces an electric current\"",
+   "evidence": "Inside the generator, magnets and coils of wire move past each other, and this motion produces an electric current.",
+   "keys": [
+    "magnets and coils of wire move past each other",
+    "produces an electric current"
+   ],
+   "check": "Scan paragraph 3 for the words \"electric current\".",
+   "why": "The passage states directly that the motion of magnets and coils of wire past each other produces the current.",
+   "ws": [
+    [
+     "this motion produces",
+     "links the moving magnets and coils to the current"
+    ]
+   ],
+   "others": {
+    "1": "Air moving faster over a blade creates lift, which turns the rotor, not the current.",
+    "2": "The gearbox increases the speed of the shaft; it does not slow it.",
+    "3": "The cables only carry the electricity after it is produced."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and read that sentence carefully.",
+   "trap": {
+    "bad": "Air moving faster across a blade",
+    "badNote": "It is a real step in the process, but it explains lift, not the current.",
+    "good": "Magnets and coils moving",
+    "goodNote": "The sentence that names the current names this motion as its cause."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P1-09",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, why are turbines mounted on tall towers?",
+  "options": [
+   "To keep the blades away from birds",
+   "To make the nacelle easier to repair",
+   "To let the sensors see farther",
+   "To reach winds that are stronger and steadier"
+  ],
+  "answer": 3,
+  "explanation": "The sentence gives the reason directly: winds are stronger and steadier high above the ground.",
+  "ex": {
+   "hint": "\"Because winds are generally stronger and steadier high above the ground\" → reason for tall towers",
+   "evidence": "Because winds are generally stronger and steadier high above the ground, turbines are mounted on tall towers.",
+   "keys": [
+    "Because winds are generally stronger and steadier high above the ground"
+   ],
+   "check": "Find \"tall towers\" and look for a \"because\" clause.",
+   "why": "The sentence gives the reason directly: winds are stronger and steadier high above the ground.",
+   "ws": [
+    [
+     "Because",
+     "introduces the reason"
+    ],
+    [
+     "high above the ground",
+     "where the better wind is"
+    ]
+   ],
+   "others": {
+    "0": "Birds are not mentioned in the passage.",
+    "1": "Repairs are not discussed; a high nacelle would not be easier to reach.",
+    "2": "The sensors measure wind direction; height is not said to help them see."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and read that sentence carefully.",
+   "trap": {
+    "bad": "To let the sensors see farther",
+    "badNote": "Sensors are mentioned in the next sentence, right after the towers.",
+    "good": "To reach stronger, steadier winds",
+    "goodNote": "The \"Because\" clause in the same sentence states the reason."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P1-10",
+  "section": "reading",
+  "part": "Reading: Passage 1",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author describe how a turbine is protected from very strong winds?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 4",
+   "Paragraph 2",
+   "Paragraph 3"
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 4 explains that in dangerously strong winds the blades are tilted and the rotor is slowed or stopped to prevent damage.",
+  "ex": {
+   "hint": "\"dangerously strong\" winds → blades tilted, rotor slowed → paragraph 4",
+   "evidence": "When winds become dangerously strong, the blades can be tilted so that they catch less air, and the rotor is slowed or stopped to prevent damage.",
+   "keys": [
+    "dangerously strong",
+    "to prevent damage"
+   ],
+   "check": "Scan each paragraph for words about strong wind and damage.",
+   "why": "Paragraph 4 explains that in dangerously strong winds the blades are tilted and the rotor is slowed or stopped to prevent damage.",
+   "ws": [
+    [
+     "dangerously strong",
+     "names the very strong winds"
+    ],
+    [
+     "prevent damage",
+     "shows the purpose is protection"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 introduces turbines and windmills; it does not mention strong winds.",
+    "2": "Paragraph 2 explains how wind and lift make the rotor turn, not how the turbine is protected.",
+    "3": "Paragraph 3 follows the energy through the gearbox, generator and cables."
+   },
+   "rule": "For location questions, scan for the key idea in each paragraph; paraphrases such as \"protected\" may appear as \"prevent damage\".",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "Paragraph 2 is about wind pushing the blades, so it seems to be about wind force.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 talks about dangerous winds and preventing damage."
+   }
+  },
+  "passage": "R13-P1",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-01",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "How tractors changed farming in the United States",
+   "The causes and consequences of the Dust Bowl",
+   "Why many families moved from the plains to California",
+   "The history of the Soil Conservation Service"
+  ],
+  "answer": 1,
+  "explanation": "Every paragraph is about the Dust Bowl: what it was, what caused it, what the storms did, and how the government responded.",
+  "ex": {
+   "hint": "Causes (P2) + storms and effects (P3) + government response (P4) → the Dust Bowl as a whole",
+   "evidence": "The disaster had two main causes, one natural and one human.",
+   "keys": [
+    "The disaster",
+    "two main causes"
+   ],
+   "check": "Read the first paragraph and the first sentence of each later paragraph to see what they share.",
+   "why": "Every paragraph is about the Dust Bowl: what it was, what caused it, what the storms did, and how the government responded.",
+   "ws": [
+    [
+     "The natural cause",
+     "paragraph 2 explains causes"
+    ],
+    [
+     "The result was",
+     "paragraph 3 explains effects"
+    ],
+    [
+     "responded",
+     "paragraph 4 explains the response"
+    ]
+   ],
+   "others": {
+    "0": "Tractors are mentioned in only one sentence of paragraph 2, as one reason farmers plowed the grassland.",
+    "2": "The move to California is one effect mentioned at the end of paragraph 3; it is too narrow.",
+    "3": "The Soil Conservation Service is part of the response in paragraph 4 only; its later history is not given."
+   },
+   "rule": "The main idea covers the whole passage. Reject options that describe only one paragraph or one detail.",
+   "trap": {
+    "bad": "Why many families moved to California",
+    "badNote": "It is a memorable, specific detail from paragraph 3.",
+    "good": "The causes and consequences of the Dust Bowl",
+    "goodNote": "Causes, effects and response all belong to this one topic."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-02",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"enormous\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "dark",
+   "dangerous",
+   "frequent",
+   "huge"
+  ],
+  "answer": 3,
+  "explanation": "Clouds big enough to carry away the topsoil of many farms are very large, so \"enormous\" means huge.",
+  "ex": {
+   "hint": "\"enormous clouds of dust\" carried away topsoil from farms → very large",
+   "evidence": "powerful winds lifted the dry topsoil from farms and carried it away in enormous clouds of dust",
+   "keys": [
+    "enormous clouds"
+   ],
+   "check": "Ask what quality clouds that carry away the soil of whole farms must have.",
+   "why": "Clouds big enough to carry away the topsoil of many farms are very large, so \"enormous\" means huge.",
+   "ws": [
+    [
+     "powerful winds",
+     "a strong, large-scale event"
+    ],
+    [
+     "carried it away",
+     "a great amount of soil moved"
+    ]
+   ],
+   "others": {
+    "0": "Dust clouds may be dark, but \"enormous\" describes size, not color.",
+    "1": "The storms were dangerous, but that is not the meaning of the word \"enormous\".",
+    "2": "\"Frequent\" is about how often something happens, not how big it is."
+   },
+   "rule": "For vocabulary questions, put each option in place of the word and keep the one that fits the meaning of the sentence.",
+   "trap": {
+    "bad": "dark",
+    "badNote": "Dust clouds are often dark, and Black Sunday later turns the sky dark.",
+    "good": "huge",
+    "goodNote": "The word describes the size of the clouds."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": "enormous"
+ },
+ {
+  "id": "R13-P2-03",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"anchor\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "hold down",
+   "cover up",
+   "water",
+   "warm"
+  ],
+  "answer": 0,
+  "explanation": "Earlier the roots \"held the soil in place\"; when the plants died, nothing could hold down the loose soil, so the wind blew it away.",
+  "ex": {
+   "hint": "Grass roots \"held the soil in place\" → without them, nothing to anchor the earth → hold down",
+   "evidence": "When the drought arrived, the crops died, and nothing was left to anchor the loose, bare earth.",
+   "keys": [
+    "nothing was left to anchor",
+    "loose, bare earth"
+   ],
+   "check": "Look back in the paragraph for what the grass roots used to do for the soil.",
+   "why": "Earlier the roots \"held the soil in place\"; when the plants died, nothing could hold down the loose soil, so the wind blew it away.",
+   "ws": [
+    [
+     "held the soil in place",
+     "same idea said earlier"
+    ],
+    [
+     "loose",
+     "what happens without something holding it"
+    ]
+   ],
+   "others": {
+    "1": "Covering the earth is not the point; the problem is that loose soil was free to blow away.",
+    "2": "The drought is mentioned, but \"anchor\" is about keeping something from moving, not giving it water.",
+    "3": "Nothing in the paragraph is about the temperature of the soil."
+   },
+   "rule": "Use a nearby restatement: passages often say the same idea twice in different words.",
+   "trap": {
+    "bad": "water",
+    "badNote": "The paragraph talks about drought, so a water word seems to fit.",
+    "good": "hold down",
+    "goodNote": "The roots \"held the soil in place\"; anchor means the same thing."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": "anchor"
+ },
+ {
+  "id": "R13-P2-04",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Reference",
+  "question": "The word \"It\" in paragraph 3 refers to",
+  "options": [
+   "the sky",
+   "dust",
+   "farm equipment",
+   "the coast"
+  ],
+  "answer": 1,
+  "explanation": "Dust is the subject of the previous sentence, and only dust could fill homes and enter people's lungs.",
+  "ex": {
+   "hint": "\"Dust piled up ... It filled homes and entered people's lungs\" → dust",
+   "evidence": "Dust piled up against fences and buried farm equipment. It filled homes and entered people's lungs",
+   "keys": [
+    "Dust piled up",
+    "It filled homes"
+   ],
+   "check": "Find the subject of the sentence just before \"It\" and test it in the sentence.",
+   "why": "Dust is the subject of the previous sentence, and only dust could fill homes and enter people's lungs.",
+   "ws": [
+    [
+     "entered people's lungs",
+     "something that can be breathed in"
+    ],
+    [
+     "dust piled up",
+     "the subject of the previous sentence"
+    ]
+   ],
+   "others": {
+    "0": "The sky was darkened on Black Sunday, but the sky cannot fill homes or enter lungs.",
+    "2": "Farm equipment was buried by the dust; it did not fill homes.",
+    "3": "The coast is where some dust traveled; a coast cannot enter people's lungs."
+   },
+   "rule": "A pronoun usually refers to a noun just before it, often the subject of the previous sentence. Check that the noun makes sense in its place.",
+   "trap": {
+    "bad": "farm equipment",
+    "badNote": "It is the noun closest to the pronoun.",
+    "good": "dust",
+    "goodNote": "Put \"dust\" in place of \"It\": dust filled homes and entered lungs."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": "It filled"
+ },
+ {
+  "id": "R13-P2-05",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as an effect of the dust storms?",
+  "options": [
+   "The closing of local schools",
+   "The burial of farm equipment",
+   "A lung illness among residents",
+   "Dust reaching cities on the Atlantic coast"
+  ],
+  "answer": 0,
+  "explanation": "The passage mentions children getting ill, but it never says that schools closed.",
+  "ex": {
+   "hint": "Paragraph 3 lists the coast, buried equipment and dust pneumonia → schools are never mentioned",
+   "evidence": "Some storms carried dust as far as cities on the Atlantic coast. Dust piled up against fences and buried farm equipment. It filled homes and entered people's lungs, and many residents, especially children and the elderly, developed a serious illness known as dust pneumonia.",
+   "keys": [
+    "cities on the Atlantic coast",
+    "buried farm equipment",
+    "dust pneumonia"
+   ],
+   "check": "Find each option in paragraph 3 and cross out the ones that are stated.",
+   "why": "The passage mentions children getting ill, but it never says that schools closed.",
+   "ws": [
+    [
+     "Some storms",
+     "start of the list of effects"
+    ],
+    [
+     "especially children",
+     "children are mentioned, but not schools"
+    ]
+   ],
+   "others": {
+    "1": "Stated: dust \"buried farm equipment\".",
+    "2": "Stated: residents developed \"a serious illness known as dust pneumonia\".",
+    "3": "Stated: storms \"carried dust as far as cities on the Atlantic coast\"."
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "The closing of local schools",
+    "badNote": "It sounds like a normal result of a disaster, and children are mentioned.",
+    "good": "Not in the passage",
+    "goodNote": "A likely idea is still wrong if the passage does not say it."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-06",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 2 that if the native grasses had not been plowed up,",
+  "options": [
+   "the drought would not have occurred",
+   "wheat prices would have risen even higher",
+   "farmers would have needed more tractors",
+   "much less soil would probably have blown away"
+  ],
+  "answer": 3,
+  "explanation": "The grass roots held the soil in place, so if the grassland had stayed, the wind would probably have carried away much less soil.",
+  "ex": {
+   "hint": "Roots \"held the soil in place\" → grass left in place → less soil lost to wind",
+   "evidence": "the plains had been covered by native grasses whose deep roots held the soil in place",
+   "keys": [
+    "deep roots held the soil in place"
+   ],
+   "check": "Ask what the grasses did for the soil, then imagine them still there during the drought.",
+   "why": "The grass roots held the soil in place, so if the grassland had stayed, the wind would probably have carried away much less soil.",
+   "ws": [
+    [
+     "held the soil in place",
+     "the job the grasses did"
+    ],
+    [
+     "nothing was left to anchor",
+     "the problem after the grass was gone"
+    ]
+   ],
+   "others": {
+    "0": "The drought is called the natural cause; plowing did not create it, so keeping the grass would not stop it.",
+    "1": "Wheat prices are a reason for plowing, not a result of keeping the grass.",
+    "2": "Tractors were used to plow the grassland, so less plowing would mean less need for them."
+   },
+   "rule": "An inference must follow from what the passage says; do not choose an option that goes against a stated fact.",
+   "trap": {
+    "bad": "the drought would not have occurred",
+    "badNote": "Both causes are in the same paragraph, so they are easy to mix up.",
+    "good": "less soil would have blown away",
+    "goodNote": "The grass protected the soil; it did not control the rain."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-07",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what happened on Black Sunday?",
+  "options": [
+   "A wall of dust made the afternoon as dark as night.",
+   "Dust first reached cities on the Atlantic coast.",
+   "Congress created the Soil Conservation Service.",
+   "The first families left the plains for California."
+  ],
+  "answer": 0,
+  "explanation": "The passage says that on Black Sunday a wall of dust turned the afternoon sky as dark as night.",
+  "ex": {
+   "hint": "\"Black Sunday, when a wall of dust turned the afternoon sky as dark as night\" → restated",
+   "evidence": "a day remembered as Black Sunday, when a wall of dust turned the afternoon sky as dark as night",
+   "keys": [
+    "Black Sunday",
+    "as dark as night"
+   ],
+   "check": "Scan for the name \"Black Sunday\" and read the clause that follows it.",
+   "why": "The passage says that on Black Sunday a wall of dust turned the afternoon sky as dark as night.",
+   "ws": [
+    [
+     "when",
+     "introduces what happened on that day"
+    ]
+   ],
+   "others": {
+    "1": "The passage says some storms reached the Atlantic coast, but not that this first happened on Black Sunday.",
+    "2": "The Soil Conservation Service was created in 1935, but the passage does not link it to that day.",
+    "3": "Families left because they could not farm; no date or day is given for the first ones."
+   },
+   "rule": "For stated detail questions, find the key words of the question in the passage and choose the option that restates that sentence.",
+   "trap": {
+    "bad": "Congress created the Soil Conservation Service.",
+    "badNote": "Both events are placed in 1935, so they seem connected.",
+    "good": "The afternoon became as dark as night.",
+    "goodNote": "Only this is told in the Black Sunday sentence."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-08",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"adopt\" in paragraph 4 is closest in meaning to",
+  "options": [
+   "invent",
+   "question",
+   "teach",
+   "take up"
+  ],
+  "answer": 3,
+  "explanation": "The government taught the methods and paid farmers to begin using them, so \"adopt\" means take up.",
+  "ex": {
+   "hint": "Government \"paid farmers to adopt these practices\" → start using them",
+   "evidence": "The government also paid farmers to adopt these practices and planted long rows of trees",
+   "keys": [
+    "paid farmers to adopt"
+   ],
+   "check": "Ask what the government wanted farmers to do with the new methods it was teaching.",
+   "why": "The government taught the methods and paid farmers to begin using them, so \"adopt\" means take up.",
+   "ws": [
+    [
+     "taught farmers methods",
+     "the methods already existed; farmers needed to use them"
+    ],
+    [
+     "paid farmers",
+     "a reward for using the methods"
+    ]
+   ],
+   "others": {
+    "0": "The methods were taught by the Soil Conservation Service, so farmers did not invent them.",
+    "1": "The government would not pay farmers to question the practices it wanted them to use.",
+    "2": "The Soil Conservation Service did the teaching; farmers were paid to use the methods."
+   },
+   "rule": "Read the whole sentence and the one before it; the purpose of an action often shows the meaning of the verb.",
+   "trap": {
+    "bad": "teach",
+    "badNote": "\"Taught\" appears in the sentence just before.",
+    "good": "take up",
+    "goodNote": "Farmers were paid to start using the methods, not to teach them."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": "adopt"
+ },
+ {
+  "id": "R13-P2-09",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Stated detail",
+  "question": "According to paragraph 4, shelterbelts were planted in order to",
+  "options": [
+   "provide wood for new farm buildings",
+   "mark the natural curves of the land",
+   "reduce the force of the wind",
+   "give farm animals shade from the sun"
+  ],
+  "answer": 2,
+  "explanation": "The trees were planted \"to slow the wind\", which means to reduce its force.",
+  "ex": {
+   "hint": "\"long rows of trees, called shelterbelts, to slow the wind\" → reduce the wind",
+   "evidence": "planted long rows of trees, called shelterbelts, to slow the wind",
+   "keys": [
+    "shelterbelts",
+    "to slow the wind"
+   ],
+   "check": "Find \"shelterbelts\" and look for the purpose phrase beginning with \"to\".",
+   "why": "The trees were planted \"to slow the wind\", which means to reduce its force.",
+   "ws": [
+    [
+     "to slow",
+     "\"to\" + verb gives the purpose"
+    ]
+   ],
+   "others": {
+    "0": "Wood for buildings is never mentioned.",
+    "1": "Following the curves of the land describes contour plowing, not shelterbelts.",
+    "3": "Shade for animals is not mentioned in the passage."
+   },
+   "rule": "\"In order to\" asks for a purpose; look for \"to\" + verb or \"so that\" near the key word.",
+   "trap": {
+    "bad": "mark the natural curves of the land",
+    "badNote": "It repeats words from contour plowing in the same paragraph.",
+    "good": "reduce the force of the wind",
+    "goodNote": "\"Slow the wind\" is restated as \"reduce the force of the wind\"."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P2-10",
+  "section": "reading",
+  "part": "Reading: Passage 2",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "the lives of families who moved to California",
+   "how contour plowing was first invented",
+   "later droughts on the plains and their effects",
+   "the rise of wheat prices in the early twentieth century"
+  ],
+  "answer": 2,
+  "explanation": "The passage ends by saying the lessons would be tested when droughts returned, so the next paragraph most likely describes those later droughts.",
+  "ex": {
+   "hint": "Last sentence: lessons \"tested again in later decades, when severe droughts came back\" → later droughts next",
+   "evidence": "Still, the lessons of the Dust Bowl would be tested again in later decades, when severe droughts came back to the region.",
+   "keys": [
+    "tested again in later decades",
+    "severe droughts came back"
+   ],
+   "check": "Read the last sentence of the passage; it usually points to the next topic.",
+   "why": "The passage ends by saying the lessons would be tested when droughts returned, so the next paragraph most likely describes those later droughts.",
+   "ws": [
+    [
+     "Still",
+     "turns from the past to what comes next"
+    ],
+    [
+     "later decades",
+     "a later time the writer has not covered yet"
+    ]
+   ],
+   "others": {
+    "0": "Families moving to California were already covered in paragraph 3.",
+    "1": "Contour plowing was only explained briefly; the ending does not point to its invention.",
+    "3": "Wheat prices belong to the causes in paragraph 2, which the passage has already covered."
+   },
+   "rule": "The following paragraph usually continues the idea in the last sentence of the passage, not a topic already finished.",
+   "trap": {
+    "bad": "the lives of families who moved to California",
+    "badNote": "It is an interesting detail that could be expanded.",
+    "good": "later droughts on the plains",
+    "goodNote": "The final sentence introduces later droughts as the next step."
+   }
+  },
+  "passage": "R13-P2",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-01",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The history of public baths in ancient Rome",
+   "The causes of earthquakes near plate boundaries",
+   "A comparison of solar, wind, and coal power",
+   "The source, uses, and limitations of the Earth's heat as energy"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 1 explains where the heat comes from, paragraph 2 how people use it, and paragraphs 3 and 4 its advantages and drawbacks, so the passage covers the source, uses, and limits of geothermal energy.",
+  "ex": {
+   "hint": "Source (P1) + uses (P2) + advantages (P3) + drawbacks (P4) → the whole topic is geothermal energy",
+   "evidence": "the term geothermal energy refers to the heat that is stored beneath the planet's surface",
+   "keys": [
+    "geothermal energy",
+    "the heat that is stored beneath the planet's surface"
+   ],
+   "check": "Read the first sentence of each paragraph and find the one topic they all share.",
+   "why": "Paragraph 1 explains where the heat comes from, paragraph 2 how people use it, and paragraphs 3 and 4 its advantages and drawbacks, so the passage covers the source, uses, and limits of geothermal energy.",
+   "ws": [
+    [
+     "geothermal energy refers to",
+     "paragraph 1 defines the topic and its source"
+    ],
+    [
+     "converting the heat into electricity",
+     "paragraph 2 gives the uses"
+    ],
+    [
+     "Nevertheless",
+     "the passage turns from benefits to limits"
+    ]
+   ],
+   "others": {
+    "0": "Rome is only one example of early use in paragraph 2; it is too narrow.",
+    "1": "Earthquakes are mentioned once as a drawback in paragraph 4; too narrow.",
+    "2": "Sun, wind, and coal appear only as brief comparisons in paragraph 3; they are not the topic."
+   },
+   "rule": "A main idea answer must cover every paragraph, not just one example or detail.",
+   "trap": {
+    "bad": "The history of public baths in ancient Rome",
+    "badNote": "It is a vivid detail that catches the eye.",
+    "good": "The source, uses, and limits of geothermal energy",
+    "goodNote": "Only this option fits all four paragraphs."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-02",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"steadily\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "suddenly",
+   "continuously",
+   "slightly",
+   "unpredictably"
+  ],
+  "answer": 1,
+  "explanation": "The temperature keeps rising the deeper you go, at a regular rate and without stopping, so \"steadily\" means continuously.",
+  "ex": {
+   "hint": "rises steadily with depth → keeps going up as you go deeper → continuously",
+   "evidence": "Temperature rises steadily with depth, and even the soil a few meters down, shielded from changes in the weather above, stays at a fairly constant temperature throughout the year.",
+   "keys": [
+    "rises steadily with depth"
+   ],
+   "check": "Ask how temperature changes as you go deeper: in jumps or all the way down?",
+   "why": "The temperature keeps rising the deeper you go, at a regular rate and without stopping, so \"steadily\" means continuously.",
+   "ws": [
+    [
+     "with depth",
+     "the change goes on as depth increases"
+    ],
+    [
+     "constant",
+     "the paragraph describes regular, even behavior underground"
+    ]
+   ],
+   "others": {
+    "0": "\"Suddenly\" means in one quick jump, the opposite of a regular rise.",
+    "2": "\"Slightly\" is about a small amount, not about a change that keeps going.",
+    "3": "\"Unpredictably\" suggests irregular change; the paragraph describes a regular pattern."
+   },
+   "rule": "For vocabulary items, put each option in place of the word and keep the one that keeps the sentence's meaning.",
+   "trap": {
+    "bad": "slightly",
+    "badNote": "A careful-sounding word that seems to fit a scientific description.",
+    "good": "continuously",
+    "goodNote": "The rise goes on and on with depth; it is about regularity, not size."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": "steadily"
+ },
+ {
+  "id": "R13-P3-03",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, what usually happens to the water after it is used in a geothermal power plant?",
+  "options": [
+   "It is returned underground, where it is heated again.",
+   "It is released into the air as steam.",
+   "It is piped into nearby homes for heating.",
+   "It is stored in tanks for later drinking."
+  ],
+  "answer": 0,
+  "explanation": "The passage says the cooled water is pumped back into the ground, where it is reheated and reused.",
+  "ex": {
+   "hint": "Once the water has cooled → pumped back into the ground → reheated",
+   "evidence": "Once the water has cooled, it is usually pumped back into the ground, where it is reheated and can be used again.",
+   "keys": [
+    "pumped back into the ground",
+    "reheated"
+   ],
+   "check": "Scan paragraph 2 for what happens once the water has cooled.",
+   "why": "The passage says the cooled water is pumped back into the ground, where it is reheated and reused.",
+   "ws": [
+    [
+     "Once the water has cooled",
+     "the final step of the process"
+    ],
+    [
+     "used again",
+     "the water is recycled"
+    ]
+   ],
+   "others": {
+    "1": "Steam rises through the wells to turn the turbine; the passage does not say the used water goes into the air.",
+    "2": "Piping hot water into homes is the Icelandic heating example, not what a power plant does with used water.",
+    "3": "Storing water for drinking is never mentioned."
+   },
+   "rule": "Stated detail answers are paraphrases of one specific sentence; find the sentence before you choose.",
+   "trap": {
+    "bad": "It is piped into nearby homes for heating.",
+    "badNote": "\"Piped ... into homes\" really appears in the same paragraph.",
+    "good": "It is returned underground and reheated.",
+    "goodNote": "The Iceland sentence is about natural hot water, not a plant's used water."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-04",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 3 refers to",
+  "options": [
+   "geothermal plants",
+   "plants that burn coal",
+   "sunlight and wind",
+   "the weather and the time of day"
+  ],
+  "answer": 0,
+  "explanation": "\"Such plants\" (the geothermal plants of the previous sentence) is the subject of the sentence, and \"and they occupy\" continues listing its advantages, so \"they\" means the geothermal plants.",
+  "ex": {
+   "hint": "Such plants also release ... and they occupy → same subject → geothermal plants",
+   "evidence": "Such plants also release only a small fraction of the carbon dioxide emitted by plants that burn coal, and they occupy relatively little land.",
+   "keys": [
+    "Such plants",
+    "they occupy relatively little land"
+   ],
+   "check": "Find the subject of the first half of the sentence; \"and they\" usually repeats that subject.",
+   "why": "\"Such plants\" (the geothermal plants of the previous sentence) is the subject of the sentence, and \"and they occupy\" continues listing its advantages, so \"they\" means the geothermal plants.",
+   "ws": [
+    [
+     "Such plants",
+     "points back to the geothermal plant just mentioned"
+    ],
+    [
+     "advantages",
+     "the paragraph lists good points of geothermal energy"
+    ]
+   ],
+   "others": {
+    "1": "Coal plants are the nearest noun, but the sentence praises geothermal plants; saying coal plants take little land would not be an advantage of geothermal energy.",
+    "2": "Sunlight and wind appear in the earlier sentence and do not occupy land as plants do.",
+    "3": "The weather and the time of day cannot occupy land."
+   },
+   "rule": "A pronoun after \"and\" usually refers to the subject of the first clause, not simply to the nearest noun.",
+   "trap": {
+    "bad": "plants that burn coal",
+    "badNote": "It is the closest plural noun before \"they\".",
+    "good": "geothermal plants",
+    "goodNote": "The paragraph lists geothermal advantages; \"Such plants\" is the subject."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": "they occupy"
+ },
+ {
+  "id": "R13-P3-05",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"notable\" in paragraph 3 is closest in meaning to",
+  "options": [
+   "unusual",
+   "temporary",
+   "significant",
+   "hidden"
+  ],
+  "answer": 2,
+  "explanation": "The paragraph goes on to list important benefits, a steady supply and low carbon emissions, so \"notable\" means significant, worth paying attention to.",
+  "ex": {
+   "hint": "several notable advantages → advantages worth noting → significant",
+   "evidence": "Geothermal energy offers several notable advantages.",
+   "keys": [
+    "notable advantages"
+   ],
+   "check": "Ask what kind of advantages the paragraph then describes: important ones or minor ones?",
+   "why": "The paragraph goes on to list important benefits, a steady supply and low carbon emissions, so \"notable\" means significant, worth paying attention to.",
+   "ws": [
+    [
+     "several notable advantages",
+     "introduces a list of important benefits"
+    ]
+   ],
+   "others": {
+    "0": "\"Unusual\" means rare or strange; the paragraph stresses importance, not rarity.",
+    "1": "\"Temporary\" conflicts with \"available around the clock\".",
+    "3": "\"Hidden\" is the opposite; the advantages are stated openly."
+   },
+   "rule": "Use the sentences that follow the word: they often show what it means.",
+   "trap": {
+    "bad": "unusual",
+    "badNote": "\"Notable\" can sound like \"out of the ordinary\".",
+    "good": "significant",
+    "goodNote": "Notable = worth noting = important."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": "notable"
+ },
+ {
+  "id": "R13-P3-06",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned as a drawback of geothermal energy?",
+  "options": [
+   "Suitable reservoirs exist in only some parts of the world.",
+   "The turbines in the plants are extremely noisy.",
+   "Drilling deep wells costs a great deal of money.",
+   "Pumping water into rock can cause small earthquakes."
+  ],
+  "answer": 1,
+  "explanation": "Paragraph 4 mentions limited locations, high drilling costs, and minor earthquakes, but it says nothing about noise from turbines.",
+  "ex": {
+   "hint": "Check each option against paragraph 4: location ✓, cost ✓, earthquakes ✓, noise ✗",
+   "evidence": "Suitable reservoirs are found mainly near the boundaries of tectonic plates, so many countries lack easy access to them. Drilling deep wells is expensive, and a project may fail if a reservoir turns out to be smaller or cooler than expected. In addition, the injection of water into rock has occasionally triggered minor earthquakes.",
+   "keys": [
+    "found mainly near the boundaries of tectonic plates",
+    "Drilling deep wells is expensive",
+    "triggered minor earthquakes"
+   ],
+   "check": "Go to the paragraph that lists drawbacks and tick off each option you find there.",
+   "why": "Paragraph 4 mentions limited locations, high drilling costs, and minor earthquakes, but it says nothing about noise from turbines.",
+   "ws": [
+    [
+     "drawbacks",
+     "the paragraph lists the disadvantages"
+    ],
+    [
+     "In addition",
+     "adds another drawback to the list"
+    ]
+   ],
+   "others": {
+    "0": "Stated: reservoirs lie mainly near plate boundaries, so many countries lack access.",
+    "2": "Stated: \"Drilling deep wells is expensive.\"",
+    "3": "Stated: injecting water \"has occasionally triggered minor earthquakes.\""
+   },
+   "rule": "For NOT/EXCEPT items, find the three options the passage does mention; the one left over is the answer.",
+   "trap": {
+    "bad": "Pumping water into rock can cause small earthquakes.",
+    "badNote": "It sounds too dramatic to be in the passage.",
+    "good": "The turbines are extremely noisy.",
+    "goodNote": "Turbines appear only in paragraph 2, and noise is never mentioned."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-07",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author explain how underground heat is turned into electricity?",
+  "options": [
+   "Paragraph 2",
+   "Paragraph 1",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 0,
+  "explanation": "Paragraph 2 describes the steps of a power plant: wells reach hot water or steam, the steam turns a turbine, and the turbine spins a generator.",
+  "ex": {
+   "hint": "converting the heat into electricity → wells → steam → turbine → generator = paragraph 2",
+   "evidence": "The steam that rises through these wells is directed against the blades of a turbine, which spins a generator.",
+   "keys": [
+    "turbine",
+    "spins a generator"
+   ],
+   "check": "Look for the paragraph that describes wells, steam, a turbine, and a generator.",
+   "why": "Paragraph 2 describes the steps of a power plant: wells reach hot water or steam, the steam turns a turbine, and the turbine spins a generator.",
+   "ws": [
+    [
+     "converting the heat into electricity",
+     "announces the explanation"
+    ],
+    [
+     "In a typical plant",
+     "the step-by-step description begins"
+    ]
+   ],
+   "others": {
+    "1": "Paragraph 1 explains where the heat comes from, not how electricity is made.",
+    "2": "Paragraph 3 says plants give a steady supply but does not explain how they work.",
+    "3": "Paragraph 4 discusses drawbacks and new enhanced systems, not the basic process."
+   },
+   "rule": "For location items, match the key words of the question to the paragraph that develops that idea, not just mentions it.",
+   "trap": {
+    "bad": "Paragraph 3",
+    "badNote": "It mentions a geothermal plant supplying power.",
+    "good": "Paragraph 2",
+    "goodNote": "Only paragraph 2 explains the process step by step."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-08",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that, compared with a solar power plant, a geothermal plant",
+  "options": [
+   "produces more electricity on sunny days",
+   "must shut down when the sky is cloudy",
+   "can keep producing electricity at night",
+   "releases no carbon dioxide at all"
+  ],
+  "answer": 2,
+  "explanation": "Sunlight disappears at night, but underground heat is available around the clock, so a geothermal plant can go on producing power at night when a solar plant cannot.",
+  "ex": {
+   "hint": "sunlight varies with the time of day + heat available around the clock → works at night too",
+   "evidence": "Unlike sunlight and wind, which vary with the weather and the time of day, underground heat is available around the clock, so a geothermal plant can supply a steady amount of power.",
+   "keys": [
+    "vary with the weather and the time of day",
+    "available around the clock"
+   ],
+   "check": "Ask what \"around the clock\" means for the hours when there is no sunlight.",
+   "why": "Sunlight disappears at night, but underground heat is available around the clock, so a geothermal plant can go on producing power at night when a solar plant cannot.",
+   "ws": [
+    [
+     "Unlike",
+     "sets up a contrast with sun and wind"
+    ],
+    [
+     "around the clock",
+     "24 hours a day, night included"
+    ]
+   ],
+   "others": {
+    "0": "Sunny days do not affect underground heat; nothing suggests more output then.",
+    "1": "This is backwards: weather affects solar power, not geothermal power.",
+    "3": "The passage says only \"a small fraction\" of coal's carbon dioxide, not none at all."
+   },
+   "rule": "An inference must follow from what is stated; reject options that reverse the contrast or exaggerate the facts.",
+   "trap": {
+    "bad": "releases no carbon dioxide at all",
+    "badNote": "The passage praises its low emissions.",
+    "good": "can keep producing electricity at night",
+    "goodNote": "\"A small fraction\" is not zero; \"around the clock\" includes night."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-09",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward geothermal energy?",
+  "options": [
+   "Uncritically enthusiastic",
+   "Largely dismissive",
+   "Mainly nostalgic",
+   "Balanced, weighing benefits against limits"
+  ],
+  "answer": 3,
+  "explanation": "The author gives a full paragraph to advantages and another to drawbacks, and ends by noting a possible improvement, so the attitude is balanced and objective.",
+  "ex": {
+   "hint": "Paragraph 3 = advantages, paragraph 4 = drawbacks → balanced",
+   "evidence": "Nevertheless, the resource has drawbacks that have limited its spread.",
+   "keys": [
+    "Nevertheless",
+    "drawbacks"
+   ],
+   "check": "Compare how much space the author gives to the good points and to the bad points.",
+   "why": "The author gives a full paragraph to advantages and another to drawbacks, and ends by noting a possible improvement, so the attitude is balanced and objective.",
+   "ws": [
+    [
+     "notable advantages",
+     "the positive side"
+    ],
+    [
+     "Nevertheless",
+     "the author turns to the negative side"
+    ]
+   ],
+   "others": {
+    "0": "An uncritical writer would not list costs, failed projects, and earthquakes.",
+    "1": "A dismissive writer would not praise its steady supply and low emissions.",
+    "2": "The ancient uses take only two sentences; the author is not longing for the past."
+   },
+   "rule": "Judge tone from the whole passage: if it presents both sides without strong emotion, the tone is balanced or objective.",
+   "trap": {
+    "bad": "Uncritically enthusiastic",
+    "badNote": "The advantages paragraph and the hopeful last sentence sound positive.",
+    "good": "Balanced",
+    "goodNote": "A whole paragraph of drawbacks rules out \"uncritical\"."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": null
+ },
+ {
+  "id": "R13-P3-10",
+  "section": "reading",
+  "part": "Reading: Passage 3",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"enhanced\" systems in paragraph 4?",
+  "options": [
+   "To explain why geothermal plants cause earthquakes",
+   "To argue that deep drilling should be stopped",
+   "To describe the oldest way of using underground heat",
+   "To suggest how one limitation of the resource might be overcome"
+  ],
+  "answer": 3,
+  "explanation": "The first drawback is that natural reservoirs exist in only a few regions; enhanced systems create artificial reservoirs and could work in far more places, so they show a possible way around that limit.",
+  "ex": {
+   "hint": "reservoirs only near plate boundaries (limit) → enhanced systems → far more locations (solution)",
+   "evidence": "Engineers are now experimenting with \"enhanced\" systems that create artificial reservoirs by fracturing hot, dry rock, an approach that could make geothermal power practical in far more locations.",
+   "keys": [
+    "create artificial reservoirs",
+    "practical in far more locations"
+   ],
+   "check": "Link the last sentence back to the first drawback in the same paragraph.",
+   "why": "The first drawback is that natural reservoirs exist in only a few regions; enhanced systems create artificial reservoirs and could work in far more places, so they show a possible way around that limit.",
+   "ws": [
+    [
+     "now experimenting",
+     "a new, developing solution"
+    ],
+    [
+     "far more locations",
+     "answers the problem of limited locations"
+    ]
+   ],
+   "others": {
+    "0": "The earthquake sentence comes before and is a separate drawback; enhanced systems are not offered as its cause.",
+    "1": "The author presents the new approach hopefully and never argues for stopping drilling.",
+    "2": "Enhanced systems are new experiments; the oldest uses are the Roman baths in paragraph 2."
+   },
+   "rule": "For purpose items, ask what job the detail does in its paragraph: example, contrast, or solution to a problem just stated.",
+   "trap": {
+    "bad": "To explain why geothermal plants cause earthquakes",
+    "badNote": "\"Fracturing\" rock sounds linked to the earthquakes in the sentence before.",
+    "good": "To show a way past the limited-locations problem",
+    "goodNote": "\"Far more locations\" answers the first drawback."
+   }
+  },
+  "passage": "R13-P3",
+  "highlight": "\"enhanced\" systems"
+ },
+ {
+  "id": "R13-P4-01",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "The discovery of acid rain by a nineteenth-century chemist",
+   "The causes and effects of acid rain and the steps that reduced it",
+   "The damage that acid rain caused to lakes in Scandinavia",
+   "The reasons ecosystems recovered quickly once acid rain declined"
+  ],
+  "answer": 1,
+  "explanation": "The passage explains how acid rain forms, what harm it did, and how laws and treaties cut the pollution behind it, so the answer must include causes, effects and reduction.",
+  "ex": {
+   "hint": "P1 = history; P2 = causes; P3 = damage; P4 = solutions → causes + effects + reduction",
+   "evidence": "Governments eventually responded with treaties and national laws.",
+   "keys": [
+    "Governments eventually responded",
+    "treaties and national laws"
+   ],
+   "check": "Read the first sentence of each paragraph and ask what topic covers all four.",
+   "why": "The passage explains how acid rain forms, what harm it did, and how laws and treaties cut the pollution behind it, so the answer must include causes, effects and reduction.",
+   "ws": [
+    [
+     "The chemistry is now well understood",
+     "paragraph 2 gives the causes"
+    ],
+    [
+     "The damage reached",
+     "paragraph 3 gives the effects"
+    ],
+    [
+     "Governments eventually responded",
+     "paragraph 4 gives the solutions"
+    ]
+   ],
+   "others": {
+    "0": "Smith is mentioned only in paragraph 1; this is too narrow for the whole passage.",
+    "2": "Scandinavian lakes are one detail in paragraph 1; the passage also covers forests, buildings and solutions.",
+    "3": "The passage says recovery has been slower than expected, not quick."
+   },
+   "rule": "The main idea must fit every paragraph; an option that matches only one paragraph is too narrow.",
+   "trap": {
+    "bad": "The discovery of acid rain by a nineteenth-century chemist",
+    "badNote": "It comes first in the passage, so it looks like the topic.",
+    "good": "Causes, effects and reduction of acid rain",
+    "goodNote": "Only this covers paragraphs 2, 3 and 4 as well."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P4-02",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The phrase \"account for\" in paragraph 1 is closest in meaning to",
+  "options": [
+   "make up",
+   "pay for",
+   "explain",
+   "report on"
+  ],
+  "answer": 2,
+  "explanation": "The rain became more acidic than natural causes could explain, so something else (burning coal) had to be the reason; \"account for\" here means explain.",
+  "ex": {
+   "hint": "\"more acidic than nature alone could account for\" → more than nature can explain",
+   "evidence": "far more acidic than nature alone could account for",
+   "keys": [
+    "nature alone could account for"
+   ],
+   "check": "Put each option in place of \"account for\" and see which keeps the meaning of the sentence.",
+   "why": "The rain became more acidic than natural causes could explain, so something else (burning coal) had to be the reason; \"account for\" here means explain.",
+   "ws": [
+    [
+     "naturally slightly acidic",
+     "nature gives some acidity"
+    ],
+    [
+     "however",
+     "contrast: much more acidity than nature explains"
+    ]
+   ],
+   "others": {
+    "0": "\"Make up\" (form a part of) is another sense of \"account for\", but the sentence means nature could not explain the extra acidity, not that nature formed part of it.",
+    "1": "\"Pay for\" is a money meaning of \"account\"; no payment is involved here.",
+    "3": "\"Report on\" is too weak; the sentence is about causes, not about describing something."
+   },
+   "rule": "For vocabulary questions, use the meaning the word has in this sentence, not its most common or other meanings.",
+   "trap": {
+    "bad": "pay for",
+    "badNote": "\"Account\" makes people think of bank accounts and money.",
+    "good": "explain",
+    "goodNote": "Nature could not explain so much acidity; coal burning did."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": "account for"
+ },
+ {
+  "id": "R13-P4-03",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"disperse\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "scatter",
+   "collect",
+   "purify",
+   "conceal"
+  ],
+  "answer": 0,
+  "explanation": "The smokestacks sent fumes high up so winds would spread them far from the towns; to disperse is to scatter or spread widely.",
+  "ex": {
+   "hint": "\"disperse fumes away from nearby towns\" + \"carry them hundreds of kilometers\" → spread out",
+   "evidence": "Tall smokestacks, built to disperse fumes away from nearby towns, injected pollutants high into the air, where winds could carry them hundreds of kilometers before they settled.",
+   "keys": [
+    "disperse fumes away from nearby towns",
+    "carry them hundreds of kilometers"
+   ],
+   "check": "Look at what happened to the fumes after the smokestacks released them.",
+   "why": "The smokestacks sent fumes high up so winds would spread them far from the towns; to disperse is to scatter or spread widely.",
+   "ws": [
+    [
+     "away from nearby towns",
+     "movement outward, spreading"
+    ],
+    [
+     "hundreds of kilometers",
+     "the fumes were spread over a wide area"
+    ]
+   ],
+   "others": {
+    "1": "\"Collect\" is the opposite: the fumes were spread out, not gathered together.",
+    "2": "The smokestacks did not clean the fumes; the pollutants stayed in the air.",
+    "3": "Hiding the fumes is not the point; they were sent far away, not made invisible."
+   },
+   "rule": "Use the words around the target word: here, where the fumes went tells you what \"disperse\" means.",
+   "trap": {
+    "bad": "purify",
+    "badNote": "Smokestacks sound like pollution-control devices, so \"clean\" seems logical.",
+    "good": "scatter",
+    "goodNote": "The pollutants were carried hundreds of kilometers, so they were spread, not cleaned."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": "disperse"
+ },
+ {
+  "id": "R13-P4-04",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Reference",
+  "question": "The word \"them\" in paragraph 2 refers to",
+  "options": [
+   "smokestacks",
+   "pollutants",
+   "winds",
+   "towns"
+  ],
+  "answer": 1,
+  "explanation": "The smokestacks put pollutants high in the air, and winds then carried those pollutants far away.",
+  "ex": {
+   "hint": "\"injected pollutants high into the air, where winds could carry them\" → them = pollutants",
+   "evidence": "injected pollutants high into the air, where winds could carry them hundreds of kilometers",
+   "keys": [
+    "pollutants",
+    "winds could carry them"
+   ],
+   "check": "Find the plural noun just before \"them\" that winds could carry through the air.",
+   "why": "The smokestacks put pollutants high in the air, and winds then carried those pollutants far away.",
+   "ws": [
+    [
+     "where winds could carry",
+     "winds are the subject, so they cannot also be \"them\""
+    ]
+   ],
+   "others": {
+    "0": "The smokestacks stay on the ground; winds do not carry them hundreds of kilometers.",
+    "2": "\"Winds\" is the subject of \"could carry\"; a word cannot be both the subject and the object here.",
+    "3": "The towns are the places the fumes were sent away from; towns cannot be carried by wind."
+   },
+   "rule": "For reference questions, replace the pronoun with each option and keep the one that makes sense in the sentence.",
+   "trap": {
+    "bad": "winds",
+    "badNote": "It is the noun closest to \"them\".",
+    "good": "pollutants",
+    "goodNote": "Winds carry the pollutants; the nearest noun is the subject, not the thing carried."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": "carry them"
+ },
+ {
+  "id": "R13-P4-05",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention tall smokestacks in paragraph 2?",
+  "options": [
+   "To show how an effort to limit local pollution spread acid deposition farther",
+   "To explain how sulfur dioxide changes into sulfuric acid in the air",
+   "To give an example of a device that removed pollutants from the air",
+   "To show that most acid rain fell close to the factories that produced it"
+  ],
+  "answer": 0,
+  "explanation": "The smokestacks are the author's example of a local fix that backfired: they protected nearby towns but let winds carry pollutants to distant regions.",
+  "ex": {
+   "hint": "\"Ironically, one early attempt to ease local pollution made the larger problem worse\" → smokestacks = that attempt",
+   "evidence": "Ironically, one early attempt to ease local pollution made the larger problem worse.",
+   "keys": [
+    "Ironically",
+    "made the larger problem worse"
+   ],
+   "check": "Read the sentence just before the smokestacks are introduced; it states their purpose in the paragraph.",
+   "why": "The smokestacks are the author's example of a local fix that backfired: they protected nearby towns but let winds carry pollutants to distant regions.",
+   "ws": [
+    [
+     "Ironically",
+     "the result is the opposite of what was intended"
+    ],
+    [
+     "As a result",
+     "the effect: acid fell on distant regions"
+    ]
+   ],
+   "others": {
+    "1": "The chemical change is described in the sentence before; smokestacks are not part of that explanation.",
+    "2": "Smokestacks did not remove pollutants; they only sent them higher. Scrubbers removed sulfur (paragraph 4).",
+    "3": "This is reversed: the passage says the acid often fell on regions that produced little of the pollution."
+   },
+   "rule": "For author's purpose questions, ask what point the detail supports; the sentence before or after usually states that point.",
+   "trap": {
+    "bad": "a device that removed pollutants from the air",
+    "badNote": "Smokestacks were built to deal with pollution, so they seem like a cleaning device.",
+    "good": "a local fix that spread the problem",
+    "goodNote": "\"Ironically ... made the larger problem worse\" tells you the example shows a backfire."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": "Tall smokestacks"
+ },
+ {
+  "id": "R13-P4-06",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "Which of the following is NOT mentioned in paragraph 3 as being harmed by acid deposition?",
+  "options": [
+   "Fish and other organisms in lakes",
+   "Red spruce trees at high elevations",
+   "Crops grown on farmland",
+   "Structures made of limestone and marble"
+  ],
+  "answer": 2,
+  "explanation": "Paragraph 3 describes harm to aquatic life, to red spruce forests and to limestone and marble structures, but it never mentions farm crops.",
+  "ex": {
+   "hint": "\"lakes, forests, and even buildings\" → fish, trees, stone; farm crops are never named",
+   "evidence": "The damage reached lakes, forests, and even buildings.",
+   "keys": [
+    "lakes, forests, and even buildings"
+   ],
+   "check": "Scan paragraph 3 for each option and cross out the three that appear.",
+   "why": "Paragraph 3 describes harm to aquatic life, to red spruce forests and to limestone and marble structures, but it never mentions farm crops.",
+   "ws": [
+    [
+     "The damage reached",
+     "introduces the list of things harmed"
+    ],
+    [
+     "In lakes and streams",
+     "first item: water life"
+    ],
+    [
+     "On land",
+     "second item: trees"
+    ]
+   ],
+   "others": {
+    "0": "Stated: acidity \"interfered with the reproduction of fish and other aquatic organisms.\"",
+    "1": "Stated: \"high-elevation red spruce\" became \"especially vulnerable to frost and disease.\"",
+    "3": "Stated: \"Limestone and marble structures also deteriorated.\""
+   },
+   "rule": "For NOT/EXCEPT questions, find three options in the passage; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Red spruce trees at high elevations",
+    "badNote": "It is a very specific detail, so it feels like something made up.",
+    "good": "Crops grown on farmland",
+    "goodNote": "Plants on land are mentioned only as forest trees; farms and crops are never named."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P4-07",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that lakes surrounded by thin soils over granite",
+  "options": [
+   "were protected from acid by the aluminum in their soils",
+   "recovered more quickly than lakes in limestone regions",
+   "contained more calcium than lakes in other regions",
+   "were more likely to become acidic than lakes in limestone regions"
+  ],
+  "answer": 3,
+  "explanation": "Limestone soils neutralize acid but thin granite soils do not, so lakes in granite areas received less protection and were more likely to turn acidic.",
+  "ex": {
+   "hint": "limestone soils \"neutralize acids\" ↔ granite soils \"offer little such protection\" → granite areas more at risk",
+   "evidence": "because soils rich in limestone can neutralize acids, whereas thin soils lying over granite offer little such protection",
+   "keys": [
+    "can neutralize acids",
+    "offer little such protection"
+   ],
+   "check": "Look for the contrast word that compares limestone soils with granite soils.",
+   "why": "Limestone soils neutralize acid but thin granite soils do not, so lakes in granite areas received less protection and were more likely to turn acidic.",
+   "ws": [
+    [
+     "whereas",
+     "contrast between the two kinds of soil"
+    ],
+    [
+     "varied considerably",
+     "some places were harmed more than others"
+    ]
+   ],
+   "others": {
+    "0": "Aluminum released from soils was toxic to fish; it did not protect the lakes.",
+    "1": "Recovery in different soil regions is not compared, and weak protection suggests more damage, not faster recovery.",
+    "2": "Nothing says granite areas had more calcium; limestone, not granite, is the stone linked to neutralizing acid."
+   },
+   "rule": "An inference must follow directly from what is stated; combine the two halves of a contrast to see the unstated conclusion.",
+   "trap": {
+    "bad": "recovered more quickly than lakes in limestone regions",
+    "badNote": "It uses a comparison, like the passage, so it sounds logical.",
+    "good": "more likely to become acidic",
+    "goodNote": "\"Little such protection\" means more harm, which is the only safe conclusion."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P4-08",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, how did power companies mainly meet the sulfur dioxide limits set in 1990?",
+  "options": [
+   "By buying permits from companies in Europe",
+   "By burning oil instead of coal at their plants",
+   "By removing sulfur from exhaust and burning lower-sulfur coal",
+   "By building taller smokestacks at their power plants"
+  ],
+  "answer": 2,
+  "explanation": "The passage says utilities mainly used scrubbers, which remove sulfur from exhaust, and switched to coal with less sulfur.",
+  "ex": {
+   "hint": "\"met their targets chiefly by installing scrubbers ... and by switching to lower-sulfur coal\"",
+   "evidence": "Utilities met their targets chiefly by installing scrubbers, which remove sulfur from exhaust gases, and by switching to lower-sulfur coal.",
+   "keys": [
+    "met their targets",
+    "remove sulfur from exhaust gases",
+    "switching to lower-sulfur coal"
+   ],
+   "check": "Find the sentence about how utilities \"met their targets.\"",
+   "why": "The passage says utilities mainly used scrubbers, which remove sulfur from exhaust, and switched to coal with less sulfur.",
+   "ws": [
+    [
+     "chiefly by",
+     "introduces the main methods"
+    ]
+   ],
+   "others": {
+    "0": "Permits could be bought and sold, but nothing says they came from Europe; this was a United States program.",
+    "1": "The passage says utilities switched to lower-sulfur coal, not to oil; oil is named as a fuel that also releases sulfur dioxide.",
+    "3": "Tall smokestacks were the earlier approach that spread pollution; they were not used to meet the 1990 limits."
+   },
+   "rule": "For stated detail questions, find the sentence with the key words of the question and match its meaning, not just its words.",
+   "trap": {
+    "bad": "By buying permits from companies in Europe",
+    "badNote": "Permits and Europe both appear in paragraph 4, so it looks familiar.",
+    "good": "Scrubbers + lower-sulfur coal",
+    "goodNote": "\"Chiefly by\" names the two main methods directly."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P4-09",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, why has the recovery of damaged ecosystems been slow?",
+  "options": [
+   "Sulfur dioxide emissions have continued to rise in many regions.",
+   "The 1990 program applied only to a small number of power plants.",
+   "Crushed limestone has made many lakes more acidic than before.",
+   "Soils that lost calcium may take many decades to rebuild it."
+  ],
+  "answer": 3,
+  "explanation": "The passage gives the reason directly: soils stripped of calcium need decades to replace it, so ecosystems heal slowly.",
+  "ex": {
+   "hint": "\"slower than many scientists expected, because soils that have lost their calcium may need decades to rebuild it\"",
+   "evidence": "Ecosystem recovery, however, has been slower than many scientists expected, because soils that have lost their calcium may need decades to rebuild it.",
+   "keys": [
+    "slower than many scientists expected",
+    "may need decades to rebuild it"
+   ],
+   "check": "Find the word \"because\" after the mention of slow recovery.",
+   "why": "The passage gives the reason directly: soils stripped of calcium need decades to replace it, so ecosystems heal slowly.",
+   "ws": [
+    [
+     "however",
+     "contrast: emissions fell, but recovery lags"
+    ],
+    [
+     "because",
+     "introduces the reason"
+    ]
+   ],
+   "others": {
+    "0": "The passage says emissions in Europe and North America \"fell dramatically.\"",
+    "1": "The cap was \"nationwide,\" so it did not cover only a few plants.",
+    "2": "Limestone is added to speed recovery because it neutralizes acid; it does not make lakes more acidic."
+   },
+   "rule": "When a question asks why, look for a cause signal such as \"because,\" \"since\" or \"as a result\" near the key words.",
+   "trap": {
+    "bad": "Sulfur dioxide emissions have continued to rise",
+    "badNote": "Slow recovery makes people assume the pollution is still growing.",
+    "good": "Soils need decades to regain calcium",
+    "goodNote": "The passage says emissions fell; the slow part is the soil."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P4-10",
+  "section": "reading",
+  "part": "Reading: Passage 4",
+  "topic": "Reading: Preceding or following topic",
+  "question": "The paragraph following the passage most likely discusses",
+  "options": [
+   "how scrubbers remove sulfur from exhaust gases",
+   "the results of adding limestone to acidified lakes",
+   "how Robert Angus Smith first studied acid rain",
+   "why carbon dioxide makes ordinary rain slightly acidic"
+  ],
+  "answer": 1,
+  "explanation": "The passage ends by introducing limestone experiments without saying how they turned out, so the next paragraph most likely reports their results.",
+  "ex": {
+   "hint": "last sentence: researchers \"have experimented with adding crushed limestone\" → next: what happened",
+   "evidence": "To speed the process, some researchers have experimented with adding crushed limestone to acidified lakes.",
+   "keys": [
+    "experimented with adding crushed limestone"
+   ],
+   "check": "Read the very last sentence; the next paragraph usually develops the new idea it introduces.",
+   "why": "The passage ends by introducing limestone experiments without saying how they turned out, so the next paragraph most likely reports their results.",
+   "ws": [
+    [
+     "some researchers have experimented",
+     "a new idea is introduced but not yet explained"
+    ]
+   ],
+   "others": {
+    "0": "Scrubbers were already explained in paragraph 4, so they would not come next.",
+    "2": "Smith's work belongs to the history in paragraph 1, far from the ending.",
+    "3": "The natural acidity of rain was explained in the first sentence of the passage."
+   },
+   "rule": "For following-topic questions, choose the idea the last sentence introduces but does not develop.",
+   "trap": {
+    "bad": "how scrubbers remove sulfur from exhaust gases",
+    "badNote": "It is a solution from the same paragraph, so it seems to continue the topic.",
+    "good": "results of adding limestone",
+    "goodNote": "Only the limestone experiments are introduced at the end and left unexplained."
+   }
+  },
+  "passage": "R13-P4",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-01",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Main idea",
+  "question": "What does the passage mainly discuss?",
+  "options": [
+   "Why many wetlands were once drained to create farmland",
+   "How excess nitrate creates dead zones in estuaries",
+   "How wetlands cleanse water and why their capacity is limited",
+   "How engineers design artificial wetlands for large cities"
+  ],
+  "answer": 2,
+  "explanation": "Paragraphs 1-3 explain how wetlands remove sediment and nutrients, and paragraph 4 adds that this ability has limits, so only this option covers the whole passage.",
+  "ex": {
+   "hint": "Kidneys comparison + physical, chemical, biological cleaning + limits in paragraph 4 → whole-passage topic",
+   "evidence": "As it does so, the water undergoes a series of physical, chemical, and biological transformations that remove a substantial portion of the sediment and dissolved nutrients it carries.",
+   "keys": [
+    "physical, chemical, and biological transformations",
+    "remove a substantial portion"
+   ],
+   "check": "Read paragraph 1 for the thesis, then glance at the first sentence of each later paragraph.",
+   "why": "Paragraphs 1-3 explain how wetlands remove sediment and nutrients, and paragraph 4 adds that this ability has limits, so only this option covers the whole passage.",
+   "ws": [
+    [
+     "kidneys of the landscape",
+     "introduces the filtering idea the passage develops"
+    ],
+    [
+     "Nevertheless, it would be imprudent",
+     "signals the limits discussed at the end"
+    ]
+   ],
+   "others": {
+    "0": "Draining wetlands for farms is never discussed; the passage only says wetlands are not wastelands.",
+    "1": "Dead zones appear in one sentence of paragraph 3 as a reason denitrification matters; too narrow.",
+    "3": "Artificial wetlands are mentioned in one sentence of paragraph 4, and their design is not described."
+   },
+   "rule": "A main-idea answer must cover every paragraph. Reject options that match only one sentence or one paragraph.",
+   "trap": {
+    "bad": "How excess nitrate creates dead zones",
+    "badNote": "It is a vivid detail with technical words, so it looks important.",
+    "good": "How wetlands cleanse water and the limits of this",
+    "goodNote": "Check that the option fits paragraphs 2, 3 and 4, not just one sentence."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-02",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: NOT / EXCEPT",
+  "question": "According to paragraph 1, which of the following is NOT mentioned as a place from which runoff drains before passing through wetlands?",
+  "options": [
+   "Mountain glaciers",
+   "Fields",
+   "Forests",
+   "Cities"
+  ],
+  "answer": 0,
+  "explanation": "The passage names fields, forests and cities as sources of runoff; glaciers are never mentioned.",
+  "ex": {
+   "hint": "Find the list \"fields, forests, and cities\" → the option not in it is the answer",
+   "evidence": "much of the runoff that drains from fields, forests, and cities must pass through them",
+   "keys": [
+    "fields, forests, and cities"
+   ],
+   "check": "Scan paragraph 1 for the word \"runoff\" and read the list that follows it.",
+   "why": "The passage names fields, forests and cities as sources of runoff; glaciers are never mentioned.",
+   "ws": [
+    [
+     "drains from",
+     "introduces the list of runoff sources"
+    ]
+   ],
+   "others": {
+    "1": "Fields are named first in the list of places runoff drains from.",
+    "2": "Forests are named second in the same list.",
+    "3": "Cities are named last in the same list."
+   },
+   "rule": "For NOT/EXCEPT questions, find the sentence that lists the items and tick off each option; the one you cannot find is the answer.",
+   "trap": {
+    "bad": "Forests",
+    "badNote": "Forests sound like natural areas, not sources of runoff, so some readers guess it.",
+    "good": "Mountain glaciers",
+    "goodNote": "Tick off each listed item; glaciers are the only option not in the text."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-03",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"impede\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "nourish",
+   "obstruct",
+   "redirect",
+   "conceal"
+  ],
+  "answer": 1,
+  "explanation": "The water loses momentum because the stems get in its way, so \"impede\" means obstruct or hinder.",
+  "ex": {
+   "hint": "Stems \"impede its flow\" → water is \"deprived of momentum\" → slow down = obstruct",
+   "evidence": "the dense stems of cattails, reeds, and sedges impede its flow, and the water, deprived of momentum, can no longer hold suspended particles of silt and clay",
+   "keys": [
+    "impede its flow",
+    "deprived of momentum"
+   ],
+   "check": "Look at what happens to the water right after the stems act on it.",
+   "why": "The water loses momentum because the stems get in its way, so \"impede\" means obstruct or hinder.",
+   "ws": [
+    [
+     "deprived of momentum",
+     "result of the action: the flow is slowed"
+    ]
+   ],
+   "others": {
+    "0": "Nourish means feed; stems do not feed the flow of water.",
+    "2": "Redirect means send another way; the passage says the water slows down, not that it changes direction.",
+    "3": "Conceal means hide; hiding the flow would not take away its momentum."
+   },
+   "rule": "Replace the word with each option and check the result the sentence describes; the right synonym must cause that result.",
+   "trap": {
+    "bad": "redirect",
+    "badNote": "Plants in a stream can seem to push water aside, so a change of direction seems possible.",
+    "good": "obstruct",
+    "goodNote": "The clue is \"deprived of momentum\": the flow is blocked and slowed."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": "impede"
+ },
+ {
+  "id": "R13-P5-04",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Reference",
+  "question": "The word \"they\" in paragraph 2 refers to",
+  "options": [
+   "stems",
+   "particles of silt and clay",
+   "pollutants",
+   "fish and shellfish"
+  ],
+  "answer": 1,
+  "explanation": "The particles of silt and clay settle to the bottom and pile up there, so \"they\" refers to these particles.",
+  "ex": {
+   "hint": "\"These particles settle to the bottom, where they ...\" → they = the particles",
+   "evidence": "These particles settle to the bottom, where they gradually accumulate.",
+   "keys": [
+    "These particles",
+    "where they"
+   ],
+   "check": "Look for the nearest plural noun before \"they\" that can settle and pile up.",
+   "why": "The particles of silt and clay settle to the bottom and pile up there, so \"they\" refers to these particles.",
+   "ws": [
+    [
+     "These particles",
+     "the plural subject that \"they\" repeats"
+    ]
+   ],
+   "others": {
+    "0": "The stems slow the water but do not settle to the bottom.",
+    "2": "Pollutants are named only in the next sentence, after the pronoun.",
+    "3": "Fish and shellfish come at the end of the paragraph and do not accumulate on the bottom."
+   },
+   "rule": "A pronoun usually refers to the nearest earlier noun that agrees in number and makes sense with the verb.",
+   "trap": {
+    "bad": "pollutants",
+    "badNote": "Pollutants do end up in the sediment, so the meaning seems to fit.",
+    "good": "particles of silt and clay",
+    "goodNote": "Pollutants appear after \"they\"; the antecedent must come before it."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": "where they"
+ },
+ {
+  "id": "R13-P5-05",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Vocabulary in context",
+  "question": "The word \"sequesters\" in paragraph 2 is closest in meaning to",
+  "options": [
+   "dissolves",
+   "identifies",
+   "isolates",
+   "multiplies"
+  ],
+  "answer": 2,
+  "explanation": "Pollutants stuck to settled sediment are kept out of the downstream water, so \"sequesters\" means isolates or locks away.",
+  "ex": {
+   "hint": "Deposition \"sequesters contaminants that would otherwise cloud downstream waters\" → keeps them locked away = isolates",
+   "evidence": "this seemingly simple deposition also sequesters contaminants that would otherwise cloud downstream waters and smother the habitats of fish and shellfish",
+   "keys": [
+    "sequesters contaminants",
+    "would otherwise cloud downstream waters"
+   ],
+   "check": "Read what would happen \"otherwise\", that is, if the contaminants were not sequestered.",
+   "why": "Pollutants stuck to settled sediment are kept out of the downstream water, so \"sequesters\" means isolates or locks away.",
+   "ws": [
+    [
+     "would otherwise",
+     "shows the opposite result, so the verb means keeping them away"
+    ],
+    [
+     "adhere readily to fine sediment",
+     "pollutants are held in the sediment on the bottom"
+    ]
+   ],
+   "others": {
+    "0": "Dissolving would spread the contaminants through the water, the opposite of what the passage describes.",
+    "1": "Deposition does not identify or detect anything; it traps the contaminants.",
+    "3": "Nothing suggests the contaminants increase in number; they are removed from the flow."
+   },
+   "rule": "Use contrast words such as \"otherwise\" to work out a hard word: the word means the opposite of the result that is avoided.",
+   "trap": {
+    "bad": "dissolves",
+    "badNote": "Pollution in water is often thought of as dissolved, so this option sounds scientific.",
+    "good": "isolates",
+    "goodNote": "The contaminants stay in the sediment and do not reach downstream waters."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": "sequesters"
+ },
+ {
+  "id": "R13-P5-06",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Stated detail",
+  "question": "According to the passage, nitrate reaches wetlands mainly from",
+  "options": [
+   "decaying wetland plants",
+   "the atmosphere",
+   "bacteria in waterlogged soil",
+   "agricultural fertilizer"
+  ],
+  "answer": 3,
+  "explanation": "The passage says directly that nitrate reaches wetlands mainly in agricultural fertilizer.",
+  "ex": {
+   "hint": "\"nitrate, a compound that reaches wetlands mainly in agricultural fertilizer\" → direct statement",
+   "evidence": "specialized bacteria obtain energy by stripping oxygen from nitrate, a compound that reaches wetlands mainly in agricultural fertilizer",
+   "keys": [
+    "reaches wetlands mainly in agricultural fertilizer"
+   ],
+   "check": "Scan paragraph 3 for \"nitrate\" and read the phrase that describes it.",
+   "why": "The passage says directly that nitrate reaches wetlands mainly in agricultural fertilizer.",
+   "ws": [
+    [
+     "mainly in",
+     "points to the chief source"
+    ]
+   ],
+   "others": {
+    "0": "Decaying plants return nutrients to the water, but they are not named as the main source of nitrate.",
+    "1": "The atmosphere is where the bacteria send the nitrogen, not where nitrate comes from.",
+    "2": "Bacteria break nitrate down; they do not bring it to the wetland."
+   },
+   "rule": "For stated-detail questions, find the key word in the passage and match the option to what that exact sentence says, not to nearby words.",
+   "trap": {
+    "bad": "the atmosphere",
+    "badNote": "\"Atmosphere\" appears in the same sentence as nitrate.",
+    "good": "agricultural fertilizer",
+    "goodNote": "The atmosphere is the end point of the nitrogen, not the source of the nitrate."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-07",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Inference",
+  "question": "It can be inferred from paragraph 3 that denitrification would be LEAST likely to take place in",
+  "options": [
+   "well-drained soil that contains plenty of oxygen",
+   "saturated soil just beneath a marsh's surface",
+   "wetland soil that receives large amounts of nitrate",
+   "soil layers through which oxygen diffuses slowly"
+  ],
+  "answer": 0,
+  "explanation": "Denitrification happens \"under these conditions\", that is, in soil with little oxygen, so soil that is well drained and rich in oxygen is where it is least likely.",
+  "ex": {
+   "hint": "Bacteria work where soil is \"depleted of\" oxygen → soil full of oxygen = least likely",
+   "evidence": "Because oxygen diffuses through saturated soil far more slowly than through air, the layers just beneath the surface rapidly become depleted of it. Under these conditions, specialized bacteria obtain energy by stripping oxygen from nitrate",
+   "keys": [
+    "depleted of it",
+    "Under these conditions"
+   ],
+   "check": "Find the conditions the passage says the bacteria need, then choose the option that is the opposite.",
+   "why": "Denitrification happens \"under these conditions\", that is, in soil with little oxygen, so soil that is well drained and rich in oxygen is where it is least likely.",
+   "ws": [
+    [
+     "Under these conditions",
+     "links denitrification to low-oxygen soil"
+    ],
+    [
+     "saturated soil",
+     "waterlogged soil is where oxygen runs out"
+    ]
+   ],
+   "others": {
+    "1": "Saturated soil just beneath the surface is exactly where the passage says oxygen runs out and the bacteria work.",
+    "2": "Plenty of nitrate gives the bacteria more to work on, so the process would be more likely, not less.",
+    "3": "Slow diffusion of oxygen is the cause of the low-oxygen conditions that the bacteria need."
+   },
+   "rule": "An inference must follow from what the passage states. For LEAST/MOST questions, identify the required condition and look for its opposite or its strongest form.",
+   "trap": {
+    "bad": "soil layers through which oxygen diffuses slowly",
+    "badNote": "It repeats the passage's words, so it looks like the stated fact to pick.",
+    "good": "well-drained soil with plenty of oxygen",
+    "goodNote": "The question asks where the process is LEAST likely; slow oxygen diffusion favors it."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-08",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Author's purpose",
+  "question": "Why does the author mention \"dead zones\" in paragraph 3?",
+  "options": [
+   "To give an example of a habitat that wetlands create",
+   "To show why removing nitrate from water is important",
+   "To describe the place where bacteria release nitrogen gas",
+   "To explain what happens when wetland plants decompose"
+  ],
+  "answer": 1,
+  "explanation": "Dead zones are the harm that excess nitrate causes downstream, so the author mentions them to show why removing nitrate through denitrification matters.",
+  "ex": {
+   "hint": "\"of particular importance because excess nitrate ... create so-called dead zones\" → dead zones explain why denitrification matters",
+   "evidence": "This process, known as denitrification, is of particular importance because excess nitrate carried by rivers can stimulate algal blooms that exhaust the oxygen in estuaries and create so-called dead zones.",
+   "keys": [
+    "of particular importance because",
+    "dead zones"
+   ],
+   "check": "Look at the connecting word right before the mention: \"because\" tells you the purpose.",
+   "why": "Dead zones are the harm that excess nitrate causes downstream, so the author mentions them to show why removing nitrate through denitrification matters.",
+   "ws": [
+    [
+     "of particular importance because",
+     "gives the reason the process matters"
+    ]
+   ],
+   "others": {
+    "0": "Dead zones form in estuaries because of too much nitrate; wetlands do not create them.",
+    "2": "The bacteria release nitrogen inside wetland soil, not in dead zones.",
+    "3": "Decomposing plants are discussed in the next sentence and are not linked to dead zones."
+   },
+   "rule": "For author's-purpose questions, ask what job the detail does in the argument; linking words such as \"because\" and \"for example\" show the job.",
+   "trap": {
+    "bad": "To describe the place where bacteria release nitrogen gas",
+    "badNote": "Both ideas are in the same paragraph about nitrate and oxygen.",
+    "good": "To show why removing nitrate matters",
+    "goodNote": "\"Because\" ties dead zones to the importance of denitrification."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": "dead zones"
+ },
+ {
+  "id": "R13-P5-09",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Organization & location",
+  "question": "Where in the passage does the author warn that a wetland can become overloaded with a pollutant?",
+  "options": [
+   "Paragraph 1",
+   "Paragraph 2",
+   "Paragraph 3",
+   "Paragraph 4"
+  ],
+  "answer": 3,
+  "explanation": "Paragraph 4 says a marsh given more phosphorus than its soils can bind becomes saturated and starts releasing it, which is a warning about overload.",
+  "ex": {
+   "hint": "\"more phosphorus than its soils can bind ... saturated\" → overload warning in paragraph 4",
+   "evidence": "A marsh that receives more phosphorus than its soils can bind may eventually become saturated and begin releasing the nutrient rather than retaining it.",
+   "keys": [
+    "more phosphorus than its soils can bind",
+    "become saturated"
+   ],
+   "check": "Look for a warning word such as \"Nevertheless\" and for the idea of too much of a pollutant.",
+   "why": "Paragraph 4 says a marsh given more phosphorus than its soils can bind becomes saturated and starts releasing it, which is a warning about overload.",
+   "ws": [
+    [
+     "Nevertheless",
+     "turns from benefits to limits"
+    ],
+    [
+     "infinitely absorbent",
+     "the idea the author warns against"
+    ]
+   ],
+   "others": {
+    "0": "Paragraph 1 introduces wetlands as filters and gives no warning.",
+    "1": "Paragraph 2 mentions phosphorus sticking to sediment, a benefit, not an overload.",
+    "2": "Paragraph 3 says plants return some nutrients when they die, but it never says the wetland receives more than it can handle."
+   },
+   "rule": "For location questions, match the exact idea in the question, not just a repeated word; here the idea is overload, not phosphorus in general.",
+   "trap": {
+    "bad": "Paragraph 2",
+    "badNote": "Phosphorus and pollutants are both named in paragraph 2.",
+    "good": "Paragraph 4",
+    "goodNote": "Only paragraph 4 talks about a wetland receiving more than it can bind."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
+ },
+ {
+  "id": "R13-P5-10",
+  "section": "reading",
+  "part": "Reading: Passage 5",
+  "topic": "Reading: Tone & attitude",
+  "question": "Which of the following best describes the author's attitude toward using wetlands to deal with pollution?",
+  "options": [
+   "Dismissive",
+   "Uncritically enthusiastic",
+   "Appreciative but cautious",
+   "Largely indifferent"
+  ],
+  "answer": 2,
+  "explanation": "The author values wetlands, calling them indispensable, but warns that they cannot absorb unlimited pollution, so the attitude is appreciative but cautious.",
+  "ex": {
+   "hint": "\"indispensable\" (praise) + \"it would be imprudent\" (caution) → appreciative but cautious",
+   "evidence": "Nevertheless, it would be imprudent to regard wetlands as infinitely absorbent.",
+   "keys": [
+    "Nevertheless",
+    "imprudent",
+    "infinitely absorbent"
+   ],
+   "check": "Compare the positive words in paragraph 1 with the warning in paragraph 4.",
+   "why": "The author values wetlands, calling them indispensable, but warns that they cannot absorb unlimited pollution, so the attitude is appreciative but cautious.",
+   "ws": [
+    [
+     "indispensable components",
+     "shows appreciation"
+    ],
+    [
+     "far wiser than relying on wetlands",
+     "shows caution about depending on them"
+    ]
+   ],
+   "others": {
+    "0": "A dismissive writer would not call wetlands indispensable or praise their low cost.",
+    "1": "The author openly warns against treating wetlands as infinitely absorbent, so the praise is not uncritical.",
+    "3": "The author gives strong opinions, such as \"imprudent\" and \"far wiser\", so the tone is not indifferent."
+   },
+   "rule": "For tone questions, collect the evaluative words from the whole passage; when praise and warning both appear, choose a mixed attitude.",
+   "trap": {
+    "bad": "Uncritically enthusiastic",
+    "badNote": "Most of the passage praises what wetlands do.",
+    "good": "Appreciative but cautious",
+    "goodNote": "The last paragraph adds a clear warning, so the praise has limits."
+   }
+  },
+  "passage": "R13-P5",
+  "highlight": null
  }
 ];
 const lrGroups = {
@@ -32481,6 +34891,56 @@ const lrPassages = {
    "The decisive shift came in 1963, when CBS and NBC lengthened their evening newscasts from fifteen minutes to half an hour. The expanded format left room for more filmed reports and for the kind of analysis that the earlier bulletins could not accommodate. Only months later, the assassination of President John F. Kennedy kept millions of Americans in front of their sets for days, following continuous coverage of the events in Dallas and Washington. Surveys conducted in the same decade indicated that, for the first time, more Americans named television rather than newspapers as their main source of news. The half-hour evening broadcast, with its anchor, its correspondents, and its filmed reports, thus established a pattern that would shape broadcast journalism for decades."
   ],
   "n": 5
+ },
+ "R13-P1": {
+  "title": "How wind turbines make electricity",
+  "paragraphs": [
+   "For centuries, people have used the power of moving air. Windmills once ground grain and pumped water on farms. Today, a modern version of the windmill, called a wind turbine, performs a different job: it produces electricity. Although a large turbine may look simple from a distance, it contains several parts that work together to change the energy of the wind into a form that homes and businesses can use.",
+   "The most visible parts of a turbine are its blades, which usually number three. The blades are not flat like the sails of old windmills. Instead, they are shaped much like the wings of an airplane. When wind flows over a blade, the air moves faster across one side than the other, and this difference in pressure creates a force called lift. Lift pulls the blade forward, and because all the blades are attached to a central hub, the whole rotor begins to turn.",
+   "The turning rotor is connected to a shaft that leads into the nacelle, a large box that sits on top of the tower. The nacelle houses the main working parts of the machine, including the shaft, the gearbox, and the generator. The blades of a large turbine turn rather slowly, so many turbines use a gearbox to increase the speed of the shaft. The fast-spinning shaft then drives the generator. Inside the generator, magnets and coils of wire move past each other, and this motion produces an electric current. The electricity travels down cables inside the tower and flows into the power grid.",
+   "Engineers have found several ways to help turbines capture as much energy as possible. Because winds are generally stronger and steadier high above the ground, turbines are mounted on tall towers. Sensors on the nacelle measure the direction of the wind, and motors turn the top of the turbine so that the blades face into it. When winds become dangerously strong, the blades can be tilted so that they catch less air, and the rotor is slowed or stopped to prevent damage."
+  ],
+  "n": 1
+ },
+ "R13-P2": {
+  "title": "The Dust Bowl of the 1930s",
+  "paragraphs": [
+   "In the 1930s, the southern Great Plains of the United States suffered one of the worst environmental disasters in the nation's history. Known as the Dust Bowl, the area included parts of Kansas, Colorado, New Mexico, Oklahoma, and Texas. For several years, powerful winds lifted the dry topsoil from farms and carried it away in enormous clouds of dust. The disaster had two main causes, one natural and one human.",
+   "The natural cause was a long drought. Rainfall on the plains has always varied, but in the 1930s dry years followed one another with little break. The human cause was the way the land had been farmed. For thousands of years, the plains had been covered by native grasses whose deep roots held the soil in place. In the early twentieth century, however, high wheat prices and new machines such as the tractor encouraged farmers to plow up millions of acres of this grassland. When the drought arrived, the crops died, and nothing was left to anchor the loose, bare earth.",
+   "The result was a series of terrible dust storms, which people called \"black blizzards.\" The worst came on April 14, 1935, a day remembered as Black Sunday, when a wall of dust turned the afternoon sky as dark as night. Some storms carried dust as far as cities on the Atlantic coast. Dust piled up against fences and buried farm equipment. It filled homes and entered people's lungs, and many residents, especially children and the elderly, developed a serious illness known as dust pneumonia. Unable to grow crops or feed their animals, thousands of families abandoned their farms and moved west, many of them to California.",
+   "The federal government responded with new programs designed to protect the soil. In 1935 Congress created the Soil Conservation Service, which taught farmers methods such as contour plowing, in which furrows follow the natural curves of the land, and crop rotation. The government also paid farmers to adopt these practices and planted long rows of trees, called shelterbelts, to slow the wind. By the early 1940s, the rains had returned and conditions had improved. Still, the lessons of the Dust Bowl would be tested again in later decades, when severe droughts came back to the region."
+  ],
+  "n": 2
+ },
+ "R13-P3": {
+  "title": "Geothermal Energy",
+  "paragraphs": [
+   "The interior of the Earth is extremely hot, and the term geothermal energy refers to the heat that is stored beneath the planet's surface. Much of this heat is produced by the slow decay of radioactive elements in rock, while the rest remains from the period when the planet first formed. Temperature rises steadily with depth, and even the soil a few meters down, shielded from changes in the weather above, stays at a fairly constant temperature throughout the year. In certain regions, however, molten rock lies unusually close to the surface, and there the heat is concentrated enough to be exploited on a large scale.",
+   "People have taken advantage of this heat for thousands of years. Hot springs served as public baths in ancient Rome, and in Iceland, where volcanic activity is common, naturally heated water has long been piped directly into homes for warmth. Modern geothermal power plants go a step further by converting the heat into electricity. In a typical plant, wells are drilled into a reservoir of hot water or steam deep underground. The steam that rises through these wells is directed against the blades of a turbine, which spins a generator. Once the water has cooled, it is usually pumped back into the ground, where it is reheated and can be used again.",
+   "Geothermal energy offers several notable advantages. Unlike sunlight and wind, which vary with the weather and the time of day, underground heat is available around the clock, so a geothermal plant can supply a steady amount of power. Such plants also release only a small fraction of the carbon dioxide emitted by plants that burn coal, and they occupy relatively little land.",
+   "Nevertheless, the resource has drawbacks that have limited its spread. Suitable reservoirs are found mainly near the boundaries of tectonic plates, so many countries lack easy access to them. Drilling deep wells is expensive, and a project may fail if a reservoir turns out to be smaller or cooler than expected. In addition, the injection of water into rock has occasionally triggered minor earthquakes. Engineers are now experimenting with \"enhanced\" systems that create artificial reservoirs by fracturing hot, dry rock, an approach that could make geothermal power practical in far more locations."
+  ],
+  "n": 3
+ },
+ "R13-P4": {
+  "title": "Acid rain and how it was reduced",
+  "paragraphs": [
+   "Rain is naturally slightly acidic, because carbon dioxide dissolves in water droplets to form a weak acid. During the Industrial Revolution, however, burning coal made precipitation in some regions far more acidic than nature alone could account for. In the mid-1800s, the Scottish chemist Robert Angus Smith, studying the air of Manchester, England, coined the term \"acid rain,\" yet his work attracted little notice. Only in the 1960s and 1970s, when scientists documented vanishing fish in remote lakes of Scandinavia and North America, did the problem arouse wide concern.",
+   "The chemistry is now well understood. Burning coal and oil releases sulfur dioxide and nitrogen oxides. These gases react in the atmosphere to form sulfuric and nitric acids, which return to earth in rain, snow, fog, or dry particles. Ironically, one early attempt to ease local pollution made the larger problem worse. Tall smokestacks, built to disperse fumes away from nearby towns, injected pollutants high into the air, where winds could carry them hundreds of kilometers before they settled. As a result, acid often fell on regions, even entire countries, that had produced little of it.",
+   "The damage reached lakes, forests, and even buildings. In lakes and streams, rising acidity interfered with the reproduction of fish and other aquatic organisms and released toxic aluminum from surrounding soils. On land, acid stripped soils of calcium and magnesium, nutrients trees require, leaving high-elevation red spruce especially vulnerable to frost and disease. Limestone and marble structures also deteriorated, since acid slowly dissolves these stones. Harm varied considerably, however, because soils rich in limestone can neutralize acids, whereas thin soils lying over granite offer little such protection.",
+   "Governments eventually responded with treaties and national laws. In 1979, European and North American nations signed one of the first treaties to treat air pollution as a problem that crosses borders. In the United States, 1990 amendments to the Clean Air Act placed a nationwide cap on sulfur dioxide from power plants and let companies buy and sell permits to emit the gas. Utilities met their targets chiefly by installing scrubbers, which remove sulfur from exhaust gases, and by switching to lower-sulfur coal. Emissions in Europe and North America then fell dramatically, and rainfall became measurably less acidic. Ecosystem recovery, however, has been slower than many scientists expected, because soils that have lost their calcium may need decades to rebuild it. To speed the process, some researchers have experimented with adding crushed limestone to acidified lakes."
+  ],
+  "n": 4
+ },
+ "R13-P5": {
+  "title": "Wetlands as Natural Water Filters",
+  "paragraphs": [
+   "Ecologists sometimes describe wetlands as the kidneys of the landscape, and the comparison is more than a figure of speech. Marshes, swamps, and bogs occupy the transitional zones between dry land and open water, and much of the runoff that drains from fields, forests, and cities must pass through them before reaching rivers, lakes, or coastal bays. As it does so, the water undergoes a series of physical, chemical, and biological transformations that remove a substantial portion of the sediment and dissolved nutrients it carries. Understanding these processes has led scientists to regard wetlands not as unproductive wastelands but as indispensable components of regional water systems.",
+   "The first of these transformations is largely mechanical. When a swollen stream spreads across a marsh, the dense stems of cattails, reeds, and sedges impede its flow, and the water, deprived of momentum, can no longer hold suspended particles of silt and clay. These particles settle to the bottom, where they gradually accumulate. Because many pollutants, including phosphorus and certain pesticides, adhere readily to fine sediment, this seemingly simple deposition also sequesters contaminants that would otherwise cloud downstream waters and smother the habitats of fish and shellfish.",
+   "More subtle, and arguably more consequential, are the processes that unfold within the waterlogged soil itself. Because oxygen diffuses through saturated soil far more slowly than through air, the layers just beneath the surface rapidly become depleted of it. Under these conditions, specialized bacteria obtain energy by stripping oxygen from nitrate, a compound that reaches wetlands mainly in agricultural fertilizer, and release the nitrogen into the atmosphere as a harmless gas. This process, known as denitrification, is of particular importance because excess nitrate carried by rivers can stimulate algal blooms that exhaust the oxygen in estuaries and create so-called dead zones. Wetland plants, meanwhile, absorb nutrients through their roots and incorporate them into their tissues, although much of this material returns to the water when the plants die and decompose.",
+   "Recognition of these services has prompted numerous municipalities to construct artificial wetlands that polish treated wastewater before it is discharged, frequently at a fraction of the cost of conventional facilities. Nevertheless, it would be imprudent to regard wetlands as infinitely absorbent. A marsh that receives more phosphorus than its soils can bind may eventually become saturated and begin releasing the nutrient rather than retaining it. For this reason, most specialists maintain that conserving existing wetlands, while curbing pollution at its source, is far wiser than relying on wetlands to remedy unlimited contamination."
+  ],
+  "n": 5
  }
 };
 const listeningPackages = [
@@ -33238,6 +35698,64 @@ const readingPackages = [
    "R12-P5-08",
    "R12-P5-09",
    "R12-P5-10"
+  ]
+ },
+ {
+  "id": 313,
+  "label": "Reading 13",
+  "name": "Reading 13 — Energy & Environment",
+  "section": "reading",
+  "questionIds": [
+   "R13-P1-01",
+   "R13-P1-02",
+   "R13-P1-03",
+   "R13-P1-04",
+   "R13-P1-05",
+   "R13-P1-06",
+   "R13-P1-07",
+   "R13-P1-08",
+   "R13-P1-09",
+   "R13-P1-10",
+   "R13-P2-01",
+   "R13-P2-02",
+   "R13-P2-03",
+   "R13-P2-04",
+   "R13-P2-05",
+   "R13-P2-06",
+   "R13-P2-07",
+   "R13-P2-08",
+   "R13-P2-09",
+   "R13-P2-10",
+   "R13-P3-01",
+   "R13-P3-02",
+   "R13-P3-03",
+   "R13-P3-04",
+   "R13-P3-05",
+   "R13-P3-06",
+   "R13-P3-07",
+   "R13-P3-08",
+   "R13-P3-09",
+   "R13-P3-10",
+   "R13-P4-01",
+   "R13-P4-02",
+   "R13-P4-03",
+   "R13-P4-04",
+   "R13-P4-05",
+   "R13-P4-06",
+   "R13-P4-07",
+   "R13-P4-08",
+   "R13-P4-09",
+   "R13-P4-10",
+   "R13-P5-01",
+   "R13-P5-02",
+   "R13-P5-03",
+   "R13-P5-04",
+   "R13-P5-05",
+   "R13-P5-06",
+   "R13-P5-07",
+   "R13-P5-08",
+   "R13-P5-09",
+   "R13-P5-10"
   ]
  }
 ];
